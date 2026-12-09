@@ -11,7 +11,7 @@ Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRe
 Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 7
 Note : Variante « avec Alpha Bees (sarg.rimbees) » : 7 clés au texte différent, 0 propres à cette variante -> Variantes\sarg.rimbees
 Note :   aucune clé modifiée sur les defs des mods touchés
-Note : Fichiers de mots (Strings) : 9 fichiers, 29100 lignes, 49 traductions reprises
+Note : Fichiers de mots (Strings) : 9 fichiers, 29100 lignes, 11 traductions reprises, 1 fichiers restructurés à la main laissés tels quels
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -111,3 +111,4 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : BlanketBase (def ThingDef/TripleRoyalBlanket)
   ParentName introuvable : BlanketBase (def ThingDef/QuadRoyalBlanket)
   ParentName introuvable : BlanketBase (def ThingDef/PentaRoyalBlanket)
+  Fichier de mots modifié à la main, non réécrit : Strings/Words/Nouns/AnimalsNordic.txt

@@ -1,5 +1,5 @@
 ﻿Mod : Vanilla Expanded Framework [oskarpotocki.vanillafactionsexpanded.core]  — version jeu 1.7
-Entrées defs : 285, Keyed : 599
+Entrées defs : 311, Keyed : 620
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Insectoids 2
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 10
 Note :   touché : The Dead Man's Switch [aoba.deadmanswitch.core] (49 def(s), xpath : DMS_AlarmResponse)
@@ -9,10 +9,10 @@ Note :   touché : Ancient urban ruins [xmb.ancienturbanruins.mo] (12 def(s), xp
 Note :   touché : The Dead Man's Switch - Synthriada [cephalopod.deadmanswitch.synthriada] (11 def(s), xpath : DMS_Mech_Bullfrog)
 Note :   touché : Cinders of the Embergarden [breadmo.cinders] (10 def(s), xpath : Cinder_Mech_ErodedEXO)
 Note :   touché : Dryads & Gauranlen Trees Rework + Vanilla Ideology Expanded - Dryads: Compatibility - Greater Dryads [redmattis.dryads.greater] (9 def(s), xpath : DVE_GreaterDryad_Clawer)
-Note :   touché : More Archotech Garbage (Continued) [zal.morearchotechgarbage] (8 def(s), xpath : SuperDuperArchoPlant)
 Note :   touché : The Dead Man's Switch - AncientCorps [aoba.deadmanswitch.ancientcorps] (8 def(s), xpath : DMS_Mech_Gorod)
+Note :   touché : More Archotech Garbage (Continued) [zal.morearchotechgarbage] (8 def(s), xpath : SuperDuperArchoPlant)
 Note :   touché : Ascension Megacorp [aoba.usac.core] (7 def(s), xpath : USAC_MealSurvivalPack)
-Note : Defs du mod : 285 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Defs du mod : 311 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
 Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
@@ -20,18 +20,19 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 == Entrées par type de def ==
     76  StatDef
     63  HediffDef
-    45  WorkGiverDef
-    31  JobDef
+    48  WorkGiverDef
+    32  JobDef
+    16  ThingDef
+    16  VEF.Monsters.MonsterAttributeCategoryDef
     16  TrainableDef
-    15  ThingDef
      6  AbilityDef
+     6  RulePackDef
      6  TerrainDef
      5  MentalStateDef
+     5  VEF.OptionalFeatures.OptionalFeaturesDef
      4  DamageDef
-     4  VEF.OptionalFeatures.OptionalFeaturesDef
      3  ScenPartDef
      2  WorldObjectDef
-     2  RulePackDef
      2  SitePartDef
      1  ApparelLayerDef
      1  KeyBindingDef
@@ -124,7 +125,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   AdaptiveStorage.GraphicsDef (mod zal.morearchotechgarbage) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
-       8  OptionalFeaturesDef.feature
+      10  OptionalFeaturesDef.feature
        2  ThingDef.replaceTags
 
 == Avertissements ==
@@ -279,15 +280,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : 762x54mmRBase (def ThingDef/Ammo_762x54mmR_Erosion)
   ParentName introuvable : Base762x54mmRBullet (def ThingDef/Bullet_762x54mmR_Erosion)
   ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_762x54mmR_Erosion)
-  ParentName introuvable : RB_HoneyBase (def ThingDef/MAG_RB_ArchotechHoney)
-  ParentName introuvable : SmallShipChunkBase (def ThingDef/ShipChunk_MAG_large)
-  ParentName introuvable : LargeShipChunkBase (def ThingDef/ShipChunk_MAG_small)
-  ParentName introuvable : AbstractHeronDoorBase (def ThingDef/PH_MAG_DoorDouble)
-  ParentName introuvable : AbstractHeronDoorBase (def ThingDef/PH_MAG_DoorTriple)
-  ParentName introuvable : BasedWaterTower (def ThingDef/MAG_ArchotechWaterThing)
-  ParentName introuvable : LWM_DeepStorage (def ThingDef/MAG_LWM_BoxOne)
-  ParentName introuvable : BuildingShipBase (def ThingDef/MAG_Ship_Engine_Small)
-  ParentName introuvable : AdaptiveStorageBase (def ThingDef/MAG_ASF_BoxOne)
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Krepost_KordMG)
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Krepost_ECMSystem)
   ParentName introuvable : BaseFragment (def ThingDef/Fragment_APFSDS)
@@ -299,6 +291,15 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_Ru125mmTCADV_Sabot)
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMSAC_Bullet_StugnaATGM)
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMSAC_Bullet_80mmS8DF_Thermobaric)
+  ParentName introuvable : RB_HoneyBase (def ThingDef/MAG_RB_ArchotechHoney)
+  ParentName introuvable : SmallShipChunkBase (def ThingDef/ShipChunk_MAG_large)
+  ParentName introuvable : LargeShipChunkBase (def ThingDef/ShipChunk_MAG_small)
+  ParentName introuvable : AbstractHeronDoorBase (def ThingDef/PH_MAG_DoorDouble)
+  ParentName introuvable : AbstractHeronDoorBase (def ThingDef/PH_MAG_DoorTriple)
+  ParentName introuvable : BasedWaterTower (def ThingDef/MAG_ArchotechWaterThing)
+  ParentName introuvable : LWM_DeepStorage (def ThingDef/MAG_LWM_BoxOne)
+  ParentName introuvable : BuildingShipBase (def ThingDef/MAG_Ship_Engine_Small)
+  ParentName introuvable : AdaptiveStorageBase (def ThingDef/MAG_ASF_BoxOne)
   ParentName introuvable : 277FuryBase (def ThingDef/USAC_Ammo_277Fury_DU)
   ParentName introuvable : Base277FuryBullet (def ThingDef/USAC_Bullet_277Fury_DU)
   ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeUSAC_Ammo_277Fury_DU)

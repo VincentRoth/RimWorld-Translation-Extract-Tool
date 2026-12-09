@@ -72,6 +72,85 @@
   <!-- Contexte: Infobulle -->
   <BIU.SettingDontPauseTip>Laisse le jeu tourner à sa vitesse actuelle pendant qu'une fiche d'information est ouverte, au lieu de le mettre en pause.\n\nLe reste du jeu ignore toujours les clics derrière la fiche : aucun ordre ne peut être donné tant que vous ne l'avez pas fermée.</BIU.SettingDontPauseTip>
 
+  <!-- EN: Focus the search box when an info card opens -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <BIU.SettingFocusSearch>Activer la recherche à l'ouverture d'une fiche d'info</BIU.SettingFocusSearch>
+
+  <!-- EN: Put the cursor in the stat search box as soon as an info card opens, so you can start typing to filter straight away. -->
+  <!-- Contexte: Infobulle -->
+  <BIU.SettingFocusSearchTip>Place le curseur dans la zone de recherche des statistiques dès qu'une fiche d'info s'ouvre, pour filtrer en tapant directement.</BIU.SettingFocusSearchTip>
+
+  <!-- EN: Info card hotkey -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <BIU.SettingHotkey>Raccourci de la fiche d'info</BIU.SettingHotkey>
+
+  <!-- EN: Press the "Open info card" key (I by default) to open the info card of whatever is selected, and press it again to close it.\n\nThe key can be changed in Options > Keyboard config. Vanilla also binds I to the "Misc 9" gizmo slot; rebind one of them if that gets in the way. -->
+  <!-- Contexte: Infobulle -->
+  <BIU.SettingHotkeyTip>Appuyez sur la touche « Ouvrir la fiche d'info » (I par défaut) pour ouvrir la fiche d'info de la sélection, et appuyez de nouveau pour la fermer.\n\nLa touche se change dans Options &gt; Raccourcis clavier. Le jeu de base associe aussi I à l'emplacement de bouton « Divers 9 » ; changez l'un des deux si cela vous gêne.</BIU.SettingHotkeyTip>
+
+  <!-- EN: Layout -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <BIU.SettingsLayout>Disposition</BIU.SettingsLayout>
+
+  <!-- EN: Behaviour -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <BIU.SettingsBehaviour>Comportement</BIU.SettingsBehaviour>
+
+  <!-- EN: Hotkey -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <BIU.SettingsHotkey>Raccourci</BIU.SettingsHotkey>
+
+  <!-- EN: Pinned stats -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <BIU.SettingsPins>Statistiques épinglées</BIU.SettingsPins>
+
+  <!-- EN: Keep the description visible while hovering stats. -->
+  <!-- Contexte: Description / infobulle -->
+  <BIU.SettingAlwaysShowDescriptionDesc>Garder la description visible au survol des statistiques.</BIU.SettingAlwaysShowDescriptionDesc>
+
+  <!-- EN: Include stats that only some compared items have. -->
+  <!-- Contexte: Description / infobulle -->
+  <BIU.SettingCompareShowAllDesc>Inclure les statistiques que seuls certains objets comparés possèdent.</BIU.SettingCompareShowAllDesc>
+
+  <!-- EN: Opens and closes the info card of the selection. -->
+  <!-- Contexte: Description / infobulle -->
+  <BIU.SettingHotkeyDesc>Ouvre et ferme la fiche d'info de la sélection.</BIU.SettingHotkeyDesc>
+
+  <!-- EN: Key: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.SettingCurrentKey>Touche : {0}</BIU.SettingCurrentKey>
+
+  <!-- EN: Change key... -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <BIU.SettingChangeKey>Changer la touche...</BIU.SettingChangeKey>
+
+  <!-- EN: Pin a stat from any card to keep it at the top. -->
+  <!-- Contexte: Description / infobulle -->
+  <BIU.SettingPinsDesc>Épinglez une statistique depuis n'importe quelle fiche pour la garder en haut.</BIU.SettingPinsDesc>
+
+  <!-- EN: No stats pinned. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <BIU.SettingNoPins>Aucune statistique épinglée.</BIU.SettingNoPins>
+
+  <!-- EN: {0} stats pinned. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.SettingPinCount>{0} statistiques épinglées.</BIU.SettingPinCount>
+
+  <!-- EN: Unpin all {0} pinned stats? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.SettingClearPinsConfirm>Désépingler les {0} statistiques épinglées ?</BIU.SettingClearPinsConfirm>
+
+  <!-- EN: Reset to defaults -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <BIU.SettingReset>Rétablir les valeurs par défaut</BIU.SettingReset>
+
+  <!-- EN: Put every Info Card Plus option back to its default?\n\nYour pinned stats and key binding are kept. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <BIU.SettingResetConfirm>Remettre toutes les options d'Info Card Plus par défaut ?\n\nVos statistiques épinglées et votre raccourci sont conservés.</BIU.SettingResetConfirm>
+
   <!-- EN: Damage per second -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->

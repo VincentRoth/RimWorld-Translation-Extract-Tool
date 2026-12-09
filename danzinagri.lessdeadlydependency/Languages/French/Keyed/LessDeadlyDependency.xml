@@ -14,8 +14,19 @@
   <!-- Contexte: Description / infobulle -->
   <LDD_HussarLuciferiumGeneDesc>Les porteurs de ce gène doivent consommer régulièrement du luciferium pour rester en bonne santé. Après 10 jours sans luciferium, ils souffriront d'une carence en luciferium. Après 20 jours, elle devient une carence chronique qui ne s'aggrave plus. Elle n'est jamais mortelle, mais dure jusqu'à ce qu'ils consomment à nouveau du luciferium.</LDD_HussarLuciferiumGeneDesc>
 
+  <!-- EN: Carriers of this gene need to ingest luciferium on a regular basis to stay healthy. After 10 days without luciferium, carriers will suffer from luciferium deficiency. After 20 days, they fall into a coma. It is never lethal, but it lasts until they are given luciferium again. -->
+  <!-- Contexte: Description / infobulle -->
+  <LDD_HussarLuciferiumGeneDescComa>Les porteurs de ce gène doivent consommer régulièrement du luciferium pour rester en bonne santé. Après 10 jours sans luciferium, ils souffrent d'une carence en luciferium. Après 20 jours, ils tombent dans le coma. Ce n'est jamais mortel, mais cela dure jusqu'à ce qu'on leur redonne du luciferium.</LDD_HussarLuciferiumGeneDescComa>
+
   <!-- EN: Requires restart. -->
   <LDD_RequiresRestart>Redémarrage nécessaire.</LDD_RequiresRestart>
+
+  <!-- EN: End in a coma instead of a chronic deficiency -->
+  <LDD_ComaMode>Finir dans le coma plutôt qu'en carence chronique</LDD_ComaMode>
+
+  <!-- EN: When ticked, an unsatisfied dependency still ends in the coma (day 30 for vanilla dependencies), but the coma never kills. It lasts until someone gives the pawn what they need. The chronic deficiency caps are not used. -->
+  <!-- Contexte: Infobulle -->
+  <LDD_ComaModeTip>Si coché, une dépendance non satisfaite finit toujours dans le coma (au 30e jour pour les dépendances du jeu de base), mais le coma ne tue jamais. Il dure jusqu'à ce que quelqu'un donne au colon ce dont il a besoin. Les plafonds de carence chronique ne sont pas utilisés.</LDD_ComaModeTip>
 
   <!-- EN: Instead of a coma and death, an unsatisfied dependency settles into a chronic deficiency at the point where the coma used to start (day 30 for vanilla dependencies). These caps apply at that stage. -->
   <LDD_ChronicIntro>Au lieu du coma et de la mort, une dépendance non satisfaite devient une carence chronique au moment où le coma aurait commencé (jour 30 pour les dépendances du jeu de base). Ces plafonds s'appliquent à ce stade.</LDD_ChronicIntro>
@@ -51,15 +62,24 @@
   <!-- EN: Include VRE - Hussar's luciferium dependency -->
   <LDD_IncludeHussar>Inclure la dépendance au luciferium de VRE - Hussar</LDD_IncludeHussar>
 
-  <!-- EN: Hussar's luciferium dependency gene uses its own condition: coma after 20 days, death after 30. When ticked it gets the same chronic stage at day 20 instead. -->
+  <!-- EN: Hussar's luciferium dependency gene uses its own condition: coma after 20 days, death after 30. When ticked, it stops at day 20 with the same final stage as the others (chronic deficiency or coma). -->
   <!-- Contexte: Infobulle -->
-  <LDD_IncludeHussarTip>Le gène de dépendance au luciferium des hussards a sa propre condition : coma après 20 jours, mort après 30. Coché, il passe à la place au même stade chronique au jour 20.</LDD_IncludeHussarTip>
+  <LDD_IncludeHussarTip>Le gène de dépendance au luciferium des hussards a sa propre condition : coma après 20 jours, mort après 30. Si coché, il s'arrête au jour 20 avec la même étape finale que les autres (carence chronique ou coma).</LDD_IncludeHussarTip>
 
   <!-- EN: (VRE - Hussar is not loaded) -->
   <LDD_HussarNotLoaded>(VRE - Hussar n'est pas chargé)</LDD_HussarNotLoaded>
 
+  <!-- EN: Include Van's Ogrok Xenotype's meat dependency -->
+  <LDD_IncludeOgrok>Inclure la dépendance à la viande de Van's Ogrok Xenotype</LDD_IncludeOgrok>
+
+  <!-- EN: The Ogrok meat dependency gene uses its own condition, which ends in a blind rage and then death. When ticked, the same final stage as the others (chronic deficiency or coma) replaces death. Untick to keep the original. -->
+  <!-- Contexte: Infobulle -->
+  <LDD_IncludeOgrokTip>Le gène de dépendance à la viande des Ogroks a sa propre condition, qui finit en rage aveugle puis en mort. Si coché, la même étape finale que les autres (carence chronique ou coma) remplace la mort. Décochez pour garder l'original.</LDD_IncludeOgrokTip>
+
+  <!-- EN: (Van's Ogrok Xenotype is not loaded) -->
+  <LDD_OgrokNotLoaded>(Van's Ogrok Xenotype n'est pas chargé)</LDD_OgrokNotLoaded>
+
   <!-- EN: Reset to defaults -->
-  <!-- Auto (mémoire de traduction, autre mod : akaired.rimworldcourier) : à relire -->
   <LDD_ResetDefaults>Rétablir les valeurs par défaut</LDD_ResetDefaults>
 
 </LanguageData>

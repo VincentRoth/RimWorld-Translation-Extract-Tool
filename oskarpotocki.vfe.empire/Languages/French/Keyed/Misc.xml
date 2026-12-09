@@ -181,6 +181,9 @@
   <!-- EN: a landing pad for the guests' shuttle, marked out by four powered ship landing beacons -->
   <VFEE.Parade.LandingAreaUnmet>une aire d'atterrissage pour la navette des invités, délimitée par quatre balises d'atterrissage alimentées</VFEE.Parade.LandingAreaUnmet>
 
+  <!-- EN: a colonist other than the stellarch who holds an Empire title, to join the parade as a noble -->
+  <VFEE.Parade.NobleUnmet>un colon, autre que le gouverneur stellaire, qui porte un titre de l'Empire, pour participer à la parade en tant que noble</VFEE.Parade.NobleUnmet>
+
   <!-- EN: Stellarch Ascension -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
@@ -305,5 +308,25 @@
   <!-- Conserver tels quels : {0} {1} -->
   <!-- Limite: ~44 car. (EN: 32) max=44 -->
   <VFEE.HonorGainedTitle>{0} a gagné 1 d'honneur grâce à {1}</VFEE.HonorGainedTitle>
+
+  <!-- EN: {0} has lost the honor "{1}" because {2}. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <VFEE.HonorLost>{0} a perdu l'honneur « {1} » car {2}.</VFEE.HonorLost>
+
+  <!-- EN: {0} has lost the honor "{1}" because {2}. The honor has been returned to the pool of available honors. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <VFEE.HonorReturned>{0} a perdu l'honneur « {1} » car {2}. L'honneur est retourné dans la réserve des honneurs disponibles.</VFEE.HonorReturned>
+
+  <!-- EN: the settlement was destroyed -->
+  <VFEE.HonorLostReason.SettlementDestroyed>la colonie a été détruite</VFEE.HonorLostReason.SettlementDestroyed>
+
+  <!-- EN: the faction was destroyed -->
+  <VFEE.HonorLostReason.FactionDestroyed>la faction a été détruite</VFEE.HonorLostReason.FactionDestroyed>
+
+  <!-- EN: the weapon was destroyed -->
+  <VFEE.HonorLostReason.WeaponDestroyed>l'arme a été détruite</VFEE.HonorLostReason.WeaponDestroyed>
+
+  <!-- EN: their parent is no longer present -->
+  <VFEE.HonorLostReason.NoParent>son parent n'est plus là</VFEE.HonorLostReason.NoParent>
 
 </LanguageData>

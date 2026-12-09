@@ -1,9 +1,19 @@
 ﻿Mod : Less Deadly Dependency [danzinagri.lessdeadlydependency]  — version jeu 1.7
-Entrées defs : 2, Keyed : 16
-Note : Defs du mod : 0 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 2
+Entrées defs : 0, Keyed : 22
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Van's Ogrok Xenotype
+Note : Defs du mod : 0 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-     1  GeneTemplateDef
-     1  HediffDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Less Deadly Dependency/DependencyText.xml: LessDeadlyDependency.PatchOperationMode
+  EBSG Framework/EBSG_BiotechPatch.xml: EBSGFramework.PatchOperationSetting
+  Less Deadly Dependency/OgrokMeatDependency.xml: LessDeadlyDependency.PatchOperationOgrok
+  Less Deadly Dependency/OgrokMeatDependency.xml: LessDeadlyDependency.PatchOperationCopyValue  xpath=Defs/HediffDef[defName="VX_MeatCraving"]/stages/li[last()]/minSeverity
+  Less Deadly Dependency/OgrokMeatDependency.xml: LessDeadlyDependency.PatchOperationCopyValue  xpath=Defs/HediffDef[defName="VX_MeatCraving"]/maxSeverity
+
+== Avertissements ==
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\GeneTemplateDef\Patches_GeneTemplateDefs.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\HediffDef\Patches_Hediffs_Various.xml
