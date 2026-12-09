@@ -1,0 +1,351 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Bee Cargo Pod -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <RB_LetterLabelBeeCargoPodCrash>Capsule de fret d'abeilles</RB_LetterLabelBeeCargoPodCrash>
+
+  <!-- EN: You have detected a cluster of bee cargo pods crashing nearby. Who was stockpiling all this bee related material in orbit?\n\nWho knows, but perhaps you'll find something useful in the wreckage. -->
+  <RB_BeeCargoPodCrash>Vous avez détecté un groupe de capsules de fret d'abeilles qui s'écrasent non loin. Qui pouvait bien stocker tout ce matériel apicole en orbite ?\n\nAllez savoir, mais vous trouverez peut-être quelque chose d'utile dans les débris.</RB_BeeCargoPodCrash>
+
+  <!-- EN:  has been destroyed by temperature -->
+  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
+  <RB_DestroyedByTemp> a été détruit par la température</RB_DestroyedByTemp>
+
+  <!-- EN: Extract Bees -->
+  <RB_ExtractBees>Extraire les abeilles</RB_ExtractBees>
+
+  <!-- EN: Extract Honey Bees from beehouse -->
+  <!-- Contexte: Description / infobulle -->
+  <RB_ExtractBeesDesc>Extraire les faux-bourdons de la ruche.</RB_ExtractBeesDesc>
+
+  <!-- EN: Insert drone -->
+  <RB_InsertBees>Placer un faux-bourdon</RB_InsertBees>
+
+  <!-- EN: Insert a drone in this beehouse -->
+  <!-- Contexte: Description / infobulle -->
+  <RB_InsertBeesDesc>Placer un faux-bourdon dans cette ruche.</RB_InsertBeesDesc>
+
+  <!-- EN: You don't have any drones! -->
+  <RB_NoBees>Vous n'avez aucun faux-bourdon !</RB_NoBees>
+
+  <!-- EN: Extract Queen Bees -->
+  <RB_ExtractQueens>Extraire les reines</RB_ExtractQueens>
+
+  <!-- EN: Extract Queen Bees from beehouse -->
+  <!-- Contexte: Description / infobulle -->
+  <RB_ExtractQueensDesc>Extraire les reines de la ruche.</RB_ExtractQueensDesc>
+
+  <!-- EN: Insert queen -->
+  <RB_InsertQueens>Placer une reine</RB_InsertQueens>
+
+  <!-- EN: Insert a queen bee in this beehouse -->
+  <!-- Contexte: Description / infobulle -->
+  <RB_InsertQueensDesc>Placer une reine dans cette ruche.</RB_InsertQueensDesc>
+
+  <!-- EN: You don't have any queens! -->
+  <RB_NoQueens>Vous n'avez aucune reine !</RB_NoQueens>
+
+  <!-- EN: Drone -->
+  <RB_BeehouseContainsDrone>Faux-bourdon</RB_BeehouseContainsDrone>
+
+  <!-- EN: Queen -->
+  <RB_BeehouseContainsQueen>Reine</RB_BeehouseContainsQueen>
+
+  <!-- EN: None present -->
+  <RB_BeehouseNonePresent>Aucun</RB_BeehouseNonePresent>
+
+  <!-- EN: Comb progress -->
+  <RB_BeehouseCombProgress>Progression du rayon</RB_BeehouseCombProgress>
+
+  <!-- EN: Stopped due to missing bees -->
+  <RB_BeehouseCombNoProgress>Arrêtée : abeilles manquantes</RB_BeehouseCombNoProgress>
+
+  <!-- EN: Stopped due to being nightime -->
+  <RB_BeehouseCombNoProgressNight>Arrêtée : il fait nuit</RB_BeehouseCombNoProgressNight>
+
+  <!-- EN: Stopped due to inclement weather -->
+  <RB_BeehouseCombNoProgressRain>Arrêtée : intempéries</RB_BeehouseCombNoProgressRain>
+
+  <!-- EN: Stopped due to temperature (needs  -->
+  <!-- Espaces à conserver : une espace à la fin (texte assemblé par le code) -->
+  <RB_BeehouseCombNoProgressTemperature>Arrêtée à cause de la température (il faut </RB_BeehouseCombNoProgressTemperature>
+
+  <!-- EN: Stopped due to absence of  -->
+  <!-- Espaces à conserver : une espace à la fin (texte assemblé par le code) -->
+  <RB_BeehouseCombNoProgressPlants1>Arrêtée : absence de </RB_BeehouseCombNoProgressPlants1>
+
+  <!-- EN: Stopped due to being in a vacuum -->
+  <RB_BeehouseCombNoProgressVacuum>Arrêtée : dans le vide</RB_BeehouseCombNoProgressVacuum>
+
+  <!-- EN:  in 6 tiles radius -->
+  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
+  <RB_BeehouseCombNoProgressPlants2> dans un rayon de 6 cases</RB_BeehouseCombNoProgressPlants2>
+
+  <!-- EN: Stopped due to no power -->
+  <RB_BeehouseNoPower>Arrêtée : pas d'électricité</RB_BeehouseNoPower>
+
+  <!-- EN: No drones of that type found in the map -->
+  <RB_NoDronesFound>Aucun faux-bourdon de ce type sur la carte</RB_NoDronesFound>
+
+  <!-- EN: No queens of that type found in the map -->
+  <RB_NoQueensFound>Aucune reine de ce type sur la carte</RB_NoQueensFound>
+
+  <!-- EN: The brood chamber needs to be placed adjacent to a beehouse -->
+  <GU_PlaceNextToBeeHouse>La chambre à couvain doit être placée contre une ruche.</GU_PlaceNextToBeeHouse>
+
+  <!-- EN: The beehouse needs to be finished before you can place this chamber! -->
+  <RB_BeehouseNotYetBuilt>La ruche doit être terminée avant de pouvoir placer cette chambre !</RB_BeehouseNotYetBuilt>
+
+  <!-- EN: Warning: this brood chamber has no adjacent beehouse -->
+  <GU_NoAdjacentBeehouse>Attention : cette chambre à couvain n'est attachée à aucune ruche</GU_NoAdjacentBeehouse>
+
+  <!-- EN: Adjacent beehouse is inactive right now -->
+  <GU_AdjacentBeehouseInactive>La ruche voisine est inactive pour le moment</GU_AdjacentBeehouseInactive>
+
+  <!-- EN: The brood chamber is attached to a beehouse, and will occasionally produce drones and queens of one of the bee species present on it -->
+  <GU_AdjacentBeehouseRunning>La chambre à couvain est attachée à une ruche et produit de temps en temps des faux-bourdons et des reines de l'une des espèces qu'elle contient.</GU_AdjacentBeehouseRunning>
+
+  <!-- EN: Progress: -->
+  <GU_BroodChamberProgress>Progression :</GU_BroodChamberProgress>
+
+  <!-- EN: Create a growing zone around this beehouse exactly matching the shape of the bee's influence over crop harvests. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~148 car. (EN: 112) max=148 -->
+  <RB_CommandBeehouseMakeGrowingZoneDesc>Créer autour de cette ruche une zone de culture qui épouse exactement la zone d'influence des abeilles sur les récoltes.</RB_CommandBeehouseMakeGrowingZoneDesc>
+
+  <!-- EN: The hybridization chamber needs to be placed adjacent to a beehouse -->
+  <GU_PlaceNextToBeeHouseLeft>La chambre d'hybridation doit être placée contre une ruche.</GU_PlaceNextToBeeHouseLeft>
+
+  <!-- EN: Warning: this hybridization chamber has no adjacent beehouse -->
+  <GU_NoAdjacentBeehouseHybridization>Attention : cette chambre d'hybridation n'est attachée à aucune ruche</GU_NoAdjacentBeehouseHybridization>
+
+  <!-- EN: Hybridization chamber attached to a beehouse. It will occasionally produce mutant queens if possible. To create drones, insert the queen in the beehouse and attach a Brood Chamber -->
+  <GU_AdjacentBeehouseRunningHybridization>Chambre d'hybridation attachée à une ruche. Elle produit de temps en temps des reines mutantes quand c'est possible. Pour obtenir des faux-bourdons, placez la reine dans la ruche et attachez-y une chambre à couvain.</GU_AdjacentBeehouseRunningHybridization>
+
+  <!-- EN: Mutations are random, happening between {0} to {1} days (currently running) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <GU_HybridMutationsRunning>Les mutations sont aléatoires, tous les {0} à {1} jours (en cours)</GU_HybridMutationsRunning>
+
+  <!-- EN: Mutations are random, happening between {0} to {1} days (currently stopped) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <GU_HybridMutationsStopped>Les mutations sont aléatoires, tous les {0} à {1} jours (arrêtées)</GU_HybridMutationsStopped>
+
+  <!-- EN: This combination of bees produces no mutations. You should consider changing them or removing the hybridization chamber! -->
+  <RB_NoHybrid>Cette combinaison d'abeilles ne produit aucune mutation. Pensez à les changer ou à retirer la chambre d'hybridation !</RB_NoHybrid>
+
+  <!-- EN: A new mutant bee, {0}, has been created in a hybridization chamber! This combination produces no other different mutations. -->
+  <!-- Conserver tels quels : {0} -->
+  <RB_Hybrid>Une nouvelle abeille mutante, {0}, est née dans une chambre d'hybridation ! Cette combinaison ne produit aucune autre mutation.</RB_Hybrid>
+
+  <!-- EN: A new mutant bee, {1}, has been created in a hybridization chamber! This combination produces other {0} possible mutations. -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <!-- Conserver tels quels : {1} {0} -->
+  <RB_HybridNumberAlert>Une nouvelle abeille mutante, {1}, est née dans une chambre d'hybridation ! Cette combinaison peut produire {0} autres mutations.</RB_HybridNumberAlert>
+
+  <!-- EN: Destroy Research -->
+  <RB_DestroyResearch>Détruire la recherche</RB_DestroyResearch>
+
+  <!-- EN: Destroy Research. Warning, this will destroy this research. Use this if you have already looked at the combination and don't need to have it around anymore. -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~205 car. (EN: 156) max=205 -->
+  <RB_DestroyResearchLabel>Détruire la recherche. Attention : ces notes seront détruites. À utiliser si vous avez déjà consulté la combinaison et n'en avez plus besoin.</RB_DestroyResearchLabel>
+
+  <!-- EN: Your handler bees have successfully tamed a {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <RB_HandlerBees_TameSuccess>Vos abeilles dresseuses ont apprivoisé : {0}.</RB_HandlerBees_TameSuccess>
+
+  <!-- EN: Mead Must to Insert -->
+  <!-- Contexte: Description / infobulle -->
+  <RB_InsertMeadDesc>Moût d'hydromel à ajouter</RB_InsertMeadDesc>
+
+  <!-- EN: Bring Mead Must -->
+  <RB_StartMeadInsertion>Apporter du moût d'hydromel</RB_StartMeadInsertion>
+
+  <!-- EN: Bring mead must to the barrel to start processing -->
+  <!-- Contexte: Description / infobulle -->
+  <RB_StartMeadInsertionDesc>Apporter du moût d'hydromel au tonneau pour lancer la fermentation.</RB_StartMeadInsertionDesc>
+
+  <!-- EN: Cancel Bringing Mead Must -->
+  <RB_CancelBringingMead>Annuler l'apport de moût d'hydromel</RB_CancelBringingMead>
+
+  <!-- EN: Cancel bringing mead must to the barrel. -->
+  <!-- Contexte: Description / infobulle -->
+  <RB_CancelBringingMeadDesc>Ne plus apporter de moût d'hydromel au tonneau.</RB_CancelBringingMeadDesc>
+
+  <!-- EN: No mead must -->
+  <RB_NoMeadMust>Pas de moût d'hydromel</RB_NoMeadMust>
+
+  <!-- EN: Contains {0} / {1} mead must. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RB_ContainsMeadMust>Contient {0} / {1} moûts d'hydromel.</RB_ContainsMeadMust>
+
+  <!-- EN: Contains {0} / {1} mead. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RB_ContainsMead>Contient {0} / {1} hydromels.</RB_ContainsMead>
+
+  <!-- EN: This mead fermenting barrel is not working at the moment -->
+  <AB_MeadFermentingBarrelNotWorking>Ce tonneau de fermentation d'hydromel ne fonctionne pas pour le moment</AB_MeadFermentingBarrelNotWorking>
+
+  <!-- EN: {0} Drone -->
+  <!-- Conserver tels quels : {0} -->
+  <RB_Drone_Tag>Faux-bourdon : {0}</RB_Drone_Tag>
+
+  <!-- EN: {0} Queen -->
+  <!-- Conserver tels quels : {0} -->
+  <RB_Queen_Tag>Reine : {0}</RB_Queen_Tag>
+
+  <!-- EN: Bees ignore night-time -->
+  <RB_IgnoreNight>Les abeilles ignorent la nuit</RB_IgnoreNight>
+
+  <!-- EN: Bees ignore presence of weather (such as rain) -->
+  <RB_IgnoreRain>Les abeilles ignorent la météo (comme la pluie)</RB_IgnoreRain>
+
+  <!-- EN: Bees ignore temperature in the map -->
+  <RB_IgnoreTemperature>Les abeilles ignorent la température de la carte</RB_IgnoreTemperature>
+
+  <!-- EN: Bees ignore the need for plants or other nearby materials -->
+  <RB_IgnorePlants>Les abeilles n'ont pas besoin de plantes ni d'autres matériaux à proximité</RB_IgnorePlants>
+
+  <!-- EN: Bees ignore vacuum conditions -->
+  <RB_IgnoreVacuum>Les abeilles ignorent le vide</RB_IgnoreVacuum>
+
+  <!-- EN: Greenhouse bees. Bees consider indoor temperature instead of map average -->
+  <RB_GreenhouseBees>Abeilles de serre : les abeilles tiennent compte de la température intérieure plutôt que de la moyenne de la carte</RB_GreenhouseBees>
+
+  <!-- EN: Disable Hybridization success messages -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <RB_DisableMessages>Désactiver les messages de réussite d'hybridation</RB_DisableMessages>
+
+  <!-- EN: Carry combs and bees to storage -->
+  <RB_CarryBees>Apporter les rayons et les abeilles au stockage</RB_CarryBees>
+
+  <!-- EN: By default, anything extracted from beehouses and chambers is carried by the pawn that extracted it to available storage. If this is deselected, they'll just drop it on the ground. -->
+  <!-- Contexte: Description / infobulle -->
+  <RB_CarryBees_Description>Par défaut, tout ce qui est extrait des ruches et des chambres est apporté au stockage par le colon qui l'a extrait. Si cette option est décochée, il le pose simplement par terre.</RB_CarryBees_Description>
+
+  <!-- EN: Bee production multiplier -->
+  <RB_BeeProductionMultiplier>Multiplicateur de production des abeilles</RB_BeeProductionMultiplier>
+
+  <!-- EN: Do you want your bee combs to produce an insane number of items? With this multiplier you can make it an insane as you desire. Spaceships powered by bees? Sure, why not? If a comb would produce less than 1 of something, it defaults to 1. -->
+  <!-- Contexte: Infobulle -->
+  <RB_BeeProductionMultiplierTooltip>Vous voulez que vos rayons produisent un nombre délirant d'objets ? Avec ce multiplicateur, c'est aussi délirant que vous le voulez. Des vaisseaux spatiaux propulsés par des abeilles ? Pourquoi pas ! Si un rayon devait produire moins de 1 unité de quelque chose, il en produit 1.</RB_BeeProductionMultiplierTooltip>
+
+  <!-- EN: Beehouse effect radius -->
+  <RB_BeehouseEffectRadius>Rayon d'effet des ruches</RB_BeehouseEffectRadius>
+
+  <!-- EN: The radius on which a beehouse will produce its effects. This affects both the pollination effect on harvested plants, the size of the growing zone created around it, and the radius on which bees will look for their needed flower / product. 6 tiles by default. Higher values are laggier. -->
+  <!-- Contexte: Infobulle -->
+  <RB_BeehouseEffectRadiusTooltip>Le rayon dans lequel une ruche produit ses effets. Il agit à la fois sur la pollinisation des plantes récoltées, la taille de la zone de culture créée autour d'elle et le rayon dans lequel les abeilles cherchent la fleur ou le produit dont elles ont besoin. 6 cases par défaut. Les valeurs élevées ralentissent le jeu.</RB_BeehouseEffectRadiusTooltip>
+
+  <!-- EN: "Helpful" Worker bee effect multiplier -->
+  <RB_WorkerBeeEffectMultiplier>Multiplicateur des effets « utiles » des abeilles ouvrières</RB_WorkerBeeEffectMultiplier>
+
+  <!-- EN: "Helpful" Effects from worker bees will be multiplied by this factor. This will have no effect on some of the effects, such as cleaning, or firefoam, but it will scale repair amount, battery charging, research and heat pushing. High or low numbers might be super wacky. 1 by default. -->
+  <!-- Contexte: Infobulle -->
+  <RB_WorkerBeeEffectMultiplierTooltip>Les effets « utiles » des abeilles ouvrières sont multipliés par ce facteur. Cela n'agit pas sur certains effets, comme le nettoyage ou la mousse anti-incendie, mais modifie la quantité réparée, la recharge des batteries, la recherche et la diffusion de chaleur. Les valeurs très élevées ou très basses peuvent donner des résultats farfelus. 1 par défaut.</RB_WorkerBeeEffectMultiplierTooltip>
+
+  <!-- EN: Damaging bee effect multiplier -->
+  <RB_DamageBeeEffectMultiplier>Multiplicateur des dégâts des abeilles</RB_DamageBeeEffectMultiplier>
+
+  <!-- EN: Damage Effects from bees will be multiplied by this factor. For example, Stab damage from Commando bees, or toxic damage from Noxious bees. 1 by default. -->
+  <!-- Contexte: Infobulle -->
+  <RB_DamageBeeEffectMultiplierTooltip>Les effets de dégâts des abeilles sont multipliés par ce facteur. Par exemple, les dégâts perforants des abeilles commandos ou les dégâts toxiques des abeilles nocives. 1 par défaut.</RB_DamageBeeEffectMultiplierTooltip>
+
+  <!-- EN: Brood chamber days -->
+  <RB_BroodChamberMultiplier>Durée de la chambre à couvain (jours)</RB_BroodChamberMultiplier>
+
+  <!-- EN: The speed at which brood chambers work. 3 days by default. -->
+  <!-- Contexte: Infobulle -->
+  <RB_BroodChamberMultiplierTooltip>La vitesse de travail des chambres à couvain. 3 jours par défaut.</RB_BroodChamberMultiplierTooltip>
+
+  <!-- EN: Hybridization chamber multiplier (lower means faster) -->
+  <RB_HybridizationChamberMultiplier>Multiplicateur de la chambre d'hybridation (plus bas = plus rapide)</RB_HybridizationChamberMultiplier>
+
+  <!-- EN: A multiplier for the speed at which hybridization chambers work. 1 to 3 days (random) by default. Lower values means faster. Higher values mean slower chambers. -->
+  <!-- Contexte: Infobulle -->
+  <RB_HybridizationChamberMultiplierTooltip>Un multiplicateur de la vitesse de travail des chambres d'hybridation. 1 à 3 jours (au hasard) par défaut. Plus la valeur est basse, plus les chambres sont rapides ; plus elle est haute, plus elles sont lentes.</RB_HybridizationChamberMultiplierTooltip>
+
+  <!-- EN: Reset -->
+  <RB_Reset>Réinitialiser</RB_Reset>
+
+  <!-- EN: Bees exposed to the elements -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <BenLubarsRimBeesPatches_Alert_BeeDanger_title>Abeilles exposées aux éléments</BenLubarsRimBeesPatches_Alert_BeeDanger_title>
+
+  <!-- EN: Bees are taking environmental damage. Click the alert to jump to the bees. -->
+  <!-- Contexte: Description / infobulle -->
+  <BenLubarsRimBeesPatches_Alert_BeeDanger_desc>Des abeilles subissent des dégâts dus à l'environnement. Cliquez sur l'alerte pour aller aux abeilles.</BenLubarsRimBeesPatches_Alert_BeeDanger_desc>
+
+  <!-- EN: Show icon for missing bees -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <BenLubarsRimBeesPatches_showMissingBees_title>Icône des abeilles manquantes</BenLubarsRimBeesPatches_showMissingBees_title>
+
+  <!-- EN: Show an icon on beehouses that are missing a queen or a drone and do not have one selected for insertion. -->
+  <!-- Contexte: Description / infobulle -->
+  <BenLubarsRimBeesPatches_showMissingBees_desc>Affiche une icône sur les ruches auxquelles il manque une reine ou un faux-bourdon et pour lesquelles aucun n'est choisi.</BenLubarsRimBeesPatches_showMissingBees_desc>
+
+  <!-- EN: Show beehouse progress -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <BenLubarsRimBeesPatches_showProgress_title>Progression des ruches</BenLubarsRimBeesPatches_showProgress_title>
+
+  <!-- EN: Adds a progress bar to beehouses, brood chambers, and hybridization chambers. -->
+  <!-- Contexte: Description / infobulle -->
+  <BenLubarsRimBeesPatches_showProgress_desc>Ajoute une barre de progression aux ruches, aux chambres à couvain et aux chambres d'hybridation.</BenLubarsRimBeesPatches_showProgress_desc>
+
+  <!-- EN: Bee danger alert -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BenLubarsRimBeesPatches_beeDangerAlert_title>Alerte : abeilles en danger</BenLubarsRimBeesPatches_beeDangerAlert_title>
+
+  <!-- EN: Show an alert when bees are taking environmental damage such as from temperature or from being left on the ground outdoors. -->
+  <!-- Contexte: Description / infobulle -->
+  <BenLubarsRimBeesPatches_beeDangerAlert_desc>Affiche une alerte quand des abeilles subissent des dégâts dus à l'environnement, par exemple à cause de la température ou parce qu'elles sont laissées au sol à l'extérieur.</BenLubarsRimBeesPatches_beeDangerAlert_desc>
+
+  <!-- EN: Show view research button -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <BenLubarsRimBeesPatches_knownBees_title>Bouton « Voir la recherche »</BenLubarsRimBeesPatches_knownBees_title>
+
+  <!-- EN: Adds a "view research" button to the bee research table. -->
+  <!-- Contexte: Description / infobulle -->
+  <BenLubarsRimBeesPatches_knownBees_desc>Ajoute un bouton « Voir la recherche » à la table de recherche apicole.</BenLubarsRimBeesPatches_knownBees_desc>
+
+  <!-- EN: View Research -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <BenLubarsRimBeesPatches_ResearchButton_title>Voir la recherche</BenLubarsRimBeesPatches_ResearchButton_title>
+
+  <!-- EN: Show known bee hybridization combinations. -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~57 car. (EN: 42) max=57 -->
+  <BenLubarsRimBeesPatches_ResearchButton_desc>Afficher les combinaisons d'hybridation connues.</BenLubarsRimBeesPatches_ResearchButton_desc>
+
+  <!-- EN: Select a second species to see hybrids. -->
+  <BenLubarsRimBeesPatches_KnownBees_SelectBoth>Choisissez une deuxième espèce pour voir les hybrides.</BenLubarsRimBeesPatches_KnownBees_SelectBoth>
+
+  <!-- EN: Unknown. Use a hybridization chamber to research this combination. -->
+  <BenLubarsRimBeesPatches_KnownBees_UnknownResult>Inconnue. Utilisez une chambre d'hybridation pour étudier cette combinaison.</BenLubarsRimBeesPatches_KnownBees_UnknownResult>
+
+  <!-- EN: This combination does not produce any results. -->
+  <BenLubarsRimBeesPatches_KnownBees_NoResult>Cette combinaison ne donne aucun résultat.</BenLubarsRimBeesPatches_KnownBees_NoResult>
+
+  <!-- EN: Additional undiscovered results: {NUM} -->
+  <!-- Conserver tels quels : {NUM} -->
+  <BenLubarsRimBeesPatches_KnownBees_Additional>Autres résultats non découverts : {NUM}</BenLubarsRimBeesPatches_KnownBees_Additional>
+
+  <!-- EN: Discovered {CUR} of {MAX} ({PERCENT}) -->
+  <!-- Conserver tels quels : {CUR} {MAX} {PERCENT} -->
+  <BenLubarsRimBeesPatches_KnownBees_Discovered>{CUR} découverts sur {MAX} ({PERCENT})</BenLubarsRimBeesPatches_KnownBees_Discovered>
+
+  <!-- EN: Select first bee -->
+  <BenLubarsRimBeesPatches_KnownBees_SelectFirst>Choisir la première abeille</BenLubarsRimBeesPatches_KnownBees_SelectFirst>
+
+  <!-- EN: Select second bee -->
+  <BenLubarsRimBeesPatches_KnownBees_SelectSecond>Choisir la deuxième abeille</BenLubarsRimBeesPatches_KnownBees_SelectSecond>
+
+</LanguageData>

@@ -1,0 +1,105 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: nondescript meat -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <RB_NondescriptMeat.label>viande quelconque</RB_NondescriptMeat.label>
+
+  <!-- EN: This is meat that can't be adequately traced to any animal species, almost as if it were artificial meat grown in a petri dish...It is perfectly edible, though. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RB_NondescriptMeat.description>Une viande dont on ne peut pas vraiment retrouver l'espèce animale d'origine, presque comme une viande artificielle cultivée en boîte de Petri... Elle est tout à fait comestible, cela dit.</RB_NondescriptMeat.description>
+
+  <!-- EN: nondescript vegetables -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <RB_NonDescriptVegetables.label>légumes quelconques</RB_NonDescriptVegetables.label>
+
+  <!-- EN: Ah, yes, this is corn... or... wheat... err... Rye? It is some sort of grain that can be used for cooking, but it's best not to wonder about its origins. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RB_NonDescriptVegetables.description>Ah, oui, c'est du maïs... ou... du blé... euh... du seigle ? C'est une sorte de céréale qui sert à cuisiner, mais mieux vaut ne pas s'interroger sur ses origines.</RB_NonDescriptVegetables.description>
+
+  <!-- EN: bee milk -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <RB_BeeMilk.label>lait d'abeille</RB_BeeMilk.label>
+
+  <!-- EN: Milk extracted from lactic bees. Yeah, best not to think about it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RB_BeeMilk.description>Du lait extrait d'abeilles lactiques. Oui, mieux vaut ne pas y penser.</RB_BeeMilk.description>
+
+  <!-- EN: bee eggs -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <RB_BeeEggs.label>œufs d'abeille</RB_BeeEggs.label>
+
+  <!-- EN: These are chicken eggs produced by an Egglaying bee. Yeah, best not to think too much about it... -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RB_BeeEggs.description>Des œufs de poule pondus par une abeille pondeuse. Oui, mieux vaut ne pas trop y penser...</RB_BeeEggs.description>
+
+  <!-- EN: bio interface components -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <RB_ComponentBioInterface.label>composants de bio-interface</RB_ComponentBioInterface.label>
+
+  <!-- EN: Advanced machine-biological interface, used to automate and control biological entities. Used in the construction of advanced beehouses. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RB_ComponentBioInterface.description>Interface biomécanique avancée, qui sert à automatiser et à contrôler des entités biologiques. Utilisée pour construire les ruches avancées.</RB_ComponentBioInterface.description>
+
+  <!-- EN: mead must -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <RB_Must.label>moût d'hydromel</RB_Must.label>
+
+  <!-- EN: Un-fermented mead. This must needs to ferment in a fermenting barrel before it becomes drinkable mead. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RB_Must.description>De l'hydromel non fermenté. Ce moût doit fermenter dans un baril de fermentation avant de devenir un hydromel buvable.</RB_Must.description>
+
+  <!-- EN: Drink {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <RB_Mead.ingestible.ingestCommandString>Boire {0}</RB_Mead.ingestible.ingestCommandString>
+
+  <!-- EN: Drinking {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <RB_Mead.ingestible.ingestReportString>Boit {0}.</RB_Mead.ingestible.ingestReportString>
+
+  <!-- EN: mead -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <RB_Mead.label>hydromel</RB_Mead.label>
+
+  <!-- EN: Mead is an alcoholic beverage created by fermenting honey with water, sometimes with various fruits, spices, grains, or hops. This mead is slightly stronger than beer. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RB_Mead.description>L'hydromel est une boisson alcoolisée obtenue en faisant fermenter du miel avec de l'eau, parfois avec des fruits, des épices, des céréales ou du houblon. Cet hydromel est un peu plus fort que la bière.</RB_Mead.description>
+
+  <!-- EN: bottle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <RB_Mead.tools.bottle.label>bouteille</RB_Mead.tools.bottle.label>
+
+  <!-- EN: neck -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <RB_Mead.tools.neck.label>goulot</RB_Mead.tools.neck.label>
+
+  <!-- EN: random chunk -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <RB_RandomChunks.label>débris aléatoire</RB_RandomChunks.label>
+
+  <!-- EN: Spawn random chunk. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RB_RandomChunks.description>Fait apparaître un débris au hasard.</RB_RandomChunks.description>
+
+  <!-- EN: random blocks -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <RB_RandomBlocks.label>blocs aléatoires</RB_RandomBlocks.label>
+
+  <!-- EN: Spawn random blocks. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RB_RandomBlocks.description>Fait apparaître des blocs au hasard.</RB_RandomBlocks.description>
+
+</LanguageData>
