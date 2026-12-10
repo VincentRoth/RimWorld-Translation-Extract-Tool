@@ -1,6 +1,6 @@
 ﻿Mod : The Dead Man's Switch [aoba.deadmanswitch.core]  — version jeu 1.7
-Entrées defs : 4435, Keyed : 358
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Races Expanded - Android, Vanilla Factions Expanded - Pirates, Ancient urban ruins, The Dead Man's Switch - AncientCorps, The Dead Man's Switch - Expedition, Hegemony - Faction Territories and Vassalage 2, Cinders of the Embergarden, The Dead Man's Switch - MobileDragoon, Vanilla Psycasts Expanded, Fortification Industrial - Citadel, Elite Bionics Framework, Fortification Industrial -Nuclear Dawn, Fortifications - Industrial, Vanilla Weapons Expanded - Heavy Weapons, Fortification Industrial - Frontier, Hospitality (Continued)
+Entrées defs : 4439, Keyed : 358
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Combat Extended, Vanilla Races Expanded - Android, Vanilla Factions Expanded - Pirates, Ancient urban ruins, The Dead Man's Switch - AncientCorps, The Dead Man's Switch - Expedition, Fortification - Ballistic, Hegemony - Faction Territories and Vassalage 2, Cinders of the Embergarden, The Dead Man's Switch - MobileDragoon, Vanilla Psycasts Expanded, Fortification Industrial - Citadel, Elite Bionics Framework, Fortification Industrial -Nuclear Dawn, Fortifications - Industrial, Vanilla Weapons Expanded - Heavy Weapons, Fortification Industrial - Frontier, Combat Extended Armory, Hospitality (Continued), Combat Extended Guns
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 10
 Note :   touché : Vanilla Factions Expanded - Settlers [oskarpotocki.vanillafactionsexpanded.settlersmodule] (2 def(s), xpath : VFES_DD)
 Note :   touché : Vanilla Weapons Expanded [vanillaexpanded.vwe] (2 def(s), xpath : VWE_SmokeGrenade)
@@ -12,21 +12,24 @@ Note :   touché : Vanilla Factions Expanded - Classical [oskarpotocki.vfe.class
 Note :   touché : Vanilla Factions Expanded - Medieval 2 [oskarpotocki.vfe.medieval2] (1 def(s), xpath : VFEM_MaynardMedieval)
 Note :   touché : Vanilla Factions Expanded - Empire [oskarpotocki.vfe.empire] (1 def(s), xpath : VFEE_AriadneArchduchess)
 Note :   touché : Vanilla Factions Expanded - Deserters [oskarpotocki.vfe.deserters] (1 def(s), xpath : VFED_Damocles)
-Note : Defs du mod : 4160 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 49
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 269 entrées en plus du mod seul
+Note : Defs du mod : 4166 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 49
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 275 entrées en plus du mod seul
 Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 4
-Note : Variante « avec ceteam.combatextended [non installé] » : 4 clés au texte différent, 0 propres à cette variante -> Variantes\ceteam.combatextended
+Note : Clés présentes dans plusieurs variantes : 4 (ex. ThingDef/DMS_Mech_Pioneer.description : ceteam.combatextended, ceteam.combatextendedarmory, ceteam.combatextendedguns)
+Note : Variante « avec Combat Extended (ceteam.combatextended) » : 4 clés au texte différent, 0 propres à cette variante -> Variantes\ceteam.combatextended
+Note : Variante « avec Combat Extended Armory (ceteam.combatextendedarmory) » : 4 clés au texte différent, 0 propres à cette variante -> Variantes\ceteam.combatextendedarmory
+Note : Variante « avec Combat Extended Guns (ceteam.combatextendedguns) » : 4 clés au texte différent, 0 propres à cette variante -> Variantes\ceteam.combatextendedguns
 Note :   aucune clé modifiée sur les defs des mods touchés
-Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 119
-Note : Textes du XML remplacés par ceux de la traduction anglaise du mod (le jeu affiche ces derniers en anglais) : 408
+Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 117
+Note : Textes du XML remplacés par ceux de la traduction anglaise du mod (le jeu affiche ces derniers en anglais) : 409
 Note : Defs de la traduction anglaise du mod introuvables (retirées du mod, clés ignorées) : 4 : AmmoSetDef/AmmoSet_SurvivalRifle_UB, PawnKindDef/DMS_Machine_VerlingBird_LAWS, ThingDef/DMS_Fragment_Flame, ThingDef/DMS_Fragment_Prometheum
 Note : Clés de la traduction anglaise du mod sur un champ absent de la classe de la def (clés ignorées) : 1
 Note : Clés de la traduction anglaise du mod dont l'élément de liste n'existe plus dans la def (clés ignorées) : 4
-Note : Éléments de liste sans handle ajoutés par patch, textes plus profonds non convertis (index instable) : 4 (ex. DMS_HumanlikeMech.thinkRoot.subNodes.7.subNodes.0.subNodes.2.subNodes.4.subNodes.1.subNodes.0.reportStringOverride)
+Note : Éléments de liste sans handle ajoutés par patch, textes plus profonds non convertis (index instable) : 4 (ex. DMS_HumanlikeMech.thinkRoot.subNodes.7.subNodes.0.subNodes.2.subNodes.5.subNodes.1.subNodes.0.reportStringOverride)
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-  1512  ThingDef
+  1518  ThingDef
   1086  PawnKindDef
    390  BodyDef
    273  RecipeDef
@@ -81,7 +84,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      2  LifeStageDef
      2  CultureDef
      2  StyleCategoryDef
-     2  CombatExtended.AmmoDef
      2  FactionLanguages.DialectDef
      2  FactionTerritories2.SettlementEffectDef
      2  VFECore.Misc.HireableFactionDef
@@ -90,6 +92,482 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      1  ToolCapacityDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Combat Extended/Turret_Renames.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Weapons_Grenades.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Mech_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_RangedNeolithic.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RangedIndustrial_Biotech.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RangedMechanoid_Light.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RangedMechanoid_Medium.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RangedMechanoid_Turret.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_RangedHoraxian.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Buildings_Security.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Ranged_Spacer.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patch_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patch_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Mech.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Grenades.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RangedWeapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patch_Turret.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Advanced_Mechanoid_MiniRifle_Patch.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/WeaponsRanged_Forsaken.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/AlphaMechs_RangedMechanoid.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/AC_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patch_AncientArmory_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CE_Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Buildings_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/WeaponsP.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Unique.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ApexRimworldLegends_Weapons_AssaultRifles.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ApexRimworldLegends_Weapons_Grenades.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ApexRimworldLegends_Weapons_Launchers.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ApexRimworldLegends_Weapons_MachineGuns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ApexRimworldLegends_Weapons_Pistols.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ApexRimworldLegends_Weapons_Shotguns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ApexRimworldLegends_Weapons_SMG.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ApexRimworldLegends_Weapons_SniperRifles.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Arachne.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Cyberweeb_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Cyberweeb_Turrets_Cyberware.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RangedArchotech.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ArrowPlease_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ArrowPlease_Throwable.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ArrowPlease_Turret.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CE_Patches_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CE_Patches.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CE_Patch_Leather.xml: PatchOperationadd  xpath=Defs/ThingDef[defName="Leather_Aspero"]/statBases
+  Combat Extended/BTP_Patch.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ThingDef_Weapon.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/BS_Modern.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CE_Boomshroom.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CE_Thrumbungushroom.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CE_FungalStaff.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patch_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Bori_Explosives.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/British_weapon_set.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RangedIndustrial.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CP_DOOM_CE_Patch_LauncherDOOM_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CP_DOOM_CE_Patch_RangedDOOM_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CP_SOTL_CE_Patch_RangedIndustrial_M_BoltAction.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CP_SOTL_CE_Patch_RangedIndustrial_R_AR_Style.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CP_SOTL_CE_Patch_RangedIndustrial_SF_Pack.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CP_DOOM_KitClassic_CE_Patch_LauncherDOOM_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CP_DOOM_KitClassic_CE_Patch_RangedDOOM_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/MiGo_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Base.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Wonder.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Wonder_Punched.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ThingDefs_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Mechanoid.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ThingDefs_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_CryptoWeapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapon_CryptoWeapons_Warcasket.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CursedGuns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CyberneticWarfare_Ranged_Industrial.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CyberneticWarfare_Ranged_Spacer.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ThingDefs_RangedWeapon.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patch_MicroTurret.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Guns_Defs.XML: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapon_Ranged_Venators.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RangedMechanoid.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Divine_Order_CE_Grenades.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Divine_Order_CE_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/DoomFactions_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RangedDD.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Dusk_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Eccentric_Militor_Building.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Eccentric_Militor_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/EoD_WeaponsDefs.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/EdoTheme_Weapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/EW_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Spacer.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Auraeyl.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Exotic_Weapons_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Industrial_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Elvish_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Ferrex_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/FilthyOrcInvasion_Orc_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/FrontlineAdditionalGunsForBunkers_GA_TRLMGII.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/FrontlineAdditionalGunsForBunkers_HA_TRMMGII.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/FrontlineAdditionalGunsForBunkers_IA_TRHMGII.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/FrontlineAdditionalGunsForTrenches_GA_TRLMGII.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/FrontlineAdditionalGunsForTrenches_HA_TRMMGII.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/FrontlineAdditionalGunsForTrenches_IA_TRHMGII.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/FrontlineBunkers_G_TRLMG.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/FrontlineBunkers_H_TRMMG.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/FrontlineBunkers_I_TRHMG.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/FrontlineTrenches_G_TRLMG.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/FrontlineTrenches_H_TRMMG.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/FrontlineTrenches_I_TRHMG.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/FrontlineTrenches_J_TRHowitzer.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/FrontlineTrenches_K_TRMortar.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/FrontlineTrenches_L_TRPak5cm.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CE_Patch_Flamers.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CE_Patch_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Autoguns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CE_Patch_Grenades.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CE_Patch_Launchers.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CE_Patch_Pistols.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Regiments_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CE_Patch_DM_Launchers.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/lasguns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/BP_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CE_Patch_Switchable.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapon_Nagan.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/GF_NL_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/GF_PTC_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/GFWeapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/GlitterTech_CE_Patch_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/GlitterTech_CE_Patch_Weapons_APB-1Group.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/GlitterTech_CE_Patch_Weapons_EMRG-1.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/GlitterTech_CE_Patch_Weapons_MRG-5Group.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/GlitterTech_CE_Patch_Weapons_OCGroup.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/GlitterTech_CE_Patch_Weapons_OCTurrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RangedSpacer.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/DR_Weapon.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/UNSC_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/HighCaliber_CE_Patch_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Hunter_RangedMechanoid.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ImpactRanged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/AntipodeWeapon.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Heavy.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Machinegun.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Pistols.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Rifles.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Shotguns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ThingDefs_Tower.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CE_Patch.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Defs_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/WeaponsRanged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/WeaponRanged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/BritishWeapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/GermanWeapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/JapaneseWeapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/UnitedStatesWeapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/KaiserArmory_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/KaiserArmory_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Kerb_CE_Heavy.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Kerb_CE_Standard.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Kijin_Weapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Ranged_Industrial.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/KitsGunpowder_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/KitsGunpowder_Security.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/KitsIndustrial_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Roman_Security.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Plasma_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/DRNTF_Weapon.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RD_CE_Fixed_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RD_Grenade.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RD_Launchers.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RD_LMG.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RD_Pistols.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RD_RifleS.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Wolv_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/BreachCharger.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CricketCannon.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Demolisherweapon.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/StormCharger.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Nomad Scavenger CE Patch Weapon.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Bow.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Cleaver.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Thrown.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Firestorm_M77_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Geth_Weapons_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/MatterManipulator.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Ammo_&_Apparel_Defs.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_MBT.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_MB2.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_MB3.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/MechanoidMasterBlaster_CE_MPC_TE_Patch.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Grenades_MechanoidsExtraordinaire.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Guns_MechanoidsExtraordinaire.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/MO_Siege_Ballistas.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/MO_Siege_Scorpio.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/MO_Weapons_Grenades.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/MO_Weapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/MOAA_Patch_WeaponRanged_Arcane.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ThrownWeapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Gekko50call.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Other.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Other_Ship.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Ranged_Unique.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Race_MihoSummon.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ShipTurrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ThingDefs_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Misstall_HeavyTurretpack.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Misstall_Turretpack.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/MVT_CE_Patch_Buildings_Security.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Hunter_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Mono.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patch_Cannon_Turret.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Ranged_Dragon.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Outer_Rim_Chiss_Ascendancy_Ranged_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Outer_Rim_Core_Grenades.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Outer_Rim_Core_Ranged_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Outer_Rim_Core_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Outer_Rim_Droid_MountedWeapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Outer_Rim_Galactic_Empire_Ranged_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Outer_Rim_Galactic_Republic_Ranged_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Outer_Rim_Mandalorian_Ranged_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Outer_Rim_Old_Republic_Ranged_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Outer_Rim_Rebel_Ranged_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Outer_Rim_Seperatist_Ranged_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patch_OuterRim_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Eastborn_WeaponsRanged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Redburn_WeaponsRanged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/PFR_Human_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapon_Plasma.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/PossessedWeapons_RangedPatch.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/PWW2_CE_Patch_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/PWW2_CE_Patch_Weapons_Grenades.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/PWW2_CE_Patch_Weapons_Ranged_FR.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/PWW2_CE_Patch_Weapons_Ranged_GER.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/PWW2_CE_Patch_Weapons_Ranged_JPN.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/PWW2_CE_Patch_Weapons_Ranged_UK.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/PWW2_CE_Patch_Weapons_Ranged_US.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/PWW2_CE_Patch_Weapons_Ranged_USSR.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/TrainingWeapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ThingDefs_WeaponsRanged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Profaned_Weapons_Melee.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Profaned_Weapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ThingDefs_Sentry.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/PulsefireTurret_CombatExtendedPatch.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RH2_DOOM_CE_Patch_LauncherDOOM_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RH2_DOOM_CE_Patch_RangedDOOM_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/BountyHunters_Gun.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Mech_Weapons_Gruppa_Krovi.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Gruppa_Krovi.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/TaskForce141_Apparel.xml: PatchOperationreplace  xpath=Defs/ThingDef[@Name="RHApparel_141HarnessBase"]/equippedStatOffsets
+		
+  Combat Extended/TaskForce141_Apparel.xml: PatchOperationreplace  xpath=Defs/ThingDef[defName="RNApparel_Backpack_MaxpeditionFalconIII"]/equippedStatOffsets
+		
+  Combat Extended/TaskForce141_Apparel.xml: PatchOperationreplace  xpath=Defs/ThingDef[defName="RNApparel_Backpack_CamelbakMULE"]/equippedStatOffsets
+		
+  Combat Extended/TaskForce141_Apparel.xml: PatchOperationreplace  xpath=Defs/ThingDef[defName="RNApparel_Backpack_MFH"]/equippedStatOffsets
+		
+  Combat Extended/TaskForce141_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Rangers_CE_Patch_Apparel.xml: PatchOperationreplace  xpath=Defs/ThingDef[defName="RHApparel_M56Webbing_Ranger"]/equippedStatOffsets
+		
+  Combat Extended/Rangers_CE_Patch_Apparel.xml: PatchOperationreplace  xpath=Defs/ThingDef[defName="RHApparel_Bandolier_Ranger"]/equippedStatOffsets
+		
+  Combat Extended/Rangers_CE_Patch_Apparel.xml: PatchOperationreplace  xpath=Defs/ThingDef[defName="RNApparel_Backpack_AUGURDaypack"]/equippedStatOffsets
+		
+  Combat Extended/Rangers_CE_Patch_Apparel.xml: PatchOperationreplace  xpath=Defs/ThingDef[defName="RNApparel_Backpack_AUGURDaypack"]/statBases/Mass
+		
+  Combat Extended/Rangers_CE_Patch_Apparel.xml: PatchOperationreplace  xpath=Defs/ThingDef[
+			defName="RNApparel_Backpack_AUGURSling" or
+			defName="RNApparel_Backpack_AUGURHaversack"]/equippedStatOffsets
+		
+  Combat Extended/Rangers_CE_Patch_Handgun.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Rangers_CE_Patch_Rifle.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Rangers_CE_Patch_Sharpshooter.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Rangers_CE_Patch_Shotgun.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Rangers_CE_Patch_Spacer.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Utilitarian_Gun.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/HD2_Autocannon.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/HD2_EnergyWeapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/HD2_Eruptor.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/HD2_GrenadeLauncher.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/HD2_Liberators.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/HD2_MachineGuns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/HD2_Pistols.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/HD2_Railgun.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/HD2_Recoilless.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/HD2_Shotguns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/HD2_SniperRifles.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/HD2_SubMachineGuns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RH2_MGS_CE_Patch_RangedIndustrial_Pistols.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Rimmu2_CE_Security_MG.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RM2_CE_BoltAction.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RM2_CE_BullpupAR.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RM2_CE_DMR.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RM2_CE_Launchers.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RM2_CE_LMG.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RM2_CE_Pistols.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RM2_CE_Revolvers.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RM2_CE_Rifle1_Style.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RM2_CE_Rifle2_Style.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RM2_CE_Shotguns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RM2_CE_SMG.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RM2_CE_Spacers.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Racc_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patch_Buildings_Security.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RamboWeaponsPack_amrifles.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RamboWeaponsPack_assaultrifles.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RamboWeaponsPack_battlerifles.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RamboWeaponsPack_heavy.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RamboWeaponsPack_machineguns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RamboWeaponsPack_pistols.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RamboWeaponsPack_rifles.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RamboWeaponsPack_shotguns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RamboWeaponsPack_sniperrifles.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RamboWeaponsPack_submachineguns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RM_ARCWeaponry.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RM_Buildings_Mech.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RM_Buildings_Security_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RM_ChargeWeaponry.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RM_MechWeaponry.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RM_PlasmaWeaponry.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RM_ShardWeaponry.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RangedRecon.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RedArmy_PM_M1910.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RedArmy_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RedArmy_ZIS2_Cannon.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RangedContractors.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Flood_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Sentinel_Laser_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Gnoblins_Grenade.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Buildings_Reapers.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Asari.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Reapers.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Mech_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Turrets_and_Misc_ME.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_MEcore.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Drell.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_ME_ExtendedCut.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_N7.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Elves.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patch_RFDoyle_ArcaneWeapon.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patch_RFDoyle_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patch_RF_Arcane_Bows.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patch_RF_Arcane_Ring.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patch_RF_Arcane_Staff.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patch_RF_Arcane_Wand.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patch_RF_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Buildings.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/WeaponDefs.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patch_WOW_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Ranged_Medieval.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RNW_CE_Patch_RangedIndustrial_BigGuns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RNW_CE_Patch_RangedIndustrial_Grenades.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RNW_CE_Patch_RangedIndustrial_HRT_Pack.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RNW_CE_Patch_RangedIndustrial_LMG.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RNW_CE_Patch_RangedIndustrial_M_BoltAction.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RNW_CE_Patch_RangedIndustrial_M_DMR.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RNW_CE_Patch_RangedIndustrial_Pistols.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RNW_CE_Patch_RangedIndustrial_Revolvers.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RNW_CE_Patch_RangedIndustrial_R_AK_Style.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RNW_CE_Patch_RangedIndustrial_R_AR_Style.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RNW_CE_Patch_RangedIndustrial_R_Bullpup_Style.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RNW_CE_Patch_RangedIndustrial_R_Colt_Canada.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RNW_CE_Patch_RangedIndustrial_R_Others.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RNW_CE_Patch_RangedIndustrial_Shotguns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RNW_CE_Patch_RangedIndustrial_SMG.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RNW_CE_Patch_RangedIndustrial_Spacer.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RNW_CE_Patch_Ranged_Misc.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Explosives_Smart_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Mechs_Smart_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Smart_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Explosives.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_GD_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Beam_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Charge_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Dumbfire_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Ranged_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_RSGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Fed_Explosives.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Fed_MechWeapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Fed_RangedWeapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Fed_Security.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Feral_Explosives.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Feral_MutantWeapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Feral_RangedWeapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patch_Security.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patch_Security_Rimsenal.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Askbarn_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Harana_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/SatyrFaun_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/SatyrFaun_Weapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Roren.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Roren_Consercrated.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Roren_Old.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Roren_Old_Consercrated.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Roren_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RoyalArsenal_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patch_ThingsWeapons_Naga.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Lion_Weps_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Sergal_Weps.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/7S_Weapon.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Bugs.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patches.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/T_Samurai_Spacer_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/T_Samurai_Weapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/GiantWeapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Handbomb_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Lead_and_Powder_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Security_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patch_Things_Thrumkin.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapon_Tox.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/TribalWarrior_Apparel.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/TsarArmory_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/TsarArmory_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/TurretCollection_CE_Patch_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ValorantWeaponPack_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ThingDefs_Manned.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Buildings_Security_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Contraband.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Buildings_Mech.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/VFEM2_ThingDefs_Buldings_Security.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/VFEM2_Weapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/VFEVRangedWarcasket.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/VWEBFRangedWarcasket.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/VWECRangedWarcasket.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/VWELRangedWarcasket.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/VWENLRangedWarcasket.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/VWEQRangedWarcasket.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Ranged_Warcaskets.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ThingDefs_Artillery.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/TurretGatlingGun.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RangedIndustrialGrenades.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RangedMedieval.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ThingDefs_AntiAir.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Turret_Gun.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/VQEC_Things_Sentry.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/VQEC_Things_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/VQED_DisruptorFlare.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/VQED_Things_Sentry.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/VQED_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Drones.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Medieval_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Neolithic_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Spacer_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/VWE_BioferriteRanged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Frontier.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RangedIndustrialHeavy.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/NonLethal_Grenades.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/NonLethal_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Quickdraw.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Ranged_Neolithic.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapon_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapon_RangedWC.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Volt_RangedSpacer.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/WWIISovietFaction_CE_Patch_RangedIndustrial.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/WWIISovietFaction_CE_Patch_Turret.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/WallMountedTurrets_CE_FlameTurret.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/WallMountedTurrets_CE_MiniGunTurret.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/WallMountedTurrets_CE_RocketTurret.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/WallMountedTurrets_CE_WallTurret.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Ranged_Astartes.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Weapons_Dryad.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/GF40K_ArkWeapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/GF40K_BolterWeapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/GF40K_Braizer.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/GF40K_FlamerWeapon.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/GF40K_GalvanicRifleWeapon.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/GF40K_GrenadeLauncherWeapon.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/GF40K_LasWeapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/GF40K_Meltagun.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/GF40K_PlasmaWeapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/GF40K_StubberWeapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/GF40K_StubberWeapons_Relic.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/GF40K_Tox_Relic.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Xenn_Weps.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Ancient urban ruins/InventoryStockGroup.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
   Ancient urban ruins/PatchesReplace.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
   Ancient urban ruins/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -122,6 +600,8 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   The Dead Man's Switch - Expedition/Weapons_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Exosuit Framework/PatchBackCompat.xml: Exosuit.XmlBackCompat
   The Dead Man's Switch - MobileDragoon/ModuleWeapon_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Fortification Industrial -Nuclear Dawn/CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended Guns/Weapon_Renames.xml: CombatExtended.PatchOperationSettingsConditional
 
 == Types de def introuvables (DLL absente ?) ==
   Fortified.AirDefenseTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
@@ -133,9 +613,10 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Fortified.CombatDomainDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.TransferFlightTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   VanillaMemesExpanded.SupportedDrinksForPreceptDefs (mod oskarpotocki.vfe.pirates) : type introuvable, repli sur les champs usuels
-  CombatExtended.AmmoCategoryDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
-  CombatExtended.AmmoSetDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
-  CombatExtended.AmmoDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
+  AbilityUser.ProjectileDef_Ability (mod ceteam.combatextended) : type introuvable, repli sur les champs usuels
+  Spaceship.WeaponDef (mod ceteam.combatextended) : type introuvable, repli sur les champs usuels
+  Spaceship.AirStrikeDef (mod ceteam.combatextended) : type introuvable, repli sur les champs usuels
+  ItemProcessor.CombinationDef (mod ceteam.combatextended) : type introuvable, repli sur les champs usuels
   FactionLanguages.DialectDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   FacialAnimation.FaceAnimationDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
   FacialAnimation.EmotionShapeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
@@ -159,10 +640,11 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Fortified.MissilePartDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
   Fortified.MissileBodyDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
   Fortified.MissileNamerDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
-  Exosuit.CE.NPCAmmoPresetDef (mod aoba.deadmanswitch.mobiledragoon) : type introuvable, repli sur les champs usuels
   XmlExtensions.SettingsMenuDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
-  CombatExtended.AmmoSetDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
-  CombatExtended.AmmoDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  Fortified.LaunchFxProfileDef (mod aoba.fortification.ballistic) : type introuvable, repli sur les champs usuels
+  Fortified.MissilePartDef (mod aoba.fortification.ballistic) : type introuvable, repli sur les champs usuels
+  Fortified.MissileBodyDef (mod aoba.fortification.ballistic) : type introuvable, repli sur les champs usuels
+  Fortified.MissileNamerDef (mod aoba.fortification.ballistic) : type introuvable, repli sur les champs usuels
   AlienRace.ThingDef_AlienRace (mod aoba.exosuit.framework) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementDef (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
@@ -173,7 +655,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 
 == Champs ignorés : utilisés comme identifiant par le code (comparés, clé de dictionnaire, clé Keyed...) ==
    Une traduction casserait la recherche (cas Facial Animation RightEyeLabel). Une traduction déjà saisie passe en OBSOLETE.
-      46  RimWorld.ScenPart_GameStartDialog.textKey  [nom en *Key, valeur d'un mot (clé Keyed)]  ex. scenario.parts.GameStartDialog.textKey = GameStartDialog
+      45  RimWorld.ScenPart_GameStartDialog.textKey  [nom en *Key, valeur d'un mot (clé Keyed)]  ex. scenario.parts.GameStartDialog.textKey = GameStartDialog
 
 == Champs texte non marqués ignorés (top 40) ==
      120  FFF_StructureDef.tags
@@ -192,10 +674,13 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
       22  SkyfallerProperties.shadow
       22  HediffGiver_RandomSilent.levelUpMessageKey
       20  MechWeaponExtension.BypassUsableWeapons
+      20  SidearmOption.weaponTags
       14  DMS_GenStep_ScatterStructures.tag
       12  HediffStatRule.stat
       12  ApparelRequirement.requiredTags
       12  RoomRequirement_TerrainWithTags.tags
+      11  ProjectilePropertiesCE.casingMoteDefname
+      11  ProjectilePropertiesCE.casingFilthDefname
        8  CompProperties_AlertScanner.signalString
        8  AlternateGraphic.texPath
        8  IssueDef.iconPath
@@ -211,210 +696,36 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        4  ScenPart_PlanetLayer.tag
        4  SceneGrabDeclaration.name
        4  CompProperties_BuildingMover.listenSignalTag
+       4  CompProperties_AlertEffector_Summon.messageKey
        4  CompProperties_SubstationPower.flickOffBuildingTag
-       4  CompProperties_AntiBlasterSmoke.interceptThings
-       4  CompProperties_AntiBlasterSmoke.ignoreThings
-       4  HeadTypeDef.graphicPath
-       4  SiteGoods.thing
 
 == Avertissements ==
-  Mods actifs touchés par les patchs : 17, seuls les 10 plus touchés sont chargés (xpath trop général ?)
+  Mods actifs touchés par les patchs : 18, seuls les 10 plus touchés sont chargés (xpath trop général ?)
+  XPath invalide 'Defs/BodyDef[defName="AA_EyeBody]/corePart/parts/li[def="AA_JellyfishTentacle"]' (Combat Extended/Bodies_CE_Patch_Eye.xml): 'Defs/BodyDef[defName="AA_EyeBody]/corePart/parts/li[def="AA_JellyfishTentacle"]' has an invalid token.
+  XPath invalide 'Defs/BodyDef[defName="AA_JellyfishBody]/corePart/parts/li[def="AA_JellyfishTentacle"]' (Combat Extended/Bodies_CE_Patch_Jellyfish.xml): 'Defs/BodyDef[defName="AA_JellyfishBody]/corePart/parts/li[def="AA_JellyfishTentacle"]' has an invalid token.
+  XPath invalide 'Defs/ThingDef[defName="ROM_MiGo"]/' (Combat Extended/CH_KindsMiGo.xml): Expression must evaluate to a node-set.
+  XPath invalide 'Defs/ThingDef[defName="DC-15A_Blaster_Rifle"' (Combat Extended/CE_Patch.xml): 'Defs/ThingDef[defName="DC-15A_Blaster_Rifle"' has an invalid token.
   ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
   ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEL_Bullet_LaserRifle)
-  ParentName introuvable : 556x45mmNATOBase (def ThingDef/Ammo_556x45mmNATO_SSAAP)
-  ParentName introuvable : Base556x45mmNATOBullet (def ThingDef/Bullet_556x45mmNATO_SSAAP)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_556x45mmNATO_SSAAP)
-  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base60mmMortarShell_DF)
-  ParentName introuvable : HeavyAmmoBase (def ThingDef/9M311Base)
-  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_9M311_SAM)
-  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeAmmo_9M311_SAM)
-  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Napalm)
-  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Prometheum)
-  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Bioferrite)
-  ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMS_Bullet_GravekeeperStugna_CE)
-  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Gecko_FlameTurret)
-  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Iguana_SubMachineGun)
-  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_SubTurret_127Gatling)
-  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Tarbosaurus_SubMachineGun)
-  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Tarbosaurus_ShotgunGun)
-  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Dozer_KordMG)
-  ParentName introuvable : 81mmMortarShellBaseCraftableBase (def ThingDef/CinderShell_ErosionCE)
-  ParentName introuvable : Base81mmMortarShell (def ThingDef/CinderBullet_Shell_ErosionCE)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeCinderShell_ErosionCE)
-  ParentName introuvable : AmmoAntiMaterielBase (def ThingDef/Ammo_AntiMateriel_Erosion)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_AntiMateriel_Erosion)
-  ParentName introuvable : AmmoPistolBase (def ThingDef/Ammo_Pistol_Erosion)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_Pistol_Erosion)
-  ParentName introuvable : AmmoPistomMagnum (def ThingDef/Ammo_PistolMagnum_Erosion)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_PistolMagnum_Erosion)
-  ParentName introuvable : AmmoRifleBase (def ThingDef/Ammo_Rifle_Erosion)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_Rifle_Erosion)
-  ParentName introuvable : AmmoRifleIntermediateBase (def ThingDef/Ammo_RifleIntermediate_Erosion)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_RifleIntermediate_Erosion)
-  ParentName introuvable : Ammo127x108mmBase (def ThingDef/Ammo_127x108mm_Erosion)
-  ParentName introuvable : Base127x108mmBullet (def ThingDef/Bullet_127x108mm_Erosion)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_127x108mm_Erosion)
-  ParentName introuvable : Ammo145x114mmBase (def ThingDef/Ammo_145x114mm_Erosion)
-  ParentName introuvable : Base145x114mmBullet (def ThingDef/Bullet_145x114mm_Erosion)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_145x114mm_Erosion)
-  ParentName introuvable : Ammo50BMGBase (def ThingDef/Ammo_50BMG_Erosion)
-  ParentName introuvable : Base50BMGBullet (def ThingDef/Bullet_50BMG_Erosion)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_50BMG_Erosion)
-  ParentName introuvable : 44MagnumBase (def ThingDef/Ammo_44Magnum_Erosion)
-  ParentName introuvable : Base44MagnumBullet (def ThingDef/Bullet_44Magnum_Erosion)
-  ParentName introuvable : Base44MagnumBullet (def ThingDef/Bullet_44Magnum_HV_Erosion)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_44Magnum_Erosion)
-  ParentName introuvable : 45ACPBase (def ThingDef/Ammo_45ACP_Erosion)
-  ParentName introuvable : Base45ACPBullet (def ThingDef/Bullet_45ACP_Erosion)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_45ACP_Erosion)
-  ParentName introuvable : 46x30mmBase (def ThingDef/Ammo_46x30mm_CinderErosion)
-  ParentName introuvable : Base46x30mmBullet (def ThingDef/Bullet_46x30mm_CinderErosion)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_46x30mm_CinderErosion)
-  ParentName introuvable : 9x19mmParaBase (def ThingDef/Ammo_9x19mmPara_Erosion)
-  ParentName introuvable : Base9x19mmParaBullet (def ThingDef/Bullet_9x19mmPara_Erosion)
-  ParentName introuvable : Base9x19mmParaSDBullet (def ThingDef/Bullet_9x19mmParaSD_Erosion)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_9x19mmPara_Erosion)
-  ParentName introuvable : BaseGrenadeEquipment (def ThingDef/Cinder_PEG)
-  ParentName introuvable : GrenadeRecipeBase (def RecipeDef/MakeWeapon_PEG)
-  ParentName introuvable : 127x55mmBase (def ThingDef/Ammo_127x55mm_Erosion)
-  ParentName introuvable : Base127x55mmBullet (def ThingDef/Bullet_127x55mm_Erosion)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_127x55mm_Erosion)
-  ParentName introuvable : 303BritishBase (def ThingDef/Ammo_303British_Erosion)
-  ParentName introuvable : Base303BritishBullet (def ThingDef/Bullet_303British_Erosion)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_303British_Erosion)
-  ParentName introuvable : 473x33mmCaselessBase (def ThingDef/Ammo_473x33mmCaseless_Erosion)
-  ParentName introuvable : Base473x33mmCaselessBullet (def ThingDef/Bullet_473x33mmCaseless_Erosion)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_473x33mmCaseless_Erosion)
-  ParentName introuvable : 545x39mmSovietBase (def ThingDef/Ammo_545x39mmSoviet_Erosion)
-  ParentName introuvable : Base545x39mmSovietBullet (def ThingDef/Bullet_545x39mmSoviet_Erosion)
-  ParentName introuvable : Base545x39mmSovietBullet (def ThingDef/Bullet_545x39mmSoviet_Erosion_SB)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_545x39mmSoviet_Erosion)
-  ParentName introuvable : 556x45mmNATOBase (def ThingDef/Ammo_556x45mmNATO_Erosion)
-  ParentName introuvable : Base556x45mmNATOBullet (def ThingDef/Bullet_556x45mmNATO_Erosion)
-  ParentName introuvable : Base556x45mmNATOBullet (def ThingDef/Bullet_556x45mmNATO_Erosion_SB)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_556x45mmNATO_Erosion)
-  ParentName introuvable : 58x42mmDBP10Base (def ThingDef/Ammo_58x42mmDBP10_Erosion)
-  ParentName introuvable : Base58x42mmDBP10Bullet (def ThingDef/Bullet_58x42mmDBP10_Erosion)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_58x42mmDBP10_Erosion)
-  ParentName introuvable : 5x50mmCaselessBase (def ThingDef/Ammo_5x50mmCaseless_FMJ)
-  ParentName introuvable : 5x50mmCaselessBase (def ThingDef/Ammo_5x50mmCaseless_AP)
-  ParentName introuvable : 5x50mmCaselessBase (def ThingDef/Ammo_5x50mmCaseless_HP)
-  ParentName introuvable : 5x50mmCaselessBase (def ThingDef/Ammo_5x50mmCaseless_Incendiary)
-  ParentName introuvable : 5x50mmCaselessBase (def ThingDef/Ammo_5x50mmCaseless_HE)
-  ParentName introuvable : 5x50mmCaselessBase (def ThingDef/Ammo_5x50mmCaseless_Erosion)
-  ParentName introuvable : BaseBulletCE (def ThingDef/Base5x50mmCaselessBullet)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_5x50mmCaseless_FMJ)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_5x50mmCaseless_AP)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_5x50mmCaseless_HP)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_5x50mmCaseless_Incendiary)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_5x50mmCaseless_HE)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_5x50mmCaseless_Erosion)
-  ParentName introuvable : 762x39mmSovietBase (def ThingDef/Ammo_762x39mmSoviet_Erosion)
-  ParentName introuvable : Base762x39mmSovietBullet (def ThingDef/Bullet_762x39mmSoviet_Erosion)
-  ParentName introuvable : Base762x39mmSovietBullet (def ThingDef/Bullet_762x39mmSoviet_Erosion_SB)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_762x39mmSoviet_Erosion)
-  ParentName introuvable : 762x51mmNATOBase (def ThingDef/Ammo_762x51mmNATO_Erosion)
-  ParentName introuvable : Base762x51mmNATOBullet (def ThingDef/Bullet_762x51mmNATO_Erosion)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_762x51mmNATO_Erosion)
-  ParentName introuvable : 762x54mmRBase (def ThingDef/Ammo_762x54mmR_Erosion)
-  ParentName introuvable : Base762x54mmRBullet (def ThingDef/Bullet_762x54mmR_Erosion)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_762x54mmR_Erosion)
-  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Krepost_KordMG)
-  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Krepost_ECMSystem)
-  ParentName introuvable : BaseFragment (def ThingDef/Fragment_APFSDS)
-  ParentName introuvable : HeavyAmmoBase (def ThingDef/125mmTCBase)
-  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base125mmTC)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_125mmTC_HE)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_Ru125mmTC_HEAT)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_Ru125mmTC_Sabot)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_Ru125mmTCADV_Sabot)
-  ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMSAC_Bullet_StugnaATGM)
-  ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMSAC_Bullet_80mmS8DF_Thermobaric)
-  ParentName introuvable : BaseBulletCE (def ThingDef/DMSE_Base5x50mmCaselessBullet)
-  ParentName introuvable : 155mmHowitzerShellBase (def ThingDef/Ammo_155mmHowitzerShell_Cluster)
-  ParentName introuvable : Base155mmHowitzerShell (def ThingDef/Bullet_155mmHowitzerShell_Cluster)
-  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Bullet_Bomblet_I)
-  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Bullet_Bomblet_II)
-  ParentName introuvable : ArtilleryAmmoRecipeBase (def RecipeDef/MakeAmmo_155mmHowitzerShell_Cluster)
-  ParentName introuvable : Base20x102mmNATOBullet (def ThingDef/DMSE_Bullet_20x102mmNATO_AP_HV)
-  ParentName introuvable : Base20x102mmNATOBullet (def ThingDef/DMSE_Bullet_20x102mmNATO_Incendiary_HV)
-  ParentName introuvable : Base20x102mmNATOBullet (def ThingDef/DMSE_Bullet_20x102mmNATO_HE_HV)
-  ParentName introuvable : Base20x102mmNATOBullet (def ThingDef/DMSE_Bullet_20x102mmNATO_Sabot_HV)
-  ParentName introuvable : MediumAmmoBase (def ThingDef/DMSE_Ammo37x250mmFlakBase)
-  ParentName introuvable : BaseBulletCE (def ThingDef/DMSE_Base37x250mmFlakBullet)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeDMSE_Ammo_37x250mmFlak_AP)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeDMSE_Ammo_37x250mmFlak_Incendiary)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeDMSE_Ammo_37x250mmFlak_HE)
-  ParentName introuvable : 762x385mmRCannonShellBase (def ThingDef/DMSE_Ammo_762x385mmRCannonShell_PELE)
-  ParentName introuvable : Base762x385mmRCannonShell (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_PELE_HV)
-  ParentName introuvable : BaseFragment (def ThingDef/DMSE_Fragment_Large)
-  ParentName introuvable : BaseFragment (def ThingDef/DMSE_Fragment_Medium)
-  ParentName introuvable : BaseFragment (def ThingDef/DMSE_Fragment_Small)
-  ParentName introuvable : Base762x385mmRCannonShell (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_HEAT_HV)
-  ParentName introuvable : Base40x365mmBoforsBullet (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_AP_HV)
-  ParentName introuvable : Base762x385mmRCannonShell (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_HE_HV)
-  ParentName introuvable : Base40x365mmBoforsBullet (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_APCR_HV)
-  ParentName introuvable : Base762x385mmRCannonShell (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_EMP_HV)
-  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeDMSE_Ammo_762x385mmRCannonShell_PELE)
-  ParentName introuvable : AmmoBase (def ThingDef/40x102mmBase)
-  ParentName introuvable : BaseBulletCE (def ThingDef/Base40x102mmBullet)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_40x102mm_Buck)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_40x102mm_Slug)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_40x102mm_Beanbag)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_40x102mm_ElectroSlug)
-  ParentName introuvable : HeavyAmmoBase (def ThingDef/80mmRocketBase)
-  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base80mmRocket)
-  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeAmmo_80mmRocket_HE)
-  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeAmmo_80mmRocket_HEAT)
-  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeAmmo_80mmRocket_Thermobaric)
-  ParentName introuvable : BaseExplosiveBullet (def ThingDef/BaseFT105mmHowitzerShell)
-  ParentName introuvable : HeavyAmmoBase (def ThingDef/128x958mmRShellBase)
-  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base128x958mmRBullet)
-  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_128x958mmR_AP)
-  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_128x958mmR_APHE)
-  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_128x958mmR_HE)
-  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_128x958mmR_EMP)
-  ParentName introuvable : BaseExplosiveBullet (def ThingDef/BaseFT155mmHowitzerShell)
-  ParentName introuvable : 15cmNebelwerferBase (def ThingDef/Ammo_15cmNebelwerfer_Smoke)
-  ParentName introuvable : 15cmNebelwerferBase (def ThingDef/Ammo_15cmNebelwerfer_EMP)
-  ParentName introuvable : 15cmNebelwerferBase (def ThingDef/Ammo_15cmNebelwerfer_Toxic)
-  ParentName introuvable : Base130mmType63 (def ThingDef/Bullet_FT_15cmNebelwerfer_HE)
-  ParentName introuvable : Base130mmType63 (def ThingDef/Bullet_FT_15cmNebelwerfer_Smoke)
-  ParentName introuvable : Base130mmType63 (def ThingDef/Bullet_FT_15cmNebelwerfer_EMP)
-  ParentName introuvable : Base130mmType63 (def ThingDef/Bullet_FT_15cmNebelwerfer_Toxic)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_15cmNebelwerfer_Smoke)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_15cmNebelwerfer_EMP)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_15cmNebelwerfer_Toxic)
-  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_Canister)
-  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_Shrapnel)
-  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_APDS)
-  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_EMP)
-  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_AP-HE)
-  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_Incendiary)
-  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_AP)
-  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_HE)
-  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_Canister)
-  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_Shrapnel)
-  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_APDS)
-  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_EMP)
-  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_AP-HE)
-  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_Incendiary)
-  ParentName introuvable : BaseFragment (def ThingDef/Fragment_FT_Spark)
-  ParentName introuvable : BaseFragment (def ThingDef/Fragment_FT_ShrapnelPellet)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_Canister)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_Shrapnel)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_APDS)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_EMP)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_AP-HE)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_Incendiary)
-  ParentName introuvable : Base130mmType63 (def ThingDef/Bullet_FT_132mmM13_HE_arty)
-  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_FT_Flamethrower_Napalm)
-  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_FT_Flamethrower_Prometheum)
-  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_FT_Flamethrower_Bioferrite)
-  ParentName introuvable : HeavyAmmoBase (def ThingDef/FT_Shell_NuclearWarhead)
-  ParentName introuvable : Base155mmHowitzerShell (def ThingDef/FT_Bullet_NuclearWarhead_CE)
-  ParentName introuvable : Base155mmHowitzerShellDirectfire (def ThingDef/FT_Bullet_NuclearWarhead_CE_directfire)
-  ParentName introuvable : Base155mmHowitzerShell (def ThingDef/FT_Bullet_NuclearWarhead_CEAmmoDetonation)
-  ParentName introuvable : 105x607mmRShellBase (def ThingDef/Ammo_105x607mmRCannonShell_FT_Nuke)
-  ParentName introuvable : Base105x607mmRShell (def ThingDef/Projectile_105x607mmRCannonShell_FT_Nuke)
-  ParentName introuvable : BaseRPG7Grenade (def ThingDef/Projectile_Rocket_FT_Nuke)
+  ParentName introuvable : AMW_Turret_AutoMortarBase (def ThingDef/AMW_Turret_AutoMortar)
+  ParentName introuvable : AM_BaseMechProjectile (def ThingDef/AM_CryoBulletCE)
+  ParentName introuvable : RttR_BaseAnimalProjectile (def ThingDef/RttRFlameCEBase)
+  ParentName introuvable : CivilHiverBase (def PawnKindDef/HiveGrenadier)
+  ParentName introuvable : CivilHiverBase (def PawnKindDef/HiveGunner)
+  ParentName introuvable : SavageHiverBase (def PawnKindDef/HiveGrenadierS)
+  ParentName introuvable : SavageHiverBase (def PawnKindDef/HiveGunnerS)
+  ParentName introuvable : JDSFrontierHeadgearBase (def ThingDef/EFTHeadgearShield)
+  ParentName introuvable : JDSFrontierHeadgearBase (def ThingDef/EFTHeadgearEyeShield)
+  ParentName introuvable : JDSFrontierFaceMaskBase (def ThingDef/EFTHeadgearCaps)
+  ParentName introuvable : JDSFrontierFaceMaskBase (def ThingDef/EFTHeadgearBeanie)
+  ParentName introuvable : JDSFrontierChestRigBase (def ThingDef/EFTWebbingBase)
+  ParentName introuvable : BiomesCore_FloatingGarden (def TerrainDef/FloatinggardenConcrete)
+  Dossier DefInjected corrigé : CombatExtended.AmmoDef -> ThingDef (76mm_9M311.xml, traductions reprises)
+  Fichier plus produit par l'extraction, supprimé (traductions reprises dans les fichiers où le mod a déplacé ses textes) : DefInjected\PawnKindDef\PlayerFaction.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ScenarioDef\PlayerFaction.xml
+  Fichier plus produit par l'extraction, supprimé (traductions reprises dans les fichiers où le mod a déplacé ses textes) : DefInjected\ResearchTabDef\ResearchProject.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\QuestScriptDef\DMS_DocProcessing.xml
+  Fichier plus produit par l'extraction, supprimé (traductions reprises dans les fichiers où le mod a déplacé ses textes) : DefInjected\DesignatorDropdownGroupDef\DMS_Misc.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\BodyDef\BodyParts_Machines.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\VEF.Planet.HireableFactionDef\HireableFaction.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\StatDef\Stat.xml

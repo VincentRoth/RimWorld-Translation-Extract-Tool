@@ -41,37 +41,37 @@
    -->
   <!-- Conserver tels quels : [INITIATOR_nameDef] [challenged] [RECIPIENT_nameDef] [demanded] [credential] [order] [scanned] [RECIPIENT_objective] [RECIPIENT_possessive] -->
   <DMS_GravekeeperChallengeTalk.logRulesInitiator.rulesStrings>
-    <li>r_logentry(p=3)->[INITIATOR_nameDef] [challenged] [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] [demanded] [credential] de [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] a ordonné à [RECIPIENT_nameDef] de [order].</li>
-    <li>r_logentry->[INITIATOR_nameDef] [scanned] [RECIPIENT_nameDef] sans trouver [credential].</li>
-    <li>r_logentry->[INITIATOR_nameDef] a barré la route à [RECIPIENT_nameDef] et l'a [challenged].</li>
-    <li>r_logentry->[INITIATOR_nameDef] a récité à [RECIPIENT_nameDef] un protocole de sécurité vieux de plusieurs siècles.</li>
-    <li>challenged(p=3)->interpellé</li>
-    <li>challenged->arrêté et questionné</li>
-    <li>challenged->interrogé</li>
-    <li>challenged->stoppé</li>
-    <li>challenged->sévèrement questionné</li>
-    <li>challenged->soumis à un contrôle de sécurité</li>
-    <li>demanded(p=3)->a exigé</li>
-    <li>demanded->a demandé</li>
-    <li>demanded->a insisté pour voir</li>
-    <li>demanded->a réclamé</li>
-    <li>credential->l'habilitation</li>
-    <li>credential->le code d'accès</li>
-    <li>credential->les papiers d'identité</li>
-    <li>credential->le laissez-passer</li>
-    <li>credential->le matricule d'unité</li>
-    <li>credential->l'autorisation</li>
-    <li>scanned->a scanné</li>
-    <li>scanned->a passé un capteur sur</li>
-    <li>scanned->a contrôlé</li>
-    <li>order->s'arrêter</li>
-    <li>order->ne plus bouger</li>
-    <li>order->se retirer</li>
-    <li>order->décliner l'objet de sa présence</li>
-    <li>order->s'identifier</li>
-    <li>order->quitter l'installation</li>
+    <li>r_logentry(p=3)-&gt;[INITIATOR_nameDef] [challenged] [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [demanded] [credential] de [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a ordonné à [RECIPIENT_nameDef] de [order].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [scanned] [RECIPIENT_nameDef] sans trouver [credential].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a barré la route à [RECIPIENT_nameDef] et l'a [challenged].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a récité à [RECIPIENT_nameDef] un protocole de sécurité vieux de plusieurs siècles.</li>
+    <li>challenged(p=3)-&gt;interpellé</li>
+    <li>challenged-&gt;arrêté et questionné</li>
+    <li>challenged-&gt;interrogé</li>
+    <li>challenged-&gt;stoppé</li>
+    <li>challenged-&gt;sévèrement questionné</li>
+    <li>challenged-&gt;soumis à un contrôle de sécurité</li>
+    <li>demanded(p=3)-&gt;a exigé</li>
+    <li>demanded-&gt;a demandé</li>
+    <li>demanded-&gt;a insisté pour voir</li>
+    <li>demanded-&gt;a réclamé</li>
+    <li>credential-&gt;l'habilitation</li>
+    <li>credential-&gt;le code d'accès</li>
+    <li>credential-&gt;les papiers d'identité</li>
+    <li>credential-&gt;le laissez-passer</li>
+    <li>credential-&gt;le matricule d'unité</li>
+    <li>credential-&gt;l'autorisation</li>
+    <li>scanned-&gt;a scanné</li>
+    <li>scanned-&gt;a passé un capteur sur</li>
+    <li>scanned-&gt;a contrôlé</li>
+    <li>order-&gt;s'arrêter</li>
+    <li>order-&gt;ne plus bouger</li>
+    <li>order-&gt;se retirer</li>
+    <li>order-&gt;décliner l'objet de sa présence</li>
+    <li>order-&gt;s'identifier</li>
+    <li>order-&gt;quitter l'installation</li>
   </DMS_GravekeeperChallengeTalk.logRulesInitiator.rulesStrings>
 
 </LanguageData>

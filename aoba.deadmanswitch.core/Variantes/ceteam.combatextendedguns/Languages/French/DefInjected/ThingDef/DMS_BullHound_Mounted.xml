@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Variante : textes du mod quand Combat Extended Guns (ceteam.combatextendedguns) est actif (synchro : dossier « avec ceteam.combatextendedguns ») -->
+
+  <!-- EN: mounted KS-23 -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <DMS_BullHound_ShotgunMounted.label>KS-23 monté</DMS_BullHound_ShotgunMounted.label>
+
+  <!-- EN: A KS-23 carbine shotgun fixed to a bullhound's back mount. Its 23x75mmR shells are built to stop intruders in corridors and doorways outright.\n\nThis weapon is designed specifically for mounted use, so only specific units can equip it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <DMS_BullHound_ShotgunMounted.description>Un fusil-carabine KS-23 fixé sur l'affût dorsal d'un molosse. Ses cartouches de 23x75 mmR sont conçues pour arrêter net les intrus dans les couloirs et les embrasures de portes.\n\nCette arme est conçue spécialement pour un usage sur affût : seules certaines unités peuvent l'équiper.</DMS_BullHound_ShotgunMounted.description>
+
+  <!-- EN: mounted KS-23 -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (même texte que label de la def) : à relire -->
+  <DMS_BullHound_ShotgunMounted.verbs.Verb_Shoot.label>KS-23 monté</DMS_BullHound_ShotgunMounted.verbs.Verb_Shoot.label>
+
+</LanguageData>
