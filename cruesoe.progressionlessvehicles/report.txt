@@ -1,16 +1,42 @@
 ﻿Mod : ProgressionLESS: Vehicles [cruesoe.progressionlessvehicles]  — version jeu 1.7
-Entrées defs : 215, Keyed : 80
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Node Research, Snow Crawler (Continued), Vanilla Vehicles Expanded, Vanilla Vehicles Expanded - Tier 3, Engine Industries, Progression: Furniture, ProgressionLESS: Furniture, Vanilla Factions Expanded - Tribals, ReplaceLib, Vanilla Vehicles Expanded - Upgrades
-Note : Defs du mod : 39 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 174
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 94 entrées en plus du mod seul
+Entrées defs : 283, Keyed : 81
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Node Research, Snow Crawler (Continued), Vanilla Vehicles Expanded, Vanilla Vehicles Expanded - Tier 3, Titan Vehicles (Continued), Engine Industries, Alpha Vehicles - Early Cars, Alpha Vehicles - Age of Sail, Medieval Overhaul, Progression: Furniture, ProgressionLESS: Furniture, Vanilla Factions Expanded - Tribals, ReplaceLib, Vanilla Vehicles Expanded - Upgrades
+Note : Defs du mod : 39 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 242
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 159 entrées en plus du mod seul
 Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 2
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-   152  ThingDef
-    61  ResearchProjectDef
+   200  ThingDef
+    67  ResearchProjectDef
+    14  Vehicles.VehicleTurretDef
      1  ResearchTabDef
      1  BetterResearchMenu.ResearchClusterDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Medieval Overhaul/Chemfuel_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Component_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ChemfuelMilkable.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ClothChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_LeatherChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MealRetexture.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MetalChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_NoFuelForTorches.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveExostrider.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveHornets.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveJunk.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_SlopDispenser.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_VanillaMineables.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_WoodChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/SetName_Ideology_Buildings.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Schematics.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+
+== Types de def introuvables (DLL absente ?) ==
+  ProcessorFramework.ProcessDef (mod dankpyon.medieval.overhaul) : type introuvable, repli sur les champs usuels
+
+== Mods manquants ==
+  Medieval Overhaul dépend de syrchalis.processor.framework (introuvable)
 
 == Champs texte non marqués ignorés (top 40) ==
        2  ReplaceData.replace
@@ -18,4 +44,16 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        1  ResearchClusterDef.seedMods
 
 == Avertissements ==
-  Passes « toutes conditions sauf » limitées à 12 : Vanilla Vehicles Expanded - Upgrades (oskarpotocki.vanillavehiclesexpandedupgrades) et les suivants non essayés
+  ParentName introuvable : DBHMosaicBase (def TerrainDef/DankPyon_DBHMosaicClay)
+  ParentName introuvable : BasedWaterTower (def ThingDef/EEG_WaterTowerS)
+  ParentName introuvable : BasedWaterWell (def ThingDef/EGG_AdvancedWell)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_LogBoiler)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_HotWaterTank)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_BurnPit)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_SewageSepticTank)
+  ParentName introuvable : VFEArch_WoodenParquetBase (def TerrainDef/DankPyon_VFEArch_WoodenParquetDarkWood)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/VFEArch_CobblestoneFloorMarble)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/DankPyon_VFEArch_PolishedStoneFloorClay)
+  ParentName introuvable : StoneSlabsBase (def TerrainDef/DankPyon_VFEArch_SlabsClay)
+  ParentName introuvable : FineMetalTileBase (def TerrainDef/DankPyon_VFEArch_FineIronTile)
+  Passes « toutes conditions sauf » limitées à 12 : Engine Industries (aoba.motorization.engine) et les suivants non essayés

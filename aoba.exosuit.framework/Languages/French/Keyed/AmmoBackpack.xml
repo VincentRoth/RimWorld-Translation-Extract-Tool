@@ -1,170 +1,287 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_Title>Sac à munitions</WG_AmmoBackpack_Title> EN: Ammo Backpack -->
+  <!-- EN: Ammo Backpack -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <WG_AmmoBackpack_Title>Sac à munitions</WG_AmmoBackpack_Title>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_EditorTitle>Éditeur de stockage de munitions</WG_AmmoBackpack_EditorTitle> EN: Ammo Storage Editor -->
+  <!-- EN: Ammo Storage Editor -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <WG_AmmoBackpack_EditorTitle>Éditeur de stockage de munitions</WG_AmmoBackpack_EditorTitle>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_NoWeapon>Aucune arme compatible</WG_AmmoBackpack_NoWeapon> EN: No compatible weapon -->
+  <!-- EN: No compatible weapon -->
+  <WG_AmmoBackpack_NoWeapon>Aucune arme compatible</WG_AmmoBackpack_NoWeapon>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_WeaponModule>Module d'arme : {0}</WG_AmmoBackpack_WeaponModule> EN: Weapon Module: {0} -->
+  <!-- EN: Weapon Module: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <WG_AmmoBackpack_WeaponModule>Module d'arme : {0}</WG_AmmoBackpack_WeaponModule>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_NoWeaponModule>Aucun module d'arme</WG_AmmoBackpack_NoWeaponModule> EN: No weapon module -->
+  <!-- EN: No weapon module -->
+  <WG_AmmoBackpack_NoWeaponModule>Aucun module d'arme</WG_AmmoBackpack_NoWeaponModule>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_SelectAmmo>Choisir le type de munition</WG_AmmoBackpack_SelectAmmo> EN: Select ammo type -->
+  <!-- EN: Select ammo type -->
+  <WG_AmmoBackpack_SelectAmmo>Choisir le type de munition</WG_AmmoBackpack_SelectAmmo>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_WeaponAmmo>Munitions de l'arme</WG_AmmoBackpack_WeaponAmmo> EN: Weapon Ammo -->
+  <!-- EN: Weapon Ammo -->
+  <WG_AmmoBackpack_WeaponAmmo>Munitions de l'arme</WG_AmmoBackpack_WeaponAmmo>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_OtherAmmo>Autres munitions</WG_AmmoBackpack_OtherAmmo> EN: Other Ammo -->
+  <!-- EN: Other Ammo -->
+  <WG_AmmoBackpack_OtherAmmo>Autres munitions</WG_AmmoBackpack_OtherAmmo>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_NoAmmoSelected>Aucune munition choisie</WG_AmmoBackpack_NoAmmoSelected> EN: No ammo selected -->
+  <!-- EN: No ammo selected -->
+  <WG_AmmoBackpack_NoAmmoSelected>Aucune munition choisie</WG_AmmoBackpack_NoAmmoSelected>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_AmmoStatus>{0} : {1} / {2}</WG_AmmoBackpack_AmmoStatus> EN: {0}: {1} / {2} -->
+  <!-- EN: {0}: {1} / {2} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <WG_AmmoBackpack_AmmoStatus>{0} : {1} / {2}</WG_AmmoBackpack_AmmoStatus>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_MixStatus>Mixte : {0} / {1}</WG_AmmoBackpack_MixStatus> EN: Mixed: {0} / {1} -->
+  <!-- EN: Mixed: {0} / {1} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <WG_AmmoBackpack_MixStatus>Mixte : {0} / {1}</WG_AmmoBackpack_MixStatus>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_AvailableAmmo>Munitions disponibles</WG_AmmoBackpack_AvailableAmmo> EN: Available Ammo -->
+  <!-- EN: Available Ammo -->
+  <WG_AmmoBackpack_AvailableAmmo>Munitions disponibles</WG_AmmoBackpack_AvailableAmmo>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_NoAmmoAvailable>Aucune munition disponible</WG_AmmoBackpack_NoAmmoAvailable> EN: No ammo available -->
+  <!-- EN: No ammo available -->
+  <WG_AmmoBackpack_NoAmmoAvailable>Aucune munition disponible</WG_AmmoBackpack_NoAmmoAvailable>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_Load>Charger</WG_AmmoBackpack_Load> EN: Load -->
+  <!-- EN: Load -->
+  <WG_AmmoBackpack_Load>Charger</WG_AmmoBackpack_Load>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_NoSearchResult>Aucun résultat correspondant</WG_AmmoBackpack_NoSearchResult> EN: No matching results -->
+  <!-- EN: No matching results -->
+  <WG_AmmoBackpack_NoSearchResult>Aucun résultat correspondant</WG_AmmoBackpack_NoSearchResult>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_AmmoTip>{0}\nMasse : {1} kg\nCapacité max. : {2}</WG_AmmoBackpack_AmmoTip> EN: {0}\nMass: {1} kg\nMax Capacity: {2} -->
+  <!-- EN: {0}\nMass: {1} kg\nMax Capacity: {2} -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <WG_AmmoBackpack_AmmoTip>{0}\nMasse : {1} kg\nCapacité max. : {2}</WG_AmmoBackpack_AmmoTip>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_PendingSwitch>En attente : {0} (déchargement requis)</WG_AmmoBackpack_PendingSwitch> EN: Pending: {0} (unload required) -->
+  <!-- EN: Pending: {0} (unload required) -->
+  <!-- Conserver tels quels : {0} -->
+  <WG_AmmoBackpack_PendingSwitch>En attente : {0} (déchargement requis)</WG_AmmoBackpack_PendingSwitch>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_NormalMode>Normal</WG_AmmoBackpack_NormalMode> EN: Normal -->
+  <!-- EN: Normal -->
+  <WG_AmmoBackpack_NormalMode>Normal</WG_AmmoBackpack_NormalMode>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_MixModeBtn>Mixte</WG_AmmoBackpack_MixModeBtn> EN: Mix -->
+  <!-- EN: Mix -->
+  <!-- Contexte: Texte de bouton - très court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <WG_AmmoBackpack_MixModeBtn>Mixte</WG_AmmoBackpack_MixModeBtn>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_MixMode>Bande mixte</WG_AmmoBackpack_MixMode> EN: Mixed Belt -->
+  <!-- EN: Mixed Belt -->
+  <WG_AmmoBackpack_MixMode>Bande mixte</WG_AmmoBackpack_MixMode>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_MixRatio>Ratio : {0}</WG_AmmoBackpack_MixRatio> EN: Ratio: {0} -->
+  <!-- EN: Ratio: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <WG_AmmoBackpack_MixRatio>Ratio : {0}</WG_AmmoBackpack_MixRatio>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_CurrentRatio>Ratio actuel : {0}</WG_AmmoBackpack_CurrentRatio> EN: Current Ratio: {0} -->
+  <!-- EN: Current Ratio: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <WG_AmmoBackpack_CurrentRatio>Ratio actuel : {0}</WG_AmmoBackpack_CurrentRatio>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_AddMixAmmo>+ Ajouter un type de munition</WG_AmmoBackpack_AddMixAmmo> EN: + Add Ammo Type -->
+  <!-- EN: + Add Ammo Type -->
+  <WG_AmmoBackpack_AddMixAmmo>+ Ajouter un type de munition</WG_AmmoBackpack_AddMixAmmo>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_AddSlot>+ Ajouter un emplacement</WG_AmmoBackpack_AddSlot> EN: + Add Slot -->
+  <!-- EN: + Add Slot -->
+  <WG_AmmoBackpack_AddSlot>+ Ajouter un emplacement</WG_AmmoBackpack_AddSlot>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_NoMoreAmmo>Plus aucune munition disponible</WG_AmmoBackpack_NoMoreAmmo> EN: No more ammo available -->
+  <!-- EN: No more ammo available -->
+  <WG_AmmoBackpack_NoMoreAmmo>Plus aucune munition disponible</WG_AmmoBackpack_NoMoreAmmo>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_NoMixConfig>Aucun mélange configuré</WG_AmmoBackpack_NoMixConfig> EN: No mix configured -->
+  <!-- EN: No mix configured -->
+  <WG_AmmoBackpack_NoMixConfig>Aucun mélange configuré</WG_AmmoBackpack_NoMixConfig>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_SelectType>Choisir...</WG_AmmoBackpack_SelectType> EN: Select... -->
+  <!-- EN: Select... -->
+  <WG_AmmoBackpack_SelectType>Choisir...</WG_AmmoBackpack_SelectType>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_AlreadyUsed>(utilisé)</WG_AmmoBackpack_AlreadyUsed> EN: (in use) -->
+  <!-- EN: (in use) -->
+  <WG_AmmoBackpack_AlreadyUsed>(utilisé)</WG_AmmoBackpack_AlreadyUsed>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_Eject>Éjecter les munitions</WG_AmmoBackpack_Eject> EN: Eject Ammo -->
+  <!-- EN: Eject Ammo -->
+  <WG_AmmoBackpack_Eject>Éjecter les munitions</WG_AmmoBackpack_Eject>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_ClearType>Effacer le type</WG_AmmoBackpack_ClearType> EN: Clear Type -->
+  <!-- EN: Clear Type -->
+  <WG_AmmoBackpack_ClearType>Effacer le type</WG_AmmoBackpack_ClearType>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_SelectAmmoSet>Choisir un jeu de munitions</WG_AmmoBackpack_SelectAmmoSet> EN: Select Ammo Set -->
+  <!-- EN: Select Ammo Set -->
+  <WG_AmmoBackpack_SelectAmmoSet>Choisir un jeu de munitions</WG_AmmoBackpack_SelectAmmoSet>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_WeaponAmmoSet>Jeux de munitions de l'arme</WG_AmmoBackpack_WeaponAmmoSet> EN: Weapon Ammo Sets -->
+  <!-- EN: Weapon Ammo Sets -->
+  <WG_AmmoBackpack_WeaponAmmoSet>Jeux de munitions de l'arme</WG_AmmoBackpack_WeaponAmmoSet>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_OtherAmmoSet>Autres jeux de munitions</WG_AmmoBackpack_OtherAmmoSet> EN: Other Ammo Sets -->
+  <!-- EN: Other Ammo Sets -->
+  <WG_AmmoBackpack_OtherAmmoSet>Autres jeux de munitions</WG_AmmoBackpack_OtherAmmoSet>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_SelectAmmoSetFirst>Choisissez d'abord un jeu de munitions</WG_AmmoBackpack_SelectAmmoSetFirst> EN: Please select ammo set first -->
+  <!-- EN: Please select ammo set first -->
+  <WG_AmmoBackpack_SelectAmmoSetFirst>Choisissez d'abord un jeu de munitions</WG_AmmoBackpack_SelectAmmoSetFirst>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_NoCompatibleAmmoSet>Aucun jeu de munitions compatible</WG_AmmoBackpack_NoCompatibleAmmoSet> EN: No compatible ammo set -->
+  <!-- EN: No compatible ammo set -->
+  <WG_AmmoBackpack_NoCompatibleAmmoSet>Aucun jeu de munitions compatible</WG_AmmoBackpack_NoCompatibleAmmoSet>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_WildcardMode>Mode aléatoire\nCharge des munitions du jeu choisies au hasard\nTire des munitions aléatoires parmi les types chargés</WG_AmmoBackpack_WildcardMode> EN: Wildcard Mode\nLoads any ammo from the ammo set randomly\nFires random ammo from loaded types -->
+  <!-- EN: Wildcard Mode\nLoads any ammo from the ammo set randomly\nFires random ammo from loaded types -->
+  <WG_AmmoBackpack_WildcardMode>Mode aléatoire\nCharge des munitions du jeu choisies au hasard\nTire des munitions aléatoires parmi les types chargés</WG_AmmoBackpack_WildcardMode>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_WildcardTypes>{0} types</WG_AmmoBackpack_WildcardTypes> EN: {0} types -->
+  <!-- EN: {0} types -->
+  <!-- Conserver tels quels : {0} -->
+  <WG_AmmoBackpack_WildcardTypes>{0} types</WG_AmmoBackpack_WildcardTypes>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_WildcardEmpty>Aléatoire</WG_AmmoBackpack_WildcardEmpty> EN: Wildcard -->
+  <!-- EN: Wildcard -->
+  <WG_AmmoBackpack_WildcardEmpty>Aléatoire</WG_AmmoBackpack_WildcardEmpty>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_SavePreset>Enregistrer</WG_AmmoBackpack_SavePreset> EN: Save -->
+  <!-- EN: Save -->
+  <WG_AmmoBackpack_SavePreset>Enregistrer</WG_AmmoBackpack_SavePreset>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_LoadPreset>Charger</WG_AmmoBackpack_LoadPreset> EN: Load -->
+  <!-- EN: Load -->
+  <WG_AmmoBackpack_LoadPreset>Charger</WG_AmmoBackpack_LoadPreset>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_SavePresetTitle>Enregistrer le préréglage de mélange</WG_AmmoBackpack_SavePresetTitle> EN: Save Mix Preset -->
+  <!-- EN: Save Mix Preset -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <WG_AmmoBackpack_SavePresetTitle>Enregistrer le préréglage de mélange</WG_AmmoBackpack_SavePresetTitle>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_PresetName>Nom :</WG_AmmoBackpack_PresetName> EN: Name: -->
+  <!-- EN: Name: -->
+  <WG_AmmoBackpack_PresetName>Nom :</WG_AmmoBackpack_PresetName>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_PresetDefault>Préréglage</WG_AmmoBackpack_PresetDefault> EN: Preset -->
+  <!-- EN: Preset -->
+  <WG_AmmoBackpack_PresetDefault>Préréglage</WG_AmmoBackpack_PresetDefault>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_Cancel>Annuler</WG_AmmoBackpack_Cancel> EN: Cancel -->
+  <!-- EN: Cancel -->
+  <WG_AmmoBackpack_Cancel>Annuler</WG_AmmoBackpack_Cancel>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_Save>Enregistrer</WG_AmmoBackpack_Save> EN: Save -->
+  <!-- EN: Save -->
+  <WG_AmmoBackpack_Save>Enregistrer</WG_AmmoBackpack_Save>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_PresetSaved>Préréglage « {0} » enregistré</WG_AmmoBackpack_PresetSaved> EN: Preset "{0}" saved -->
+  <!-- EN: Preset "{0}" saved -->
+  <!-- Conserver tels quels : {0} -->
+  <WG_AmmoBackpack_PresetSaved>Préréglage « {0} » enregistré</WG_AmmoBackpack_PresetSaved>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_PresetSaveFailed>Échec de l'enregistrement du préréglage</WG_AmmoBackpack_PresetSaveFailed> EN: Failed to save preset -->
+  <!-- EN: Failed to save preset -->
+  <WG_AmmoBackpack_PresetSaveFailed>Échec de l'enregistrement du préréglage</WG_AmmoBackpack_PresetSaveFailed>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_PresetOverwrite>Le préréglage « {0} » existe déjà. Le remplacer ?</WG_AmmoBackpack_PresetOverwrite> EN: Preset "{0}" already exists. Overwrite? -->
+  <!-- EN: Preset "{0}" already exists. Overwrite? -->
+  <!-- Conserver tels quels : {0} -->
+  <WG_AmmoBackpack_PresetOverwrite>Le préréglage « {0} » existe déjà. Le remplacer ?</WG_AmmoBackpack_PresetOverwrite>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_NoPresets>Aucun préréglage enregistré</WG_AmmoBackpack_NoPresets> EN: No presets saved -->
+  <!-- EN: No presets saved -->
+  <WG_AmmoBackpack_NoPresets>Aucun préréglage enregistré</WG_AmmoBackpack_NoPresets>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_PresetNeedEmpty>(doit être vide)</WG_AmmoBackpack_PresetNeedEmpty> EN: (need empty) -->
+  <!-- EN: (need empty) -->
+  <WG_AmmoBackpack_PresetNeedEmpty>(doit être vide)</WG_AmmoBackpack_PresetNeedEmpty>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_PresetApplied>Préréglage « {0} » appliqué</WG_AmmoBackpack_PresetApplied> EN: Applied preset "{0}" -->
+  <!-- EN: Applied preset "{0}" -->
+  <!-- Conserver tels quels : {0} -->
+  <WG_AmmoBackpack_PresetApplied>Préréglage « {0} » appliqué</WG_AmmoBackpack_PresetApplied>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_PresetApplyFailed>Échec de l'application du préréglage</WG_AmmoBackpack_PresetApplyFailed> EN: Failed to apply preset -->
+  <!-- EN: Failed to apply preset -->
+  <WG_AmmoBackpack_PresetApplyFailed>Échec de l'application du préréglage</WG_AmmoBackpack_PresetApplyFailed>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_PresetEmpty>Préréglage vide</WG_AmmoBackpack_PresetEmpty> EN: Empty preset -->
+  <!-- EN: Empty preset -->
+  <WG_AmmoBackpack_PresetEmpty>Préréglage vide</WG_AmmoBackpack_PresetEmpty>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_ManagePresets>Gérer les préréglages...</WG_AmmoBackpack_ManagePresets> EN: Manage Presets... -->
+  <!-- EN: Manage Presets... -->
+  <WG_AmmoBackpack_ManagePresets>Gérer les préréglages...</WG_AmmoBackpack_ManagePresets>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_ManagePresetsTitle>Gérer les préréglages de mélange</WG_AmmoBackpack_ManagePresetsTitle> EN: Manage Mix Presets -->
+  <!-- EN: Manage Mix Presets -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <WG_AmmoBackpack_ManagePresetsTitle>Gérer les préréglages de mélange</WG_AmmoBackpack_ManagePresetsTitle>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_Rename>Renommer</WG_AmmoBackpack_Rename> EN: Rename -->
+  <!-- EN: Rename -->
+  <WG_AmmoBackpack_Rename>Renommer</WG_AmmoBackpack_Rename>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_Delete>Supprimer</WG_AmmoBackpack_Delete> EN: Delete -->
+  <!-- EN: Delete -->
+  <WG_AmmoBackpack_Delete>Supprimer</WG_AmmoBackpack_Delete>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_DeletePresetConfirm>Supprimer le préréglage « {0} » ?</WG_AmmoBackpack_DeletePresetConfirm> EN: Delete preset "{0}"? -->
+  <!-- EN: Delete preset "{0}"? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <WG_AmmoBackpack_DeletePresetConfirm>Supprimer le préréglage « {0} » ?</WG_AmmoBackpack_DeletePresetConfirm>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_RenameExists>Ce nom existe déjà</WG_AmmoBackpack_RenameExists> EN: Name already exists -->
+  <!-- EN: Name already exists -->
+  <WG_AmmoBackpack_RenameExists>Ce nom existe déjà</WG_AmmoBackpack_RenameExists>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_NoPresetManager>Gestionnaire de préréglages indisponible</WG_AmmoBackpack_NoPresetManager> EN: Preset manager not available -->
+  <!-- EN: Preset manager not available -->
+  <WG_AmmoBackpack_NoPresetManager>Gestionnaire de préréglages indisponible</WG_AmmoBackpack_NoPresetManager>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_Global>Global</WG_AmmoBackpack_Global> EN: Global -->
+  <!-- EN: Global -->
+  <WG_AmmoBackpack_Global>Global</WG_AmmoBackpack_Global>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_MainPack>Sac à dos</WG_AmmoBackpack_MainPack> EN: Backpack -->
+  <!-- EN: Backpack -->
+  <WG_AmmoBackpack_MainPack>Sac à dos</WG_AmmoBackpack_MainPack>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_HeavyPack>Sac lourd</WG_AmmoBackpack_HeavyPack> EN: Heavy Pack -->
+  <!-- EN: Heavy Pack -->
+  <WG_AmmoBackpack_HeavyPack>Sac lourd</WG_AmmoBackpack_HeavyPack>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_LightBox>Caisse à munitions</WG_AmmoBackpack_LightBox> EN: Ammo Box -->
+  <!-- EN: Ammo Box -->
+  <WG_AmmoBackpack_LightBox>Caisse à munitions</WG_AmmoBackpack_LightBox>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_Activated>{0} activé</WG_AmmoBackpack_Activated> EN: {0} activated -->
+  <!-- EN: {0} activated -->
+  <!-- Conserver tels quels : {0} -->
+  <WG_AmmoBackpack_Activated>{0} activé</WG_AmmoBackpack_Activated>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_ColorLegend>Légende des couleurs :</WG_AmmoBackpack_ColorLegend> EN: Ammo Color Legend: -->
+  <!-- EN: Ammo Color Legend: -->
+  <WG_AmmoBackpack_ColorLegend>Légende des couleurs :</WG_AmmoBackpack_ColorLegend>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_ColorYellow>Jaune</WG_AmmoBackpack_ColorYellow> EN: Yellow -->
+  <!-- EN: Yellow -->
+  <WG_AmmoBackpack_ColorYellow>Jaune</WG_AmmoBackpack_ColorYellow>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_ColorBlue>Bleu</WG_AmmoBackpack_ColorBlue> EN: Blue -->
+  <!-- EN: Blue -->
+  <WG_AmmoBackpack_ColorBlue>Bleu</WG_AmmoBackpack_ColorBlue>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_ColorGreen>Vert</WG_AmmoBackpack_ColorGreen> EN: Green -->
+  <!-- EN: Green -->
+  <WG_AmmoBackpack_ColorGreen>Vert</WG_AmmoBackpack_ColorGreen>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_ColorOrange>Orange</WG_AmmoBackpack_ColorOrange> EN: Orange -->
+  <!-- EN: Orange -->
+  <WG_AmmoBackpack_ColorOrange>Orange</WG_AmmoBackpack_ColorOrange>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_ColorRed>Rouge</WG_AmmoBackpack_ColorRed> EN: Red -->
+  <!-- EN: Red -->
+  <WG_AmmoBackpack_ColorRed>Rouge</WG_AmmoBackpack_ColorRed>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_AmmoBackpack_ColorGray>Gris</WG_AmmoBackpack_ColorGray> EN: Gray -->
+  <!-- EN: Gray -->
+  <WG_AmmoBackpack_ColorGray>Gris</WG_AmmoBackpack_ColorGray>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_Sharp_CE>mm RHA</WG_Sharp_CE> EN: mm RHA -->
+  <!-- EN: mm RHA -->
+  <WG_Sharp_CE>mm RHA</WG_Sharp_CE>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_Blunt_CE>MPa</WG_Blunt_CE> EN: MPA -->
+  <!-- EN: MPA -->
+  <WG_Blunt_CE>MPa</WG_Blunt_CE>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_TurretAmmo_Label>Munitions de tourelle</WG_TurretAmmo_Label> EN: Turret Ammo -->
+  <!-- EN: Turret Ammo -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <WG_TurretAmmo_Label>Munitions de tourelle</WG_TurretAmmo_Label>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_TurretAmmo_Selected>Munitions :</WG_TurretAmmo_Selected> EN: Ammo: -->
+  <!-- EN: Ammo: -->
+  <WG_TurretAmmo_Selected>Munitions :</WG_TurretAmmo_Selected>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_TurretAmmo_None>Aucune</WG_TurretAmmo_None> EN: None -->
+  <!-- EN: None -->
+  <WG_TurretAmmo_None>Aucune</WG_TurretAmmo_None>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_TurretAmmo_AllowBackpack>Autoriser l'alimentation par sac</WG_TurretAmmo_AllowBackpack> EN: Allow backpack feed -->
+  <!-- EN: Allow backpack feed -->
+  <WG_TurretAmmo_AllowBackpack>Autoriser l'alimentation par sac</WG_TurretAmmo_AllowBackpack>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_TurretAmmo_NoAmmoSet>Aucun jeu de munitions configuré</WG_TurretAmmo_NoAmmoSet> EN: No ammo set configured -->
+  <!-- EN: No ammo set configured -->
+  <WG_TurretAmmo_NoAmmoSet>Aucun jeu de munitions configuré</WG_TurretAmmo_NoAmmoSet>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_TurretAmmo_NoCompatible>Aucun type de munition compatible</WG_TurretAmmo_NoCompatible> EN: No compatible ammo types -->
+  <!-- EN: No compatible ammo types -->
+  <WG_TurretAmmo_NoCompatible>Aucun type de munition compatible</WG_TurretAmmo_NoCompatible>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_TurretAmmo_NoAmmo>Aucune munition chargée</WG_TurretAmmo_NoAmmo> EN: No ammo loaded -->
+  <!-- EN: No ammo loaded -->
+  <WG_TurretAmmo_NoAmmo>Aucune munition chargée</WG_TurretAmmo_NoAmmo>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_TurretAmmo_Status>{0} : {1}/{2}</WG_TurretAmmo_Status> EN: {0}: {1}/{2} -->
+  <!-- EN: {0}: {1}/{2} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <WG_TurretAmmo_Status>{0} : {1}/{2}</WG_TurretAmmo_Status>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_TurretAmmo_BackpackEnabled>Alimentation par sac : activée</WG_TurretAmmo_BackpackEnabled> EN: Backpack feed: Enabled -->
+  <!-- EN: Backpack feed: Enabled -->
+  <WG_TurretAmmo_BackpackEnabled>Alimentation par sac : activée</WG_TurretAmmo_BackpackEnabled>
 
 </LanguageData>

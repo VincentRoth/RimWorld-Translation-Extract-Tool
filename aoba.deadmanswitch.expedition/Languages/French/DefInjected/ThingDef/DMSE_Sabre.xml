@@ -6,9 +6,9 @@
   <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
   <DMSE_Missile_Sabre.label>munition rôdeuse légère Sabre</DMSE_Missile_Sabre.label>
 
-  <!-- EN: A tube-launched loitering munition with folding wings and an image-recognition seeker. It can be fired from a man-portable SAM launcher, and can loiter briefly in the air until a target appears. -->
+  <!-- EN: A tube-launched loitering munition with folding wings and an image-recognition seeker. It can be fired from a man-portable SAM launcher: it climbs straight up, comes back down over the chosen spot and looks for enemies nearby. If it sees none, it loiters briefly until a target appears, then falls on the spot. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMSE_Missile_Sabre.description>Une munition rôdeuse tirée depuis un tube, à ailes repliables et autodirecteur à reconnaissance d'image. Elle peut être tirée depuis un lance-missiles sol-air portatif et peut rôder brièvement en l'air jusqu'à l'apparition d'une cible.</DMSE_Missile_Sabre.description>
+  <DMSE_Missile_Sabre.description>Une munition rôdeuse tirée depuis un tube, à ailes repliables et autodirecteur à reconnaissance d'image. Elle peut être tirée depuis un lance-missiles sol-air portatif : elle monte à la verticale, redescend au-dessus du point choisi et cherche des ennemis à proximité. Si elle n'en voit aucun, elle rôde brièvement jusqu'à l'apparition d'une cible, puis tombe sur ce point.</DMSE_Missile_Sabre.description>
 
   <!-- EN: light loitering munition (incoming) -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->

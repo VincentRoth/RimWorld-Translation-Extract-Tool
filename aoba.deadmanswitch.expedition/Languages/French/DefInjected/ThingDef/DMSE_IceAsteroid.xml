@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: asteroid ice -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <DMSE_AsteroidIce.label>glace d'astéroïde</DMSE_AsteroidIce.label>
+
+  <!-- EN: Ancient ice locked inside an asteroid, hard-frozen by the cold of space. Besides water it holds frozen methane, ammonia and carbon dioxide, dulled grey by dust. Mining it yields ice chunks, which can be refined into chemfuel. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMSE_AsteroidIce.description>Une glace ancienne enfermée dans un astéroïde, durcie par le froid de l'espace. Outre de l'eau, elle contient du méthane, de l'ammoniac et du dioxyde de carbone gelés, ternis de gris par la poussière. Son extraction donne des gravats de glace, qui peuvent être raffinés en chemfuel.</DMSE_AsteroidIce.description>
+
+  <!-- EN: smoothed asteroid ice -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <DMSE_SmoothedAsteroidIce.label>glace d'astéroïde polie</DMSE_SmoothedAsteroidIce.label>
+
+  <!-- EN: Ancient asteroid ice, polished to a pale grey-white sheen. Mining it still yields ice chunks. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMSE_SmoothedAsteroidIce.description>Une glace d'astéroïde ancienne, polie jusqu'à un pâle éclat gris-blanc. Son extraction donne toujours des gravats de glace.</DMSE_SmoothedAsteroidIce.description>
+
+  <!-- EN: ice chunk -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <DMSE_IceChunk.label>gravats de glace</DMSE_IceChunk.label>
+
+  <!-- EN: A chunk of grey-white ice cut from an icy asteroid: water ice mixed with frozen methane, ammonia and carbon dioxide. A biofuel refinery can separate the volatiles and synthesize them into chemfuel.\n\nIn air above 0°C it melts away, leaving puddles and chipped ice while the boiling volatiles release smoke. It keeps in vacuum or a freezer. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMSE_IceChunk.description>Un morceau de glace gris-blanc taillé dans un astéroïde de glace : de la glace d'eau mêlée de méthane, d'ammoniac et de dioxyde de carbone gelés. Une raffinerie peut en séparer les composés volatils et les synthétiser en chemfuel.\n\nÀ l'air, au-dessus de 0 °C, il fond en laissant des flaques et des éclats de glace, tandis que les composés volatils s'évaporent en fumée. Il se conserve dans le vide ou dans un congélateur.</DMSE_IceChunk.description>
+
+  <!-- EN: ice chunk -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <DMSE_IceChunk.stuffProps.stuffAdjective>en glace</DMSE_IceChunk.stuffProps.stuffAdjective>
+
+</LanguageData>

@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: orbital data terminal -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <DMSE_OrbitalDataTerminal.label>terminal de données orbitales</DMSE_OrbitalDataTerminal.label>
+
+  <!-- EN: A navigation and survey terminal left behind by the colonization pioneers. Its archive still holds orbital tracking data on nearby stations and asteroids.\n\nHack it to decrypt the archive and reveal the location of an orbital site. The location can only be reached for a limited time before its orbit drifts out of range. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMSE_OrbitalDataTerminal.description>Un terminal de navigation et de relevés laissé par les pionniers de la colonisation. Ses archives contiennent encore des données de suivi orbital sur les stations et les astéroïdes proches.\n\nPiratez-le pour déchiffrer les archives et révéler l'emplacement d'un site orbital. Cet emplacement n'est accessible que pendant un temps limité, avant que son orbite ne l'emporte hors de portée.</DMSE_OrbitalDataTerminal.description>
+
+  <!-- EN: Hack to decrypt the orbital tracking archive. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMSE_OrbitalDataTerminal.comps.CompHackable.notHackedInspectString>Pirater pour déchiffrer les archives de suivi orbital.</DMSE_OrbitalDataTerminal.comps.CompHackable.notHackedInspectString>
+
+  <!-- EN: {HACKER_labelShort} has decrypted the orbital tracking archive of {SUBJECT_definite}. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {HACKER_labelShort} {SUBJECT_definite} -->
+  <DMSE_OrbitalDataTerminal.comps.CompHackable.hackedMessage>{HACKER_labelShort} a déchiffré les archives de suivi orbital de {SUBJECT_definite}.</DMSE_OrbitalDataTerminal.comps.CompHackable.hackedMessage>
+
+</LanguageData>

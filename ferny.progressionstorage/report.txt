@@ -1,20 +1,38 @@
 ﻿Mod : Progression: Storage [ferny.progressionstorage]  — version jeu 1.7
-Entrées defs : 81, Keyed : 3
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Recycling Expanded, Vanilla Furniture Expanded, Vanilla Furniture Expanded - Spacer Module, Hospitality: Vending machines, Alpha Books, Adaptive Primitive Storage, [sbz] Neat Storage, Vanilla Factions Expanded - Mechanoids, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded - Art, Cargo Holds, [sbz] Gravship Storage, [sbz] Fridge, Reel's Expanded Storage, More Prop Categories, Ponpeco Furnitures : Sci-Fi, ReBuild: Doors and Corners, [sbz] Bookcase, Manipulator Beam Emitter, Gerrymon's Misc Props: Market, Adaptive Storage Framework, Warehouse Storage, Vanilla Ranching Expanded, Vanilla Factions Expanded - Tribals
-Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 2
+Entrées defs : 89, Keyed : 3
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Medieval Overhaul, Vanilla Recycling Expanded, Vanilla Furniture Expanded, Vanilla Furniture Expanded - Spacer Module, Hospitality: Vending machines, Alpha Books, Adaptive Primitive Storage, [sbz] Neat Storage, Vanilla Factions Expanded - Mechanoids, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded - Art, Cargo Holds, [sbz] Gravship Storage, [sbz] Fridge, Reel's Expanded Storage, More Prop Categories, Ponpeco Furnitures : Sci-Fi, ReBuild: Doors and Corners, [sbz] Bookcase, Manipulator Beam Emitter, Gerrymon's Misc Props: Market, Adaptive Storage Framework, Warehouse Storage, Vanilla Ranching Expanded, Vanilla Factions Expanded - Tribals, Progression: Kitchen
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 3
+Note :   touché : Erin's Decorations [erin.decorations] (1 def(s), xpath : ED_PetBowl)
 Note :   touché : VFE Pack for Adaptive Storage Framework [cantaloupetheclown.vanillafurnitureexpandedpack] (1 def(s), xpath : FFE_FridgeContainer)
 Note :   touché : ProgressionLESS: Storage [cruesoe.progressionlessstorage] (1 def(s), xpath : Ferny_Boxes)
-Note : Defs du mod : 53 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 28
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 74 entrées en plus du mod seul
+Note : Defs du mod : 57 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 32
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 82 entrées en plus du mod seul
 Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-    50  ResearchProjectDef
-    28  ThingDef
+    55  ResearchProjectDef
+    31  ThingDef
      3  StatDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Medieval Overhaul/Chemfuel_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Component_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ChemfuelMilkable.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ClothChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_LeatherChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MealRetexture.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MetalChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_NoFuelForTorches.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveExostrider.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveHornets.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveJunk.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_SlopDispenser.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_VanillaMineables.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_WoodChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/SetName_Ideology_Buildings.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Schematics.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
   ReBuild: Doors and Corners/Options_Patches_Doors.xml: ModSettingsFramework.PatchOperationModOption
   ReBuild: Doors and Corners/Options_Patches_Floor.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/TerrainDef[@Name="RB_TileGrateMetalBase" or defName="RB_SterileGrateTile"]/pathCost
   ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationRadioButtons
@@ -23,6 +41,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ReBuild: Doors and Corners/Anomaly-Toggleable-Patches.xml: ModSettingsFramework.PatchOperationModOption
 
 == Types de def introuvables (DLL absente ?) ==
+  ProcessorFramework.ProcessDef (mod dankpyon.medieval.overhaul) : type introuvable, repli sur les champs usuels
   ItemProcessor.CombinationDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
   VanillaFurnitureExpanded.ConfigurableSpawnerDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
   VFECore.ExpandableProjectileDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
@@ -32,7 +51,23 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   RimWar.RimWarDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
   GeneticRim.ExtractableAnimalsList (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
 
+== Mods manquants ==
+  Medieval Overhaul dépend de syrchalis.processor.framework (introuvable)
+
 == Avertissements ==
+  ParentName introuvable : DBHMosaicBase (def TerrainDef/DankPyon_DBHMosaicClay)
+  ParentName introuvable : BasedWaterTower (def ThingDef/EEG_WaterTowerS)
+  ParentName introuvable : BasedWaterWell (def ThingDef/EGG_AdvancedWell)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_LogBoiler)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_HotWaterTank)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_BurnPit)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_SewageSepticTank)
+  ParentName introuvable : VFEArch_WoodenParquetBase (def TerrainDef/DankPyon_VFEArch_WoodenParquetDarkWood)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/VFEArch_CobblestoneFloorMarble)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/DankPyon_VFEArch_PolishedStoneFloorClay)
+  ParentName introuvable : StoneSlabsBase (def TerrainDef/DankPyon_VFEArch_SlabsClay)
   ParentName introuvable : LWM_DeepStorage (def ThingDef/VFE_MechanoidLiquidFreezer)
+  ParentName introuvable : FineMetalTileBase (def TerrainDef/DankPyon_VFEArch_FineIronTile)
   ParentName introuvable : OwlFridgeBase (def ThingDef/OwlFridgeVendingMachine)
   ParentName introuvable : FridgeBase (def ThingDef/RimFridgeVendingMachine)
+  Passes « toutes conditions sauf » limitées à 12 : Vanilla Factions Expanded - Tribals (oskarpotocki.vfe.tribals) et les suivants non essayés

@@ -1,10 +1,17 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_LoadWildcardAmmo.label>charger munitions aléatoires à la baie de maintenance</WG_LoadWildcardAmmo.label> EN: load wildcard ammo at gantry -->
+  <!-- EN: load wildcard ammo at gantry -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <WG_LoadWildcardAmmo.label>charger munitions aléatoires à la baie de maintenance</WG_LoadWildcardAmmo.label>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_LoadWildcardAmmo.verb>charger</WG_LoadWildcardAmmo.verb> EN: load -->
+  <!-- EN: load -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <WG_LoadWildcardAmmo.verb>charger</WG_LoadWildcardAmmo.verb>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <WG_LoadWildcardAmmo.gerund>chargement de munitions aléatoires</WG_LoadWildcardAmmo.gerund> EN: loading wildcard ammo -->
+  <!-- EN: loading wildcard ammo -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <WG_LoadWildcardAmmo.gerund>chargement de munitions aléatoires</WG_LoadWildcardAmmo.gerund>
 
 </LanguageData>

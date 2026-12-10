@@ -11,26 +11,26 @@
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
   <DMSE_Building_LightMissileLauncher.label>conteneur de lancement incliné</DMSE_Building_LightMissileLauncher.label>
 
-  <!-- EN: An angled launch box that holds four light missiles. It loads and fires on its own, giving a solid salvo from a small footprint.\n\nRequires power. Strike missiles are launched at targets beyond the map. Surface-to-air and dual-role missiles are also fired by the fire-control network as interceptors. -->
+  <!-- EN: An angled launch box that holds four light missiles. It loads and fires on its own, giving a solid salvo from a small footprint.\n\nRequires power. Strike missiles are launched at targets beyond the map. Surface-to-air and dual-role missiles are also fired by the fire-control network as interceptors. Detonates when badly damaged while loaded. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMSE_Building_LightMissileLauncher.description>Un caisson de lancement incliné qui contient quatre missiles légers. Il se charge et tire seul, et délivre une bonne salve pour un faible encombrement.\n\nNécessite de l'énergie. Les missiles de frappe sont lancés sur des cibles hors de la carte. Les missiles sol-air et à double rôle sont aussi tirés comme intercepteurs par le réseau de conduite de tir.</DMSE_Building_LightMissileLauncher.description>
+  <DMSE_Building_LightMissileLauncher.description>Un caisson de lancement incliné qui contient quatre missiles légers. Il se charge et tire seul, et délivre une bonne salve pour un faible encombrement.\n\nNécessite de l'énergie. Les missiles de frappe sont lancés sur des cibles hors de la carte. Les missiles sol-air et à double rôle sont aussi tirés comme intercepteurs par le réseau de conduite de tir. Explose s'il est gravement endommagé alors qu'il est chargé.</DMSE_Building_LightMissileLauncher.description>
 
   <!-- EN: light vertical launch cell -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
   <DMSE_Building_LightMissileVLS.label>cellule de lancement vertical légère</DMSE_Building_LightMissileVLS.label>
 
-  <!-- EN: A semi-buried vertical launch unit set flush with the ground, holding four light missiles.\n\nCannot be built on a gravship. -->
+  <!-- EN: A semi-buried vertical launch unit set flush with the ground, holding four light missiles.\n\nIts armor and blast venting keep a loaded missile from cooking off until it is nearly destroyed, and contain the blast.\n\nCannot be built on a gravship. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMSE_Building_LightMissileVLS.description>Une unité de lancement vertical semi-enterrée, au ras du sol, contenant quatre missiles légers.\n\nNe peut pas être construite sur un vaisseau gravitationnel.</DMSE_Building_LightMissileVLS.description>
+  <DMSE_Building_LightMissileVLS.description>Une unité de lancement vertical semi-enterrée, au ras du sol, contenant quatre missiles légers.\n\nSon blindage et ses évents de souffle empêchent un missile chargé d'exploser tant que l'ouvrage n'est pas presque détruit, et contiennent l'explosion.\n\nNe peut pas être construite sur un vaisseau gravitationnel.</DMSE_Building_LightMissileVLS.description>
 
   <!-- EN: NLOS launch box -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
   <DMSE_Building_NLOSLauncher.label>caisson de lancement NLOS</DMSE_Building_NLOSLauncher.label>
 
-  <!-- EN: A boxed vertical launcher packing fifteen light missiles into a small footprint, with one cell given over to its independent fire-control unit. Its own battery allows flexible use in special situations.\n\nCannot be built on a gravship. -->
+  <!-- EN: A boxed vertical launcher packing fifteen light missiles into a small footprint, with one cell given over to its independent fire-control unit. Its own battery allows flexible use in special situations.\n\nDetonates when badly damaged while loaded.\n\nCannot be built on a gravship. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMSE_Building_NLOSLauncher.description>Un lanceur vertical en caisson qui loge quinze missiles légers sur un faible encombrement, une cellule étant réservée à son unité de conduite de tir autonome. Sa propre batterie permet un emploi souple dans des situations particulières.\n\nNe peut pas être construit sur un vaisseau gravitationnel.</DMSE_Building_NLOSLauncher.description>
+  <DMSE_Building_NLOSLauncher.description>Un lanceur vertical en caisson qui loge quinze missiles légers sur un faible encombrement, une cellule étant réservée à son unité de conduite de tir autonome. Sa propre batterie permet un emploi souple dans des situations particulières.\n\nExplose s'il est gravement endommagé alors qu'il est chargé.\n\nNe peut pas être construit sur un vaisseau gravitationnel.</DMSE_Building_NLOSLauncher.description>
 
 </LanguageData>

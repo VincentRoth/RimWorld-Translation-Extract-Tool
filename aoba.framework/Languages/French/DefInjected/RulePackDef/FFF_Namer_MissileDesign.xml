@@ -11,11 +11,11 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [body] [warhead] [guidance] [payload] [propulsion] -->
   <FFF_NamerMissileDesign.rulePack.rulesStrings>
-    <li>r_name(p=3)->[body] [warhead]</li>
-    <li>r_name(p=2)->[body] [warhead] [guidance]</li>
-    <li>r_name->[body]-[guidance]</li>
-    <li>r_name->[warhead] [payload] [body]</li>
-    <li>r_name->[guidance] [propulsion] [body]</li>
+    <li>r_name(p=3)-&gt;[body] [warhead]</li>
+    <li>r_name(p=2)-&gt;[body] [warhead] [guidance]</li>
+    <li>r_name-&gt;[body]-[guidance]</li>
+    <li>r_name-&gt;[warhead] [payload] [body]</li>
+    <li>r_name-&gt;[guidance] [propulsion] [body]</li>
   </FFF_NamerMissileDesign.rulePack.rulesStrings>
 
 </LanguageData>

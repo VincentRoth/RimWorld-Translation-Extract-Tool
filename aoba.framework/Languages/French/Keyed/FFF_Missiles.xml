@@ -872,13 +872,13 @@
   <!-- EN: fire SAM -->
   <FFF.ManPortableSAM.Fire>tirer un sol-air</FFF.ManPortableSAM.Fire>
 
-  <!-- EN: Lock onto an incoming threat that your radar network is tracking on this map and fire a light surface-to-air missile at it. The wielder stands still while locking on; no fire-control channel is used.\n\nMissiles loaded: {0} -->
+  <!-- EN: Lock onto an incoming threat on this map, either one your radar network is tracking or a missile already in its final dive, and fire a light surface-to-air missile at it. The wielder stands still while locking on; no fire-control channel is used.\n\nMissiles loaded: {0} -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
-  <FFF.ManPortableSAM.FireDesc>Verrouiller une menace entrante suivie sur cette carte par votre réseau radar et tirer sur elle un missile sol-air léger. Le tireur reste immobile pendant le verrouillage ; aucun canal de conduite de tir n'est utilisé.\n\nMissiles chargés : {0}</FFF.ManPortableSAM.FireDesc>
+  <FFF.ManPortableSAM.FireDesc>Verrouiller une menace en approche sur cette carte, suivie par votre réseau radar ou déjà en piqué final, et tirer sur elle un missile sol-air léger. Le tireur reste immobile pendant le verrouillage ; aucun canal de conduite de tir n'est utilisé.\n\nMissiles chargés : {0}</FFF.ManPortableSAM.FireDesc>
 
-  <!-- EN: No radar-tracked incoming threat in range. -->
-  <FFF.ManPortableSAM.NoTargets>Aucune menace entrante suivie par radar à portée.</FFF.ManPortableSAM.NoTargets>
+  <!-- EN: No incoming threat in range: nothing tracked by radar and no missile in its final dive. -->
+  <FFF.ManPortableSAM.NoTargets>Aucune menace en approche à portée : rien de suivi par radar et aucun missile en piqué final.</FFF.ManPortableSAM.NoTargets>
 
   <!-- EN: The wielder cannot fire right now. -->
   <FFF.ManPortableSAM.NotReady>Le tireur ne peut pas tirer pour le moment.</FFF.ManPortableSAM.NotReady>
@@ -894,6 +894,9 @@
   <!-- EN: The next round loaded is a {0}, which cannot intercept. Fire it at a ground target first. -->
   <!-- Conserver tels quels : {0} -->
   <FFF.ManPortableSAM.CannotIntercept>Le prochain projectile chargé ({0}) ne peut pas intercepter. Tirez-le d'abord sur une cible au sol.</FFF.ManPortableSAM.CannotIntercept>
+
+  <!-- EN: Cannot launch a loitering munition from under a thick rock roof. -->
+  <FFF.ManPortableSAM.ThickRoof>Impossible de lancer une munition rôdeuse sous un toit de roche épaisse.</FFF.ManPortableSAM.ThickRoof>
 
   <!-- EN: Engaging: {0} -->
   <!-- Conserver tels quels : {0} -->
@@ -1260,8 +1263,8 @@
   <!-- Limite: ~191 car. (EN: 145) max=191 -->
   <FFF.Card.Guidance.RadioCommand>La station au sol envoie des corrections en continu. Contre les cibles au sol, il vise en inertiel. Occupe un canal de conduite de tir pendant tout le vol.</FFF.Card.Guidance.RadioCommand>
 
-  <!-- EN: Locks only onto enemy creatures in the open (not under a roof), preferring higher combat power, then larger body size. Falls back to inertial guidance if none are found. -->
-  <FFF.Card.Guidance.Imaging>Ne verrouille que les créatures ennemies à découvert (pas sous un toit), en privilégiant la puissance de combat, puis la taille. Se rabat sur le guidage inertiel s'il n'en trouve pas.</FFF.Card.Guidance.Imaging>
+  <!-- EN: Locks only onto enemy creatures in the open (not under a roof), preferring higher combat power, then larger body size. Once locked, it tracks the target as it moves and leads it along its path, until the target dies or hides under a roof. Falls back to inertial guidance if none are found. -->
+  <FFF.Card.Guidance.Imaging>Ne verrouille que les créatures ennemies à découvert (pas sous un toit), en privilégiant la puissance de combat, puis la taille. Une fois la cible verrouillée, il la suit dans ses déplacements et anticipe sa trajectoire, jusqu'à ce qu'elle meure ou s'abrite sous un toit. Se rabat sur le guidage inertiel s'il n'en trouve pas.</FFF.Card.Guidance.Imaging>
 
   <!-- EN: Fire-and-forget: locks onto the largest enemy building, then the largest enemy creature. Falls back to inertial guidance if there are neither. -->
   <FFF.Card.Guidance.ActiveRadar>Tire et oublie : verrouille le plus grand bâtiment ennemi, puis la plus grande créature ennemie. Se rabat sur le guidage inertiel s'il n'y a ni l'un ni l'autre.</FFF.Card.Guidance.ActiveRadar>

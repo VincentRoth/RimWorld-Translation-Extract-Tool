@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {0} was hit by {1}'s air defense but is still flying. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FFF.VF.AerialVehicleHit>{0} : appareil touché par la défense aérienne de {1}, mais toujours en vol.</FFF.VF.AerialVehicleHit>
+
+  <!-- EN: {0} was shot down by {1}'s air defense. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FFF.VF.AerialVehicleDestroyed>{0} : appareil abattu par la défense aérienne de {1}.</FFF.VF.AerialVehicleDestroyed>
+
+  <!-- EN: Shot down by {0}'s air defense. -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.VF.ShotDownReason>Abattu par la défense aérienne de {0}.</FFF.VF.ShotDownReason>
+
+  <!-- EN: Route crosses restricted airspace and will be engaged in flight:\n{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.VF.LaunchAirspaceWarning>La route traverse un espace aérien restreint, l'appareil sera pris pour cible en vol :\n{0}</FFF.VF.LaunchAirspaceWarning>
+
+  <!-- EN: {0} was hit by air defense while landing and is crashing. -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.VF.VehicleLandingIntercepted>{0} : appareil touché par la défense aérienne à l'atterrissage, il s'écrase.</FFF.VF.VehicleLandingIntercepted>
+
+  <!-- EN: Deploy -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.deserters) : à relire -->
+  <FFF.VF.Deploy>Déployer</FFF.VF.Deploy>
+
+  <!-- EN: Set up this vehicle's air defense equipment. Takes {0}. While deployed the vehicle cannot be drafted or moved; stow it first. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.VF.DeployDesc>Mettre en place l'équipement de défense aérienne de ce véhicule. Prend {0}. Une fois l'équipement déployé, le véhicule ne peut être ni mobilisé ni déplacé ; repliez-le d'abord.</FFF.VF.DeployDesc>
+
+  <!-- EN: Stow -->
+  <FFF.VF.Stow>Replier</FFF.VF.Stow>
+
+  <!-- EN: Pack up the air defense equipment so the vehicle can move again. Its radar and weapons go offline at once. -->
+  <!-- Contexte: Description / infobulle -->
+  <FFF.VF.StowDesc>Replier l'équipement de défense aérienne pour que le véhicule puisse de nouveau se déplacer. Son radar et ses armes sont aussitôt mis hors service.</FFF.VF.StowDesc>
+
+  <!-- EN: Stop the vehicle and undraft it first. -->
+  <FFF.VF.DeployNeedsStop>Arrêtez d'abord le véhicule et démobilisez-le.</FFF.VF.DeployNeedsStop>
+
+  <!-- EN: Needs someone in the {0} seat. -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.VF.DeployNeedsOperator>Il faut quelqu'un au poste : {0}.</FFF.VF.DeployNeedsOperator>
+
+  <!-- EN: Deployed: stow the air defense equipment first. -->
+  <FFF.VF.DeployedCannotMove>Déployé : repliez d'abord l'équipement de défense aérienne.</FFF.VF.DeployedCannotMove>
+
+  <!-- EN: Air defense: deployed -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <FFF.VF.StateDeployed>Défense aérienne : déployée</FFF.VF.StateDeployed>
+
+  <!-- EN: Air defense: deploying ({0} left) -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <FFF.VF.StateDeploying>Défense aérienne : déploiement ({0} restant)</FFF.VF.StateDeploying>
+
+  <!-- EN: Air defense: stowed -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FFF.VF.StateStowed>Défense aérienne : repliée</FFF.VF.StateStowed>
+
+  <!-- EN: Air defense weapon: {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <FFF.VF.AirDefenseState>Arme de défense aérienne : {0}</FFF.VF.AirDefenseState>
+
+  <!-- EN: Ammo ({0}) in cargo: {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FFF.VF.AirDefenseAmmo>Munitions ({0}) dans la cargaison : {1}</FFF.VF.AirDefenseAmmo>
+
+</LanguageData>
