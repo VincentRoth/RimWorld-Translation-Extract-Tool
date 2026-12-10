@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <DMSE_Turret_HeavyMortar.comps.CompRefuelable.fuelLabel>Nombre de tirs avant le changement du canon</DMSE_Turret_HeavyMortar.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (officiel) : à relire -->
+  <DMSE_Turret_HeavyMortar.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</DMSE_Turret_HeavyMortar.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs a new reinforced barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMSE_Turret_HeavyMortar.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon renforcé</DMSE_Turret_HeavyMortar.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: heavy mortar -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
+  <DMSE_Turret_HeavyMortar.label>mortier lourd</DMSE_Turret_HeavyMortar.label>
+
+  <!-- EN: A heavy mortar on a wheeled carriage. The gunner hauls mortar shells from nearby stockpiles and loads them, and that round can also be fired past the horizon at a target on the world map: whatever shell is loaded is what flies the long-range shot. Change the shell storage setting to switch shell types. While a world bombardment is under way, the tube stays fixed on the world target bearing and the gunner does not engage local targets. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMSE_Turret_HeavyMortar.description>Un mortier lourd sur affût à roues. Le pointeur va chercher les obus de mortier dans les stocks proches et les charge ; l'obus peut aussi être tiré au-delà de l'horizon sur une cible de la carte du monde : l'obus chargé, quel qu'il soit, est celui du tir à longue portée. Modifiez le réglage de stockage des obus pour changer de type d'obus. Pendant un bombardement sur la carte du monde, le tube reste pointé dans la direction de la cible et le pointeur n'engage pas les cibles locales.</DMSE_Turret_HeavyMortar.description>
+
+  <!-- EN: heavy mortar tube -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
+  <DMSE_Gun_HeavyMortar.label>tube de mortier lourd</DMSE_Gun_HeavyMortar.label>
+
+  <!-- EN: The tube of a heavy mortar. It fires whatever shell the gunner has loaded, and through the fire-control crew it can also strike targets on the world map. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMSE_Gun_HeavyMortar.description>Le tube d'un mortier lourd. Il tire l'obus chargé par le pointeur et, grâce à l'équipe de conduite de tir, peut aussi frapper des cibles sur la carte du monde.</DMSE_Gun_HeavyMortar.description>
+
+  <!-- EN: heavy mortar tube -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
+  <DMSE_Gun_HeavyMortar.verbs.Verb_Shoot.label>tube de mortier lourd</DMSE_Gun_HeavyMortar.verbs.Verb_Shoot.label>
+
+  <!-- EN: departing mortar shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
+  <DMSE_ArtilleryDeparture_HeavyMortar.label>obus de mortier au départ</DMSE_ArtilleryDeparture_HeavyMortar.label>
+
+</LanguageData>
