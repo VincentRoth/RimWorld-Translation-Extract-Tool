@@ -9,6 +9,8 @@ public sealed class ModMeta
     public string PackageId = "";   // minuscule, sans suffixe _steam
     public string Root = "";
     public bool Official;
+    /// <summary>Copie lue dans le miroir SteamCMD (non abonnée).</summary>
+    public bool FromMirror;
     public List<string> Deps = new();
     public List<string> LoadAfter = new();
     public List<string> Folders = new();  // dossiers de chargement calculés
@@ -84,7 +86,21 @@ public sealed class GameEnv
             foreach (var d in Directory.GetDirectories(local)) ScanDir(d, 0);
         if (Directory.Exists(WorkshopDir))
             foreach (var d in Directory.GetDirectories(WorkshopDir)) ScanDir(d, 0);
+        // Miroir SteamCMD (D:\Jeux\Rimworld\Miroir, Update-Miroir.ps1) : source de repli, seulement les packageId
+        // absents du jeu, de Mods\ et du workshop (un mod abonné l'emporte toujours).
+        if (MirrorDir != null && Directory.Exists(MirrorDir))
+        {
+            var known = new HashSet<string>(Index.Select(m => m.PackageId));
+            int before = Index.Count;
+            foreach (var d in Directory.GetDirectories(MirrorDir)) ScanDir(d, 0);
+            var added = Index.Skip(before).Where(m => !known.Contains(m.PackageId)).ToList();
+            Index.RemoveRange(before, Index.Count - before);
+            foreach (var m in added) { m.FromMirror = true; Index.Add(m); }
+        }
     }
+
+    /// <summary>Dossier du miroir (workshop\content\294100 de SteamCMD) ; null pour l'ignorer (--no-mirror).</summary>
+    public string? MirrorDir = @"D:\Jeux\Rimworld\Miroir\mods\steamapps\workshop\content\294100";
 
     void ScanDir(string dir, int depth)
     {
@@ -190,6 +206,11 @@ public sealed class GameEnv
         {
             var d = Path.Combine(WorkshopDir, arg);
             if (Directory.Exists(d)) { var r = Pick(d); if (r != null) return r; }
+            if (MirrorDir != null)
+            {
+                var dm = Path.Combine(MirrorDir, arg);
+                if (Directory.Exists(dm)) { var r = Pick(dm); if (r != null) return r; }
+            }
         }
         var exact = Index.Where(m => m.Name.Equals(arg, StringComparison.OrdinalIgnoreCase)).ToList();
         if (exact.Count == 1 || exact.Count > 1 && (exact.Any(x => x.Official) || exact.Select(x => x.PackageId).Distinct().Count() == 1)) return BestCopy(exact);

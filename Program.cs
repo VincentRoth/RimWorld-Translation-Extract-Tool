@@ -55,6 +55,9 @@ Options :
   --scan-dll           analyser les DLL du mod pour trouver où les clés Keyed sont utilisées
   --game-dir <dossier> dossier RimWorld
   --workshop-dir <d>   dossier workshop\content\294100
+  --mirror-dir <d>     miroir SteamCMD (défaut D:\Jeux\Rimworld\Miroir\mods\steamapps\workshop\content\294100), lu en dernier :
+                       seulement les packageId absents du jeu, de Mods\ et du workshop
+  --no-mirror          ignorer le miroir
 ";
 
     static string ToolDir()
@@ -80,6 +83,7 @@ Options :
         string? fillTm = null, labelTables = null, fillLabels = null, tablesDir = null; string labelFolder = "TerrainDef"; bool tmGlobal = false, relabel = false; int minShare = 3;
         string? fillOfficial = null; bool dryRun = false;
         string? fieldUsage = null, auditKeys = null;
+        string? mirrorDir = null; bool noMirror = false;
         string? exportTodo = null, importSheet = null, sheetFile = null, compareRef = null, refArg = null; int batch = 0;
         for (int i = 0; i < args.Length; i++)
         {
@@ -103,6 +107,8 @@ Options :
                 case "--scan-dll": scanDll = true; break;
                 case "--game-dir": gameDir = Next(); break;
                 case "--workshop-dir": workDir = Next(); break;
+                case "--mirror-dir": mirrorDir = Next(); break;
+                case "--no-mirror": noMirror = true; break;
                 case "--check": checkPath = Next(); break;
                 case "--probe": probe = Next(); break;
                 case "--calibrate": calibrate = Next(); break;
@@ -154,6 +160,7 @@ Options :
         var env = new GameEnv();
         if (gameDir != null) env.GameDir = gameDir;
         if (workDir != null) env.WorkshopDir = workDir;
+        if (noMirror) env.MirrorDir = null; else if (mirrorDir != null) env.MirrorDir = mirrorDir;
         if (version != null) env.Version = version;
         env.Scan();
         if (auditKeys != null) { GameEnv.AssumeAll = true; return AuditKeys.Run(auditKeys, env, Path.Combine(ToolDir(), "out"), lang, placeholder); }
