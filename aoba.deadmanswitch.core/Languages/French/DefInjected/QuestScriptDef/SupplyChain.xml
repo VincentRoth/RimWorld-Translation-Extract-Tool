@@ -31,7 +31,7 @@
   <!-- Conserver tels quels : [issuerFactionName] [asker_nameFull] [categoryLabel] [totalStages] [approxTotalCount] [supplyPurpose] [asker_possessive] [firstCount] [asker_pronoun] [deployMethod] [map_definite] [deadlineDays] [freightWindow] [asker_nameDef] -->
   <DMS_SupplyChain.questDescriptionRules.rulesStrings>
     <li>questDescription-&gt;[asker_nameFull], coordinateur{asker_gender ? : rice} logistique de [issuerFactionName], nous a transmis une demande de ravitaillement à long terme : [categoryLabel]. Il lui faut environ [totalStages] livraisons, soit quelque [approxTotalCount] unités au total, pour [supplyPurpose].\n\nD'après ses chiffres, la première livraison demande environ [firstCount] × [categoryLabel]. Si nous acceptons, [asker_pronoun] va [deployMethod] pour déployer une capsule de fret mobile à [map_definite]. La première livraison doit être chargée et lancée sous [deadlineDays] jours pour ne pas manquer [freightWindow].\n\n[asker_nameDef] nous assure que si la première livraison arrive à temps, les contrats suivants de ce type nous seront proposés en priorité, et qu'une fois toutes les livraisons effectuées, nous serons dédommagés de la différence de prix des marchandises au cours du marché.</li>
-    <li>supplyPurpose-&gt;ravitailler ses garnisons avancées au cours des prochains trimestres</li>
+    <li>supplyPurpose-&gt;ravitailler ses garnisons avancées au cours des prochaines saisons</li>
     <li>supplyPurpose-&gt;combler un déficit de ses stocks planétaires</li>
     <li>supplyPurpose-&gt;ravitailler les avant-postes dispersés le long de son périmètre</li>
     <li>supplyPurpose-&gt;remplacer les réserves perdues lors de l'embuscade d'un convoi</li>
