@@ -1,17 +1,17 @@
 ﻿Mod : More Archotech Garbage (Continued) [zal.morearchotechgarbage]  — version jeu 1.7
-Entrées defs : 953, Keyed : 4
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Furniture Expanded, Vanilla Furniture Expanded - Farming, Vanilla Fishing Expanded, Alpha Bees, Various Space Ship Chunk (Continued), Dubs Bad Hygiene, Vanilla Cooking Expanded, Vanilla Expanded Framework, Save Our Ship 2, Adaptive Storage Framework, Vanilla Genetics Expanded, Vanilla Furniture Expanded - Art, Vanilla Furniture Expanded - Power, Vanilla Furniture Expanded - Security, More Utility Packs (Continued), Rimsential - Spaceports (Continued), Medical System Expansion 2, VFE Insectoids Equipment, Gene Ripper, Proximity (Continued), Vanilla Brewing Expanded, Vanilla Ideology Expanded - Memes and Structures, Vanilla Factions Expanded - Settlers, Vanilla Cooking Expanded - Sushi, Vanilla Cooking Expanded - Stews
+Entrées defs : 953, Keyed : 8
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Furniture Expanded, Vanilla Furniture Expanded - Farming, Vanilla Fishing Expanded, Alpha Bees, Various Space Ship Chunk (Continued), Doors Expanded, Dubs Bad Hygiene, LWM's Deep Storage, Vanilla Cooking Expanded, Vanilla Expanded Framework, Save Our Ship 2, Adaptive Storage Framework, Vanilla Genetics Expanded, Vanilla Furniture Expanded - Art, Vanilla Furniture Expanded - Power, Vanilla Furniture Expanded - Security, More Utility Packs (Continued), Rimsential - Spaceports (Continued), Medical System Expansion 2, VFE Insectoids Equipment, Gene Ripper, Gene Ripper, [SYR] Metallic Batteries, Proximity (Continued), Simple Utilities: Fridge, Vanilla Brewing Expanded, Vanilla Ideology Expanded - Memes and Structures, Vanilla Factions Expanded - Settlers, Vanilla Cooking Expanded - Sushi, Vanilla Cooking Expanded - Stews
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 10
 Note :   touché : Alpha Animals [sarg.alphaanimals] (151 def(s), xpath : AA_AcanthamoebaGiganteaSmall)
 Note :   touché : Vanilla Animals Expanded [vanillaexpanded.vanillaanimalsexpanded] (63 def(s), xpath : AEXP_Coyote)
 Note :   touché : Vanilla Factions Expanded - Insectoids 2 [oskarpotocki.vfe.insectoid2] (24 def(s), xpath : VFEI2_Acidspitter)
+Note :   touché : Vanilla Ranching Expanded [vanillaexpanded.ranching] (17 def(s), xpath : VRE_Collie)
 Note :   touché : Vanilla Ideology Expanded - Dryads [vanillaexpanded.ideo.dryads] (14 def(s), xpath : VDE_AwakenedDryad_Carrier)
 Note :   touché : ReGrowth 2 [regrowth.botr.core] (12 def(s), xpath : RG_Dodo)
 Note :   touché : Vanilla Animals Expanded — Endangered [vanillaexpanded.vaeendandext] (11 def(s), xpath : AEXP_BlackFootedFerret)
 Note :   touché : Vanilla Animals Expanded — Waste Animals [vanillaexpanded.vaewaste] (11 def(s), xpath : VAEWaste_Hydra)
 Note :   touché : Vanilla Animals Expanded — Royal Animals [vanillaexpanded.vaeroy] (9 def(s), xpath : VAERoy_AngoraRabbit)
 Note :   touché : Dryads & Gauranlen Trees Rework + Vanilla Ideology Expanded - Dryads: Compatibility - Greater Dryads [redmattis.dryads.greater] (9 def(s), xpath : DVE_GreaterDryad_Clawer)
-Note :   touché : Alpha Biomes [sarg.alphabiomes] (8 def(s), xpath : AB_Slimefish)
 Note : Defs du mod : 949 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 559 entrées en plus du mod seul
 Note :   aucune clé modifiée sur les defs des mods touchés
@@ -35,6 +35,31 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
   Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
+  LWM's Deep Storage/Compatibility_a_CombatExended.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Cannibal_And_Insect_Meals.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Cosmic_Horrors.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Dubs_Bad_Hygiene.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Dubs_Rimatomics.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Equiums.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_FertileFields.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_FishIndustry.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Kaiser_Armory.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Reich_Armory.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_RimCuisine.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_RimCuisine2.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_RimOverhaul.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_RoM-Bones.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_SimpleConcrete.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_SlightlyMoreRealisticWoolProduction.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_SlightlyMoreRealisticWoolProductionRevived.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_SparklingWorlds.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_StockpileForDisaster.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_SurvivalTools.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_ToolsFramework.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_VanillaCookingExpanded.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_VGP_Garden_Fabrics.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_VGP_Vegetable_Garden.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Westerado.xml: LWM.DeepStorage.PatchMessage
   ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/JoyGiverDef[defName="RG_BatheJoyGiver"]/baseChance
   ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationModOption
   ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_SmartFarming
@@ -45,6 +70,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/BeautyOutdoors
   ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_SnowOnWalls
   ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_Puddles
+  ReGrowth 2/TundraCotton_MO.xml: MedievalOverhaul.PatchOperation_ToggleSettings
 
 == Types de def introuvables (DLL absente ?) ==
   VCE_Fishing.BiomeTempDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
@@ -57,10 +83,10 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
   VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  AlphaMemes.RanchAnimalsDef (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
   VanillaPsycastsExpanded.PsycasterPathDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
   VSEWW.RewardDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
   VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
-  FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
       22  ProximityDefs.ProxHediff
@@ -72,12 +98,13 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
       22  ProcessDef.messageIfRainingWarning
       22  ProcessDef.messageIfRaining
        2  ThingDef.replaceTags
+       2  SubSoundDef.name
        1  CompProperties_ThoughtEffecter.thoughtDef
        1  CompProperties_ThoughtEffecter.thoughtDefWhenSuffering
        1  BuildingProperties.storageGroupTag
 
 == Avertissements ==
-  Mods actifs touchés par les patchs : 24, seuls les 10 plus touchés sont chargés (xpath trop général ?)
+  Mods actifs touchés par les patchs : 25, seuls les 10 plus touchés sont chargés (xpath trop général ?)
   ParentName introuvable : BodyPartBionicBaseADS (def ThingDef/BionicLegAnimal)
   ParentName introuvable : BodyPartBionicBaseADS (def ThingDef/BionicPawAnimal)
   ParentName introuvable : addedPartAnimal (def HediffDef/BionicPawAnimal)
@@ -121,10 +148,8 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : CyberNetProsthetic (def ThingDef/CyberNetProsthetic_Subsegment)
   ParentName introuvable : CyberNetSurgery (def RecipeDef/CyberNetSurgery_Subsegment)
   ParentName introuvable : ArchotechBase (def ThingDef/BodyPartAchotech_Limb)
-  ParentName introuvable : AbstractHeronDoorBase (def ThingDef/PH_MAG_DoorDouble)
-  ParentName introuvable : AbstractHeronDoorBase (def ThingDef/PH_MAG_DoorTriple)
+  ParentName introuvable : FridgeBase (def ThingDef/LWM_DS_RimFridge_Refrigerator)
   ParentName introuvable : LWM_DeepStorage (def ThingDef/MAG_LWM_BoxOne)
-  ParentName introuvable : LWM_DeepStorage (def ThingDef/LWM_RB_BeeRack)
   Passes « toutes conditions sauf » limitées à 12 : lwm.deepstorage.patched [non installé] et les suivants non essayés
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_VenomSpit)
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackScarab)

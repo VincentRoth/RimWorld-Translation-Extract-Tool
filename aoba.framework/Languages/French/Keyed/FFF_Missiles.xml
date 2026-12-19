@@ -397,9 +397,9 @@
   <!-- Conserver tels quels : {0} {1} {2} {3} -->
   <FFF.BVR.World.TrackInspect>Destination : {0}\nArrivée estimée : {1}\nÉtat : {2}\nTentatives d'interception : {3}</FFF.BVR.World.TrackInspect>
 
-  <!-- EN: World search radius: {0} tiles (before target modifiers) -->
+  <!-- EN: World search radius: {0} tiles -->
   <!-- Conserver tels quels : {0} -->
-  <FFF.BVR.World.RadarRange>Rayon de veille mondial : {0} cases (avant modificateurs de la cible)</FFF.BVR.World.RadarRange>
+  <FFF.BVR.World.RadarRange>Rayon de veille mondial : {0} cases</FFF.BVR.World.RadarRange>
 
   <!-- EN: Effective radius: {0} tiles -->
   <!-- Conserver tels quels : {0} -->
@@ -650,10 +650,10 @@
   <!-- EN: Show jamming ring -->
   <FFF.EW.Jammer.ShowRing>Afficher le cercle de brouillage</FFF.EW.Jammer.ShowRing>
 
-  <!-- EN: Jamming radius {0} tiles (red ring on the world map). Jump to this colony on the world map. -->
+  <!-- EN: Jamming radius {0} tiles. Jump to this colony on the world map. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
-  <FFF.EW.Jammer.ShowRingDesc>Rayon de brouillage {0} cases (cercle rouge sur la carte du monde). Aller à cette colonie sur la carte du monde.</FFF.EW.Jammer.ShowRingDesc>
+  <FFF.EW.Jammer.ShowRingDesc>Rayon de brouillage {0} cases. Aller à cette colonie sur la carte du monde.</FFF.EW.Jammer.ShowRingDesc>
 
   <!-- EN: {0} lost its seeker to jamming and will fall on inertial guidance. -->
   <!-- Conserver tels quels : {0} -->
@@ -872,10 +872,10 @@
   <!-- EN: fire SAM -->
   <FFF.ManPortableSAM.Fire>tirer un sol-air</FFF.ManPortableSAM.Fire>
 
-  <!-- EN: Lock onto an incoming threat on this map, either one your radar network is tracking or a missile already in its final dive, and fire a light surface-to-air missile at it. The wielder stands still while locking on; no fire-control channel is used.\n\nMissiles loaded: {0} -->
+  <!-- EN: Lock onto an incoming threat on this map and fire a light surface-to-air missile at it. The wielder stands still while locking on; no fire-control channel is used.\n\nMissiles loaded: {0} -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
-  <FFF.ManPortableSAM.FireDesc>Verrouiller une menace en approche sur cette carte, suivie par votre réseau radar ou déjà en piqué final, et tirer sur elle un missile sol-air léger. Le tireur reste immobile pendant le verrouillage ; aucun canal de conduite de tir n'est utilisé.\n\nMissiles chargés : {0}</FFF.ManPortableSAM.FireDesc>
+  <FFF.ManPortableSAM.FireDesc>Verrouiller une menace en approche sur cette carte et tirer sur elle un missile sol-air léger. Le tireur reste immobile pendant le verrouillage ; aucun canal de conduite de tir n'est utilisé.\n\nMissiles chargés : {0}</FFF.ManPortableSAM.FireDesc>
 
   <!-- EN: No incoming threat in range: nothing tracked by radar and no missile in its final dive. -->
   <FFF.ManPortableSAM.NoTargets>Aucune menace en approche à portée : rien de suivi par radar et aucun missile en piqué final.</FFF.ManPortableSAM.NoTargets>
@@ -927,6 +927,13 @@
   <!-- EN: Size class -->
   <FFF.Card.SizeClass>Classe de taille</FFF.Card.SizeClass>
 
+  <!-- EN: Air-launchable -->
+  <FFF.Card.AirLaunchable>Tir depuis un aéronef</FFF.Card.AirLaunchable>
+
+  <!-- EN: Whether this missile can be mounted on an aircraft hardpoint and launched from the air. The hardpoint must also accept this missile. -->
+  <!-- Contexte: Description / infobulle -->
+  <FFF.Card.AirLaunchableDesc>Indique si ce missile peut être monté sur un point d'emport d'aéronef et tiré en vol. Le point d'emport doit aussi accepter ce missile.</FFF.Card.AirLaunchableDesc>
+
   <!-- EN: Launch mode -->
   <FFF.Card.LaunchMode>Mode de lancement</FFF.Card.LaunchMode>
 
@@ -946,9 +953,9 @@
   <!-- EN: Launch platforms -->
   <FFF.Card.Platforms>Plateformes de lancement</FFF.Card.Platforms>
 
-  <!-- EN: Launch platforms that can load this missile, based on each platform's fixed storage settings. Click the links below to view them. -->
+  <!-- EN: Launch platforms that can load this missile. Click the links below to view them. -->
   <!-- Contexte: Description / infobulle -->
-  <FFF.Card.PlatformsDesc>Plateformes de lancement qui peuvent charger ce missile, selon les réglages de stockage fixes de chacune. Cliquez sur les liens ci-dessous pour les afficher.</FFF.Card.PlatformsDesc>
+  <FFF.Card.PlatformsDesc>Plateformes de lancement qui peuvent charger ce missile. Cliquez sur les liens ci-dessous pour les afficher.</FFF.Card.PlatformsDesc>
 
   <!-- EN: Configured on -->
   <FFF.Card.Customize>Configuré sur</FFF.Card.Customize>
@@ -1024,9 +1031,9 @@
   <!-- EN: Payload capacity N -->
   <FFF.Card.PayloadCapacity>Capacité de charge utile N</FFF.Card.PayloadCapacity>
 
-  <!-- EN: Set by the body. The area, count and strength of every warhead and payload effect scale with N (for example, an incendiary warhead ignites everything within N cells), so the same part is stronger on a bigger body. -->
+  <!-- EN: Set by the body. The area, count and strength of every warhead and payload effect scale with N, so the same part is stronger on a bigger body. -->
   <!-- Contexte: Description / infobulle -->
-  <FFF.Card.PayloadCapacityDesc>Fixée par le corps. La zone, le nombre et la puissance de chaque effet d'ogive et de charge utile augmentent avec N (par exemple, une ogive incendiaire enflamme tout dans un rayon de N cases) : la même pièce est donc plus puissante sur un corps plus gros.</FFF.Card.PayloadCapacityDesc>
+  <FFF.Card.PayloadCapacityDesc>Fixée par le corps. La zone, le nombre et la puissance de chaque effet d'ogive et de charge utile augmentent avec N : la même pièce est donc plus puissante sur un corps plus gros.</FFF.Card.PayloadCapacityDesc>
 
   <!-- EN: Missiles that penetrate thick roofs breach the rock before detonating, and their seekers also lock onto targets under thick roofs. Other missiles that hit a thick roof only explode on the rock surface. -->
   <!-- Contexte: Description / infobulle -->
@@ -1035,9 +1042,9 @@
   <!-- EN: No guidance -->
   <FFF.Card.NoGuidance>Aucun guidage</FFF.Card.NoGuidance>
 
-  <!-- EN: With terminal guidance, how many times the missile can correct its impact point to the target's new position in flight (body base count plus seeker bonus). When they run out, it flies to the last known position and misses if the target has left. -->
+  <!-- EN: With terminal guidance, how many times the missile can correct its impact point to the target's new position in flight. When they run out, it flies to the last known position and misses if the target has left. -->
   <!-- Contexte: Description / infobulle -->
-  <FFF.Card.TerminalUpdatesDesc>Avec un guidage terminal, nombre de fois où le missile peut corriger en vol son point d'impact sur la nouvelle position de la cible (nombre de base du corps plus bonus de l'autodirecteur). Une fois épuisées, il vole vers la dernière position connue et manque la cible si elle est partie.</FFF.Card.TerminalUpdatesDesc>
+  <FFF.Card.TerminalUpdatesDesc>Avec un guidage terminal, nombre de fois où le missile peut corriger en vol son point d'impact sur la nouvelle position de la cible. Une fois épuisées, il vole vers la dernière position connue et manque la cible si elle est partie.</FFF.Card.TerminalUpdatesDesc>
 
   <!-- EN: Fire-control channels the missile occupies for the whole flight. Only radio command, fire-control radar and TV guidance need continuous ground support. Autonomous seekers and preset guidance use none. Ballistic missiles use 2 channels each, others use 1; TV guidance adds 1 more. -->
   <!-- Contexte: Description / infobulle -->
@@ -1083,21 +1090,21 @@
   <!-- EN: Intercept hit factor -->
   <FFF.Card.Intercept>Facteur de réussite d'interception</FFF.Card.Intercept>
 
-  <!-- EN: When fired as an interceptor, this multiplies the hit chance computed by the fire-control radar (on both the map and the world map). -->
+  <!-- EN: When fired as an interceptor, this multiplies the hit chance computed by the fire-control radar. -->
   <!-- Contexte: Description / infobulle -->
-  <FFF.Card.InterceptDesc>Tiré comme intercepteur, multiplie la probabilité de toucher calculée par le radar de conduite de tir (sur la carte comme sur la carte du monde).</FFF.Card.InterceptDesc>
+  <FFF.Card.InterceptDesc>Tiré comme intercepteur, multiplie la probabilité de toucher calculée par le radar de conduite de tir.</FFF.Card.InterceptDesc>
 
   <!-- EN: Warhead bonus: hit chance +{0} -->
   <!-- Conserver tels quels : {0} -->
   <FFF.Card.InterceptBonus>Bonus d'ogive : chance de toucher +{0}</FFF.Card.InterceptBonus>
 
-  <!-- EN: Extra intercept rolls: {0} (can hit other targets in the same wave) -->
+  <!-- EN: Extra intercept rolls: {0} -->
   <!-- Conserver tels quels : {0} -->
-  <FFF.Card.InterceptRolls>Jets d'interception supplémentaires : {0} (peuvent toucher d'autres cibles de la même vague)</FFF.Card.InterceptRolls>
+  <FFF.Card.InterceptRolls>Jets d'interception supplémentaires : {0}</FFF.Card.InterceptRolls>
 
-  <!-- EN: Multiplies the detection range level of the world-map track. Above 1, the missile is detected earlier and draws air defenses that use threat assessment (a decoy). Below 1, it is detected later (penetration). -->
+  <!-- EN: Multiplies the detection range level of the world-map track. Above 1, the missile is detected earlier and draws air defenses that use threat assessment. Below 1, it is detected later. -->
   <!-- Contexte: Description / infobulle -->
-  <FFF.Card.SignatureDesc>Multiplie le niveau de portée de détection de la trace sur la carte du monde. Au-dessus de 1, le missile est détecté plus tôt et attire les défenses aériennes qui évaluent la menace (leurre). En dessous de 1, il est détecté plus tard (pénétration).</FFF.Card.SignatureDesc>
+  <FFF.Card.SignatureDesc>Multiplie le niveau de portée de détection de la trace sur la carte du monde. Au-dessus de 1, le missile est détecté plus tôt et attire les défenses aériennes qui évaluent la menace. En dessous de 1, il est détecté plus tard.</FFF.Card.SignatureDesc>
 
   <!-- EN: Chaff charges and jamming strength. On the world map, a charge is used whenever enemy fire control locks on, with a {0} chance to break the lock and delay the next one. Charges are not replenished in flight. When intercepted on a map, the enemy hit chance is reduced by {1}. -->
   <!-- Contexte: Description / infobulle -->
@@ -1121,17 +1128,17 @@
   <!-- Conserver tels quels : {0} {1} -->
   <FFF.Card.NGroup>N = {0} ({1})</FFF.Card.NGroup>
 
-  <!-- EN: When used as an interceptor, hit chance +{0} (N × 5%). No extra effect against ground targets. -->
+  <!-- EN: When used as an interceptor, hit chance +{0}. No extra effect against ground targets. -->
   <!-- Conserver tels quels : {0} -->
-  <FFF.Card.Warhead.ContinuousRod>Utilisée comme intercepteur, chance de toucher +{0} (N × 5 %). Aucun effet supplémentaire contre les cibles au sol.</FFF.Card.Warhead.ContinuousRod>
+  <FFF.Card.Warhead.ContinuousRod>Utilisée comme intercepteur, chance de toucher +{0}. Aucun effet supplémentaire contre les cibles au sol.</FFF.Card.Warhead.ContinuousRod>
 
-  <!-- EN: Range +{0} tiles (N × 2). No extra effect at the impact point. -->
+  <!-- EN: Range +{0} tiles. No extra effect at the impact point. -->
   <!-- Conserver tels quels : {0} -->
-  <FFF.Card.Warhead.ExtendedFuel>Portée +{0} cases (N × 2). Aucun effet supplémentaire au point d'impact.</FFF.Card.Warhead.ExtendedFuel>
+  <FFF.Card.Warhead.ExtendedFuel>Portée +{0} cases. Aucun effet supplémentaire au point d'impact.</FFF.Card.Warhead.ExtendedFuel>
 
-  <!-- EN: Against ground targets: an extra blast with radius {0} and {1} damage at the impact point. As an interceptor: {2} extra independent intercept rolls (N ÷ 5, rounded down) that can hit other targets in the same wave. -->
+  <!-- EN: Against ground targets: an extra blast with radius {0} and {1} damage at the impact point. As an interceptor: {2} extra independent intercept rolls that can hit other targets in the same wave. -->
   <!-- Conserver tels quels : {0} {1} {2} -->
-  <FFF.Card.Warhead.Airburst>Contre des cibles au sol : une explosion supplémentaire de rayon {0} et {1} dégâts au point d'impact. Comme intercepteur : {2} jets d'interception indépendants supplémentaires (N ÷ 5, arrondi à l'inférieur) qui peuvent toucher d'autres cibles de la même vague.</FFF.Card.Warhead.Airburst>
+  <FFF.Card.Warhead.Airburst>Contre des cibles au sol : une explosion supplémentaire de rayon {0} et {1} dégâts au point d'impact. Comme intercepteur : {2} jets d'interception indépendants supplémentaires qui peuvent toucher d'autres cibles de la même vague.</FFF.Card.Warhead.Airburst>
 
   <!-- EN: Penetrates thick roofs and locks onto targets under them. After the main blast, an extra blast with radius 2 and {0} damage hits the impact point. -->
   <!-- Conserver tels quels : {0} -->
@@ -1233,8 +1240,8 @@
   <!-- EN: Does not search for targets: impacts scatter randomly around the center of the target map and never lock onto buildings or creatures. -->
   <FFF.Card.Guidance.Inertial>Ne cherche pas de cible : les impacts se dispersent au hasard autour du centre de la carte visée et ne verrouillent jamais de bâtiment ni de créature.</FFF.Card.Guidance.Inertial>
 
-  <!-- EN: Locks onto the active enemy radar with the highest power level (ties go to the one drawing more power). Purely passive warning equipment is ignored. -->
-  <FFF.Card.Guidance.AntiRadiation>Verrouille le radar ennemi actif qui a le niveau de puissance le plus élevé (à égalité, celui qui consomme le plus). Les équipements d'alerte purement passifs sont ignorés.</FFF.Card.Guidance.AntiRadiation>
+  <!-- EN: Locks onto the active enemy radar with the highest power level. Purely passive warning equipment is ignored. -->
+  <FFF.Card.Guidance.AntiRadiation>Verrouille le radar ennemi actif qui a le niveau de puissance le plus élevé. Les équipements d'alerte purement passifs sont ignorés.</FFF.Card.Guidance.AntiRadiation>
 
   <!-- EN: With no active radar, it targets the powered enemy building drawing the most electricity, then falls back to inertial guidance. -->
   <FFF.Card.Guidance.AntiRadiationFallback>Sans radar actif, il vise le bâtiment ennemi alimenté qui consomme le plus d'électricité, puis se rabat sur le guidage inertiel.</FFF.Card.Guidance.AntiRadiationFallback>
@@ -1242,9 +1249,9 @@
   <!-- EN: With no active radar, it does not pick another target. With loitering flight control it can wait overhead until a radar switches on. -->
   <FFF.Card.Guidance.AntiRadiationNoFallback>Sans radar actif, il ne choisit pas d'autre cible. Avec un contrôle de vol rôdeur, il peut attendre au-dessus de la zone qu'un radar s'allume.</FFF.Card.Guidance.AntiRadiationNoFallback>
 
-  <!-- EN: Locks onto the hottest indoor room at least {0} warmer than outdoors. Otherwise it targets the largest creature (wild animals included, the attacker and its allies excluded). If there is neither, it falls back to inertial guidance. -->
+  <!-- EN: Locks onto the hottest indoor room at least {0} warmer than outdoors. Otherwise it targets the largest creature. If there is neither, it falls back to inertial guidance. -->
   <!-- Conserver tels quels : {0} -->
-  <FFF.Card.Guidance.HeatSource>Verrouille la pièce intérieure la plus chaude, d'au moins {0} de plus qu'à l'extérieur. Sinon, il vise la plus grande créature (animaux sauvages compris, attaquant et alliés exclus). S'il n'y en a pas, il se rabat sur le guidage inertiel.</FFF.Card.Guidance.HeatSource>
+  <FFF.Card.Guidance.HeatSource>Verrouille la pièce intérieure la plus chaude, d'au moins {0} de plus qu'à l'extérieur. Sinon, il vise la plus grande créature. S'il n'y en a pas, il se rabat sur le guidage inertiel.</FFF.Card.Guidance.HeatSource>
 
   <!-- EN: Locks onto the powered enemy building drawing the most electricity. Falls back to inertial guidance if nothing is powered. -->
   <FFF.Card.Guidance.ElectromagneticSignal>Verrouille le bâtiment ennemi alimenté qui consomme le plus d'électricité. Se rabat sur le guidage inertiel si rien n'est alimenté.</FFF.Card.Guidance.ElectromagneticSignal>
@@ -1263,15 +1270,15 @@
   <!-- Limite: ~191 car. (EN: 145) max=191 -->
   <FFF.Card.Guidance.RadioCommand>La station au sol envoie des corrections en continu. Contre les cibles au sol, il vise en inertiel. Occupe un canal de conduite de tir pendant tout le vol.</FFF.Card.Guidance.RadioCommand>
 
-  <!-- EN: Locks only onto enemy creatures in the open (not under a roof), preferring higher combat power, then larger body size. Once locked, it tracks the target as it moves and leads it along its path, until the target dies or hides under a roof. Falls back to inertial guidance if none are found. -->
-  <FFF.Card.Guidance.Imaging>Ne verrouille que les créatures ennemies à découvert (pas sous un toit), en privilégiant la puissance de combat, puis la taille. Une fois la cible verrouillée, il la suit dans ses déplacements et anticipe sa trajectoire, jusqu'à ce qu'elle meure ou s'abrite sous un toit. Se rabat sur le guidage inertiel s'il n'en trouve pas.</FFF.Card.Guidance.Imaging>
+  <!-- EN: Locks only onto enemy creatures in the open, preferring higher combat power, then larger body size. Once locked, it tracks the target as it moves and leads it along its path, until the target dies or hides under a roof. Falls back to inertial guidance if none are found. -->
+  <FFF.Card.Guidance.Imaging>Ne verrouille que les créatures ennemies à découvert, en privilégiant la puissance de combat, puis la taille. Une fois la cible verrouillée, il la suit dans ses déplacements et anticipe sa trajectoire, jusqu'à ce qu'elle meure ou s'abrite sous un toit. Se rabat sur le guidage inertiel s'il n'en trouve pas.</FFF.Card.Guidance.Imaging>
 
   <!-- EN: Fire-and-forget: locks onto the largest enemy building, then the largest enemy creature. Falls back to inertial guidance if there are neither. -->
   <FFF.Card.Guidance.ActiveRadar>Tire et oublie : verrouille le plus grand bâtiment ennemi, puis la plus grande créature ennemie. Se rabat sur le guidage inertiel s'il n'y a ni l'un ni l'autre.</FFF.Card.Guidance.ActiveRadar>
 
-  <!-- EN: Built for moving targets on the world map (ships, mobile bases): the flight path corrects more often, with {0} extra terminal updates. On arrival it hits the toughest enemy building first, then the largest enemy creature. -->
+  <!-- EN: Built for moving targets on the world map: the flight path corrects more often, with {0} extra terminal updates. On arrival it hits the toughest enemy building first, then the largest enemy creature. -->
   <!-- Conserver tels quels : {0} -->
-  <FFF.Card.Guidance.AntiShip>Conçu pour les cibles mobiles de la carte du monde (navires, bases mobiles) : la trajectoire est corrigée plus souvent, avec {0} mises à jour terminales supplémentaires. À l'arrivée, il frappe d'abord le bâtiment ennemi le plus solide, puis la plus grande créature ennemie.</FFF.Card.Guidance.AntiShip>
+  <FFF.Card.Guidance.AntiShip>Conçu pour les cibles mobiles de la carte du monde : la trajectoire est corrigée plus souvent, avec {0} mises à jour terminales supplémentaires. À l'arrivée, il frappe d'abord le bâtiment ennemi le plus solide, puis la plus grande créature ennemie.</FFF.Card.Guidance.AntiShip>
 
   <!-- EN: Part slot -->
   <FFF.Card.PartSlot>Emplacement de pièce</FFF.Card.PartSlot>
@@ -1283,9 +1290,9 @@
   <!-- EN: Compatible bodies -->
   <FFF.Card.CompatibleBodies>Corps compatibles</FFF.Card.CompatibleBodies>
 
-  <!-- EN: Missile bodies that can take this part (they must have the matching slot). Click the links below to view them. -->
+  <!-- EN: Missile bodies that can take this part. Click the links below to view them. -->
   <!-- Contexte: Description / infobulle -->
-  <FFF.Card.CompatibleBodiesDesc>Corps de missiles qui peuvent recevoir cette pièce (ils doivent avoir l'emplacement correspondant). Cliquez sur les liens ci-dessous pour les afficher.</FFF.Card.CompatibleBodiesDesc>
+  <FFF.Card.CompatibleBodiesDesc>Corps de missiles qui peuvent recevoir cette pièce. Cliquez sur les liens ci-dessous pour les afficher.</FFF.Card.CompatibleBodiesDesc>
 
   <!-- EN: Loitering munitions only. -->
   <FFF.Card.RequiresLoitering>Munitions rôdeuses uniquement.</FFF.Card.RequiresLoitering>
@@ -1454,9 +1461,9 @@
   <!-- Conserver tels quels : {0} {1} {2} -->
   <FFF.Strike.NotEnoughChannelsRelease>Canaux de guidage insuffisants : {0} libres, {1} nécessaires ; le prochain se libère dans {2}</FFF.Strike.NotEnoughChannelsRelease>
 
-  <!-- EN: {0} launcher(s) not ready (unpowered, switched off, unmanned or reloading) -->
+  <!-- EN: {0} launcher(s) not ready -->
   <!-- Conserver tels quels : {0} -->
-  <FFF.Strike.PlatformsNotReady>{0} lanceur(s) pas prêt(s) (sans courant, éteint(s), sans servant ou en rechargement)</FFF.Strike.PlatformsNotReady>
+  <FFF.Strike.PlatformsNotReady>{0} lanceur(s) pas prêt(s)</FFF.Strike.PlatformsNotReady>
 
   <!-- EN: the missile is no longer in its launcher -->
   <FFF.Strike.Skip.RoundGone>le missile n'est plus dans son lanceur</FFF.Strike.Skip.RoundGone>
@@ -1553,8 +1560,8 @@
   <!-- Conserver tels quels : {0} -->
   <FFF.Strike.Plan.WaveRoundLimit>Limite par vague : {0} missiles</FFF.Strike.Plan.WaveRoundLimit>
 
-  <!-- EN: This site has no map yet. The first missile to arrive generates it, and the site's own air defense, with fully loaded SAMs, then engages the missiles still in flight. -->
-  <FFF.Strike.Plan.SiteWarning>Ce site n'a pas encore de carte. Le premier missile à arriver la génère, puis la défense aérienne du site, avec ses lanceurs sol-air pleinement chargés, engage les missiles encore en vol.</FFF.Strike.Plan.SiteWarning>
+  <!-- EN: This site has no map yet. The first missile to arrive generates it, and the site's own air defense then engages the missiles still in flight. -->
+  <FFF.Strike.Plan.SiteWarning>Ce site n'a pas encore de carte. Le premier missile à arriver la génère, puis la défense aérienne du site engage les missiles encore en vol.</FFF.Strike.Plan.SiteWarning>
 
   <!-- EN: Available missiles: {0} -->
   <!-- Conserver tels quels : {0} -->
@@ -1815,9 +1822,9 @@
   <!-- EN: Timed -->
   <FFF.Strike.Plan.AutoFire>Minuté</FFF.Strike.Plan.AutoFire>
 
-  <!-- EN: Timed launch: fire this wave automatically when its turn comes, but only once it would arrive after the earlier waves (plus a short gap). -->
+  <!-- EN: Timed launch: fire this wave automatically when its turn comes, but only once it would arrive after the earlier waves. -->
   <!-- Contexte: Infobulle -->
-  <FFF.Strike.Plan.AutoFireTip>Lancement minuté : tirer automatiquement cette vague quand vient son tour, mais seulement si elle arrive après les vagues précédentes (plus un court intervalle).</FFF.Strike.Plan.AutoFireTip>
+  <FFF.Strike.Plan.AutoFireTip>Lancement minuté : tirer automatiquement cette vague quand vient son tour, mais seulement si elle arrive après les vagues précédentes.</FFF.Strike.Plan.AutoFireTip>
 
   <!-- EN: {0}: timed launch of wave {1}. -->
   <!-- Contexte: Message affiché en haut à gauche -->
@@ -1845,9 +1852,9 @@
   <!-- Conserver tels quels : {0} -->
   <FFF.Strike.MissionDefault>Mission de frappe n° {0}</FFF.Strike.MissionDefault>
 
-  <!-- EN: Rename this strike mission (you can roll a random name). -->
+  <!-- EN: Rename this strike mission. -->
   <!-- Contexte: Infobulle -->
-  <FFF.Strike.RenameTip>Renommer cette mission de frappe (vous pouvez tirer un nom au hasard).</FFF.Strike.RenameTip>
+  <FFF.Strike.RenameTip>Renommer cette mission de frappe.</FFF.Strike.RenameTip>
 
   <!-- EN: Guidance channels per missile: {0} -->
   <!-- Conserver tels quels : {0} -->
@@ -1879,8 +1886,8 @@
   <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
   <FFF.UI.ActiveConfig>Utilisée actuellement</FFF.UI.ActiveConfig>
 
-  <!-- EN: Pending assembly: not yet active -->
-  <FFF.UI.PendingConfig>Assemblage en attente : pas encore actif</FFF.UI.PendingConfig>
+  <!-- EN: Configuration pending assembly -->
+  <FFF.UI.PendingConfig>Configuration en attente d'assemblage</FFF.UI.PendingConfig>
 
   <!-- EN: Damage -->
   <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
@@ -1899,8 +1906,8 @@
   <!-- EN: No missiles can be assigned. Review unavailable missiles below; some may be reserved by another mission. -->
   <FFF.UI.NoAvailableMissiles>Aucun missile ne peut être attribué. Consultez les missiles indisponibles ci-dessous ; certains peuvent être réservés par une autre mission.</FFF.UI.NoAvailableMissiles>
 
-  <!-- EN: Allow partial launch: fire only missiles that are ready (also Shift-click) -->
-  <FFF.UI.AllowPartialFire>Autoriser le lancement partiel : ne tirer que les missiles prêts (ou Maj-clic)</FFF.UI.AllowPartialFire>
+  <!-- EN: Allow partial launch: fire only missiles that are ready -->
+  <FFF.UI.AllowPartialFire>Autoriser le lancement partiel : ne tirer que les missiles prêts</FFF.UI.AllowPartialFire>
 
   <!-- EN: ▸ Full performance after assembly -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
@@ -1924,8 +1931,8 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
   <FFF.MissileBase.NextFireIn>Prochaine frappe de missiles dans : {0}</FFF.MissileBase.NextFireIn>
 
-  <!-- EN: Position detected (local map under observation) -->
-  <FFF.MissileBase.LocalMonitoring>Position détectée (carte sous observation)</FFF.MissileBase.LocalMonitoring>
+  <!-- EN: Position detected -->
+  <FFF.MissileBase.LocalMonitoring>Position détectée</FFF.MissileBase.LocalMonitoring>
 
   <!-- EN: Position relocating in: {0} -->
   <!-- Conserver tels quels : {0} -->
@@ -1994,9 +2001,9 @@
   <!-- Conserver tels quels : {0} {3} {2} {1} -->
   <FFF.FieldLaunchSite.SpawnedLetter>{0} a déployé une position de lancement de missiles de campagne à {3} cases au {2} de {1}. Ses lanceurs peuvent frapper votre colonie ; des capsules de ravitaillement nourriront sa garnison tant que ses radars fonctionnent.\n\nDétruisez tous les radars de conduite de tir pour la neutraliser ; mettre hors service tous ses radars coupe aussi son ravitaillement.</FFF.FieldLaunchSite.SpawnedLetter>
 
-  <!-- EN: Your pawns have arrived at an enemy missile position. Acoustic mirrors listen for aircraft while a hand-aimed fire-control radar and launch rails send out slow pulsejet loitering munitions. Destroy its fire-control radar to neutralize it; the radar stops firing if its crew or its wood-fired generators are lost. If you retreat with a fire-control radar still standing, the enemy will rebuild its defenses and you cannot return for a while. -->
+  <!-- EN: Your pawns have arrived at a legacy enemy missile position. Acoustic mirrors listen for targets while a hand-aimed fire-control radar and launch rails send out slow pulsejet loitering munitions. Destroy its fire-control radar to neutralize it; the radar also stops if its crew or its wood-fired generators are lost. If you retreat while a radar still stands, the enemy regroups and you cannot return for a while. -->
   <!-- Contexte: Lettre (alerte à droite de l'écran) -->
-  <FFF.EarlyLaunchSite.ArrivedLetter>Vos colons sont arrivés sur une position de missiles ennemie. Des miroirs acoustiques guettent les aéronefs, tandis qu'un radar de conduite de tir pointé à la main et des rampes de lancement envoient de lentes munitions rôdeuses à pulsoréacteur. Détruisez son radar de conduite de tir pour la neutraliser ; le radar cesse de tirer s'il perd son équipage ou ses générateurs à bois. Si vous battez en retraite alors qu'un radar de conduite de tir est encore debout, l'ennemi rebâtira ses défenses et vous ne pourrez pas revenir pendant un temps.</FFF.EarlyLaunchSite.ArrivedLetter>
+  <FFF.EarlyLaunchSite.ArrivedLetter>Vos colons sont arrivés sur une ancienne position de missiles ennemie. Des miroirs acoustiques guettent les cibles, tandis qu'un radar de conduite de tir pointé à la main et des rampes de lancement envoient de lentes munitions rôdeuses à pulsoréacteur. Détruisez son radar de conduite de tir pour la neutraliser ; le radar s'arrête aussi s'il perd son équipage ou ses générateurs à bois. Si vous battez en retraite alors qu'un radar est encore debout, l'ennemi se regroupe et vous ne pourrez pas revenir pendant un temps.</FFF.EarlyLaunchSite.ArrivedLetter>
 
   <!-- EN: {0} incoming threats, interception window: {1} left -->
   <!-- Contexte: Alerte (à gauche, sous l'écran) -->
@@ -2013,10 +2020,10 @@
   <!-- Conserver tels quels : {0} -->
   <FFF.Alert.Pods.Window.Midcourse>Fenêtre d'interception à mi-course : {0}</FFF.Alert.Pods.Window.Midcourse>
 
-  <!-- EN: Terminal (CIWS) window: {0} -->
+  <!-- EN: Terminal window: {0} -->
   <!-- Contexte: Alerte (à gauche, sous l'écran) -->
   <!-- Conserver tels quels : {0} -->
-  <FFF.Alert.Pods.Window.Terminal>Fenêtre terminale (CIWS) : {0}</FFF.Alert.Pods.Window.Terminal>
+  <FFF.Alert.Pods.Window.Terminal>Fenêtre terminale : {0}</FFF.Alert.Pods.Window.Terminal>
 
   <!-- EN: Loiter time left: {0} -->
   <!-- Contexte: Alerte (à gauche, sous l'écran) -->
@@ -2187,10 +2194,10 @@
   <!-- EN: God mode: changes are assembled at once, free and without research. -->
   <FFF.Missile.GodModeInstant>Mode Dieu : les modifications sont assemblées immédiatement, gratuitement et sans recherche.</FFF.Missile.GodModeInstant>
 
-  <!-- EN: Pending stats (after assembly) -->
+  <!-- EN: Pending stats -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
-  <!-- Limite: ~41 car. (EN: 30) max=41 -->
-  <FFF.Missile.Stats>Statistiques prévues (après assemblage)</FFF.Missile.Stats>
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <FFF.Missile.Stats>Statistiques prévues</FFF.Missile.Stats>
 
   <!-- EN: Blast radius: {0} -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
@@ -2246,11 +2253,11 @@
   <!-- Limite: ~92 car. (EN: 69) max=92 -->
   <FFF.Missile.Stat.NoTerminalGuidance>Non guidé : ne peut ni suivre de cibles mobiles, ni frapper à travers les couches orbitales</FFF.Missile.Stat.NoTerminalGuidance>
 
-  <!-- EN: Loiter flight control: waits up to {0} before falling back -->
+  <!-- EN: Loiter flight control: waits up to {0} for a target before falling back to the inertial impact point -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Conserver tels quels : {0} -->
-  <!-- Limite: ~78 car. (EN: 58) max=78 -->
-  <FFF.Missile.Stat.Loiter>Contrôle de vol rôdeur : attend jusqu'à {0} avant de se rabattre</FFF.Missile.Stat.Loiter>
+  <!-- Limite: ~132 car. (EN: 100) max=132 -->
+  <FFF.Missile.Stat.Loiter>Contrôle de vol rôdeur : attend une cible jusqu'à {0} avant de se rabattre sur le point d'impact inertiel</FFF.Missile.Stat.Loiter>
 
   <!-- EN: Target is beyond missile range ({0} tiles). -->
   <!-- Conserver tels quels : {0} -->
@@ -2514,9 +2521,9 @@
   <!-- EN: Fire mode: Fire for effect -->
   <FFF.Artillery.ModeEffect>Mode de tir : tir d'efficacité</FFF.Artillery.ModeEffect>
 
-  <!-- EN: Switch fire mode. Ranging: scatter around the centre of the target map; every impact is logged as that map's fire-for-effect point. Fire for effect: scatter around the last logged ranging impact on that map, shared by every gun of the same faction shelling it; each shot tightens the scatter by a quarter of the base scatter (per gun, minimum 1 cell) and radar guidance is not used. -->
+  <!-- EN: Switch fire mode. Ranging: scatter around the centre of the target map; every impact is logged as that map's fire-for-effect point. Fire for effect: scatter around the last logged ranging impact on that map, shared by every gun of the same faction shelling it; each shot tightens the scatter by a quarter of the base scatter and radar guidance is not used. -->
   <!-- Contexte: Description / infobulle -->
-  <FFF.Artillery.ModeDesc>Changer de mode de tir. Réglage : dispersion autour du centre de la carte visée ; chaque impact est enregistré comme point de tir d'efficacité de cette carte. Tir d'efficacité : dispersion autour du dernier impact de réglage enregistré sur cette carte, partagé par toutes les pièces de la même faction qui la pilonnent ; chaque tir réduit la dispersion d'un quart de la dispersion de base (par pièce, minimum 1 case) et le guidage radar n'est pas utilisé.</FFF.Artillery.ModeDesc>
+  <FFF.Artillery.ModeDesc>Changer de mode de tir. Réglage : dispersion autour du centre de la carte visée ; chaque impact est enregistré comme point de tir d'efficacité de cette carte. Tir d'efficacité : dispersion autour du dernier impact de réglage enregistré sur cette carte, partagé par toutes les pièces de la même faction qui la pilonnent ; chaque tir réduit la dispersion d'un quart de la dispersion de base et le guidage radar n'est pas utilisé.</FFF.Artillery.ModeDesc>
 
   <!-- EN: Impact point ({0}, {1}), next shot scatters {2} cells -->
   <!-- Conserver tels quels : {0} {1} {2} -->
@@ -2572,8 +2579,8 @@
   <!-- Conserver tels quels : {0} {1} {2} -->
   <FFF.Artillery.GroupPartial>{0} des {1} pièces sélectionnées peuvent tirer sur cette cible. Autres : {2}</FFF.Artillery.GroupPartial>
 
-  <!-- EN: Device is inactive (no power, broken down, or switched off). -->
-  <FFF.BVR.DeviceInactive>L'appareil est inactif (sans courant, en panne ou éteint).</FFF.BVR.DeviceInactive>
+  <!-- EN: Device is inactive. -->
+  <FFF.BVR.DeviceInactive>L'appareil est inactif.</FFF.BVR.DeviceInactive>
 
   <!-- EN: reloading, {0} remaining -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
@@ -2689,9 +2696,9 @@
   <!-- EN: Needs a spot next to it that a builder can stand on. -->
   <FFF.SeaPlatform.PillarNeedsAccess>Nécessite à côté un emplacement où un constructeur peut se tenir.</FFF.SeaPlatform.PillarNeedsAccess>
 
-  <!-- EN: {0} cells of sea platform have lost their support (out of pillar range, or cut off from the platform on a pillar) and will collapse in {1} seconds unless they are joined back or a platform pillar is built in range. -->
+  <!-- EN: {0} cells of sea platform have lost their support and will collapse in {1} seconds unless they are joined back or a platform pillar is built in range. -->
   <!-- Conserver tels quels : {0} {1} -->
-  <FFF.SeaPlatform.Unsupported>{0} cases de plateforme maritime ont perdu leur soutien (hors de portée d'un pilier, ou séparées de la plateforme posée sur un pilier) et s'effondreront dans {1} secondes si elles ne sont pas raccordées ou si aucun pilier de plateforme n'est construit à portée.</FFF.SeaPlatform.Unsupported>
+  <FFF.SeaPlatform.Unsupported>{0} cases de plateforme maritime ont perdu leur soutien et s'effondreront dans {1} secondes si elles ne sont pas raccordées ou si aucun pilier de plateforme n'est construit à portée.</FFF.SeaPlatform.Unsupported>
 
   <!-- EN: A platform pillar was destroyed. {0} cells of sea platform are no longer supported and will collapse in {1} seconds unless they are joined to another pillar or a new platform pillar is built in range. -->
   <!-- Conserver tels quels : {0} {1} -->
@@ -2727,9 +2734,9 @@
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <FFF.BVR.Settings.TerminalImpactMarkers>Marqueurs d'impact terminal</FFF.BVR.Settings.TerminalImpactMarkers>
 
-  <!-- EN: Marks the predicted impact point of incoming and outgoing missiles on the map once they enter the terminal (close-in defense) window, while the missile itself cannot be seen. -->
+  <!-- EN: Marks the predicted impact point of incoming and outgoing missiles on the map once they enter the terminal window, while the missile itself cannot be seen. -->
   <!-- Contexte: Description / infobulle -->
-  <FFF.BVR.Settings.TerminalImpactMarkersDesc>Marque sur la carte le point d'impact prévu des missiles entrants et sortants dès qu'ils entrent dans la fenêtre terminale (défense rapprochée), tant que le missile lui-même n'est pas visible.</FFF.BVR.Settings.TerminalImpactMarkersDesc>
+  <FFF.BVR.Settings.TerminalImpactMarkersDesc>Marque sur la carte le point d'impact prévu des missiles entrants et sortants dès qu'ils entrent dans la fenêtre terminale, tant que le missile lui-même n'est pas visible.</FFF.BVR.Settings.TerminalImpactMarkersDesc>
 
   <!-- EN: God mode: instant missile assembly -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
@@ -2760,17 +2767,17 @@
   <!-- Conserver tels quels : {0} -->
   <FFF.BVR.Settings.CiwsInterceptMultiplier>Taux d'interception du CIWS : {0}</FFF.BVR.Settings.CiwsInterceptMultiplier>
 
-  <!-- EN: Scales the hit chance of every close-in defense turret (CIWS). 100% keeps each turret's own rate; 0% means they never shoot anything down. Ballistic missiles stay very hard to hit whatever this is set to. -->
+  <!-- EN: Scales the hit chance of every close-in defense turret. 100% keeps each turret's own rate; 0% means they never shoot anything down. Ballistic missiles stay very hard to hit whatever this is set to. -->
   <!-- Contexte: Description / infobulle -->
-  <FFF.BVR.Settings.CiwsInterceptMultiplierDesc>Ajuste la chance de toucher de toutes les tourelles de défense rapprochée (CIWS). 100 % conserve le taux propre à chaque tourelle ; 0 % signifie qu'elles n'abattent jamais rien. Les missiles balistiques restent très difficiles à toucher, quel que soit ce réglage.</FFF.BVR.Settings.CiwsInterceptMultiplierDesc>
+  <FFF.BVR.Settings.CiwsInterceptMultiplierDesc>Ajuste la chance de toucher de toutes les tourelles de défense rapprochée. 100 % conserve le taux propre à chaque tourelle ; 0 % signifie qu'elles n'abattent jamais rien. Les missiles balistiques restent très difficiles à toucher, quel que soit ce réglage.</FFF.BVR.Settings.CiwsInterceptMultiplierDesc>
 
   <!-- EN: NPC MIRV and decoy warheads -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <FFF.BVR.Settings.NpcMirv>Ogives mirvées et leurres des PNJ</FFF.BVR.Settings.NpcMirv>
 
-  <!-- EN: Let NPC sites fire strategic missiles with MIRV or decoy payloads at strong air defenses: ballistic launch sites of any faction, and missile bases of factions whose doctrine allows it (by default only ultra-tech factions). Each one splits into several tracks in flight. -->
+  <!-- EN: Let NPC sites fire strategic missiles with MIRV or decoy payloads at strong air defenses: ballistic launch sites of any faction, and missile bases of factions whose doctrine allows it. Each one splits into several tracks in flight. -->
   <!-- Contexte: Description / infobulle -->
-  <FFF.BVR.Settings.NpcMirvDesc>Permettre aux sites des PNJ de tirer des missiles stratégiques avec des charges utiles mirvées ou des leurres contre les défenses aériennes solides : sites de lancement balistique de toutes les factions, et bases de missiles des factions dont la doctrine le permet (par défaut, seules les factions ultra-technologiques). Chacun se divise en plusieurs traces en vol.</FFF.BVR.Settings.NpcMirvDesc>
+  <FFF.BVR.Settings.NpcMirvDesc>Permettre aux sites des PNJ de tirer des missiles stratégiques avec des charges utiles mirvées ou des leurres contre les défenses aériennes solides : sites de lancement balistique de toutes les factions, et bases de missiles des factions dont la doctrine le permet. Chacun se divise en plusieurs traces en vol.</FFF.BVR.Settings.NpcMirvDesc>
 
   <!-- EN: Fortified - missiles and air defense -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->

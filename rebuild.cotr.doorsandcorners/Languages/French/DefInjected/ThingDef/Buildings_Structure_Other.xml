@@ -19,13 +19,23 @@
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <RB_Fireplace.description>Une cheminée en pierre. Comme toute source de chaleur, elle doit être placée à l'intérieur pour chauffer un espace clos. Se recharge avec du bois.</RB_Fireplace.description>
 
+  <!-- EN: wall-mounted fireplace -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <RB_OverwallFireplaceFocus.label>cheminée murale</RB_OverwallFireplaceFocus.label>
+
+  <!-- EN: The flame at the opening of a wall-mounted fireplace. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RB_OverwallFireplaceFocus.description>La flamme à l'ouverture d'une cheminée murale.</RB_OverwallFireplaceFocus.description>
+
   <!-- EN: wall armor -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
   <RB_OverwallArmor.label>blindage mural</RB_OverwallArmor.label>
 
-  <!-- EN: Durable, reinforced armor that seamlessly integrates with existing walls. Provides enhanced protection against external threats while maintaining structural integrity. It will protect the wall under it from damage until destroyed. Must be constructed on an existing wall. -->
+  <!-- EN: Durable, reinforced armor that seamlessly integrates with existing walls. Provides enhanced protection against external threats while maintaining structural integrity. The armor absorbs damage intended for the wall beneath it until the armor is destroyed. Must be constructed on an existing wall. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <RB_OverwallArmor.description>Un blindage renforcé et durable, qui s'intègre parfaitement aux murs existants. Il renforce la protection contre les menaces extérieures en préservant l'intégrité de la structure. Il protège des dégâts le mur qu'il recouvre jusqu'à sa destruction. Doit être construit sur un mur existant.</RB_OverwallArmor.description>
+  <RB_OverwallArmor.description>Un blindage renforcé et durable, qui s'intègre parfaitement aux murs existants. Il renforce la protection contre les menaces extérieures en préservant l'intégrité de la structure. Le blindage absorbe les dégâts destinés au mur qu'il recouvre, jusqu'à sa propre destruction. Doit être construit sur un mur existant.</RB_OverwallArmor.description>
 
 </LanguageData>

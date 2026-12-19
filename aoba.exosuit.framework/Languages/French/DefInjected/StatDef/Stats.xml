@@ -34,6 +34,30 @@
   <!-- Limite: ~6 car. (EN: 3) max=6 -->
   <MF_FlightRange.formatString>{0}</MF_FlightRange.formatString>
 
+  <!-- EN: boarding time -->
+  <!-- Contexte: StatDef : nom de statistique affiché à gauche de la valeur (fiche d'objet, panneaux de stats, onglets du châssis/équipement) - la valeur est sur la même ligne : rester COURT -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <MF_BoardingTicks.label>temps d'embarquement</MF_BoardingTicks.label>
+
+  <!-- EN: Base time it takes a pilot to get into or out of this frame at a gantry, before the gantry's work speed and other factors. -->
+  <!-- Contexte: StatDef : infobulle de la statistique (survol), longueur libre -->
+  <MF_BoardingTicks.description>Temps de base nécessaire à un pilote pour monter dans ce châssis ou en sortir dans une baie de maintenance, avant application de la vitesse de travail de la baie et des autres facteurs.</MF_BoardingTicks.description>
+
+  <!-- EN: {0} ticks -->
+  <!-- Contexte: StatDef : format d'affichage de la valeur (garder {0} et l'unité courte) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <MF_BoardingTicks.formatString>{0} ticks</MF_BoardingTicks.formatString>
+
+  <!-- EN: exosuit boarding speed -->
+  <!-- Contexte: StatDef : nom de statistique affiché à gauche de la valeur (fiche d'objet, panneaux de stats, onglets du châssis/équipement) - la valeur est sur la même ligne : rester COURT -->
+  <!-- Limite: ~22 car. (EN: 22) max=22 -->
+  <MF_PilotBoardingSpeed.label>vitesse d'embarquement</MF_PilotBoardingSpeed.label>
+
+  <!-- EN: How fast this person gets into or out of an exosuit. -->
+  <!-- Contexte: StatDef : infobulle de la statistique (survol), longueur libre -->
+  <MF_PilotBoardingSpeed.description>Rapidité avec laquelle cette personne monte dans un exosuit ou en sort.</MF_PilotBoardingSpeed.description>
+
   <!-- EN: Exosuit move speed -->
   <!-- Contexte: StatDef : nom de statistique affiché à gauche de la valeur (fiche d'objet, panneaux de stats, onglets du châssis/équipement) - la valeur est sur la même ligne : rester COURT -->
   <!-- Limite: ~22 car. (EN: 18) max=22 -->

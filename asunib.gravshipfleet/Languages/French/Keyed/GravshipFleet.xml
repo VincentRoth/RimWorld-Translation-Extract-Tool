@@ -6,10 +6,10 @@
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
   <AsuNib_Fleet_GizmoLabel>Flotte</AsuNib_Fleet_GizmoLabel>
 
-  <!-- EN: Your other gravships. Select one to jump to it. -->
+  <!-- EN: Jump to another gravship in the fleet. -->
   <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
-  <!-- Limite: ~64 car. (EN: 47) max=64 -->
-  <AsuNib_Fleet_GizmoDesc>Vos autres vaisseaux. Sélectionnez-en un pour y aller.</AsuNib_Fleet_GizmoDesc>
+  <!-- Limite: ~52 car. (EN: 38) max=52 -->
+  <AsuNib_Fleet_GizmoDesc>Aller à un autre vaisseau de la flotte.</AsuNib_Fleet_GizmoDesc>
 
   <!-- EN: {0}: {1} -->
   <!-- Conserver tels quels : {0} {1} -->
@@ -32,10 +32,10 @@
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
   <AsuNib_Fleet_StatusCooldown>en recharge ({0})</AsuNib_Fleet_StatusCooldown>
 
-  <!-- EN: You must study a grav engine before you can build one. -->
-  <AsuNib_Fleet_NeedFirstEngine>Vous devez étudier un moteur à graviton avant de pouvoir en construire un.</AsuNib_Fleet_NeedFirstEngine>
+  <!-- EN: Must study a grav engine first. -->
+  <AsuNib_Fleet_NeedFirstEngine>Il faut d'abord étudier un moteur à graviton.</AsuNib_Fleet_NeedFirstEngine>
 
-  <!-- EN: Multiple gravships requires {0}. -->
+  <!-- EN: Multiple gravships require {0}. -->
   <!-- Conserver tels quels : {0} -->
   <AsuNib_Fleet_NeedResearch>Plusieurs vaisseaux nécessitent {0}.</AsuNib_Fleet_NeedResearch>
 
@@ -61,12 +61,115 @@
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
   <AsuNib_Fleet_JumpLabel>Lancer la flotte</AsuNib_Fleet_JumpLabel>
 
-  <!-- EN: Choose one destination for every gravship on this map that is ready to launch. Each gravship then holds its own launch ritual. They land one at a time. -->
+  <!-- EN: Launch several gravships to one destination. Select the ships to send, or select one to send every ship here.\n\nThe launch ritual is held on this ship. The others lift off with it, carrying whoever is aboard. They land one at a time. -->
   <!-- Contexte: Description / infobulle -->
-  <AsuNib_Fleet_JumpDesc>Choisissez une destination pour chaque vaisseau de cette carte prêt à décoller. Chaque vaisseau effectue alors son propre rituel de lancement. Ils atterrissent l'un après l'autre.</AsuNib_Fleet_JumpDesc>
+  <AsuNib_Fleet_JumpDesc>Lancer plusieurs vaisseaux vers une même destination. Sélectionnez les vaisseaux à envoyer, ou un seul pour envoyer tous les vaisseaux présents ici.\n\nLe rituel de lancement a lieu sur ce vaisseau. Les autres décollent avec lui, emportant ceux qui sont à bord. Ils atterrissent l'un après l'autre.</AsuNib_Fleet_JumpDesc>
+
+  <!-- EN: Needs two gravships ready to launch. -->
+  <AsuNib_Fleet_JumpNeedsTwo>Il faut deux vaisseaux prêts au lancement.</AsuNib_Fleet_JumpNeedsTwo>
+
+  <!-- EN: already ordered to launch -->
+  <AsuNib_Fleet_AlreadyOrdered>lancement déjà ordonné</AsuNib_Fleet_AlreadyOrdered>
+
+  <!-- EN: Aboard {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AsuNib_Fleet_AboardShip>À bord de {0}</AsuNib_Fleet_AboardShip>
 
   <!-- EN: No gravship launch ritual is available. -->
   <AsuNib_Fleet_JumpNoRitual>Aucun rituel de lancement de vaisseau n'est disponible.</AsuNib_Fleet_JumpNoRitual>
+
+  <!-- EN: Dock -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AsuNib_Fleet_DockLabel>Amarrer</AsuNib_Fleet_DockLabel>
+
+  <!-- EN: Fly this gravship into another gravship's hangar on this map. While docked, it flies wherever that gravship flies. -->
+  <!-- Contexte: Description / infobulle -->
+  <AsuNib_Fleet_DockDesc>Faire entrer ce vaisseau dans le hangar d'un autre vaisseau de cette carte. Une fois amarré, il le suit partout où il vole.</AsuNib_Fleet_DockDesc>
+
+  <!-- EN: Cancel docking -->
+  <AsuNib_Fleet_CancelDock>Annuler l'amarrage</AsuNib_Fleet_CancelDock>
+
+  <!-- EN: Deploy -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AsuNib_Fleet_DeployLabel>Déployer</AsuNib_Fleet_DeployLabel>
+
+  <!-- EN: Land a gravship this ship is carrying. -->
+  <!-- Contexte: Description / infobulle -->
+  <AsuNib_Fleet_DeployDesc>Faire atterrir un vaisseau transporté par celui-ci.</AsuNib_Fleet_DeployDesc>
+
+  <!-- EN: Carrying: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AsuNib_Fleet_Carrying>Transporte : {0}</AsuNib_Fleet_Carrying>
+
+  <!-- EN: docked in {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <AsuNib_Fleet_StatusDocked>amarré dans {0}</AsuNib_Fleet_StatusDocked>
+
+  <!-- EN: not enough room -->
+  <AsuNib_Fleet_DockNoRoom>pas assez de place</AsuNib_Fleet_DockNoRoom>
+
+  <!-- EN: Already carrying a gravship. -->
+  <AsuNib_Fleet_DockCarrying>Transporte déjà un vaisseau.</AsuNib_Fleet_DockCarrying>
+
+  <!-- EN: no hangar -->
+  <AsuNib_Fleet_NoHangar>pas de hangar</AsuNib_Fleet_NoHangar>
+
+  <!-- EN: Expand hangar -->
+  <AsuNib_Fleet_HangarExpand>Agrandir le hangar</AsuNib_Fleet_HangarExpand>
+
+  <!-- EN: Gravships can land in the hangar and dock with this gravship. A docked gravship flies wherever this one flies. -->
+  <!-- Contexte: Description / infobulle -->
+  <AsuNib_Fleet_HangarExpandDesc>Les vaisseaux peuvent atterrir dans le hangar et s'amarrer à ce vaisseau. Un vaisseau amarré le suit partout où il vole.</AsuNib_Fleet_HangarExpandDesc>
+
+  <!-- EN: Clear hangar -->
+  <AsuNib_Fleet_HangarClear>Retirer le hangar</AsuNib_Fleet_HangarClear>
+
+  <!-- EN: Removes a hangar. Gravships can no longer dock here. -->
+  <!-- Contexte: Description / infobulle -->
+  <AsuNib_Fleet_HangarClearDesc>Retire un hangar. Les vaisseaux ne peuvent plus s'y amarrer.</AsuNib_Fleet_HangarClearDesc>
+
+  <!-- EN: Can't place outside {0}'s hangar -->
+  <!-- Conserver tels quels : {0} -->
+  <AsuNib_Fleet_HangarOnly>Impossible de placer hors du hangar de {0}</AsuNib_Fleet_HangarOnly>
+
+  <!-- EN: Blocked by {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AsuNib_Fleet_HangarTaken>Bloqué par {0}</AsuNib_Fleet_HangarTaken>
+
+  <!-- EN: Hangar: {0} / {1} cells free -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <AsuNib_Fleet_HangarInspect>Hangar : {0} / {1} cases libres</AsuNib_Fleet_HangarInspect>
+
+  <!-- EN: Docked in {0} -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : {0} -->
+  <AsuNib_Fleet_DockedInspect>Amarré dans {0}</AsuNib_Fleet_DockedInspect>
+
+  <!-- EN: Docking canceled. {0} can land anywhere on this map. -->
+  <!-- Conserver tels quels : {0} -->
+  <AsuNib_Fleet_DockAborted>Amarrage annulé. {0} peut atterrir n'importe où sur cette carte.</AsuNib_Fleet_DockAborted>
+
+  <!-- EN: No clear way into the hangar -->
+  <AsuNib_Fleet_HangarNoWayIn>Aucun accès dégagé au hangar</AsuNib_Fleet_HangarNoWayIn>
+
+  <!-- EN: blocked in by {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AsuNib_Fleet_BlockedInBy>bloqué par {0}</AsuNib_Fleet_BlockedInBy>
+
+  <!-- EN: no clear way out of the hangar -->
+  <AsuNib_Fleet_NoWayOut>aucune sortie dégagée du hangar</AsuNib_Fleet_NoWayOut>
+
+  <!-- EN: Field width: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AsuNib_Fleet_FieldWidth>Largeur du champ : {0}</AsuNib_Fleet_FieldWidth>
+
+  <!-- EN: No emitter opposite -->
+  <AsuNib_Fleet_FieldNoPartner>Aucun émetteur en face</AsuNib_Fleet_FieldNoPartner>
 
   <!-- EN: {0} is transporting all colony animals. -->
   <!-- Conserver tels quels : {0} -->
@@ -87,20 +190,61 @@
   <!-- EN: Require Advanced Gravtech for a fleet -->
   <AsuNib_Fleet_RequireResearch>Exiger la gravtech avancée pour une flotte</AsuNib_Fleet_RequireResearch>
 
-  <!-- EN: When on, a colony must finish Advanced Gravtech before it can build or install a second grav engine. Turn it off to let a fleet be limited only by gravcores and by whatever research the engine itself needs. -->
+  <!-- EN: When on, a second grav engine needs Advanced Gravtech. When off, a fleet is limited only by gravcores and the engine's own research. -->
   <!-- Contexte: Description / infobulle -->
-  <AsuNib_Fleet_RequireResearchDesc>Si activé, une colonie doit terminer la gravtech avancée avant de pouvoir construire ou installer un second moteur à graviton. Désactivez-le pour que la flotte ne soit limitée que par les cœurs à graviton et par la recherche dont le moteur lui-même a besoin.</AsuNib_Fleet_RequireResearchDesc>
+  <AsuNib_Fleet_RequireResearchDesc>Si activé, un second moteur à graviton nécessite la gravtech avancée. Si désactivé, la flotte n'est limitée que par les cœurs à graviton et par la recherche propre au moteur.</AsuNib_Fleet_RequireResearchDesc>
 
   <!-- EN: Show claimed landing ground -->
   <AsuNib_Fleet_ShowLandingZones>Afficher le terrain d'atterrissage occupé</AsuNib_Fleet_ShowLandingZones>
 
-  <!-- EN: While a gravship is being placed, mark the ground already held by hulls that have landed. Those areas cannot be landed on either way. This only shows them. -->
+  <!-- EN: Mark the ground held by landed hulls while placing a gravship. Those areas are blocked either way. -->
   <!-- Contexte: Description / infobulle -->
-  <AsuNib_Fleet_ShowLandingZonesDesc>Pendant le placement d'un vaisseau, marque le terrain déjà occupé par les coques qui ont atterri. On ne peut de toute façon pas atterrir sur ces zones. Cela ne fait que les afficher.</AsuNib_Fleet_ShowLandingZonesDesc>
+  <AsuNib_Fleet_ShowLandingZonesDesc>Marquer le terrain occupé par les coques posées pendant le placement d'un vaisseau. Ces zones sont bloquées de toute façon.</AsuNib_Fleet_ShowLandingZonesDesc>
+
+  <!-- EN: Pause during takeoff -->
+  <AsuNib_Fleet_PauseDuringTakeoff>Pause pendant le décollage</AsuNib_Fleet_PauseDuringTakeoff>
+
+  <!-- EN: When on, the game pauses during takeoff from the map you are looking at, as it does without this mod. When off, the colony keeps running. -->
+  <!-- Contexte: Description / infobulle -->
+  <AsuNib_Fleet_PauseDuringTakeoffDesc>Si l'option est activée, le jeu se met en pause pendant le décollage depuis la carte affichée, comme sans ce mod. Sinon, la colonie continue de tourner.</AsuNib_Fleet_PauseDuringTakeoffDesc>
 
   <!-- EN: Notoriety: {0} -->
   <!-- Conserver tels quels : {0} -->
   <FleetNotoriety>Notoriété : {0}</FleetNotoriety>
+
+  <!-- EN: Visibility: {0} of fleet -->
+  <!-- Conserver tels quels : {0} -->
+  <AsuNib_Fleet_VisibilityShare>Visibilité : {0} de la flotte</AsuNib_Fleet_VisibilityShare>
+
+  <!-- EN: Last raised by {0} {1} ago -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <AsuNib_Fleet_VisibilityRaised>Dernière hausse : {0}, il y a {1}</AsuNib_Fleet_VisibilityRaised>
+
+  <!-- EN: a launch -->
+  <AsuNib_Fleet_NoiseLaunch>un lancement</AsuNib_Fleet_NoiseLaunch>
+
+  <!-- EN: gunfire -->
+  <AsuNib_Fleet_NoiseGunfire>des tirs</AsuNib_Fleet_NoiseGunfire>
+
+  <!-- EN: an orbital scan -->
+  <AsuNib_Fleet_NoiseScan>un balayage orbital</AsuNib_Fleet_NoiseScan>
+
+  <!-- EN: a pod launch -->
+  <AsuNib_Fleet_NoisePods>un lancement de capsules</AsuNib_Fleet_NoisePods>
+
+  <!-- EN: Hunted by: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AsuNib_Fleet_HuntedBy>Traqué par : {0}</AsuNib_Fleet_HuntedBy>
+
+  <!-- EN: Target: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AsuNib_Fleet_PlatformTarget>Cible : {0}</AsuNib_Fleet_PlatformTarget>
+
+  <!-- EN: {0} draws the most attention. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <AsuNib_Fleet_MostAttention>{0} attire le plus l'attention.</AsuNib_Fleet_MostAttention>
 
   <!-- EN: It is locked on {0}. -->
   <!-- Conserver tels quels : {0} -->
@@ -124,23 +268,23 @@
   <!-- Conserver tels quels : {0} -->
   <FleetSeizedHullSupport>Coque saisie : {0}</FleetSeizedHullSupport>
 
-  <!-- EN: Attention is drawn by your fleet as a whole. Most of it sits on {0}. That is the hull they will come for. -->
+  <!-- EN: Your fleet draws attention as a whole. Most of it falls on {0}. Threats will come for that hull. -->
   <!-- Conserver tels quels : {0} -->
-  <FleetVisibilityShared>Votre flotte attire l'attention dans son ensemble. L'essentiel se concentre sur {0}. C'est la coque qu'ils viendront chercher.</FleetVisibilityShared>
+  <FleetVisibilityShared>Votre flotte attire l'attention dans son ensemble. L'essentiel retombe sur {0}. C'est cette coque que les menaces viendront chercher.</FleetVisibilityShared>
 
   <!-- EN: Ship seized -->
   <FleetShipSeized>Vaisseau saisi</FleetShipSeized>
 
-  <!-- EN: {0} is under your control. The deck, the systems and the weapons answer to your colony now. Any crew still aboard does not.\n\nThe hull will not destabilize. It stays yours for as long as you hold it. -->
+  <!-- EN: {0} has been seized. Its deck, systems and weapons now belong to your colony. Any crew still aboard remains hostile.\n\nThe hull will not destabilize. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
-  <FleetShipSeizedDesc>{0} est sous votre contrôle. Le pont, les systèmes et les armes obéissent désormais à votre colonie. L'équipage encore à bord, non.\n\nLa coque ne se déstabilisera pas. Elle reste à vous aussi longtemps que vous la tenez.</FleetShipSeizedDesc>
+  <FleetShipSeizedDesc>{0} a été saisi. Son pont, ses systèmes et ses armes appartiennent désormais à votre colonie. L'équipage encore à bord reste hostile.\n\nLa coque ne se déstabilisera pas.</FleetShipSeizedDesc>
 
   <!-- EN: {0} grav field extenders have been fitted to bring the whole hull inside its own grav field. -->
   <!-- Conserver tels quels : {0} -->
   <FleetShipSeizedFitted>{0} amplificateurs de champ gravitationnel ont été installés pour amener toute la coque dans son propre champ gravitationnel.</FleetShipSeizedFitted>
 
-  <!-- EN: Part of the hull is still outside the grav field. It will need more grav field extenders before it can carry everything. -->
-  <FleetShipSeizedShort>Une partie de la coque est toujours hors du champ gravitationnel. Il faudra davantage d'amplificateurs de champ gravitationnel avant de pouvoir tout emporter.</FleetShipSeizedShort>
+  <!-- EN: Part of the hull is still outside the grav field. Build more grav field extenders to lift the whole hull. -->
+  <FleetShipSeizedShort>Une partie de la coque est toujours hors du champ gravitationnel. Construisez davantage d'amplificateurs de champ gravitationnel pour soulever toute la coque.</FleetShipSeizedShort>
 
 </LanguageData>

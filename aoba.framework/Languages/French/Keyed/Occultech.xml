@@ -1,46 +1,46 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- EN: Occult knowledge: {0} / {1} remaining -->
+  <!-- EN: Extractable data: {0} / {1} remaining -->
   <!-- Conserver tels quels : {0} {1} -->
-  <FFF_Occultech_SourceRemaining>Savoir occulte : {0} / {1} restants</FFF_Occultech_SourceRemaining>
+  <FFF_Occultech_SourceRemaining>Données extractibles : {0} / {1} restantes</FFF_Occultech_SourceRemaining>
 
-  <!-- EN: Depleted — an inert husk; no knowledge remains -->
-  <FFF_Occultech_SourceDepleted>Épuisée : une coquille inerte, sans plus aucun savoir</FFF_Occultech_SourceDepleted>
+  <!-- EN: Depleted: nothing more can be extracted -->
+  <FFF_Occultech_SourceDepleted>Épuisée : plus rien à extraire</FFF_Occultech_SourceDepleted>
 
-  <!-- EN: Knowledge reserve -->
+  <!-- EN: Research point reserve -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
-  <!-- Limite: ~25 car. (EN: 17) max=25 -->
-  <FFF_Occultech_SourceStatLabel>Réserve de savoir</FFF_Occultech_SourceStatLabel>
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <FFF_Occultech_SourceStatLabel>Réserve de points de recherche</FFF_Occultech_SourceStatLabel>
 
-  <!-- EN: Occult knowledge points still extractable from this font. -->
+  <!-- EN: Research points that can still be extracted from this data source. -->
   <!-- Contexte: Description / infobulle -->
-  <FFF_Occultech_SourceStatDesc>Points de savoir occulte encore extractibles de cette source.</FFF_Occultech_SourceStatDesc>
+  <FFF_Occultech_SourceStatDesc>Points de recherche encore extractibles de cette source de données.</FFF_Occultech_SourceStatDesc>
 
   <!-- EN: Inactive: no power -->
   <FFF_Occultech_ExtractorNoPower>Inactif : pas d'énergie</FFF_Occultech_ExtractorNoPower>
 
-  <!-- EN: Inactive: no knowledge font in front -->
-  <FFF_Occultech_ExtractorNoSource>Inactif : aucune source de savoir devant</FFF_Occultech_ExtractorNoSource>
+  <!-- EN: Inactive: must face a data source -->
+  <FFF_Occultech_ExtractorNoSource>Inactif : doit faire face à une source de données</FFF_Occultech_ExtractorNoSource>
 
-  <!-- EN: Inactive: font depleted -->
-  <FFF_Occultech_ExtractorSourceDepleted>Inactif : source épuisée</FFF_Occultech_ExtractorSourceDepleted>
+  <!-- EN: Inactive: data source depleted -->
+  <FFF_Occultech_ExtractorSourceDepleted>Inactif : source de données épuisée</FFF_Occultech_ExtractorSourceDepleted>
 
-  <!-- EN: Inactive: no project in progress -->
-  <FFF_Occultech_ExtractorNoResearch>Inactif : aucun projet en cours</FFF_Occultech_ExtractorNoResearch>
+  <!-- EN: Inactive: no research project in progress -->
+  <FFF_Occultech_ExtractorNoResearch>Inactif : aucun projet de recherche en cours</FFF_Occultech_ExtractorNoResearch>
 
-  <!-- EN: Extracting {0} knowledge/day (font: {1} left) -->
+  <!-- EN: Extracting {0} data/day ({1} left) -->
   <!-- Conserver tels quels : {0} {1} -->
-  <FFF_Occultech_ExtractorWorking>Extraction de {0} savoir/jour (source : {1} restant)</FFF_Occultech_ExtractorWorking>
+  <FFF_Occultech_ExtractorWorking>Extraction de {0} données/jour ({1} restant)</FFF_Occultech_ExtractorWorking>
 
   <!-- EN: Extraction rate -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
   <FFF_Occultech_ExtractorStatLabel>Taux d'extraction</FFF_Occultech_ExtractorStatLabel>
 
-  <!-- EN: Knowledge points extracted per day while running. Knowledge is filed into the {0} category, overflowing into later categories of the same research tab. -->
+  <!-- EN: Research points extracted per day while running. The data is filed into the {0} category, overflowing into later categories in research tab order. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
-  <FFF_Occultech_ExtractorStatDesc>Points de savoir extraits par jour en fonctionnement. Le savoir va dans la catégorie {0}, et le surplus dans les catégories suivantes du même onglet de recherche.</FFF_Occultech_ExtractorStatDesc>
+  <FFF_Occultech_ExtractorStatDesc>Points de recherche extraits par jour en fonctionnement. Les données vont dans la catégorie {0}, et le surplus dans les catégories suivantes, dans l'ordre des onglets de recherche.</FFF_Occultech_ExtractorStatDesc>
 
 </LanguageData>

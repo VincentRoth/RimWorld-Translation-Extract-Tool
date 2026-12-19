@@ -10,14 +10,14 @@
   <!-- Contexte: StatDef : infobulle de la statistique (survol), longueur libre -->
   <FFF_MassCarryCapacity.description>La masse totale que cette personne peut porter dans son inventaire et en équipement.</FFF_MassCarryCapacity.description>
 
-  <!-- EN: supported weapons -->
+  <!-- EN: weapon systems -->
   <!-- Contexte: StatDef : nom de statistique affiché à gauche de la valeur (fiche d'objet, panneaux de stats, onglets du châssis/équipement) - la valeur est sur la même ligne : rester COURT -->
-  <!-- Limite: ~22 car. (EN: 17) max=22 -->
-  <FFF_UsableWeapons.label>armes prises en charge</FFF_UsableWeapons.label>
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <FFF_UsableWeapons.label>systèmes d'armes</FFF_UsableWeapons.label>
 
-  <!-- EN: Usable weapons that are supported by the OS of this model. -->
+  <!-- EN: Weapons this mechanoid can use without any additional modification or upgrade. -->
   <!-- Contexte: StatDef : infobulle de la statistique (survol), longueur libre -->
-  <FFF_UsableWeapons.description>Armes utilisables prises en charge par le système d'exploitation de ce modèle.</FFF_UsableWeapons.description>
+  <FFF_UsableWeapons.description>Armes que ce mécanoïde peut utiliser sans modification ni amélioration supplémentaire.</FFF_UsableWeapons.description>
 
   <!-- EN: supported body size -->
   <!-- Contexte: StatDef : nom de statistique affiché à gauche de la valeur (fiche d'objet, panneaux de stats, onglets du châssis/équipement) - la valeur est sur la même ligne : rester COURT -->
@@ -42,8 +42,8 @@
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
   <FFF_FearResistance.label>résistance à la peur</FFF_FearResistance.label>
 
-  <!-- EN: Determines the effect of fear on this pawn when facing large mechanoids. Raise to 100% to fully resist. -->
+  <!-- EN: Determines the effect of fear on this pawn when facing large mechanoids. Raise it to 100% or higher to fully resist. -->
   <!-- Contexte: StatDef : infobulle de la statistique (survol), longueur libre -->
-  <FFF_FearResistance.description>Détermine l'effet de la peur sur ce personnage face aux grands mécanoïdes. À 100 %, il y résiste totalement.</FFF_FearResistance.description>
+  <FFF_FearResistance.description>Détermine l'effet de la peur sur ce personnage face aux grands mécanoïdes. À 100 % ou plus, il y résiste totalement.</FFF_FearResistance.description>
 
 </LanguageData>

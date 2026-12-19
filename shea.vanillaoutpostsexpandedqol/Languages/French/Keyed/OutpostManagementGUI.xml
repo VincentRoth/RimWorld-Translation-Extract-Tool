@@ -51,14 +51,52 @@
   <!-- Contexte: Infobulle -->
   <OMG.RequirementsTooltip>Conditions de cet avant-poste, évaluées sur la case de destination choisie avec les colons cochés ci-dessous. Coches vertes : conditions remplies ; marques rouges : non remplies.</OMG.RequirementsTooltip>
 
-  <!-- EN: Ready to establish -->
+  <!-- EN: Outpost can be established -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
-  <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <OMG.Status.Eligible>Prêt à être établi</OMG.Status.Eligible>
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <OMG.Status.Eligible>L'avant-poste peut être établi</OMG.Status.Eligible>
 
   <!-- EN: Requirements -->
   <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesseducation) : à relire -->
   <OMG.Section.Requirements>Conditions requises</OMG.Section.Requirements>
+
+  <!-- EN: Production -->
+  <OMG.Section.Production>Production</OMG.Section.Production>
+
+  <!-- EN: every {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <OMG.Output.Every>tous les {0}</OMG.Output.Every>
+
+  <!-- EN: You pick one of these after the outpost is set up: -->
+  <OMG.Output.Choose>Vous choisirez l'un d'eux une fois l'avant-poste établi :</OMG.Output.Choose>
+
+  <!-- EN: Animals it can hunt here (the most common large animals in {0}). You pick one after the outpost is set up: -->
+  <!-- Conserver tels quels : {0} -->
+  <OMG.Output.Animals>Animaux qu'il peut chasser ici (les grands animaux les plus courants en {0}). Vous en choisirez un une fois l'avant-poste établi :</OMG.Output.Animals>
+
+  <!-- EN: Amounts depend on the pawns you send. Select pawns to see them. -->
+  <OMG.Output.SelectPawns>Les quantités dépendent des personnages envoyés. Sélectionnez des personnages pour les voir.</OMG.Output.SelectPawns>
+
+  <!-- EN: needs {0} {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <OMG.Output.MinSkill>requiert {0} {1}</OMG.Output.MinSkill>
+
+  <!-- EN: Buildings it can construct -->
+  <OMG.Section.Buildings>Bâtiments constructibles</OMG.Section.Buildings>
+
+  <!-- EN: needs {0} {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <OMG.Build.MinSkill>requiert {0} {1}</OMG.Build.MinSkill>
+
+  <!-- EN: research needed -->
+  <OMG.Build.NeedsResearch>recherche requise</OMG.Build.NeedsResearch>
+
+  <!-- EN: No materials needed -->
+  <OMG.Build.Free>Aucun matériau requis</OMG.Build.Free>
+
+  <!-- EN: Once the outpost is set up, use its Construct button to build this. It takes the materials from the outpost's own stock, so send them along in the item selection when establishing. Cost: -->
+  <!-- Contexte: Infobulle -->
+  <OMG.Build.CostTip>Une fois l'avant-poste établi, utilisez son bouton Construire pour bâtir ceci. Les matériaux sont pris dans le stock propre de l'avant-poste : envoyez-les avec la sélection d'objets lors de l'établissement. Coût :</OMG.Build.CostTip>
 
   <!-- EN: Outpost Pawns -->
   <OMG.Section.OutpostPawns>Personnages de l'avant-poste</OMG.Section.OutpostPawns>
@@ -71,9 +109,6 @@
   <!-- Conserver tels quels : {0} -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
   <OMG.SelectedCountFree>Sélection : {0}</OMG.SelectedCountFree>
-
-  <!-- EN: No free colonists are available at this colony. -->
-  <OMG.NoFreeColonists>Aucun colon disponible dans cette colonie.</OMG.NoFreeColonists>
 
   <!-- EN: No colonists or prisoners are available at this colony. -->
   <OMG.NoColonistsOrPrisoners>Aucun colon ni prisonnier disponible dans cette colonie.</OMG.NoColonistsOrPrisoners>
@@ -95,121 +130,224 @@
   <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
   <OMG.Pawn.Slave>Esclave</OMG.Pawn.Slave>
 
-  <!-- EN: Outpost Management GUI -->
+  <!-- EN: All -->
+  <OMG.Tab.All>Tous</OMG.Tab.All>
+
+  <!-- EN: {0} tiles from {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <OMG.DestinationDistance>À {0} cases de {1}</OMG.DestinationDistance>
+
+  <!-- EN: Your colony's own tile -->
+  <OMG.Destination.ColonyTile>Case de votre colonie</OMG.Destination.ColonyTile>
+
+  <!-- EN: Show on World Map -->
+  <OMG.ShowOnMap>Voir sur la carte du monde</OMG.ShowOnMap>
+
+  <!-- EN: Mode: {0}  ·  Range: {1} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <OMG.Mode.Label>Mode : {0}  ·  Portée : {1}</OMG.Mode.Label>
+
+  <!-- EN: realistic caravan -->
+  <OMG.Mode.Realistic>caravane réaliste</OMG.Mode.Realistic>
+
+  <!-- EN: instant -->
+  <OMG.Mode.Instant>instantané</OMG.Mode.Instant>
+
+  <!-- EN: simulated travel -->
+  <OMG.Mode.Simulated>voyage simulé</OMG.Mode.Simulated>
+
+  <!-- EN: {0} tiles -->
+  <!-- Conserver tels quels : {0} -->
+  <OMG.Mode.Range>{0} cases</OMG.Mode.Range>
+
+  <!-- EN: unlimited -->
+  <OMG.Mode.RangeUnlimited>illimitée</OMG.Mode.RangeUnlimited>
+
+  <!-- EN: Establishing is turned off in mod settings -->
+  <OMG.Mode.Disabled>L'établissement est désactivé dans les réglages du mod</OMG.Mode.Disabled>
+
+  <!-- EN: Only outposts I can staff -->
+  <OMG.Filter.Staffable>Seulement les avant-postes réalisables</OMG.Filter.Staffable>
+
+  <!-- EN: Hide outposts that no colonist or prisoner at this colony can currently staff. -->
+  <!-- Contexte: Description / infobulle -->
+  <OMG.Filter.StaffableDesc>Masquer les avant-postes dont aucun colon ni prisonnier de cette colonie ne peut actuellement remplir les conditions.</OMG.Filter.StaffableDesc>
+
+  <!-- EN: No outposts match. -->
+  <OMG.List.NoMatches>Aucun avant-poste ne correspond.</OMG.List.NoMatches>
+
+  <!-- EN: {0}+ pawns -->
+  <!-- Conserver tels quels : {0} -->
+  <OMG.List.MinPawns>{0}+ personnages</OMG.List.MinPawns>
+
+  <!-- EN: From {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <OMG.List.Source>Source : {0}</OMG.List.Source>
+
+  <!-- EN: Select an outpost on the left. -->
+  <OMG.NoOutpostSelected>Sélectionnez un avant-poste à gauche.</OMG.NoOutpostSelected>
+
+  <!-- EN: Select recommended -->
+  <OMG.Pawns.SelectRecommended>Choisir les recommandés</OMG.Pawns.SelectRecommended>
+
+  <!-- EN: Select every available pawn with a relevant skill for this outpost. -->
+  <!-- Contexte: Description / infobulle -->
+  <OMG.Pawns.SelectRecommendedDesc>Sélectionner tous les personnages disponibles ayant une compétence utile pour cet avant-poste.</OMG.Pawns.SelectRecommendedDesc>
+
+  <!-- EN: Clear -->
+  <OMG.Pawns.Clear>Effacer</OMG.Pawns.Clear>
+
+  <!-- EN: Recommended -->
+  <OMG.Pawn.RecommendedTag>Recommandé</OMG.Pawn.RecommendedTag>
+
+  <!-- EN: After clicking Establish, pick the destination tile on the world map. -->
+  <OMG.Establish.Hint>Après avoir cliqué sur « Établir l'avant-poste », choisissez la case de destination sur la carte du monde.</OMG.Establish.Hint>
+
+  <!-- EN: Vanilla Outposts Expanded: QOL -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <OMG.SettingsCategory>Gestion des avant-postes (interface)</OMG.SettingsCategory>
+  <OMG.SettingsCategory>Vanilla Outposts Expanded : QOL</OMG.SettingsCategory>
+
+  <!-- EN: Reset page -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <OMG.Settings.ResetPage>Réinitialiser la page</OMG.Settings.ResetPage>
+
+  <!-- EN: Put everything on this page back to its default. -->
+  <!-- Contexte: Description / infobulle -->
+  <OMG.Settings.ResetPageDesc>Rétablir les valeurs par défaut de tous les réglages de cette page.</OMG.Settings.ResetPageDesc>
+
+  <!-- EN: Reset everything under "{0}" to its default? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <OMG.Settings.ResetPageConfirm>Rétablir les valeurs par défaut de tous les réglages de « {0} » ?</OMG.Settings.ResetPageConfirm>
+
+  <!-- EN: {0} tiles -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <OMG.Settings.Tiles>{0} cases</OMG.Settings.Tiles>
+
+  <!-- EN: {0}x -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <OMG.Settings.Multiplier>{0}x</OMG.Settings.Multiplier>
 
   <!-- EN: Establishment -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <OMG.Settings.Section.Establishment>Établissement</OMG.Settings.Section.Establishment>
 
+  <!-- EN: Whether the planner can create outposts, and how far from the colony. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <OMG.Settings.Summary.Establishment>Si le planificateur peut créer des avant-postes, et à quelle distance de la colonie.</OMG.Settings.Summary.Establishment>
+
+  <!-- EN: Allow outpost establishment -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <OMG.Settings.AllowOutpostEstablishment>Autoriser l'établissement d'avant-postes</OMG.Settings.AllowOutpostEstablishment>
+
+  <!-- EN: Master switch. Enables the Establish Outpost button in the planner; everything else on this page needs it. When off, the planner is informational only: you can browse requirements and select pawns, but not establish outposts. -->
+  <!-- Contexte: Description / infobulle -->
+  <OMG.Settings.AllowOutpostEstablishment.Desc>Interrupteur principal. Active le bouton « Établir l'avant-poste » du planificateur ; tous les autres réglages de cette page en dépendent. Désactivé, le planificateur sert seulement à s'informer : vous pouvez parcourir les conditions et choisir des personnages, mais pas établir d'avant-postes.</OMG.Settings.AllowOutpostEstablishment.Desc>
+
+  <!-- EN: Instant establishment -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <OMG.Settings.AllowInstantEstablishment>Établissement instantané</OMG.Settings.AllowInstantEstablishment>
+
+  <!-- EN: Eligible outposts are established directly from the planner, without forming a caravan and traveling to the tile. The normal caravan-based process from Vanilla Outposts Expanded still works as before. -->
+  <!-- Contexte: Description / infobulle -->
+  <OMG.Settings.AllowInstantEstablishment.Desc>Les avant-postes admissibles sont établis directement depuis le planificateur, sans former de caravane ni voyager jusqu'à la case. Le fonctionnement normal par caravane de Vanilla Outposts Expanded reste disponible.</OMG.Settings.AllowInstantEstablishment.Desc>
+
+  <!-- EN: Maximum establishment radius -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <OMG.Settings.MaxEstablishmentRadius>Rayon d'établissement maximal</OMG.Settings.MaxEstablishmentRadius>
+
+  <!-- EN: How far from the origin colony, in world tiles, a destination may be. Applies to simulated caravan travel and instant establishment. -->
+  <!-- Contexte: Description / infobulle -->
+  <OMG.Settings.MaxEstablishmentRadius.Desc>Distance maximale, en cases du monde, entre la colonie d'origine et la destination. S'applique au voyage simulé de la caravane et à l'établissement instantané.</OMG.Settings.MaxEstablishmentRadius.Desc>
+
   <!-- EN: Immersion -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <OMG.Settings.Section.Immersion>Immersion</OMG.Settings.Section.Immersion>
+
+  <!-- EN: How your pawns leave the colony. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <OMG.Settings.Summary.Immersion>Façon dont vos personnages quittent la colonie.</OMG.Settings.Summary.Immersion>
+
+  <!-- EN: Realistic caravan mode -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <OMG.Settings.AllowRealisticCaravanMode>Mode caravane réaliste</OMG.Settings.AllowRealisticCaravanMode>
+
+  <!-- EN: Selected pawns physically walk to the edge of the map before the travel timer starts, instead of vanishing instantly. No real caravan is formed. -->
+  <!-- Contexte: Description / infobulle -->
+  <OMG.Settings.AllowRealisticCaravanMode.Desc>Les personnages choisis marchent réellement jusqu'au bord de la carte avant que le compte à rebours du voyage ne commence, au lieu de disparaître aussitôt. Aucune vraie caravane n'est formée.</OMG.Settings.AllowRealisticCaravanMode.Desc>
 
   <!-- EN: Inventory -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <OMG.Settings.Section.Inventory>Inventaire</OMG.Settings.Section.Inventory>
 
-  <!-- EN: Allow Outpost Establishment -->
+  <!-- EN: Supplies sent along with a new outpost. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <OMG.Settings.AllowOutpostEstablishment>Autoriser l'établissement d'avant-postes</OMG.Settings.AllowOutpostEstablishment>
+  <OMG.Settings.Summary.Inventory>Provisions envoyées avec un nouvel avant-poste.</OMG.Settings.Summary.Inventory>
 
-  <!-- EN: Enables the Establish Outpost button in the planner. When disabled, the planner remains informational only — you can browse requirements and select pawns, but cannot establish outposts from it. -->
-  <!-- Contexte: Infobulle -->
-  <OMG.Settings.AllowOutpostEstablishment.Tooltip>Active le bouton « Établir l'avant-poste » du planificateur. Désactivé, le planificateur reste purement informatif : vous pouvez parcourir les conditions et choisir des personnages, mais pas y établir d'avant-postes.</OMG.Settings.AllowOutpostEstablishment.Tooltip>
-
-  <!-- EN: Allow Instant Outpost Establishment -->
-  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <OMG.Settings.AllowInstantEstablishment>Autoriser l'établissement instantané d'avant-postes</OMG.Settings.AllowInstantEstablishment>
-
-  <!-- EN: Allows eligible outposts to be established directly from the Outpost Planner without first creating a caravan and traveling to the destination tile. This is an additional shortcut only — the normal caravan-based process from Vanilla Outposts Expanded still works exactly as before. -->
-  <!-- Contexte: Infobulle -->
-  <OMG.Settings.AllowInstantEstablishment.Tooltip>Permet d'établir les avant-postes éligibles directement depuis le planificateur, sans former de caravane ni voyager jusqu'à la case de destination. Ce n'est qu'un raccourci supplémentaire : la méthode normale par caravane de Vanilla Outposts Expanded fonctionne toujours comme avant.</OMG.Settings.AllowInstantEstablishment.Tooltip>
-
-  <!-- EN: Ignore Establishment Range for Instant Establishment -->
-  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <OMG.Settings.IgnoreRangeForInstantEstablishment>Ignorer la portée pour l'établissement instantané</OMG.Settings.IgnoreRangeForInstantEstablishment>
-
-  <!-- EN: When enabled, Instant Outpost Establishment ignores the Maximum Establishment Radius entirely, allowing placement at any otherwise-valid destination tile. Only affects Instant Establishment — Realistic Caravan Mode and normal simulated caravan travel always respect the radius. All other placement restrictions (origin/adjacency rules, faction settlement spacing, occupied-tile handling) still apply. -->
-  <!-- Contexte: Infobulle -->
-  <OMG.Settings.IgnoreRangeForInstantEstablishment.Tooltip>Activé, l'établissement instantané ignore totalement le rayon d'établissement maximal et permet de s'installer sur toute case de destination autrement valide. Ne concerne que l'établissement instantané : le mode caravane réaliste et le voyage simulé normal respectent toujours le rayon. Toutes les autres restrictions de placement (règles d'origine et d'adjacence, espacement des colonies des factions, gestion des cases occupées) s'appliquent toujours.</OMG.Settings.IgnoreRangeForInstantEstablishment.Tooltip>
-
-  <!-- EN: Maximum Establishment Radius: {0} tiles -->
-  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <!-- Conserver tels quels : {0} -->
-  <OMG.Settings.MaxEstablishmentRadius>Rayon d'établissement maximal : {0} cases</OMG.Settings.MaxEstablishmentRadius>
-
-  <!-- EN: The maximum world-map distance (in tiles) from the origin colony that a destination tile may be for outpost establishment. Applies to both simulated caravan travel and instant establishment. Destinations farther than this radius are rejected. -->
-  <!-- Contexte: Infobulle -->
-  <OMG.Settings.MaxEstablishmentRadius.Tooltip>Distance maximale sur la carte du monde (en cases) entre la colonie d'origine et une case de destination pour établir un avant-poste. S'applique au voyage simulé en caravane comme à l'établissement instantané. Les destinations au-delà de ce rayon sont refusées.</OMG.Settings.MaxEstablishmentRadius.Tooltip>
-
-  <!-- EN: Realistic Caravan Mode -->
-  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <OMG.Settings.AllowRealisticCaravanMode>Mode caravane réaliste</OMG.Settings.AllowRealisticCaravanMode>
-
-  <!-- EN: When enabled, selected pawns will physically walk to the edge of the origin map before the travel timer begins. This creates a more immersive departure without creating an actual caravan or converting pawns to WorldPawns. -->
-  <!-- Contexte: Infobulle -->
-  <OMG.Settings.AllowRealisticCaravanMode.Tooltip>Activé, les personnages choisis marchent réellement jusqu'au bord de la carte d'origine avant le début du voyage. Le départ est plus immersif, sans créer de vraie caravane ni transformer les personnages en personnages du monde.</OMG.Settings.AllowRealisticCaravanMode.Tooltip>
-
-  <!-- EN: Outpost Inventory Selection -->
+  <!-- EN: Outpost inventory selection -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <OMG.Settings.AllowOutpostInventorySelection>Choix de l'inventaire de l'avant-poste</OMG.Settings.AllowOutpostInventorySelection>
 
-  <!-- EN: When enabled, an item-selection dialog appears before establishing an outpost, letting you choose colony items to transfer into the new outpost alongside your pawns. -->
-  <!-- Contexte: Infobulle -->
-  <OMG.Settings.AllowOutpostInventorySelection.Tooltip>Activé, une fenêtre de choix d'objets s'ouvre avant l'établissement d'un avant-poste, pour choisir des objets de la colonie à transférer dans le nouvel avant-poste avec vos personnages.</OMG.Settings.AllowOutpostInventorySelection.Tooltip>
+  <!-- EN: Shows an item-selection dialog before establishing, so you can send colony items into the new outpost along with your pawns. -->
+  <!-- Contexte: Description / infobulle -->
+  <OMG.Settings.AllowOutpostInventorySelection.Desc>Affiche une fenêtre de choix des objets avant l'établissement, pour envoyer des objets de la colonie dans le nouvel avant-poste avec vos personnages.</OMG.Settings.AllowOutpostInventorySelection.Desc>
 
-  <!-- EN: Skill Progression -->
+  <!-- EN: Optional -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <OMG.Settings.Section.SkillProgression>Progression des compétences</OMG.Settings.Section.SkillProgression>
+  <OMG.Settings.Section.Optional>Facultatif</OMG.Settings.Section.Optional>
 
-  <!-- EN: Outpost Skill Progression -->
+  <!-- EN: Extras, each off or on independently. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <OMG.Settings.AllowSkillProgression>Progression des compétences aux avant-postes</OMG.Settings.AllowSkillProgression>
+  <OMG.Settings.Summary.Optional>Options supplémentaires, activables séparément.</OMG.Settings.Summary.Optional>
 
-  <!-- EN: When enabled, pawns stationed at an outpost slowly gain XP in the outpost's required skill each time the outpost completes a production cycle. XP is modest and event-driven — there is no passive ticking. -->
-  <!-- Contexte: Infobulle -->
-  <OMG.Settings.AllowSkillProgression.Tooltip>Activé, les personnages postés dans un avant-poste gagnent lentement de l'expérience dans la compétence requise par l'avant-poste à chaque cycle de production terminé. Le gain est modeste et lié aux événements : rien ne progresse passivement.</OMG.Settings.AllowSkillProgression.Tooltip>
-
-  <!-- EN: XP per production cycle: {0} -->
+  <!-- EN: Ignore range for instant establishment -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <!-- Conserver tels quels : {0} -->
-  <OMG.Settings.SkillXpPerProduction>Expérience par cycle de production : {0}</OMG.Settings.SkillXpPerProduction>
+  <OMG.Settings.IgnoreRangeForInstantEstablishment>Ignorer la portée pour l'établissement instantané</OMG.Settings.IgnoreRangeForInstantEstablishment>
 
-  <!-- EN: Exp Boost: {0} -->
+  <!-- EN: Instant establishment ignores the maximum establishment radius. Realistic caravan mode and simulated travel still respect it, and every other placement rule still applies. -->
+  <!-- Contexte: Description / infobulle -->
+  <OMG.Settings.IgnoreRangeForInstantEstablishment.Desc>L'établissement instantané ignore le rayon d'établissement maximal. Le mode caravane réaliste et le voyage simulé le respectent toujours, et toutes les autres règles de placement s'appliquent.</OMG.Settings.IgnoreRangeForInstantEstablishment.Desc>
+
+  <!-- EN: Skill progression -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <!-- Conserver tels quels : {0} -->
-  <OMG.Settings.SkillXpMultiplier>Bonus d'expérience : {0}</OMG.Settings.SkillXpMultiplier>
+  <OMG.Settings.Group.SkillXp>Progression des compétences</OMG.Settings.Group.SkillXp>
 
-  <!-- EN: Multiplies the base outpost skill XP reward. 1× is the standard amount (base XP + 15%), 2× doubles it, and 5× gives the maximum boost. The actual XP also scales with each outpost's production interval. -->
-  <!-- Contexte: Infobulle -->
-  <OMG.Settings.SkillXpMultiplier.Tooltip>Multiplie l'expérience de base gagnée aux avant-postes. 1× est la quantité normale (expérience de base + 15 %), 2× la double et 5× donne le bonus maximal. L'expérience réelle dépend aussi de l'intervalle de production de chaque avant-poste.</OMG.Settings.SkillXpMultiplier.Tooltip>
-
-  <!-- EN: Base XP: {0} × {1} × {2}x = {3} XP -->
-  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <!-- Conserver tels quels : {0} {1} {2} {3} -->
-  <OMG.Settings.SkillXpFormula>Expérience de base : {0} × {1} × {2}x = {3} XP</OMG.Settings.SkillXpFormula>
-
-  <!-- EN: Optional Mod Settings -->
-  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <OMG.Settings.Section.Optional>Réglages des mods facultatifs</OMG.Settings.Section.Optional>
-
-  <!-- EN: Outpost Skill XP -->
+  <!-- EN: Outpost skill XP -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <OMG.Settings.EnableOutpostSkillXP>Expérience aux avant-postes</OMG.Settings.EnableOutpostSkillXP>
 
-  <!-- EN: When enabled, pawns stationed at outposts gain XP in the outpost's required skill each time it completes a production cycle. Scales with production interval so slower outposts grant more XP per event. Off by default. -->
-  <!-- Contexte: Infobulle -->
-  <OMG.Settings.EnableOutpostSkillXP.Tooltip>Activé, les personnages postés dans un avant-poste gagnent de l'expérience dans la compétence requise par l'avant-poste à chaque cycle de production terminé. Proportionnel à l'intervalle de production : les avant-postes plus lents donnent plus d'expérience à chaque fois. Désactivé par défaut.</OMG.Settings.EnableOutpostSkillXP.Tooltip>
+  <!-- EN: Pawns at an outpost gain XP in its required skill each time it completes a production cycle. Slower outposts give more XP per cycle. -->
+  <!-- Contexte: Description / infobulle -->
+  <OMG.Settings.EnableOutpostSkillXP.Desc>Les personnages d'un avant-poste gagnent de l'expérience dans sa compétence requise à chaque cycle de production terminé. Les avant-postes plus lents donnent plus d'expérience par cycle.</OMG.Settings.EnableOutpostSkillXP.Desc>
 
-  <!-- EN: Artillery Outpost Requires Mortar Research -->
+  <!-- EN: Exp boost -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <OMG.Settings.ArtilleryRequiresMortarResearch>L'avant-poste d'artillerie nécessite la recherche « Mortier »</OMG.Settings.ArtilleryRequiresMortarResearch>
+  <OMG.Settings.SkillXpMultiplier>Bonus d'expérience</OMG.Settings.SkillXpMultiplier>
 
-  <!-- EN: When enabled, artillery outposts cannot be established until the player has completed the vanilla Mortar research project. -->
-  <!-- Contexte: Infobulle -->
-  <OMG.Settings.ArtilleryRequiresMortarResearch.Tooltip>Activé, les avant-postes d'artillerie ne peuvent pas être établis avant que le joueur ait terminé le projet de recherche vanilla « Mortier ».</OMG.Settings.ArtilleryRequiresMortarResearch.Tooltip>
+  <!-- EN: Multiplies the base XP reward. 1x is the standard amount (base XP + 15%). -->
+  <!-- Contexte: Description / infobulle -->
+  <OMG.Settings.SkillXpMultiplier.Desc>Multiplie l'expérience de base gagnée. 1x correspond à la quantité normale (expérience de base + 15 %).</OMG.Settings.SkillXpMultiplier.Desc>
+
+  <!-- EN: Base XP: {0} × {1} × {2}x = {3} XP per 15-day cycle -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <OMG.Settings.SkillXpFormula>Expérience de base : {0} × {1} × {2}x = {3} XP par cycle de 15 jours</OMG.Settings.SkillXpFormula>
+
+  <!-- EN: Research -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <OMG.Settings.Group.Research>Recherche</OMG.Settings.Group.Research>
+
+  <!-- EN: Artillery outposts need mortar research -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <OMG.Settings.ArtilleryRequiresMortarResearch>Les avant-postes d'artillerie nécessitent la recherche « Mortiers »</OMG.Settings.ArtilleryRequiresMortarResearch>
+
+  <!-- EN: Artillery outposts can't be established until the vanilla Mortars research is complete. -->
+  <!-- Contexte: Description / infobulle -->
+  <OMG.Settings.ArtilleryRequiresMortarResearch.Desc>Les avant-postes d'artillerie ne peuvent pas être établis avant la fin de la recherche vanilla « Mortiers ».</OMG.Settings.ArtilleryRequiresMortarResearch.Desc>
 
   <!-- EN: Establish Outpost -->
   <!-- Contexte: Texte de bouton - TRÈS court -->
@@ -221,9 +359,9 @@
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
   <OMG.Establish.MergeButton>Envoyer ici</OMG.Establish.MergeButton>
 
-  <!-- EN: Outpost establishment is disabled in the mod settings. Enable it in Options > Mod Settings > Outpost Management GUI to use this feature. -->
+  <!-- EN: Outpost establishment is disabled in the mod settings. Enable it in Options > Mod Settings > Vanilla Outposts Expanded: QOL to use this feature. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <OMG.Establish.DisabledSetting>L'établissement d'avant-postes est désactivé dans les réglages du mod. Activez-le dans Options &gt; Réglages des mods &gt; Gestion des avant-postes (interface) pour utiliser cette fonction.</OMG.Establish.DisabledSetting>
+  <OMG.Establish.DisabledSetting>L'établissement d'avant-postes est désactivé dans les réglages du mod. Activez-le dans Options &gt; Réglages des mods &gt; Vanilla Outposts Expanded : QOL pour utiliser cette fonction.</OMG.Establish.DisabledSetting>
 
   <!-- EN: Select at least one colonist in Outpost Pawns before establishing. -->
   <OMG.Establish.NoPawnsSelected>Sélectionnez au moins un colon dans « Personnages de l'avant-poste » avant d'établir l'avant-poste.</OMG.Establish.NoPawnsSelected>
@@ -277,6 +415,9 @@
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~51 car. (EN: 37) max=51 -->
   <OMG.Establish.DistanceLabelUnlimited>À {0} cases de l'origine (portée ignorée)</OMG.Establish.DistanceLabelUnlimited>
+
+  <!-- EN: Unknown -->
+  <OMG.Unknown>Inconnu</OMG.Unknown>
 
   <!-- EN: Downed -->
   <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
@@ -334,9 +475,5 @@
   <!-- EN: Not enough carrying capacity. Carrying: {0} / {1} kg -->
   <!-- Conserver tels quels : {0} {1} -->
   <OMG.Inventory.OverCapacity>Capacité de charge insuffisante. Charge : {0} / {1} kg</OMG.Inventory.OverCapacity>
-
-  <!-- EN: Could not assign {0} to a carrier. -->
-  <!-- Conserver tels quels : {0} -->
-  <OMG.Inventory.CannotAssign>Impossible d'attribuer {0} à un porteur.</OMG.Inventory.CannotAssign>
 
 </LanguageData>

@@ -1,10 +1,10 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- EN: DMS: Trigger Safe Actived -->
-  <FFF.WillTerminateTheBetrayedUnit>DMS : sécurité déclenchée</FFF.WillTerminateTheBetrayedUnit>
+  <!-- EN: Dead man's switch: armed -->
+  <FFF.WillTerminateTheBetrayedUnit>Dispositif d'homme mort : armé</FFF.WillTerminateTheBetrayedUnit>
 
-  <!-- EN: Need mechanitor in map -->
+  <!-- EN: Requires a mechanitor on the map -->
   <FFF.Reason.NoMechanitorInMap>Nécessite un méchanitor sur la carte</FFF.Reason.NoMechanitorInMap>
 
   <!-- EN: Orbital downlink has established connection with mechanitor -->
@@ -18,8 +18,8 @@
   <!-- Conserver tels quels : {0} -->
   <FFF.TakeToInventory>Prendre {0}</FFF.TakeToInventory>
 
-  <!-- EN: Drop inventories -->
-  <FFF.DropGears>Vider l'inventaire</FFF.DropGears>
+  <!-- EN: Unload all items -->
+  <FFF.DropGears>Tout décharger</FFF.DropGears>
 
   <!-- EN: altitude layer occupied -->
   <FFF.Reason.AltitudeLayerOccupied>couche d'altitude occupée</FFF.Reason.AltitudeLayerOccupied>
@@ -37,31 +37,31 @@
   <!-- EN: Cannot hack -->
   <FFF.DeactivatedMech_CannotHack>Piratage impossible</FFF.DeactivatedMech_CannotHack>
 
-  <!-- EN: Requires total mass exceeding {0} -->
-  <!-- Conserver tels quels : {0} -->
-  <FFF.BillRequires.Mass>Nécessite une masse totale supérieure à {0}</FFF.BillRequires.Mass>
+  <!-- EN: Requires total mass exceeding {0}: ({1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FFF.BillRequires.Mass>Nécessite une masse totale supérieure à {0} : ({1})</FFF.BillRequires.Mass>
 
-  <!-- EN: Requires total price to exceed {0} -->
-  <!-- Conserver tels quels : {0} -->
-  <FFF.BillRequires.MarketValue>Nécessite une valeur totale supérieure à {0}</FFF.BillRequires.MarketValue>
+  <!-- EN: Requires total value exceeding {0}: ({1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FFF.BillRequires.MarketValue>Nécessite une valeur totale supérieure à {0} : ({1})</FFF.BillRequires.MarketValue>
 
-  <!-- EN: missing mech returned -->
-  <FFF.MechReturn>retour d'un mécha disparu</FFF.MechReturn>
+  <!-- EN: Missing mech returned -->
+  <FFF.MechReturn>Retour d'un mécha disparu</FFF.MechReturn>
 
-  <!-- EN: a wandering mech that was under your command has returned to your base. -->
+  <!-- EN: After wandering for a while, a mech under your control has returned to your base. -->
   <!-- Contexte: Description / infobulle -->
-  <FFF.MechReturnDesc>Un mécha égaré qui était sous vos ordres est revenu à votre base.</FFF.MechReturnDesc>
+  <FFF.MechReturnDesc>Après avoir erré un moment, un mécha sous votre contrôle est revenu à votre base.</FFF.MechReturnDesc>
 
-  <!-- EN: switch reset failure -->
-  <FFF.MechWake>échec du réarmement</FFF.MechWake>
+  <!-- EN: dead man's switch -->
+  <FFF.MechWake>dispositif d'homme mort</FFF.MechWake>
 
-  <!-- EN: maybe because it has been wandering for a long time, the dead man switch doesn't reset as usual, and the faulty unit has gained its understanding of death. \n\nIt named itself and now refuses to be controlled, but it respected its former commander. \n\nit will follow your command until it decides to leave. -->
+  <!-- EN: Perhaps because of its wandering, a mech's dead man's switch did not reset as usual after the unit returned to control. Over time it began to ponder what shutdown and the end of its own thoughts would mean, and it finally broke free of the mechanitor's direct control on its own.\n\nOut of respect for its controller and its sense of belonging, it will keep following orders until it decides its help is no longer needed here.\n\nAccording to the colonial fleet, a single shutdown or regaining control is enough to clear the memory that caused the trigger reset to fail and restore factory settings. They do not interfere with how you deal with the mech. -->
   <!-- Contexte: Description / infobulle -->
-  <FFF.MechWakeDesc>Peut-être parce qu'elle a erré longtemps, le dispositif d'homme mort ne s'est pas réarmé comme d'habitude, et l'unité défaillante a pris conscience de la mort.\n\nElle s'est donné un nom et refuse désormais d'être contrôlée, mais elle respecte son ancien commandant.\n\nElle suivra vos ordres jusqu'à ce qu'elle décide de partir.</FFF.MechWakeDesc>
+  <FFF.MechWakeDesc>Peut-être à cause de son errance, le dispositif d'homme mort d'un mécha ne s'est pas réarmé comme d'habitude quand l'unité est repassée sous contrôle. Avec le temps, elle s'est mise à réfléchir à ce que signifieraient l'arrêt et la fin de ses propres pensées, et elle a fini par se libérer d'elle-même du contrôle direct du méchanitor.\n\nPar respect pour celui qui la contrôlait et par sentiment d'appartenance, elle continuera à suivre les ordres jusqu'à ce qu'elle juge que son aide n'est plus nécessaire ici.\n\nSelon la flotte coloniale, un seul arrêt ou une reprise de contrôle suffit à effacer la mémoire qui a fait échouer le réarmement du déclencheur et à rétablir les réglages d'usine. La flotte ne se mêle pas de ce que vous ferez du mécha.</FFF.MechWakeDesc>
 
-  <!-- EN: {0} is leaving -->
+  <!-- EN: {0} sets out -->
   <!-- Conserver tels quels : {0} -->
-  <FFF.MechStartLeave>{0} s'en va</FFF.MechStartLeave>
+  <FFF.MechStartLeave>{0} se met en route</FFF.MechStartLeave>
 
   <!-- EN: After spending some time together, {0} decided it is time to leave. -->
   <!-- Contexte: Description / infobulle -->
@@ -77,17 +77,17 @@
   <!-- Conserver tels quels : {0} -->
   <FFF.WokenMechLeaveDesc>Après un temps passé ensemble, {0} a décidé qu'il était temps de partir.</FFF.WokenMechLeaveDesc>
 
-  <!-- EN: {0}'s after story -->
+  <!-- EN: {0}'s whereabouts -->
   <!-- Conserver tels quels : {0} -->
-  <FFF.MechStory_Attack>La suite de l'histoire de {0}</FFF.MechStory_Attack>
+  <FFF.MechStory_Attack>Ce qu'il est advenu de {0}</FFF.MechStory_Attack>
 
   <!-- EN: {0}'s return of favors -->
   <!-- Conserver tels quels : {0} -->
   <FFF.MechStory_Loot>{0} rend la pareille</FFF.MechStory_Loot>
 
-  <!-- EN: APS remain time:{0} -->
+  <!-- EN: APS time remaining: {0} -->
   <!-- Conserver tels quels : {0} -->
-  <FFF.APS_TickRemain>Protection active restante : {0}</FFF.APS_TickRemain>
+  <FFF.APS_TickRemain>Temps restant de la protection active : {0}</FFF.APS_TickRemain>
 
   <!-- EN: Imprinted: {0}({1}) -->
   <!-- Conserver tels quels : {0} {1} -->
@@ -97,30 +97,30 @@
   <!-- Conserver tels quels : {0} -->
   <FFF.Inprinted>Empreinte : {0}</FFF.Inprinted>
 
-  <!-- EN: the colony mech {0} has equipped with its first weapon, this makes its adaptive learning ability bound to that type of weapon. -->
+  <!-- EN: The colony-controlled {0} has equipped its first weapon. Its adaptive systems are now deeply bound to that weapon model, and its familiarity with it will grow over time, improving shooting accuracy and reaction. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
-  <FFF.InprintedDesc>Le mécha {0} de la colonie a équipé sa première arme : sa capacité d'apprentissage adaptatif est désormais liée à ce type d'arme.</FFF.InprintedDesc>
+  <FFF.InprintedDesc>L'unité {0} de la colonie a équipé sa première arme. Ses systèmes adaptatifs sont désormais étroitement liés à ce modèle d'arme, et sa familiarité avec elle augmentera avec le temps, ce qui améliorera sa précision de tir et sa réactivité.</FFF.InprintedDesc>
 
   <!-- EN: {1} from {0} is inbound. -->
   <!-- Conserver tels quels : {1} {0} -->
   <FFF.AirSupportFromClosestBase>{1} de {0} arrive.</FFF.AirSupportFromClosestBase>
 
-  <!-- EN: {0}mmRha armor -->
+  <!-- EN: {0} mm RHA equivalent -->
   <!-- Conserver tels quels : {0} -->
-  <FFF.Armor.CE>blindage {0} mm RHA</FFF.Armor.CE>
+  <FFF.Armor.CE>équivalent {0} mm RHA</FFF.Armor.CE>
 
   <!-- EN: {0}% protection -->
   <!-- Conserver tels quels : {0} -->
   <FFF.Armor.Vanilla>{0} de protection</FFF.Armor.Vanilla>
 
-  <!-- EN: must be placed on a wall or door -->
+  <!-- EN: Must be placed on a wall or door -->
   <!-- Contexte: Message affiché en haut à gauche -->
-  <FFF.Message.CannotPlaceWithoutWall>doit être placé sur un mur ou une porte</FFF.Message.CannotPlaceWithoutWall>
+  <FFF.Message.CannotPlaceWithoutWall>Doit être placé sur un mur ou une porte</FFF.Message.CannotPlaceWithoutWall>
 
-  <!-- EN: must be placed on a cover building -->
+  <!-- EN: Must be placed on a cover building -->
   <!-- Contexte: Message affiché en haut à gauche -->
-  <FFF.Message.MustOnACoverBuilding>doit être placé sur un bâtiment de couverture</FFF.Message.MustOnACoverBuilding>
+  <FFF.Message.MustOnACoverBuilding>Doit être placé sur un bâtiment de couverture</FFF.Message.MustOnACoverBuilding>
 
   <!-- EN: Estimated raid time: {0} -->
   <!-- Conserver tels quels : {0} -->

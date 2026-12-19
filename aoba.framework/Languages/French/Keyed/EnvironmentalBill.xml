@@ -1,45 +1,45 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- EN: {0} on {1} were suspended -->
+  <!-- EN: {1} cannot perform {0} in the current environment -->
   <!-- Contexte: Message affiché en haut à gauche -->
-  <!-- Conserver tels quels : {0} {1} -->
-  <FFF.Message.BillSuspended>{0} sur {1} suspendu(s)</FFF.Message.BillSuspended>
-
-  <!-- EN: require dust-free environment with a cleanliness level higher than {1}. Current: {0} -->
   <!-- Conserver tels quels : {1} {0} -->
-  <FFF.Cannot.TableNotInCleanRoom>nécessite un environnement sans poussière, de propreté supérieure à {1}. Actuelle : {0}</FFF.Cannot.TableNotInCleanRoom>
+  <FFF.Message.BillSuspended>{1} ne peut pas effectuer {0} dans l'environnement actuel</FFF.Message.BillSuspended>
 
-  <!-- EN: require temperature environment between {1} and {2}. Current: {0} -->
+  <!-- EN: Requires a dust-free environment with cleanliness above {1}. Current: {0} -->
+  <!-- Conserver tels quels : {1} {0} -->
+  <FFF.Cannot.TableNotInCleanRoom>Nécessite un environnement sans poussière, de propreté supérieure à {1}. Actuelle : {0}</FFF.Cannot.TableNotInCleanRoom>
+
+  <!-- EN: Requires a stable room temperature between {1} and {2}. Current: {0} -->
   <!-- Conserver tels quels : {1} {2} {0} -->
-  <FFF.Cannot.TableNotInTemperatureBetween>nécessite une température entre {1} et {2}. Actuelle : {0}</FFF.Cannot.TableNotInTemperatureBetween>
+  <FFF.Cannot.TableNotInTemperatureBetween>Nécessite une température ambiante stable entre {1} et {2}. Actuelle : {0}</FFF.Cannot.TableNotInTemperatureBetween>
 
-  <!-- EN: require light environment between {1} and {2}. Current: {0} -->
+  <!-- EN: Requires steady light between {1} and {2}. Current: {0} -->
   <!-- Conserver tels quels : {1} {2} {0} -->
-  <FFF.Cannot.TableNotInLightnessBetween>nécessite une luminosité entre {1} et {2}. Actuelle : {0}</FFF.Cannot.TableNotInLightnessBetween>
+  <FFF.Cannot.TableNotInLightnessBetween>Nécessite un éclairage constant entre {1} et {2}. Actuel : {0}</FFF.Cannot.TableNotInLightnessBetween>
 
-  <!-- EN: require bright environment with light level higher than {1}. Current: {0} -->
+  <!-- EN: Requires a bright environment with light above {1}. Current: {0} -->
   <!-- Conserver tels quels : {1} {0} -->
-  <FFF.Cannot.TableNotInLightness>nécessite un environnement éclairé, de luminosité supérieure à {1}. Actuelle : {0}</FFF.Cannot.TableNotInLightness>
+  <FFF.Cannot.TableNotInLightness>Nécessite un environnement éclairé, de luminosité supérieure à {1}. Actuelle : {0}</FFF.Cannot.TableNotInLightness>
 
-  <!-- EN: require dark environment with light level lower than {1}. Current: {0} -->
+  <!-- EN: Requires a dark environment with light below {1}. Current: {0} -->
   <!-- Conserver tels quels : {1} {0} -->
-  <FFF.Cannot.TableNotInDarkness>nécessite un environnement sombre, de luminosité inférieure à {1}. Actuelle : {0}</FFF.Cannot.TableNotInDarkness>
+  <FFF.Cannot.TableNotInDarkness>Nécessite un environnement sombre, de luminosité inférieure à {1}. Actuelle : {0}</FFF.Cannot.TableNotInDarkness>
 
-  <!-- EN: require pressurized environment with a vacuum between {1} and {2}. Current: {0} -->
+  <!-- EN: Requires a pressurized environment with vacuum between {1} and {2}. Current: {0} -->
   <!-- Conserver tels quels : {1} {2} {0} -->
-  <FFF.Cannot.TableNotInPressureBetween>nécessite un environnement avec un vide entre {1} et {2}. Actuel : {0}</FFF.Cannot.TableNotInPressureBetween>
+  <FFF.Cannot.TableNotInPressureBetween>Nécessite un environnement pressurisé, avec un vide entre {1} et {2}. Actuel : {0}</FFF.Cannot.TableNotInPressureBetween>
 
-  <!-- EN: require pressurized environment with vacuum rate lower than {1}. Current: {0} -->
+  <!-- EN: Requires a pressurized environment with vacuum below {1}. Current: {0} -->
   <!-- Conserver tels quels : {1} {0} -->
-  <FFF.Cannot.TableNotInPressure>nécessite un environnement pressurisé, avec un taux de vide inférieur à {1}. Actuel : {0}</FFF.Cannot.TableNotInPressure>
+  <FFF.Cannot.TableNotInPressure>Nécessite un environnement pressurisé, avec un vide inférieur à {1}. Actuel : {0}</FFF.Cannot.TableNotInPressure>
 
-  <!-- EN: require low-pressure environment with vacuum rate higher than {1}. Current: {0} -->
+  <!-- EN: Requires a low-pressure environment with vacuum above {1}. Current: {0} -->
   <!-- Conserver tels quels : {1} {0} -->
-  <FFF.Cannot.TableNotInVacuum>nécessite un environnement à basse pression, avec un taux de vide supérieur à {1}. Actuel : {0}</FFF.Cannot.TableNotInVacuum>
+  <FFF.Cannot.TableNotInVacuum>Nécessite un environnement à basse pression, avec un vide supérieur à {1}. Actuel : {0}</FFF.Cannot.TableNotInVacuum>
 
-  <!-- EN: require in a microgravity environment. -->
-  <FFF.Cannot.TableNotInMicroGravity>nécessite un environnement en microgravité.</FFF.Cannot.TableNotInMicroGravity>
+  <!-- EN: Requires a microgravity environment -->
+  <FFF.Cannot.TableNotInMicroGravity>Nécessite un environnement en microgravité</FFF.Cannot.TableNotInMicroGravity>
 
   <!-- EN: required environment -->
   <FFF.EnvironmentRestriction>environnement requis</FFF.EnvironmentRestriction>

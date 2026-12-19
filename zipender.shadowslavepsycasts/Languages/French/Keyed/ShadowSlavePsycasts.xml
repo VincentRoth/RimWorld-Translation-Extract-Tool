@@ -195,6 +195,15 @@
   <!-- Contexte: Infobulle -->
   <SSP_SettingSpellChanceTip>Multiplie la probabilité d'un Écho et d'un Souvenir quand un porteur du Sort tue.</SSP_SettingSpellChanceTip>
 
+  <!-- EN: Weave break chance: x{0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <SSP_SettingWeaveBreak>Chance de rupture au tissage : x{0}</SSP_SettingWeaveBreak>
+
+  <!-- EN: Multiplies the chance that Weave Memory breaks the weapon or armour it turns into a Memory. At 0% nothing breaks. -->
+  <!-- Contexte: Infobulle -->
+  <SSP_SettingWeaveBreakTip>Multiplie la probabilité que « Tisser un Souvenir » brise l'arme ou l'armure qu'il change en Souvenir. À 0 %, rien ne se brise.</SSP_SettingWeaveBreakTip>
+
   <!-- EN: Spell messages -->
   <!-- Contexte: Message affiché en haut à gauche -->
   <SSP_SettingSpellMessages>Messages des sorts</SSP_SettingSpellMessages>
@@ -1291,6 +1300,39 @@
   <!-- EN: {CASTER_labelShort} bound a rune into {0}. -->
   <!-- Conserver tels quels : {CASTER_labelShort} {0} -->
   <SSP_Enchant_Done>{CASTER_labelShort} a lié une rune à {0}.</SSP_Enchant_Done>
+
+  <!-- EN: Enchant {0} -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Conserver tels quels : {0} -->
+  <SSP_Weave_EnchantOption>Enchanter {0}</SSP_Weave_EnchantOption>
+
+  <!-- EN: Weave {0} into a Memory: {1} to break -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <SSP_Weave_Option>Tisser {0} en Souvenir : {1} de rupture</SSP_Weave_Option>
+
+  <!-- EN: Weave {0} ({1}) -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <SSP_Weave_OptionNot>Tisser {0} ({1})</SSP_Weave_OptionNot>
+
+  <!-- EN: {CASTER_labelShort} has no Memory to enchant, and holds or wears nothing to weave into one. -->
+  <!-- Conserver tels quels : {CASTER_labelShort} -->
+  <SSP_Weave_Nothing>{CASTER_labelShort} n'a aucun Souvenir à enchanter, et ne tient ni ne porte rien à tisser en Souvenir.</SSP_Weave_Nothing>
+
+  <!-- EN: a persona weapon -->
+  <SSP_Weave_Persona>une arme consciente</SSP_Weave_Persona>
+
+  <!-- EN: a relic -->
+  <SSP_Weave_Relic>une relique</SSP_Weave_Relic>
+
+  <!-- EN: {CASTER_labelShort} wove {0} into a Memory. -->
+  <!-- Conserver tels quels : {CASTER_labelShort} {0} -->
+  <SSP_Weave_Done>{CASTER_labelShort} a tissé {0} en Souvenir.</SSP_Weave_Done>
+
+  <!-- EN: {0} broke in {CASTER_labelShort}'s weave. -->
+  <!-- Conserver tels quels : {0} {CASTER_labelShort} -->
+  <SSP_Weave_Broke>Le tissage de {CASTER_labelShort} a brisé {0}.</SSP_Weave_Broke>
 
   <!-- EN: {0}: {1} ready, {2} would rise -->
   <!-- Contexte: Option / entrée de menu -->

@@ -1,16 +1,17 @@
 ﻿Mod : Integrated Creep Joiners [grillmaster.integratedcreepjoiners]  — version jeu 1.7
-Entrées defs : 119, Keyed : 24
-Note : Defs du mod : 118 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 1
+Entrées defs : 139, Keyed : 24
+Note : Defs du mod : 138 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 1
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
     57  PawnKindDef
+    28  ThoughtDef
+    21  CreepJoinerBaseDef
     20  HediffDef
-    19  CreepJoinerBaseDef
-    12  ThoughtDef
      9  TraitDef
      2  AbilityDef
+     2  HistoryEventDef
 
 == Champs texte non marqués ignorés (top 40) ==
        2  HeadTypeDef.graphicPath

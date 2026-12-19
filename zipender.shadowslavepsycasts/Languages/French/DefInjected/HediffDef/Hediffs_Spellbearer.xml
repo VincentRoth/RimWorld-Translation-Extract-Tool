@@ -6,10 +6,10 @@
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
   <SSP_SpellsFavour.label>faveur du Sort</SSP_SpellsFavour.label>
 
-  <!-- EN: The Spell watches this psycaster closely: a kill is {SpellsFavour.favourTimes} as likely to leave an Echo or a Memory. -->
+  <!-- EN: The Spell watches this psycaster closely: a kill is {SpellsFavour.favourTimes} as likely to leave an Echo or a Memory, and gear they weave into a Memory is {SpellsFavour.favourBreak:share} less likely to break. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <!-- Conserver tels quels : {SpellsFavour.favourTimes} -->
-  <SSP_SpellsFavour.description>Le Sort observe ce psycho-sensible de près : une mise à mort a {SpellsFavour.favourTimes} plus de chances de laisser un Écho ou un Souvenir.</SSP_SpellsFavour.description>
+  <!-- Conserver tels quels : {SpellsFavour.favourTimes} {SpellsFavour.favourBreak:share} -->
+  <SSP_SpellsFavour.description>Le Sort observe ce psycho-sensible de près : une mise à mort a {SpellsFavour.favourTimes} plus de chances de laisser un Écho ou un Souvenir, et l'équipement qu'il tisse dans un Souvenir a {SpellsFavour.favourBreak:share} de chances en moins de se briser.</SSP_SpellsFavour.description>
 
   <!-- EN: spell's favour -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->

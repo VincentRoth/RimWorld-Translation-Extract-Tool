@@ -105,17 +105,89 @@
   <!-- Conserver tels quels : {0} {1} -->
   <Sleek_SetHourAll>{0} :00 en {1} pour tous les personnages visibles</Sleek_SetHourAll>
 
-  <!-- EN: A prettier, calmer Schedule tab. No presets, sorting, or automation. -->
-  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <Sleek_SettingsTagline>Un onglet Emploi du temps plus joli et plus calme. Ni préréglages, ni tri, ni automatisation.</Sleek_SettingsTagline>
+  <!-- EN: Sleek settings -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Sleek_SettingsTitle>Réglages de Sleek</Sleek_SettingsTitle>
 
-  <!-- EN: Look -->
+  <!-- EN: Find any option quickly. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <Sleek_SettingsTagline>Trouvez rapidement n'importe quelle option.</Sleek_SettingsTagline>
+
+  <!-- EN: Find a setting… -->
+  <Sleek_Search>Chercher un réglage...</Sleek_Search>
+
+  <!-- EN: Search results -->
+  <Sleek_Results>Résultats de la recherche</Sleek_Results>
+
+  <!-- EN: Select a result to jump to its section. -->
+  <Sleek_ResultsHint>Choisissez un résultat pour aller à sa section.</Sleek_ResultsHint>
+
+  <!-- EN: No matching settings. Try a shorter search. -->
+  <Sleek_NoResults>Aucun réglage correspondant. Essayez une recherche plus courte.</Sleek_NoResults>
+
+  <!-- EN: Reset -->
+  <Sleek_Reset>Réinitialiser</Sleek_Reset>
+
+  <!-- EN: Restore the recommended settings for this section only. -->
+  <!-- Contexte: Infobulle -->
+  <Sleek_ResetTip>Rétablir les réglages recommandés pour cette section seulement.</Sleek_ResetTip>
+
+  <!-- EN: Restore defaults… -->
+  <Sleek_ResetAll>Rétablir les valeurs par défaut...</Sleek_ResetAll>
+
+  <!-- EN: Appearance -->
   <!-- Contexte: En-tête de section -->
-  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <Sleek_LookHeader>Apparence</Sleek_LookHeader>
 
-  <!-- EN: The visual redesign itself. -->
-  <Sleek_LookSub>La refonte visuelle elle-même.</Sleek_LookSub>
+  <!-- EN: Block labels, colours and hour markings. -->
+  <Sleek_LookSub>Libellés des blocs, couleurs et repères horaires.</Sleek_LookSub>
+
+  <!-- EN: Areas -->
+  <Sleek_AreasPage>Zones</Sleek_AreasPage>
+
+  <!-- EN: Area selectors, long lists and management tools. -->
+  <Sleek_AreasSub>Sélecteurs de zone, longues listes et outils de gestion.</Sleek_AreasSub>
+
+  <!-- EN: Night Owls -->
+  <Sleek_NightPage>Noctambules</Sleek_NightPage>
+
+  <!-- EN: Daytime sleep for Night Owl colonists. -->
+  <Sleek_NightSub>Sommeil de jour pour les colons noctambules.</Sleek_NightSub>
+
+  <!-- EN: Time pointer -->
+  <Sleek_TimePage>Repère horaire</Sleek_TimePage>
+
+  <!-- EN: Time bar, current hour, colours and live preview. -->
+  <Sleek_TimeSub>Barre horaire, heure actuelle, couleurs et aperçu en direct.</Sleek_TimeSub>
+
+  <!-- EN: Timetable blocks -->
+  <Sleek_SectionBlocks>Blocs de l'emploi du temps</Sleek_SectionBlocks>
+
+  <!-- EN: Painting and tooltips -->
+  <Sleek_SectionPaint>Peinture et infobulles</Sleek_SectionPaint>
+
+  <!-- EN: Copy, paste and undo -->
+  <Sleek_SectionActions>Copier, coller et annuler</Sleek_SectionActions>
+
+  <!-- EN: Area selector -->
+  <Sleek_SectionAreaStyle>Sélecteur de zone</Sleek_SectionAreaStyle>
+
+  <!-- EN: Area management -->
+  <Sleek_SectionAreaTools>Gestion des zones</Sleek_SectionAreaTools>
+
+  <!-- EN: Time indicators -->
+  <Sleek_SectionMarkers>Indicateurs horaires</Sleek_SectionMarkers>
+
+  <!-- EN: Colours and preview -->
+  <Sleek_SectionColours>Couleurs et aperçu</Sleek_SectionColours>
+
+  <!-- EN: Mod integrations -->
+  <Sleek_SectionCompanions>Intégration d'autres mods</Sleek_SectionCompanions>
+
+  <!-- EN: Chronos Pointer is not active. Sleek's time pointer works independently. -->
+  <Sleek_NoChronos>Chronos Pointer n'est pas actif. Le repère horaire de Sleek fonctionne de façon indépendante.</Sleek_NoChronos>
 
   <!-- EN: Merged labeled timeline blocks -->
   <Sleek_OptBlocks>Blocs de la journée fusionnés et nommés</Sleek_OptBlocks>
@@ -236,19 +308,19 @@
   <!-- Contexte: Infobulle -->
   <Sleek_OptChronosOverlayTip>Nécessite Chronos Pointer. Masque seulement la surcouche de Chronos Pointer qui se superpose dans l'onglet Emploi du temps et y dessine le style aligné de Sleek Work Schedule Tab. Chronos reste actif ailleurs.</Sleek_OptChronosOverlayTip>
 
-  <!-- EN: Show styled Chronos day/night strip -->
-  <Sleek_OptDayNightStrip>Bande jour/nuit de Chronos stylisée</Sleek_OptDayNightStrip>
+  <!-- EN: Show the day/night time bar -->
+  <Sleek_OptDayNightStrip>Afficher la barre jour/nuit</Sleek_OptDayNightStrip>
 
-  <!-- EN: Requires Chronos Pointer integration above. Without Chronos Pointer installed, Sleek Work Schedule Tab does not draw its own day/night strip. -->
+  <!-- EN: Show local sunlight above the timetable. When styling Chronos, turn this off to let Chronos draw its bar instead. -->
   <!-- Contexte: Infobulle -->
-  <Sleek_OptDayNightStripTip>Nécessite l'intégration de Chronos Pointer ci-dessus. Sans Chronos Pointer installé, Sleek Work Schedule Tab ne dessine pas sa propre bande jour/nuit.</Sleek_OptDayNightStripTip>
+  <Sleek_OptDayNightStripTip>Afficher l'ensoleillement local au-dessus de l'emploi du temps. Si vous stylisez Chronos, désactivez cette option pour laisser Chronos dessiner sa propre barre.</Sleek_OptDayNightStripTip>
 
-  <!-- EN: Show styled Chronos current-time marker -->
-  <Sleek_OptTimeMarker>Repère de l'heure actuelle de Chronos stylisé</Sleek_OptTimeMarker>
+  <!-- EN: Show current-time indicators -->
+  <Sleek_OptTimeMarker>Afficher les indicateurs de l'heure actuelle</Sleek_OptTimeMarker>
 
-  <!-- EN: Requires Chronos Pointer integration above. Without Chronos Pointer installed, Sleek Work Schedule Tab does not draw its own time marker. -->
+  <!-- EN: Choose an arrow, a line and a shaded hour. Turning the indicators off while styling Chronos restores its own time cues. -->
   <!-- Contexte: Infobulle -->
-  <Sleek_OptTimeMarkerTip>Nécessite l'intégration de Chronos Pointer ci-dessus. Sans Chronos Pointer installé, Sleek Work Schedule Tab ne dessine pas son propre repère horaire.</Sleek_OptTimeMarkerTip>
+  <Sleek_OptTimeMarkerTip>Choisissez une flèche, une ligne et une heure ombrée. Désactiver les indicateurs en stylisant Chronos rétablit ses propres repères horaires.</Sleek_OptTimeMarkerTip>
 
   <!-- EN: Chronos Pointer detected — Schedule-tab overlay styling is available. -->
   <Sleek_ChronosDetected>Chronos Pointer détecté : le style de la surcouche de l'onglet Emploi du temps est disponible.</Sleek_ChronosDetected>
@@ -260,8 +332,8 @@
   <!-- EN: Restore recommended defaults -->
   <Sleek_RestoreDefaults>Rétablir les réglages recommandés</Sleek_RestoreDefaults>
 
-  <!-- EN: Recommended defaults keep the tab simple: labeled Anything blocks, segmented area strip, and no extra organization UI. Time strip/marker styling only appears when Chronos Pointer is installed. -->
-  <Sleek_DefaultsNote>Les réglages recommandés gardent l'onglet simple : blocs de temps libre nommés, bande de zones segmentée et aucune interface d'organisation en plus. Le style de la bande et du repère horaires n'apparaît qu'avec Chronos Pointer installé.</Sleek_DefaultsNote>
+  <!-- EN: Defaults include the segmented area strip, the time pointer and daytime sleep for new Night Owl recruits. Resetting settings does not change existing timetables. -->
+  <Sleek_DefaultsNote>Les réglages par défaut comprennent la bande de zones segmentée, le pointeur horaire et le sommeil de jour pour les nouvelles recrues noctambules. Réinitialiser les réglages ne modifie pas les emplois du temps existants.</Sleek_DefaultsNote>
 
   <!-- EN: Grouped Pawns Lists: Schedule grouping is enabled in its settings. -->
   <Sleek_GroupingEnabled>Grouped Pawns Lists : le regroupement de l'emploi du temps est activé dans ses réglages.</Sleek_GroupingEnabled>
@@ -271,5 +343,207 @@
 
   <!-- EN: Grouped Pawns Lists: unable to read the Schedule grouping setting. Check that mod's settings → Tables → “Restrict” (Schedule). -->
   <Sleek_GroupingUnavailable>Grouped Pawns Lists : impossible de lire le réglage de regroupement de l'emploi du temps. Vérifiez les réglages de ce mod → Tables → « Restrict » (Schedule).</Sleek_GroupingUnavailable>
+
+  <!-- EN: Use a dropdown for long area lists -->
+  <Sleek_LargeAreaDropdown>Liste déroulante pour les longues listes de zones</Sleek_LargeAreaDropdown>
+
+  <!-- EN: On Schedule and Animals, click the current area to choose from a list. Hold Alt for the normal selector. Only visible user-created areas count toward the threshold. -->
+  <!-- Contexte: Infobulle -->
+  <Sleek_LargeAreaDropdownTip>Dans les onglets Emploi du temps et Animaux, cliquez sur la zone actuelle pour la choisir dans une liste. Maintenez Alt pour le sélecteur normal. Seules les zones visibles créées par le joueur comptent pour le seuil.</Sleek_LargeAreaDropdownTip>
+
+  <!-- EN: Switch to dropdown at {0} allowed areas -->
+  <!-- Conserver tels quels : {0} -->
+  <Sleek_AreaThreshold>Liste déroulante à partir de {0} zones autorisées</Sleek_AreaThreshold>
+
+  <!-- EN: Unlimited areas and expanded area manager -->
+  <Sleek_EnhancedAreaManager>Zones illimitées et gestionnaire de zones étendu</Sleek_EnhancedAreaManager>
+
+  <!-- EN: Remove the creation limit and add scrolling, reordering and one-cell border tools to Manage areas. Turning this off never deletes existing areas. -->
+  <!-- Contexte: Infobulle -->
+  <Sleek_EnhancedAreaManagerTip>Supprime la limite de création et ajoute à « Gérer les zones » le défilement, le réordonnancement et des outils de bordure d'une case. Désactiver ceci ne supprime jamais les zones existantes.</Sleek_EnhancedAreaManagerTip>
+
+  <!-- EN: Area Unlocker or TD Enhancement Pack is active. That mod controls area management instead of Sleek. -->
+  <Sleek_OtherAreaManager>Area Unlocker ou TD Enhancement Pack est actif. C'est ce mod qui gère les zones à la place de Sleek.</Sleek_OtherAreaManager>
+
+  <!-- EN: Move this allowed area up or down in the list. -->
+  <!-- Contexte: Infobulle -->
+  <Sleek_AreaReorderTip>Monter ou descendre cette zone autorisée dans la liste.</Sleek_AreaReorderTip>
+
+  <!-- EN: Grow by one cell -->
+  <Sleek_GrowBorder>Agrandir d'une case</Sleek_GrowBorder>
+
+  <!-- EN: Shrink by one cell -->
+  <Sleek_TrimBorder>Réduire d'une case</Sleek_TrimBorder>
+
+  <!-- EN: Remove one border layer from {0}? Thin sections may disappear. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <Sleek_TrimConfirm>Retirer une couche de bordure de {0} ? Les parties fines peuvent disparaître.</Sleek_TrimConfirm>
+
+  <!-- EN: Night Owl sleep -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Sleek_OwlTitle>Sommeil des noctambules</Sleek_OwlTitle>
+
+  <!-- EN: Only Night Owls on the original timetable (Sleep 22:00–06:00, Anything otherwise) qualify. Blue hours are sleep. Applying to this map can be undone with Ctrl+Z in Schedule. -->
+  <Sleek_OwlIntro>Seuls les noctambules ayant l'emploi du temps d'origine (dormir de 22:00 à 06:00, temps libre le reste du temps) sont concernés. Les heures bleues sont des heures de sommeil. L'application sur cette carte peut être annulée avec Ctrl+Z dans l'onglet Emploi du temps.</Sleek_OwlIntro>
+
+  <!-- EN: Automatic Night Owl is active. It handles new recruits instead of Sleek. -->
+  <Sleek_OwlExternal>Automatic Night Owl est actif. C'est lui qui gère les nouvelles recrues à la place de Sleek.</Sleek_OwlExternal>
+
+  <!-- EN: Adjust new Night Owl recruits automatically -->
+  <Sleek_OwlAuto>Ajuster automatiquement les nouvelles recrues noctambules</Sleek_OwlAuto>
+
+  <!-- EN: Sleep starts at {0}:00 -->
+  <!-- Conserver tels quels : {0} -->
+  <Sleek_OwlStart>Sommeil à partir de {0}:00</Sleek_OwlStart>
+
+  <!-- EN: Sleep duration: {0} h · Wake at {1}:00 -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Sleek_OwlLength>Durée du sommeil : {0} h · Réveil à {1}:00</Sleek_OwlLength>
+
+  <!-- EN: Open these settings from a colony map to apply the hours to existing Night Owls. -->
+  <Sleek_OwlMapNeeded>Ouvrez ces réglages depuis une carte de colonie pour appliquer les horaires aux noctambules existants.</Sleek_OwlMapNeeded>
+
+  <!-- EN: Apply to eligible Night Owls on this map -->
+  <Sleek_OwlApply>Appliquer aux noctambules concernés de cette carte</Sleek_OwlApply>
+
+  <!-- EN: Night Owl timetables changed: {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <Sleek_OwlResult>Emplois du temps de noctambules modifiés : {0}.</Sleek_OwlResult>
+
+  <!-- EN: Sleek time pointer -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Sleek_ClockTitle>Repère horaire de Sleek</Sleek_ClockTitle>
+
+  <!-- EN: Follow local time on the Schedule tab. No companion required. Select a colour below to edit it. The preview shows a sample day in 24 seconds. -->
+  <Sleek_ClockIntro>Suit l'heure locale dans l'onglet Emploi du temps, sans mod compagnon. Choisissez une couleur ci-dessous pour la modifier. L'aperçu montre une journée type en 24 secondes.</Sleek_ClockIntro>
+
+  <!-- EN: Enable Sleek time pointer -->
+  <Sleek_ClockEnabled>Activer le repère horaire de Sleek</Sleek_ClockEnabled>
+
+  <!-- EN: Smooth gradient -->
+  <Sleek_BarSmooth>Dégradé lisse</Sleek_BarSmooth>
+
+  <!-- EN: Slim line -->
+  <Sleek_BarSlim>Ligne fine</Sleek_BarSlim>
+
+  <!-- EN: Hourly segments -->
+  <Sleek_BarSegments>Segments horaires</Sleek_BarSegments>
+
+  <!-- EN: Progress bar -->
+  <Sleek_BarProgress>Barre de progression</Sleek_BarProgress>
+
+  <!-- EN: Tint the time bar during events -->
+  <Sleek_ClockIncidents>Teinter la barre horaire pendant les événements</Sleek_ClockIncidents>
+
+  <!-- EN: Reflect eclipses, solar flares, auroras, toxic fallout and volcanic winters on the current map. -->
+  <!-- Contexte: Infobulle -->
+  <Sleek_ClockIncidentsTip>Reflète les éclipses, éruptions solaires, aurores, pluies toxiques et hivers volcaniques de la carte actuelle.</Sleek_ClockIncidentsTip>
+
+  <!-- EN: Arrow above the hours -->
+  <Sleek_ClockArrow>Flèche au-dessus des heures</Sleek_ClockArrow>
+
+  <!-- EN: Vertical time line -->
+  <Sleek_ClockLine>Ligne horaire verticale</Sleek_ClockLine>
+
+  <!-- EN: Highlight the current hour -->
+  <Sleek_ClockHighlight>Surligner l'heure actuelle</Sleek_ClockHighlight>
+
+  <!-- EN: Shade the current hour across the timetable. Turn this off to keep only the moving pointer. Select Highlight below to change its colour. -->
+  <!-- Contexte: Infobulle -->
+  <Sleek_ClockHighlightTip>Ombre l'heure actuelle sur tout l'emploi du temps. Désactivez pour ne garder que le repère mobile. Choisissez Surbrillance ci-dessous pour changer sa couleur.</Sleek_ClockHighlightTip>
+
+  <!-- EN: Show a soft pointer glow -->
+  <Sleek_ClockGlow>Afficher un léger halo autour du repère</Sleek_ClockGlow>
+
+  <!-- EN: Add a soft glow to the arrow and vertical line. At least one must be visible. Select Glow below to change its colour. -->
+  <!-- Contexte: Infobulle -->
+  <Sleek_ClockGlowTip>Ajoute un léger halo à la flèche et à la ligne verticale. L'une des deux au moins doit être visible. Choisissez Halo ci-dessous pour changer sa couleur.</Sleek_ClockGlowTip>
+
+  <!-- EN: Highlight strength: {0}% -->
+  <!-- Conserver tels quels : {0} -->
+  <Sleek_HighlightStrength>Intensité de la surbrillance : {0} %</Sleek_HighlightStrength>
+
+  <!-- EN: Glow strength: {0}% -->
+  <!-- Conserver tels quels : {0} -->
+  <Sleek_GlowStrength>Intensité du halo : {0} %</Sleek_GlowStrength>
+
+  <!-- EN: Overall opacity: {0}% -->
+  <!-- Conserver tels quels : {0} -->
+  <Sleek_ClockOpacity>Opacité générale : {0} %</Sleek_ClockOpacity>
+
+  <!-- EN: Line thickness: {0} px -->
+  <!-- Conserver tels quels : {0} -->
+  <Sleek_ClockWidth>Épaisseur de la ligne : {0} px</Sleek_ClockWidth>
+
+  <!-- EN: Night -->
+  <Sleek_NightColour>Nuit</Sleek_NightColour>
+
+  <!-- EN: Day -->
+  <Sleek_DayColour>Jour</Sleek_DayColour>
+
+  <!-- EN: Pointer -->
+  <Sleek_PointerColour>Repère</Sleek_PointerColour>
+
+  <!-- EN: Highlight -->
+  <Sleek_HighlightColour>Surbrillance</Sleek_HighlightColour>
+
+  <!-- EN: Glow -->
+  <Sleek_GlowColour>Halo</Sleek_GlowColour>
+
+  <!-- EN: Matches the pointer. Move a colour slider to set a separate colour. -->
+  <Sleek_FollowsPointer>Identique au repère. Déplacez un curseur de couleur pour choisir une couleur distincte.</Sleek_FollowsPointer>
+
+  <!-- EN: Use pointer colour -->
+  <Sleek_LinkPointer>Couleur du repère</Sleek_LinkPointer>
+
+  <!-- EN: Red: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <Sleek_Red>Rouge : {0}</Sleek_Red>
+
+  <!-- EN: Green: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <Sleek_Green>Vert : {0}</Sleek_Green>
+
+  <!-- EN: Blue: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <Sleek_Blue>Bleu : {0}</Sleek_Blue>
+
+  <!-- EN: Preview: {0} · Click to cycle -->
+  <!-- Conserver tels quels : {0} -->
+  <Sleek_PreviewSky>Aperçu : {0} · Cliquer pour changer</Sleek_PreviewSky>
+
+  <!-- EN: Normal day -->
+  <Sleek_SkyClear>Journée normale</Sleek_SkyClear>
+
+  <!-- EN: Eclipse -->
+  <Sleek_SkyEclipse>Éclipse</Sleek_SkyEclipse>
+
+  <!-- EN: Solar flare -->
+  <Sleek_SkyFlare>Éruption solaire</Sleek_SkyFlare>
+
+  <!-- EN: Aurora -->
+  <Sleek_SkyAurora>Aurore</Sleek_SkyAurora>
+
+  <!-- EN: Toxic fallout -->
+  <Sleek_SkyToxic>Pluie toxique</Sleek_SkyToxic>
+
+  <!-- EN: Volcanic winter -->
+  <Sleek_SkyWinter>Hiver volcanique</Sleek_SkyWinter>
+
+  <!-- EN: T: Spawn Night Owl -->
+  <Sleek_OwlSpawnTool>T : faire apparaître un noctambule</Sleek_OwlSpawnTool>
+
+  <!-- EN: Choose a visible, unoccupied cell where a colonist can stand. -->
+  <Sleek_OwlSpawnCell>Choisissez une case visible et libre où un colon peut se tenir.</Sleek_OwlSpawnCell>
+
+  <!-- EN: Could not create a Night Owl recruit. -->
+  <Sleek_OwlSpawnFailed>Impossible de créer une recrue noctambule.</Sleek_OwlSpawnFailed>
+
+  <!-- EN: Night Owl recruited: {0}. Check their hours in Schedule. -->
+  <!-- Conserver tels quels : {0} -->
+  <Sleek_OwlSpawned>Noctambule recruté : {0}. Vérifiez ses horaires dans l'onglet Emploi du temps.</Sleek_OwlSpawned>
 
 </LanguageData>

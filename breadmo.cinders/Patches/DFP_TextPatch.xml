@@ -21,4 +21,19 @@
     <xpath>Defs/StatDef[defName=&quot;AccuracyLong&quot;]//li[normalize-space(desc)=&quot;Secondary mode: {OFFSET}&quot;]/desc</xpath>
     <value><desc>{{DFP_TP_bcb383_e408f1c431}}</desc></value>
   </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/StatDef[defName=&quot;SightsEfficiency&quot;]//li[normalize-space(desc)=&quot;Secondary mode: {OFFSET}&quot;]/desc</xpath>
+    <value><desc>{{DFP_TP_7c6d99_e408f1c431}}</desc></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/StatDef[defName=&quot;ShotSpread&quot;]//li[normalize-space(desc)=&quot;Secondary mode: {OFFSET}&quot;]/desc</xpath>
+    <value><desc>{{DFP_TP_8d5896_e408f1c431}}</desc></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/StatDef[defName=&quot;SwayFactor&quot;]//li[normalize-space(desc)=&quot;Secondary mode: {OFFSET}&quot;]/desc</xpath>
+    <value><desc>{{DFP_TP_9266bd_e408f1c431}}</desc></value>
+  </Operation>
 </Patch>

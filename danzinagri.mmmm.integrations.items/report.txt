@@ -1,12 +1,13 @@
 ﻿Mod : Many Many Many Mods Modularized - Integrations - Items [danzinagri.mmmm.integrations.items]  — version jeu 1.7
-Entrées defs : 26, Keyed : 3
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Empire, Vanilla Factions Expanded - Deserters, Alpha Mechs, Vanilla Weapons Expanded, Vanilla Weapons Expanded - Tribal, Vanilla Weapons Expanded - Coilguns, Vanilla Vehicles Expanded, Integrated Implants, ReBuild: Doors and Corners, Alpha Genes, Big and Small - Sapient Animals, Vanilla Brewing Expanded, Alpha Memes, Vanilla Cooking Expanded, Ancient urban ruins, Vanilla Races Expanded - Genie, Vanilla Factions Expanded - Settlers, Vanilla Factions Expanded - Pirates, Vanilla Factions Expanded - Medieval 2, Vanilla Factions Expanded - Classical, Vanilla Apparel Expanded — Accessories, Alpha Crafts, Vanilla Plants Expanded - More Plants, Vanilla Factions Expanded - Insectoids 2, Cat's Boots and Gloves, Vanilla Armour Expanded, Dragons Descent, Dark Ages : Beasts and Monsters, Big and Small - Framework, Vanilla Genetics Expanded, Alpha Animals, Dragon Genetics, Biomes! Prehistoric, Vanilla Apparel Expanded, Progression: Attire, Progression: Kitchen, Vanilla Factions Expanded - Tribals, Fortified Features Framework, Expanded Prosthetics and Organ Engineering - Forked, Vanilla Weapons Expanded - Frontier, EBSG Framework, Vanilla Plants Expanded, Vanilla Cooking Expanded - Sushi, Royal Thrumbos (Continued), Anima Animals Combined (Continued), WarCasket Expanded, Eventide Warcasket, Shipcracker Warcasket, Toxin Warcasket
-Note : Defs du mod : 26 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 26 entrées en plus du mod seul
+Entrées defs : 38, Keyed : 3
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Empire, Vanilla Factions Expanded - Deserters, Alpha Mechs, Vanilla Weapons Expanded, Vanilla Weapons Expanded - Tribal, Vanilla Weapons Expanded - Coilguns, Spacer Arsenal, Pulse Weaponry, Phase Weaponry, Mythic Ages: Megafauna Bestiary, Big and Small - Races, Big and Small - More Xenotypes, Big and Small - Yokai, Big and Small - Slimes, Big and Small - Heaven and Hell, Big and Small - Vampires and the Undead, Big and Small - Genes & More, Vanilla Vehicles Expanded, Integrated Implants, Det's Xenotypes - Avaloi, ReBuild: Doors and Corners, Alpha Genes, Big and Small - Enable All Optional Content, Big and Small - Xeno Insectoid Hive, Big and Small - Lamias and other Snake-People, Big and Small - Weapons, Big and Small - Sapient Animals, Roo's Minotaur Xenotype, Vanilla Brewing Expanded, Rimsenal Xenotype Pack - Harana, Det's Xenotypes - Keshig, Alpha Memes, Vanilla Cooking Expanded, Ancient urban ruins, Vanilla Races Expanded - Genie, Vanilla Factions Expanded - Settlers, Vanilla Factions Expanded - Pirates, Vanilla Factions Expanded - Medieval 2, Vanilla Factions Expanded - Classical, Vanilla Apparel Expanded — Accessories, Alpha Crafts, Vanilla Plants Expanded - More Plants, Vanilla Factions Expanded - Insectoids 2, Cat's Boots and Gloves, Vanilla Armour Expanded, Dragons Descent, Dark Ages : Beasts and Monsters, Big and Small - Framework, Vanilla Genetics Expanded, Alpha Animals, Dragon Genetics, Biomes! Prehistoric, Vanilla Apparel Expanded, Progression: Attire, Progression: Kitchen, Vanilla Factions Expanded - Tribals, Medieval Overhaul, Fortified Features Framework, Expanded Prosthetics and Organ Engineering - Forked, Vanilla Weapons Expanded - Frontier, EBSG Framework, Vanilla Plants Expanded, T's Samurai Faction, Vanilla Cooking Expanded - Sushi, Royal Thrumbos (Continued), Anima Animals Combined (Continued), WarCasket Expanded, Eventide Warcasket, Shipcracker Warcasket, Toxin Warcasket, Rimsenal - Augmented Vanilla Pack
+Note : Defs du mod : 26 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 12
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 38 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
     12  HediffDef
+    12  ThingDef
      8  ThoughtDef
      6  RecipeDef
 
@@ -20,6 +21,23 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Ancient urban ruins/InventoryStockGroup.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
   Ancient urban ruins/PatchesReplace.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
   Ancient urban ruins/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Medieval Overhaul/Chemfuel_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Component_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ChemfuelMilkable.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ClothChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_LeatherChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MealRetexture.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MetalChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_NoFuelForTorches.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveExostrider.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveHornets.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveJunk.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_SlopDispenser.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_VanillaMineables.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_WoodChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/SetName_Ideology_Buildings.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Schematics.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
   EBSG Framework/EBSG_BiotechPatch.xml: EBSGFramework.PatchOperationSetting
 
 == Types de def introuvables (DLL absente ?) ==
@@ -32,17 +50,17 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   AchievementsExpanded.Reward_MapIncident (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.Reward_RandomEvent (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.Reward_RandomQuestItem (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
-  VanillaPsycastsExpanded.PsycasterPathDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
-  VSEWW.RewardDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
-  VREAndroids.AndroidConvertableGenesDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
-  VREAndroids.AndroidGeneDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
-  VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
   FacialAnimation.SkinTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
   FacialAnimation.EyeballTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
   FacialAnimation.HeadTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
   FacialAnimation.MouthTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
   FacialAnimation.LidTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
   FacialAnimation.BrowTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  VREAndroids.AndroidGeneDef (mod redmattis.bigsmall.core) : type introuvable, repli sur les champs usuels
+  VREAndroids.AndroidConvertableGenesDef (mod redmattis.bigsmall.core) : type introuvable, repli sur les champs usuels
+  VanillaPsycastsExpanded.PsycasterPathDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VSEWW.RewardDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
   VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoCategoryDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoSetDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
@@ -50,10 +68,10 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   VanillaMemesExpanded.SupportedDrinksForPreceptDefs (mod oskarpotocki.vfe.pirates) : type introuvable, repli sur les champs usuels
   VanillaCookingExpandedVariety.BlacklistedIngredientDefs (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
   VanillaCookingExpandedVariety.BlacklistedFoodDefs (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
-  ProcessorFramework.ProcessDef (mod van.beasts) : type introuvable, repli sur les champs usuels
   VBE.BackgroundImageDef (mod biomesteam.biomesprehistoric) : type introuvable, repli sur les champs usuels
   RimBees.BeeCombinationDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
   RimBees.BeeListDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  Fortified.AerocraftTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.AirDefenseTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.AirDefenseAlertTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.InterceptDebrisProfileDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
@@ -63,8 +81,9 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Fortified.CombatDomainDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.TransferFlightTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   XmlExtensions.SettingsMenuDef (mod vat.epoeforked) : type introuvable, repli sur les champs usuels
-  VSE.Expertise.ExpertiseDef (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
-  ProcessorFramework.ProcessDef (mod ferny.progressionkitchen) : type introuvable, repli sur les champs usuels
+
+== Mods manquants ==
+  Big and Small - Xeno Insectoid Hive dépend de vera.bug (introuvable)
 
 == Avertissements ==
   ParentName introuvable : VFE_MechanoidWalker (def ThingDef/VFE_Mech_Aura)
@@ -91,6 +110,40 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Fireworm)
   ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Siegebreaker)
   ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Siegebreaker)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/BS_AndroidHardware)
+  ParentName introuvable : VREA_SubroutineBase (def VREAndroids.AndroidGeneDef/BS_UnarmedOnly_Android)
+  ParentName introuvable : VREA_SubroutineBase (def VREAndroids.AndroidGeneDef/BS_Unarmed_Strong_Android)
+  ParentName introuvable : VREA_SubroutineBase (def VREAndroids.AndroidGeneDef/BS_Unarmed_VeryStrong_Android)
+  ParentName introuvable : VREA_SubroutineBase (def VREAndroids.AndroidGeneDef/BS_Pilotable_Android)
+  ParentName introuvable : VREA_SubroutineBase (def VREAndroids.AndroidGeneDef/BS_PilotAssistible_Android)
+  ParentName introuvable : ATR_AddedBodyPartFrameworkBase (def HediffDef/BATR_Jotun)
+  ParentName introuvable : ATR_BodyPartFrameworkBase (def ThingDef/BATR_Jotun)
+  ParentName introuvable : ATR_SurgeryFramework (def RecipeDef/BATR_Install_Jotun_Frame)
+  ParentName introuvable : ATR_AddedBodyPartFrameworkBase (def HediffDef/BATR_Ogre)
+  ParentName introuvable : ATR_BodyPartFrameworkBase (def ThingDef/BATR_Ogre)
+  ParentName introuvable : ATR_SurgeryFramework (def RecipeDef/BATR_Install_Ogre_Frame)
+  ParentName introuvable : ATR_AddedBodyPartFrameworkBase (def HediffDef/BATR_Mechanic)
+  ParentName introuvable : ATR_BodyPartFrameworkBase (def ThingDef/BATR_Mechanic)
+  ParentName introuvable : ATR_SurgeryFramework (def RecipeDef/BATR_Install_MechanicFrame)
+  ParentName introuvable : ATR_AddedBodyPartFrameworkBase (def HediffDef/BATR_Vacuum_sealed)
+  ParentName introuvable : ATR_BodyPartFrameworkBase (def ThingDef/BATR_Vacuum_sealed)
+  ParentName introuvable : ATR_SurgeryFramework (def RecipeDef/BATR_Install_VacuumSealing)
+  ParentName introuvable : ATR_AddedBodyPartCoreAssistantBase (def HediffDef/BATR_Piloted)
+  ParentName introuvable : ATR_BodyPartCoreAssistantBase (def ThingDef/BATR_PilotingEquipment)
+  ParentName introuvable : ATR_SurgeryCoreAssistant (def RecipeDef/BATR_Install_PilotingEquipment)
+  ParentName introuvable : ATR_AddedBodyPartCoreAssistantBase (def HediffDef/BATR_OperatorAssisted)
+  ParentName introuvable : ATR_BodyPartCoreAssistantBase (def ThingDef/BATR_OperatingEquipment)
+  ParentName introuvable : ATR_SurgeryCoreAssistant (def RecipeDef/BATR_Install_OperatingEquipment)
+  ParentName introuvable : ATR_BodyPartFrameworkBase (def ThingDef/BATR_Simple_BodyPartFrameworkBase)
+  ParentName introuvable : ATR_AddedBodyPartFrameworkBase (def HediffDef/BATR_Roomba)
+  ParentName introuvable : ATR_SurgeryFramework (def RecipeDef/BATR_Install_Roomba_Frame)
+  ParentName introuvable : ATR_AddedBodyPartFrameworkBase (def HediffDef/BATR_Bouncer)
+  ParentName introuvable : ATR_SurgeryFramework (def RecipeDef/BATR_Install_Bouncer_Frame)
+  ParentName introuvable : ATR_BodyPartFrameworkBase (def ThingDef/BATR_Urbtech_BodyPartFrameworkBase)
+  ParentName introuvable : ATR_AddedBodyPartFrameworkBase (def HediffDef/BATR_Titan)
+  ParentName introuvable : ATR_SurgeryFramework (def RecipeDef/BATR_Install_Titan_Frame)
+  ParentName introuvable : BS_GiantRobotRanged (def PawnKindDef/BS_MechaJotunRanged)
+  ParentName introuvable : BS_GiantRobotMelee (def PawnKindDef/BS_MechaJotunMelee)
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_VenomSpit)
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackScarab)
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackSpelopede)
@@ -156,9 +209,17 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_556x45mmNATO_SSAAP)
   ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
   ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEL_Bullet_LaserRifle)
-  ParentName introuvable : DankPyon_CheeseBase (def ThingDef/DA_MealMufftonCheese)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/DA_PressMufftonCheeseProcess)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/DA_PressGoldfortProcess)
+  ParentName introuvable : DBHMosaicBase (def TerrainDef/DankPyon_DBHMosaicClay)
+  ParentName introuvable : BasedWaterTower (def ThingDef/EEG_WaterTowerS)
+  ParentName introuvable : BasedWaterWell (def ThingDef/EGG_AdvancedWell)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_LogBoiler)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_HotWaterTank)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_BurnPit)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_SewageSepticTank)
+  ParentName introuvable : VFEArch_WoodenParquetBase (def TerrainDef/DankPyon_VFEArch_WoodenParquetDarkWood)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/VFEArch_CobblestoneFloorMarble)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/DankPyon_VFEArch_PolishedStoneFloorClay)
+  ParentName introuvable : StoneSlabsBase (def TerrainDef/DankPyon_VFEArch_SlabsClay)
   ParentName introuvable : RB_ResearchPapersBase (def ThingDef/RB_ResearchPapersBaseGenetic)
   ParentName introuvable : RB_BeeBase (def ThingDef/RB_OrganicBeeBase)
   ParentName introuvable : RB_BeeBase (def ThingDef/RB_CattleBeeBase)
@@ -184,24 +245,16 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : RB_CombBase (def ThingDef/RB_Scaly_Honeycomb)
   ParentName introuvable : RB_HoneyBase (def ThingDef/RB_GeneticHoney)
   ParentName introuvable : RB_BeesWaxBase (def ThingDef/RB_Genewax)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressGoatCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressSheepCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressRoxwoodCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressGoldfortCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressMufftonCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressCapryakCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressDuskhornCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressAminoxBlueCheeseProcess_Electric)
   ParentName introuvable : BaseLaserGun (def ThingDef/VWEFT_Gun_SalvagedLaserRevolver)
   ParentName introuvable : BaseLaserGun (def ThingDef/VWEFT_Gun_SalvagedLaserRepeater)
   ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEFT_Bullet_SalvagedLaserHuntingRifle)
   ParentName introuvable : BaseLaserGun (def ThingDef/VWEFT_Gun_SalvagedLaserHuntingRifle)
+  ParentName introuvable : DV_LongrifleBase (def ThingDef/DV_Gun_LaserpulseLongrifle)
   ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunSynthreadSilk)
   ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunHyperweaveSilk)
   ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_GreaterVileSpit)
   ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_MechanoidRendingClaws)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_EcholocativeFeedbackLoop)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_PhotosensitiveExoskeleton)
-  ParentName introuvable : BiomesCore_SaltWaterAnimal (def ThingDef/AA_Fangsquid)
-  Passes « toutes conditions sauf » limitées à 12 : ponpeco.ponpecopajamas [non installé] et les suivants non essayés
+  ParentName introuvable : FineMetalTileBase (def TerrainDef/DankPyon_VFEArch_FineIronTile)
+  Passes « toutes conditions sauf » limitées à 12 : Big and Small - Sapient Animals (redmattis.sapientanimals) et les suivants non essayés

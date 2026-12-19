@@ -20,4 +20,18 @@
   <!-- EN: Complexity depends on the genes stored in the tower and its linked, powered storage. More genes and heavier gene loads usually raise complexity. Extra copies of the same gene contribute less.\n\nCompatibility mainly depends on your chosen sources and the genes being processed. For mutations, sources with similar effects match more closely. Copying and stripping also depend on batch size. Stored genes and genes from occupants of linked pods can provide limited support.\n\nCopying, stripping and mutation compare the gap between complexity and compatibility with the tower's tolerance. If the gap is within tolerance, success is guaranteed. The further the gap exceeds tolerance, the lower the chance of success.\n\nTolerance is measured in percentage points. It starts at 2.5 and grows as this tower completes operations. Later gains are smaller, and the upper limit is 22 percentage points.\n\nFor example, with 40% complexity, 35% compatibility and 5 percentage points of tolerance, success is guaranteed. If compatibility falls to 25%, the gap exceeds tolerance by 10 percentage points and the chance of success is about 80%. -->
   <DMS.GeneOpWindow.InfoText>La complexité dépend des gènes stockés dans la tour et dans ses stockages reliés et alimentés. Plus de gènes et des gènes plus lourds augmentent en général la complexité. Les copies en double d'un même gène comptent moins.\n\nLa compatibilité dépend surtout des sources choisies et des gènes traités. Pour les mutations, les sources aux effets proches correspondent mieux. La copie et la dissociation dépendent aussi de la taille du lot. Les gènes stockés et ceux des occupants des capsules reliées apportent un soutien limité.\n\nLa copie, la dissociation et la mutation comparent l'écart entre complexité et compatibilité à la tolérance de la tour. Si l'écart reste dans la tolérance, la réussite est assurée. Plus l'écart dépasse la tolérance, plus la chance de réussite baisse.\n\nLa tolérance se mesure en points de pourcentage. Elle commence à 2,5 et augmente à mesure que la tour réussit des opérations. Les gains suivants sont plus faibles, et le plafond est de 22 points de pourcentage.\n\nPar exemple, avec 40 % de complexité, 35 % de compatibilité et 5 points de tolérance, la réussite est assurée. Si la compatibilité tombe à 25 %, l'écart dépasse la tolérance de 10 points et la chance de réussite est d'environ 80 %.</DMS.GeneOpWindow.InfoText>
 
+  <!-- EN: Material cost -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <DMS.GeneFarm.Cost.Label>Coût en matériaux</DMS.GeneFarm.Cost.Label>
+
+  <!-- EN: {0} ×{1}. This map has {2} available. Materials are spent when the operation starts. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <DMS.GeneFarm.Cost.Tooltip>{0} ×{1}. Cette carte en dispose de {2}. Les matériaux sont consommés au début de l'opération.</DMS.GeneFarm.Cost.Tooltip>
+
+  <!-- EN: Not enough {0}. Requires {1}. This map has {2} available. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <DMS.GeneFarm.Cost.Missing>Pas assez de {0}. Il en faut {1}. Cette carte en dispose de {2}.</DMS.GeneFarm.Cost.Missing>
+
 </LanguageData>

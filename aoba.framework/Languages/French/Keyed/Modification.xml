@@ -7,34 +7,36 @@
   <!-- EN: Mech frame not supported -->
   <FFF.Reason.FrameNotSupported>Structure de mécha non prise en charge</FFF.Reason.FrameNotSupported>
 
-  <!-- EN: model not supported -->
-  <FFF.Modification_RaceNotSupported>modèle non pris en charge</FFF.Modification_RaceNotSupported>
+  <!-- EN: mech model does not support this modification -->
+  <FFF.Modification_RaceNotSupported>ce modèle de mécha ne prend pas en charge cette modification</FFF.Modification_RaceNotSupported>
 
-  <!-- EN: no body part to attach modification -->
-  <FFF.Modification_NoValidPart>aucune partie du corps pour fixer la modification</FFF.Modification_NoValidPart>
+  <!-- EN: mech has no free body part for this modification -->
+  <FFF.Modification_NoValidPart>le mécha n'a aucune partie du corps libre pour cette modification</FFF.Modification_NoValidPart>
 
   <!-- EN: remove {0} -->
   <!-- Conserver tels quels : {0} -->
   <FFF.Modification_Remove>retirer {0}</FFF.Modification_Remove>
 
-  <!-- EN: A modification durability on one of your mechs has exhausted -->
+  <!-- EN: A modification installed on a mech has been completely destroyed -->
   <!-- Contexte: Message affiché en haut à gauche -->
-  <FFF.Message.AddonBroken>Une modification de l'un de vos méchas est usée</FFF.Message.AddonBroken>
+  <FFF.Message.AddonBroken>Une modification installée sur un mécha a été complètement détruite</FFF.Message.AddonBroken>
 
-  <!-- EN: Modification applied -->
+  <!-- EN: {0}: modification installed -->
   <!-- Contexte: Message affiché en haut à gauche -->
-  <FFF.Message.Modification.Applied>Modification appliquée</FFF.Message.Modification.Applied>
+  <!-- Conserver tels quels : {0} -->
+  <FFF.Message.Modification.Applied>{0} : modification installée</FFF.Message.Modification.Applied>
 
-  <!-- EN: Modification removed -->
+  <!-- EN: {0}: modification removed -->
   <!-- Contexte: Message affiché en haut à gauche -->
-  <FFF.Message.Modification.Removed>Modification retirée</FFF.Message.Modification.Removed>
+  <!-- Conserver tels quels : {0} -->
+  <FFF.Message.Modification.Removed>{0} : modification retirée</FFF.Message.Modification.Removed>
 
-  <!-- EN: Disposable ceramic armor protects the mecha from damage as ablative armor until its durability is exhausted and needs replacement. -->
+  <!-- EN: Disposable protective plating that withstands most damage. Its maximum durability scales with the mech's body size and does not recover on its own. -->
   <!-- Contexte: Infobulle -->
-  <FFF.PlatingTooltip>Un blindage céramique jetable protège le mécha comme une armure ablative, jusqu'à épuisement de sa durabilité ; il doit alors être remplacé.</FFF.PlatingTooltip>
+  <FFF.PlatingTooltip>Un blindage de protection jetable qui résiste à la plupart des dégâts. Sa durabilité maximale dépend de la taille corporelle du mécha et ne se rétablit pas d'elle-même.</FFF.PlatingTooltip>
 
-  <!-- EN: This weapon mod cannot be applied here -->
-  <FFF.Mod.CannotUseDueToNotSupport>Cette modification d'arme ne peut pas être appliquée ici</FFF.Mod.CannotUseDueToNotSupport>
+  <!-- EN: This modification cannot be applied here -->
+  <FFF.Mod.CannotUseDueToNotSupport>Cette modification ne peut pas être appliquée ici</FFF.Mod.CannotUseDueToNotSupport>
 
   <!-- EN: Target is not a weapon -->
   <FFF.Mod.NotAGun>La cible n'est pas une arme</FFF.Mod.NotAGun>

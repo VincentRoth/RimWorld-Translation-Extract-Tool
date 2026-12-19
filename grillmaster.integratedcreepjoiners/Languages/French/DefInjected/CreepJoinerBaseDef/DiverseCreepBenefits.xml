@@ -28,6 +28,15 @@
   <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} {PAWN_possessive} -->
   <ManOfBladesBenefit.letterExtra>{PAWN_nameDef} semble calme pour l'instant, mais {PAWN_pronoun} pourrait être très dangereu{PAWN_gender ? x : se}. Une rage se cache derrière son expression.</ManOfBladesBenefit.letterExtra>
 
+  <!-- EN: persona weapon -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <ManOfBladesPersonaBenefit.label>arme consciente</ManOfBladesPersonaBenefit.label>
+
+  <!-- EN: {PAWN_nameDef} carries a strange, sentient weapon. {PAWN_pronoun} claims it is bonded to {PAWN_objective} and that it whispers dark secrets. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} {PAWN_objective} -->
+  <ManOfBladesPersonaBenefit.letterExtra>{PAWN_nameDef} porte une étrange arme consciente. {PAWN_gender ? Il : Elle} affirme qu'elle est liée à {PAWN_gender ? lui : elle} et qu'elle lui murmure de sombres secrets.</ManOfBladesPersonaBenefit.letterExtra>
+
   <!-- EN: the gourmand -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->

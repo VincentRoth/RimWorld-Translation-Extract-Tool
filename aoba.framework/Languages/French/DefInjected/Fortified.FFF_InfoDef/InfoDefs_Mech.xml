@@ -24,9 +24,9 @@
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <FFF_Info_DronePack.label>pack de drones</FFF_Info_DronePack.label>
 
-  <!-- EN: A wearable drone platform. The wearer can release its drones. for NPC-controlled wearers, they will use it on their own when hostiles are present on the map. -->
+  <!-- EN: A wearable launcher. The wearer can trigger it to release drones; NPC-controlled wearers use it on their own when hostiles are present on the map. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
-  <FFF_Info_DronePack.description>Une plateforme de drones portable. Le porteur peut libérer ses drones ; les porteurs contrôlés par l'IA s'en servent d'eux-mêmes quand des ennemis sont sur la carte.</FFF_Info_DronePack.description>
+  <FFF_Info_DronePack.description>Un lanceur portable. Le porteur peut le déclencher pour libérer des drones ; les porteurs contrôlés par l'IA s'en servent d'eux-mêmes quand des ennemis sont sur la carte.</FFF_Info_DronePack.description>
 
   <!-- EN: contact detonation -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
@@ -78,9 +78,9 @@
   <!-- Limite: ~17 car. (EN: 11) max=17 -->
   <FFF_Info_MechMothball.label>hibernation</FFF_Info_MechMothball.label>
 
-  <!-- EN: This Mechanoid can put into hibernation. It becomes a dormant structure that no longer uses bandwidth and can later be reactivated by any mechanitor with enough free bandwidth. It cannot be hibernated while downed. -->
+  <!-- EN: Colony mechanoids of this model can be put into hibernation. The mech becomes a dormant structure that no longer uses bandwidth and can later be reactivated by a mechanitor with enough free bandwidth. It cannot hibernate while drafted or downed. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
-  <FFF_Info_MechMothball.description>Ce mécanoïde peut être mis en hibernation. Il devient une structure dormante qui n'utilise plus de bande passante et peut être réactivée plus tard par tout méchanitor disposant d'assez de bande passante libre. Il ne peut pas hiberner s'il est neutralisé.</FFF_Info_MechMothball.description>
+  <FFF_Info_MechMothball.description>Les mécanoïdes de ce modèle appartenant à la colonie peuvent être mis en hibernation. Le mécha devient une structure dormante qui n'utilise plus de bande passante et peut être réactivée plus tard par un méchanitor disposant d'assez de bande passante libre. Il ne peut pas hiberner s'il est mobilisé ou neutralisé.</FFF_Info_MechMothball.description>
 
   <!-- EN: deactivated mechanoid -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
@@ -96,27 +96,27 @@
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
   <FFF_Info_MechCapsule.label>mécanoïde hibernable</FFF_Info_MechCapsule.label>
 
-  <!-- EN: A mechanoid that can temporary shutdown for storage. Hibernating mechs use no control bandwidth and can be restarted by a mechanitor with enough bandwidth; if it belongs to someone else it can be hacked by a colonist. Mothballed mechs found in the wild may sometimes still be holding their weapon. -->
+  <!-- EN: A mechanoid in temporary hibernation. Hibernating mechs use no control bandwidth and can be restarted by a mechanitor with enough bandwidth; if it belongs to someone else, it can be hacked by a colonist. Mothballed mechs found in the wild may sometimes still be holding their weapon. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
-  <FFF_Info_MechCapsule.description>Un mécanoïde qui peut s'arrêter temporairement pour être entreposé. Les mécanoïdes en hibernation n'utilisent pas de bande passante et peuvent être redémarrés par un méchanitor qui en a assez ; s'il appartient à quelqu'un d'autre, un colon peut le pirater. Les mécanoïdes en sommeil trouvés dans la nature tiennent parfois encore leur arme.</FFF_Info_MechCapsule.description>
+  <FFF_Info_MechCapsule.description>Un mécanoïde en hibernation temporaire. Les mécanoïdes en hibernation n'utilisent pas de bande passante et peuvent être redémarrés par un méchanitor qui en a assez ; s'il appartient à quelqu'un d'autre, un colon peut le pirater. Les mécanoïdes en sommeil trouvés dans la nature tiennent parfois encore leur arme.</FFF_Info_MechCapsule.description>
 
   <!-- EN: overseer unit -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
   <FFF_Info_OverseerMech.label>unité superviseur</FFF_Info_OverseerMech.label>
 
-  <!-- EN: A mechanoid that commands other mechanoids on its own, with its own bandwidth and control groups, and needs no mechanitor. Mechanoids placed under its control obey it as they would a mechanitor and follow it in the field. It can restart mothballed mechanoids it comes across, and repair the mechs it oversees while they are nearby. -->
+  <!-- EN: A mechanoid that commands other mechanoids on its own, with its own bandwidth and control groups, and needs no mechanitor. Mechanoids placed under its control obey it as they would a mechanitor and follow it in the field. It can restart mothballed mechanoids and repair the mechs it oversees. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
-  <FFF_Info_OverseerMech.description>Un mécanoïde qui commande seul d'autres mécanoïdes, avec sa propre bande passante et ses groupes de contrôle, sans méchanitor. Les mécanoïdes placés sous son contrôle lui obéissent comme à un méchanitor et le suivent sur le terrain. Il peut redémarrer les mécanoïdes en sommeil qu'il croise et réparer ceux qu'il supervise quand ils sont proches.</FFF_Info_OverseerMech.description>
+  <FFF_Info_OverseerMech.description>Un mécanoïde qui commande seul d'autres mécanoïdes, avec sa propre bande passante et ses groupes de contrôle, sans méchanitor. Les mécanoïdes placés sous son contrôle lui obéissent comme à un méchanitor et le suivent sur le terrain. Il peut redémarrer les mécanoïdes en sommeil et réparer ceux qu'il supervise.</FFF_Info_OverseerMech.description>
 
   <!-- EN: overseer core -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
   <FFF_Info_OverseerBuilding.label>noyau superviseur</FFF_Info_OverseerBuilding.label>
 
-  <!-- EN: A stationary command structure with its own bandwidth and control groups. Mechanoids assigned to it obey it as they would a mechanitor within its command range — some cores cover the whole map. It can restart mothballed mechanoids directly, and repair the mechs it oversees while they are nearby. Linked facilities extend its capabilities. -->
+  <!-- EN: A stationary command structure with its own bandwidth and control groups. Mechanoids assigned to it obey it as they would a mechanitor within its command range. Linked facilities extend its capabilities. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
-  <FFF_Info_OverseerBuilding.description>Une structure de commandement fixe, avec sa propre bande passante et ses groupes de contrôle. Les mécanoïdes qui lui sont affectés lui obéissent comme à un méchanitor dans sa portée de commandement (certains noyaux couvrent toute la carte). Il peut redémarrer directement les mécanoïdes en sommeil et réparer ceux qu'il supervise quand ils sont proches. Les installations reliées étendent ses capacités.</FFF_Info_OverseerBuilding.description>
+  <FFF_Info_OverseerBuilding.description>Une structure de commandement fixe, avec sa propre bande passante et ses groupes de contrôle. Les mécanoïdes qui lui sont affectés lui obéissent comme à un méchanitor dans sa portée de commandement. Les installations reliées étendent ses capacités.</FFF_Info_OverseerBuilding.description>
 
   <!-- EN: dead man's switch -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
@@ -150,9 +150,9 @@
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
   <FFF_Info_ProtectiveShield.label>blindage céramique</FFF_Info_ProtectiveShield.label>
 
-  <!-- EN: Disposable armor with its own hit points. Incoming damage is absorbed by the plating until its durability is exhausted, after which it breaks and must be replaced. Larger mechs can carry more plates. -->
+  <!-- EN: Disposable armor with its own hit points. Incoming damage is absorbed by the armor plates until their durability is exhausted, after which they break and must be replaced. Larger mechs can carry more plates. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
-  <FFF_Info_ProtectiveShield.description>Un blindage jetable avec ses propres points de vie. Il absorbe les dégâts reçus jusqu'à épuisement de sa durabilité, puis se brise et doit être remplacé. Les méchas plus grands peuvent porter plus de plaques.</FFF_Info_ProtectiveShield.description>
+  <FFF_Info_ProtectiveShield.description>Un blindage jetable avec ses propres points de vie. Les plaques de blindage absorbent les dégâts reçus jusqu'à épuisement de leur durabilité, puis se brisent et doivent être remplacées. Les méchas plus grands peuvent porter plus de plaques.</FFF_Info_ProtectiveShield.description>
 
   <!-- EN: mech modification -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
@@ -177,9 +177,9 @@
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
   <FFF_Info_SubRelay.label>relais de contrôle</FFF_Info_SubRelay.label>
 
-  <!-- EN: Extends mechanoid control range around it — for every mechanitor, not just one. As a building it works while powered, in working order and owned by your colony; as apparel it works while worn by one of your pawns. Some relays cover the whole map. The coverage ring is shown while a drafted mech is selected. -->
+  <!-- EN: Extends mechanoid control range around it, and is not limited to a single mechanitor. As a building it must be powered, in working order and owned by your colony; as apparel it must be worn by one of your pawns. Some relays cover the whole map. The coverage area is shown while a drafted mech is selected. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
-  <FFF_Info_SubRelay.description>Étend la portée de contrôle des mécanoïdes autour de lui, pour tous les méchanitors. En bâtiment, il fonctionne s'il est alimenté, en état de marche et à votre colonie ; en vêtement, s'il est porté par l'un de vos personnages. Certains relais couvrent toute la carte. Le cercle de couverture s'affiche quand un mécanoïde mobilisé est sélectionné.</FFF_Info_SubRelay.description>
+  <FFF_Info_SubRelay.description>Étend la portée de contrôle des mécanoïdes autour de lui, sans se limiter à un seul méchanitor. En bâtiment, il doit être alimenté, en état de marche et appartenir à votre colonie ; en vêtement, il doit être porté par l'un de vos personnages. Certains relais couvrent toute la carte. La zone de couverture s'affiche quand un mécanoïde mobilisé est sélectionné.</FFF_Info_SubRelay.description>
 
   <!-- EN: signal attenuation -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->

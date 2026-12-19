@@ -55,9 +55,9 @@
   <!-- Limite: ~83 car. (EN: 62) max=83 -->
   <FFF.Flight.Impact.Header>Vos colons savent que c'est une vraie option, mais pas une option sage.</FFF.Flight.Impact.Header>
 
-  <!-- EN: Even while the navigation console flashes crimson warnings, it still shows a feasible acceleration profile.\n\nBy activating the hard impact protocol, the fusion core will output full power under overload conditions, allowing the nuclear-thermal engines to accelerate this ship toward the planet at maximum thrust and collide with the surface.\n\nThis will turn both the ship and its momentum into an effective high-yield kinetic weapon, causing irreversible damage to the planet.\n\n\n\nAre you sure you want to proceed? -->
+  <!-- EN: Even while the navigation console flashes crimson warnings, it still shows a feasible acceleration profile.\n\nBy activating the hard impact protocol, the fusion core will output full power under overload conditions, allowing the nuclear-thermal engines to accelerate this ship toward the planet at maximum thrust and collide with the surface.\n\nThis will turn the entire ship and the body it carries into an effective high-yield kinetic weapon, causing irreversible damage to the planet.\n\n\n\nAre you sure you want to proceed? -->
   <!-- Contexte: Dialogue de confirmation -->
-  <FFF.Flight.Impact.Confirm>Même si la console de navigation clignote d'avertissements écarlates, elle affiche toujours un profil d'accélération réalisable.\n\nEn activant le protocole d'impact violent, le cœur de fusion délivrera toute sa puissance en surcharge, ce qui permettra aux moteurs nucléothermiques d'accélérer ce vaisseau vers la planète à poussée maximale et de le faire percuter la surface.\n\nLe vaisseau et son élan deviendront ainsi une arme cinétique de forte puissance, qui infligera à la planète des dégâts irréversibles.\n\n\n\nVoulez-vous vraiment continuer ?</FFF.Flight.Impact.Confirm>
+  <FFF.Flight.Impact.Confirm>Même si la console de navigation clignote d'avertissements écarlates, elle affiche toujours un profil d'accélération réalisable.\n\nEn activant le protocole d'impact violent, le cœur de fusion délivrera toute sa puissance en surcharge, ce qui permettra aux moteurs nucléothermiques d'accélérer ce vaisseau vers la planète à poussée maximale et de le faire percuter la surface.\n\nLe vaisseau tout entier et le corps qu'il transporte deviendront ainsi une arme cinétique de forte puissance, qui infligera à la planète des dégâts irréversibles.\n\n\n\nVoulez-vous vraiment continuer ?</FFF.Flight.Impact.Confirm>
 
   <!-- EN: The gravship streaked across the sky with a blazing trail, carrying immense mass into the ground. The horizon turned to light, and violent shockwaves followed, becoming storms and earthquakes that swept across the planet's surface. In a short span, countless lives and landscapes were erased in this world-shattering impact. -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
@@ -71,13 +71,13 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
   <FFF.Impact.Ending.Aboard>Nous ne saurons peut-être jamais si l'équipage du vaisseau gravitationnel s'est échappé à la dernière seconde ou s'il a totalement disparu dans l'impact.</FFF.Impact.Ending.Aboard>
 
-  <!-- EN: The gravship cut across the sky, every thermonuclear engine roaring with overwhelming thrust, before driving its colossal mass into the ground. A wall of rising crust surged along the horizon, and the following superheated shockwave became a sea of fire that swept across the planet's surface. -->
+  <!-- EN: The gravship cut across the sky, every nuclear-thermal engine roaring with overwhelming thrust, before driving its colossal mass into the ground. A wall of rising crust surged along the horizon, and the following superheated shockwave became a sea of fire that swept across the planet's surface. -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
-  <FFF.Impact.Planetkiller.Ending.Intro>Le vaisseau gravitationnel a fendu le ciel, tous ses moteurs thermonucléaires rugissant d'une poussée écrasante, avant d'enfoncer sa masse colossale dans le sol. Un mur d'écorce soulevée a déferlé le long de l'horizon, et l'onde de choc surchauffée qui a suivi est devenue une mer de feu balayant la surface de la planète.</FFF.Impact.Planetkiller.Ending.Intro>
+  <FFF.Impact.Planetkiller.Ending.Intro>Le vaisseau gravitationnel a fendu le ciel, tous ses moteurs nucléothermiques rugissant d'une poussée écrasante, avant d'enfoncer sa masse colossale dans le sol. Un mur d'écorce soulevée a déferlé le long de l'horizon, et l'onde de choc surchauffée qui a suivi est devenue une mer de feu balayant la surface de la planète.</FFF.Impact.Planetkiller.Ending.Intro>
 
-  <!-- EN: This was heavenly fire, a supreme judgment said in sacred texts to belong only to gods.\n\nWhatever the purpose behind it, this world may not recover life for a hundred years. -->
+  <!-- EN: This was heavenly fire, a cataclysm visited upon this planet by a power far beyond the gods.\n\nWhatever the purpose behind it, this world may not recover life for a hundred years. -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
-  <FFF.Impact.Planetkiller.Ending.Outro>C'était un feu céleste, un jugement suprême qui, disent les textes sacrés, n'appartient qu'aux dieux.\n\nQuelle qu'en soit la raison, ce monde ne retrouvera peut-être pas la vie avant cent ans.</FFF.Impact.Planetkiller.Ending.Outro>
+  <FFF.Impact.Planetkiller.Ending.Outro>C'était un feu céleste, un cataclysme infligé à cette planète par une puissance bien au-delà des dieux.\n\nQuelle qu'en soit la raison, ce monde ne retrouvera peut-être pas la vie avant cent ans.</FFF.Impact.Planetkiller.Ending.Outro>
 
   <!-- EN: No one could survive a cataclysm of this scale. -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
@@ -110,16 +110,16 @@
   <!-- EN: Build beam -->
   <FFF.Pile.BuildBeam>Construire une poutre</FFF.Pile.BuildBeam>
 
-  <!-- EN: Order a steel beam to another structural pile in range. Only piles joined by finished beams move together as one ship.\n\nShift-click to keep building from the target pile. -->
+  <!-- EN: Connect to another structural pile in range. Structural piles act as a single whole only once they are connected.\n\nShift-click to keep building from the target pile. -->
   <!-- Contexte: Description / infobulle -->
-  <FFF.Pile.BuildBeamDesc>Ordonner la construction d'une poutre en acier vers un autre pieu structurel à portée. Seuls les pieux reliés par des poutres achevées se déplacent ensemble comme un seul vaisseau.\n\nMaj-clic pour continuer la construction depuis le pieu cible.</FFF.Pile.BuildBeamDesc>
+  <FFF.Pile.BuildBeamDesc>Se relier à un autre pieu structurel à portée. Les pieux structurels ne forment un seul ensemble qu'une fois reliés.\n\nMaj-clic pour continuer la construction depuis le pieu cible.</FFF.Pile.BuildBeamDesc>
 
   <!-- EN: Dismantle beam -->
   <FFF.Pile.DismantleBeam>Démonter la poutre</FFF.Pile.DismantleBeam>
 
-  <!-- EN: Dismantle a finished beam. Part of the materials is refunded. -->
+  <!-- EN: Dismantle a structural pile's beams. Part of the materials is refunded. -->
   <!-- Contexte: Description / infobulle -->
-  <FFF.Pile.DismantleBeamDesc>Démonter une poutre achevée. Une partie des matériaux est restituée.</FFF.Pile.DismantleBeamDesc>
+  <FFF.Pile.DismantleBeamDesc>Démonter les poutres d'un pieu structurel. Une partie des matériaux est restituée.</FFF.Pile.DismantleBeamDesc>
 
   <!-- EN: Dismantle all -->
   <FFF.Pile.DismantleAll>Tout démonter</FFF.Pile.DismantleAll>
@@ -127,9 +127,9 @@
   <!-- EN: Cancel beam order -->
   <FFF.Pile.CancelBeam>Annuler l'ordre de poutre</FFF.Pile.CancelBeam>
 
-  <!-- EN: Cancel a beam order. Delivered materials are dropped next to the pile. -->
+  <!-- EN: Cancel construction of a beam. All materials are returned. -->
   <!-- Contexte: Description / infobulle -->
-  <FFF.Pile.CancelBeamDesc>Annuler un ordre de poutre. Les matériaux livrés sont déposés à côté du pieu.</FFF.Pile.CancelBeamDesc>
+  <FFF.Pile.CancelBeamDesc>Annuler la construction d'une poutre. Tous les matériaux sont restitués.</FFF.Pile.CancelBeamDesc>
 
   <!-- EN: Cancel all -->
   <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
@@ -168,9 +168,9 @@
   <!-- EN: Already linked or ordered. -->
   <FFF.Pile.Link.AlreadyLinked>Déjà relié ou commandé.</FFF.Pile.Link.AlreadyLinked>
 
-  <!-- EN: {0} has reached its beam limit ({1}, including orders). -->
+  <!-- EN: {0} has reached its beam limit ({1}). -->
   <!-- Conserver tels quels : {0} {1} -->
-  <FFF.Pile.Link.MaxLinks>{0} a atteint sa limite de poutres ({1}, ordres compris).</FFF.Pile.Link.MaxLinks>
+  <FFF.Pile.Link.MaxLinks>{0} a atteint sa limite de poutres ({1}).</FFF.Pile.Link.MaxLinks>
 
   <!-- EN: Beam: {0} cells · {1} · work {2} -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
@@ -201,15 +201,15 @@
   <!-- Conserver tels quels : {0} {1} {2} -->
   <FFF.Pile.Inspect.Network>Réseau structurel : {0} pieux, {1} poutres, coque de {2} cases</FFF.Pile.Inspect.Network>
 
-  <!-- EN: Beams: {0} finished, {1} / {2} including orders -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
-  <!-- Conserver tels quels : {0} {1} {2} -->
-  <FFF.Pile.Inspect.Links>Poutres : {0} achevées, {1} / {2} ordres compris</FFF.Pile.Inspect.Links>
-
-  <!-- EN: Beams: {0} finished -->
+  <!-- EN: Beams: {0} -->
   <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} -->
-  <FFF.Pile.Inspect.LinksUnlimited>Poutres : {0} achevées</FFF.Pile.Inspect.LinksUnlimited>
+  <FFF.Pile.Inspect.Links>Poutres : {0}</FFF.Pile.Inspect.Links>
+
+  <!-- EN: Beams: {0} -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.Pile.Inspect.LinksUnlimited>Poutres : {0}</FFF.Pile.Inspect.LinksUnlimited>
 
   <!-- EN: Beam construction: → ({0}, {1}) {2} cells | materials {3} | progress {4} -->
   <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
@@ -226,8 +226,8 @@
   <!-- Conserver tels quels : {0} -->
   <FFF.Pile.Inspect.Queued>{0} autres ordres de poutre en attente</FFF.Pile.Inspect.Queued>
 
-  <!-- EN: A structural network has split into separate ships. -->
-  <FFF.Pile.NetworkSplit>Un réseau structurel s'est scindé en plusieurs vaisseaux.</FFF.Pile.NetworkSplit>
+  <!-- EN: A structural network has been disconnected. -->
+  <FFF.Pile.NetworkSplit>Un réseau structurel a été déconnecté.</FFF.Pile.NetworkSplit>
 
   <!-- EN: Must be placed on solid ground. -->
   <FFF.Pile.Place.OverVoid>Doit être placé sur un sol solide.</FFF.Pile.Place.OverVoid>
@@ -315,16 +315,16 @@
   <!-- EN: Name ship -->
   <FFF.Transfer.Console.Rename>Nommer le vaisseau</FFF.Transfer.Console.Rename>
 
-  <!-- EN: Give this ship a name. The name is saved on all of the ship's consoles and kept on every transfer flight. -->
+  <!-- EN: Give this ship a name. The name is saved on all of the ship's consoles. -->
   <!-- Contexte: Description / infobulle -->
-  <FFF.Transfer.Console.RenameDesc>Donner un nom à ce vaisseau. Le nom est enregistré sur toutes les consoles du vaisseau et conservé à chaque vol de transfert.</FFF.Transfer.Console.RenameDesc>
+  <FFF.Transfer.Console.RenameDesc>Donner un nom à ce vaisseau. Le nom est enregistré sur toutes les consoles du vaisseau.</FFF.Transfer.Console.RenameDesc>
 
   <!-- EN: Ship name: {0} -->
   <!-- Conserver tels quels : {0} -->
   <FFF.Transfer.Console.ShipName>Nom du vaisseau : {0}</FFF.Transfer.Console.ShipName>
 
-  <!-- EN: Unnamed (named automatically at launch) -->
-  <FFF.Transfer.Console.Unnamed>Sans nom (nommé automatiquement au lancement)</FFF.Transfer.Console.Unnamed>
+  <!-- EN: Unnamed -->
+  <FFF.Transfer.Console.Unnamed>Sans nom</FFF.Transfer.Console.Unnamed>
 
   <!-- EN: Separating ship -->
   <FFF.Transfer.Separating>Séparation du vaisseau</FFF.Transfer.Separating>
@@ -366,10 +366,10 @@
   <!-- Contexte: Lettre (alerte à droite de l'écran) -->
   <FFF.Transfer.Letter.LeftBehind>Laissé sur place :</FFF.Transfer.Letter.LeftBehind>
 
-  <!-- EN: Beams broken: {0}. Beam orders cancelled: {1}. -->
+  <!-- EN: Beams broken: {0}. -->
   <!-- Contexte: Lettre (alerte à droite de l'écran) -->
-  <!-- Conserver tels quels : {0} {1} -->
-  <FFF.Transfer.Letter.BrokenLinks>Faisceaux rompus : {0}. Ordres de faisceau annulés : {1}.</FFF.Transfer.Letter.BrokenLinks>
+  <!-- Conserver tels quels : {0} -->
+  <FFF.Transfer.Letter.BrokenLinks>Poutres rompues : {0}.</FFF.Transfer.Letter.BrokenLinks>
 
   <!-- EN: Lost: {0} things that could not be carried. -->
   <!-- Contexte: Lettre (alerte à droite de l'écran) -->
@@ -493,8 +493,8 @@
   <!-- EN: No transfer engines on this ship. -->
   <FFF.Transfer.UI.NoEngines>Aucun moteur de transfert sur ce vaisseau.</FFF.Transfer.UI.NoEngines>
 
-  <!-- EN: Fusion reactor support (needed / available) -->
-  <FFF.Transfer.UI.ReactorSupport>Soutien du réacteur à fusion (requis / disponible)</FFF.Transfer.UI.ReactorSupport>
+  <!-- EN: Fusion reactor support -->
+  <FFF.Transfer.UI.ReactorSupport>Soutien du réacteur à fusion</FFF.Transfer.UI.ReactorSupport>
 
   <!-- EN: Fuel -->
   <!-- Contexte: En-tête de section -->
@@ -634,9 +634,9 @@
   <!-- Conserver tels quels : {0} {1} {2} -->
   <FFF.Transfer.Issue.DockedGravships>{0} vaisseaux gravitationnels sont amarrés et seront transférés avec le vaisseau ({1} cases de sous-structure, +{2} de masse).</FFF.Transfer.Issue.DockedGravships>
 
-  <!-- EN: {0} docking clamps are engaged but not holding a gravship (no power, or no gravship substructure next to them). -->
+  <!-- EN: {0} docking clamps are engaged but not holding a gravship. -->
   <!-- Conserver tels quels : {0} -->
-  <FFF.Transfer.Issue.IdleClamps>{0} pinces d'amarrage sont engagées mais ne retiennent aucun vaisseau gravitationnel (pas de courant, ou pas de sous-structure de vaisseau gravitationnel à côté).</FFF.Transfer.Issue.IdleClamps>
+  <FFF.Transfer.Issue.IdleClamps>{0} pinces d'amarrage sont engagées mais ne retiennent aucun vaisseau gravitationnel.</FFF.Transfer.Issue.IdleClamps>
 
   <!-- EN: Clamp gravship -->
   <FFF.Transfer.Clamp.Toggle>Amarrer le vaisseau gravitationnel</FFF.Transfer.Clamp.Toggle>
@@ -673,6 +673,84 @@
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~104 car. (EN: 78) max=104 -->
   <FFF.Transfer.Clamp.Status.NotOnShip>Pas sur la coque d'un vaisseau de transfert : doit se trouver entièrement dans la coque des pieux structurels.</FFF.Transfer.Clamp.Status.NotOnShip>
+
+  <!-- EN: Extend bridge -->
+  <FFF.Bridge.Extend>Déployer la passerelle</FFF.Bridge.Extend>
+
+  <!-- EN: Lay a temporary walkway across a gap of up to {0} cells to the deck or ground straight ahead. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.Bridge.ExtendDesc>Poser une passerelle temporaire au-dessus d'un vide de {0} cases au plus, jusqu'au pont ou au sol situé droit devant.</FFF.Bridge.ExtendDesc>
+
+  <!-- EN: Retract bridge -->
+  <FFF.Bridge.Retract>Replier la passerelle</FFF.Bridge.Retract>
+
+  <!-- EN: Fold the walkway back. It waits for anyone still on it; items on it are moved back to the base. -->
+  <!-- Contexte: Description / infobulle -->
+  <FFF.Bridge.RetractDesc>Replier la passerelle. Elle attend que plus personne ne soit dessus ; les objets qui s'y trouvent sont ramenés à son point d'ancrage.</FFF.Bridge.RetractDesc>
+
+  <!-- EN: Extend after landing -->
+  <FFF.Bridge.AutoExtend>Déployer après l'atterrissage</FFF.Bridge.AutoExtend>
+
+  <!-- EN: When the transfer ship or gravship carrying this bridge lands, extend it if it can reach the other side. -->
+  <!-- Contexte: Description / infobulle -->
+  <FFF.Bridge.AutoExtendDesc>Quand le vaisseau de transfert ou le vaisseau gravitationnel qui porte cette passerelle atterrit, la déployer si elle peut atteindre l'autre côté.</FFF.Bridge.AutoExtendDesc>
+
+  <!-- EN: The bridge is already out. -->
+  <FFF.Bridge.AlreadyExtended>La passerelle est déjà déployée.</FFF.Bridge.AlreadyExtended>
+
+  <!-- EN: Cannot extend the bridge during the launch countdown. -->
+  <FFF.Bridge.LockedDuringLaunch>Impossible de déployer la passerelle pendant le compte à rebours du lancement.</FFF.Bridge.LockedDuringLaunch>
+
+  <!-- EN: Nothing to connect to across a gap of up to {0} cells straight ahead. -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.Bridge.NoLanding>Rien à quoi se raccorder droit devant, au-delà d'un vide de {0} cases au plus.</FFF.Bridge.NoLanding>
+
+  <!-- EN: {0} could not reach the other side and is folding back. -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.Bridge.Interrupted>{0} n'a pas pu atteindre l'autre côté et se replie.</FFF.Bridge.Interrupted>
+
+  <!-- EN: {0} is connected. -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.Bridge.Connected>Raccordement de {0} effectué.</FFF.Bridge.Connected>
+
+  <!-- EN: {0} lost its connection and folded back. -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.Bridge.Collapsed>Raccordement perdu : {0} se replie.</FFF.Bridge.Collapsed>
+
+  <!-- EN: Must face open space or water. -->
+  <FFF.Bridge.MustFaceGap>Doit faire face à un vide ou à de l'eau.</FFF.Bridge.MustFaceGap>
+
+  <!-- EN: Retracted -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <FFF.Bridge.State.Retracted>Repliée</FFF.Bridge.State.Retracted>
+
+  <!-- EN: Extending: {0}/{1} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <FFF.Bridge.State.Extending>Déploiement : {0}/{1}</FFF.Bridge.State.Extending>
+
+  <!-- EN: Extended: {1} cells -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {1} -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FFF.Bridge.State.Extended>Déployée : {1} cases</FFF.Bridge.State.Extended>
+
+  <!-- EN: Retracting: {0}/{1} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FFF.Bridge.State.Retracting>Repli : {0}/{1}</FFF.Bridge.State.Retracting>
+
+  <!-- EN: Waiting for {0} to step off. -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.Bridge.WaitingFor>En attente que {0} en descende.</FFF.Bridge.WaitingFor>
+
+  <!-- EN: Bridges that can connect here: {0}/{1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FFF.Bridge.LandingHint>Passerelles pouvant se raccorder ici : {0}/{1}</FFF.Bridge.LandingHint>
 
   <!-- EN: Takes {0} cells from other ships ({1} buildings, {2} piles). -->
   <!-- Conserver tels quels : {0} {1} {2} -->
@@ -846,10 +924,10 @@
   <!-- EN: Plan impact flight -->
   <FFF.Transfer.Console.PlanImpact>Planifier un vol d'impact</FFF.Transfer.Console.PlanImpact>
 
-  <!-- EN: Crash this ship into the planet's surface. Everyone aboard will be lost and the game ends.\n\nRequires {0} working nuclear thermal thrusters; {1} or more will destroy the planet. -->
+  <!-- EN: Crash this ship into the planet's surface. Everyone aboard will be lost, leaving a permanent impact crater on this planet.\n\nRequires {0} working nuclear thermal thrusters. -->
   <!-- Contexte: Description / infobulle -->
-  <!-- Conserver tels quels : {0} {1} -->
-  <FFF.Transfer.Console.PlanImpactDesc>Écraser ce vaisseau à la surface de la planète. Tout le monde à bord sera perdu et la partie prendra fin.\n\nNécessite {0} propulseurs nucléothermiques en état de marche ; {1} ou plus détruiront la planète.</FFF.Transfer.Console.PlanImpactDesc>
+  <!-- Conserver tels quels : {0} -->
+  <FFF.Transfer.Console.PlanImpactDesc>Écraser ce vaisseau à la surface de la planète. Tout le monde à bord sera perdu, et un cratère d'impact permanent marquera cette planète.\n\nNécessite {0} propulseurs nucléothermiques en état de marche.</FFF.Transfer.Console.PlanImpactDesc>
 
   <!-- EN: Planned impact at tile {0} ({1} tiles) -->
   <!-- Conserver tels quels : {0} {1} -->
@@ -873,9 +951,9 @@
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
   <FFF.Transfer.Dialog.ImpactTitle>Vol d'impact</FFF.Transfer.Dialog.ImpactTitle>
 
-  <!-- EN: The ship will not brake. Everyone aboard will be lost and the game ends. -->
+  <!-- EN: The ship will not brake. Everyone aboard will be lost, leaving a permanent impact crater on this planet. -->
   <!-- Contexte: Texte de dialogue -->
-  <FFF.Transfer.Dialog.ImpactWarning>Le vaisseau ne freinera pas. Tout le monde à bord sera perdu et la partie prendra fin.</FFF.Transfer.Dialog.ImpactWarning>
+  <FFF.Transfer.Dialog.ImpactWarning>Le vaisseau ne freinera pas. Tout le monde à bord sera perdu, et un cratère d'impact permanent marquera cette planète.</FFF.Transfer.Dialog.ImpactWarning>
 
   <!-- EN: {0} nuclear thermal thrusters: the impact will destroy the planet. -->
   <!-- Contexte: Texte de dialogue -->
@@ -988,7 +1066,5 @@
   <!-- EN: Launching procedure in {0} -->
   <!-- Conserver tels quels : {0} -->
   <DMSE_ShipWarmUpCountdown>Procédure de lancement dans {0}</DMSE_ShipWarmUpCountdown>
-
-  <!-- OBSOLETE (clé disparue de l'extraction) : <FFF.Transfer.Land.CannotTurn>{0} ({1}×{2}) ne peut pas pivoter : le vaisseau ne peut donc tourner que de 180°.</FFF.Transfer.Land.CannotTurn> EN: {0} ({1}×{2}) cannot be rotated, so the ship can only turn 180°. -->
 
 </LanguageData>

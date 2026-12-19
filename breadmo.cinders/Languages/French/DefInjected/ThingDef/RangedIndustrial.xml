@@ -314,6 +314,53 @@
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
   <Cinder_PlasticExplosives.label>explosif plastique</Cinder_PlasticExplosives.label>
 
+  <!-- EN: Wand -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Cinder_2A72A.comps.CompUniqueWeapon.namerLabels.0>baguette</Cinder_2A72A.comps.CompUniqueWeapon.namerLabels.0>
+
+  <!-- EN: Staff -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Cinder_2A72A.comps.CompUniqueWeapon.namerLabels.1>bâton</Cinder_2A72A.comps.CompUniqueWeapon.namerLabels.1>
+
+  <!-- EN: Magic wand -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Cinder_2A72A.comps.CompUniqueWeapon.namerLabels.2>baguette magique</Cinder_2A72A.comps.CompUniqueWeapon.namerLabels.2>
+
+  <!-- EN: Magic Stick -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Cinder_2A72A.comps.CompUniqueWeapon.namerLabels.3>bâton magique</Cinder_2A72A.comps.CompUniqueWeapon.namerLabels.3>
+
+  <!-- EN: Wand of Blasting -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Cinder_2A72A.label>baguette de déflagration</Cinder_2A72A.label>
+
+  <!-- EN: An APHE 30mm cannon.If necessary, tentacles can grow on the gun body to serve as a stationary hoe for fully automatic shotgun shooting. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Cinder_2A72A.description>Un canon de 30 mm à obus perforants explosifs. Au besoin, des tentacules peuvent pousser sur le corps de l'arme pour lui servir de bêche d'ancrage lors du tir de mitraille entièrement automatique.</Cinder_2A72A.description>
+
+  <!-- EN: Tentacle blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <Cinder_2A72A.tools.Tentacle_blade.label>lame de tentacule</Cinder_2A72A.tools.Tentacle_blade.label>
+
+  <!-- EN: Tentacle stab -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <Cinder_2A72A.tools.Tentacle_stab.label>estoc de tentacule</Cinder_2A72A.tools.Tentacle_stab.label>
+
+  <!-- EN: Wand of Blasting -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Cinder_2A72A.verbs.Verb_Shoot.label>baguette de déflagration</Cinder_2A72A.verbs.Verb_Shoot.label>
+
+  <!-- EN: 2A72A APHE shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Cinder_2A72A_APHE.label>obus perforant explosif 2A72A</Cinder_2A72A_APHE.label>
+
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->

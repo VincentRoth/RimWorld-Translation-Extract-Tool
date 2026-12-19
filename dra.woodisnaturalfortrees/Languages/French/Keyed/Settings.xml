@@ -1,7 +1,96 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- EN: Allowed types: -->
-  <WoodIsNaturalAllowedTypes>Types autorisés :</WoodIsNaturalAllowedTypes>
+  <!-- EN: Settings cannot be changed during a Multiplayer session, as every player has to use the same settings. -->
+  <WoodIsNaturalCannotModifyInMultiplayer>Les réglages ne peuvent pas être modifiés pendant une partie multijoueur : tous les joueurs doivent utiliser les mêmes.</WoodIsNaturalCannotModifyInMultiplayer>
+
+  <!-- EN: Minimum natural material share -->
+  <WoodIsNaturalMinimumPercentage>Part minimale de matériaux naturels</WoodIsNaturalMinimumPercentage>
+
+  <!-- EN: The minimum share of a building's total cost that has to be made of allowed materials for it to count as natural. -->
+  <!-- Contexte: Infobulle -->
+  <WoodIsNaturalMinimumPercentageTooltip>Part minimale du coût total d'un bâtiment qui doit être faite de matériaux autorisés pour qu'il compte comme naturel.</WoodIsNaturalMinimumPercentageTooltip>
+
+  <!-- EN: Natural materials ({0} categories, {1} overrides)... -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~70 car. (EN: 52) max=70 -->
+  <WoodIsNaturalMaterialsButton>Matériaux naturels ({0} catégories, {1} exceptions)...</WoodIsNaturalMaterialsButton>
+
+  <!-- EN: Remove {0} unloaded -->
+  <!-- Conserver tels quels : {0} -->
+  <WoodIsNaturalClearUnloaded>Retirer {0} non chargés</WoodIsNaturalClearUnloaded>
+
+  <!-- EN: Settings are kept for categories and materials that aren't loaded right now, for example from a disabled DLC or a mod, so they come back when the DLC or mod is re-enabled. Click to remove them. -->
+  <!-- Contexte: Infobulle -->
+  <WoodIsNaturalClearUnloadedTooltip>Les réglages des catégories et des matériaux qui ne sont pas chargés actuellement (d'un DLC ou d'un mod désactivé, par exemple) sont conservés, pour revenir quand le DLC ou le mod est réactivé. Cliquez pour les retirer.</WoodIsNaturalClearUnloadedTooltip>
+
+  <!-- EN: Remove the settings for {0} categories and materials that aren't loaded? If the DLC or mods that add them are enabled again, they will use their default settings. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <WoodIsNaturalClearUnloadedConfirm>Retirer les réglages de {0} catégories et matériaux non chargés ? Si les DLC ou mods qui les ajoutent sont réactivés, ils reprendront leurs réglages par défaut.</WoodIsNaturalClearUnloadedConfirm>
+
+  <!-- EN: Natural materials -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <WoodIsNaturalMaterialsTitle>Matériaux naturels</WoodIsNaturalMaterialsTitle>
+
+  <!-- EN: Stuff counts as natural when all of its categories are checked, unless it has its own override. Other building ingredients only count as natural when checked one by one. Click a group to show its materials. A partially filled checkbox means the stuff follows its categories. Drag from a checkbox to set every checkbox you move over to the same state. -->
+  <!-- Contexte: Description / infobulle -->
+  <WoodIsNaturalMaterialsDescription>Un matériau compte comme naturel quand toutes ses catégories sont cochées, sauf s'il a sa propre exception. Les autres ingrédients de construction ne comptent comme naturels que cochés un par un. Cliquez sur un groupe pour afficher ses matériaux. Une case partiellement remplie signifie que le matériau suit ses catégories. Glissez depuis une case pour donner le même état à toutes les cases survolées.</WoodIsNaturalMaterialsDescription>
+
+  <!-- EN: Reset categories -->
+  <WoodIsNaturalResetCategories>Réinitialiser les catégories</WoodIsNaturalResetCategories>
+
+  <!-- EN: Clear all overrides -->
+  <WoodIsNaturalClearOverrides>Effacer toutes les exceptions</WoodIsNaturalClearOverrides>
+
+  <!-- EN: {0}/{1} natural -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <WoodIsNaturalGroupNaturalCount>{0}/{1} naturels</WoodIsNaturalGroupNaturalCount>
+
+  <!-- EN: Other ingredients -->
+  <WoodIsNaturalOtherIngredients>Autres ingrédients</WoodIsNaturalOtherIngredients>
+
+  <!-- EN: Items used in building costs that aren't stuff, or are stuff without any category. They have no category default, so they're only natural when checked. -->
+  <!-- Contexte: Infobulle -->
+  <WoodIsNaturalOtherIngredientsTooltip>Objets utilisés dans les coûts de construction qui ne sont pas des matériaux, ou matériaux sans catégorie. Sans valeur par défaut de catégorie, ils ne sont naturels que s'ils sont cochés.</WoodIsNaturalOtherIngredientsTooltip>
+
+  <!-- EN: Check to count this ingredient as natural. It's not natural otherwise. -->
+  <!-- Contexte: Infobulle -->
+  <WoodIsNaturalOtherIngredientTooltip>Cocher pour compter cet ingrédient comme naturel. Sinon, il ne l'est pas.</WoodIsNaturalOtherIngredientTooltip>
+
+  <!-- EN: Natural (override) -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <WoodIsNaturalStatusNatural>Naturel (exception)</WoodIsNaturalStatusNatural>
+
+  <!-- EN: Not natural (override) -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <WoodIsNaturalStatusNotNatural>Non naturel (exception)</WoodIsNaturalStatusNotNatural>
+
+  <!-- EN: Natural (category) -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <WoodIsNaturalStatusDefaultNatural>Naturel (catégorie)</WoodIsNaturalStatusDefaultNatural>
+
+  <!-- EN: Not natural (category) -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <WoodIsNaturalStatusDefaultNotNatural>Non naturel (catégorie)</WoodIsNaturalStatusDefaultNotNatural>
+
+  <!-- EN: Not natural -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <WoodIsNaturalStatusNoCategoryNotNatural>Non naturel</WoodIsNaturalStatusNoCategoryNotNatural>
+
+  <!-- EN: Also in: {0}. All of its categories have to be natural for it to count as natural without an override. -->
+  <!-- Conserver tels quels : {0} -->
+  <WoodIsNaturalStuffOtherCategories>Aussi dans : {0}. Toutes ses catégories doivent être naturelles pour qu'il compte comme naturel sans exception.</WoodIsNaturalStuffOtherCategories>
+
+  <!-- EN: Click to flip the category default. Click again to override it with the default value, and once more to follow the categories again. -->
+  <!-- Contexte: Infobulle -->
+  <WoodIsNaturalOverrideTooltip>Cliquez pour inverser la valeur par défaut de la catégorie. Cliquez de nouveau pour la remplacer par la valeur par défaut, et encore une fois pour suivre à nouveau les catégories.</WoodIsNaturalOverrideTooltip>
 
 </LanguageData>

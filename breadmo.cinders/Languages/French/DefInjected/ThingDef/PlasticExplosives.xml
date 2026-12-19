@@ -2,14 +2,22 @@
 <LanguageData>
 
   <!-- EN: plastic explosive -->
-  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
-  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
   <Cinder_PEG.label>explosif plastique</Cinder_PEG.label>
 
   <!-- EN: A high-energy explosive made of polymer that can effectively destroy facilities and defensive buildings. -->
-  <!-- Contexte: Description / infobulle - longueur libre -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <Cinder_PEG.description>Un explosif de forte puissance à base de polymère, capable de détruire efficacement les installations et les bâtiments défensifs.</Cinder_PEG.description>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <Cinder_PEG.verbs.throw_PEG.label>lancer une PEG</Cinder_PEG.verbs.throw_PEG.label> EN: throw PEG -->
+  <!-- EN: Body -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <Cinder_PEG.tools.Body.label>corps</Cinder_PEG.tools.Body.label>
+
+  <!-- EN: throw PEG -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Cinder_PEG.verbs.throw_PEG.label>lancer une PEG</Cinder_PEG.verbs.throw_PEG.label>
 
 </LanguageData>

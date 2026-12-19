@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: separation trauma -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MF_SeparationTrauma.label>traumatisme de séparation</MF_SeparationTrauma.label>
+
+  <!-- EN: The after-effects of being cut out of an exosuit that was never meant to let its pilot go. It fades over several days. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MF_SeparationTrauma.description>Les séquelles d'une extraction forcée d'un exosuit qui n'était pas conçu pour libérer son pilote. Elles s'estompent en quelques jours.</MF_SeparationTrauma.description>
+
+  <!-- EN: minor -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <MF_SeparationTrauma.stages.minor.label>mineur</MF_SeparationTrauma.stages.minor.label>
+
+  <!-- EN: moderate -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <MF_SeparationTrauma.stages.moderate.label>modéré</MF_SeparationTrauma.stages.moderate.label>
+
+  <!-- EN: severe -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <MF_SeparationTrauma.stages.severe.label>sévère</MF_SeparationTrauma.stages.severe.label>
+
+  <!-- EN: separation trauma -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MF_SeparationTrauma.labelNoun>traumatisme de séparation</MF_SeparationTrauma.labelNoun>
+
+</LanguageData>

@@ -1,21 +1,21 @@
 ﻿Mod : Fortified Features Framework [aoba.framework]  — version jeu 1.7
-Entrées defs : 379, Keyed : 1517
+Entrées defs : 412, Keyed : 1856
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Combat Extended, Vehicle Framework, The Dead Man's Switch, The Dead Man's Switch - Expedition, Alpha Genes
-Note : Defs du mod : 377 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Defs du mod : 410 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
 Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 2
-Note : Textes du XML remplacés par ceux de la traduction anglaise du mod (le jeu affiche ces derniers en anglais) : 12
+Note : Textes du XML remplacés par ceux de la traduction anglaise du mod (le jeu affiche ces derniers en anglais) : 9
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
    130  Fortified.FFF_InfoDef
+    57  WorkGiverDef
     50  ThingDef
-    39  JobDef
-    39  WorkGiverDef
+    47  JobDef
     20  ConceptDef
-    10  Fortified.FFF_FeatureDef
+    14  Fortified.FFF_FeatureDef
     10  StatDef
-     8  WorldObjectDef
+    10  WorldObjectDef
      8  Fortified.MissileSizeClassDef
      7  HediffDef
      6  PawnKindDef
@@ -23,9 +23,9 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      5  ScenPartDef
      5  StatCategoryDef
      4  Fortified.MissilePartCategoryDef
+     4  Fortified.HoldFireClassDef
      4  Fortified.CombatDomainDef
      3  MentalStateDef
-     3  Fortified.HoldFireClassDef
      3  TerrainAffordanceDef
      3  GameConditionDef
      2  DamageDef
@@ -527,6 +527,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   The Dead Man's Switch - Expedition/Weapons_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
 
 == Types de def introuvables (DLL absente ?) ==
+  Fortified.AerocraftTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.AirDefenseTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.AirDefenseAlertTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.InterceptDebrisProfileDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
@@ -555,7 +556,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      605  TypeRename.oldTypeName
      144  DefRename.oldDefName
      144  DefRename.newDefName
-       8  FFF_FeatureDef.harmonyCategory
+      12  FFF_FeatureDef.harmonyCategory
        4  SkyfallerProperties.shadow
        4  ShaderProgramDefinition.vertexShaderFileName
        4  ShaderProgramDefinition.fragmentShaderFileName

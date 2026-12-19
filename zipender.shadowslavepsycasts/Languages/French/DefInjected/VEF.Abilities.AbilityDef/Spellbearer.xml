@@ -38,10 +38,10 @@
   <!-- Limite: ~22 car. (EN: 14) max=22 -->
   <SSP_SpellsFavour.label>faveur du Sort</SSP_SpellsFavour.label>
 
-  <!-- EN: Draw the Spell's attention for {duration}, so every kill the caster makes is {favourTimes} as likely to leave an Echo or a Memory. -->
+  <!-- EN: Draw the Spell's attention for {duration}, so every kill the caster makes is {favourTimes} as likely to leave an Echo or a Memory, and gear the caster weaves into a Memory is {favourBreak:share} less likely to break. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <!-- Conserver tels quels : {duration} {favourTimes} -->
-  <SSP_SpellsFavour.description>Attirer l'attention du Sort pendant {duration} : chaque mise à mort du lanceur a {favourTimes} plus de chances de laisser un Écho ou un Souvenir.</SSP_SpellsFavour.description>
+  <!-- Conserver tels quels : {duration} {favourTimes} {favourBreak:share} -->
+  <SSP_SpellsFavour.description>Attirer l'attention du Sort pendant {duration} : chaque mise à mort du lanceur a {favourTimes} plus de chances de laisser un Écho ou un Souvenir, et l'équipement que le lanceur tisse dans un Souvenir a {favourBreak:share} de chances en moins de se briser.</SSP_SpellsFavour.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -80,15 +80,15 @@
   <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
   <SSP_EchoPack.jobReportString>Utilise la capacité : {0}</SSP_EchoPack.jobReportString>
 
-  <!-- EN: enchant memory -->
+  <!-- EN: weave memory -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 14) max=22 -->
-  <SSP_EnchantMemory.label>enchanter un Souvenir</SSP_EnchantMemory.label>
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <SSP_EnchantMemory.label>tisser un Souvenir</SSP_EnchantMemory.label>
 
-  <!-- EN: Bind a rune into one of the caster's Memories for good. A weapon deals {damage:share} more damage, armour protects {armour:share} better, and either gains one quality step. One enchantment per Memory. {cooldown:once.} -->
+  <!-- EN: Weave one of two things, {cooldown:once}. A rune into one of the caster's Memories, for good: a weapon deals {damage:share} more damage, armour protects {armour:share} better, and either gains one quality step; one enchantment per Memory. Or the weapon the caster holds or apparel they wear into a Memory of the same quality, back in its place; the weave breaks it instead with a {breakChance} chance at normal quality, {breakPerQuality} more for each quality step above and less below, {breakPerLevel} less per {level}, {breakMin} at least. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <!-- Conserver tels quels : {damage:share} {armour:share} {cooldown:once.} -->
-  <SSP_EnchantMemory.description>Lier pour de bon une rune à l'un des Souvenirs du lanceur. Une arme inflige {damage:share} de dégâts en plus, une armure protège {armour:share} mieux, et l'une comme l'autre gagne un niveau de qualité. Un enchantement par Souvenir. {cooldown:once.}</SSP_EnchantMemory.description>
+  <!-- Conserver tels quels : {cooldown:once} {damage:share} {armour:share} {breakChance} {breakPerQuality} {breakPerLevel} {level} {breakMin} -->
+  <SSP_EnchantMemory.description>Tisser l'une de deux choses, {cooldown:once}. Soit une rune dans l'un des Souvenirs du lanceur, pour de bon : une arme inflige {damage:share} de dégâts en plus, une armure protège {armour:share} mieux, et l'une comme l'autre gagne un niveau de qualité ; un enchantement par Souvenir. Soit l'arme que tient le lanceur ou un vêtement qu'il porte en un Souvenir de même qualité, remis à sa place ; le tissage le brise à la place avec {breakChance} de chances en qualité normale, {breakPerQuality} de plus par niveau de qualité au-dessus et de moins en dessous, {breakPerLevel} de moins par {level}, {breakMin} au minimum.</SSP_EnchantMemory.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->

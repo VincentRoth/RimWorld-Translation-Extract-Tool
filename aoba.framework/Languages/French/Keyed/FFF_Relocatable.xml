@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Move -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <FFF.Relocate.Command>Déplacer</FFF.Relocate.Command>
+
+  <!-- EN: Pick a new spot and facing; colonists will push this building there. Its contents and state are kept. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~134 car. (EN: 101) max=134 -->
+  <FFF.Relocate.CommandDesc>Choisir un nouvel emplacement et une orientation ; les colons y pousseront ce bâtiment. Son contenu et son état sont conservés.</FFF.Relocate.CommandDesc>
+
+  <!-- EN: Cancel move -->
+  <FFF.Relocate.Cancel>Annuler le déplacement</FFF.Relocate.Cancel>
+
+  <!-- EN: Cancel the move order for this building. -->
+  <!-- Contexte: Description / infobulle -->
+  <FFF.Relocate.CancelDesc>Annuler l'ordre de déplacement de ce bâtiment.</FFF.Relocate.CancelDesc>
+
+  <!-- EN: To be moved to {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.Relocate.Pending>À déplacer vers {0}</FFF.Relocate.Pending>
+
+  <!-- EN: Not our building -->
+  <FFF.Relocate.NotOurs>Ce bâtiment n'est pas à nous</FFF.Relocate.NotOurs>
+
+  <!-- EN: Needs research: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.Relocate.NeedsResearch>Recherche requise : {0}</FFF.Relocate.NeedsResearch>
+
+  <!-- EN: Buildings linked to a structure cannot be moved -->
+  <FFF.Relocate.Linked>Les bâtiments reliés à une structure ne peuvent pas être déplacés</FFF.Relocate.Linked>
+
+  <!-- EN: This building cannot be turned -->
+  <FFF.Relocate.NoRotate>Ce bâtiment ne peut pas être tourné</FFF.Relocate.NoRotate>
+
+  <!-- EN: moving {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.Relocate.Report>déplace {0}.</FFF.Relocate.Report>
+
+  <!-- EN: No room for {0} near its target; it stays where it is for now. -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.Relocate.NoRoom>Pas de place pour {0} près de sa destination ; reste sur place pour l'instant.</FFF.Relocate.NoRoom>
+
+  <!-- EN: The target was taken, so {0} was set down nearby. -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.Relocate.PlacedNearby>La destination était prise : {0} a été déposé à proximité.</FFF.Relocate.PlacedNearby>
+
+  <!-- EN: Move interrupted -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FFF.Relocate.AlertLabel>Déplacement interrompu</FFF.Relocate.AlertLabel>
+
+  <!-- EN: A building was left halfway on its way. Any colonist who can haul will pick it up and push it to its target. -->
+  <!-- Contexte: Description / infobulle -->
+  <FFF.Relocate.AlertDesc>Un bâtiment a été laissé à mi-chemin. Tout colon capable de transporter le reprendra et le poussera jusqu'à sa destination.</FFF.Relocate.AlertDesc>
+
+  <!-- EN: Towing capacity: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.TowCart.Capacity>Capacité de remorquage : {0}</FFF.TowCart.Capacity>
+
+  <!-- EN: Parked: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.TowCart.SpotParked>Garé : {0}</FFF.TowCart.SpotParked>
+
+  <!-- EN: Parking spot: empty -->
+  <FFF.TowCart.SpotEmpty>Aire de parking : vide</FFF.TowCart.SpotEmpty>
+
+  <!-- EN: Overlaps cart spot -->
+  <FFF.TowCart.SpotOverlap>Empiète sur l'aire du chariot</FFF.TowCart.SpotOverlap>
+
+  <!-- EN: Waiting for a cart (all in use) -->
+  <FFF.TowCart.WaitBusy>En attente d'un chariot (tous utilisés)</FFF.TowCart.WaitBusy>
+
+  <!-- EN: Needs a cart -->
+  <FFF.TowCart.NeedsCart>Nécessite un chariot</FFF.TowCart.NeedsCart>
+
+  <!-- EN: fetching {0} to move {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FFF.TowCart.ReportFetch>va chercher {0} pour déplacer {1}.</FFF.TowCart.ReportFetch>
+
+  <!-- EN: putting {0} away. -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.TowCart.ReportReturn>range {0}.</FFF.TowCart.ReportReturn>
+
+</LanguageData>

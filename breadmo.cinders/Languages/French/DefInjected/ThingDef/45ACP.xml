@@ -6,9 +6,17 @@
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
   <Ammo_45ACP_Erosion.label>.45 ACP (Érosion)</Ammo_45ACP_Erosion.label>
 
+  <!-- EN: Pistol cartridge favoured for its above average stopping power. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Ammo_45ACP_Erosion.description>Cartouche de pistolet appréciée pour son pouvoir d'arrêt supérieur à la moyenne.</Ammo_45ACP_Erosion.description>
+
   <!-- EN: .45 ACP bullet (Erosion) -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
   <Bullet_45ACP_Erosion.label>balle .45 ACP (Érosion)</Bullet_45ACP_Erosion.label>
+
+  <!-- EN: pistol -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <Bullet_45ACP_Erosion.projectile.genericLabelOverride>pistolet</Bullet_45ACP_Erosion.projectile.genericLabelOverride>
 
 </LanguageData>

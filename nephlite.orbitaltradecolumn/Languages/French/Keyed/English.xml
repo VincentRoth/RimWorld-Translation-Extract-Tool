@@ -33,25 +33,28 @@
   <!-- EN: Manual mode -->
   <RWC_ManualDetonation>Mode manuel</RWC_ManualDetonation>
 
-  <!-- EN: Switches the defense column to manual mode.\nIt detonates in the specified direction. -->
+  <!-- EN: Switches the defense column to manual mode.\nIt detonates toward the selected target. -->
   <!-- Contexte: Description / infobulle -->
-  <RWC_ManualDetonationDesc>Passe la colonne de défense en mode manuel.\nElle détone dans la direction indiquée.</RWC_ManualDetonationDesc>
+  <RWC_ManualDetonationDesc>Passe la colonne de défense en mode manuel.\nElle détone vers la cible choisie.</RWC_ManualDetonationDesc>
 
   <!-- EN: Aim at target -->
   <RWC_ManualFire>Viser une cible</RWC_ManualFire>
 
-  <!-- EN: Start aiming. Left-click to set the target; it detonates after the countdown.\n\nPress the button again or right-click to cancel the aim. -->
+  <!-- EN: Start aiming. Specify a target within range; it detonates after the countdown.\n\nPress the button again or right-click to cancel the aim. -->
   <!-- Contexte: Description / infobulle -->
-  <RWC_ManualFireDesc>Commence la visée. Clic gauche pour choisir la cible ; l'explosion se produit après le compte à rebours.\n\nAppuyez à nouveau sur le bouton ou faites un clic droit pour annuler la visée.</RWC_ManualFireDesc>
+  <RWC_ManualFireDesc>Commence la visée. Désignez une cible à portée ; l'explosion se produit après le compte à rebours.\n\nAppuyez à nouveau sur le bouton ou faites un clic droit pour annuler la visée.</RWC_ManualFireDesc>
 
   <!-- EN: No power. -->
   <RWC_ManualNoPower>Pas de courant.</RWC_ManualNoPower>
 
-  <!-- EN: Out of ammo. -->
-  <RWC_ManualNoFuel>Plus de munitions.</RWC_ManualNoFuel>
+  <!-- EN: Not enough explosives. -->
+  <RWC_ManualNoFuel>Pas assez d'explosifs.</RWC_ManualNoFuel>
 
   <!-- EN: Already aiming, firing or reloading. -->
   <RWC_ManualBusy>Visée, tir ou rechargement déjà en cours.</RWC_ManualBusy>
+
+  <!-- EN: Out of explosives -->
+  <RWC_NeedReload>Plus d'explosifs</RWC_NeedReload>
 
   <!-- EN: No valid target in the cursor direction. -->
   <RWC_ManualNoTarget>Aucune cible valide dans la direction du curseur.</RWC_ManualNoTarget>
@@ -59,12 +62,12 @@
   <!-- EN: Cancel aim -->
   <RWC_ManualCancel>Annuler la visée</RWC_ManualCancel>
 
-  <!-- EN: Cancels the current aim. No ammo is used. -->
+  <!-- EN: Cancels the aim in progress. No explosives are used. -->
   <!-- Contexte: Description / infobulle -->
-  <RWC_ManualCancelDesc>Annule la visée en cours. Aucune munition n'est utilisée.</RWC_ManualCancelDesc>
+  <RWC_ManualCancelDesc>Annule la visée en cours. Aucun explosif n'est utilisé.</RWC_ManualCancelDesc>
 
-  <!-- EN: Detonation cancelled -->
-  <RWC_ManualCancelled>Détonation annulée</RWC_ManualCancelled>
+  <!-- EN: Aim cancelled -->
+  <RWC_ManualCancelled>Visée annulée</RWC_ManualCancelled>
 
   <!-- EN: Take shelter in {0} -->
   <!-- Conserver tels quels : {0} -->
@@ -134,12 +137,12 @@
   <!-- EN: Ejection cancelled -->
   <RWC_ShelterJumpCancelled>Éjection annulée</RWC_ShelterJumpCancelled>
 
-  <!-- EN: Show Utility Column text messages -->
+  <!-- EN: Show text -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <RWC_SettingShowTexts>Afficher les textes des colonnes utilitaires</RWC_SettingShowTexts>
+  <RWC_SettingShowTexts>Afficher le texte</RWC_SettingShowTexts>
 
-  <!-- EN: Shows or hides all text that indicates the operating status of column items. -->
+  <!-- EN: Shows or hides all text related to the operating status of column items.\nThis option is for systems with insufficient performance. -->
   <!-- Contexte: Description / infobulle -->
-  <RWC_SettingShowTextsDesc>Affiche ou masque tous les textes qui indiquent l'état de fonctionnement des colonnes.</RWC_SettingShowTextsDesc>
+  <RWC_SettingShowTextsDesc>Affiche ou masque tous les textes liés à l'état de fonctionnement des colonnes.\nCette option est destinée aux systèmes peu performants.</RWC_SettingShowTextsDesc>
 
 </LanguageData>

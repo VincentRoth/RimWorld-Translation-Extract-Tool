@@ -13,26 +13,189 @@
   <!-- EN: Visitors -->
   <TO_CategoryVisitor>Visiteurs</TO_CategoryVisitor>
 
-  <!-- EN: Other options -->
-  <TO_CategoryNone>Autres options</TO_CategoryNone>
+  <!-- EN: Other -->
+  <!-- Contexte: Option / entrée de menu -->
+  <TO_CategoryOtherOptions>Autres</TO_CategoryOtherOptions>
+
+  <!-- EN: <i>Set sliders to the leftmost position for vanilla values.</i> -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Conserver tels quels : <i> </i> -->
+  <!-- Limite: ~84 car. (EN: 63) max=84 -->
+  <TO_TabHeader>&lt;i&gt;Placez les curseurs tout à gauche pour retrouver les valeurs vanilla.&lt;/i&gt;</TO_TabHeader>
+
+  <!-- EN: default -->
+  <!-- Contexte: Option / entrée de menu -->
+  <TO_OptionValueDefault>par défaut</TO_OptionValueDefault>
+
+  <!-- EN: <color=#87F6F6>{0}</color> -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Conserver tels quels : <color=#87F6F6> {0} </color> -->
+  <TO_OptionValueTimePeriod>&lt;color=#87F6F6&gt;{0}&lt;/color&gt;</TO_OptionValueTimePeriod>
+
+  <!-- EN: <color=#87F6F6>{0} days</color> -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Conserver tels quels : <color=#87F6F6> {0} </color> -->
+  <TO_OptionValueDays>&lt;color=#87F6F6&gt;{0} jours&lt;/color&gt;</TO_OptionValueDays>
+
+  <!-- EN: <color=#87F6F6>{0}%</color> -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Conserver tels quels : <color=#87F6F6> {0} </color> -->
+  <TO_OptionValueChance>&lt;color=#87F6F6&gt;{0} %&lt;/color&gt;</TO_OptionValueChance>
+
+  <!-- EN: <color=#B4AD96>{0}%</color> -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Conserver tels quels : <color=#B4AD96> {0} </color> -->
+  <TO_OptionValueSilver>&lt;color=#B4AD96&gt;{0} %&lt;/color&gt;</TO_OptionValueSilver>
+
+  <!-- EN: <color=#E5C158>{0}%</color> -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Conserver tels quels : <color=#E5C158> {0} </color> -->
+  <TO_OptionValueStock>&lt;color=#E5C158&gt;{0} %&lt;/color&gt;</TO_OptionValueStock>
+
+  <!-- EN: <color=#FFEB7A>${0}</color> -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Conserver tels quels : <color=#FFEB7A> {0} </color> -->
+  <TO_OptionValueWealth>&lt;color=#FFEB7A&gt;${0}&lt;/color&gt;</TO_OptionValueWealth>
+
+  <!-- EN: Traders per year for non-random storytellers: -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~61 car. (EN: 45) max=61 -->
+  <TO_OptionLabelAmountYear>Marchands par an (narrateurs non aléatoires) :</TO_OptionLabelAmountYear>
+
+  <!-- EN: Traders per period for non-random storytellers: -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~64 car. (EN: 47) max=64 -->
+  <TO_OptionLabelAmountPeriod>Marchands par période (narrateurs non aléatoires) :</TO_OptionLabelAmountPeriod>
+
+  <!-- EN: Non-random storyteller wait between traders: -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~60 car. (EN: 44) max=60 -->
+  <TO_OptionLabelTimeWait>Attente entre marchands (narrateurs non aléatoires) :</TO_OptionLabelTimeWait>
+
+  <!-- EN: Period used by non-random storytellers: -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~53 car. (EN: 39) max=53 -->
+  <TO_OptionLabelTimePeriod>Période des narrateurs non aléatoires :</TO_OptionLabelTimePeriod>
+
+  <!-- EN: Restock period: -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <TO_OptionLabelTimeRestock>Réapprovisionnement :</TO_OptionLabelTimeRestock>
+
+  <!-- EN: Appearance chance multiplier for random storytellers: -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~71 car. (EN: 53) max=71 -->
+  <TO_OptionLabelChance>Multiplicateur de chance (narrateurs aléatoires) :</TO_OptionLabelChance>
+
+  <!-- EN: Stay for: -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <TO_OptionLabelDeparture>Séjour :</TO_OptionLabelDeparture>
+
+  <!-- EN: Silver amount: -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TO_OptionLabelSilver>Quantité d'argent :</TO_OptionLabelSilver>
+
+  <!-- EN: Stock amount: -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TO_OptionLabelStock>Quantité de stock :</TO_OptionLabelStock>
+
+  <!-- EN: Scale silver and stock amounts with colony wealth: {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~73 car. (EN: 54) max=73 -->
+  <TO_OptionLabelWealth>Ajuster l'argent et le stock selon la richesse de la colonie : {0}</TO_OptionLabelWealth>
+
+  <!-- EN: <color=#595959>None</color> -->
+  <!-- Conserver tels quels : <color=#595959> </color> -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <TO_WealthNone>&lt;color=#595959&gt;Aucune&lt;/color&gt;</TO_WealthNone>
+
+  <!-- EN: <color=#797979>Poor</color> -->
+  <!-- Conserver tels quels : <color=#797979> </color> -->
+  <TO_WealthPoor>&lt;color=#797979&gt;Pauvre&lt;/color&gt;</TO_WealthPoor>
+
+  <!-- EN: <color=#A99962>Rich</color> -->
+  <!-- Conserver tels quels : <color=#A99962> </color> -->
+  <TO_WealthRich>&lt;color=#A99962&gt;Riche&lt;/color&gt;</TO_WealthRich>
+
+  <!-- EN: <color=#D1B159>Opulent</color> -->
+  <!-- Conserver tels quels : <color=#D1B159> </color> -->
+  <TO_WealthOpulent>&lt;color=#D1B159&gt;Opulente&lt;/color&gt;</TO_WealthOpulent>
+
+  <!-- EN: <color=#E5C158>Loaded</color> -->
+  <!-- Conserver tels quels : <color=#E5C158> </color> -->
+  <TO_WealthLoaded>&lt;color=#E5C158&gt;Fortunée&lt;/color&gt;</TO_WealthLoaded>
+
+  <!-- EN: <color=#FFEB7A>Excessive</color> -->
+  <!-- Conserver tels quels : <color=#FFEB7A> </color> -->
+  <TO_WealthExcessive>&lt;color=#FFEB7A&gt;Démesurée&lt;/color&gt;</TO_WealthExcessive>
+
+  <!-- EN: Invert wealth scaling with cut-off at: -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~52 car. (EN: 38) max=52 -->
+  <TO_OptionLabelInvertWealth>Inverser l'ajustement au-delà de :</TO_OptionLabelInvertWealth>
+
+  <!-- EN: Silver and stock scaling by colony wealth -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~56 car. (EN: 41) max=56 -->
+  <TO_WealthGraphLabel>Argent et stock selon la richesse de la colonie</TO_WealthGraphLabel>
+
+  <!-- EN: Stock -->
+  <TO_WealthGraphStock>Stock</TO_WealthGraphStock>
+
+  <!-- EN: Silver: <color=#B4AD96>{0}%</color>\nWealth: <color=#FFEB7A>{1}</color> -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : <color=#B4AD96> {0} </color> <color=#FFEB7A> {1} -->
+  <TO_WealthGraphSilverTooltip>Argent : &lt;color=#B4AD96&gt;{0} %&lt;/color&gt;\nRichesse : &lt;color=#FFEB7A&gt;{1}&lt;/color&gt;</TO_WealthGraphSilverTooltip>
+
+  <!-- EN: Stock: <color=#E5C158>{0}%</color>\nWealth: <color=#FFEB7A>{1}</color> -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : <color=#E5C158> {0} </color> <color=#FFEB7A> {1} -->
+  <TO_WealthGraphStockTooltip>Stock : &lt;color=#E5C158&gt;{0} %&lt;/color&gt;\nRichesse : &lt;color=#FFEB7A&gt;{1}&lt;/color&gt;</TO_WealthGraphStockTooltip>
+
+  <!-- EN: Current Wealth: <color=#FFEB7A>{0}</color>\nSilver: <color=#B4AD96>{1}%</color>\nStock: <color=#E5C158>{2}%</color> -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : <color=#FFEB7A> {0} </color> <color=#B4AD96> {1} <color=#E5C158> {2} -->
+  <TO_WealthGraphColonyTooltip>Richesse actuelle : &lt;color=#FFEB7A&gt;{0}&lt;/color&gt;\nArgent : &lt;color=#B4AD96&gt;{1} %&lt;/color&gt;\nStock : &lt;color=#E5C158&gt;{2} %&lt;/color&gt;</TO_WealthGraphColonyTooltip>
+
+  <!-- EN: Visible wealth interval -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <TO_WealthGraphAdjustCenterLabel>Plage de richesse affichée</TO_WealthGraphAdjustCenterLabel>
+
+  <!-- EN: Slaver traders appear independently of colony population. -->
+  <TO_SlaverCommonality>Les marchands d'esclaves apparaissent quelle que soit la population de la colonie.</TO_SlaverCommonality>
+
+  <!-- EN: Exclude animals from stock increases. -->
+  <TO_ExcludeAnimals>Exclure les animaux de la hausse des stocks.</TO_ExcludeAnimals>
 
   <!-- EN: Reset all -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
   <TO_ResetAllSettingsLabel>Tout rétablir</TO_ResetAllSettingsLabel>
 
-  <!-- EN: Reset all Trading Options to their default values. -->
+  <!-- EN: Reset all Trading Options settings to the vanilla values. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <TO_ResetAllSettingsHover>Rétablir toutes les valeurs par défaut de Trading Options.</TO_ResetAllSettingsHover>
+  <TO_ResetAllSettingsHover>Rétablir les valeurs du jeu de base pour tous les réglages de Trading Options.</TO_ResetAllSettingsHover>
+
+  <!-- EN: Are you sure you want to restore all Trading Options settings to their vanilla values? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <TO_ResetAllSettingsConfirmation>Voulez-vous vraiment rétablir les valeurs vanilla de tous les réglages de Trading Options ?</TO_ResetAllSettingsConfirmation>
 
   <!-- EN: Reset current -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
   <TO_ResetCurrentSettingsLabel>Rétablir l'onglet</TO_ResetCurrentSettingsLabel>
 
-  <!-- EN: Reset Trading Options of the current trader category to their default values. -->
+  <!-- EN: Reset Trading Options settings of the current tab to their vanilla values. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <TO_ResetCurrentSettingsHover>Rétablir les valeurs par défaut de Trading Options pour la catégorie de marchands affichée.</TO_ResetCurrentSettingsHover>
+  <TO_ResetCurrentSettingsHover>Rétablir les valeurs du jeu de base pour les réglages de Trading Options de l'onglet affiché.</TO_ResetCurrentSettingsHover>
+
+  <!-- EN: Other options -->
+  <TO_CategoryNone>Autres options</TO_CategoryNone>
 
   <!-- EN: Arrival frequency -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
@@ -226,25 +389,6 @@
   <!-- Conserver tels quels : {0} -->
   <TO_WealthSlider>Effet de la richesse : {0}</TO_WealthSlider>
 
-  <!-- EN: None -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
-  <TO_WealthNone>Aucune</TO_WealthNone>
-
-  <!-- EN: Poor -->
-  <TO_WealthPoor>Pauvre</TO_WealthPoor>
-
-  <!-- EN: Rich -->
-  <TO_WealthRich>Riche</TO_WealthRich>
-
-  <!-- EN: Opulent -->
-  <TO_WealthOpulent>Opulente</TO_WealthOpulent>
-
-  <!-- EN: Loaded -->
-  <TO_WealthLoaded>Fortunée</TO_WealthLoaded>
-
-  <!-- EN: Excessive -->
-  <TO_WealthExcessive>Démesurée</TO_WealthExcessive>
-
   <!-- EN: Stock adjustments calculator -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
   <!-- Limite: ~39 car. (EN: 28) max=39 -->
@@ -266,11 +410,5 @@
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~35 car. (EN: 25) max=35 -->
   <TO_UseCurrentColonyWealthLabel>Richesse actuelle de la colonie</TO_UseCurrentColonyWealthLabel>
-
-  <!-- EN: Slaver traders will appear regardless of colony population. -->
-  <TO_SlaverCommonality>Les marchands d'esclaves apparaissent quelle que soit la population de la colonie.</TO_SlaverCommonality>
-
-  <!-- EN: Exclude animals from stock increases. This may help with performance issues when traders are present. -->
-  <TO_ExcludeAnimals>Exclure les animaux de la hausse des stocks. Peut aider en cas de problèmes de performances quand des marchands sont présents.</TO_ExcludeAnimals>
 
 </LanguageData>

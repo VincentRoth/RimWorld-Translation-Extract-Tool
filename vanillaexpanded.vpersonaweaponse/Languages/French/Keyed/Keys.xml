@@ -5,12 +5,12 @@
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
   <!-- Conserver tels quels : {PAWN_nameDef} -->
   <!-- Limite: ~45 car. (EN: 33) max=45 -->
-  <VPWE.GainedPersonaWeaponTitle>Arme intelligente pour {PAWN_nameDef}</VPWE.GainedPersonaWeaponTitle>
+  <VPWE.GainedPersonaWeaponTitle>Arme consciente pour {PAWN_nameDef}</VPWE.GainedPersonaWeaponTitle>
 
   <!-- EN: Because {PAWN_nameDef} has reached a rank of {1} with The Empire, they can now be granted an ultratech persona weapon bound to them.\nYou can select the type of the weapon, as well as fully customize the look of it and the persona it comes with. Alternatively, you can close this notification and revisit it later.\nThe weapon will arrive immediately via drop pod and will be bound to {PAWN_nameDef}. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {PAWN_nameDef} {1} -->
-  <VPWE.GainedPersonaWeaponDesc>Comme {PAWN_nameDef} a atteint le rang de {1} auprès de l'Empire, {PAWN_pronoun} peut maintenant recevoir une arme intelligente ultratech qui lui sera liée.\nVous pouvez choisir le type d'arme et personnaliser entièrement son apparence et sa personnalité. Vous pouvez aussi fermer cette notification et y revenir plus tard.\nL'arme arrivera immédiatement par capsule de largage et sera liée à {PAWN_nameDef}.</VPWE.GainedPersonaWeaponDesc>
+  <VPWE.GainedPersonaWeaponDesc>Comme {PAWN_nameDef} a atteint le rang de {1} auprès de l'Empire, {PAWN_pronoun} peut maintenant recevoir une arme consciente ultratech qui lui sera liée.\nVous pouvez choisir le type d'arme et personnaliser entièrement son apparence et sa personnalité. Vous pouvez aussi fermer cette notification et y revenir plus tard.\nL'arme arrivera immédiatement par capsule de largage et sera liée à {PAWN_nameDef}.</VPWE.GainedPersonaWeaponDesc>
 
   <!-- EN: Claim a {0} -->
   <!-- Conserver tels quels : {0} -->
@@ -30,12 +30,12 @@
 
   <!-- EN: {PAWN_nameDef} is already bonded with {1}. Are you sure you want to claim a new persona weapon? -->
   <!-- Conserver tels quels : {PAWN_nameDef} {1} -->
-  <VPWE.AlreadyBondedWarning>{PAWN_nameDef} est déjà {PAWN_gender ? lié : liée : lié(e)} à {1}. Voulez-vous vraiment réclamer une nouvelle arme intelligente ?</VPWE.AlreadyBondedWarning>
+  <VPWE.AlreadyBondedWarning>{PAWN_nameDef} est déjà {PAWN_gender ? lié : liée : lié(e)} à {1}. Voulez-vous vraiment réclamer une nouvelle arme consciente ?</VPWE.AlreadyBondedWarning>
 
   <!-- EN: Cargo pods (Persona weapon) -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
   <!-- Limite: ~38 car. (EN: 27) max=38 -->
-  <VPWE.ReceivedWeaponTitle>Capsule de cargo (arme intelligente)</VPWE.ReceivedWeaponTitle>
+  <VPWE.ReceivedWeaponTitle>Capsule de cargo (arme consciente)</VPWE.ReceivedWeaponTitle>
 
   <!-- EN: {0} for {PAWN_nameDef} has arrived nearby. -->
   <!-- Contexte: Description / infobulle -->
@@ -54,7 +54,7 @@
   <!-- EN: Are you sure you want to reject a persona weapon for {PAWN_labelShort}? {PAWN_pronoun} won't be offered another one again. -->
   <!-- Contexte: Dialogue de confirmation -->
   <!-- Conserver tels quels : {PAWN_labelShort} {PAWN_pronoun} -->
-  <VPWE.ConfirmReject>Voulez-vous vraiment refuser une arme intelligente pour {PAWN_labelShort} ? On ne lui en proposera plus jamais d'autre.</VPWE.ConfirmReject>
+  <VPWE.ConfirmReject>Voulez-vous vraiment refuser une arme consciente pour {PAWN_labelShort} ? On ne lui en proposera plus jamais d'autre.</VPWE.ConfirmReject>
 
   <!-- EN: {PAWN_labelShort} is dead -->
   <!-- Conserver tels quels : {PAWN_labelShort} -->

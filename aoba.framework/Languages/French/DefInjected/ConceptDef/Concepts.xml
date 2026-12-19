@@ -6,16 +6,15 @@
   <!-- Limite: ~34 car. (EN: 24) max=34 -->
   <FFF_EnvironmentalBill.label>ordre à environnement spécial</FFF_EnvironmentalBill.label>
 
-  <!-- EN: Some recipes require a production building to be in a vacuum, clean, or microgravity environment to use these recipes.\n\nYou can view the special environment requirements of a recipe in the infocard. -->
-  <!-- Contexte: Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
-  <FFF_EnvironmentalBill.helpText>Certaines recettes ne peuvent être utilisées que si le bâtiment de production est dans le vide, dans un environnement propre ou en microgravité.\n\nLes exigences d'environnement d'une recette sont indiquées dans sa fiche d'info.</FFF_EnvironmentalBill.helpText>
+  <!-- EN: Some recipes require the production building to be in a vacuum, clean, or microgravity environment. The building must be in that specific environment before these recipes can be used.\n\nYou will be prompted when selecting such a recipe, and you can also check its environmental requirements in advance on the info card. -->
+  <FFF_EnvironmentalBill.helpText>Certaines recettes exigent que le bâtiment de production soit dans le vide, dans un environnement propre ou en microgravité. Le bâtiment doit se trouver dans cet environnement précis pour que ces recettes puissent être utilisées.\n\nUn avertissement s'affiche quand vous choisissez une telle recette, et vous pouvez aussi consulter à l'avance ses exigences d'environnement dans sa fiche d'info.</FFF_EnvironmentalBill.helpText>
 
   <!-- EN: automatroid trading -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
   <FFF_MechTrade.label>commerce d'automatroïdes</FFF_MechTrade.label>
 
-  <!-- EN: Automatroids brought from orbital trader will drop delivered to trade terminal. interaction from mechanitor with sufficient bandwidth is required to activate them. some of them can be disable for storage at any time, but all internal energy will be release during sealing proccess to prevent remote hacking activation. -->
-  <FFF_MechTrade.helpText>Les automatroïdes achetés à un marchand orbital sont livrés près de la console de commerce. Un méchanitor disposant d'assez de bande passante doit interagir avec eux pour les activer. Certains peuvent être désactivés à tout moment pour être stockés, mais toute leur énergie interne est alors vidée lors du scellement, pour empêcher une activation par piratage à distance.</FFF_MechTrade.helpText>
+  <!-- EN: Automatroids sold by orbital traders are dropped at the trade terminal in a shut-down state. A mechanitor with enough spare bandwidth must interact with them to activate them. After activation, some automatroids can still be deactivated at any time for storage, but sealing them releases all internal energy to prevent them from being hacked and started remotely. -->
+  <FFF_MechTrade.helpText>Les automatroïdes vendus par les marchands orbitaux sont livrés à l'arrêt près de la console de commerce. Un méchanitor disposant d'assez de bande passante libre doit interagir avec eux pour les activer. Une fois activés, certains automatroïdes peuvent encore être désactivés à tout moment pour être stockés, mais leur scellement vide toute leur énergie interne, pour empêcher qu'on les pirate et les démarre à distance.</FFF_MechTrade.helpText>
 
 </LanguageData>

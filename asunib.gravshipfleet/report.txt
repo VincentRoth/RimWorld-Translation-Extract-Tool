@@ -1,18 +1,23 @@
 ﻿Mod : Gravship Fleet [asunib.gravshipfleet]  — version jeu 1.7
-Entrées defs : 14, Keyed : 43
+Entrées defs : 18, Keyed : 81
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Gravship Expanded - Chapter 2
-Note : Defs du mod : 0 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 14
+Note : Defs du mod : 4 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 14
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 14 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-     8  ThingDef
+    12  ThingDef
      6  VanillaGravshipExpanded2.GravshipThreatDef
 
 == Types de def introuvables (DLL absente ?) ==
   VSE.Expertise.ExpertiseDef (mod vanillaexpanded.gravship) : type introuvable, repli sur les champs usuels
   VanillaRacesExpandedInsector.GenelineGeneDef (mod vanillaexpanded.gravship2) : type introuvable, repli sur les champs usuels
   VFEInsectoids.InsectWaveDef (mod vanillaexpanded.gravship2) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+       6  SubSoundDef.name
+       2  ShaderProgramDefinition.vertexShaderFileName
+       2  ShaderProgramDefinition.fragmentShaderFileName
 
 == Avertissements ==
   ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_SealedExoskeleton)

@@ -1,33 +1,34 @@
 ﻿Mod : Exosuit Framework [aoba.exosuit.framework]  — version jeu 1.7
-Entrées defs : 153, Keyed : 196
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Combat Extended
+Entrées defs : 223, Keyed : 427
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Combat Extended, Humanoid Alien Races
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 2
 Note :   touché : Vanilla Expanded Framework [oskarpotocki.vanillafactionsexpanded.core] (1 def(s), xpath : VEF_MassCarryCapacity)
 Note :   touché : Fortified Features Framework [aoba.framework] (1 def(s), xpath : FFF_MassCarryCapacity)
-Note : Defs du mod : 128 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 18 entrées en plus du mod seul
+Note : Defs du mod : 204 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 16 entrées en plus du mod seul
 Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 17
-Note : Textes du XML remplacés par ceux de la traduction anglaise du mod (le jeu affiche ces derniers en anglais) : 4
+Note : Textes du XML remplacés par ceux de la traduction anglaise du mod (le jeu affiche ces derniers en anglais) : 5
 Note : Defs de la traduction anglaise du mod introuvables (retirées du mod, clés ignorées) : 2 : MVCF.ModDef/MF_MVCF, ThingDef/Apparel_Dummy
 Note : Clés de la traduction anglaise du mod sur un champ absent de la classe de la def (clés ignorées) : 2
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-    40  ThingDef
+    50  ThingDef
+    27  WorkGiverDef
+    26  JobDef
     24  ConceptDef
-    15  JobDef
+    15  StatDef
     14  Exosuit.SlotDef
     14  WalkerGear.SlotDef
-    12  WorkGiverDef
-    10  StatDef
+    12  HediffDef
+    12  PawnKindDef
+     8  Exosuit.ModuleCapabilityDef
      6  ApparelLayerDef
-     3  HediffDef
+     4  ThoughtDef
      3  RecipeDef
      2  ResearchProjectDef
      2  StatCategoryDef
-     2  ThoughtDef
-     2  AlienRace.ThingDef_AlienRace
      1  DesignatorDropdownGroupDef
      1  ToolCapacityDef
      1  ThingCategoryDef
@@ -513,6 +514,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ItemProcessor.CombinationDef (mod ceteam.combatextended) : type introuvable, repli sur les champs usuels
   VREAndroids.AndroidGeneDef (mod ceteam.combatextended) : type introuvable, repli sur les champs usuels
   AlienRace.ThingDef_AlienRace (mod aoba.exosuit.framework) : type introuvable, repli sur les champs usuels
+  Fortified.AerocraftTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.AirDefenseTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.AirDefenseAlertTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.InterceptDebrisProfileDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
@@ -543,4 +545,5 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : JDSFrontierFaceMaskBase (def ThingDef/EFTHeadgearCaps)
   ParentName introuvable : JDSFrontierFaceMaskBase (def ThingDef/EFTHeadgearBeanie)
   ParentName introuvable : JDSFrontierChestRigBase (def ThingDef/EFTWebbingBase)
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\AlienRace.ThingDef_AlienRace\Dummy.xml
   Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\MVCF.ModDef\MVCF.xml

@@ -400,4 +400,897 @@
   <!-- Conserver tels quels : {0} {1} -->
   <MF_ModuleEjected>{0} s'est épuisé et a été éjecté de l'exosuit de {1}.</MF_ModuleEjected>
 
+  <!-- EN: Frame capabilities -->
+  <MF_Capabilities>Capacités du châssis</MF_Capabilities>
+
+  <!-- EN: Special capabilities provided by this frame's modules. They mostly come from the core frame, so swapping the core swaps the capabilities. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_Capabilities_Desc>Capacités spéciales fournies par les modules de ce châssis. Elles viennent surtout du châssis principal : changer de noyau change les capacités.</MF_Capabilities_Desc>
+
+  <!-- EN: {0} is permanently linked to the frame and cannot get out. -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Cap_PermanentLink_CannotGearOff>{0} a un lien permanent avec le châssis et ne peut pas en sortir.</MF_Cap_PermanentLink_CannotGearOff>
+
+  <!-- EN: This frame links permanently with its pilot. Once {0} gets in, {0} can never leave the frame and can only dock at a gantry for maintenance, treatment and surgery.\n\nAre you sure {0} should get in? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Cap_PermanentLink_Confirm>Ce châssis se lie de façon permanente à son pilote. Une fois à bord, {0} ne pourra plus jamais quitter le châssis et pourra seulement s'amarrer à une baie de maintenance pour l'entretien, les soins et la chirurgie.\n\nVoulez-vous vraiment que {0} y monte ?</MF_Cap_PermanentLink_Confirm>
+
+  <!-- EN: Supports: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_BayFeatures>Prend en charge : {0}</MF_BayFeatures>
+
+  <!-- EN: repair -->
+  <MF_BayFeature_Repair>réparation</MF_BayFeature_Repair>
+
+  <!-- EN: reload -->
+  <MF_BayFeature_Load>rechargement</MF_BayFeature_Load>
+
+  <!-- EN: docking -->
+  <MF_BayFeature_Dock>amarrage</MF_BayFeature_Dock>
+
+  <!-- EN: treatment -->
+  <MF_BayFeature_Treat>soins</MF_BayFeature_Treat>
+
+  <!-- EN: Docked: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_DockedPilot>Amarré : {0}</MF_DockedPilot>
+
+  <!-- EN: Dock for maintenance (stay suited) -->
+  <MF_DockAtGantry>S'amarrer pour maintenance (sans sortir)</MF_DockAtGantry>
+
+  <!-- EN: docked at {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_DockedReport>amarré à {0}</MF_DockedReport>
+
+  <!-- EN: This gantry does not support docking -->
+  <MF_Dock_NotSupported>Cette baie ne permet pas l'amarrage</MF_Dock_NotSupported>
+
+  <!-- EN: Only a pilot wearing a frame can dock -->
+  <MF_Dock_NotPiloting>Seul un pilote équipé d'un châssis peut s'amarrer</MF_Dock_NotPiloting>
+
+  <!-- EN: Undock -->
+  <MF_Undock>Quitter la baie</MF_Undock>
+
+  <!-- EN: Have {0} leave the gantry. A docked pilot gets repairs, reloading, treatment and surgery without getting out of the frame. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Undock_Desc>Faire quitter la baie de maintenance à {0}. Un pilote amarré reçoit réparations, rechargement, soins et chirurgie sans sortir du châssis.</MF_Undock_Desc>
+
+  <!-- EN: Exosuit Framework -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MF_Settings_Category>Exosuit Framework</MF_Settings_Category>
+
+  <!-- EN: Parking and boarding -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MF_Settings_Tab_Docking>Parking et embarquement</MF_Settings_Tab_Docking>
+
+  <!-- EN: Undock automatically when maintenance is done -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MF_Settings_AutoUndock>Quitter la baie automatiquement après la maintenance</MF_Settings_AutoUndock>
+
+  <!-- EN: When on, a docked pilot leaves the gantry once repairs, reloading, treatment and surgery are all done. When off, the pilot stays docked until drafted or given another order. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_Settings_AutoUndock_Desc>Activé, un pilote amarré quitte la baie une fois les réparations, le rechargement, les soins et la chirurgie terminés. Désactivé, le pilote reste amarré jusqu'à ce qu'il soit mobilisé ou reçoive un autre ordre.</MF_Settings_AutoUndock_Desc>
+
+  <!-- EN: Dock for treatment automatically when injured -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MF_Settings_AutoDockTreatment>S'amarrer automatiquement pour être soigné en cas de blessure</MF_Settings_AutoDockTreatment>
+
+  <!-- EN: When on, a suited colonist who needs tending or surgery walks to the nearest gantry that can treat them and docks without getting out. Injuries that are already tended and only need rest do not count. When off, you have to order docking yourself. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_Settings_AutoDockTreatment_Desc>Activé, un colon en exosuit qui a besoin de soins ou d'une opération se rend à la baie la plus proche capable de le soigner et s'y amarre sans sortir. Les blessures déjà soignées qui ne demandent que du repos ne comptent pas. Désactivé, vous devez ordonner l'amarrage vous-même.</MF_Settings_AutoDockTreatment_Desc>
+
+  <!-- EN: In multiplayer, every player must use the same settings. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MF_Settings_MultiplayerNote>En multijoueur, tous les joueurs doivent utiliser les mêmes paramètres.</MF_Settings_MultiplayerNote>
+
+  <!-- EN: Combat balance -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MF_Settings_Tab_Combat>Équilibrage du combat</MF_Settings_Tab_Combat>
+
+  <!-- EN: Wrecks and capture -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MF_Settings_Tab_Damage>Épaves et capture</MF_Settings_Tab_Damage>
+
+  <!-- EN: Decides how an exosuit's structural integrity absorbs damage. The default Balanced mode makes suits actually lose integrity in combat and lets hits reach the pilot. Saves updated from older versions will feel noticeably more fragile; press "Back to framework original" to keep the old behaviour. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MF_Settings_Combat_Intro>Détermine comment l'intégrité structurelle d'un exosuit absorbe les dégâts. Le mode par défaut, Équilibré, fait réellement perdre de l'intégrité aux exosuits en combat et laisse les coups atteindre le pilote. Les sauvegardes venant d'anciennes versions sembleront nettement plus fragiles ; cliquez sur « Revenir à l'original du framework » pour garder l'ancien comportement.</MF_Settings_Combat_Intro>
+
+  <!-- EN: Combat Extended detected: CE handles armor, so the armor settings on this page have no effect. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MF_Settings_Combat_CEActive>Combat Extended détecté : CE gère l'armure, les réglages d'armure de cette page sont donc sans effet.</MF_Settings_Combat_CEActive>
+
+  <!-- EN: Balanced (default) -->
+  <MF_ArmorMode_Balanced>Équilibré (par défaut)</MF_ArmorMode_Balanced>
+
+  <!-- EN: Armor is scaled down before the roll, full deflection is capped, and every hit wears some integrity. The lower the integrity, the more often hits reach the pilot, and part of blunt and explosive damage is passed on to the pilot. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_ArmorMode_Balanced_Desc>L'armure est réduite avant le jet, la déviation totale est plafonnée et chaque coup use un peu l'intégrité. Plus l'intégrité est basse, plus les coups atteignent souvent le pilote, et une partie des dégâts contondants et explosifs lui est transmise.</MF_ArmorMode_Balanced_Desc>
+
+  <!-- EN: Framework original -->
+  <MF_ArmorMode_Original>Original du framework</MF_ArmorMode_Original>
+
+  <!-- EN: The old rules: the vanilla armor formula as is, so well-armored suits barely lose integrity. Hits only reach the pilot (25% each) once integrity falls below the suit's threshold. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_ArmorMode_Original_Desc>Les anciennes règles : la formule d'armure du jeu de base telle quelle, si bien que les exosuits bien blindés perdent à peine de l'intégrité. Les coups n'atteignent le pilote (25 % chacun) qu'une fois l'intégrité passée sous le seuil de l'exosuit.</MF_ArmorMode_Original_Desc>
+
+  <!-- EN: Armor effectiveness: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Settings_ArmorEffectiveness>Efficacité de l'armure : {0}</MF_Settings_ArmorEffectiveness>
+
+  <!-- EN: Multiplies the suit's armor before the roll. Lower values make suits easier to damage. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_Settings_ArmorEffectiveness_Desc>Multiplie l'armure de l'exosuit avant le jet. Des valeurs plus basses rendent les exosuits plus faciles à endommager.</MF_Settings_ArmorEffectiveness_Desc>
+
+  <!-- EN: Max deflection chance: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Settings_MaxDeflect>Chance max. de déviation : {0}</MF_Settings_MaxDeflect>
+
+  <!-- EN: The highest chance for a hit to do no damage at all, so heavily armored suits are never invulnerable. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_Settings_MaxDeflect_Desc>La chance maximale qu'un coup n'inflige aucun dégât, pour que les exosuits lourdement blindés ne soient jamais invulnérables.</MF_Settings_MaxDeflect_Desc>
+
+  <!-- EN: Minimum wear: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Settings_MinWear>Usure minimale : {0}</MF_Settings_MinWear>
+
+  <!-- EN: Even a deflected hit removes at least this fraction of its damage from structural integrity. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_Settings_MinWear_Desc>Même un coup dévié retire au moins cette fraction de ses dégâts à l'intégrité structurelle.</MF_Settings_MinWear_Desc>
+
+  <!-- EN: Max pilot penetration: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Settings_PilotPenetration>Pénétration max. jusqu'au pilote : {0}</MF_Settings_PilotPenetration>
+
+  <!-- EN: The chance for a hit to go straight to the pilot rises linearly as integrity drops: 0% at full integrity, this value at zero. Open-frame suits keep their old 25% floor below their threshold. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_Settings_PilotPenetration_Desc>La chance qu'un coup atteigne directement le pilote augmente linéairement quand l'intégrité baisse : 0 % à intégrité maximale, cette valeur à zéro. Les exosuits à châssis ouvert gardent leur ancien plancher de 25 % sous leur seuil.</MF_Settings_PilotPenetration_Desc>
+
+  <!-- EN: Impact transfer: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Settings_ImpactTransfer>Transfert d'impact : {0}</MF_Settings_ImpactTransfer>
+
+  <!-- EN: After the suit absorbs blunt or explosive damage, this fraction is passed on to the pilot as blunt damage. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_Settings_ImpactTransfer_Desc>Une fois que l'exosuit a absorbé des dégâts contondants ou explosifs, cette fraction est transmise au pilote sous forme de dégâts contondants.</MF_Settings_ImpactTransfer_Desc>
+
+  <!-- EN: Integrity multiplier: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Settings_StructureMultiplier>Multiplicateur d'intégrité : {0}</MF_Settings_StructureMultiplier>
+
+  <!-- EN: Multiplies every module's maximum integrity, in both armor modes. Suits already in the game are rescaled in proportion, so changing it neither damages nor heals them. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_Settings_StructureMultiplier_Desc>Multiplie l'intégrité maximale de chaque module, dans les deux modes d'armure. Les exosuits déjà en jeu sont ajustés en proportion : le modifier ne les endommage ni ne les répare.</MF_Settings_StructureMultiplier_Desc>
+
+  <!-- EN: Back to framework original -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MF_Settings_ResetOriginal>Revenir à l'original du framework</MF_Settings_ResetOriginal>
+
+  <!-- EN: Reset Balanced defaults -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MF_Settings_ResetBalanced>Rétablir les valeurs Équilibré</MF_Settings_ResetBalanced>
+
+  <!-- EN: Preview: odds for one hit (none / half / full) and expected integrity damage -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~101 car. (EN: 76) max=101 -->
+  <MF_Settings_PreviewTitle>Aperçu : probabilités pour un coup (aucun / moitié / total) et dégâts d'intégrité attendus</MF_Settings_PreviewTitle>
+
+  <!-- EN: Armor -->
+  <MF_Preview_Armor>Armure</MF_Preview_Armor>
+
+  <!-- EN: AP -->
+  <MF_Preview_AP>PA</MF_Preview_AP>
+
+  <!-- EN: Original -->
+  <MF_Preview_Original>Original</MF_Preview_Original>
+
+  <!-- EN: Balanced -->
+  <MF_Preview_Balanced>Équilibré</MF_Preview_Balanced>
+
+  <!-- EN: odds -->
+  <MF_Preview_Odds>prob.</MF_Preview_Odds>
+
+  <!-- EN: Expected -->
+  <MF_Preview_Expected>Attendu</MF_Preview_Expected>
+
+  <!-- EN: Expected damage is a percentage of the incoming damage; Balanced includes minimum wear. The dev-mode action "Simulate armor model" checks these numbers in game. -->
+  <MF_Preview_Legend>Les dégâts attendus sont un pourcentage des dégâts reçus ; le mode Équilibré inclut l'usure minimale. L'action du mode développeur « Simulate armor model » vérifie ces chiffres en jeu.</MF_Preview_Legend>
+
+  <!-- EN: Module wrecking -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MF_Settings_EnableWreck>Mise hors d'usage des modules</MF_Settings_EnableWreck>
+
+  <!-- EN: When on, a module's integrity can reach 0 and the module is wrecked: it loses every function, cannot be repaired, and can only be removed to salvage some materials. When off, the old rule applies and every module keeps at least 1 integrity. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_Settings_EnableWreck_Desc>Activé, l'intégrité d'un module peut tomber à 0 et le module est mis hors d'usage : il perd toutes ses fonctions, ne peut pas être réparé et ne peut qu'être retiré pour récupérer une partie des matériaux. Désactivé, l'ancienne règle s'applique et chaque module garde au moins 1 point d'intégrité.</MF_Settings_EnableWreck_Desc>
+
+  <!-- EN: When the core reaches zero: -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MF_Settings_CoreZero>Quand le noyau tombe à zéro :</MF_Settings_CoreZero>
+
+  <!-- EN: Disable (default) -->
+  <MF_CoreZero_Disable>Mettre hors service (par défaut)</MF_CoreZero_Disable>
+
+  <!-- EN: The pilot is ejected and the suit becomes a disabled frame that can be hauled back to a gantry. Only overkill damage destroys it outright. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_CoreZero_Disable_Desc>Le pilote est éjecté et l'exosuit devient un châssis hors service que l'on peut ramener à une baie de maintenance. Seuls des dégâts excessifs le détruisent sur le coup.</MF_CoreZero_Disable_Desc>
+
+  <!-- EN: Destroy -->
+  <MF_CoreZero_Destroy>Détruire</MF_CoreZero_Destroy>
+
+  <!-- EN: The old behaviour: the suit explodes and leaves wreckage. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_CoreZero_Destroy_Desc>L'ancien comportement : l'exosuit explose et laisse une épave.</MF_CoreZero_Destroy_Desc>
+
+  <!-- EN: Overkill threshold: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Settings_Overkill>Seuil de dégâts excessifs : {0}</MF_Settings_Overkill>
+
+  <!-- EN: If the hit that zeroes the core has leftover damage of at least this fraction of the core's maximum integrity, the suit is destroyed instead of disabled. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_Settings_Overkill_Desc>Si le coup qui fait tomber le noyau à zéro laisse un surplus de dégâts au moins égal à cette fraction de l'intégrité maximale du noyau, l'exosuit est détruit au lieu d'être mis hors service.</MF_Settings_Overkill_Desc>
+
+  <!-- EN: Enemy disabled frames: -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MF_Settings_EnemyCapture>Châssis ennemis hors service :</MF_Settings_EnemyCapture>
+
+  <!-- EN: Cannot be hauled -->
+  <MF_EnemyCapture_Forbidden>Non transportables</MF_EnemyCapture_Forbidden>
+
+  <!-- EN: Enemy disabled frames can only be dismantled where they lie. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_EnemyCapture_Forbidden_Desc>Les châssis ennemis hors service ne peuvent être démontés que sur place.</MF_EnemyCapture_Forbidden_Desc>
+
+  <!-- EN: Hack required (default) -->
+  <MF_EnemyCapture_HackRequired>Piratage requis (par défaut)</MF_EnemyCapture_HackRequired>
+
+  <!-- EN: Can be hauled to a gantry, but must be hacked before its modules can be used or removed. When the hack finishes, each intact module may self-destruct. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_EnemyCapture_HackRequired_Desc>Ils peuvent être transportés jusqu'à une baie de maintenance, mais doivent être piratés avant que leurs modules puissent être utilisés ou retirés. À la fin du piratage, chaque module intact peut s'autodétruire.</MF_EnemyCapture_HackRequired_Desc>
+
+  <!-- EN: Free to use -->
+  <MF_EnemyCapture_Free>Libres d'utilisation</MF_EnemyCapture_Free>
+
+  <!-- EN: Treated like your own disabled frames. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_EnemyCapture_Free_Desc>Traités comme vos propres châssis hors service.</MF_EnemyCapture_Free_Desc>
+
+  <!-- EN: Self-destruct chance on hack: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Settings_SelfDestruct>Chance d'autodestruction au piratage : {0}</MF_Settings_SelfDestruct>
+
+  <!-- EN: When a hack finishes, each intact module rolls once; on a hit it becomes wrecked. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_Settings_SelfDestruct_Desc>À la fin d'un piratage, chaque module intact fait un jet ; en cas de réussite, il est mis hors d'usage.</MF_Settings_SelfDestruct_Desc>
+
+  <!-- EN: {0}'s {1} has been wrecked. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MF_ModuleWreckedMessage>{1} de {0} est hors d'usage.</MF_ModuleWreckedMessage>
+
+  <!-- EN: {0}'s exosuit core was knocked out. The disabled frame can be hauled back to a gantry. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_FrameDisabledMessage>Le noyau de l'exosuit de {0} a été neutralisé. Le châssis hors service peut être ramené à une baie de maintenance.</MF_FrameDisabledMessage>
+
+  <!-- EN: {0}'s exosuit core was knocked out, trapping the pilot inside the disabled frame. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_FrameDisabledLockedMessage>Le noyau de l'exosuit de {0} a été neutralisé : le pilote est piégé dans le châssis hors service.</MF_FrameDisabledLockedMessage>
+
+  <!-- EN: Wrecked: does nothing and cannot be repaired. Remove it to salvage materials. -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <MF_ModuleWrecked_Inspect>Hors d'usage : sans effet et irréparable. Retirez-le pour récupérer des matériaux.</MF_ModuleWrecked_Inspect>
+
+  <!-- EN: {0} (wrecked) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MF_WreckedLabel>{0} (hors d'usage)</MF_WreckedLabel>
+
+  <!-- EN: Wrecked -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <MF_ModuleWreckedStatus>Hors d'usage</MF_ModuleWreckedStatus>
+
+  <!-- EN: Salvage pending -->
+  <MF_PendingSalvage>Récupération en attente</MF_PendingSalvage>
+
+  <!-- EN: Salvage: {0} (about {1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MF_RequestSalvage>Récupérer : {0} (environ {1})</MF_RequestSalvage>
+
+  <!-- EN: nothing -->
+  <MF_Salvage_Nothing>rien</MF_Salvage_Nothing>
+
+  <!-- EN: disabled {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MF_DisabledFrame_Label>{0} hors service</MF_DisabledFrame_Label>
+
+  <!-- EN: Modules: {0} ({1} wrecked) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MF_DisabledFrame_Modules>Modules : {0} ({1} hors d'usage)</MF_DisabledFrame_Modules>
+
+  <!-- EN: Total mass: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_DisabledFrame_Mass>Masse totale : {0}</MF_DisabledFrame_Mass>
+
+  <!-- EN: Taken from: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_DisabledFrame_Origin>Récupéré sur : {0}</MF_DisabledFrame_Origin>
+
+  <!-- EN: none -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <MF_DisabledFrame_NoFaction>aucune</MF_DisabledFrame_NoFaction>
+
+  <!-- EN: Haul to gantry -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <MF_HaulFrameToGantry>Transporter à la baie</MF_HaulFrameToGantry>
+
+  <!-- EN: no empty gantry can take a disabled frame -->
+  <MF_NoGantryForFrame>aucune baie libre ne peut accueillir un châssis hors service</MF_NoGantryForFrame>
+
+  <!-- EN: Dismantle in place -->
+  <MF_SalvageFrameInPlace>Démonter sur place</MF_SalvageFrameInPlace>
+
+  <!-- EN: the mod settings forbid hauling enemy frames -->
+  <MF_Frame_CaptureForbidden>les paramètres du mod interdisent de transporter les châssis ennemis</MF_Frame_CaptureForbidden>
+
+  <!-- EN: The disabled frame is now on {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_FrameDelivered>Le châssis hors service est maintenant sur {0}.</MF_FrameDelivered>
+
+  <!-- EN: The enemy frame is now on {0}. It must be hacked before its modules can be used or removed. -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_FrameDelivered_Locked>Le châssis ennemi est maintenant sur {0}. Il doit être piraté avant que ses modules puissent être utilisés ou retirés.</MF_FrameDelivered_Locked>
+
+  <!-- EN: The enemy frame on {0} has been hacked. {1} module(s) self-destructed. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MF_HackComplete>Le châssis ennemi sur {0} a été piraté. Modules autodétruits : {1}.</MF_HackComplete>
+
+  <!-- EN: Enemy lock: hack it first -->
+  <MF_Bay_HackLocked>Verrou ennemi : à pirater d'abord</MF_Bay_HackLocked>
+
+  <!-- EN: Enemy lock ({0}), hacked {1} -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MF_Bay_HackLocked_Inspect>Verrou ennemi ({0}), piratage : {1}</MF_Bay_HackLocked_Inspect>
+
+  <!-- EN: Core wrecked: replace the core or dismantle everything -->
+  <MF_Bay_CoreWrecked>Noyau hors d'usage : remplacez le noyau ou démontez tout</MF_Bay_CoreWrecked>
+
+  <!-- EN: Abandon capture -->
+  <MF_AbandonCapture>Abandonner la capture</MF_AbandonCapture>
+
+  <!-- EN: Put the whole enemy frame back on the ground. After that it can only be dismantled in place. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_AbandonCapture_Desc>Remettre au sol tout le châssis ennemi. Il ne pourra ensuite être démonté que sur place.</MF_AbandonCapture_Desc>
+
+  <!-- EN: Stop hacking and put the frame back on the ground? It can then only be dismantled in place. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <MF_AbandonCapture_Confirm>Arrêter le piratage et remettre le châssis au sol ? Il ne pourra ensuite être démonté que sur place.</MF_AbandonCapture_Confirm>
+
+  <!-- EN: Dismantle all -->
+  <MF_DismantleAll>Tout démonter</MF_DismantleAll>
+
+  <!-- EN: Remove every module from the gantry. Intact modules become items again; wrecked ones are salvaged for materials. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_DismantleAll_Desc>Retirer tous les modules de la baie. Les modules intacts redeviennent des objets ; ceux hors d'usage sont démontés pour récupérer des matériaux.</MF_DismantleAll_Desc>
+
+  <!-- EN: Module work is already pending -->
+  <MF_DismantleAll_Pending>Des travaux sur les modules sont déjà en attente</MF_DismantleAll_Pending>
+
+  <!-- EN: Get out here -->
+  <MF_FieldDismount>Descendre ici</MF_FieldDismount>
+
+  <!-- EN: Get out of the frame on the spot and leave it standing here. It needs a clear 3x3 area within a few cells; hover to see where it will stand.\n\nThe parked frame provides cover but can be attacked, and raiders can take it if nobody is watching. Board it again the same way you would at a gantry. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_FieldDismount_Desc>Sortir du châssis sur place et le laisser ici. Il faut une zone dégagée de 3x3 à quelques cases ; survolez pour voir où il sera placé.\n\nLe châssis garé sert de couvert mais peut être attaqué, et des pillards peuvent s'en emparer si personne ne le surveille. Pour y remonter, procédez comme à une baie de maintenance.</MF_FieldDismount_Desc>
+
+  <!-- EN: This frame can only be left at a gantry -->
+  <MF_FieldDismount_NotSupported>Ce châssis ne peut être quitté qu'à une baie de maintenance</MF_FieldDismount_NotSupported>
+
+  <!-- EN: No clear 3x3 area nearby -->
+  <MF_FieldDismount_NoSpace>Aucune zone dégagée de 3x3 à proximité</MF_FieldDismount_NoSpace>
+
+  <!-- EN: Lock -->
+  <MF_FieldDock_Lock>Verrouiller</MF_FieldDock_Lock>
+
+  <!-- EN: Lock the parked frame. Enemies have to break the lock before they can climb in, which takes {0} times the normal boarding time. Your own people can always board it. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_FieldDock_Lock_Desc>Verrouiller le châssis garé. Les ennemis doivent forcer le verrou avant de pouvoir y monter, ce qui prend {0} fois le temps d'embarquement normal. Vos propres colons peuvent toujours y embarquer.</MF_FieldDock_Lock_Desc>
+
+  <!-- EN: Locked -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <MF_FieldDock_Locked_Inspect>Verrouillé</MF_FieldDock_Locked_Inspect>
+
+  <!-- EN: The lock on {0} has been broken. -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_FieldDock_LockBroken>Le verrou de {0} a été forcé.</MF_FieldDock_LockBroken>
+
+  <!-- EN: {0} is breaking the lock on {1}! -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MF_FieldDock_BeingHacked>{0} force le verrou de {1} !</MF_FieldDock_BeingHacked>
+
+  <!-- EN: {0} is climbing into {1}! -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MF_FieldDock_BeingSeized>{0} monte dans {1} !</MF_FieldDock_BeingSeized>
+
+  <!-- EN: Exosuit seized -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MF_FieldDock_Seized_Label>Exosuit capturé</MF_FieldDock_Seized_Label>
+
+  <!-- EN: {0} of {2} has climbed into the {1} you left in the field and taken control of it.\n\nBring the pilot down to get the frame back. -->
+  <!-- Conserver tels quels : {0} {2} {1} -->
+  <MF_FieldDock_Seized_Text>{0} ({2}) a pris place dans le {1} que vous aviez laissé sur le terrain et en a pris le contrôle.\n\nNeutralisez le pilote pour récupérer le châssis.</MF_FieldDock_Seized_Text>
+
+  <!-- EN: The core of the parked {0} was knocked out. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_ParkedFrameDisabledMessage>Le noyau de l'exosuit garé ({0}) a été neutralisé.</MF_ParkedFrameDisabledMessage>
+
+  <!-- EN: The parked {0} was destroyed. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_ParkedFrameDestroyedMessage>L'exosuit garé ({0}) a été détruit.</MF_ParkedFrameDestroyedMessage>
+
+  <!-- EN: This frame links permanently with its pilot, and there is no way to separate them. Once {0} gets in, only death or the destruction of the frame will get {0} out.\n\nAre you sure {0} should get in? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Cap_PermanentLink_ConfirmForever>Ce châssis se lie de façon permanente à son pilote, et rien ne peut les séparer. Une fois à bord, {0} n'en sortira que par la mort ou la destruction du châssis.\n\nVoulez-vous vraiment que {0} y monte ?</MF_Cap_PermanentLink_ConfirmForever>
+
+  <!-- EN: Forced separation -->
+  <MF_ForcedSeparation>Séparation forcée</MF_ForcedSeparation>
+
+  <!-- EN: Whether a doctor can cut the pilot out of this frame while it is docked at a gantry. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_ForcedSeparation_StatDesc>Indique si un médecin peut extraire le pilote de ce châssis quand celui-ci est amarré à une baie de maintenance.</MF_ForcedSeparation_StatDesc>
+
+  <!-- EN: Have a doctor cut {0} out of the frame. The modules stay on the gantry. {0} will suffer separation trauma, and may be injured if the attempt fails. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_ForcedSeparation_Desc>Faire extraire {0} du châssis par un médecin. Les modules restent sur la baie. {0} subira un traumatisme de séparation et risque une blessure si la tentative échoue.</MF_ForcedSeparation_Desc>
+
+  <!-- EN: A doctor will cut {0} out of the frame. {0} will suffer separation trauma for several days and a mood penalty. If the attempt fails, {0} is injured and it has to be ordered again. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_ForcedSeparation_Confirm>Un médecin va extraire {0} du châssis. {0} subira un traumatisme de séparation pendant plusieurs jours et un malus d'humeur. Si la tentative échoue, {0} subit une blessure et il faut redonner l'ordre.</MF_ForcedSeparation_Confirm>
+
+  <!-- EN: Your best doctor, {0}, has a {1} chance of failure at this gantry. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MF_ForcedSeparation_Chance>Votre meilleur médecin, {0}, a {1} de risque d'échec sur cette baie.</MF_ForcedSeparation_Chance>
+
+  <!-- EN: There is currently no other colonist who can do this. -->
+  <MF_ForcedSeparation_NoDoctor>Aucun autre colon ne peut actuellement s'en charger.</MF_ForcedSeparation_NoDoctor>
+
+  <!-- EN: The pilot has to be docked -->
+  <MF_Separation_NotDocked>Le pilote doit être amarré</MF_Separation_NotDocked>
+
+  <!-- EN: This gantry cannot perform a forced separation -->
+  <MF_Separation_NotSupported>Cette baie ne peut pas effectuer de séparation forcée</MF_Separation_NotSupported>
+
+  <!-- EN: This frame cannot be separated from its pilot -->
+  <MF_Separation_Forbidden>Ce châssis ne peut pas être séparé de son pilote</MF_Separation_Forbidden>
+
+  <!-- EN: Forced separation: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Separation_Pending>Séparation forcée : {0}</MF_Separation_Pending>
+
+  <!-- EN: Cancel separation -->
+  <MF_Separation_Cancel>Annuler la séparation</MF_Separation_Cancel>
+
+  <!-- EN: Call off the forced separation. Any work already done on {0} is lost. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Separation_Cancel_Desc>Annuler la séparation forcée. Le travail déjà effectué sur {0} est perdu.</MF_Separation_Cancel_Desc>
+
+  <!-- EN: {0} failed to separate {1} from the frame, and injured them in the process. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MF_Separation_Failed>{0} n'a pas réussi à séparer {1} du châssis et lui a infligé des blessures au passage.</MF_Separation_Failed>
+
+  <!-- EN: {0} has separated {1} from the frame. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MF_Separation_Done>{0} a séparé {1} du châssis.</MF_Separation_Done>
+
+  <!-- EN: A frame is being assembled on this gantry -->
+  <MF_Dock_PendingWork>Un châssis est en cours d'assemblage sur cette baie</MF_Dock_PendingWork>
+
+  <!-- EN: This gantry cannot swap modules while a pilot is docked -->
+  <MF_DockedSwap_NotSupported>Cette baie ne peut pas échanger de modules pendant qu'un pilote est amarré</MF_DockedSwap_NotSupported>
+
+  <!-- EN: The core cannot be changed while a pilot is docked -->
+  <MF_DockedSwap_CoreLocked>Le noyau ne peut pas être changé pendant qu'un pilote est amarré</MF_DockedSwap_CoreLocked>
+
+  <!-- EN: {0} left {1}; the pending module work was cancelled. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MF_DockedSwap_Cancelled>{0} a quitté {1} ; les travaux en attente sur les modules ont été annulés.</MF_DockedSwap_Cancelled>
+
+  <!-- EN: Exosuits parked in the field -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <MF_Settings_FieldDock_Title>Exosuits garés sur le terrain</MF_Settings_FieldDock_Title>
+
+  <!-- EN: Chance for a raider to seize it: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Settings_FieldSeizeChance>Chance qu'un pillard s'en empare : {0}</MF_Settings_FieldSeizeChance>
+
+  <!-- EN: Each raider decides once per parked frame whether to go for it when nobody is guarding it. At 0% raiders never take parked frames. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_Settings_FieldSeizeChance_Desc>Chaque pillard décide une fois par châssis garé s'il tente de s'en emparer quand personne ne le garde. À 0 %, les pillards ne prennent jamais les châssis garés.</MF_Settings_FieldSeizeChance_Desc>
+
+  <!-- EN: Seizing distance: {0} cells -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Settings_FieldSeizeDistance>Distance de détection : {0} cases</MF_Settings_FieldSeizeDistance>
+
+  <!-- EN: How close a raider has to be to notice a parked frame. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_Settings_FieldSeizeDistance_Desc>Distance à laquelle un pillard doit se trouver pour remarquer un châssis garé.</MF_Settings_FieldSeizeDistance_Desc>
+
+  <!-- EN: Lock breaking time: x{0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Settings_LockHackMultiplier>Temps pour forcer le verrou : x{0}</MF_Settings_LockHackMultiplier>
+
+  <!-- EN: How long a locked frame holds an enemy up, as a multiple of the normal boarding time. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_Settings_LockHackMultiplier_Desc>Durée pendant laquelle un châssis verrouillé retient un ennemi, en multiple du temps d'embarquement normal.</MF_Settings_LockHackMultiplier_Desc>
+
+  <!-- EN: assisted boarding -->
+  <MF_BayFeature_Assist>embarquement assisté</MF_BayFeature_Assist>
+
+  <!-- EN: Assisted boarding -->
+  <MF_AssistBoarding>Embarquement assisté</MF_AssistBoarding>
+
+  <!-- EN: Haulers and doctors will carry the assigned pilot here and put them into the frame whenever the pilot cannot move on their own. They wait until injuries, illness and planned surgery have been dealt with.\n\nThis switches itself off when you order such a pilot out of the frame. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_AssistBoarding_Desc>Les transporteurs et les médecins porteront le pilote assigné jusqu'ici et l'installeront dans le châssis chaque fois qu'il ne pourra pas se déplacer seul. Ils attendent que les blessures, les maladies et les opérations prévues aient été traitées.\n\nCette option se désactive d'elle-même quand vous ordonnez à un tel pilote de sortir du châssis.</MF_AssistBoarding_Desc>
+
+  <!-- EN: Board now -->
+  <MF_AssistBoardingNow>Embarquer maintenant</MF_AssistBoardingNow>
+
+  <!-- EN: Have the nearest available colonist carry {0} here and put them into the frame right away, even if {0} is still recovering. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_AssistBoardingNow_Desc>Le colon disponible le plus proche porte {0} jusqu'ici et l'installe aussitôt dans le châssis, même si {0} est encore en convalescence.</MF_AssistBoardingNow_Desc>
+
+  <!-- EN: Carry {0} to a gantry and board them -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_CarryToGantry>Porter {0} à une baie de maintenance et l'installer à bord</MF_CarryToGantry>
+
+  <!-- EN: This gantry cannot board someone who cannot move -->
+  <MF_Assist_BayNotSupported>Cette baie ne peut pas faire embarquer une personne incapable de bouger</MF_Assist_BayNotSupported>
+
+  <!-- EN: This frame cannot carry a pilot who is unable to move -->
+  <MF_Assist_FrameNotSupported>Ce châssis ne peut pas accueillir un pilote incapable de bouger</MF_Assist_FrameNotSupported>
+
+  <!-- EN: {0} can board without help -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Assist_NotNeeded>{0} peut embarquer sans aide</MF_Assist_NotNeeded>
+
+  <!-- EN: {0} is having a mental break -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <MF_Assist_MentalState>{0} est en crise</MF_Assist_MentalState>
+
+  <!-- EN: {0} is unconscious -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Assist_Unconscious>{0} a perdu connaissance</MF_Assist_Unconscious>
+
+  <!-- EN: {0} is in too much pain to pilot -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Assist_InPain>{0} souffre trop pour piloter</MF_Assist_InPain>
+
+  <!-- EN: Nobody is able to carry {0} to the gantry. -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Assist_NoCarrier>Personne ne peut porter {0} jusqu'à la baie.</MF_Assist_NoCarrier>
+
+  <!-- EN: no pilot assigned -->
+  <MF_Assist_NoPilot>aucun pilote assigné</MF_Assist_NoPilot>
+
+  <!-- EN: waiting for {0} to recover -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Assist_Recovering>en attente du rétablissement de {0}</MF_Assist_Recovering>
+
+  <!-- EN: waiting for someone to fetch {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Assist_Waiting>en attente que quelqu'un vienne chercher {0}</MF_Assist_Waiting>
+
+  <!-- EN: {0} relies on this frame to move and will collapse on getting out. Someone will have to carry {0} to a bed.\n\nAssisted boarding at this gantry will be switched off.\n\nAre you sure {0} should get out? -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Cap_MobilityAssist_GearOffWarning>{0} dépend de ce châssis pour se déplacer et s'effondrera en sortant. Quelqu'un devra porter {0} jusqu'à un lit.\n\nL'embarquement assisté sera désactivé pour cette baie.\n\nVoulez-vous vraiment que {0} sorte ?</MF_Cap_MobilityAssist_GearOffWarning>
+
+  <!-- EN: Assisted capacities -->
+  <MF_CapacityFloors>Capacités assistées</MF_CapacityFloors>
+
+  <!-- EN: While piloting, these capacities never drop below the listed level, however badly injured the pilot is. An unconscious pilot gets no help. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_CapacityFloors_Desc>Pendant le pilotage, ces capacités ne descendent jamais sous le niveau indiqué, quelle que soit la gravité des blessures du pilote. Un pilote inconscient ne reçoit aucune aide.</MF_CapacityFloors_Desc>
+
+  <!-- EN: Use {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_WeaponRack_Draw>Utiliser {0}</MF_WeaponRack_Draw>
+
+  <!-- EN: Take the weapon off the rack and hold it. If you are already holding a weapon, it goes on the rack instead. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_WeaponRack_Draw_Desc>Prendre l'arme sur le râtelier et la tenir en main. Si une arme est déjà en main, elle est placée sur le râtelier à la place.</MF_WeaponRack_Draw_Desc>
+
+  <!-- EN: Stow on rack -->
+  <MF_WeaponRack_Stow>Ranger sur le râtelier</MF_WeaponRack_Stow>
+
+  <!-- EN: Put {0} on the weapon rack and reserve the rack for it. It stays on the rack when the pilot gets out, and returns to the pilot's hands on boarding. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_WeaponRack_Stow_Desc>Placer {0} sur le râtelier d'armes et lui réserver le râtelier. L'arme y reste quand le pilote sort, et revient dans ses mains à l'embarquement.</MF_WeaponRack_Stow_Desc>
+
+  <!-- EN: Take out {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_WeaponRack_Unload>Retirer {0}</MF_WeaponRack_Unload>
+
+  <!-- EN: Take the stored weapon out of this rack and place it on the ground. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_WeaponRack_Unload_Desc>Retirer l'arme rangée sur ce râtelier et la poser au sol.</MF_WeaponRack_Unload_Desc>
+
+  <!-- EN: Holding: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_WeaponRack_Contains>Contient : {0}</MF_WeaponRack_Contains>
+
+  <!-- EN: {0} ({1}) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <MF_WeaponRack_Label>{0} ({1})</MF_WeaponRack_Label>
+
+  <!-- EN: unmanned deployment -->
+  <MF_BayFeature_Unmanned>déploiement sans pilote</MF_BayFeature_Unmanned>
+
+  <!-- EN: Deploy unmanned -->
+  <MF_Unmanned_Deploy>Déployer sans pilote</MF_Unmanned_Deploy>
+
+  <!-- EN: Send the frame out without a pilot. It guards the area around this gantry until you give it another task, and comes back here when it needs repairs, fuel or ammo.\n\nThis gantry stays reserved for it while it is out. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_Unmanned_Deploy_Desc>Envoyer le châssis sans pilote. Il garde les abords de cette baie jusqu'à ce que vous lui donniez une autre tâche, et revient ici quand il a besoin de réparations, de carburant ou de munitions.\n\nCette baie lui reste réservée pendant son absence.</MF_Unmanned_Deploy_Desc>
+
+  <!-- EN: This frame cannot operate without a pilot -->
+  <MF_Unmanned_NotSupported>Ce châssis ne peut pas fonctionner sans pilote</MF_Unmanned_NotSupported>
+
+  <!-- EN: Frames cannot deploy unmanned from here -->
+  <MF_Unmanned_BayNotSupported>Les châssis ne peuvent pas être déployés sans pilote depuis ici</MF_Unmanned_BayNotSupported>
+
+  <!-- EN: Needs a fuel cell -->
+  <MF_Unmanned_NeedsFuelCell>Nécessite une pile à carburant</MF_Unmanned_NeedsFuelCell>
+
+  <!-- EN: Frames can only be left to their AI on your own settlement's map -->
+  <MF_Unmanned_HomeMapOnly>Les châssis ne peuvent être confiés à leur IA que sur la carte de votre colonie</MF_Unmanned_HomeMapOnly>
+
+  <!-- EN: Reserved for {0}, which is out on duty -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Unmanned_Away>Réservée à {0}, actuellement en mission</MF_Unmanned_Away>
+
+  <!-- EN: Will deploy again once maintenance is finished -->
+  <MF_Unmanned_RedeployPending>Sera redéployé une fois la maintenance terminée</MF_Unmanned_RedeployPending>
+
+  <!-- EN: Deploy on alert -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <MF_Unmanned_AlertDeploy>Déployer en cas d'alerte</MF_Unmanned_AlertDeploy>
+
+  <!-- EN: When enemies threaten this map, the frame deploys unmanned and guards this gantry, as long as its structure, fuel and ammo are sufficient. It returns a while after the threat is gone. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_Unmanned_AlertDeploy_Desc>Quand des ennemis menacent cette carte, le châssis se déploie sans pilote et garde cette baie, tant que sa structure, son carburant et ses munitions suffisent. Il revient quelque temps après la fin de la menace.</MF_Unmanned_AlertDeploy_Desc>
+
+  <!-- EN: Redeploy after maintenance -->
+  <MF_Unmanned_AutoRedeploy>Redéployer après la maintenance</MF_Unmanned_AutoRedeploy>
+
+  <!-- EN: A frame that came back for repairs, fuel or ammo deploys again with the same task once maintenance is finished. Frames you recalled stay in. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_Unmanned_AutoRedeploy_Desc>Un châssis revenu pour des réparations, du carburant ou des munitions repart avec la même tâche une fois la maintenance terminée. Les châssis que vous avez rappelés restent à la baie.</MF_Unmanned_AutoRedeploy_Desc>
+
+  <!-- EN: Unmanned: needs fuel cell -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <MF_Unmanned_Stat_Fuel>Sans pilote : pile à carburant requise</MF_Unmanned_Stat_Fuel>
+
+  <!-- EN: This frame can only deploy unmanned with a fuel cell module installed. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_Unmanned_Stat_Fuel_Desc>Ce châssis ne peut être déployé sans pilote qu'avec un module pile à carburant installé.</MF_Unmanned_Stat_Fuel_Desc>
+
+  <!-- EN: Unmanned: {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MF_Unmanned_Stat_Offset>Sans pilote : {0}</MF_Unmanned_Stat_Offset>
+
+  <!-- EN: AI assistance: {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MF_Unmanned_Stat_PilotedOffset>Assistance IA : {0}</MF_Unmanned_Stat_PilotedOffset>
+
+  <!-- EN: Set task -->
+  <MF_Drone_SetTask>Définir la tâche</MF_Drone_SetTask>
+
+  <!-- EN: Choose what this frame does on its own while it is not drafted. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_Drone_SetTask_Desc>Choisir ce que fait ce châssis de lui-même quand il n'est pas mobilisé.</MF_Drone_SetTask_Desc>
+
+  <!-- EN: Guard this spot -->
+  <MF_DroneTask_GuardHere>Garder cet endroit</MF_DroneTask_GuardHere>
+
+  <!-- EN: Guard the home gantry -->
+  <MF_DroneTask_GuardHome>Garder la baie d'attache</MF_DroneTask_GuardHome>
+
+  <!-- EN: Escort a colonist... -->
+  <MF_DroneTask_Escort>Escorter un colon...</MF_DroneTask_Escort>
+
+  <!-- EN: Stand by here -->
+  <MF_DroneTask_Standby>Attendre ici</MF_DroneTask_Standby>
+
+  <!-- EN: Task: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Drone_Task>Tâche : {0}</MF_Drone_Task>
+
+  <!-- EN: Home gantry: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Drone_Home>Baie d'attache : {0}</MF_Drone_Home>
+
+  <!-- EN: guarding -->
+  <MF_DroneMode_Guard>garde</MF_DroneMode_Guard>
+
+  <!-- EN: escorting {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_DroneMode_Escort_Of>escorte {0}</MF_DroneMode_Escort_Of>
+
+  <!-- EN: standing by -->
+  <MF_DroneMode_Standby>en attente</MF_DroneMode_Standby>
+
+  <!-- EN: returning -->
+  <MF_DroneMode_Return>retour</MF_DroneMode_Return>
+
+  <!-- EN: recalled -->
+  <MF_DroneReason_Recalled>rappelé</MF_DroneReason_Recalled>
+
+  <!-- EN: structure damaged -->
+  <MF_DroneReason_Structure>structure endommagée</MF_DroneReason_Structure>
+
+  <!-- EN: low fuel -->
+  <MF_DroneReason_Fuel>carburant bas</MF_DroneReason_Fuel>
+
+  <!-- EN: out of ammo -->
+  <MF_DroneReason_Ammo>plus de munitions</MF_DroneReason_Ammo>
+
+  <!-- EN: threat is over -->
+  <MF_DroneReason_ThreatOver>menace écartée</MF_DroneReason_ThreatOver>
+
+  <!-- EN: Recall -->
+  <MF_Drone_Recall>Rappeler</MF_Drone_Recall>
+
+  <!-- EN: Order the frame back to its home gantry. While it is drafted it only sets off once undrafted. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_Drone_Recall_Desc>Renvoyer le châssis à sa baie d'attache. S'il est mobilisé, il ne part qu'une fois démobilisé.</MF_Drone_Recall_Desc>
+
+  <!-- EN: Change home gantry -->
+  <MF_Drone_ChangeHome>Changer de baie d'attache</MF_Drone_ChangeHome>
+
+  <!-- EN: Choose another empty gantry for this frame to return to. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_Drone_ChangeHome_Desc>Choisir une autre baie libre où ce châssis reviendra.</MF_Drone_ChangeHome_Desc>
+
+  <!-- EN: Release home gantry -->
+  <MF_Drone_ForgetHome>Libérer la baie d'attache</MF_Drone_ForgetHome>
+
+  <!-- EN: Stop reserving this gantry for {0}. When {0} needs to return it looks for the nearest empty gantry. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Drone_ForgetHome_Desc>Ne plus réserver cette baie à {0}. Quand {0} devra revenir, il cherchera la baie libre la plus proche.</MF_Drone_ForgetHome_Desc>
+
+  <!-- EN: Return conditions -->
+  <MF_Drone_Config>Conditions de retour</MF_Drone_Config>
+
+  <!-- EN: Set when this frame returns on its own and how far it guards. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_Drone_Config_Desc>Définir quand ce châssis revient de lui-même et jusqu'où il monte la garde.</MF_Drone_Config_Desc>
+
+  <!-- EN: Use mod settings -->
+  <MF_Drone_Config_Reset>Utiliser les paramètres du mod</MF_Drone_Config_Reset>
+
+  <!-- EN: {0} should return to a gantry: {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MF_Drone_ReturnWarning>{0} devrait retourner à une baie : {1}.</MF_Drone_ReturnWarning>
+
+  <!-- EN: {0} is returning to its gantry: {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MF_Drone_Returning>{0} retourne à sa baie : {1}.</MF_Drone_Returning>
+
+  <!-- EN: {0} has no gantry to return to and is standing by where it is. -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Drone_NoHome>{0} n'a aucune baie où retourner et reste en attente sur place.</MF_Drone_NoHome>
+
+  <!-- EN: {0} has deployed on its own to meet a threat. -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Drone_AlertDeployed>{0} s'est déployé de lui-même pour faire face à une menace.</MF_Drone_AlertDeployed>
+
+  <!-- EN: {0} has been disabled. Its frame can be hauled back to a gantry. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_DroneDisabledMessage>{0} a été mis hors service. Son châssis peut être ramené à une baie de maintenance.</MF_DroneDisabledMessage>
+
+  <!-- EN: Board {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_BoardDrone>Embarquer dans {0}</MF_BoardDrone>
+
+  <!-- EN: Hand over to AI -->
+  <MF_HandOverToAI>Confier à l'IA</MF_HandOverToAI>
+
+  <!-- EN: Get out of the frame here and let its AI guard this spot. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_HandOverToAI_Desc>Sortir du châssis ici et laisser son IA garder cet endroit.</MF_HandOverToAI_Desc>
+
+  <!-- EN: Unmanned frames -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MF_Settings_Tab_Unmanned>Châssis sans pilote</MF_Settings_Tab_Unmanned>
+
+  <!-- EN: Defaults for unmanned frames. Each frame can be given its own values from its gizmos. While a frame is drafted it only warns you instead of returning. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MF_Settings_Drone_Intro>Valeurs par défaut des châssis sans pilote. Chaque châssis peut recevoir ses propres valeurs depuis ses boutons. Un châssis mobilisé se contente de vous avertir au lieu de revenir.</MF_Settings_Drone_Intro>
+
+  <!-- EN: Return when structure is below {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Settings_DroneReturnStructure>Revenir quand la structure est sous {0}</MF_Settings_DroneReturnStructure>
+
+  <!-- EN: At 0% frames never return because of damage. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_Settings_DroneReturnStructure_Desc>À 0 %, les châssis ne reviennent jamais à cause des dégâts.</MF_Settings_DroneReturnStructure_Desc>
+
+  <!-- EN: Return when fuel is below {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Settings_DroneReturnFuel>Revenir quand le carburant est sous {0}</MF_Settings_DroneReturnFuel>
+
+  <!-- EN: Only applies to frames with a fuel cell module. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_Settings_DroneReturnFuel_Desc>Ne concerne que les châssis équipés d'un module pile à carburant.</MF_Settings_DroneReturnFuel_Desc>
+
+  <!-- EN: Return when out of ammo -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MF_Settings_DroneReturnAmmo>Revenir à court de munitions</MF_Settings_DroneReturnAmmo>
+
+  <!-- EN: Return once every weapon module that uses ammo is empty. Frames with a ranged weapon that needs no ammo stay out. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_Settings_DroneReturnAmmo_Desc>Revenir une fois vides tous les modules d'arme qui utilisent des munitions. Les châssis dotés d'une arme à distance sans munitions restent sur le terrain.</MF_Settings_DroneReturnAmmo_Desc>
+
+  <!-- EN: Guard radius: {0} cells -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Settings_DroneGuardRadius>Rayon de garde : {0} cases</MF_Settings_DroneGuardRadius>
+
+  <!-- EN: How far from its post a guarding frame moves to fight. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_Settings_DroneGuardRadius_Desc>Distance de son poste jusqu'à laquelle un châssis de garde se déplace pour combattre.</MF_Settings_DroneGuardRadius_Desc>
+
+  <!-- EN: Return {0} hours after an alert ends -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Settings_DroneStandDown>Revenir {0} heures après la fin d'une alerte</MF_Settings_DroneStandDown>
+
+  <!-- EN: How long a frame that deployed on alert stays out after the last threat is gone. -->
+  <!-- Contexte: Description / infobulle -->
+  <MF_Settings_DroneStandDown_Desc>Durée pendant laquelle un châssis déployé sur alerte reste dehors après la disparition de la dernière menace.</MF_Settings_DroneStandDown_Desc>
+
 </LanguageData>

@@ -109,4 +109,152 @@
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <Cinder_Apparel_Projection.description>Un costume de projection futuriste mais, curieusement, la projection semi-transparente ne semble rien couvrir. Un étrange dispositif semble y être installé : celui qui le porte entre dans un état d'excitation accrue.</Cinder_Apparel_Projection.description>
 
+  <!-- EN: Witch dress -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <Cinder_Apparel_WitchDress.label>robe de sorcière</Cinder_Apparel_WitchDress.label>
+
+  <!-- EN: Heavy armored equipment with additional plasteel chest armor and artificial muscle frame, with astonishing defensive power and acceptable weight. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Cinder_Apparel_WitchDress.description>Équipement lourdement blindé, doté d'une plaque de poitrine supplémentaire en plastacier et d'une armature de muscles artificiels, offrant une puissance défensive étonnante pour un poids acceptable.</Cinder_Apparel_WitchDress.description>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <Cinder_HellfireATGM.comps.CompApparelReloadable.chargeNoun>charge</Cinder_HellfireATGM.comps.CompApparelReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <Cinder_HellfireATGM.comps.CompApparelReloadable.cooldownGerund>en cours de recharge</Cinder_HellfireATGM.comps.CompApparelReloadable.cooldownGerund>
+
+  <!-- EN: Hellfire ATGM -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Cinder_HellfireATGM.label>missile antichar Hellfire</Cinder_HellfireATGM.label>
+
+  <!-- EN: A Hellfire missile encapsulated in a launch tube -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Cinder_HellfireATGM.description>Un missile Hellfire logé dans un tube de lancement.</Cinder_HellfireATGM.description>
+
+  <!-- EN: deploy turret -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (officiel) : à relire -->
+  <Cinder_HellfireATGM.verbs.deploy_turret.label>déployer la tourelle</Cinder_HellfireATGM.verbs.deploy_turret.label>
+
+  <!-- EN: Hellfire ATGM -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Cinder_Grenade_HellfireATGM.label>missile antichar Hellfire</Cinder_Grenade_HellfireATGM.label>
+
+  <!-- EN: empty Hellfire launcher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <Cinder_HellfireATGM_Empty.label>lanceur Hellfire vide</Cinder_HellfireATGM_Empty.label>
+
+  <!-- EN: An expended Hellfire launcher, discarded after firing. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Cinder_HellfireATGM_Empty.description>Un lanceur Hellfire usagé, abandonné après le tir.</Cinder_HellfireATGM_Empty.description>
+
+  <!-- EN: empty Hellfire launcher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <Cinder_HellfireATGM_EmptyDrop.label>lanceur Hellfire vide</Cinder_HellfireATGM_EmptyDrop.label>
+
+  <!-- EN: Hellfire ATGM -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Cinder_Turret_HellfireATGM.label>missile antichar Hellfire</Cinder_Turret_HellfireATGM.label>
+
+  <!-- EN: TODO -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Cinder_Turret_HellfireATGM.description>TODO</Cinder_Turret_HellfireATGM.description>
+
+  <!-- EN: missile shots -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <Cinder_Turret_HellfireATGM.comps.CompRefuelable.fuelLabel>tirs de missile</Cinder_Turret_HellfireATGM.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: loaded missile -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Cinder_Turret_HellfireATGM.comps.CompRefuelable.fuelGizmoLabel>missile chargé</Cinder_Turret_HellfireATGM.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot fire: Needs missile round. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Cinder_Turret_HellfireATGM.comps.CompRefuelable.outOfFuelMessage>Impossible de tirer : il faut un missile.</Cinder_Turret_HellfireATGM.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: Change to walking mode -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <Cinder_Turret_HellfireATGM.comps.Comp_TurretTransformable.defaultLabel>Passer en mode marche</Cinder_Turret_HellfireATGM.comps.Comp_TurretTransformable.defaultLabel>
+
+  <!-- EN: Order the turret to "stand up" and relocate. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <Cinder_Turret_HellfireATGM.comps.Comp_TurretTransformable.defaultDesc>Ordonne à la tourelle de « se lever » et de se déplacer.</Cinder_Turret_HellfireATGM.comps.Comp_TurretTransformable.defaultDesc>
+
+  <!-- EN: Hellfire ATGM -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Cinder_Gun_HellfireATGM.label>missile antichar Hellfire</Cinder_Gun_HellfireATGM.label>
+
+  <!-- EN: TODO -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Cinder_Gun_HellfireATGM.description>TODO</Cinder_Gun_HellfireATGM.description>
+
+  <!-- EN: Hellfire ATGM -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <Cinder_Gun_HellfireATGM.verbs.Verb_LaunchProjectile.label>missile antichar Hellfire</Cinder_Gun_HellfireATGM.verbs.Verb_LaunchProjectile.label>
+
+  <!-- EN: Hellfire ATGM walker -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <Cinder_Mech_WalkerHellfireATGM.label>marcheur antichar Hellfire</Cinder_Mech_WalkerHellfireATGM.label>
+
+  <!-- EN: TODO -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Cinder_Mech_WalkerHellfireATGM.description>TODO</Cinder_Mech_WalkerHellfireATGM.description>
+
+  <!-- EN: Left tentacle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <Cinder_Mech_WalkerHellfireATGM.tools.Left_tentacle.label>tentacule gauche</Cinder_Mech_WalkerHellfireATGM.tools.Left_tentacle.label>
+
+  <!-- EN: tentacle -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <Cinder_Mech_WalkerHellfireATGM.tools.Left_tentacle.labelNoLocation>Tentacule</Cinder_Mech_WalkerHellfireATGM.tools.Left_tentacle.labelNoLocation>
+
+  <!-- EN: right tentacle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <Cinder_Mech_WalkerHellfireATGM.tools.right_tentacle.label>tentacule droit</Cinder_Mech_WalkerHellfireATGM.tools.right_tentacle.label>
+
+  <!-- EN: tentacle -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <Cinder_Mech_WalkerHellfireATGM.tools.right_tentacle.labelNoLocation>Tentacule</Cinder_Mech_WalkerHellfireATGM.tools.right_tentacle.labelNoLocation>
+
+  <!-- EN: Front tentacle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <Cinder_Mech_WalkerHellfireATGM.tools.Front_tentacle.label>tentacule avant</Cinder_Mech_WalkerHellfireATGM.tools.Front_tentacle.label>
+
+  <!-- EN: Change to walking mode -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <Cinder_Turret_HellfireATGM.comps.Comp_TurretTransformableCE.defaultLabel>Passer en mode marche</Cinder_Turret_HellfireATGM.comps.Comp_TurretTransformableCE.defaultLabel>
+
+  <!-- EN: Order the turret to "stand up" and relocate. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <Cinder_Turret_HellfireATGM.comps.Comp_TurretTransformableCE.defaultDesc>Ordonne à la tourelle de « se lever » et de se déplacer.</Cinder_Turret_HellfireATGM.comps.Comp_TurretTransformableCE.defaultDesc>
+
 </LanguageData>

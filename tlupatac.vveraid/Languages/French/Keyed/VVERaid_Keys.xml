@@ -29,6 +29,13 @@
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
   <VVERaid_UI_DetailHeader>Réglages détaillés</VVERaid_UI_DetailHeader>
 
+  <!-- EN: Capture the vehicle -->
+  <VVERaid_UI_CaptureVehicle>Capturer le véhicule</VVERaid_UI_CaptureVehicle>
+
+  <!-- EN: Seize this unmanned vehicle and make it the property of your colony. -->
+  <!-- Contexte: Description / infobulle -->
+  <VVERaid_UI_CaptureVehicleDesc>Saisir ce véhicule sans pilote et en faire la propriété de votre colonie.</VVERaid_UI_CaptureVehicleDesc>
+
   <!-- EN: Presets -->
   <!-- Contexte: En-tête de section -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
@@ -556,5 +563,10 @@
 
   <!-- EN: Land vehicle -->
   <VVERaid_UI_TagHint_land>Véhicule terrestre</VVERaid_UI_TagHint_land>
+
+  <!-- EN: [VVE Raid] No space near the raiders could fit the {0}, so it was not deployed. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : [VVE Raid] {0} -->
+  <VVERaid_Msg_NoVehicleSpawnSpace>[VVE Raid] Aucun emplacement près des pillards ne pouvait accueillir ce véhicule ({0}) ; il n'a donc pas été déployé.</VVERaid_Msg_NoVehicleSpawnSpace>
 
 </LanguageData>

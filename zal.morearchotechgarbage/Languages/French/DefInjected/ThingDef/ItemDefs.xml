@@ -115,7 +115,7 @@
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
   <MentalResetArtifact.label>lance de tranquillité psychique</MentalResetArtifact.label>
 
-  <!-- EN: A limited-use psychic effector. It instantly stops the target's current mental state (metnal break, manhunter etc.). There is a small risk of brain damage. It has a long range, but requires line of sight. -->
+  <!-- EN: A limited-use psychic effector. It instantly stops the target's current mental state (mental break, manhunter rage, etc.). There is a small risk of brain damage. It has a long range, but requires line of sight. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <MentalResetArtifact.description>Un effecteur psychique à usage limité. Il interrompt instantanément l'état mental actuel de la cible (crise de nerfs, enragement, etc.). Il y a un petit risque de lésion cérébrale. Longue portée, mais ligne de vue requise.</MentalResetArtifact.description>
 
@@ -134,9 +134,9 @@
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
   <PsychicSpookPulser.label>pulseur de terreur psychique</PsychicSpookPulser.label>
 
-  <!-- EN: A one-use artifact. Fills any hostile humanlike creature's mind with disturbing images, causing them to flee in terror. Only works on the currently selected map. -->
+  <!-- EN: A one-use artifact. Fills any hostile humanlike creature's mind with disturbing images, causing them to flee in terror. Only affects the map where it is used. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <PsychicSpookPulser.description>Un artefact à usage unique. Emplit l'esprit de toute créature humanoïde hostile d'images dérangeantes, la faisant fuir de terreur. Ne fonctionne que sur la carte actuellement sélectionnée.</PsychicSpookPulser.description>
+  <PsychicSpookPulser.description>Un artefact à usage unique. Emplit l'esprit de toute créature humanoïde hostile d'images dérangeantes, la faisant fuir de terreur. N'agit que sur la carte où il est utilisé.</PsychicSpookPulser.description>
 
   <!-- EN: Activate {0_label} -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -148,9 +148,9 @@
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
   <MAG_PsychicSpookPulser.label>pulseur de terreur de masse psychique</MAG_PsychicSpookPulser.label>
 
-  <!-- EN: A one-use artifact. Fills all hostile humanlike creatures' mind with disturbing images, causing them to flee in terror. Only works on the currently selected map. -->
+  <!-- EN: A one-use artifact. Fills all hostile humanlike creatures' minds with disturbing images, causing them to flee in terror. Only affects the map where it is used. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <MAG_PsychicSpookPulser.description>Un artefact à usage unique. Emplit l'esprit de toutes les créatures humanoïdes hostiles d'images dérangeantes, les faisant fuir de terreur. Ne fonctionne que sur la carte actuellement sélectionnée.</MAG_PsychicSpookPulser.description>
+  <MAG_PsychicSpookPulser.description>Un artefact à usage unique. Emplit l'esprit de toutes les créatures humanoïdes hostiles d'images dérangeantes, les faisant fuir de terreur. N'agit que sur la carte où il est utilisé.</MAG_PsychicSpookPulser.description>
 
   <!-- EN: Use archotech medicine -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
