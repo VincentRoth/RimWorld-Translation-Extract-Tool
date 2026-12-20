@@ -1,3 +1,4 @@
+using System.Text.RegularExpressions;
 using System.Xml;
 
 namespace TranslationExtractor;
@@ -13,7 +14,17 @@ public sealed class PatchEngine
     bool log;
 
     public PatchEngine(XmlDocument doc, HashSet<string> ids, HashSet<string> names, Report rep)
-    { this.doc = doc; activeIds = ids; activeNames = names; this.rep = rep; }
+    {
+        this.doc = doc; activeIds = ids; activeNames = names; this.rep = rep;
+        doc.NodeInserted += OnInserted; doc.NodeRemoved += OnRemoved; doc.NodeChanged += OnChanged;
+    }
+
+    /// <summary>Stops following the document's changes (to call once the patches are done).</summary>
+    public void Detach()
+    {
+        doc.NodeInserted -= OnInserted; doc.NodeRemoved -= OnRemoved; doc.NodeChanged -= OnChanged;
+        inserted.Clear(); byDefName = null; defPos = null;
+    }
 
     public void Run(XmlElement op, ModMeta mod, string file, bool logUnsupported)
     {
@@ -23,14 +34,119 @@ public sealed class PatchEngine
         TagNewDefs();
     }
 
+    // ---------- following the document's changes ----------
+    // A def that a patch puts at the root has no __mod yet: it is tagged with the patching mod. The first call looks
+    // at every def; then only at the nodes put at the root since (a tagged def never loses its tag).
+    bool tagScanned;
+    readonly List<XmlElement> inserted = new();
+
+    // Index of the defs by defName, for the XPath "Defs/Type[defName="X"]…": same nodes as SelectNodes, without going
+    // through every def at each patch (Combat Extended: 40 000 patches on 27 000 defs). Rebuilt when a def is put at
+    // the root or taken out of it, or when a defName changes.
+    Dictionary<string, List<XmlElement>>? byDefName;
+    Dictionary<XmlElement, int>? defPos;
+
+    bool InDefName(XmlNode? n)
+    {
+        var root = doc.DocumentElement;
+        for (; n != null && n != root; n = n.ParentNode)
+            if (n.Name == "defName" && n.ParentNode != null && n.ParentNode.ParentNode == root) return true;
+        return false;
+    }
+
+    void OnInserted(object? s, XmlNodeChangedEventArgs e)
+    {
+        if (e.NewParent == doc.DocumentElement)
+        {
+            byDefName = null;
+            if (e.Node is XmlElement el) inserted.Add(el);
+        }
+        else if (byDefName != null && InDefName(e.Node)) byDefName = null;
+    }
+
+    void OnRemoved(object? s, XmlNodeChangedEventArgs e)
+    {
+        if (byDefName == null) return;
+        var p = e.OldParent;
+        if (p == doc.DocumentElement
+            || (e.Node.Name == "defName" && p != null && p.ParentNode == doc.DocumentElement)
+            || InDefName(p)) byDefName = null;
+    }
+
+    void OnChanged(object? s, XmlNodeChangedEventArgs e)
+    {
+        if (byDefName != null && InDefName(e.Node)) byDefName = null;
+    }
+
     void TagNewDefs()
     {
-        foreach (var e in doc.DocumentElement!.ChildNodes.OfType<XmlElement>())
+        var root = doc.DocumentElement!;
+        IEnumerable<XmlElement> defs = tagScanned ? inserted.Where(e => e.ParentNode == root) : root.ChildNodes.OfType<XmlElement>();
+        foreach (var e in defs.ToList())
             if (!e.HasAttribute("__mod"))
             {
                 e.SetAttribute("__mod", curMod.PackageId);
                 e.SetAttribute("__file", "Patched_" + curFile);
             }
+        tagScanned = true;
+        inserted.Clear();
+    }
+
+    void BuildIndex()
+    {
+        byDefName = new(StringComparer.Ordinal);
+        defPos = new();
+        int i = 0;
+        foreach (var d in doc.DocumentElement!.ChildNodes.OfType<XmlElement>())
+        {
+            defPos[d] = i++;
+            foreach (var dn in d.ChildNodes.OfType<XmlElement>())
+            {
+                if (dn.Name != "defName") continue;
+                var v = dn.InnerText;
+                if (!byDefName.TryGetValue(v, out var l)) byDefName[v] = l = new();
+                if (l.Count == 0 || l[^1] != d) l.Add(d);
+            }
+        }
+    }
+
+    // "Defs/ThingDef[defName="A" or defName="B"]/rest" (also "/Defs/…" and "*")
+    static readonly Regex DefNameXPath = new(
+        @"^\s*/?Defs/(\*|[A-Za-z_][\w.\-]*)\[\s*(defName\s*=\s*(?:""[^""]*""|'[^']*')(?:\s+or\s+defName\s*=\s*(?:""[^""]*""|'[^']*'))*)\s*\](.*)$",
+        RegexOptions.Singleline | RegexOptions.Compiled);
+    static readonly Regex DefNameValue = new(@"defName\s*=\s*(?:""([^""]*)""|'([^']*)')", RegexOptions.Compiled);
+
+    /// <summary>Nodes of an XPath on the document: through the defName index when the XPath allows it, else SelectNodes.</summary>
+    List<XmlNode> SelectXPath(string xp)
+    {
+        var list = new List<XmlNode>();
+        var m = DefNameXPath.Match(xp);
+        var rest = m.Success ? m.Groups[3].Value.TrimEnd() : "";
+        // fast path only when the rest stays inside the def found (no union, no going up or sideways)
+        if (m.Success && doc.DocumentElement?.Name == "Defs" && (rest.Length == 0 || (rest[0] == '/' && rest[^1] != '/'))
+            && !rest.Contains('|') && !rest.Contains("..") && !Regex.IsMatch(rest, @"ancestor|preceding|following|parent::|\$"))
+        {
+            if (byDefName == null) BuildIndex();
+            var type = m.Groups[1].Value;
+            var defs = new List<XmlElement>();
+            foreach (Match v in DefNameValue.Matches(m.Groups[2].Value))
+            {
+                var name = v.Groups[1].Success ? v.Groups[1].Value : v.Groups[2].Value;
+                if (byDefName!.TryGetValue(name, out var l))
+                    foreach (var d in l) if ((type == "*" || d.Name == type) && !defs.Contains(d)) defs.Add(d);
+            }
+            if (defs.Count > 1) defs.Sort((a, b) => defPos![a].CompareTo(defPos[b]));
+            foreach (var d in defs)
+            {
+                if (rest.Length == 0) { list.Add(d); continue; }
+                var r = d.SelectNodes("." + rest);
+                if (r != null) foreach (XmlNode n in r) list.Add(n);
+            }
+            return list;
+        }
+        var all = doc.SelectNodes(xp);
+        if (all != null) foreach (XmlNode n in all) list.Add(n);
+        return list;
     }
 
     /// <summary>Run every branch of the patches that depend on a mod option, not only the default one.</summary>
@@ -149,14 +265,9 @@ public sealed class PatchEngine
     List<XmlNode> Select(XmlElement op)
     {
         var xp = Txt(op, "xpath");
-        var list = new List<XmlNode>();
-        try
-        {
-            var r = doc.SelectNodes(xp);
-            if (r != null) foreach (XmlNode n in r) list.Add(n);
-        }
+        try { return SelectXPath(xp); }
         catch (Exception ex) { rep.Warn($"XPath invalide '{xp}' ({curMod.Name}/{curFile}): {ex.Message}"); }
-        return list;
+        return new List<XmlNode>();
     }
 
     IEnumerable<XmlNode> ValueNodes(XmlElement op)
@@ -352,7 +463,7 @@ public sealed class PatchEngine
                 {
                     sources = new();
                     var fx = Txt(op, "fromxpath");
-                    try { foreach (XmlNode s in doc.SelectNodes(fx)!) sources.Add(s.Clone()); }
+                    try { foreach (XmlNode s in SelectXPath(fx)) sources.Add(s.Clone()); }
                     catch (Exception ex) { rep.Warn($"XPath invalide '{fx}' ({curMod.Name}/{curFile}): {ex.Message}"); }
                 }
                 var targets = Select(op);

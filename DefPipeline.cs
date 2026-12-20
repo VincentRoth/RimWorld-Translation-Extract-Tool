@@ -129,15 +129,28 @@ public sealed class Pipeline
     {
         var doc = (XmlDocument)BaseDoc.CloneNode(true);
         var engine = new PatchEngine(doc, ActiveIds, ActiveNames, Rep);
+        // progression : une ligne toutes les 30 s quand l'application des patchs est longue (Combat Extended : 40 000 patchs)
+        var sw = System.Diagnostics.Stopwatch.StartNew();
+        long lastTick = 0;
+        int i = 0;
         foreach (var p in Patches)
         {
+            i++;
             if (!includeTargetPatches && p.Mod == Target) continue;
             engine.Options = options && p.Mod == Target;
             engine.Run(p.Op, p.Mod, p.File, includeTargetPatches && !options);
+            if (sw.ElapsedMilliseconds - lastTick >= 30000)
+            {
+                lastTick = sw.ElapsedMilliseconds;
+                Console.WriteLine($"  patchs appliqués : {i}/{Patches.Count} ({100 * i / Patches.Count} %), en cours : {p.Mod.Name}  ({sw.Elapsed.TotalSeconds:F0}s)");
+            }
         }
+        if (sw.ElapsedMilliseconds >= 30000) Console.WriteLine($"  patchs appliqués : {Patches.Count}/{Patches.Count}  ({sw.Elapsed.TotalSeconds:F0}s)");
         PruneMayRequire(doc);
         ResolveInheritance(doc);
         engine.RunDeferred();   // PostInheritanceOperation.Patch
+        engine.Detach();
+        if (sw.ElapsedMilliseconds >= 30000) Console.WriteLine($"  héritage et patchs après héritage : faits  ({sw.Elapsed.TotalSeconds:F0}s)");
         return doc;
     }
 

@@ -340,7 +340,9 @@ Options :
         Dictionary<string, (VariantCandidate c, List<Entry> list)> variantEntries = new();
         if (wantAll && !mod.Official)
         {
+            Console.WriteLine("Étape : mod seul (conditions respectées)");
             var first = Collect(false, false);
+            Console.WriteLine("Étape : toutes conditions supposées remplies");
             var all = Collect(true, true);    // laisse mod.Folders au maximum (Keyed de tous les dossiers)
             var skippedSnap = new Dictionary<string, int>(rep.SkippedUnmarked);   // variant passes must not inflate these counts
             var seen = first.Select(e => e.Folder + "/" + e.Key).ToHashSet();
@@ -356,11 +358,13 @@ Options :
             if (variants || conflicts)
             {
                 var runs = new List<(VariantCandidate c, List<Entry> list)>();
-                foreach (var c in VariantCandidates(env, mod))
+                var vcands = VariantCandidates(env, mod).Where(c => variants || !c.IsGroup).ToList();
+                int vi = 0;
+                Console.WriteLine($"Passes « avec X » (textes qui changent selon un mod) : {vcands.Count} au total");
+                foreach (var c in vcands)
                 {
-                    if (!variants && c.IsGroup) continue;
                     GameEnv.Assumed.Clear(); GameEnv.Assumed.UnionWith(c.Assumed);
-                    Console.WriteLine($"Variante : {c.Label}");
+                    Console.WriteLine($"[{++vi}/{vcands.Count}] Variante : {c.Label}");
                     try { runs.Add((c, Collect(false, false, extra.Concat(c.Load).Distinct().ToArray()))); }
                     finally { GameEnv.Assumed.Clear(); }
                 }
@@ -423,16 +427,21 @@ Options :
                 if (tied.Count == 0) return false;
                 return condDefs.Any(d => !c.Assumed.Contains(allByDef[d][0].Origin) && tied.Any(x => x.t.Contains(d, StringComparison.Ordinal)));
             }
+            // Compter d'abord les passes pertinentes pour afficher la progression
+            var relevantCandidates = cands.Where(c => !c.IsGroup && c.Id != null && Relevant(c)).ToList();
+            int totalPasses = relevantCandidates.Count;
+            if (totalPasses > 12) totalPasses = 12;   // la boucle avertit pour les passes écartées
+            if (totalPasses > 0)
+                Console.WriteLine($"Passes « toutes conditions sauf » : {totalPasses} au total");
             int passes = 0;
-            foreach (var c in cands)
+            foreach (var c in relevantCandidates)
             {
-                if (c.IsGroup || c.Id == null || !Relevant(c)) continue;
                 if (++passes > 12) { rep.Warn($"Passes « toutes conditions sauf » limitées à 12 : {c.Label} et les suivants non essayés"); break; }
                 GameEnv.Excluded.Clear();
                 foreach (var a in c.Assumed) { GameEnv.Excluded.Add(a); GameEnv.Excluded.Add(GameEnv.NormId(a)); }
                 var load = c.Load.Select(GameEnv.NormId).ToHashSet(StringComparer.OrdinalIgnoreCase);
                 List<Entry> without;
-                Console.WriteLine($"Variante (toutes conditions sauf) : {c.Label}");
+                Console.WriteLine($"[{passes}/{totalPasses}] Variante (toutes conditions sauf) : {c.Label}");
                 try { without = Collect(true, false, extraAll.Where(i => !load.Contains(GameEnv.NormId(i)) && !GameEnv.Excluded.Contains(i)).ToArray()); }
                 finally { GameEnv.Excluded.Clear(); }
                 var woByDef = without.Where(e => condDefs.Contains(e.DefName)).GroupBy(e => e.DefName).ToDictionary(g => g.Key, g => g.ToList());
