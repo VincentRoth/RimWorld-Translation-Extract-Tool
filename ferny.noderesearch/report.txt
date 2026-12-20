@@ -1,6 +1,6 @@
 ﻿Mod : Node Research [ferny.noderesearch]  — version jeu 1.7
-Entrées defs : 20, Keyed : 135
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Tribals, Vanilla Factions Expanded - Classical, Progression: Production, Altered Carbon 2: ReSleeved, Progression: Kitchen, Progression: Furniture, Progression: Arsenal, Progression: Vehicles, Progression: Attire, Progression: Education, Dubs Bad Hygiene, Progression: Water, Progression: Warrants, As above, So below II
+Entrées defs : 22, Keyed : 178
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Tribals, Vanilla Factions Expanded - Classical, Progression: Production, Medieval Overhaul, Altered Carbon 2: ReSleeved, Progression: Kitchen, Progression: Furniture, Progression: Arsenal, Progression: Vehicles, Progression: Attire, Progression: Education, Dubs Bad Hygiene, Progression: Water, Progression: Warrants, As above, So below II, Roo's Satyr and Faun Xenotypes Expanded
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 6
 Note :   touché : ProgressionLESS: Production [cruesoe.progressionlessproduction] (4 def(s), xpath : Ferny_ResearchBench)
 Note :   touché : ProgressionLESS: Attire [cruesoe.progressionlessattire] (2 def(s), xpath : LemonSkin_RusticClothing)
@@ -8,28 +8,42 @@ Note :   touché : ProgressionLESS: Kitchen [cruesoe.progressionlesskitchen] (2 
 Note :   touché : ProgressionLESS: Education [cruesoe.progressionlesseducation] (1 def(s), xpath : Ferny_NeolithicEducation)
 Note :   touché : ProgressionLESS: Furniture [cruesoe.progressionlessfurniture] (1 def(s), xpath : Ferny_Tables)
 Note :   touché : ProgressionLESS: Water [cruesoe.progressionlesswater] (1 def(s), xpath : Ferny_Latrine)
-Note : Defs du mod : 20 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 6 entrées en plus du mod seul
+Note : Defs du mod : 22 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 8 entrées en plus du mod seul
 Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
     16  BetterResearchMenu.ResearchClusterDef
      4  BetterResearchMenu.GroupNodeDef
+     2  UIRethemed.Core.ModThemeDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
+  Medieval Overhaul/Chemfuel_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Component_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ChemfuelMilkable.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ClothChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_LeatherChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MealRetexture.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MetalChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_NoFuelForTorches.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveExostrider.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveHornets.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveJunk.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_SlopDispenser.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_VanillaMineables.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_WoodChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/SetName_Ideology_Buildings.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Schematics.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
   Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_General
   Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_SleeveGrowing
   Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_EditStack
-  Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
 
 == Types de def introuvables (DLL absente ?) ==
   VREAndroids.AndroidGeneDef (mod hlx.ultratechalteredcarbon) : type introuvable, repli sur les champs usuels
-  ProcessorFramework.ProcessDef (mod ferny.progressionkitchen) : type introuvable, repli sur les champs usuels
-  ProcessorFramework.ProcessDef (mod cruesoe.progressionlesskitchen) : type introuvable, repli sur les champs usuels
-
-== Mods manquants ==
-  Progression: Warrants dépend de pb3n.simplewarrants (introuvable)
+  UIRethemed.Core.ModThemeDef (mod ferny.noderesearch) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
       26  ResearchClusterDef.seeds
@@ -38,13 +52,9 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        4  GroupNodeDef.texPath
 
 == Avertissements ==
+  ParentName introuvable : VFEArch_WoodenParquetBase (def TerrainDef/DankPyon_VFEArch_WoodenParquetDarkWood)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/VFEArch_CobblestoneFloorMarble)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/DankPyon_VFEArch_PolishedStoneFloorClay)
+  ParentName introuvable : StoneSlabsBase (def TerrainDef/DankPyon_VFEArch_SlabsClay)
   ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AC_NeuralModule)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressGoatCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressSheepCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressRoxwoodCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressGoldfortCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressMufftonCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressCapryakCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressDuskhornCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressAminoxBlueCheeseProcess_Electric)
+  ParentName introuvable : FineMetalTileBase (def TerrainDef/DankPyon_VFEArch_FineIronTile)

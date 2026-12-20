@@ -1,20 +1,45 @@
 ﻿Mod : Progression: Arsenal [ferny.progressionarsenal]  — version jeu 1.7
-Entrées defs : 781, Keyed : 0
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Mechanoids, Vanilla Factions Expanded - Pirates, Toxin Warcasket, Eventide Warcasket, Shipcracker Warcasket, Overlord Warcasket, Hemophage Warcasket, Vanilla Furniture Expanded - Security, Reel's Turret Pipeline, Vanilla Factions Expanded - Medieval 2, Vanilla Weapons Expanded, Vanilla Weapons Expanded - Makeshift, Vanilla Weapons Expanded - Frontier, Non-Lethal: Re-Examined, Epochs - Pyrinth, Altered Carbon 2: ReSleeved, Genetics! Mushkin, Vanilla Factions Expanded - Settlers, Vanilla Factions Expanded - Tribals, Alpha Genes, Vanilla Weapons Expanded - Non-Lethal, Arsenal - Orbital Security, Ancient mining industry, Alpha Biomes, Vanilla Weapons Expanded - Heavy Weapons, [TW1.6]幻彩林地 Rainbow forest, Vanilla Factions Expanded - Deserters, VFE-Deserters: Remote Deadlife IED, Vanilla Factions Expanded - Empire, Vanilla Races Expanded - Waster, Vanilla Weapons Expanded - Laser, Laser Weapons: Re-Examined, Vanilla Weapons Expanded - Coilguns, Vanilla Weapons Expanded - Quickdraw, Mechanoid Upgrades, Security: Re-Examined, Progression: Furniture, As above, So below II, Ushankas Glittertech Expansion, Ushankas Biological Warfare, Fireworks, Bionic modularity, Vanilla Weapons Expanded - Tribal, Integrated Implants, Vanilla Weapons Expanded - Bioferrite, Biomes! Fossils, Too Many Mods - Compats and Rebalances
+Entrées defs : 830, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Mechanoids, Vanilla Factions Expanded - Pirates, Toxin Warcasket, Eventide Warcasket, Shipcracker Warcasket, Overlord Warcasket, Hemophage Warcasket, Vanilla Furniture Expanded - Security, Reel's Turret Pipeline, Reinforced Mechanoid 2 (Continued), Vanilla Factions Expanded - Medieval 2, Medieval Overhaul, Vanilla Weapons Expanded, Vanilla Weapons Expanded - Makeshift, Vanilla Arsenal, Vanilla Weapons Expanded - Frontier, Non-Lethal: Re-Examined, Epochs - Pyrinth, Altered Carbon 2: ReSleeved, Genetics! Mushkin, Det's Xenotypes - Keshig, Roo's Minotaur Xenotype, Roo's Satyr Xenotype, Vanilla Factions Expanded - Settlers, Vanilla Factions Expanded - Tribals, Alpha Genes, Det's Xenotypes - Half-foot, Vanilla Weapons Expanded - Non-Lethal, Arsenal - Orbital Security, Ancient mining industry, Alpha Biomes, Vanilla Weapons Expanded - Heavy Weapons, Vanilla Gravship Expanded - Chapter 1, Pulse Weaponry, Phase Weaponry, [TW1.6]幻彩林地 Rainbow forest, Spacer Arsenal, Vanilla Factions Expanded - Deserters, VFE-Deserters: Remote Deadlife IED, Vanilla Factions Expanded - Empire, Vanilla Races Expanded - Waster, Vanilla Weapons Expanded - Laser, Laser Weapons: Re-Examined, Vanilla Weapons Expanded - Coilguns, Vanilla Weapons Expanded - Quickdraw, Det's Xenotypes - Venators, Mechanoid Upgrades, Security: Re-Examined, Progression: Furniture, As above, So below II, Ushankas Glittertech Expansion, Ushankas Biological Warfare, Fireworks, Bionic modularity, Alpha Memes, Vanilla Weapons Expanded - Tribal, Integrated Implants, Vanilla Weapons Expanded - Bioferrite, Mythic Ages: Megafauna Bestiary, Biomes! Fossils, Too Many Mods - Compats and Rebalances
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 1
 Note :   touché : Unique Melee Weapons [shunter.uniquemeleeweapons] (1 def(s), patche aussi MeleeWeapon_LongSword, MeleeWeapon_Knife, MeleeWeapon_Spear)
-Note : Defs du mod : 705 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 76
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 684 entrées en plus du mod seul
+Note : Defs du mod : 733 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 97
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 723 entrées en plus du mod seul
 Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-   771  ResearchProjectDef
-     7  ThingDef
+   818  ResearchProjectDef
+     9  ThingDef
      3  ResearchTabDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Reinforced Mechanoid 2 (Continued)/Slider-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[defName="RM_GestaltEngine"]/comps/li[@Class="GestaltEngine.CompProperties_Upgradeable"]/upgrades/li[2]/totalMechBandwidth
+  Reinforced Mechanoid 2 (Continued)/Slider-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[defName="RM_GestaltEngine"]/comps/li[@Class="GestaltEngine.CompProperties_Upgradeable"]/upgrades/li[2]/totalControlGroups
+  Reinforced Mechanoid 2 (Continued)/Slider-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[defName="RM_GestaltEngine"]/comps/li[@Class="GestaltEngine.CompProperties_Upgradeable"]/upgrades/li[3]/totalMechBandwidth
+  Reinforced Mechanoid 2 (Continued)/Slider-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[defName="RM_GestaltEngine"]/comps/li[@Class="GestaltEngine.CompProperties_Upgradeable"]/upgrades/li[3]/totalControlGroups
+  Reinforced Mechanoid 2 (Continued)/Slider-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[defName="RM_GestaltEngine"]/comps/li[@Class="GestaltEngine.CompProperties_Upgradeable"]/upgrades/li[4]/totalMechBandwidth
+  Reinforced Mechanoid 2 (Continued)/Slider-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[defName="RM_GestaltEngine"]/comps/li[@Class="GestaltEngine.CompProperties_Upgradeable"]/upgrades/li[4]/totalControlGroups
+  Reinforced Mechanoid 2 (Continued)/Slider-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[defName="RM_GestaltEngine"]/comps/li[@Class="GestaltEngine.CompProperties_Upgradeable"]/upgrades/li[5]/totalMechBandwidth
+  Reinforced Mechanoid 2 (Continued)/Slider-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[defName="RM_GestaltEngine"]/comps/li[@Class="GestaltEngine.CompProperties_Upgradeable"]/upgrades/li[5]/totalControlGroups
+  Medieval Overhaul/Chemfuel_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Component_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ChemfuelMilkable.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ClothChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_LeatherChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MealRetexture.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MetalChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_NoFuelForTorches.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveExostrider.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveHornets.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveJunk.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_SlopDispenser.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_VanillaMineables.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_WoodChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/SetName_Ideology_Buildings.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Schematics.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
   Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_General
   Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_SleeveGrowing
   Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_EditStack
@@ -40,6 +65,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoSetDef (mod xmb.ancientminingindustry.mo) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoDef (mod xmb.ancientminingindustry.mo) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.gravship) : type introuvable, repli sur les champs usuels
   VSEWW.RewardDef (mod gogatio.mechanoidupgrades) : type introuvable, repli sur les champs usuels
   CherryPicker.DefList (mod wara.toomanymods) : type introuvable, repli sur les champs usuels
   VAspirE.AspirationDef (mod wara.toomanymods) : type introuvable, repli sur les champs usuels
@@ -56,6 +82,17 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 == Avertissements ==
   DLL non indexée VAsE_BoT.dll: The assembly 'ClassLibrary1, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null' has already loaded been loaded into this MetadataLoadContext.
   ParentName introuvable : LWM_DeepStorage (def ThingDef/VFE_MechanoidLiquidFreezer)
+  ParentName introuvable : DBHMosaicBase (def TerrainDef/DankPyon_DBHMosaicClay)
+  ParentName introuvable : BasedWaterTower (def ThingDef/EEG_WaterTowerS)
+  ParentName introuvable : BasedWaterWell (def ThingDef/EGG_AdvancedWell)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_LogBoiler)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_HotWaterTank)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_BurnPit)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_SewageSepticTank)
+  ParentName introuvable : VFEArch_WoodenParquetBase (def TerrainDef/DankPyon_VFEArch_WoodenParquetDarkWood)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/VFEArch_CobblestoneFloorMarble)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/DankPyon_VFEArch_PolishedStoneFloorClay)
+  ParentName introuvable : StoneSlabsBase (def TerrainDef/DankPyon_VFEArch_SlabsClay)
   ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AC_NeuralModule)
   ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_WorkerDroidHead)
   ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_ServantDroidHead)
@@ -96,21 +133,10 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VRE_BondHediff_Base (def HediffDef/TMM_PsychicBondRest)
   ParentName introuvable : VehicleBaseBuildable (def Vehicles.VehicleBuildDef/TMM_VF_PassengerShuttle_Blueprint)
   ParentName introuvable : BaseVehiclePawn (def Vehicles.VehicleDef/TMM_VF_PassengerShuttle)
+  ParentName introuvable : FineMetalTileBase (def TerrainDef/DankPyon_VFEArch_FineIronTile)
   ParentName introuvable : FineMetalTileBase (def TerrainDef/TMM_VFEArch_FineSkySteelTile)
   ParentName introuvable : RB_TileGrateMetalBase (def TerrainDef/TMM_RB_SkySteelGrateTile)
   ParentName introuvable : RB_TileStuddedMetalBase (def TerrainDef/TMM_RB_SkySteelStuddedTile)
-  ParentName introuvable : AM_JewishTileStoneBase (def TerrainDef/TMM_AM_JewishTileAurelianStone)
-  ParentName introuvable : AM_JewishFineStoneTiles (def TerrainDef/TMM_AM_JewishFineTileAurelianStone)
-  ParentName introuvable : AM_KemeticTileStoneBase (def TerrainDef/TMM_AM_KemeticTileAurelianStone)
-  ParentName introuvable : AM_KemeticFineStoneTiles (def TerrainDef/TMM_AM_KemeticFineTileAurelianStone)
-  ParentName introuvable : AM_SteampunkTileStoneBase (def TerrainDef/TMM_AM_SteampunkTileAurelianStone)
-  ParentName introuvable : AM_OcularStone (def TerrainDef/TMM_AM_Tile_OcularAurelianStone)
-  ParentName introuvable : AM_JewishTileStoneBase (def TerrainDef/TMM_AM_JewishTileVacstone)
-  ParentName introuvable : AM_JewishFineStoneTiles (def TerrainDef/TMM_AM_JewishFineTileVacstone)
-  ParentName introuvable : AM_KemeticTileStoneBase (def TerrainDef/TMM_AM_KemeticTileVacstone)
-  ParentName introuvable : AM_KemeticFineStoneTiles (def TerrainDef/TMM_AM_KemeticFineTileVacstone)
-  ParentName introuvable : AM_SteampunkTileStoneBase (def TerrainDef/TMM_AM_SteampunkTileVacstone)
-  ParentName introuvable : AM_OcularStone (def TerrainDef/TMM_AM_Tile_OcularVacstone)
   ParentName introuvable : BS_ButcherRobotBase (def RecipeDef/TMM_BS_DisassembleRobot)
   ParentName introuvable : TSF_SamuraiBase (def FactionDef/TSF_SamuraiBase)
   ParentName introuvable : FineMetalTileBase (def TerrainDef/TMM_VFEArch_FineBronzeTile)
@@ -133,5 +159,4 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VBGE_BaseOutlander (def KCSG.SettlementLayoutDef/TMM_BaseCorp)
   ParentName introuvable : VBGE_BaseOutlander (def KCSG.SettlementLayoutDef/TMM_FederationDefence)
   ParentName introuvable : VBGE_BaseEmpire (def KCSG.SettlementLayoutDef/TMM_SpacerExpedition)
-  Passes « toutes conditions sauf » limitées à 12 : sov.tenmo [non installé] et les suivants non essayés
-  2 traductions reprises d'un autre fichier (textes déplacés par le mod d'un fichier à l'autre)
+  Passes « toutes conditions sauf » limitées à 12 : Medieval Overhaul (dankpyon.medieval.overhaul) et les suivants non essayés

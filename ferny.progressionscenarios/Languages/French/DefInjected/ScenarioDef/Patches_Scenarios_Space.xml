@@ -7,7 +7,7 @@
   <SoSLoadShip.label>Continuer depuis un vaisseau existant</SoSLoadShip.label>
 
   <!-- EN: Continue from Existing Ship -->
-  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label si scenario.name est vide, avant l'injection) -->
   <!-- Auto (même texte que label de la def) : à relire -->
   <SoSLoadShip.scenario.name>Continuer depuis un vaisseau existant</SoSLoadShip.scenario.name>
 

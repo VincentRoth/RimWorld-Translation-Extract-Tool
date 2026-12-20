@@ -8,8 +8,8 @@ Note :   touché : Alpha Mechs [sarg.alphamechs] (41 def(s), xpath : AM_Aura)
 Note :   touché : Apex Mechanoids [mortis.apexmechanoids] (25 def(s), xpath : APM_Mech_Aegis)
 Note :   touché : Vanilla Factions Expanded - Insectoids 2 [oskarpotocki.vfe.insectoid2] (24 def(s), xpath : VFEI2_Acidspitter)
 Note :   touché : Vanilla Quests Expanded - Drone Factory [vanillaquestsexpanded.dronefactory] (17 def(s), xpath : VQE_AutobroadcasterDrone)
+Note :   touché : Vanilla Ranching Expanded [vanillaexpanded.ranching] (17 def(s), xpath : VRE_Collie)
 Note :   touché : Vanilla Ideology Expanded - Dryads [vanillaexpanded.ideo.dryads] (14 def(s), xpath : VDE_AwakenedDryad_Carrier)
-Note :   touché : Fray of the Fog [notdvd.fraymod] (12 def(s), xpath : dvd_AnimalFrayhound)
 Note :   touché : ReGrowth 2 [regrowth.botr.core] (12 def(s), xpath : RG_Dodo)
 Note : Defs du mod : 1 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
@@ -49,13 +49,16 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/BeautyOutdoors
   ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_SnowOnWalls
   ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_Puddles
+  ReGrowth 2/TundraCotton_MO.xml: MedievalOverhaul.PatchOperation_ToggleSettings
 
 == Types de def introuvables (DLL absente ?) ==
   AchievementsExpanded.AchievementDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementTabDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
+  AlphaMemes.RanchAnimalsDef (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
   VanillaPsycastsExpanded.PsycasterPathDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.Reward_MapIncident (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
   VSEWW.RewardDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  Fortified.AerocraftTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.AirDefenseTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.AirDefenseAlertTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.InterceptDebrisProfileDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
@@ -70,12 +73,12 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   FactionLanguages.DialectDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   FactionTerritories2.BuildingDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   FactionTerritories2.FactionDispositionDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
-  AdaptiveStorage.GraphicsDef (mod notdvd.fraymod) : type introuvable, repli sur les champs usuels
+  GeneticRim.ExtractableAnimalsList (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
   VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
   VFEPirates.WarcasketDef (mod sarg.alphamechs) : type introuvable, repli sur les champs usuels
 
 == Avertissements ==
-  Mods actifs touchés par les patchs : 49, seuls les 10 plus touchés sont chargés (xpath trop général ?)
+  Mods actifs touchés par les patchs : 50, seuls les 10 plus touchés sont chargés (xpath trop général ?)
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_VenomSpit)
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackScarab)
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackSpelopede)
@@ -152,7 +155,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Siegebreaker)
   ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Siegebreaker)
   ParentName introuvable : Base12x64mmChargedBullet (def ThingDef/APM_CE_Bullet_MaulBlaster)
-  ParentName introuvable : AdaptiveStorageMinifiableBase (def ThingDef/dvd_FrayStorage)
   ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunSynthreadSilk)
   ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunHyperweaveSilk)
   ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_GreaterVileSpit)

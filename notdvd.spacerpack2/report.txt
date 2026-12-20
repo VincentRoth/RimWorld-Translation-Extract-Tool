@@ -1,7 +1,11 @@
 ﻿Mod : Spacer Pack - Repackaged [notdvd.spacerpack2]  — version jeu 1.7
 Entrées defs : 81, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : More Archotech Garbage (Continued)
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 1
+Note :   touché : Vanilla Ranching Expanded [vanillaexpanded.ranching] (2 def(s), xpath : Caravan_Outlander_BulkGoods)
 Note : Defs du mod : 81 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
@@ -14,6 +18,27 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      3  WorkGiverDef
      1  RulePackDef
 
+== Types de def introuvables (DLL absente ?) ==
+  SaveOurShip2.ArchoGiftDef (mod zal.morearchotechgarbage) : type introuvable, repli sur les champs usuels
+  AdaptiveStorage.GraphicsDef (mod zal.morearchotechgarbage) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
+  AlphaMemes.RanchAnimalsDef (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
+  GeneticRim.ExtractableAnimalsList (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
+
 == Champs texte non marqués ignorés (top 40) ==
        6  SubSoundDef.name
        6  VerbProperties.commandIcon
+
+== Avertissements ==
+  ParentName introuvable : RB_HoneyBase (def ThingDef/MAG_RB_ArchotechHoney)
+  ParentName introuvable : SmallShipChunkBase (def ThingDef/ShipChunk_MAG_large)
+  ParentName introuvable : LargeShipChunkBase (def ThingDef/ShipChunk_MAG_small)
+  ParentName introuvable : AbstractHeronDoorBase (def ThingDef/PH_MAG_DoorDouble)
+  ParentName introuvable : AbstractHeronDoorBase (def ThingDef/PH_MAG_DoorTriple)
+  ParentName introuvable : BasedWaterTower (def ThingDef/MAG_ArchotechWaterThing)
+  ParentName introuvable : LWM_DeepStorage (def ThingDef/MAG_LWM_BoxOne)
+  ParentName introuvable : VCE_CookGourmetMealBase (def RecipeDef/MAG_CookArchotechUncookedSoup)
+  ParentName introuvable : BuildingShipBase (def ThingDef/MAG_Ship_Engine_Small)
+  ParentName introuvable : AdaptiveStorageBase (def ThingDef/MAG_ASF_BoxOne)
+  ParentName introuvable : VBE_DrugToolBase (def ThingDef/MAG_ArchotechSoda)

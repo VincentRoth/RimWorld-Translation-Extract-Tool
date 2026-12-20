@@ -16,7 +16,7 @@
   <VFEP_LowOrbitCrash.label>Crash de pirates</VFEP_LowOrbitCrash.label>
 
   <!-- EN: Pirate Crash -->
-  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label si scenario.name est vide, avant l'injection) -->
   <!-- Auto (même texte que label de la def) : à relire -->
   <VFEP_LowOrbitCrash.scenario.name>Crash de pirates</VFEP_LowOrbitCrash.scenario.name>
 
@@ -29,7 +29,7 @@
   <VRE_InfestedCrash.label>Crash infesté</VRE_InfestedCrash.label>
 
   <!-- EN: Infested Crash -->
-  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label si scenario.name est vide, avant l'injection) -->
   <!-- Auto (même texte que label de la def) : à relire -->
   <VRE_InfestedCrash.scenario.name>Crash infesté</VRE_InfestedCrash.scenario.name>
 

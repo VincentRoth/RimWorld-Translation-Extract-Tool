@@ -23,10 +23,8 @@
   <DerelictCasino.label>Casino à l'abandon</DerelictCasino.label>
 
   <!-- EN: Derelict Casino -->
-  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label si scenario.name est vide, avant l'injection) -->
   <!-- Auto (même texte que label de la def) : à relire -->
   <DerelictCasino.scenario.name>Casino à l'abandon</DerelictCasino.scenario.name>
-
-  <!-- OBSOLETE (clé disparue de l'extraction) : <DerelictCasino.scenario.parts.GameStartDialog.textKey>GameStartDialog</DerelictCasino.scenario.parts.GameStartDialog.textKey> EN: GameStartDialog -->
 
 </LanguageData>

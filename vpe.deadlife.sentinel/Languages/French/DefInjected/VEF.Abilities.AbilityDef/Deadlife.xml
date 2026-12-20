@@ -91,19 +91,20 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_zombifyAOESTNL.jobReportString>Utilise la capacité : {0}</VPE_zombifyAOESTNL.jobReportString>
 
-  <!-- EN: Deadlife servant -->
+  <!-- EN: Crimson deadlife burst -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 16) max=22 -->
-  <VPE_Deadlife_WorkerShamblerConversion_STNL.label>serviteur de résurrection</VPE_Deadlife_WorkerShamblerConversion_STNL.label>
+  <!-- Limite: ~22 car. (EN: 22) max=22 -->
+  <VPE_Deadlife_CrimsonDeadlifeBurst_STNL.label>salve de résurrection écarlate</VPE_Deadlife_CrimsonDeadlifeBurst_STNL.label>
 
-  <!-- EN: Resurrect and convert a dead humanlike creature into a deadlife servant.\n\nThe work speed of deadlife servants depends on their master's psychic sensitivity.\n\nShould their master die, their servants will become inanimate once more. -->
+  <!-- EN: Form a cloud of altered deadlife dust that will infect creatures without sufficient toxic environment resistance with dustborne necrosis, causing them to turn into shamblers should they die while afflicted by this condition. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <VPE_Deadlife_WorkerShamblerConversion_STNL.description>Ressuscite une créature humanoïde morte et la convertit en serviteur de résurrection.\n\nLa vitesse de travail des serviteurs de résurrection dépend de la sensibilité psychique de leur maître.\n\nSi leur maître meurt, ses serviteurs redeviennent inanimés.</VPE_Deadlife_WorkerShamblerConversion_STNL.description>
+  <VPE_Deadlife_CrimsonDeadlifeBurst_STNL.description>Forme un nuage de poussière de résurrection modifiée qui infecte de nécrose de poussière les créatures sans résistance suffisante aux environnements toxiques ; elles deviennent des zombies si elles meurent sous cet effet.</VPE_Deadlife_CrimsonDeadlifeBurst_STNL.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <!-- Conserver tels quels : {0} -->
-  <VPE_Deadlife_WorkerShamblerConversion_STNL.jobReportString>Utilise la capacité : {0}</VPE_Deadlife_WorkerShamblerConversion_STNL.jobReportString>
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_Deadlife_CrimsonDeadlifeBurst_STNL.jobReportString>Utilise la capacité : {0}</VPE_Deadlife_CrimsonDeadlifeBurst_STNL.jobReportString>
 
   <!-- EN: Deadlife cloud -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
@@ -135,20 +136,6 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_ExtendedRessurectionSTNL.jobReportString>Utilise la capacité : {0}</VPE_ExtendedRessurectionSTNL.jobReportString>
 
-  <!-- EN: Crimson affliction -->
-  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 18) max=22 -->
-  <VPE_Deadlife_WorkerShambler_CrimsonBuff_STNL.label>affliction écarlate</VPE_Deadlife_WorkerShambler_CrimsonBuff_STNL.label>
-
-  <!-- EN: Deadlife servant upgrade: Servants will now inflict dustborne necrosis upon dealing melee damage, dustborne necrosis steadily increases over time unless tended. Should the infected perish, they will resurrect as a shambler and fight for this psycaster's faction.\n\nAdditionally, servants who die while this passive is active will release a cloud of crimson deadlife dust, which will cause dustborne necrosis buildup in nearby creatures. -->
-  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <VPE_Deadlife_WorkerShambler_CrimsonBuff_STNL.description>Amélioration des serviteurs de résurrection : les serviteurs infligent désormais la nécrose de poussière en causant des dégâts au corps à corps ; la nécrose de poussière augmente peu à peu si elle n'est pas soignée. Si l'infecté meurt, il ressuscite en zombie et combat pour la faction de ce psycaste.\n\nDe plus, les serviteurs qui meurent pendant que ce passif est actif libèrent un nuage de poussière de résurrection écarlate, qui provoque une accumulation de nécrose de poussière chez les créatures proches.</VPE_Deadlife_WorkerShambler_CrimsonBuff_STNL.description>
-
-  <!-- EN: Using ability: {0} -->
-  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Conserver tels quels : {0} -->
-  <VPE_Deadlife_WorkerShambler_CrimsonBuff_STNL.jobReportString>Utilise la capacité : {0}</VPE_Deadlife_WorkerShambler_CrimsonBuff_STNL.jobReportString>
-
   <!-- EN: Resurrection -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 12) max=22 -->
@@ -163,6 +150,21 @@
   <!-- Conserver tels quels : {0} -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_ResurrectSTNL.jobReportString>Utilise la capacité : {0}</VPE_ResurrectSTNL.jobReportString>
+
+  <!-- EN: Crimson deadlife storm -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 22) max=22 -->
+  <VPE_CrimsonStormSTNL.label>tempête de résurrection écarlate</VPE_CrimsonStormSTNL.label>
+
+  <!-- EN: Hack a distant engine of unknown origins to corrupt and induce it to cause a deadlife storm in the area.\n\nThe shamblers raised by this condition will join the caster's faction. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_CrimsonStormSTNL.description>Pirate un lointain moteur d'origine inconnue pour le corrompre et provoquer une tempête de résurrection dans la zone.\n\nLes zombies relevés par cette condition rejoignent la faction du lanceur.</VPE_CrimsonStormSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_CrimsonStormSTNL.jobReportString>Utilise la capacité : {0}</VPE_CrimsonStormSTNL.jobReportString>
 
   <!-- EN: Mass resurrection -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
@@ -179,34 +181,32 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_ResurrectAOESTNL.jobReportString>Utilise la capacité : {0}</VPE_ResurrectAOESTNL.jobReportString>
 
-  <!-- EN: Crimson deadlife burst -->
+  <!-- EN: Deadlife servant -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 22) max=22 -->
-  <VPE_Deadlife_CrimsonDeadlifeBurst_STNL.label>salve de résurrection écarlate</VPE_Deadlife_CrimsonDeadlifeBurst_STNL.label>
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <VPE_Deadlife_WorkerShamblerConversion_STNL.label>serviteur de résurrection</VPE_Deadlife_WorkerShamblerConversion_STNL.label>
 
-  <!-- EN: Form a cloud of altered deadlife dust that will infect creatures without sufficient toxic environment resistance with dustborne necrosis, causing them to turn into shamblers should they die while afflicted by this condition. -->
+  <!-- EN: Resurrect and convert a dead humanlike creature into a deadlife servant.\n\nThe work speed of deadlife servants depends on their master's psychic sensitivity.\n\nShould their master die, their servants will become inanimate once more. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <VPE_Deadlife_CrimsonDeadlifeBurst_STNL.description>Forme un nuage de poussière de résurrection modifiée qui infecte de nécrose de poussière les créatures sans résistance suffisante aux environnements toxiques ; elles deviennent des zombies si elles meurent sous cet effet.</VPE_Deadlife_CrimsonDeadlifeBurst_STNL.description>
+  <VPE_Deadlife_WorkerShamblerConversion_STNL.description>Ressuscite une créature humanoïde morte et la convertit en serviteur de résurrection.\n\nLa vitesse de travail des serviteurs de résurrection dépend de la sensibilité psychique de leur maître.\n\nSi leur maître meurt, ses serviteurs redeviennent inanimés.</VPE_Deadlife_WorkerShamblerConversion_STNL.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
-  <VPE_Deadlife_CrimsonDeadlifeBurst_STNL.jobReportString>Utilise la capacité : {0}</VPE_Deadlife_CrimsonDeadlifeBurst_STNL.jobReportString>
+  <VPE_Deadlife_WorkerShamblerConversion_STNL.jobReportString>Utilise la capacité : {0}</VPE_Deadlife_WorkerShamblerConversion_STNL.jobReportString>
 
-  <!-- EN: Crimson deadlife storm -->
+  <!-- EN: Crimson affliction -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 22) max=22 -->
-  <VPE_CrimsonStormSTNL.label>tempête de résurrection écarlate</VPE_CrimsonStormSTNL.label>
+  <!-- Limite: ~22 car. (EN: 18) max=22 -->
+  <VPE_Deadlife_WorkerShambler_CrimsonBuff_STNL.label>affliction écarlate</VPE_Deadlife_WorkerShambler_CrimsonBuff_STNL.label>
 
-  <!-- EN: Hack a distant engine of unknown origins to corrupt and induce it to cause a deadlife storm in the area.\n\nThe shamblers raised by this condition will join the caster's faction. -->
+  <!-- EN: Deadlife servant upgrade: Servants will now inflict dustborne necrosis upon dealing melee damage, dustborne necrosis steadily increases over time unless tended. Should the infected perish, they will resurrect as a shambler and fight for this psycaster's faction.\n\nAdditionally, servants who die while this passive is active will release a cloud of crimson deadlife dust, which will cause dustborne necrosis buildup in nearby creatures. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <VPE_CrimsonStormSTNL.description>Pirate un lointain moteur d'origine inconnue pour le corrompre et provoquer une tempête de résurrection dans la zone.\n\nLes zombies relevés par cette condition rejoignent la faction du lanceur.</VPE_CrimsonStormSTNL.description>
+  <VPE_Deadlife_WorkerShambler_CrimsonBuff_STNL.description>Amélioration des serviteurs de résurrection : les serviteurs infligent désormais la nécrose de poussière en causant des dégâts au corps à corps ; la nécrose de poussière augmente peu à peu si elle n'est pas soignée. Si l'infecté meurt, il ressuscite en zombie et combat pour la faction de ce psycaste.\n\nDe plus, les serviteurs qui meurent pendant que ce passif est actif libèrent un nuage de poussière de résurrection écarlate, qui provoque une accumulation de nécrose de poussière chez les créatures proches.</VPE_Deadlife_WorkerShambler_CrimsonBuff_STNL.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
-  <VPE_CrimsonStormSTNL.jobReportString>Utilise la capacité : {0}</VPE_CrimsonStormSTNL.jobReportString>
+  <VPE_Deadlife_WorkerShambler_CrimsonBuff_STNL.jobReportString>Utilise la capacité : {0}</VPE_Deadlife_WorkerShambler_CrimsonBuff_STNL.jobReportString>
 
 </LanguageData>

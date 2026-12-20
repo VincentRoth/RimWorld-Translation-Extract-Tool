@@ -1,13 +1,16 @@
 ﻿Mod : Generally More Research [ferny.generallymoreresearch]  — version jeu 1.7
-Entrées defs : 140, Keyed : 0
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Milk Pipe Network, Dubs Skylights, [sbz] Cryogenic Tank, White Noise, Shuttle Dock, Dryads & Gauranlen Trees Reworked, Bioform Matrix, Vanilla Chemfuel Expanded, Vanilla Brewing Expanded, Vanilla Recycling Expanded, Vanilla Trading Expanded, Vanilla Furniture Expanded, Vanilla Furniture Expanded - Spacer Module, Vanilla Factions Expanded - Medieval 2, T's Conversion Staff, RimJoust, Dynamic Effects Forge, Uranium Buffer Pipe Network (Formerly: VQE Generator - Pipe Network Compat), Dark Psychic Rituals: The Following, Vanilla Factions Expanded - Tribals, Epochs - Pyrinth, Vanilla Vehicles Expanded
-Note : Defs du mod : 134 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 6
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 132 entrées en plus du mod seul
+Entrées defs : 144, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Milk Pipe Network, Dubs Skylights, [sbz] Cryogenic Tank, White Noise, Shuttle Dock, T's Samurai Faction, Dryads & Gauranlen Trees Reworked, BioReactor (Continued), Bioform Matrix, Vanilla Chemfuel Expanded, Vanilla Brewing Expanded, Vanilla Recycling Expanded, Vanilla Trading Expanded, Vanilla Furniture Expanded, Vanilla Furniture Expanded - Spacer Module, Vanilla Factions Expanded - Medieval 2, T's Conversion Staff, RimJoust, Dynamic Effects Forge, Rimbody, Consistent Text, Uranium Buffer Pipe Network (Formerly: VQE Generator - Pipe Network Compat), Vanilla Factions Expanded - Deserters, Dark Psychic Rituals: The Following, Vanilla Factions Expanded - Tribals, Epochs - Pyrinth, Vanilla Vehicles Expanded
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 1
+Note :   touché : Noble and Psycaster Furniture [morton.nobleandpsycasterfurniture] (1 def(s), xpath : MortonNatureShrine_Tiny)
+Note : Defs du mod : 136 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 8
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 136 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-   140  ResearchProjectDef
+   144  ResearchProjectDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
   Giddy-Up 2 - Continued/BiotechOffsets.xml: GiddyUp.PatchOperationDrawingOffset
@@ -18,6 +21,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 == Types de def introuvables (DLL absente ?) ==
   AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vbrewe) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementDef (mod vanillaexpanded.vbrewe) : type introuvable, repli sur les champs usuels
+  AdaptiveStorage.GraphicsDef (mod maux36.rimbody) : type introuvable, repli sur les champs usuels
 
 == Avertissements ==
   Passes « toutes conditions sauf » limitées à 12 : Vanilla Chemfuel Expanded (vanillaexpanded.vchemfuele) et les suivants non essayés

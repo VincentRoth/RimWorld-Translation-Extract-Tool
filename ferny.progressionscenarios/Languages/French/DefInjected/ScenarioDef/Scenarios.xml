@@ -14,12 +14,12 @@
   <IndustrialMeteorShower.description>Une lune voisine se désagrège et projette des blocs de roche sur la surface de la planète. En levant les yeux au ciel, vous ravalez votre angoisse existentielle et acceptez votre nouvelle réalité. Le temps presse.</IndustrialMeteorShower.description>
 
   <!-- EN: Meteor Showers -->
-  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label si scenario.name est vide, avant l'injection) -->
   <!-- Auto (même texte que label de la def) : à relire -->
   <IndustrialMeteorShower.scenario.name>Pluies de météorites</IndustrialMeteorShower.scenario.name>
 
   <!-- EN: A nearby moon is breaking apart, hurling chunks of rock onto the planet's surface. As you look into the sky, you stow your existensial dread and come to terms with your new reality. The clock is ticking. -->
-  <!-- Contexte: Description d'un sous-élément de la def (infobulle) | Texte absent du XML : description affichée dans la liste des scénarios (ScenarioDef.PostLoad copie description avant l'injection) -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) | Texte absent du XML : description affichée dans la liste des scénarios (ScenarioDef.PostLoad copie description si scenario.description est vide, avant l'injection) -->
   <!-- Auto (même texte que description de la def) : à relire -->
   <IndustrialMeteorShower.scenario.description>Une lune voisine se désagrège et projette des blocs de roche sur la surface de la planète. En levant les yeux au ciel, vous ravalez votre angoisse existentielle et acceptez votre nouvelle réalité. Le temps presse.</IndustrialMeteorShower.scenario.description>
 
@@ -36,15 +36,13 @@
   <TribalMeteorShower.description>Une lune voisine se désagrège et projette des blocs de roche sur la surface de la planète. En levant les yeux au ciel, vous ravalez votre angoisse existentielle et acceptez votre nouvelle réalité. Le temps presse.</TribalMeteorShower.description>
 
   <!-- EN: Meteor Showers -->
-  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label si scenario.name est vide, avant l'injection) -->
   <!-- Auto (même texte que label de la def) : à relire -->
   <TribalMeteorShower.scenario.name>Pluies de météorites</TribalMeteorShower.scenario.name>
 
   <!-- EN: A nearby moon is breaking apart, hurling chunks of rock onto the planet's surface. As you look into the sky, you stow your existensial dread and come to terms with your new reality. The clock is ticking. -->
-  <!-- Contexte: Description d'un sous-élément de la def (infobulle) | Texte absent du XML : description affichée dans la liste des scénarios (ScenarioDef.PostLoad copie description avant l'injection) -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) | Texte absent du XML : description affichée dans la liste des scénarios (ScenarioDef.PostLoad copie description si scenario.description est vide, avant l'injection) -->
   <!-- Auto (même texte que description de la def) : à relire -->
   <TribalMeteorShower.scenario.description>Une lune voisine se désagrège et projette des blocs de roche sur la surface de la planète. En levant les yeux au ciel, vous ravalez votre angoisse existentielle et acceptez votre nouvelle réalité. Le temps presse.</TribalMeteorShower.scenario.description>
-
-  <!-- OBSOLETE (clé disparue de l'extraction) : <IndustrialMeteorShower.scenario.parts.GameStartDialog.textKey>GameStartDialog</IndustrialMeteorShower.scenario.parts.GameStartDialog.textKey> EN: GameStartDialog -->
 
 </LanguageData>

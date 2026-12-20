@@ -1,25 +1,33 @@
 ﻿Mod : Progression: Gravship [ferny.progressiongravship]  — version jeu 1.7
-Entrées defs : 54, Keyed : 0
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Progression: Scenarios, Vanilla Gravship Expanded - Chapter 1, Vanilla Gravship Expanded - Chapter 2, [sbz] Gravship Storage, Dubs Bad Hygiene
+Entrées defs : 133, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Progression: Scenarios, Vanilla Gravship Expanded - Chapter 1, Vanilla Gravship Expanded - Chapter 2, ReBuild: Doors and Corners, Salvage Gravlock, Gravship Captain Set, Gravship Fleet, [sbz] Gravship Storage, Dubs Bad Hygiene, Progression: Furniture
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 1
 Note :   touché : ProgressionLESS: Gravship [cruesoe.progressionlessgravship] (1 def(s), xpath : Ferny_GravshipSpacers)
-Note : Defs du mod : 47 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 7
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 47 entrées en plus du mod seul
+Note : Defs du mod : 117 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 16
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 126 entrées en plus du mod seul
 Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-    47  ResearchProjectDef
+   126  ResearchProjectDef
      7  FactionDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
   Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
+  ReBuild: Doors and Corners/Options_Patches_Doors.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Options_Patches_Floor.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/TerrainDef[@Name="RB_TileGrateMetalBase" or defName="RB_SterileGrateTile"]/pathCost
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationRadioButtons
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[defName="RB_OverwallArmor"]/statBases/MaxHitPoints
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ReBuildDoorsAndCorners.ReBuild_DiagonalWallToggles
+  ReBuild: Doors and Corners/Anomaly-Toggleable-Patches.xml: ModSettingsFramework.PatchOperationModOption
 
 == Types de def introuvables (DLL absente ?) ==
   VSE.Expertise.ExpertiseDef (mod vanillaexpanded.gravship) : type introuvable, repli sur les champs usuels
   VanillaRacesExpandedInsector.GenelineGeneDef (mod vanillaexpanded.gravship2) : type introuvable, repli sur les champs usuels
   VFEInsectoids.InsectWaveDef (mod vanillaexpanded.gravship2) : type introuvable, repli sur les champs usuels
+  VFETribals.TribalResearchProjectDef (mod ferny.progressionfurniture) : type introuvable, repli sur les champs usuels
+  ReplaceLib.ReplacerDef (mod ferny.progressionfurniture) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
        2  BackstoryCategoryFilter.categories
@@ -34,3 +42,4 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VFEI2_TurretBase (def ThingDef/VFEI2_Siegeworm)
   ParentName introuvable : VFEI2_ThumperBase (def ThingDef/VFEI2_Thumper_Nullipede)
   ParentName introuvable : VFEI2_PherocoreBase (def ThingDef/VFEI2_PherocoreExo)
+  Passes « toutes conditions sauf » limitées à 12 : Progression: Furniture (ferny.progressionfurniture) et les suivants non essayés

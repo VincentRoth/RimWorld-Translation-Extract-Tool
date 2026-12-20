@@ -12,7 +12,7 @@
   <LostTribe.label>Tribu développée</LostTribe.label>
 
   <!-- EN: Developed Tribe -->
-  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label si scenario.name est vide, avant l'injection) -->
   <!-- FR du jeu de base : Tribu Perdue -->
   <!-- Auto (même texte que label de la def) : à relire -->
   <LostTribe.scenario.name>Tribu développée</LostTribe.scenario.name>
@@ -26,7 +26,7 @@
   <VFEE_NewFamily.label>Manoir assiégé</VFEE_NewFamily.label>
 
   <!-- EN: Ambushed Manor -->
-  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label si scenario.name est vide, avant l'injection) -->
   <!-- Auto (même texte que label de la def) : à relire -->
   <VFEE_NewFamily.scenario.name>Manoir assiégé</VFEE_NewFamily.scenario.name>
 
@@ -47,31 +47,9 @@
   <VFED_NewSafehaven.label>Cellule de déserteurs</VFED_NewSafehaven.label>
 
   <!-- EN: Desertion Cell -->
-  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label si scenario.name est vide, avant l'injection) -->
   <!-- Auto (même texte que label de la def) : à relire -->
   <VFED_NewSafehaven.scenario.name>Cellule de déserteurs</VFED_NewSafehaven.scenario.name>
-
-  <!-- EN: A gathering of nobility with a grand purpose. A somewhat wealthy Neolithic experience. -->
-  <VFEC_NewEmpire.scenario.summary>Une assemblée de nobles animée d'un grand dessein. Une expérience néolithique plutôt aisée.</VFEC_NewEmpire.scenario.summary>
-
-  <!-- EN: Ambitious Senators -->
-  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
-  <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <VFEC_NewEmpire.label>Sénateurs ambitieux</VFEC_NewEmpire.label>
-
-  <!-- EN: Ambitious Senators -->
-  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
-  <!-- Auto (même texte que label de la def) : à relire -->
-  <VFEC_NewEmpire.scenario.name>Sénateurs ambitieux</VFEC_NewEmpire.scenario.name>
-
-  <!-- EN: Abandoned Factory -->
-  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
-  <!-- Limite: ~25 car. (EN: 17) max=25 -->
-  <VFE_TheLoneScavenger.label>Usine abandonnée</VFE_TheLoneScavenger.label>
-
-  <!-- EN: Abandoned Factory -->
-  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
-  <VFE_TheLoneScavenger.scenario.name>Usine abandonnée</VFE_TheLoneScavenger.scenario.name>
 
   <!-- EN: A group of peasants, rebelling against oppressing knights. -->
   <VFEM2_NewKingdom.scenario.summary>Un groupe de paysans en révolte contre des chevaliers oppresseurs.</VFEM2_NewKingdom.scenario.summary>
@@ -82,8 +60,30 @@
   <VFEM2_NewKingdom.label>La Révolution</VFEM2_NewKingdom.label>
 
   <!-- EN: The Revolution -->
-  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label si scenario.name est vide, avant l'injection) -->
   <!-- Auto (même texte que label de la def) : à relire -->
   <VFEM2_NewKingdom.scenario.name>La Révolution</VFEM2_NewKingdom.scenario.name>
+
+  <!-- EN: A gathering of nobility with a grand purpose. A somewhat wealthy Neolithic experience. -->
+  <VFEC_NewEmpire.scenario.summary>Une assemblée de nobles animée d'un grand dessein. Une expérience néolithique plutôt aisée.</VFEC_NewEmpire.scenario.summary>
+
+  <!-- EN: Ambitious Senators -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <VFEC_NewEmpire.label>Sénateurs ambitieux</VFEC_NewEmpire.label>
+
+  <!-- EN: Ambitious Senators -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label si scenario.name est vide, avant l'injection) -->
+  <!-- Auto (même texte que label de la def) : à relire -->
+  <VFEC_NewEmpire.scenario.name>Sénateurs ambitieux</VFEC_NewEmpire.scenario.name>
+
+  <!-- EN: Abandoned Factory -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <VFE_TheLoneScavenger.label>Usine abandonnée</VFE_TheLoneScavenger.label>
+
+  <!-- EN: Abandoned Factory -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label si scenario.name est vide, avant l'injection) -->
+  <VFE_TheLoneScavenger.scenario.name>Usine abandonnée</VFE_TheLoneScavenger.scenario.name>
 
 </LanguageData>

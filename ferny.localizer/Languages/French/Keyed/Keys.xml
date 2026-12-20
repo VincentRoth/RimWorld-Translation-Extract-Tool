@@ -1,0 +1,239 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Localize mod list -->
+  <Localizer_LocalizeModList>Copier la liste de mods en local</Localizer_LocalizeModList>
+
+  <!-- EN: Are you sure you would like to localize your modlist? This will create a local version of all existing workshop content to prevent further updates. You can update this localization any time or remove it. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <Localizer_LocalizeModListConfirm>Voulez-vous vraiment copier votre liste de mods en local ? Cela crée une copie locale de tout le contenu actuel du Workshop pour empêcher les mises à jour ultérieures. Vous pourrez mettre à jour cette copie locale ou la supprimer à tout moment.</Localizer_LocalizeModListConfirm>
+
+  <!-- EN: Save new localized instance -->
+  <Localizer_SaveNewLocalizedInstance>Enregistrer une nouvelle instance locale</Localizer_SaveNewLocalizedInstance>
+
+  <!-- EN: Load localized instance -->
+  <Localizer_LoadLocalizedInstance>Charger une instance locale</Localizer_LoadLocalizedInstance>
+
+  <!-- EN: Update localized instance -->
+  <Localizer_UpdateLocalizedInstance>Mettre à jour l'instance locale</Localizer_UpdateLocalizedInstance>
+
+  <!-- EN: Switch back to live mods -->
+  <Localizer_SwapOutLiveMods>Revenir aux mods du Workshop</Localizer_SwapOutLiveMods>
+
+  <!-- EN: Disable all localization -->
+  <Localizer_DisableAllLocalization>Désactiver toutes les copies locales</Localizer_DisableAllLocalization>
+
+  <!-- EN: Are you sure you want to disable and delete all localized instances? This action cannot be undone. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <Localizer_DisableAllLocalizationConfirm>Voulez-vous vraiment désactiver et supprimer toutes les instances locales ? Cette action est irréversible.</Localizer_DisableAllLocalizationConfirm>
+
+  <!-- EN: Copy from current localization -->
+  <Localizer_CopyFromCurrentLocalization>Copier depuis l'instance locale actuelle</Localizer_CopyFromCurrentLocalization>
+
+  <!-- EN: Localize all enabled mods -->
+  <Localizer_LocalizeAllEnabledMods>Copier en local tous les mods activés</Localizer_LocalizeAllEnabledMods>
+
+  <!-- EN: Localize only non-localized enabled mods -->
+  <Localizer_LocalizeEnabledNonLocalizedMods>Copier en local seulement les mods activés pas encore copiés</Localizer_LocalizeEnabledNonLocalizedMods>
+
+  <!-- EN: Localize all workshop mods -->
+  <Localizer_LocalizeAllWorkshopMods>Copier en local tous les mods du Workshop</Localizer_LocalizeAllWorkshopMods>
+
+  <!-- EN: Created localized instance '{0}'. -->
+  <!-- Conserver tels quels : {0} -->
+  <Localizer_LocalizationComplete>Instance locale « {0} » créée.</Localizer_LocalizationComplete>
+
+  <!-- EN: Loaded localized instance '{0}'. -->
+  <!-- Conserver tels quels : {0} -->
+  <Localizer_LocalizationLoaded>Instance locale « {0} » chargée.</Localizer_LocalizationLoaded>
+
+  <!-- EN: Updated localized instance '{0}'. -->
+  <!-- Conserver tels quels : {0} -->
+  <Localizer_LocalizationUpdated>Instance locale « {0} » mise à jour.</Localizer_LocalizationUpdated>
+
+  <!-- EN: All localizations deleted. -->
+  <Localizer_LocalizationDisabled>Toutes les copies locales ont été supprimées.</Localizer_LocalizationDisabled>
+
+  <!-- EN: Swapped {0} mod(s) between local and workshop counterparts. -->
+  <!-- Conserver tels quels : {0} -->
+  <Localizer_SwappedModsCount>Mods échangés entre leur version locale et celle du Workshop : {0}.</Localizer_SwappedModsCount>
+
+  <!-- EN: Localizing workshop mods -->
+  <Localizer_LocalizeProgress>Copie locale des mods du Workshop</Localizer_LocalizeProgress>
+
+  <!-- EN: Switching localized instance -->
+  <Localizer_SwapInstanceProgress>Changement d'instance locale</Localizer_SwapInstanceProgress>
+
+  <!-- EN: Copying localized instance -->
+  <Localizer_CopyInstanceProgress>Copie de l'instance locale</Localizer_CopyInstanceProgress>
+
+  <!-- EN: Updating localized instance -->
+  <Localizer_UpdateInstanceProgress>Mise à jour de l'instance locale</Localizer_UpdateInstanceProgress>
+
+  <!-- EN: Removing localized instances -->
+  <Localizer_DisableAllProgress>Suppression des instances locales</Localizer_DisableAllProgress>
+
+  <!-- EN: Swapping to live workshop versions -->
+  <Localizer_SwapLiveModsProgress>Retour aux versions du Workshop</Localizer_SwapLiveModsProgress>
+
+  <!-- EN: Preparing mod list -->
+  <Localizer_PreparingModList>Préparation de la liste de mods</Localizer_PreparingModList>
+
+  <!-- EN: Clearing the previous instance -->
+  <Localizer_ClearingInstance>Nettoyage de l'instance précédente</Localizer_ClearingInstance>
+
+  <!-- EN: Created: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <Localizer_InstanceCreated>Créée : {0}</Localizer_InstanceCreated>
+
+  <!-- EN: Updated: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <Localizer_InstanceUpdated>Mise à jour : {0}</Localizer_InstanceUpdated>
+
+  <!-- EN: Reloading mod list -->
+  <Localizer_ReloadProgress>Rechargement de la liste de mods</Localizer_ReloadProgress>
+
+  <!-- EN: Reload the mod list: re-reads every About.xml and picks up mods installed since this menu was opened. -->
+  <!-- Contexte: Infobulle -->
+  <Localizer_ReloadModListTip>Recharger la liste de mods : relit chaque About.xml et prend en compte les mods installés depuis l'ouverture de ce menu.</Localizer_ReloadModListTip>
+
+  <!-- EN: Mod list reloaded. -->
+  <Localizer_ModListReloaded>Liste de mods rechargée.</Localizer_ModListReloaded>
+
+  <!-- EN: Name localized folders after mods -->
+  <Localizer_UseModNameFolders>Nommer les dossiers locaux d'après les mods</Localizer_UseModNameFolders>
+
+  <!-- EN: When on, each mod copied into a localized instance gets a folder named after the mod instead of its numeric Steam Workshop ID. Mods sharing a name get the workshop ID appended. -->
+  <!-- Contexte: Infobulle -->
+  <Localizer_UseModNameFoldersTip>Si activé, chaque mod copié dans une instance locale reçoit un dossier au nom du mod au lieu de son identifiant numérique du Workshop Steam. Les mods de même nom reçoivent en plus leur identifiant Workshop.</Localizer_UseModNameFoldersTip>
+
+  <!-- EN: This only affects folders created from now on. Existing localized instances keep the folder names they already have until you update or recreate them. -->
+  <Localizer_UseModNameFoldersNote>Ne concerne que les dossiers créés à partir de maintenant. Les instances locales existantes gardent leurs noms de dossiers jusqu'à ce que vous les mettiez à jour ou les recréiez.</Localizer_UseModNameFoldersNote>
+
+  <!-- EN: Localized -->
+  <Localizer_LocalizedSource>Local</Localizer_LocalizedSource>
+
+  <!-- EN: Delete this localized instance -->
+  <Localizer_DeleteThisInstance>Supprimer cette instance locale</Localizer_DeleteThisInstance>
+
+  <!-- EN: Cannot delete the active localized instance. Disable localization or load another instance first. -->
+  <Localizer_CantDeleteActiveInstance>Impossible de supprimer l'instance locale active. Désactivez d'abord les copies locales ou chargez une autre instance.</Localizer_CantDeleteActiveInstance>
+
+  <!-- EN: Update -->
+  <Localizer_Update>Mettre à jour</Localizer_Update>
+
+  <!-- EN: Choose what to include in '{0}' -->
+  <!-- Conserver tels quels : {0} -->
+  <Localizer_ChooseScope>Choisissez le contenu à inclure dans « {0} »</Localizer_ChooseScope>
+
+  <!-- EN: Are you sure you want to overwrite '{0}'? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <Localizer_ConfirmOverwrite>Voulez-vous vraiment écraser « {0} » ?</Localizer_ConfirmOverwrite>
+
+  <!-- EN: Cancelling... -->
+  <Localizer_Cancelling>Annulation...</Localizer_Cancelling>
+
+  <!-- EN: Action cancelled. -->
+  <Localizer_Cancelled>Action annulée.</Localizer_Cancelled>
+
+  <!-- EN: Skipped {0} mod(s) that already exist as independent local copies: -->
+  <!-- Conserver tels quels : {0} -->
+  <Localizer_SkippedLocalMods>Mods ignorés car déjà présents sous forme de copies locales indépendantes ({0}) :</Localizer_SkippedLocalMods>
+
+  <!-- EN: Independent local copy of '{0}' detected alongside its localized version. -->
+  <!-- Conserver tels quels : {0} -->
+  <Localizer_LocalDuplicateWarning>Copie locale indépendante de « {0} » détectée à côté de sa version en instance locale.</Localizer_LocalDuplicateWarning>
+
+  <!-- EN: Update localization of this mod for instance '{0}' -->
+  <!-- Conserver tels quels : {0} -->
+  <Localizer_UpdateModLocalization>Mettre à jour la copie locale de ce mod pour l'instance « {0} »</Localizer_UpdateModLocalization>
+
+  <!-- EN: Copying existing localization -->
+  <Localizer_CopyingExisting>Copie de l'instance locale existante</Localizer_CopyingExisting>
+
+  <!-- EN: {0} {1} / {2} -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <Localizer_ProgressFormat>{0} {1} / {2}</Localizer_ProgressFormat>
+
+  <!-- EN: ~{0} left -->
+  <!-- Conserver tels quels : {0} -->
+  <Localizer_TimeRemaining>Encore ~{0}</Localizer_TimeRemaining>
+
+  <!-- EN: No Steam Workshop version found for this mod. -->
+  <Localizer_NoSteamVersionFound>Aucune version du Workshop Steam trouvée pour ce mod.</Localizer_NoSteamVersionFound>
+
+  <!-- EN: Updated localization of '{0}' in instance '{1}'. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Localizer_ModUpdated>Copie locale de « {0} » mise à jour dans l'instance « {1} ».</Localizer_ModUpdated>
+
+  <!-- EN: Log early language-worker creation -->
+  <Localizer_LogLanguageWorker>Journaliser la création anticipée du gestionnaire de langue</Localizer_LogLanguageWorker>
+
+  <!-- EN: Diagnostic. Writes a warning with a stack trace if anything creates the language worker before the real language metadata has loaded, naming the mod responsible. Leave off for normal play. -->
+  <!-- Contexte: Infobulle -->
+  <Localizer_LogLanguageWorkerTip>Diagnostic. Écrit un avertissement avec la pile d'appels si quelque chose crée le gestionnaire de langue avant le chargement des vraies métadonnées de langue, en nommant le mod responsable. À laisser désactivé en jeu normal.</Localizer_LogLanguageWorkerTip>
+
+  <!-- EN: Instancing (optional) -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Localizer_OfflineInstanceTitle>Instance (facultatif)</Localizer_OfflineInstanceTitle>
+
+  <!-- EN: If this is a game save you are interested in investing in over a long period of time with an increased level of security, you might consider creating a localized instance of your game content. This ensures that updates do not effect your game save. -->
+  <Localizer_OfflineInstanceBody>Si vous comptez investir longtemps dans cette partie et voulez davantage de sécurité, vous pouvez créer une instance locale de votre contenu de jeu. Les mises à jour n'affecteront alors pas votre sauvegarde.</Localizer_OfflineInstanceBody>
+
+  <!-- EN: Notice: This also prevents you from potentially receiving critical bugfixes or new content. -->
+  <Localizer_OfflineInstanceNotice>Attention : vous ne recevrez plus non plus d'éventuels correctifs importants ni de nouveau contenu.</Localizer_OfflineInstanceNotice>
+
+  <!-- EN: Continue -->
+  <Localizer_OfflineInstanceContinue>Continuer</Localizer_OfflineInstanceContinue>
+
+  <!-- EN: Offer an offline instance when starting a new game -->
+  <Localizer_OfferInstanceOnNewGame>Proposer une instance hors ligne en début de partie</Localizer_OfferInstanceOnNewGame>
+
+  <!-- EN: Adds a page to the new-game flow, after planet generation, offering to freeze your current mod content into a localized instance for that save. -->
+  <!-- Contexte: Infobulle -->
+  <Localizer_OfferInstanceOnNewGameTip>Ajoute une page à la création d'une partie, après la génération de la planète, qui propose de figer votre contenu de mods actuel dans une instance locale pour cette sauvegarde.</Localizer_OfferInstanceOnNewGameTip>
+
+  <!-- EN: Allow updates -->
+  <Localizer_OfflineInstanceAllowUpdates>Autoriser les mises à jour</Localizer_OfflineInstanceAllowUpdates>
+
+  <!-- EN: You will receive updates to your currently installed game content, including bug fixes and improvements. -->
+  <!-- Contexte: Description / infobulle -->
+  <Localizer_OfflineInstanceAllowUpdatesDesc>Vous recevrez les mises à jour du contenu de jeu installé, dont les corrections de bogues et les améliorations.</Localizer_OfflineInstanceAllowUpdatesDesc>
+
+  <!-- EN: Offline instance -->
+  <Localizer_OfflineInstanceOffline>Instance hors ligne</Localizer_OfflineInstanceOffline>
+
+  <!-- EN: You will have the exact same files every time you launch your game, for increased save file security. -->
+  <!-- Contexte: Description / infobulle -->
+  <Localizer_OfflineInstanceOfflineDesc>Vous aurez exactement les mêmes fichiers à chaque lancement du jeu, pour une sauvegarde plus sûre.</Localizer_OfflineInstanceOfflineDesc>
+
+  <!-- EN: You are already localized under instance '{0}' -->
+  <!-- Conserver tels quels : {0} -->
+  <Localizer_OfflineInstanceAlready>Vous utilisez déjà l'instance locale « {0} »</Localizer_OfflineInstanceAlready>
+
+  <!-- EN: If you would like to change instances, go to the mods menu and click save/load modlist. -->
+  <!-- Contexte: Description / infobulle -->
+  <Localizer_OfflineInstanceAlreadyDesc>Pour changer d'instance, allez dans le menu des mods et cliquez sur « Enregistrer/charger la liste de mods ».</Localizer_OfflineInstanceAlreadyDesc>
+
+  <!-- EN: This can also be done in the mods menu at any time. -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <Localizer_OfflineInstanceModsMenuNote>Vous pouvez aussi le faire à tout moment dans le menu des mods.</Localizer_OfflineInstanceModsMenuNote>
+
+  <!-- EN: RECOMMENDED -->
+  <Localizer_Recommended>RECOMMANDÉ</Localizer_Recommended>
+
+  <!-- EN: You will now name your localized instance. You can configure this, disable localization, or create new instances later in the mods menu under "Save/load mod list" -->
+  <Localizer_OfflineInstanceNamingNotice>Vous allez maintenant nommer votre instance locale. Vous pourrez la configurer, désactiver les copies locales ou créer de nouvelles instances plus tard dans le menu des mods, sous « Enregistrer/charger la liste de mods »</Localizer_OfflineInstanceNamingNotice>
+
+  <!-- EN: Cleaning up -->
+  <Localizer_FinalizeCleanup>Nettoyage</Localizer_FinalizeCleanup>
+
+  <!-- EN: Rebuilding mod list (this can take a while) -->
+  <Localizer_FinalizeRebuildingModList>Reconstruction de la liste de mods (cela peut prendre un moment)</Localizer_FinalizeRebuildingModList>
+
+  <!-- EN: Applying changes -->
+  <Localizer_FinalizeApplying>Application des modifications</Localizer_FinalizeApplying>
+
+</LanguageData>

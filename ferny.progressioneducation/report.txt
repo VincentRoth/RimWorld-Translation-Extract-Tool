@@ -1,6 +1,6 @@
 ﻿Mod : Progression: Education [ferny.progressioneducation]  — version jeu 1.7
 Entrées defs : 156, Keyed : 188
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Ancient urban ruins, Vanilla Cooking Expanded - Haute, Vanilla Cooking Expanded - Sushi, Vanilla Brewing Expanded, Vanilla Cooking Expanded, Vanilla Gravship Expanded - Chapter 1, Vanilla Gravship Expanded - Chapter 2, Vanilla Furniture Expanded - Farming, Vanilla Furniture Expanded - Production, Vanilla Factions Expanded - Tribals, Progression: Agriculture, Vanilla Furniture Expanded, Vanilla Factions Expanded - Medieval 2, Vanilla Weapons Expanded, Vanilla Cooking Expanded - Bakery, Vanilla Factions Expanded - Pirates, Progression: Scenarios, Vanilla Psycasts Expanded, Vanilla Quests Expanded - Ancients, Vanilla Factions Expanded - Settlers, Vanilla Vehicles Expanded, Giddy-Up 2 - Continued, Vehicle Framework, Progression: Furniture
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Ancient urban ruins, Medieval Overhaul, Vanilla Cooking Expanded - Haute, Vanilla Cooking Expanded - Sushi, Vanilla Brewing Expanded, Vanilla Cooking Expanded, Vanilla Gravship Expanded - Chapter 1, Vanilla Gravship Expanded - Chapter 2, Vanilla Furniture Expanded - Farming, Vanilla Furniture Expanded - Production, Vanilla Factions Expanded - Tribals, Progression: Agriculture, Vanilla Furniture Expanded, Vanilla Factions Expanded - Medieval 2, Vanilla Weapons Expanded, Vanilla Cooking Expanded - Bakery, Vanilla Factions Expanded - Pirates, Progression: Scenarios, Mythic Ages: Megafauna Bestiary, Vanilla Psycasts Expanded, Vanilla Quests Expanded - Ancients, Roo's Satyr and Faun Xenotypes Expanded, T's Samurai Faction, Vanilla Factions Expanded - Settlers, The Rimfather, Vanilla Vehicles Expanded, Giddy-Up 2 - Continued, Vehicle Framework, Progression: Furniture
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 3
 Note :   touché : [DG]Wall Mounted Function Furniture [wallmounted.functionfurniture] (1 def(s), xpath : WMFF_WallMountedBlackboard)
 Note :   touché : ProgressionLESS: Education [cruesoe.progressionlesseducation] (1 def(s), xpath : RoyalCrib)
@@ -28,6 +28,23 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Ancient urban ruins/InventoryStockGroup.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
   Ancient urban ruins/PatchesReplace.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
   Ancient urban ruins/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Medieval Overhaul/Chemfuel_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Component_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ChemfuelMilkable.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ClothChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_LeatherChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MealRetexture.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MetalChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_NoFuelForTorches.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveExostrider.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveHornets.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveJunk.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_SlopDispenser.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_VanillaMineables.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_WoodChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/SetName_Ideology_Buildings.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Schematics.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
   Progression: Agriculture/regrowth medieval overhaul patch.xml: MedievalOverhaul.PatchOperation_ToggleSettings
   Giddy-Up 2 - Continued/BiotechOffsets.xml: GiddyUp.PatchOperationDrawingOffset
   Giddy-Up 2 - Continued/CoreOffsets.xml: GiddyUp.PatchOperationDrawingOffset
@@ -62,6 +79,17 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : 556x45mmNATOBase (def ThingDef/Ammo_556x45mmNATO_SSAAP)
   ParentName introuvable : Base556x45mmNATOBullet (def ThingDef/Bullet_556x45mmNATO_SSAAP)
   ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_556x45mmNATO_SSAAP)
+  ParentName introuvable : DBHMosaicBase (def TerrainDef/DankPyon_DBHMosaicClay)
+  ParentName introuvable : BasedWaterTower (def ThingDef/EEG_WaterTowerS)
+  ParentName introuvable : BasedWaterWell (def ThingDef/EGG_AdvancedWell)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_LogBoiler)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_HotWaterTank)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_BurnPit)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_SewageSepticTank)
+  ParentName introuvable : VFEArch_WoodenParquetBase (def TerrainDef/DankPyon_VFEArch_WoodenParquetDarkWood)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/VFEArch_CobblestoneFloorMarble)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/DankPyon_VFEArch_PolishedStoneFloorClay)
+  ParentName introuvable : StoneSlabsBase (def TerrainDef/DankPyon_VFEArch_SlabsClay)
   ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_SealedExoskeleton)
   ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_MicrogravityAdapted)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_AstrofuelSacks)
@@ -73,6 +101,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VFEI2_PherocoreBase (def ThingDef/VFEI2_PherocoreExo)
   ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
   ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEL_Bullet_LaserRifle)
+  ParentName introuvable : FineMetalTileBase (def TerrainDef/DankPyon_VFEArch_FineIronTile)
   Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ResearchProjectDef\Patches_ResearchProjects_2_Electricity.xml
   Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ResearchProjectDef\Patches_ResearchProjects_4_MultiAnalyzer.xml
   Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ResearchProjectDef\Patches_ResearchProjects_Misc.xml

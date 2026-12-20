@@ -1,6 +1,6 @@
 ﻿Mod : ProgressionLESS: Robotics [cruesoe.progressionlessrobotics]  — version jeu 1.7
 Entrées defs : 159, Keyed : 0
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : More Hunter Drones, Extinguisher Drone, Vanilla Quests Expanded - Drone Factory, Alpha Mechs, Apex Mechanoids, Simple Additions: Starfire Boss, Mechanoid Waiter, The Dead Man's Switch, The Dead Man's Switch - Expedition, The Dead Man's Switch - MobileDragoon, The Dead Man's Switch - Synthriada, Better Architect Menu, Progression: Scenarios
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : More Hunter Drones, Extinguisher Drone, Vanilla Quests Expanded - Drone Factory, Alpha Mechs, Apex Mechanoids, Simple Additions: Starfire Boss, Mechanoid Waiter, Surrogate Mechanoid, The Dead Man's Switch, The Dead Man's Switch - Expedition, The Dead Man's Switch - MobileDragoon, The Dead Man's Switch - Synthriada, Better Architect Menu, Progression: Scenarios
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 1
 Note :   touché : Expensive Mechlink [futurplanet.expensivemechlink] (1 def(s), xpath : SubcoreFusing)
 Note : Defs du mod : 97 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 56
@@ -43,6 +43,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 
 == Types de def introuvables (DLL absente ?) ==
   CombatExtended.AmmoSetDef (mod mortis.apexmechanoids) : type introuvable, repli sur les champs usuels
+  Fortified.AerocraftTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.AirDefenseTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.AirDefenseAlertTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.InterceptDebrisProfileDef (mod aoba.framework) : type introuvable, repli sur les champs usuels

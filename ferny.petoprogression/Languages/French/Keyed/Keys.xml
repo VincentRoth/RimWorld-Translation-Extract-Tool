@@ -49,6 +49,25 @@
   <!-- Contexte: Description / infobulle -->
   <PP_MasteryFooterDesc>Peto vous considère comme maître de votre ère si vous survivez au niveau de menace maximal qui lui est attribué.</PP_MasteryFooterDesc>
 
+  <!-- EN: Threat cap easing -->
+  <PP_ThreatCapEasing>Lissage du plafond de menace</PP_ThreatCapEasing>
+
+  <!-- EN: Enable threat cap easing to prevent difficulty spikes on advancement -->
+  <PP_EnableThreatCapEasing>Activer le lissage du plafond de menace pour éviter les pics de difficulté lors d'une progression</PP_EnableThreatCapEasing>
+
+  <!-- EN: Threats to ease over: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PP_EasingThreatCount>Menaces sur lesquelles lisser : {0}</PP_EasingThreatCount>
+
+  <!-- EN: Set to zero, the threat cap jumps to its new value immediately on advancement. -->
+  <!-- Contexte: Description / infobulle -->
+  <PP_ThreatCapEasingDescZero>À zéro, le plafond de menace passe immédiatement à sa nouvelle valeur lors d'une progression.</PP_ThreatCapEasingDescZero>
+
+  <!-- EN: When you advance an era, the threat cap climbs to its new value over the next {0} threats instead of jumping there at once. An era is not mastered while its cap is still easing in. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <PP_ThreatCapEasingDesc>Quand vous passez à une nouvelle ère, le plafond de menace monte jusqu'à sa nouvelle valeur au fil des {0} menaces suivantes au lieu d'y sauter d'un coup. Une ère n'est pas maîtrisée tant que son plafond est encore en cours de lissage.</PP_ThreatCapEasingDesc>
+
   <!-- EN: {0} era mastered -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Conserver tels quels : {0} -->

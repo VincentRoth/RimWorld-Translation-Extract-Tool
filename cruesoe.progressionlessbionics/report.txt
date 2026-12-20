@@ -1,6 +1,6 @@
 ﻿Mod : ProgressionLESS: Bionics [cruesoe.progressionlessbionics]  — version jeu 1.7
 Entrées defs : 253, Keyed : 0
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Integrated Implants, Vanilla Expanded Framework, EBSG Framework, Bionic modularity, Pyrinth Bionics, Chimera Creation (Continued), EPOE-Forked: Royalty DLC expansion, Expanded Prosthetics and Organ Engineering - Forked, Vanilla Races Expanded - Android, Vanilla Genetics Expanded - More Lab Stuff, Vanilla Genetics Expanded, Ushankas Hacking Expansion, Ushankas Glittertech Expansion, Ushankas Biological Warfare, Royalty eye bionic, Alpha Implants, Big and Small - Framework, Bionic modularity - animals, War Crimes Expanded 2 Core (Updated), Vanilla Factions Expanded - Pirates, Vanilla Weapons Expanded - Laser, Vanilla Weapons Expanded - Coilguns, Vanilla Factions Expanded - Empire, Vanilla Weapons Expanded - Non-Lethal, Vanilla Quests Expanded - Cryptoforge, Vanilla Gravship Expanded - Chapter 1, Faction - Orbiters, Altered Carbon 2: ReSleeved, Dubs Bad Hygiene, Epochs - Pyrinth, Alpha Mechs
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Integrated Implants, Vanilla Expanded Framework, EBSG Framework, Bionic modularity, Pyrinth Bionics, Chimera Creation (Continued), EPOE-Forked: Royalty DLC expansion, Expanded Prosthetics and Organ Engineering - Forked, Medieval Overhaul, Vanilla Races Expanded - Android, Vanilla Genetics Expanded - More Lab Stuff, Vanilla Genetics Expanded, Ushankas Hacking Expansion, Ushankas Glittertech Expansion, Ushankas Biological Warfare, Royalty eye bionic, Alpha Implants, Big and Small - Framework, Bionic modularity - animals, War Crimes Expanded 2 Core (Updated), Vanilla Factions Expanded - Pirates, Vanilla Weapons Expanded - Laser, Vanilla Weapons Expanded - Coilguns, Vanilla Factions Expanded - Empire, Vanilla Weapons Expanded - Non-Lethal, Vanilla Quests Expanded - Cryptoforge, Vanilla Gravship Expanded - Chapter 1, Faction - Orbiters, Altered Carbon 2: ReSleeved, Dubs Bad Hygiene, Epochs - Pyrinth, Alpha Mechs
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 4
 Note :   touché : Medical System Expansion 2 [mse2.core] (14 def(s), xpath : FieldHand)
 Note :   touché : Hacking Expansion: Research Overhaul [fire.hacking] (11 def(s), xpath : USH_BasicCybertech)
@@ -27,6 +27,23 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Chimera Creation (Continued)/AddNamesForInheritance.xml: AnomalyAllies.Misc.PatchOperationAddNameOrReplaceAllUses  xpath=Defs/ThinkTreeDef[defName="Animal"]
   Chimera Creation (Continued)/AddNamesForInheritance.xml: AnomalyAllies.Misc.PatchOperationAddNameOrReplaceAllUses  xpath=Defs/ThinkTreeDef[defName="AnimalConstant"][1]
   Chimera Creation (Continued)/AddNamesForInheritance.xml: AnomalyAllies.Misc.PatchOperationAddNameOrReplaceAllUses  xpath=Defs/HediffDef[defName="MeatHunger"]
+  Medieval Overhaul/Chemfuel_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Component_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ChemfuelMilkable.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ClothChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_LeatherChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MealRetexture.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MetalChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_NoFuelForTorches.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveExostrider.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveHornets.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveJunk.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_SlopDispenser.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_VanillaMineables.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_WoodChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/SetName_Ideology_Buildings.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Schematics.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
   Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_General
   Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_SleeveGrowing
   Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_EditStack
@@ -56,6 +73,10 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : ChimeraKind (def PawnKindDef/AnAl_ChimeraTame)
   ParentName introuvable : AnimalThinkTree (def ThinkTreeDef/AnAl_ChimeraTame)
   ParentName introuvable : AnimalConstantThinkTree (def ThinkTreeDef/AnAl_ChimeraTameConstant)
+  ParentName introuvable : VFEArch_WoodenParquetBase (def TerrainDef/DankPyon_VFEArch_WoodenParquetDarkWood)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/VFEArch_CobblestoneFloorMarble)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/DankPyon_VFEArch_PolishedStoneFloorClay)
+  ParentName introuvable : StoneSlabsBase (def TerrainDef/DankPyon_VFEArch_SlabsClay)
   ParentName introuvable : RB_ResearchPapersBase (def ThingDef/RB_ResearchPapersBaseGenetic)
   ParentName introuvable : RB_BeeBase (def ThingDef/RB_OrganicBeeBase)
   ParentName introuvable : RB_BeeBase (def ThingDef/RB_CattleBeeBase)
@@ -105,6 +126,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Fireworm)
   ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Siegebreaker)
   ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Siegebreaker)
+  ParentName introuvable : FineMetalTileBase (def TerrainDef/DankPyon_VFEArch_FineIronTile)
   Passes « toutes conditions sauf » limitées à 12 : Ushankas Glittertech Expansion (ushanka.glittertechexpansion) et les suivants non essayés
   ParentName introuvable : EPIA_RecipeUpgradeAdvanced (def RecipeDef/CreateAdvancedBionicEye)
   ParentName introuvable : EPIA_RecipeUpgradeAdvanced (def RecipeDef/CreateAdvancedBionicSpine)

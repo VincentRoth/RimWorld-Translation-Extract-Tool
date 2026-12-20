@@ -1,0 +1,956 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Select an awareness style -->
+  <SS_SelectAwarenessStyle>Choisissez un style de perception</SS_SelectAwarenessStyle>
+
+  <!-- EN: Limited awareness -->
+  <SS_LimitedAwareness>Perception limitée</SS_LimitedAwareness>
+
+  <!-- EN: You know what your colonists know. Threats are discovered through surveillance systems or lookouts. Immersive and challenging. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_LimitedAwarenessDesc>Vous savez ce que savent vos colons. Les menaces sont découvertes grâce aux systèmes de surveillance ou aux guetteurs. Immersif et exigeant.</SS_LimitedAwarenessDesc>
+
+  <!-- EN: Area omniscience -->
+  <SS_AreaOmniscience>Omniscience locale</SS_AreaOmniscience>
+
+  <!-- EN: You know more than your colonists. All local information is easily found, and events are omnisciently conveyed to you. The classic experience. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_AreaOmniscienceDesc>Vous en savez plus que vos colons. Toutes les informations locales sont faciles à trouver et les événements vous sont transmis de façon omnisciente. L'expérience classique.</SS_AreaOmniscienceDesc>
+
+  <!-- EN: Use ping system -->
+  <SS_PingSystemMode>Utiliser les marqueurs</SS_PingSystemMode>
+
+  <!-- EN: Decides when jumping to a location or selecting something you cannot see drops a ping instead of moving the camera. With limited awareness and character mode active, director mode jumps normally. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_PingSystemModeDesc>Détermine quand le fait d'aller à un emplacement ou de sélectionner quelque chose que vous ne voyez pas pose un marqueur au lieu de déplacer la caméra. Avec la perception limitée et le mode personnage actifs, la vue directeur se déplace normalement.</SS_PingSystemModeDesc>
+
+  <!-- EN: Always -->
+  <SS_PingSystemAlways>Toujours</SS_PingSystemAlways>
+
+  <!-- EN: With limited awareness active -->
+  <SS_PingSystemLimited>Avec la perception limitée active</SS_PingSystemLimited>
+
+  <!-- EN: With limited awareness and character mode active -->
+  <SS_PingSystemLimitedCharacter>Avec la perception limitée et le mode personnage actifs</SS_PingSystemLimitedCharacter>
+
+  <!-- EN: Ping location -->
+  <SS_PingLocation>Marquer l'emplacement</SS_PingLocation>
+
+  <!-- EN: Awareness settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <SS_AwarenessSettings>Paramètres de perception</SS_AwarenessSettings>
+
+  <!-- EN: Surveillance cameras -->
+  <SS_SurveillanceCameras>Caméras de surveillance</SS_SurveillanceCameras>
+
+  <!-- EN: View camera feeds -->
+  <SS_ViewCameraFeeds>Consulter les caméras</SS_ViewCameraFeeds>
+
+  <!-- EN: Access feed -->
+  <SS_AccessFeed>Accéder au flux</SS_AccessFeed>
+
+  <!-- EN: No operational cameras linked -->
+  <SS_NoCamerasLinked>Aucune caméra opérationnelle reliée</SS_NoCamerasLinked>
+
+  <!-- EN: Monitor surveillance station -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <SS_MonitorSurveillanceStation>Surveiller depuis le poste de surveillance</SS_MonitorSurveillanceStation>
+
+  <!-- EN: Feed active (monitored) -->
+  <SS_CameraMonitored>Flux actif (surveillé)</SS_CameraMonitored>
+
+  <!-- EN: Feed inactive (unmonitored) -->
+  <SS_CameraUnmonitored>Flux inactif (non surveillé)</SS_CameraUnmonitored>
+
+  <!-- EN: Man watchtower -->
+  <SS_ManWatchtower>Occuper la tour de guet</SS_ManWatchtower>
+
+  <!-- EN: Sentry on duty -->
+  <SS_WatchtowerManned>Sentinelle en poste</SS_WatchtowerManned>
+
+  <!-- EN: Unmanned -->
+  <SS_WatchtowerUnmanned>Inoccupée</SS_WatchtowerUnmanned>
+
+  <!-- EN: Cannot use the walkie-talkie: unable to talk. -->
+  <SS_WalkieCannotTalk>Impossible d'utiliser le talkie-walkie : incapable de parler.</SS_WalkieCannotTalk>
+
+  <!-- EN: Use walkie talkie -->
+  <SS_UseWalkie>Utiliser le talkie-walkie</SS_UseWalkie>
+
+  <!-- EN: Radio a colonist who is carrying a walkie talkie and see through their eyes. The camera follows them until you stop. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_UseWalkieDesc>Appeler par radio un colon équipé d'un talkie-walkie et voir à travers ses yeux. La caméra le suit jusqu'à ce que vous arrêtiez.</SS_UseWalkieDesc>
+
+  <!-- EN: Give orders to {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_GiveOrdersTo>Donner des ordres à {0}</SS_GiveOrdersTo>
+
+  <!-- EN: No other colonists are carrying a walkie talkie. -->
+  <SS_NoWalkieContacts>Aucun autre colon ne porte de talkie-walkie.</SS_NoWalkieContacts>
+
+  <!-- EN: Stop using walkie -->
+  <SS_StopUsingWalkie>Ranger le talkie-walkie</SS_StopUsingWalkie>
+
+  <!-- EN: Stop viewing -->
+  <SS_StopViewing>Arrêter de regarder</SS_StopViewing>
+
+  <!-- EN: Sound blowhorn -->
+  <SS_BlowSignalHorn>Sonner du cor</SS_BlowSignalHorn>
+
+  <!-- EN: Sound the blowhorn to alert the entire colony to danger. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_BlowSignalHornDesc>Sonner du cor pour alerter toute la colonie d'un danger.</SS_BlowSignalHornDesc>
+
+  <!-- EN: Resting -->
+  <SS_SignalHornCooldown>Au repos</SS_SignalHornCooldown>
+
+  <!-- EN: Signal horn sounded -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <SS_SignalHornLetterLabel>Cor d'alarme sonné</SS_SignalHornLetterLabel>
+
+  <!-- EN: {0} has sounded the signal horn! -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_SignalHornLetterText>{0} a sonné du cor d'alarme !</SS_SignalHornLetterText>
+
+  <!-- EN: Priority -->
+  <SS_TabPriority>Priorité</SS_TabPriority>
+
+  <!-- EN: Hostile spotted -->
+  <SS_HostileSpotted>Ennemi repéré</SS_HostileSpotted>
+
+  <!-- EN: {0} has reported spotting a hostile ({1}) over the radio. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <SS_HostileSpottedDesc>{0} a signalé par radio avoir repéré un ennemi ({1}).</SS_HostileSpottedDesc>
+
+  <!-- EN: {0} has reported spotting a hostile ({1}) in person. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <SS_HostileSpottedInPersonDesc>{0} a signalé en personne avoir repéré un ennemi ({1}).</SS_HostileSpottedInPersonDesc>
+
+  <!-- EN: Access feeds -->
+  <SS_AccessFeedsRemote>Accéder aux flux</SS_AccessFeedsRemote>
+
+  <!-- EN: Connect to a local surveillance router to view camera feeds remotely. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_AccessFeedsRemoteDesc>Se connecter à un routeur de surveillance local pour consulter les caméras à distance.</SS_AccessFeedsRemoteDesc>
+
+  <!-- EN: No operational surveillance router found on the network. -->
+  <SS_NoSurveillanceRouter>Aucun routeur de surveillance opérationnel sur le réseau.</SS_NoSurveillanceRouter>
+
+  <!-- EN: Start monitoring -->
+  <SS_UseRemoteSurveillanceDevice>Commencer la surveillance</SS_UseRemoteSurveillanceDevice>
+
+  <!-- EN: Link device to router -->
+  <SS_LinkDeviceToRouter>Relier l'appareil au routeur</SS_LinkDeviceToRouter>
+
+  <!-- EN: This device has not been linked to a router. Select this colonist and right-click a router to link it. -->
+  <SS_DeviceNotLinked>Cet appareil n'est relié à aucun routeur. Sélectionnez ce colon et faites un clic droit sur un routeur pour l'y relier.</SS_DeviceNotLinked>
+
+  <!-- EN: The linked surveillance router is offline. -->
+  <SS_LinkedRouterOffline>Le routeur de surveillance relié est hors ligne.</SS_LinkedRouterOffline>
+
+  <!-- EN: Stop monitoring -->
+  <SS_AbortMonitoring>Arrêter la surveillance</SS_AbortMonitoring>
+
+  <!-- EN: Stop monitoring the surveillance feeds through the linked router. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_AbortMonitoringDesc>Arrêter de surveiller les flux vidéo par le routeur relié.</SS_AbortMonitoringDesc>
+
+  <!-- EN: Group nearby threat reports -->
+  <SS_GroupThreatReports>Regrouper les signalements proches</SS_GroupThreatReports>
+
+  <!-- EN: When several colonists spot the same group of hostiles, only the first report sends a letter and pauses the game. Later sightings near an already-reported threat still show a ping but no extra letter. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_GroupThreatReportsDesc>Quand plusieurs colons repèrent le même groupe d'ennemis, seul le premier signalement envoie une lettre et met le jeu en pause. Les repérages suivants près d'une menace déjà signalée posent encore un marqueur, mais sans nouvelle lettre.</SS_GroupThreatReportsDesc>
+
+  <!-- EN: Hide colonist bar in authentic mode -->
+  <SS_HideColonistBar>Masquer la barre des colons en mode authentique</SS_HideColonistBar>
+
+  <!-- EN: While limited awareness is active in authentic mode, hide the colonist bar and its toggle button in the play settings. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_HideColonistBarDesc>Quand la perception limitée est active en mode authentique, masque la barre des colons et son bouton d'affichage dans les paramètres de jeu.</SS_HideColonistBarDesc>
+
+  <!-- EN: Push alarm trigger -->
+  <SS_PushAlarm>Appuyer sur le bouton d'alerte</SS_PushAlarm>
+
+  <!-- EN: Reset alarm trigger -->
+  <SS_ResetAlarm>Réarmer le bouton d'alerte</SS_ResetAlarm>
+
+  <!-- EN: Link to (select multiple) -->
+  <SS_LinkAlarmBuilding>Relier à (sélection multiple)</SS_LinkAlarmBuilding>
+
+  <!-- EN: Link this alarm trigger to electric lights, power switches, or loudspeakers. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_LinkAlarmBuildingDesc>Relier ce bouton d'alerte à des lampes électriques, des interrupteurs ou des haut-parleurs.</SS_LinkAlarmBuildingDesc>
+
+  <!-- EN: Linked {0} to alarm system. -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_LinkedToAlarm>{0} relié au système d'alarme.</SS_LinkedToAlarm>
+
+  <!-- EN: Unlinked {0} from alarm system. -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_UnlinkedFromAlarm>{0} détaché du système d'alarme.</SS_UnlinkedFromAlarm>
+
+  <!-- EN: Radar operational (minimap telemetry online) -->
+  <SS_RadarActive>Radar opérationnel (télémétrie de la minicarte en ligne)</SS_RadarActive>
+
+  <!-- EN: Colony radar is unpowered or missing. Minimap offline. -->
+  <SS_RadarOffline>Le radar de la colonie est absent ou non alimenté. Minicarte hors ligne.</SS_RadarOffline>
+
+  <!-- EN: Discuss diplomatic relations -->
+  <SS_ConverseWithScout>Discuter des relations diplomatiques</SS_ConverseWithScout>
+
+  <!-- EN: A diplomatic scout from {0} named {1} has arrived to verify relations and reports of colony conduct. -->
+  <!-- Contexte: Texte de dialogue -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <SS_FriendlyScoutsDialogIntro>Un éclaireur diplomatique de {0} nommé {1} est arrivé pour vérifier les relations et les rapports sur la conduite de la colonie.</SS_FriendlyScoutsDialogIntro>
+
+  <!-- EN: Provide truth on colony actions (+10 goodwill, apply debts) -->
+  <SS_ProvideTruth>Dire la vérité sur les actions de la colonie (+10 de bonne volonté, régler les dettes)</SS_ProvideTruth>
+
+  <!-- EN: Conceal wrongdoing and lie ({0} success chance) -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_LieToScouts>Dissimuler les méfaits et mentir ({0} de chances de réussite)</SS_LieToScouts>
+
+  <!-- EN: Diplomatic scouts from {0} were ignored and reported negative conduct. -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_ScoutsIgnored>Les éclaireurs diplomatiques de {0} ont été ignorés et ont rapporté une mauvaise conduite.</SS_ScoutsIgnored>
+
+  <!-- EN: Enemy scouts from {0} have finished reconnaissance and have exited with intelligence on your colony. -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_EnemyScoutsFinished>Les éclaireurs ennemis de {0} ont terminé leur reconnaissance et sont repartis avec des renseignements sur votre colonie.</SS_EnemyScoutsFinished>
+
+  <!-- EN: Diplomatic scouts from {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <SS_LetterFriendlyScoutsLabel>Éclaireurs diplomatiques de {0}</SS_LetterFriendlyScoutsLabel>
+
+  <!-- EN: A scouting party from {0} has arrived to check on colony conduct and relations. A negotiator can provide them with intelligence. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_LetterFriendlyScoutsText>Un groupe d'éclaireurs de {0} est arrivé pour vérifier la conduite de la colonie et ses relations. Un négociateur peut leur fournir des renseignements.</SS_LetterFriendlyScoutsText>
+
+  <!-- EN: Scouting party from {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <SS_LetterEnemyScoutsLabel>Éclaireurs de {0}</SS_LetterEnemyScoutsLabel>
+
+  <!-- EN: Scouts from {0} have arrived at the edge of your settlement to observe your colony's prosperity and potential unwanted activity. They will observe for a while then leave. They can be intercepted, but be warned that this can cause retaliation. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_LetterEnemyScoutsText>Des éclaireurs de {0} sont arrivés en bordure de votre colonie pour observer sa prospérité et d'éventuelles activités indésirables. Ils observeront un moment puis repartiront. Ils peuvent être interceptés, mais attention : cela peut provoquer des représailles.</SS_LetterEnemyScoutsText>
+
+  <!-- EN: Spies from {0} have finished observing your colony and have left with intelligence on you. -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_SpyScoutsFinished>Les espions de {0} ont fini d'observer votre colonie et sont repartis avec des renseignements sur vous.</SS_SpyScoutsFinished>
+
+  <!-- EN: Spies from {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <SS_LetterSpyScoutsLabel>Espions de {0}</SS_LetterSpyScoutsLabel>
+
+  <!-- EN: A small party from {0} has arrived at the edge of your settlement. They have not come to talk: they are quietly observing your colony's wealth and defenses while still on friendly terms with you. They will watch for a while then leave. They can be intercepted, but harming them will cost you goodwill with {0}. The better your relations with a faction, the more likely it is to send open diplomats instead of spies. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_LetterSpyScoutsText>Un petit groupe de {0} est arrivé en bordure de votre colonie. Ils ne sont pas venus parler : tout en restant en bons termes avec vous, ils observent discrètement les richesses et les défenses de votre colonie. Ils observeront un moment puis repartiront. Ils peuvent être interceptés, mais leur faire du mal vous coûtera de la bonne volonté auprès de {0}. Meilleures sont vos relations avec une faction, plus elle a de chances d'envoyer des diplomates à visage découvert plutôt que des espions.</SS_LetterSpyScoutsText>
+
+  <!-- EN: Retaliation party from {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <SS_LetterRetaliationLabel>Représailles de {0}</SS_LetterRetaliationLabel>
+
+  <!-- EN: After their previous scouting party failed, {0} has sent another larger scouting party determined to discern the ongoings of this settlement. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_LetterRetaliationText>Après l'échec de leur précédent groupe d'éclaireurs, {0} a envoyé un groupe plus nombreux, bien décidé à découvrir ce qui se passe dans cette colonie.</SS_LetterRetaliationText>
+
+  <!-- EN: Provided intelligence to diplomatic scouts from {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_ScoutsTruthProvided>Renseignements fournis aux éclaireurs diplomatiques de {0}.</SS_ScoutsTruthProvided>
+
+  <!-- EN: Successfully deceived diplomatic scouts from {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_ScoutsLieSuccess>Les éclaireurs diplomatiques de {0} ont été dupés avec succès.</SS_ScoutsLieSuccess>
+
+  <!-- EN: Diplomatic scouts from {0} discovered your deception. -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_ScoutsLieCaught>Les éclaireurs diplomatiques de {0} ont découvert votre tromperie.</SS_ScoutsLieCaught>
+
+  <!-- EN: Colony animals unfog instead of reporting -->
+  <SS_AnimalsUnfog>Les animaux de la colonie lèvent le brouillard au lieu de signaler</SS_AnimalsUnfog>
+
+  <!-- EN: All colony animals reveal the map around them, like colonists do, instead of reporting hostiles. Their report setting is hidden. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_AnimalsUnfogDesc>Tous les animaux de la colonie révèlent la carte autour d'eux, comme les colons, au lieu de signaler les ennemis. Leur réglage de signalement est masqué.</SS_AnimalsUnfogDesc>
+
+  <!-- EN: Colony mechanoids unfog instead of reporting -->
+  <SS_MechsUnfog>Les mécanoïdes de la colonie lèvent le brouillard au lieu de signaler</SS_MechsUnfog>
+
+  <!-- EN: All linked colony mechanoids reveal the map around them, like colonists do, instead of reporting hostiles. Their report setting is hidden. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_MechsUnfogDesc>Tous les mécanoïdes liés de la colonie révèlent la carte autour d'eux, comme les colons, au lieu de signaler les ennemis. Leur réglage de signalement est masqué.</SS_MechsUnfogDesc>
+
+  <!-- EN: Enable scouts/diplomatic information system -->
+  <SS_EnableScouts>Activer le système d'éclaireurs et d'informations diplomatiques</SS_EnableScouts>
+
+  <!-- EN: Limit viewing maps while player character is not present -->
+  <SS_LimitViewingMaps>Limiter l'affichage des cartes où le personnage du joueur est absent</SS_LimitViewingMaps>
+
+  <!-- EN: Announce visits/raids regardless of awareness setting -->
+  <SS_AnnounceVisits>Annoncer les visites et les raids quel que soit le réglage de perception</SS_AnnounceVisits>
+
+  <!-- EN: Enable alert system while in director mode -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <SS_EnableAlertInDirector>Activer le système d'alerte en vue directeur</SS_EnableAlertInDirector>
+
+  <!-- EN: Friendly scout frequency -->
+  <SS_FriendlyScoutFrequency>Fréquence des éclaireurs amicaux</SS_FriendlyScoutFrequency>
+
+  <!-- EN: Hostile scout frequency -->
+  <SS_HostileScoutFrequency>Fréquence des éclaireurs hostiles</SS_HostileScoutFrequency>
+
+  <!-- EN: Relations hit on being caught lying -->
+  <SS_RelationsLiePenalty>Perte de relations en cas de mensonge découvert</SS_RelationsLiePenalty>
+
+  <!-- EN: Relations hit on ignoring sharing information -->
+  <SS_RelationsIgnorePenalty>Perte de relations en cas de refus de partager les informations</SS_RelationsIgnorePenalty>
+
+  <!-- EN: Relations boost on sharing information -->
+  <SS_RelationsTruthBoost>Gain de relations en cas de partage des informations</SS_RelationsTruthBoost>
+
+  <!-- EN: Pursuit:\n{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_GuardStance>Poursuite :\n{0}</SS_GuardStance>
+
+  <!-- EN: Hold -->
+  <SS_StanceHold>Tenir</SS_StanceHold>
+
+  <!-- EN: Defend -->
+  <SS_StanceDefend>Défendre</SS_StanceDefend>
+
+  <!-- EN: Pursue -->
+  <SS_StancePursue>Poursuivre</SS_StancePursue>
+
+  <!-- EN: Stay close to the duty and only fight hostiles within {0} tiles of it. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_StanceHoldDesc>Rester près du poste et ne combattre que les ennemis à {0} cases ou moins.</SS_StanceHoldDesc>
+
+  <!-- EN: Fight hostiles within {0} tiles of the duty, then return. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_StanceDefendDesc>Combattre les ennemis à {0} cases ou moins du poste, puis y revenir.</SS_StanceDefendDesc>
+
+  <!-- EN: Chase hostiles up to {0} tiles away from the duty before returning. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_StancePursueDesc>Poursuivre les ennemis jusqu'à {0} cases du poste avant d'y revenir.</SS_StancePursueDesc>
+
+  <!-- EN: Rename spot -->
+  <SS_RenamePost>Renommer le poste</SS_RenamePost>
+
+  <!-- EN: Give this guard spot a name. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_RenamePostDesc>Donner un nom à ce poste de garde.</SS_RenamePostDesc>
+
+  <!-- EN: No guards assigned. -->
+  <SS_PostUnmanned>Aucun garde assigné.</SS_PostUnmanned>
+
+  <!-- EN: Assigned: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_PostMannedBy>Assigné : {0}</SS_PostMannedBy>
+
+  <!-- EN: Route {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_RouteDefaultName>Ronde {0}</SS_RouteDefaultName>
+
+  <!-- EN: Route:\n{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_WaypointRoute>Ronde :\n{0}</SS_WaypointRoute>
+
+  <!-- EN: Move the selected waypoints to another route, or start a new one. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_WaypointRouteDesc>Déplacer les points sélectionnés vers une autre ronde ou en créer une nouvelle.</SS_WaypointRouteDesc>
+
+  <!-- EN: New route -->
+  <SS_NewRoute>Nouvelle ronde</SS_NewRoute>
+
+  <!-- EN: Rename route -->
+  <SS_RenameRoute>Renommer la ronde</SS_RenameRoute>
+
+  <!-- EN: Give this patrol route a name. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_RenameRouteDesc>Donner un nom à cette ronde.</SS_RenameRouteDesc>
+
+  <!-- EN: Visit earlier -->
+  <SS_WaypointEarlier>Passer plus tôt</SS_WaypointEarlier>
+
+  <!-- EN: Move this waypoint one step earlier in the route. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_WaypointEarlierDesc>Avancer ce point d'une étape dans la ronde.</SS_WaypointEarlierDesc>
+
+  <!-- EN: Visit later -->
+  <SS_WaypointLater>Passer plus tard</SS_WaypointLater>
+
+  <!-- EN: Move this waypoint one step later in the route. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_WaypointLaterDesc>Reculer ce point d'une étape dans la ronde.</SS_WaypointLaterDesc>
+
+  <!-- EN: Linger:\n{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_WaypointDwell>Attente :\n{0}</SS_WaypointDwell>
+
+  <!-- EN: How long a patrolling guard waits at this waypoint before moving on. Click to cycle. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_WaypointDwellDesc>Temps pendant lequel un garde en ronde attend à ce point avant de repartir. Cliquez pour changer.</SS_WaypointDwellDesc>
+
+  <!-- EN: Mode: loop -->
+  <SS_RouteModeLoop>Mode : boucle</SS_RouteModeLoop>
+
+  <!-- EN: Mode: back and forth -->
+  <SS_RouteModePingPong>Mode : aller-retour</SS_RouteModePingPong>
+
+  <!-- EN: Loop returns from the last waypoint to the first. Back and forth walks the route in reverse. Click to switch. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_RouteModeDesc>En boucle, le garde revient du dernier point au premier. En aller-retour, il parcourt la ronde en sens inverse. Cliquez pour changer.</SS_RouteModeDesc>
+
+  <!-- EN: Select route -->
+  <SS_SelectRoute>Sélectionner la ronde</SS_SelectRoute>
+
+  <!-- EN: Select every waypoint on this route. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_SelectRouteDesc>Sélectionner tous les points de cette ronde.</SS_SelectRouteDesc>
+
+  <!-- EN: {0}: stop {1} of {2}, linger {3} -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <SS_WaypointInspect>{0} : étape {1} sur {2}, attente {3}</SS_WaypointInspect>
+
+  <!-- EN: Keep watch -->
+  <SS_KeepWatch>Faire le guet</SS_KeepWatch>
+
+  <!-- EN: Whether this animal carries out its guard duty. Turn off to pause it without losing the assignment. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_KeepWatchDesc>Indique si cet animal assure son service de garde. Désactivez pour le suspendre sans perdre l'affectation.</SS_KeepWatchDesc>
+
+  <!-- EN: Alert response: {0}\nClick to change how this animal reacts when it spots a hostile. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_AlertResponseTooltip>Réaction d'alerte : {0}\nCliquez pour changer la réaction de cet animal quand il repère un ennemi.</SS_AlertResponseTooltip>
+
+  <!-- EN: Alert response:\n{0} -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_AlertResponse>Réaction d'alerte :\n{0}</SS_AlertResponse>
+
+  <!-- EN: How this animal reacts when spotting a hostile. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_AlertResponseDesc>Réaction de cet animal quand il repère un ennemi.</SS_AlertResponseDesc>
+
+  <!-- EN: Report to handler -->
+  <SS_ReportToHandler>Prévenir son dresseur</SS_ReportToHandler>
+
+  <!-- EN: Use alarm trigger -->
+  <SS_UseAlarmTrigger>Utiliser le bouton d'alerte</SS_UseAlarmTrigger>
+
+  <!-- EN: Hostile spotted! -->
+  <SS_HostileSpottedMote>Ennemi repéré !</SS_HostileSpottedMote>
+
+  <!-- EN: None -->
+  <SS_None>Aucune</SS_None>
+
+  <!-- EN: Report in person -->
+  <SS_ReportInPerson>Signaler en personne</SS_ReportInPerson>
+
+  <!-- EN: Report via walkie -->
+  <SS_ReportViaRadio>Signaler par talkie-walkie</SS_ReportViaRadio>
+
+  <!-- EN: Report via button -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <SS_ReportViaButton>Signaler par bouton</SS_ReportViaButton>
+
+  <!-- EN: Do not report -->
+  <SS_ReportDoNotReport>Ne pas signaler</SS_ReportDoNotReport>
+
+  <!-- EN: Threat report reaction: {0} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_ThreatReportReactionDesc>Réaction au signalement de menace : {0}</SS_ThreatReportReactionDesc>
+
+  <!-- EN: {0} could not find an operational alarm trigger to push. -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_NoAlarmTriggerFound>{0} n'a trouvé aucun bouton d'alerte opérationnel sur lequel appuyer.</SS_NoAlarmTriggerFound>
+
+  <!-- EN: Name -->
+  <SS_Name>Nom</SS_Name>
+
+  <!-- EN: Already linked to an existing tablet -->
+  <SS_AlreadyLinkedToTablet>Déjà reliée à une tablette</SS_AlreadyLinkedToTablet>
+
+  <!-- EN: Use binoculars -->
+  <SS_UseBinoculars>Utiliser les jumelles</SS_UseBinoculars>
+
+  <!-- EN: Raise the binoculars and scan the distance. The camera is freed to roam the map at any range, but you will only see a small circle around it, and only where this pawn has a clear line of sight. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_UseBinocularsDesc>Lever les jumelles et scruter l'horizon. La caméra peut parcourir librement la carte à n'importe quelle distance, mais vous ne voyez qu'un petit cercle autour d'elle, et seulement là où ce personnage a une ligne de vue dégagée.</SS_UseBinocularsDesc>
+
+  <!-- EN: Lower binoculars -->
+  <SS_StopUsingBinoculars>Baisser les jumelles</SS_StopUsingBinoculars>
+
+  <!-- EN: Stop looking through the binoculars and return to normal view. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_StopUsingBinocularsDesc>Arrêter de regarder dans les jumelles et revenir à la vue normale.</SS_StopUsingBinocularsDesc>
+
+  <!-- EN: Cannot use binoculars right now. -->
+  <SS_BinocularsUnusable>Impossible d'utiliser les jumelles pour le moment.</SS_BinocularsUnusable>
+
+  <!-- EN: Binoculars only do something under limited awareness. -->
+  <SS_BinocularsNeedsLimitedAwareness>Les jumelles n'ont d'effet qu'en perception limitée.</SS_BinocularsNeedsLimitedAwareness>
+
+  <!-- EN: Use spyglass -->
+  <SS_UseTelescope>Utiliser la longue-vue</SS_UseTelescope>
+
+  <!-- EN: Peer through the spyglass. The camera is freed to roam the map at any range, but you will only see a tight pinhole around it, and only where this pawn has a clear line of sight. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_UseTelescopeDesc>Regarder dans la longue-vue. La caméra peut parcourir librement la carte à n'importe quelle distance, mais vous ne voyez qu'un minuscule cercle autour d'elle, et seulement là où ce personnage a une ligne de vue dégagée.</SS_UseTelescopeDesc>
+
+  <!-- EN: Lower spyglass -->
+  <SS_StopUsingTelescope>Baisser la longue-vue</SS_StopUsingTelescope>
+
+  <!-- EN: Stop looking through the spyglass and return to normal view. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_StopUsingTelescopeDesc>Arrêter de regarder dans la longue-vue et revenir à la vue normale.</SS_StopUsingTelescopeDesc>
+
+  <!-- EN: Cannot use spyglass right now. -->
+  <SS_TelescopeUnusable>Impossible d'utiliser la longue-vue pour le moment.</SS_TelescopeUnusable>
+
+  <!-- EN: Spyglass only does something under limited awareness. -->
+  <SS_TelescopeNeedsLimitedAwareness>La longue-vue n'a d'effet qu'en perception limitée.</SS_TelescopeNeedsLimitedAwareness>
+
+  <!-- EN: Prioritize guarding {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_PrioritizeGuarding>Garder {0} en priorité</SS_PrioritizeGuarding>
+
+  <!-- EN: guarding -->
+  <SS_GuardDutyJob>garde</SS_GuardDutyJob>
+
+  <!-- EN: Assign guards -->
+  <SS_AssignGuards>Assigner des gardes</SS_AssignGuards>
+
+  <!-- EN: Choose which guards are assigned here. Guards can hold several assignments at once and work through them by priority. Up to {0} guards. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_AssignGuardsDesc>Choisir les gardes assignés ici. Un garde peut avoir plusieurs affectations à la fois et les traite selon leur priorité. Jusqu'à {0} gardes.</SS_AssignGuardsDesc>
+
+  <!-- EN: Choose which guards walk this patrol route. Guards can hold several assignments at once and work through them by priority. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_AssignPatrolDesc>Choisir les gardes qui parcourent cette ronde. Un garde peut avoir plusieurs affectations à la fois et les traite selon leur priorité.</SS_AssignPatrolDesc>
+
+  <!-- EN: Hide -->
+  <SS_HideVisual>Masquer</SS_HideVisual>
+
+  <!-- EN: Hide the marker graphic for this guard post. Right-click to hide or show every one on the map. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_HideVisualDesc>Masquer le marqueur de ce poste de garde. Clic droit pour masquer ou afficher tous ceux de la carte.</SS_HideVisualDesc>
+
+  <!-- EN: guard spots -->
+  <SS_GuardSpots>postes de garde</SS_GuardSpots>
+
+  <!-- EN: patrol routes -->
+  <SS_PatrolRoutes>rondes</SS_PatrolRoutes>
+
+  <!-- EN: Hide all {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_HideAll>Masquer tous les {0}</SS_HideAll>
+
+  <!-- EN: Show all {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_ShowAll>Afficher tous les {0}</SS_ShowAll>
+
+  <!-- EN: Nobody is patrolling here. -->
+  <SS_RouteUnmanned>Personne ne fait cette ronde.</SS_RouteUnmanned>
+
+  <!-- EN: Patrolled by: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_RouteMannedBy>Ronde faite par : {0}</SS_RouteMannedBy>
+
+  <!-- EN: Assign {0} as {1}'s bodyguard -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <SS_AssignBodyguard>Assigner {0} comme garde du corps de {1}</SS_AssignBodyguard>
+
+  <!-- EN: Unassign {0} as {1}'s bodyguard -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <SS_UnassignBodyguard>Retirer {0} comme garde du corps de {1}</SS_UnassignBodyguard>
+
+  <!-- EN: {0} selected pawns -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_SelectedGuards>{0} personnages sélectionnés</SS_SelectedGuards>
+
+  <!-- EN: Pursuit -->
+  <SS_TabBehavior>Poursuite</SS_TabBehavior>
+
+  <!-- EN: Limited awareness -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <SS_FogStyleTitle>Perception limitée</SS_FogStyleTitle>
+
+  <!-- EN: Hardcore mode -->
+  <SS_FogHardcore>Mode extrême</SS_FogHardcore>
+
+  <!-- EN: The custom fog style can only be turned on in RimWorld 1.7. Hardcore fog is used instead. -->
+  <SS_FogShaderWarning>Le style de brouillard personnalisé n'est disponible que dans RimWorld 1.7. Le brouillard extrême est utilisé à la place.</SS_FogShaderWarning>
+
+  <!-- EN: Unseen ground is covered in solid darkness. Turn this off to see a muted, blurred view of the real map beneath the fog. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_FogHardcoreDesc>Le terrain non visible est recouvert d'une obscurité totale. Désactivez pour voir sous le brouillard une vue atténuée et floue de la carte réelle.</SS_FogHardcoreDesc>
+
+  <!-- EN: Pawns visible in the fog -->
+  <SS_FogPawnsVisible>Personnages visibles dans le brouillard</SS_FogPawnsVisible>
+
+  <!-- EN: Show pawns standing in fogged areas, blurred and dimmed along with the rest of the map. When off, pawns in fogged areas are hidden until you see them. Needs hardcore fog off. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_FogPawnsVisibleDesc>Affiche les personnages qui se trouvent dans les zones de brouillard, flous et assombris comme le reste de la carte. Désactivé, ils restent cachés jusqu'à ce que vous les voyiez. Nécessite le brouillard extrême désactivé.</SS_FogPawnsVisibleDesc>
+
+  <!-- EN: The sliders only apply when hardcore fog is off. -->
+  <SS_FogSlidersLocked>Les curseurs ne s'appliquent que si le brouillard extrême est désactivé.</SS_FogSlidersLocked>
+
+  <!-- EN: The fog shader could not be loaded in this game version, so the fog stays hardcore. -->
+  <SS_FogShaderUnavailable>Le shader de brouillard n'a pas pu être chargé dans cette version du jeu : le brouillard reste en mode extrême.</SS_FogShaderUnavailable>
+
+  <!-- EN: Blur -->
+  <SS_FogBlur>Flou</SS_FogBlur>
+
+  <!-- EN: How blurred the map looks under the fog, in cells. Scales with zoom. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_FogBlurDesc>Intensité du flou de la carte sous le brouillard, en cases. Varie avec le zoom.</SS_FogBlurDesc>
+
+  <!-- EN: Contrast -->
+  <SS_FogContrast>Contraste</SS_FogContrast>
+
+  <!-- EN: How strongly light and dark areas under the fog are pushed apart. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_FogContrastDesc>Écart entre les zones claires et sombres sous le brouillard.</SS_FogContrastDesc>
+
+  <!-- EN: Saturation -->
+  <SS_FogSaturation>Saturation</SS_FogSaturation>
+
+  <!-- EN: How much color survives under the fog. Zero is black and white. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_FogSaturationDesc>Quantité de couleur conservée sous le brouillard. Zéro donne du noir et blanc.</SS_FogSaturationDesc>
+
+  <!-- EN: Brightness -->
+  <SS_FogBrightness>Luminosité</SS_FogBrightness>
+
+  <!-- EN: How bright the map looks under the fog. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_FogBrightnessDesc>Luminosité de la carte sous le brouillard.</SS_FogBrightnessDesc>
+
+  <!-- EN: Utilize hardcore fog for undiscovered areas -->
+  <SS_FogHardcoreUndiscovered>Brouillard extrême pour les zones inexplorées</SS_FogHardcoreUndiscovered>
+
+  <!-- EN: Ground you have never seen stays covered in solid darkness. Only areas you have already seen get the blurred view of the real map. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_FogHardcoreUndiscoveredDesc>Le terrain que vous n'avez jamais vu reste recouvert d'une obscurité totale. Seules les zones déjà vues ont droit à la vue floue de la carte réelle.</SS_FogHardcoreUndiscoveredDesc>
+
+  <!-- EN: Select things in the fog -->
+  <SS_FogSelectInFog>Sélectionner dans le brouillard</SS_FogSelectInFog>
+
+  <!-- EN: Lets you click on buildings and other things standing in fogged areas. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_FogSelectInFogDesc>Permet de cliquer sur les bâtiments et autres éléments situés dans les zones de brouillard.</SS_FogSelectInFogDesc>
+
+  <!-- EN: Sight distance -->
+  <SS_FogSightDistance>Distance de vue</SS_FogSightDistance>
+
+  <!-- EN: Global multiplier for how far colonists, mechs, cameras and watchtowers can see. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_FogSightDistanceDesc>Multiplicateur global de la distance de vue des colons, mécas, caméras et tours de guet.</SS_FogSightDistanceDesc>
+
+  <!-- EN: Reset to defaults -->
+  <SS_FogReset>Valeurs par défaut</SS_FogReset>
+
+  <!-- EN: Preview -->
+  <SS_FogPreview>Aperçu</SS_FogPreview>
+
+  <!-- EN: The clear area is what your colonists can see. Everything outside it is fogged with the settings on the left. -->
+  <SS_FogPreviewCaption>La zone dégagée correspond à ce que voient vos colons. Tout le reste est couvert de brouillard selon les réglages de gauche.</SS_FogPreviewCaption>
+
+  <!-- EN: Dismiss ping -->
+  <SS_PingDismiss>Retirer le marqueur</SS_PingDismiss>
+
+  <!-- EN: Report to mechanitor -->
+  <SS_ReportToMechanitor>Prévenir son méchanitor</SS_ReportToMechanitor>
+
+  <!-- EN: Threat response: {0}\nClick to change how this mechanoid alerts its mechanitor when it spots a hostile. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_MechAlertResponseTooltip>Réaction à une menace : {0}\nCliquez pour changer la façon dont ce mécanoïde alerte son méchanitor quand il repère un ennemi.</SS_MechAlertResponseTooltip>
+
+  <!-- EN: {0} has digitally alerted its mechanitor to a hostile ({1}). -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <SS_HostileSpottedMechDesc>{0} a alerté numériquement son méchanitor de la présence d'un ennemi ({1}).</SS_HostileSpottedMechDesc>
+
+  <!-- EN: Deconstruct video cables -->
+  <SS_DeconstructVideoCables>Déconstruire les câbles vidéo</SS_DeconstructVideoCables>
+
+  <!-- EN: Whether this mechanoid carries out its guard duty. Turn off to pause it without losing the assignment. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_KeepWatchMechDesc>Indique si ce mécanoïde assure son service de garde. Désactivez pour le suspendre sans perdre l'affectation.</SS_KeepWatchMechDesc>
+
+  <!-- EN: Show weapon -->
+  <SS_ShowWeapon>Montrer l'arme</SS_ShowWeapon>
+
+  <!-- EN: Whether guards on this duty hold out their weapons while on duty, as if drafted. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_ShowWeaponDesc>Indique si les gardes de ce poste tiennent leur arme en main pendant leur service, comme s'ils étaient mobilisés.</SS_ShowWeaponDesc>
+
+  <!-- EN: Save preset -->
+  <SS_FogSavePreset>Enregistrer le préréglage</SS_FogSavePreset>
+
+  <!-- EN: Load preset -->
+  <SS_FogLoadPreset>Charger un préréglage</SS_FogLoadPreset>
+
+  <!-- EN: Delete this fog preset -->
+  <SS_DeleteFogPreset>Supprimer ce préréglage de brouillard</SS_DeleteFogPreset>
+
+  <!-- EN: General -->
+  <SS_TabGeneral>Général</SS_TabGeneral>
+
+  <!-- EN: Companions -->
+  <SS_TabCompanions>Compagnons</SS_TabCompanions>
+
+  <!-- EN: Scouts -->
+  <SS_TabScouts>Éclaireurs</SS_TabScouts>
+
+  <!-- EN: Reset to default... -->
+  <SS_ResetToDefault>Réinitialiser...</SS_ResetToDefault>
+
+  <!-- EN: Reset {0} tab -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_ResetThisTab>Réinitialiser l'onglet {0}</SS_ResetThisTab>
+
+  <!-- EN: Reset all settings -->
+  <SS_ResetAll>Réinitialiser tous les paramètres</SS_ResetAll>
+
+  <!-- EN: Reset every Surveillance Shift setting back to its default value? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <SS_ResetAllConfirm>Rétablir tous les paramètres de Surveillance Shift à leur valeur par défaut ?</SS_ResetAllConfirm>
+
+  <!-- EN: Training requirement for animals to unfog -->
+  <SS_AnimalUnfogRequirement>Dressage requis pour que les animaux lèvent le brouillard</SS_AnimalUnfogRequirement>
+
+  <!-- EN: None: every colony animal unfogs. Guard: only animals trained in guard. Keep watch: only animals trained in keep watch. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_AnimalUnfogRequirementDesc>Aucun : tous les animaux de la colonie lèvent le brouillard. Dressage : seulement les animaux ayant appris le dressage. Faire le guet : seulement les animaux ayant appris à faire le guet.</SS_AnimalUnfogRequirementDesc>
+
+  <!-- EN: Call combat-capable colonists -->
+  <SS_HornModeCombatCapable>Appeler les colons aptes au combat</SS_HornModeCombatCapable>
+
+  <!-- EN: Call armed combatants only -->
+  <SS_HornModeArmedCombatants>Appeler seulement les combattants armés</SS_HornModeArmedCombatants>
+
+  <!-- EN: Call everyone in the colony -->
+  <SS_HornModeEveryone>Appeler toute la colonie</SS_HornModeEveryone>
+
+  <!-- EN: current -->
+  <SS_HornModeCurrent>actuel</SS_HornModeCurrent>
+
+  <!-- EN: Right-click to change who answers. Currently: {0}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_HornModeDesc>Clic droit pour changer qui répond à l'appel. Actuellement : {0}.</SS_HornModeDesc>
+
+  <!-- EN: Skip in-person reports of threats you can already see -->
+  <SS_SkipReportIfAvatarSees>Ne pas signaler en personne les menaces déjà visibles</SS_SkipReportIfAvatarSees>
+
+  <!-- EN: When a colonist would report a threat in person, but the threat is already visible to the character you are inhabiting, they do not run over to report it. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_SkipReportIfAvatarSeesDesc>Quand un colon devrait signaler une menace en personne alors que le personnage que vous incarnez la voit déjà, il ne court pas la lui signaler.</SS_SkipReportIfAvatarSeesDesc>
+
+  <!-- EN: Setup -->
+  <SS_Setup>Configuration</SS_Setup>
+
+  <!-- EN: These settings can be changed at any time under 'Gameplay' options in the pause menu. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <SS_SettingsChangeableNote>Ces paramètres peuvent être modifiés à tout moment dans les options « Gameplay » du menu pause.</SS_SettingsChangeableNote>
+
+  <!-- EN: Higher quality blur (GPU heavy) -->
+  <SS_HighQualityFog>Flou de meilleure qualité (exigeant pour la carte graphique)</SS_HighQualityFog>
+
+  <!-- EN: Uses the original, smoother blur for the fog with many more samples per pixel. It looks slightly cleaner but can cost a lot of FPS, especially when most of the screen is fogged. Only affects the blurred fog style on RimWorld 1.7. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_HighQualityFogDesc>Utilise le flou d'origine, plus doux, avec bien plus d'échantillons par pixel. Le rendu est un peu plus net, mais peut coûter beaucoup d'images par seconde, surtout quand la majeure partie de l'écran est dans le brouillard. Ne concerne que le style de brouillard flou sous RimWorld 1.7.</SS_HighQualityFogDesc>
+
+  <!-- EN: Item overlays visible in the fog -->
+  <SS_FogOverlaysInFog>Icônes des objets visibles dans le brouillard</SS_FogOverlaysInFog>
+
+  <!-- EN: Designators visible in the fog -->
+  <SS_FogDesignatorsInFog>Désignations visibles dans le brouillard</SS_FogDesignatorsInFog>
+
+  <!-- EN: Draw designations such as hunt, haul, mine and cut clearly over fogged areas instead of letting the fog hide or dim them. Needs hardcore fog off. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_FogDesignatorsInFogDesc>Affiche nettement les désignations (chasser, transporter, miner, couper...) sur les zones de brouillard au lieu de laisser le brouillard les cacher ou les assombrir. Nécessite le brouillard extrême désactivé.</SS_FogDesignatorsInFogDesc>
+
+  <!-- EN: Keep the small icons on things, such as the forbidden X, visible in fogged areas instead of hiding them. Needs hardcore fog off. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_FogOverlaysInFogDesc>Garde visibles dans les zones de brouillard les petites icônes des objets, comme le X d'interdiction, au lieu de les masquer. Nécessite le brouillard extrême désactivé.</SS_FogOverlaysInFogDesc>
+
+  <!-- EN: Ghouls can report -->
+  <SS_GhoulsReport>Les goules peuvent signaler</SS_GhoulsReport>
+
+  <!-- EN: Your ghouls alert you when they spot a threat, the same way linked mechanoids do. Needs Anomaly. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_GhoulsReportDesc>Vos goules vous alertent quand elles repèrent une menace, comme les mécanoïdes liés. Nécessite Anomaly.</SS_GhoulsReportDesc>
+
+  <!-- EN: Ghouls can unfog -->
+  <SS_GhoulsUnfog>Les goules lèvent le brouillard</SS_GhoulsUnfog>
+
+  <!-- EN: Your ghouls reveal the map around them like a colonist. Ghouls that unfog no longer report threats. Needs Anomaly. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_GhoulsUnfogDesc>Vos goules révèlent la carte autour d'elles comme un colon. Les goules qui lèvent le brouillard ne signalent plus les menaces. Nécessite Anomaly.</SS_GhoulsUnfogDesc>
+
+  <!-- EN: VQE Drones can report -->
+  <SS_DronesReport>Les drones VQE peuvent signaler</SS_DronesReport>
+
+  <!-- EN: Drones from Vanilla Quests Expanded - Drone Factory alert you when they spot a threat, the same way linked mechanoids do. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_DronesReportDesc>Les drones de Vanilla Quests Expanded - Drone Factory vous alertent quand ils repèrent une menace, comme les mécanoïdes liés.</SS_DronesReportDesc>
+
+  <!-- EN: VQE Drones can unfog -->
+  <SS_DronesUnfog>Les drones VQE lèvent le brouillard</SS_DronesUnfog>
+
+  <!-- EN: Drones from Vanilla Quests Expanded - Drone Factory reveal the map around them like a colonist. Drones that unfog no longer report threats. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_DronesUnfogDesc>Les drones de Vanilla Quests Expanded - Drone Factory révèlent la carte autour d'eux comme un colon. Les drones qui lèvent le brouillard ne signalent plus les menaces.</SS_DronesUnfogDesc>
+
+  <!-- EN: Only unfog mechanoids linked to the character you control -->
+  <SS_MechsOnlyAvatarOverseer>Seuls les mécanoïdes liés au personnage incarné lèvent le brouillard</SS_MechsOnlyAvatarOverseer>
+
+  <!-- EN: For colonies with more than one mechanitor. Only mechanoids overseen by the character you are inhabiting unfog the map. Other mechanoids go back to alerting you when they spot a threat. With no character inhabited, every linked mechanoid unfogs. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_MechsOnlyAvatarOverseerDesc>Pour les colonies qui ont plusieurs méchanitors. Seuls les mécanoïdes contrôlés par le personnage que vous incarnez révèlent la carte. Les autres mécanoïdes recommencent à vous alerter quand ils repèrent une menace. Sans personnage incarné, tous les mécanoïdes liés lèvent le brouillard.</SS_MechsOnlyAvatarOverseerDesc>
+
+  <!-- EN: Have surveillance station function without a pawn -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~66 car. (EN: 49) max=66 -->
+  <SS_StationWithoutPawn>Poste de surveillance fonctionnel sans opérateur</SS_StationWithoutPawn>
+
+  <!-- EN: A powered surveillance station counts as monitored on its own, so linked cameras unfog without anyone sitting at it. The station also gets a button to open the camera feeds directly. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_StationWithoutPawnDesc>Un poste de surveillance alimenté compte comme surveillé à lui seul : les caméras reliées lèvent le brouillard sans que personne s'y installe. Le poste reçoit aussi un bouton pour ouvrir directement les flux vidéo.</SS_StationWithoutPawnDesc>
+
+  <!-- EN: Open the camera feeds from this station. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~54 car. (EN: 40) max=54 -->
+  <SS_ViewCameraFeedsGizmoDesc>Ouvrir les flux vidéo de ce poste.</SS_ViewCameraFeedsGizmoDesc>
+
+  <!-- EN: Allow plan mode toggle for easier building -->
+  <SS_AllowPlanMode>Autoriser le mode planification pour construire plus facilement</SS_AllowPlanMode>
+
+  <!-- EN: Adds a planning mode toggle to the overlays menu. It pauses the game, hides pawns and turns the fog off so you can place orders freely. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_AllowPlanModeDesc>Ajoute un bouton de mode planification au menu des calques. Il met le jeu en pause, masque les personnages et désactive le brouillard pour que vous puissiez donner vos ordres librement.</SS_AllowPlanModeDesc>
+
+  <!-- EN: Plan mode is not available with hardcore mode on. -->
+  <SS_AllowPlanModeHardcore>Le mode planification n'est pas disponible avec le mode extrême.</SS_AllowPlanModeHardcore>
+
+  <!-- EN: Plan mode respects undiscovered areas -->
+  <SS_PlanModeRespectsUndiscovered>Le mode planification respecte les zones inexplorées</SS_PlanModeRespectsUndiscovered>
+
+  <!-- EN: Areas you have never seen stay fogged while plan mode is on, so it cannot be used to scout the map. They use hardcore fog or the custom fog, depending on the undiscovered areas setting above. Needs the plan mode toggle. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_PlanModeRespectsUndiscoveredDesc>Les zones que vous n'avez jamais vues restent dans le brouillard en mode planification, qui ne peut donc pas servir à explorer la carte. Elles utilisent le brouillard extrême ou le brouillard personnalisé, selon le réglage des zones inexplorées ci-dessus. Nécessite le mode planification.</SS_PlanModeRespectsUndiscoveredDesc>
+
+  <!-- EN: Automatically enter plan mode while using architect -->
+  <SS_PlanModeOnArchitect>Passer automatiquement en mode planification avec l'architecte</SS_PlanModeOnArchitect>
+
+  <!-- EN: Planning mode switches on automatically when you open the architect menu or pick a build tool, and off again when you are done. Needs the plan mode toggle above. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_PlanModeOnArchitectDesc>Le mode planification s'active automatiquement quand vous ouvrez le menu Architecte ou choisissez un outil de construction, et se désactive quand vous avez fini. Nécessite le mode planification ci-dessus.</SS_PlanModeOnArchitectDesc>
+
+  <!-- EN: Planning mode\n\nLeaves your character for the director view with the game paused, pawns hidden and the fog off, so you can place orders. Turn it off to return to your character. -->
+  <!-- Contexte: Infobulle -->
+  <SS_PlanningModeTip>Mode planification\n\nQuitte votre personnage pour la vue directeur, jeu en pause, personnages masqués et brouillard désactivé, pour que vous puissiez donner vos ordres. Désactivez-le pour revenir à votre personnage.</SS_PlanningModeTip>
+
+  <!-- EN: You can't unpause in planning mode. -->
+  <SS_PlanningCannotUnpause>Impossible de reprendre le jeu en mode planification.</SS_PlanningCannotUnpause>
+
+  <!-- EN: Planning mode ended so the game could be saved. The game is still paused. -->
+  <SS_PlanningSaveEnded>Mode planification quitté pour permettre la sauvegarde. Le jeu reste en pause.</SS_PlanningSaveEnded>
+
+  <!-- EN: Exempt dryads from training requirement -->
+  <SS_ExemptDryads>Dispenser les dryades de l'exigence de dressage</SS_ExemptDryads>
+
+  <!-- EN: Dryads cannot be trained, but are linked to their caster, so they always unfog regardless of the training requirement. -->
+  <!-- Contexte: Description / infobulle -->
+  <SS_ExemptDryadsDesc>Les dryades ne peuvent pas être dressées, mais elles sont liées à leur colon connecté : elles lèvent donc toujours le brouillard, quel que soit le dressage requis.</SS_ExemptDryadsDesc>
+
+  <!-- EN: Guard -->
+  <SS_AnimalUnfogGuard>Dressage</SS_AnimalUnfogGuard>
+
+  <!-- EN: Launch flare -->
+  <SS_LaunchFlare>Tirer une fusée</SS_LaunchFlare>
+
+  <!-- EN: Fire a burning flare high into the sky. It is reported to anyone on this map and on any map or caravan within {0} world tiles. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_LaunchFlareDesc>Tirer une fusée éclairante haut dans le ciel. Elle est signalée à tous ceux qui se trouvent sur cette carte et sur toute carte ou caravane à {0} cases du monde ou moins.</SS_LaunchFlareDesc>
+
+  <!-- EN: Reload flare gun -->
+  <SS_ReloadFlare>Recharger le pistolet de détresse</SS_ReloadFlare>
+
+  <!-- EN: Load the flare gun with {0} chemfuel. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_ReloadFlareDesc>Charger le pistolet de détresse avec du chemfuel ({0}).</SS_ReloadFlareDesc>
+
+  <!-- EN: The flare gun is empty. Reload it with {0} chemfuel. -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_FlareNotLoaded>Le pistolet de détresse est vide. Rechargez-le avec du chemfuel ({0}).</SS_FlareNotLoaded>
+
+  <!-- EN: The flare gun is already loaded. -->
+  <SS_FlareAlreadyLoaded>Le pistolet de détresse est déjà chargé.</SS_FlareAlreadyLoaded>
+
+  <!-- EN: Cannot use the flare gun right now. -->
+  <SS_FlareUnusable>Impossible d'utiliser le pistolet de détresse pour le moment.</SS_FlareUnusable>
+
+  <!-- EN: A flare cannot be launched from under a roof. -->
+  <SS_FlareRoofed>Impossible de tirer une fusée sous un toit.</SS_FlareRoofed>
+
+  <!-- EN: No {0} chemfuel is available to reload the flare gun. -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_FlareNoChemfuel>Pas assez de chemfuel disponible ({0}) pour recharger le pistolet de détresse.</SS_FlareNoChemfuel>
+
+  <!-- EN: Flare gun: loaded -->
+  <SS_FlareLoaded>Pistolet de détresse : chargé</SS_FlareLoaded>
+
+  <!-- EN: Flare gun: empty -->
+  <SS_FlareEmpty>Pistolet de détresse : vide</SS_FlareEmpty>
+
+  <!-- EN: Flare launched -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <SS_FlareLetterLabel>Fusée tirée</SS_FlareLetterLabel>
+
+  <!-- EN: {0} fired a flare into the sky. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_FlareLetterText>{0} a tiré une fusée dans le ciel.</SS_FlareLetterText>
+
+  <!-- EN: {0} fired a flare into the sky after spotting {1}. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <SS_FlareHostileLetterText>{0} a tiré une fusée dans le ciel après avoir repéré {1}.</SS_FlareHostileLetterText>
+
+</LanguageData>

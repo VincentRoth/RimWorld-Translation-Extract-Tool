@@ -12,7 +12,7 @@
   <TheGravship.label>Poursuite orbitale</TheGravship.label>
 
   <!-- EN: Orbital Chase -->
-  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label si scenario.name est vide, avant l'injection) -->
   <!-- FR du jeu de base : Le Vaisseau Gravitationnel -->
   <!-- Auto (même texte que label de la def) : à relire -->
   <TheGravship.scenario.name>Poursuite orbitale</TheGravship.scenario.name>
@@ -26,7 +26,7 @@
   <AG_ForsakenCrashlanded.label>Les Délaissés</AG_ForsakenCrashlanded.label>
 
   <!-- EN: Forsaken Ones -->
-  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label si scenario.name est vide, avant l'injection) -->
   <!-- Auto (même texte que label de la def) : à relire -->
   <AG_ForsakenCrashlanded.scenario.name>Les Délaissés</AG_ForsakenCrashlanded.scenario.name>
 
@@ -36,7 +36,7 @@
   <VGE_TheGravship.label>Bataille de vaisseaux</VGE_TheGravship.label>
 
   <!-- EN: Gravship Battle -->
-  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label si scenario.name est vide, avant l'injection) -->
   <!-- Auto (même texte que label de la def) : à relire -->
   <VGE_TheGravship.scenario.name>Bataille de vaisseaux</VGE_TheGravship.scenario.name>
 

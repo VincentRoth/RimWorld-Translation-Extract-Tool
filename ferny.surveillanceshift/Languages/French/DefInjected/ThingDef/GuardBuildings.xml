@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: guard spot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <SS_GuardPost.label>poste de garde</SS_GuardPost.label>
+
+  <!-- EN: Marks a spot where assigned guards will stand watch, facing the direction the spot points. Guards engage hostiles that come into range and return to the spot afterward. Guards can be assigned to several spots and routes and pick between them by priority. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SS_GuardPost.description>Marque un emplacement où les gardes assignés montent la garde, tournés dans la direction indiquée par le poste. Les gardes affrontent les ennemis qui arrivent à portée puis retournent au poste. Un garde peut être assigné à plusieurs postes et rondes, et choisit entre eux selon leur priorité.</SS_GuardPost.description>
+
+  <!-- EN: patrol waypoint -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <SS_PatrolWaypoint.label>point de ronde</SS_PatrolWaypoint.label>
+
+  <!-- EN: Marks a stop on a patrol route. New waypoints join the route you last worked on, in the order they are placed. Use the gizmos to reorder, rename or split routes, and to set how long guards linger. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SS_PatrolWaypoint.description>Marque une étape d'une ronde. Les nouveaux points rejoignent la dernière ronde modifiée, dans l'ordre où ils sont placés. Les boutons permettent de réordonner, renommer ou scinder les rondes, et de régler le temps d'attente des gardes.</SS_PatrolWaypoint.description>
+
+</LanguageData>

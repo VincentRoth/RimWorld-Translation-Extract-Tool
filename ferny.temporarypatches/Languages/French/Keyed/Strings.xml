@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Pause other settlements simulation -->
+  <PauseOtherSettlementsSimulation>Mettre en pause la simulation des autres colonies</PauseOtherSettlementsSimulation>
+
+  <!-- EN: If enabled, other settlements (non-current map and non-pocket maps) will be paused. Disabling this will allow all other settlements to simulate. -->
+  <!-- Contexte: Infobulle -->
+  <PauseOtherSettlements_Tooltip>Si activé, les autres colonies (hors carte actuelle et cartes de poche) sont mises en pause. Le désactiver laisse toutes les autres colonies être simulées.</PauseOtherSettlements_Tooltip>
+
+  <!-- EN: Pause new settlements by default -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <PauseNewSettlementsByDefault_Label>Mettre en pause les nouvelles colonies par défaut</PauseNewSettlementsByDefault_Label>
+
+  <!-- EN: If checked, any newly created settlement will automatically be set to 'paused'. -->
+  <!-- Contexte: Infobulle -->
+  <PauseNewSettlementsByDefault_Tooltip>Si coché, toute nouvelle colonie est automatiquement mise en pause.</PauseNewSettlementsByDefault_Tooltip>
+
+  <!-- EN: Pause new pocket maps by default -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <PauseNewAnomalyLayersByDefault_Label>Mettre en pause les nouvelles cartes de poche</PauseNewAnomalyLayersByDefault_Label>
+
+  <!-- EN: If checked, newly discovered pocket maps will be paused by default. -->
+  <!-- Contexte: Infobulle -->
+  <PauseNewAnomalyLayersByDefault_Tooltip>Si coché, les cartes de poche nouvellement découvertes sont mises en pause par défaut.</PauseNewAnomalyLayersByDefault_Tooltip>
+
+  <!-- EN: Pause pocket maps when away -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <PauseAnomalyLayersWhenAway_Label>Pause des cartes de poche hors de vue</PauseAnomalyLayersWhenAway_Label>
+
+  <!-- EN: If checked, pocket maps will be automatically paused when you are not viewing their parent settlement.\n*This feature has a small potential performance impact. -->
+  <!-- Contexte: Infobulle -->
+  <PauseAnomalyLayersWhenAway_Tooltip>Si coché, les cartes de poche sont automatiquement mises en pause quand vous ne regardez pas leur colonie parente.\n*Cette fonction peut avoir un léger impact sur les performances.</PauseAnomalyLayersWhenAway_Tooltip>
+
+  <!-- EN: Pause settlements -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <PauseTab_Title>Pause des colonies</PauseTab_Title>
+
+  <!-- EN: No player settlements found. -->
+  <PauseTab_NoSettlements>Aucune colonie du joueur trouvée.</PauseTab_NoSettlements>
+
+  <!-- EN: Check to pause simulation for this settlement. -->
+  <!-- Contexte: Infobulle -->
+  <PauseTab_SettlementTooltip>Cochez pour mettre en pause la simulation de cette colonie.</PauseTab_SettlementTooltip>
+
+  <!-- EN: Current -->
+  <CurrentMap>Actuelle</CurrentMap>
+
+  <!-- EN: Rename settlement -->
+  <RenameSettlement>Renommer la colonie</RenameSettlement>
+
+  <!-- EN: You can preset the pause state for this settlement. However, the currently viewed map will always be simulated regardless of this setting. -->
+  <!-- Contexte: Infobulle -->
+  <PauseTab_CurrentSettlementEditableTooltip>Vous pouvez prérégler l'état de pause de cette colonie. Cependant, la carte affichée est toujours simulée, quel que soit ce réglage.</PauseTab_CurrentSettlementEditableTooltip>
+
+  <!-- EN: Check to pause simulation for this pocket map. -->
+  <!-- Contexte: Infobulle -->
+  <PauseTab_AnomalyLayerTooltip>Cochez pour mettre en pause la simulation de cette carte de poche.</PauseTab_AnomalyLayerTooltip>
+
+</LanguageData>

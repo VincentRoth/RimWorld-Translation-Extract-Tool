@@ -73,6 +73,42 @@
   <!-- EN: View information -->
   <GatheringJoinerPromptViewInfo>Voir les informations</GatheringJoinerPromptViewInfo>
 
+  <!-- EN: Form your ideoligion -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <FormIdeologyPromptTitle>Formez votre idéoligion</FormIdeologyPromptTitle>
+
+  <!-- EN: Your people have grasped the idea of culture. What should they believe?\n\nThese beliefs affect gameplay and visuals. You will be able to recruit others to your beliefs, or take on theirs. This choice cannot be put off. -->
+  <FormIdeologyPromptText>Votre peuple a saisi l'idée de culture. Que doit-il croire ?\n\nCes croyances influencent le jeu et l'apparence. Vous pourrez rallier d'autres personnes à vos croyances, ou adopter les leurs. Ce choix ne peut pas être repoussé.</FormIdeologyPromptText>
+
+  <!-- EN: Disable ideology system -->
+  <FormIdeologyDisable>Désactiver le système d'idéologie</FormIdeologyDisable>
+
+  <!-- EN: Classic RimWorld without the ideoligion system. All Ideology expansion content remains active.\n\nEvery faction and every person on the planet is moved onto one plain belief system, and the ideoligions generated for them are discarded. This cannot be undone. -->
+  <!-- Contexte: Description / infobulle -->
+  <FormIdeologyDisableDesc>Le RimWorld classique, sans le système d'idéoligions. Tout le contenu de l'extension Ideology reste actif.\n\nToutes les factions et toutes les personnes de la planète passent à un système de croyances unique et simple, et les idéoligions générées pour elles sont supprimées. C'est irréversible.</FormIdeologyDisableDesc>
+
+  <!-- EN: Create a custom ideology -->
+  <FormIdeologyCustom>Créer une idéologie personnalisée</FormIdeologyCustom>
+
+  <!-- EN: Begin with a simple ideoligion and develop it over time as your colony grows. You will customize it on the next screen. -->
+  <!-- Contexte: Description / infobulle -->
+  <FormIdeologyCustomDesc>Commencez avec une idéoligion simple et faites-la évoluer au fil de la croissance de votre colonie. Vous la personnaliserez à l'écran suivant.</FormIdeologyCustomDesc>
+
+  <!-- EN: Use the standard ideology -->
+  <FormIdeologyStandard>Utiliser l'idéologie standard</FormIdeologyStandard>
+
+  <!-- EN: Your colonists get a belief system like classic RimWorld. The rest of the world keeps the ideoligions already generated for it. -->
+  <!-- Contexte: Description / infobulle -->
+  <FormIdeologyStandardDesc>Vos colons reçoivent un système de croyances comme dans le RimWorld classique. Le reste du monde garde les idéoligions déjà générées pour lui.</FormIdeologyStandardDesc>
+
+  <!-- EN: Disable farm animals wander in -->
+  <DisableGatheringAnimals>Désactiver l'arrivée d'animaux de ferme</DisableGatheringAnimals>
+
+  <!-- EN: When enabled, a tribal gathering will never attract a herd of farm animals.\n\nVanilla Factions Expanded - Tribals gives a successful gathering a coin flip between two bonus rewards: a wanderer who joins the colony, or farm animals wandering in. Disabling the animals leaves the wanderer roll untouched, so gatherings that would have drawn animals simply give nothing beyond the research. -->
+  <!-- Contexte: Description / infobulle -->
+  <DisableGatheringAnimalsDesc>Si activé, un rassemblement tribal n'attirera jamais de troupeau d'animaux de ferme.\n\nVanilla Factions Expanded - Tribals offre à un rassemblement réussi un tirage à pile ou face entre deux récompenses bonus : un vagabond qui rejoint la colonie, ou des animaux de ferme qui arrivent. Désactiver les animaux ne change rien au tirage du vagabond : les rassemblements qui auraient attiré des animaux ne rapportent simplement rien de plus que la recherche.</DisableGatheringAnimalsDesc>
+
   <!-- EN: Children gain growth from tribal gatherings -->
   <GatheringGrowthPoints>Les enfants grandissent grâce aux rassemblements tribaux</GatheringGrowthPoints>
 
@@ -88,5 +124,20 @@
   <!-- Contexte: Message affiché en haut à gauche -->
   <!-- Conserver tels quels : {0} {1} -->
   <GatheringGrowthPointsMessage>{0} a gagné {1} points de croissance grâce au rassemblement tribal.</GatheringGrowthPointsMessage>
+
+  <!-- EN: Locked. Win the favor of this perk's senator. -->
+  <ClassicalPerkLocked>Verrouillé. Gagnez la faveur du sénateur de cet avantage.</ClassicalPerkLocked>
+
+  <!-- EN: Locked. Unite this republic. -->
+  <ClassicalPerkLockedRepublic>Verrouillé. Unifiez cette république.</ClassicalPerkLockedRepublic>
+
+  <!-- EN: Locked. Unite the three republics. -->
+  <ClassicalPerkLockedRepublics>Verrouillé. Unifiez les trois républiques.</ClassicalPerkLockedRepublics>
+
+  <!-- EN: Active. Click to toggle. -->
+  <ClassicalPerkEnabled>Actif. Cliquez pour basculer.</ClassicalPerkEnabled>
+
+  <!-- EN: Inactive. Click to toggle. -->
+  <ClassicalPerkDisabled>Inactif. Cliquez pour basculer.</ClassicalPerkDisabled>
 
 </LanguageData>

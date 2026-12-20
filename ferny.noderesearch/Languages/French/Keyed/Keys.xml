@@ -220,6 +220,155 @@
   <!-- EN: Emergence -->
   <BRM_TabEmergence>Émergence</BRM_TabEmergence>
 
+  <!-- EN: Foundations -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <BRM_TabFoundations>Fondations</BRM_TabFoundations>
+
+  <!-- EN: Left-click: Research -->
+  <BRM_CursorHintResearch>Clic gauche : rechercher</BRM_CursorHintResearch>
+
+  <!-- EN: Era -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <BRM_HoverEra>Ère</BRM_HoverEra>
+
+  <!-- EN: Cost -->
+  <BRM_HoverCost>Coût</BRM_HoverCost>
+
+  <!-- EN: Status -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <BRM_HoverStatus>État</BRM_HoverStatus>
+
+  <!-- EN: Controls -->
+  <BRM_HoverControls>Commandes</BRM_HoverControls>
+
+  <!-- EN: Unlocks -->
+  <BRM_HoverUnlocks>Débloque</BRM_HoverUnlocks>
+
+  <!-- EN: Needs -->
+  <BRM_HoverNeeds>Nécessite</BRM_HoverNeeds>
+
+  <!-- EN: Leads to -->
+  <BRM_HoverLeadsTo>Mène à</BRM_HoverLeadsTo>
+
+  <!-- EN: and {0} more -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_HoverMore>et {0} de plus</BRM_HoverMore>
+
+  <!-- EN: Not researched -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <BRM_HoverStatusMissing>Non recherché</BRM_HoverStatusMissing>
+
+  <!-- EN: Researched -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <BRM_HoverStatusFinished>Recherché</BRM_HoverStatusFinished>
+
+  <!-- EN: Being researched -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BRM_HoverStatusActive>En cours de recherche</BRM_HoverStatusActive>
+
+  <!-- EN: Queued, #{0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <BRM_HoverStatusQueued>En file, n° {0}</BRM_HoverStatusQueued>
+
+  <!-- EN: Ready to research -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BRM_HoverStatusReady>Prêt à être recherché</BRM_HoverStatusReady>
+
+  <!-- EN: Needs prerequisites -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BRM_HoverStatusBlocked>Prérequis manquants</BRM_HoverStatusBlocked>
+
+  <!-- EN: Locked -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <BRM_HoverStatusLocked>Verrouillés</BRM_HoverStatusLocked>
+
+  <!-- EN: Left-click: Expand -->
+  <BRM_CursorHintExpand>Clic gauche : déplier</BRM_CursorHintExpand>
+
+  <!-- EN: Right-click: Collapse -->
+  <BRM_CursorHintCollapse>Clic droit : replier</BRM_CursorHintCollapse>
+
+  <!-- EN: Shift-click: Queue -->
+  <BRM_CursorHintQueue>Maj+clic : mettre en file</BRM_CursorHintQueue>
+
+  <!-- EN: Shift-right-click: Queue children -->
+  <BRM_CursorHintQueueChildren>Maj+clic droit : mettre les suivants en file</BRM_CursorHintQueueChildren>
+
+  <!-- EN: Do not feel pressured to research anything that you are not personally interested in.\n\nWhile you can try to research everything in each era, it is easier to stick to the things you actually want. All that is required to advance are the foundations, the square nodes. Projects that lead to foundations will occasionally wiggle as a hint. Going for everything is not recommended. -->
+  <!-- Contexte: Infobulle -->
+  <BRM_ResearchPressureTip>Ne vous sentez pas obligé de rechercher ce qui ne vous intéresse pas.\n\nVous pouvez tenter de tout rechercher dans chaque ère, mais il est plus simple de vous en tenir à ce que vous voulez vraiment. Seules les fondations, les nœuds carrés, sont nécessaires pour progresser. Les projets qui mènent à des fondations bougent de temps en temps pour vous mettre sur la voie. Tout rechercher n'est pas conseillé.</BRM_ResearchPressureTip>
+
+  <!-- EN: Follow the UI Rethemed theme -->
+  <BRM_FollowUIRethemed>Suivre le thème de UI Rethemed</BRM_FollowUIRethemed>
+
+  <!-- EN: On by default while [LFS] UI Rethemed - Core is installed. Draws the research window in your chosen theme's colours and pattern instead of Node Research's own. Node Research gets its own page in Core's theme settings, so you can give it colours separate from the rest. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : [LFS] -->
+  <BRM_FollowUIRethemedDesc>Activé par défaut quand [LFS] UI Rethemed - Core est installé. Dessine la fenêtre de recherche avec les couleurs et le motif du thème choisi au lieu de ceux de Node Research. Node Research a sa propre page dans les réglages de thème de Core, pour lui donner des couleurs distinctes du reste.</BRM_FollowUIRethemedDesc>
+
+  <!-- EN: Not a fan of this research style? Pick one that works for you. -->
+  <BRM_HintResearchStyle>Ce style de recherche ne vous plaît pas ? Choisissez celui qui vous convient.</BRM_HintResearchStyle>
+
+  <!-- EN: Search -->
+  <BRM_FoundationsSearch>Chercher</BRM_FoundationsSearch>
+
+  <!-- EN: List every research project -->
+  <BRM_FoundationsShowAll>Lister tous les projets de recherche</BRM_FoundationsShowAll>
+
+  <!-- EN: Off by default. With this off the list shows only foundations; search finds anything either way. -->
+  <!-- Contexte: Description / infobulle -->
+  <BRM_FoundationsShowAllDesc>Désactivé par défaut. Désactivé, la liste n'affiche que les fondations ; la recherche trouve tout dans les deux cas.</BRM_FoundationsShowAllDesc>
+
+  <!-- EN: {0} foundations: {1} added, {2} removed -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <BRM_FoundationsSummary>{0} fondations : {1} ajoutées, {2} retirées</BRM_FoundationsSummary>
+
+  <!-- EN: Clear my changes -->
+  <BRM_FoundationsClearChanges>Annuler mes modifications</BRM_FoundationsClearChanges>
+
+  <!-- EN: added -->
+  <BRM_FoundationsMarkAdded>ajoutée</BRM_FoundationsMarkAdded>
+
+  <!-- EN: removed -->
+  <BRM_FoundationsMarkRemoved>retirée</BRM_FoundationsMarkRemoved>
+
+  <!-- EN: No research projects match. -->
+  <BRM_FoundationsNoMatches>Aucun projet de recherche ne correspond.</BRM_FoundationsNoMatches>
+
+  <!-- EN: {0} more match. Narrow the search to see them. -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_FoundationsTruncated>Encore {0} résultats. Affinez la recherche pour les voir.</BRM_FoundationsTruncated>
+
+  <!-- EN: {0} of your changes point at research that is not loaded right now. They are kept in case the mod comes back. -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_FoundationsMissingEntries>{0} de vos modifications portent sur des recherches qui ne sont pas chargées actuellement. Elles sont conservées au cas où le mod reviendrait.</BRM_FoundationsMissingEntries>
+
+  <!-- EN: XML defined as: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_FoundationsTipDefault>Défini dans le XML comme : {0}</BRM_FoundationsTipDefault>
+
+  <!-- EN: a foundation -->
+  <BRM_FoundationsTipIsFoundation>une fondation</BRM_FoundationsTipIsFoundation>
+
+  <!-- EN: not a foundation -->
+  <BRM_FoundationsTipNotFoundation>pas une fondation</BRM_FoundationsTipNotFoundation>
+
+  <!-- EN: Overwritten. -->
+  <BRM_FoundationsTipOverridden>Remplacé.</BRM_FoundationsTipOverridden>
+
+  <!-- EN: Click to toggle. -->
+  <BRM_FoundationsTipToggle>Cliquez pour basculer.</BRM_FoundationsTipToggle>
+
   <!-- EN: Interface -->
   <BRM_TabInterface>Interface</BRM_TabInterface>
 
@@ -330,6 +479,10 @@
   <!-- EN: {0} is already researched. -->
   <!-- Conserver tels quels : {0} -->
   <BRM_QueueAlreadyFinished>{0} est déjà recherché.</BRM_QueueAlreadyFinished>
+
+  <!-- EN: Stopped researching {0}. Progress is kept. -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_QueueStopped>Recherche de {0} arrêtée. La progression est conservée.</BRM_QueueStopped>
 
   <!-- EN: {0} is already being researched. -->
   <!-- Conserver tels quels : {0} -->
@@ -465,5 +618,12 @@
   <!-- Contexte: Message affiché en haut à gauche -->
   <!-- Conserver tels quels : {0} -->
   <BRM_ResearchFinishedMessage>Recherche terminée : {0}.</BRM_ResearchFinishedMessage>
+
+  <!-- EN: Hint wiggling -->
+  <BRM_HintWiggling>Indices animés</BRM_HintWiggling>
+
+  <!-- EN: Every so often, nodes on the way to an unfinished foundation give a small nudge away from their parent, as a hint that there is something worth opening behind them. Foundations themselves only nudge while collapsed or snoozed. -->
+  <!-- Contexte: Description / infobulle -->
+  <BRM_HintWigglingDesc>De temps en temps, les nœuds qui mènent à une fondation inachevée s'écartent légèrement de leur parent, pour indiquer que quelque chose derrière eux vaut la peine d'être ouvert. Les fondations elles-mêmes ne bougent que lorsqu'elles sont repliées ou en attente.</BRM_HintWigglingDesc>
 
 </LanguageData>

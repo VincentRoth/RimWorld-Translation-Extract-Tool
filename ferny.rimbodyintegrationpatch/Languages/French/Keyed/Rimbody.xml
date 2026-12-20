@@ -1,0 +1,341 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Body fat -->
+  <RimbodyBodyFat>Masse grasse</RimbodyBodyFat>
+
+  <!-- EN: Physical activities will help pawns lose fat. Sedentary jobs, not as much. -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyFatTooltip>Les activités physiques aident les personnages à perdre de la graisse. Les travaux sédentaires, beaucoup moins.</RimbodyFatTooltip>
+
+  <!-- EN: Muscle mass -->
+  <RimbodyMuscleMass>Masse musculaire</RimbodyMuscleMass>
+
+  <!-- EN: How much muscle this person has on their body. When resting, gain will convert into muscle. -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyMuscleTooltip>Quantité de muscle de cette personne. Au repos, les gains se transforment en muscle.</RimbodyMuscleTooltip>
+
+  <!-- EN: During exertion or labor, the areas used will accumulate fatigue. Exercises that use areas of the body that have accumulated fatigue are less effective.\n\nParts fatigue\n\nShoulders: ({0}%)\nChest: ({1}%)\nBiceps: ({2}%)\nTriceps: ({3}%)\nBack: ({4}%)\nCore: ({5}%)\nGlutes: ({6}%)\nQuads: ({7}%)\nHamstrings: ({8}%) -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} {5} {6} {7} {8} -->
+  <RimbodyFatigueTooltip>Lors d'un effort ou d'un travail, les zones sollicitées accumulent de la fatigue. Les exercices qui sollicitent des zones du corps fatiguées sont moins efficaces.\n\nFatigue par zone\n\nÉpaules : ({0} %)\nPectoraux : ({1} %)\nBiceps : ({2} %)\nTriceps : ({3} %)\nDos : ({4} %)\nAbdominaux : ({5} %)\nFessiers : ({6} %)\nQuadriceps : ({7} %)\nIschio-jambiers : ({8} %)</RimbodyFatigueTooltip>
+
+  <!-- EN: Goal -->
+  <RimbodyGoal>Objectif</RimbodyGoal>
+
+  <!-- EN: Rimbody -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <RimbodySettingCategory>Rimbody</RimbodySettingCategory>
+
+  <!-- EN: Rimbody General Settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <RimbodyGeneralSetting>Paramètres généraux de Rimbody</RimbodyGeneralSetting>
+
+  <!-- EN: Rate Factor -->
+  <RimbodyRateFactor>Facteur de vitesse</RimbodyRateFactor>
+
+  <!-- EN: The rate factor determines how quickly muscle and fat change. Setting it to 2 will make them change twice as fast, while setting it to 0.5 will halve the speed. -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyRateFactorTooltip>Le facteur de vitesse détermine la rapidité d'évolution des muscles et de la graisse. Une valeur de 2 les fait évoluer deux fois plus vite, une valeur de 0,5 divise cette vitesse par deux.</RimbodyRateFactorTooltip>
+
+  <!-- EN: Use Gender difference -->
+  <RimbodyGenderDifference>Différence entre les sexes</RimbodyGenderDifference>
+
+  <!-- EN: Male pawns are more likely to gain muscle. Female pawns takes 1.5 more fat to appear fat than male pawns. -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyGenderDifferenceTooltip>Les hommes gagnent plus facilement du muscle. Il faut 1,5 fois plus de graisse à une femme qu'à un homme pour paraître grosse.</RimbodyGenderDifferenceTooltip>
+
+  <!-- EN: Show fleck icon -->
+  <RimbodyShowFleck>Afficher l'icône d'effet</RimbodyShowFleck>
+
+  <!-- EN: Show fleck icon when pawns are doing strength or cardio workouts. -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyShowFleckTooltip>Afficher une icône d'effet quand les personnages font des exercices de force ou de cardio.</RimbodyShowFleckTooltip>
+
+  <!-- EN: Rimbody Performance Settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <RimbodyPerformanceSetting>Paramètres de performance de Rimbody</RimbodyPerformanceSetting>
+
+  <!-- EN: Performance -->
+  <RimbodyModePerformance>Performance</RimbodyModePerformance>
+
+  <!-- EN: Rimbody info is updated every 150 ticks, just like needs. It is extremely light, but may lead to some inaccuracies in detecting pawns' actions. -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyModeTooltipPerformance>Les infos de Rimbody sont mises à jour tous les 150 ticks, comme les besoins. Ce mode est très léger, mais peut manquer de précision dans la détection des actions des personnages.</RimbodyModeTooltipPerformance>
+
+  <!-- EN: Optimized (default) -->
+  <RimbodyModeOptimized>Optimisé (par défaut)</RimbodyModeOptimized>
+
+  <!-- EN: Rimbody info is updated every 75 ticks. This mode offers better detection than Performance mode with almost no effect on performance. -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyModeTooltipOptimized>Les infos de Rimbody sont mises à jour tous les 75 ticks. Ce mode détecte mieux les actions que le mode Performance, presque sans effet sur les performances.</RimbodyModeTooltipOptimized>
+
+  <!-- EN: Precision (Recommended) -->
+  <RimbodyModePrecision>Précision (recommandé)</RimbodyModePrecision>
+
+  <!-- EN: Rimbody info is updated every 30 ticks. Very accurate while maintaining decent performance. -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyModeTooltipPrecision>Les infos de Rimbody sont mises à jour tous les 30 ticks. Très précis, avec des performances correctes.</RimbodyModeTooltipPrecision>
+
+  <!-- EN: Ultra Precision -->
+  <RimbodyModeUltra>Ultra précision</RimbodyModeUltra>
+
+  <!-- EN: Rimbody info is updated every 15 ticks. It is extremely accurate, though it may impact performance. -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyModeTooltipUltra>Les infos de Rimbody sont mises à jour tous les 15 ticks. Extrêmement précis, mais peut affecter les performances.</RimbodyModeTooltipUltra>
+
+  <!-- EN: Threshold Settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <RimbodyThreshholdSetting>Paramètres des seuils</RimbodyThreshholdSetting>
+
+  <!-- EN: Fat Threshold - Fat -->
+  <RimbodyFatThreshholdFat>Seuil de graisse : gros</RimbodyFatThreshholdFat>
+
+  <!-- EN: Above this amount of fat, a pawn will have the Fat body type. -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyFatThreshholdFatTooltip>Au-delà de cette quantité de graisse, un personnage prend le type de corps « gros ».</RimbodyFatThreshholdFatTooltip>
+
+  <!-- EN: Fat Threshold - Thin -->
+  <RimbodyFatThresholdThin>Seuil de graisse : mince</RimbodyFatThresholdThin>
+
+  <!-- EN: Below this amount of fat, a pawn will have the Thin body type. -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyFatThresholdThinTooltip>En deçà de cette quantité de graisse, un personnage prend le type de corps « mince ».</RimbodyFatThresholdThinTooltip>
+
+  <!-- EN: Muscle Threshold - Hulk -->
+  <RimbodyMuscleThresholdHulk>Seuil de muscle : épais</RimbodyMuscleThresholdHulk>
+
+  <!-- EN: Above this amount of muscle, a pawn will have the Hulk body type. -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyMuscleThresholdHulkTooltip>Au-delà de cette quantité de muscle, un personnage prend le type de corps « épais ».</RimbodyMuscleThresholdHulkTooltip>
+
+  <!-- EN: Muscle Threshold - Thin -->
+  <RimbodyMuscleThresholdThin>Seuil de muscle : mince</RimbodyMuscleThresholdThin>
+
+  <!-- EN: Below this amount of muscle, a pawn will have the Thin body type. -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyMuscleThresholdThinTooltip>En deçà de cette quantité de muscle, un personnage prend le type de corps « mince ».</RimbodyMuscleThresholdThinTooltip>
+
+  <!-- EN: Grace Period -->
+  <RimbodyGracePeriod>Marge de tolérance</RimbodyGracePeriod>
+
+  <!-- EN: A pawn should have this much muscle/fat more or less than the threshold for their body type to change. -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyGracePeriodTooltip>Écart de muscle ou de graisse, au-dessus ou en dessous du seuil, nécessaire pour que le type de corps d'un personnage change.</RimbodyGracePeriodTooltip>
+
+  <!-- EN: Non-senescent Point -->
+  <RimbodyNonSenescentpoint>Âge de non-dégénérescence</RimbodyNonSenescentpoint>
+
+  <!-- EN: Pawns with Non-senescent genes past this age will be considered having a body of this age. -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyNonSenescentpointTooltip>Les personnages porteurs du gène de non-dégénérescence ayant dépassé cet âge sont considérés comme ayant le corps de cet âge.</RimbodyNonSenescentpointTooltip>
+
+  <!-- EN: Default Setting -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <RimbodyDefaultSetting>Paramètres par défaut</RimbodyDefaultSetting>
+
+  <!-- EN: Reset the settings to their default values. -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyDefaultSettingTooltip>Rétablit les valeurs par défaut des paramètres.</RimbodyDefaultSettingTooltip>
+
+  <!-- EN: Use this if to refresh the bodytype in case there is a mismatch between muscle/fat and bodytype due to other mods. -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyRefreshTooltip>À utiliser pour rafraîchir le type de corps en cas de décalage entre muscle/graisse et type de corps dû à d'autres mods.</RimbodyRefreshTooltip>
+
+  <!-- EN: When gain goal exceeds their muscle level, pawns will eat more often and focus on strength exercises. -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyGainGoalTooltip>Quand l'objectif de prise de masse dépasse leur niveau de muscle, les personnages mangent plus souvent et privilégient les exercices de force.</RimbodyGainGoalTooltip>
+
+  <!-- EN: When diet goal is below their fat level, pawns will only eat when hungry and will focus on cardio exercises. -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyDietGoalTooltip>Quand l'objectif de régime est inférieur à leur niveau de graisse, les personnages ne mangent que lorsqu'ils ont faim et privilégient les exercices de cardio.</RimbodyDietGoalTooltip>
+
+  <!-- EN: Strength Workout Efficiency -->
+  <RimbodyWorkOutGainEfficiency>Efficacité de la musculation</RimbodyWorkOutGainEfficiency>
+
+  <!-- EN: How efficiently a pawn gains muscle during strength training. -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyWorkOutGainEfficiencyTooltip>Efficacité avec laquelle un personnage gagne du muscle pendant la musculation.</RimbodyWorkOutGainEfficiencyTooltip>
+
+  <!-- EN: Carry Rate Multiplier -->
+  <RimbodyCarryRateMultiplier>Multiplicateur de port de charge</RimbodyCarryRateMultiplier>
+
+  <!-- EN: The multiplier for how much the character gains muscle based on the weight of the carried object. -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyCarryRateMultiplierTooltip>Multiplicateur du gain de muscle en fonction du poids de l'objet porté.</RimbodyCarryRateMultiplierTooltip>
+
+  <!-- EN: Use part fatigue -->
+  <RimbodyUseFatigue>Utiliser la fatigue par zone</RimbodyUseFatigue>
+
+  <!-- EN: Activates the fatigue system for specific body parts. As a pawn works out or do labor, the areas used will accumulate fatigue. Exercises that use fatigued areas are less effective. Resting will help the fatigued area recover. -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyUseFatigueTooltip>Active le système de fatigue par zone du corps. Quand un personnage s'entraîne ou travaille, les zones sollicitées accumulent de la fatigue. Les exercices qui sollicitent des zones fatiguées sont moins efficaces. Le repos aide les zones fatiguées à récupérer.</RimbodyUseFatigueTooltip>
+
+  <!-- EN: Use exhaustion -->
+  <RimbodyUseExhaustion>Utiliser l'épuisement</RimbodyUseExhaustion>
+
+  <!-- EN: Activates the exhaustion system. Exhaustion limits the amount of workouts you can do without rest. -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyUseExhaustionTooltip>Active le système d'épuisement. L'épuisement limite le nombre de séances possibles sans repos.</RimbodyUseExhaustionTooltip>
+
+  <!-- EN: Exhaustion ({0}%)\n\nA pawn gains exhaustion while exercising. If their exhaustion reaches 100%, they must wait until it drops below 40% before they can work out again. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <RimbodyExhaustionTooltip>Épuisement ({0} %)\n\nUn personnage accumule de l'épuisement en s'entraînant. S'il atteint 100 %, il doit attendre qu'il redescende sous 40 % avant de pouvoir s'entraîner de nouveau.</RimbodyExhaustionTooltip>
+
+  <!-- EN: Recreation Workout -->
+  <RimbodyRecreationExercise>Entraînement de loisir</RimbodyRecreationExercise>
+
+  <!-- EN: Allow pawns to work out for joy. -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyRecreationExerciseToolTip>Autoriser les personnages à s'entraîner pour se divertir.</RimbodyRecreationExerciseToolTip>
+
+  <!-- EN: Unified Time Slot -->
+  <RimbodyTARecreationSelect>Plage horaire unifiée</RimbodyTARecreationSelect>
+
+  <!-- EN: In the schedule, display the workout time option in the same field as the recreation time. When enabled, you can click the recreation/workout field to select either recreation or workout time. -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyTARecreationSelectToolTip>Dans l'emploi du temps, affiche l'entraînement dans la même case que le loisir. Une fois activé, cliquez sur la case loisir/entraînement pour choisir entre loisir et entraînement.</RimbodyTARecreationSelectToolTip>
+
+  <!-- EN: [Available Workouts] -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : [Available Workouts] -->
+  <Rimbody_Description>[Available Workouts]</Rimbody_Description>
+
+  <!-- EN: Shoulders -->
+  <Rimbody_Shoulder>Épaules</Rimbody_Shoulder>
+
+  <!-- EN: Chest -->
+  <Rimbody_Chest>Pectoraux</Rimbody_Chest>
+
+  <!-- EN: Biceps -->
+  <Rimbody_Biceps>Biceps</Rimbody_Biceps>
+
+  <!-- EN: Triceps -->
+  <Rimbody_Triceps>Triceps</Rimbody_Triceps>
+
+  <!-- EN: Back -->
+  <Rimbody_Back>Dos</Rimbody_Back>
+
+  <!-- EN: Core -->
+  <Rimbody_Core>Abdominaux</Rimbody_Core>
+
+  <!-- EN: Glutes -->
+  <Rimbody_Glutes>Fessiers</Rimbody_Glutes>
+
+  <!-- EN: Quads -->
+  <Rimbody_Quads>Quadriceps</Rimbody_Quads>
+
+  <!-- EN: Hamstrings -->
+  <Rimbody_Hams>Ischio-jambiers</Rimbody_Hams>
+
+  <!-- EN: Treadmill run -->
+  <treadmill_name>Course sur tapis</treadmill_name>
+
+  <!-- EN: Running on a treadmill -->
+  <treadmill_report>Court sur un tapis de course</treadmill_report>
+
+  <!-- EN: Cycling -->
+  <cycling_name>Vélo</cycling_name>
+
+  <!-- EN: Riding an exercise bike -->
+  <cycling_report>Pédale sur un vélo d'appartement</cycling_report>
+
+  <!-- EN: Bench press -->
+  <benchpress_name>Développé couché</benchpress_name>
+
+  <!-- EN: Performing bench presses -->
+  <benchpress_report>Fait du développé couché</benchpress_report>
+
+  <!-- EN: Deadlift -->
+  <deadlift_name>Soulevé de terre</deadlift_name>
+
+  <!-- EN: Doing deadlifts -->
+  <deadlift_report>Fait du soulevé de terre</deadlift_report>
+
+  <!-- EN: Squats -->
+  <squats_name>Squats</squats_name>
+
+  <!-- EN: Doing squats -->
+  <squats_report>Fait des squats</squats_report>
+
+  <!-- EN: Pull-ups -->
+  <pullups_name>Tractions</pullups_name>
+
+  <!-- EN: Doing pull-ups -->
+  <pullups_report>Fait des tractions</pullups_report>
+
+  <!-- EN: Dips -->
+  <dips_name>Dips</dips_name>
+
+  <!-- EN: Doing dips -->
+  <dips_report>Fait des dips</dips_report>
+
+  <!-- EN: Swissball leg lift -->
+  <sbll_name>Relevé de jambes sur ballon</sbll_name>
+
+  <!-- EN: Doing Swissball leg lifts -->
+  <sbll_report>Fait des relevés de jambes sur ballon</sbll_report>
+
+  <!-- EN: Bicep curl -->
+  <bicepcurl_name>Curl biceps</bicepcurl_name>
+
+  <!-- EN: Doing bicep curls with dumbbells -->
+  <dumbbells_bicepcurl_report>Fait des curls biceps avec des haltères</dumbbells_bicepcurl_report>
+
+  <!-- EN: Doing bicep curls with halteres -->
+  <halteres_bicepcurl_report>Fait des curls biceps avec des haltères antiques</halteres_bicepcurl_report>
+
+  <!-- EN: Overhead shoulder press -->
+  <overheadshoulderpress_name>Développé militaire</overheadshoulderpress_name>
+
+  <!-- EN: Doing overhead shoulder presses with dumbbells -->
+  <dumbbells_overheadshoulderpress_report>Fait du développé militaire avec des haltères</dumbbells_overheadshoulderpress_report>
+
+  <!-- EN: Doing overhead shoulder presses with halteres -->
+  <halteres_overheadshoulderpress_report>Fait du développé militaire avec des haltères antiques</halteres_overheadshoulderpress_report>
+
+  <!-- EN: Kettlebell swing -->
+  <kettlebellswing_name>Swing de kettlebell</kettlebellswing_name>
+
+  <!-- EN: Doing kettlebell swings -->
+  <kettlebellswing_report>Fait des swings de kettlebell</kettlebellswing_report>
+
+  <!-- EN: Reactive training -->
+  <reactivetraining_name>Entraînement réactif</reactivetraining_name>
+
+  <!-- EN: Doing reactive training with a spinning dummy -->
+  <reactivetraining_report>Fait de l'entraînement réactif avec un mannequin rotatif</reactivetraining_report>
+
+  <!-- EN: Requires Restart -->
+  <RimbodyRestartWarn>Redémarrage nécessaire</RimbodyRestartWarn>
+
+  <!-- EN: Alien Race Settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <RimbodyRaceSettings>Paramètres des races extraterrestres</RimbodyRaceSettings>
+
+  <!-- EN: Reset -->
+  <RimbodyReset>Réinitialiser</RimbodyReset>
+
+  <!-- EN: From: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RimbodyFromMod>Source : {0}</RimbodyFromMod>
+
+  <!-- EN: RimBody Info -->
+  <RimbodyWindow>Infos RimBody</RimbodyWindow>
+
+  <!-- EN: Show Body Info -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyTooltip>Afficher les infos corporelles</RimbodyTooltip>
+
+  <!-- EN: Left-click a field to increase, right-click to decrease -->
+  <!-- Contexte: Infobulle -->
+  <Rimbody_EditModeTooltip>Clic gauche sur une case pour augmenter, clic droit pour diminuer</Rimbody_EditModeTooltip>
+
+  <!-- EN: Enable edit mode -->
+  <Rimbody_EditModeOn>Activer le mode édition</Rimbody_EditModeOn>
+
+  <!-- EN: Disable edit mode -->
+  <Rimbody_EditModeOff>Désactiver le mode édition</Rimbody_EditModeOff>
+
+</LanguageData>

@@ -1,6 +1,6 @@
 ﻿Mod : Gerrymon's Nautian Style [gm.nautian.style]  — version jeu 1.7
 Entrées defs : 46, Keyed : 0
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Alpha Memes, Biomes! Islands
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Alpha Memes, Biomes! Islands, Doors Expanded
 Note : Defs du mod : 46 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 8 entrées en plus du mod seul
 Note : Aucun dossier Languages/English/Keyed dans le mod.
@@ -16,10 +16,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 
 == Types de def introuvables (DLL absente ?) ==
   VanillaPlantsExpandedMorePlants.AquaticGrowZoneTerrainsDef (mod biomesteam.biomescore) : type introuvable, repli sur les champs usuels
-  BiomeVariantDef (mod biomesteam.biomesislands) : type introuvable, repli sur les champs usuels
-
-== Mods manquants ==
-  Biomes! Islands dépend de pathfinding.framework (introuvable)
 
 == Champs texte non marqués ignorés (top 40) ==
        2  ThingDef.replaceTags
@@ -31,4 +27,4 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/VFEArch_PolishedStoneFloorCoral)
   ParentName introuvable : VFEC_MosaicsStoneBase (def TerrainDef/VFEC_MosaicsCoral)
   ParentName introuvable : StoneBridgeBase (def TerrainDef/SBridgeDeepCoral)
-  ParentName introuvable : DankPyon_MineShaftBase (def RecipeDef/BiomesIslands_MakeStoneChunks_Coral)
+  ParentName introuvable : DankPyon_MineShaftBase (def RecipeDef/BMT_MakeStoneChunks_Coral)

@@ -14,15 +14,13 @@
   <Ferny_ChemshineDisaster.description>Il y a un an, une centrale industrielle a été bombardée lors d'un conflit entre factions. Du chemshine s'est répandu dans l'eau et s'est échappé dans l'atmosphère. Le monde a sombré dans le chaos et les factions sont devenues méfiantes les unes envers les autres. Un an plus tard, le monde semble s'être adapté à cette nouvelle donne. Tout le monde a du chemshine dans le sang ou dans ses circuits, et il n'y a pas de retour en arrière possible. Quiconque meurt explose. Survivrez-vous tous les deux une année de plus dans cette nouvelle ère ?</Ferny_ChemshineDisaster.description>
 
   <!-- EN: Chemshine Disaster -->
-  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label si scenario.name est vide, avant l'injection) -->
   <!-- Auto (même texte que label de la def) : à relire -->
   <Ferny_ChemshineDisaster.scenario.name>Catastrophe du chemshine</Ferny_ChemshineDisaster.scenario.name>
 
   <!-- EN: In a year past, an industrial power plant was shelled in a factional dispute. Chemshine was burst into the water and leaked into the local atmosphere. The world plunged into a period of disrupt, factions became catious of interacting with each other. One year later, the world seems to have adjusted to these new stakes. Everyone has chemshine in their blood, their circuits, there's no going back. If someone dies, they explode. Can the two of you survive another year in this new age? -->
-  <!-- Contexte: Description d'un sous-élément de la def (infobulle) | Texte absent du XML : description affichée dans la liste des scénarios (ScenarioDef.PostLoad copie description avant l'injection) -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) | Texte absent du XML : description affichée dans la liste des scénarios (ScenarioDef.PostLoad copie description si scenario.description est vide, avant l'injection) -->
   <!-- Auto (même texte que description de la def) : à relire -->
   <Ferny_ChemshineDisaster.scenario.description>Il y a un an, une centrale industrielle a été bombardée lors d'un conflit entre factions. Du chemshine s'est répandu dans l'eau et s'est échappé dans l'atmosphère. Le monde a sombré dans le chaos et les factions sont devenues méfiantes les unes envers les autres. Un an plus tard, le monde semble s'être adapté à cette nouvelle donne. Tout le monde a du chemshine dans le sang ou dans ses circuits, et il n'y a pas de retour en arrière possible. Quiconque meurt explose. Survivrez-vous tous les deux une année de plus dans cette nouvelle ère ?</Ferny_ChemshineDisaster.scenario.description>
-
-  <!-- OBSOLETE (clé disparue de l'extraction) : <Ferny_ChemshineDisaster.scenario.parts.GameStartDialog.textKey>GameStartDialog</Ferny_ChemshineDisaster.scenario.parts.GameStartDialog.textKey> EN: GameStartDialog -->
 
 </LanguageData>

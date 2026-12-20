@@ -14,12 +14,12 @@
   <FernyLoneTribesman.description>Votre tribu vous a chargé de récolter de la nourriture pour un voyage en caravane. À force de vous éloigner, vous vous retournez et ne reconnaissez plus rien autour de vous. Vous appelez votre tribu, mais seul l'écho vous répond. La réalité s'impose : vous êtes seul désormais.</FernyLoneTribesman.description>
 
   <!-- EN: Lost Tribesman -->
-  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label si scenario.name est vide, avant l'injection) -->
   <!-- Auto (même texte que label de la def) : à relire -->
   <FernyLoneTribesman.scenario.name>Tribal égaré</FernyLoneTribesman.scenario.name>
 
   <!-- EN: You were asked by your tribe to gather food for a caravan journey. As you wandered further and further off, you turned around to realize you no longer recognized your surroundings. You called out to your tribe, only to be met with echoes. Reality sinks in. You're on your own now. -->
-  <!-- Contexte: Description d'un sous-élément de la def (infobulle) | Texte absent du XML : description affichée dans la liste des scénarios (ScenarioDef.PostLoad copie description avant l'injection) -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) | Texte absent du XML : description affichée dans la liste des scénarios (ScenarioDef.PostLoad copie description si scenario.description est vide, avant l'injection) -->
   <!-- Auto (même texte que description de la def) : à relire -->
   <FernyLoneTribesman.scenario.description>Votre tribu vous a chargé de récolter de la nourriture pour un voyage en caravane. À force de vous éloigner, vous vous retournez et ne reconnaissez plus rien autour de vous. Vous appelez votre tribu, mais seul l'écho vous répond. La réalité s'impose : vous êtes seul désormais.</FernyLoneTribesman.scenario.description>
 

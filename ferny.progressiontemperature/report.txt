@@ -1,16 +1,16 @@
 ﻿Mod : Progression: Temperature [ferny.progressiontemperature]  — version jeu 1.7
-Entrées defs : 22, Keyed : 0
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Dubs Bad Hygiene, Replace Stuff - Continued, Vanilla Factions Expanded - Classical, ReBuild: Doors and Corners, Better autocasting for Vanilla Psycasts Expanded, Vanilla Helixien Gas Expanded, Erin's Cottage Collection, Vanilla Temperature Expanded, Generally More Research, Vanilla Chemfuel Expanded
+Entrées defs : 24, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Dubs Bad Hygiene, Replace Stuff - Continued, Vanilla Factions Expanded - Classical, ReBuild: Doors and Corners, Better autocasting for Vanilla Psycasts Expanded, Appliances Expanded, Vanilla Helixien Gas Expanded, Erin's Cottage Collection, Vanilla Temperature Expanded, Vanilla Factions Expanded - Settlers, Generally More Research, Vanilla Chemfuel Expanded
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 1
 Note :   touché : Chemfuel Appliances Expanded (Continued) [huxsby.chemfuelappliances] (1 def(s), xpath : CAS_ChemfuelHeater)
-Note : Defs du mod : 14 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 8
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 22 entrées en plus du mod seul
+Note : Defs du mod : 16 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 8
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 24 entrées en plus du mod seul
 Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-    17  ResearchProjectDef
+    19  ResearchProjectDef
      5  ThingDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==

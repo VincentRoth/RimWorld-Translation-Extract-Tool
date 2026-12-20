@@ -1,6 +1,6 @@
 ﻿Mod : Decor into Styles [ferny.decorintostyles]  — version jeu 1.7
 Entrées defs : 13, Keyed : 0
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Dark Ages : Crypts and Tombs, Erin's Cottage Collection, Erin's Japanese Furniture, Polyamory Beds (Vanilla Edition), [MUS]哥特式吸血鬼家具 Gothicstyle Vampire Furniture, [MUS]捕鱼装饰 FishingDecorative, [MUS]太空基地家具Space Base Furniture, Dubs Bad Hygiene, Ponpeco Furnitures : Sci-Fi, Ponpeco Furnitures : Kids' Room, Vanilla Furniture Expanded, Museums, Vanilla Furniture Expanded - Art, Adaptive Storage Framework
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Dark Ages : Crypts and Tombs, Erin's Cottage Collection, Erin's Japanese Furniture, Polyamory Beds (Vanilla Edition), Medieval Overhaul, [MUS]哥特式吸血鬼家具 Gothicstyle Vampire Furniture, [MUS]捕鱼装饰 FishingDecorative, [MUS]太空基地家具Space Base Furniture, Dubs Bad Hygiene, Ponpeco Furnitures : Sci-Fi, Ponpeco Furnitures : Kids' Room, Vanilla Furniture Expanded, Museums, Vanilla Furniture Expanded - Art, Adaptive Storage Framework
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 1
 Note :   touché : Biotech for Gravship [als.biotechgravship] (1 def(s), patche aussi DeathrestCasket)
 Note : Defs du mod : 13 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
@@ -14,8 +14,29 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
   Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
+  Medieval Overhaul/Chemfuel_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Component_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ChemfuelMilkable.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ClothChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_LeatherChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MealRetexture.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MetalChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_NoFuelForTorches.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveExostrider.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveHornets.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveJunk.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_SlopDispenser.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_VanillaMineables.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_WoodChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/SetName_Ideology_Buildings.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Schematics.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
 
 == Avertissements ==
+  ParentName introuvable : VFEArch_WoodenParquetBase (def TerrainDef/DankPyon_VFEArch_WoodenParquetDarkWood)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/VFEArch_CobblestoneFloorMarble)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/DankPyon_VFEArch_PolishedStoneFloorClay)
+  ParentName introuvable : StoneSlabsBase (def TerrainDef/DankPyon_VFEArch_SlabsClay)
   ParentName introuvable : BeddingBase (def ThingDef/TripleBedding)
   ParentName introuvable : BeddingBase (def ThingDef/QuadBedding)
   ParentName introuvable : BeddingBase (def ThingDef/PentaBedding)
@@ -24,6 +45,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : BlanketBase (def ThingDef/TripleRoyalBlanket)
   ParentName introuvable : BlanketBase (def ThingDef/QuadRoyalBlanket)
   ParentName introuvable : BlanketBase (def ThingDef/PentaRoyalBlanket)
+  ParentName introuvable : FineMetalTileBase (def TerrainDef/DankPyon_VFEArch_FineIronTile)
   ParentName introuvable : LWM_DeepStorage (def ThingDef/PFK_DeepShelfSmall)
   ParentName introuvable : LWM_DeepStorage (def ThingDef/PFK_DeepClothingRack)
   Passes « toutes conditions sauf » limitées à 12 : tw.nrh.furniture [non installé] et les suivants non essayés

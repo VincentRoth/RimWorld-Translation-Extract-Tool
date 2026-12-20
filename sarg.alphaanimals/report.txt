@@ -1,6 +1,6 @@
 ﻿Mod : Alpha Animals [sarg.alphaanimals]  — version jeu 1.7
 Entrées defs : 5775, Keyed : 218
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Psycasts Expanded, Biomes! Islands, Vanilla Factions Expanded - Insectoids 2, Vanilla Achievements Expanded, Vanilla Storytellers Expanded - Winston Waves, Vanilla Ranching Expanded, Alpha Biomes, Vanilla Animals Expanded — Waste Animals, Vanilla Factions Expanded - Mechanoids, Vanilla Races Expanded - Insector, Vanilla Animals Expanded
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Psycasts Expanded, Biomes! Islands, Vanilla Factions Expanded - Insectoids 2, Vanilla Achievements Expanded, Vanilla Storytellers Expanded - Winston Waves, Vanilla Ranching Expanded, Alpha Biomes, Vanilla Animals Expanded — Waste Animals, Vanilla Factions Expanded - Mechanoids, VGP Garden Fabrics, Vanilla Races Expanded - Insector, Vanilla Animals Expanded
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 2
 Note :   touché : Vanilla Gravship Expanded - Chapter 2 [vanillaexpanded.gravship2] (6 def(s), xpath : VGE_Exohive)
 Note :   touché : Vanilla Quests Expanded - Cryptoforge [vanillaquestsexpanded.cryptoforge] (2 def(s), xpath : VQE_IceCrawler)
@@ -49,7 +49,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 
 == Types de def introuvables (DLL absente ?) ==
   VanillaPlantsExpandedMorePlants.AquaticGrowZoneTerrainsDef (mod biomesteam.biomescore) : type introuvable, repli sur les champs usuels
-  BiomeVariantDef (mod biomesteam.biomesislands) : type introuvable, repli sur les champs usuels
   AlphaMemes.RanchAnimalsDef (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
   ItemProcessor.CombinationDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
   VanillaFurnitureExpanded.ConfigurableSpawnerDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
@@ -58,9 +57,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
   RimWar.RimWarDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
   VSE.Expertise.ExpertiseDef (mod vanillaexpanded.gravship) : type introuvable, repli sur les champs usuels
-
-== Mods manquants ==
-  Biomes! Islands dépend de pathfinding.framework (introuvable)
 
 == Champs texte non marqués ignorés (top 40) ==
      280  AnimalStatExtension.statToAdd
@@ -112,6 +108,4 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VFEC_MosaicsStoneBase (def TerrainDef/VFEC_MosaicsCoral)
   ParentName introuvable : StoneBridgeBase (def TerrainDef/SBridgeDeepCoral)
   ParentName introuvable : LWM_DeepStorage (def ThingDef/VFE_MechanoidLiquidFreezer)
-  ParentName introuvable : DankPyon_MineShaftBase (def RecipeDef/BiomesIslands_MakeStoneChunks_Coral)
-  ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunSynthreadSilk)
-  ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunHyperweaveSilk)
+  ParentName introuvable : DankPyon_MineShaftBase (def RecipeDef/BMT_MakeStoneChunks_Coral)

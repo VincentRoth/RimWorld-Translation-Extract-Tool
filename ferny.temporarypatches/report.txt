@@ -1,0 +1,152 @@
+﻿Mod : Temporary Patches [ferny.temporarypatches]  — version jeu 1.7
+Entrées defs : 20, Keyed : 19
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Mahjong Table, Therapy (Continued), Biomes! Fossils, Vanilla Factions Expanded - Tribals, Linkable Groups, Integrated Implants, Vanilla Furniture Expanded - Factory, Ushankas Glittertech Expansion, Prisoner Jumpsuits, Ancient urban ruins, Medieval Overhaul, Save Our Ship 2, Vanilla Christmas Expanded, Vanilla Vehicles Expanded, Alpha Crafts, Alpha Biomes, Pause other settlements simulation, VPE - Gravcaster, VPE - Aeromancer, VPE - Hydromancer, VPE - Fleshshaper, Melee Animation, Bioform Matrix, T's Samurai Faction, Ponpeco Furnitures : Kids' Room, Layers: Capes and Armor, Bundle of Trinkets, FEB's Biopunk Livestock, Big and Small - Framework, Too Many Mods - Compats and Rebalances, Vanilla Factions Expanded - Classical, Alpha Mechs, ReGrowth 2, Dubs Bad Hygiene, Altered Carbon 2: ReSleeved
+Note : Defs du mod : 2 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 18
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 20 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    18  ThingDef
+     2  ResearchProjectDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_General
+  Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_SleeveGrowing
+  Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_EditStack
+  Ancient urban ruins/InventoryStockGroup.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
+  Ancient urban ruins/PatchesReplace.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
+  Ancient urban ruins/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
+  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/JoyGiverDef[defName="RG_BatheJoyGiver"]/baseChance
+  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_SmartFarming
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_PerspectiveOres
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_MakeCamp
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_WeatherStates
+  ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/Beauty
+  ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/BeautyOutdoors
+  ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_SnowOnWalls
+  ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_Puddles
+  ReGrowth 2/TundraCotton_MO.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Chemfuel_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Component_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ChemfuelMilkable.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ClothChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_LeatherChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MealRetexture.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MetalChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_NoFuelForTorches.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveExostrider.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveHornets.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveJunk.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_SlopDispenser.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_VanillaMineables.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_WoodChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/SetName_Ideology_Buildings.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Schematics.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+
+== Types de def introuvables (DLL absente ?) ==
+  VanillaCookingExpandedVariety.BlacklistedIngredientDefs (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
+  VanillaCookingExpandedVariety.BlacklistedFoodDefs (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
+  VREAndroids.AndroidGeneDef (mod hlx.ultratechalteredcarbon) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoCategoryDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoSetDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
+  XmlExtensions.SettingsMenuDef (mod yy.capesandarmor) : type introuvable, repli sur les champs usuels
+  FacialAnimation.SkinTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.EyeballTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.HeadTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.MouthTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.LidTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.BrowTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  CherryPicker.DefList (mod wara.toomanymods) : type introuvable, repli sur les champs usuels
+  VAspirE.AspirationDef (mod wara.toomanymods) : type introuvable, repli sur les champs usuels
+  FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+  AdaptiveStorage.GraphicsDef (mod ponpeco.pfkidsroom) : type introuvable, repli sur les champs usuels
+  VFEPirates.WarcasketDef (mod sarg.alphamechs) : type introuvable, repli sur les champs usuels
+  GeneticRim.ExtractableAnimalsList (mod wara.toomanymods) : type introuvable, repli sur les champs usuels
+  VBE.BackgroundImageDef (mod co.uk.epicguru.meleeanimation) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+       5  ReplaceData.replace
+       5  ReplaceData.with
+
+== Avertissements ==
+  DLL non indexée VAsE_BoT.dll: The assembly 'ClassLibrary1, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null' has already loaded been loaded into this MetadataLoadContext.
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AC_NeuralModule)
+  ParentName introuvable : 556x45mmNATOBase (def ThingDef/Ammo_556x45mmNATO_SSAAP)
+  ParentName introuvable : Base556x45mmNATOBullet (def ThingDef/Bullet_556x45mmNATO_SSAAP)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_556x45mmNATO_SSAAP)
+  ParentName introuvable : VFEArch_WoodenParquetBase (def TerrainDef/DankPyon_VFEArch_WoodenParquetDarkWood)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/VFEArch_CobblestoneFloorMarble)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/DankPyon_VFEArch_PolishedStoneFloorClay)
+  ParentName introuvable : StoneSlabsBase (def TerrainDef/DankPyon_VFEArch_SlabsClay)
+  ParentName introuvable : VFE_MechanoidWalker (def ThingDef/VFE_Mech_Aura)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Aura)
+  ParentName introuvable : VFE_MechanoidWalker (def ThingDef/VFE_Mech_Daggersnout)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Daggersnout)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Fireworm)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Fireworm)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Goliath)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Goliath)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Phalanx)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Phalanx)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Siegebreaker)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Siegebreaker)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Goliath)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Goliath)
+  ParentName introuvable : VFE_AdvancedMechanoidWalker (def ThingDef/VFE_Mech_Advanced_Aura)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Aura)
+  ParentName introuvable : VFE_AdvancedMechanoidWalker (def ThingDef/VFE_Mech_Advanced_Daggersnout)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Daggersnout)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Phalanx)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Phalanx)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Fireworm)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Fireworm)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Siegebreaker)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Siegebreaker)
+  ParentName introuvable : VRE_BondHediff_Base (def HediffDef/TMM_PsychicBondRest)
+  ParentName introuvable : FineMetalTileBase (def TerrainDef/DankPyon_VFEArch_FineIronTile)
+  ParentName introuvable : AdaptiveStorageBase (def ThingDef/PFK_AdaptiveClothingRack)
+  ParentName introuvable : LWM_DeepStorage (def ThingDef/PFK_DeepShelfSmall)
+  ParentName introuvable : LWM_DeepStorage (def ThingDef/PFK_DeepClothingRack)
+  ParentName introuvable : VFEP_WarcasketArmorBase (def VFEPirates.WarcasketDef/VFEP_Warcasket_MechController)
+  ParentName introuvable : VFEP_WarcasketShoulderPadBase (def VFEPirates.WarcasketDef/VFEP_Warcasket_Shoulders_MechController)
+  ParentName introuvable : VFEP_WarcasketHelmetBase (def VFEPirates.WarcasketDef/VFEP_Warcasket_Helmet_MechController)
+  ParentName introuvable : FineMetalTileBase (def TerrainDef/TMM_VFEArch_FineSkySteelTile)
+  ParentName introuvable : RB_TileGrateMetalBase (def TerrainDef/TMM_RB_SkySteelGrateTile)
+  ParentName introuvable : RB_TileStuddedMetalBase (def TerrainDef/TMM_RB_SkySteelStuddedTile)
+  ParentName introuvable : AM_JewishTileStoneBase (def TerrainDef/TMM_AM_JewishTileAurelianStone)
+  ParentName introuvable : AM_JewishFineStoneTiles (def TerrainDef/TMM_AM_JewishFineTileAurelianStone)
+  ParentName introuvable : AM_KemeticTileStoneBase (def TerrainDef/TMM_AM_KemeticTileAurelianStone)
+  ParentName introuvable : AM_KemeticFineStoneTiles (def TerrainDef/TMM_AM_KemeticFineTileAurelianStone)
+  ParentName introuvable : AM_SteampunkTileStoneBase (def TerrainDef/TMM_AM_SteampunkTileAurelianStone)
+  ParentName introuvable : AM_OcularStone (def TerrainDef/TMM_AM_Tile_OcularAurelianStone)
+  ParentName introuvable : AM_JewishTileStoneBase (def TerrainDef/TMM_AM_JewishTileVacstone)
+  ParentName introuvable : AM_JewishFineStoneTiles (def TerrainDef/TMM_AM_JewishFineTileVacstone)
+  ParentName introuvable : AM_KemeticTileStoneBase (def TerrainDef/TMM_AM_KemeticTileVacstone)
+  ParentName introuvable : AM_KemeticFineStoneTiles (def TerrainDef/TMM_AM_KemeticFineTileVacstone)
+  ParentName introuvable : AM_SteampunkTileStoneBase (def TerrainDef/TMM_AM_SteampunkTileVacstone)
+  ParentName introuvable : AM_OcularStone (def TerrainDef/TMM_AM_Tile_OcularVacstone)
+  ParentName introuvable : FineMetalTileBase (def TerrainDef/TMM_VFEArch_FineBronzeTile)
+  ParentName introuvable : RB_TileGrateMetalBase (def TerrainDef/TMM_RB_BronzeGrateTile)
+  ParentName introuvable : RB_TileStuddedMetalBase (def TerrainDef/TMM_RB_BronzeStuddedTile)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/TMM_VFEArch_PolishedStoneFloorRoseQuartz)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/TMM_VFEArch_CobblestoneFloorRoseQuartz)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/TMM_VFEArch_PolishedStoneFloorCragstone)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/TMM_VFEArch_CobblestoneFloorCragstone)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/TMM_VFEArch_PolishedStoneFloorOnyxglass)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/TMM_VFEArch_CobblestoneFloorOnyxglass)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/TMM_VFEArch_PolishedStoneFloorMudstone)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/TMM_VFEArch_CobblestoneFloorMudstone)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/TMM_VFEArch_PolishedStoneFloorVacstone)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/TMM_VFEArch_CobblestoneFloorVacstone)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/TMM_VFEArch_PolishedStoneFloorPristineLimestone)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/TMM_VFEArch_CobblestoneFloorPristineLimestone)
+  ParentName introuvable : VBGE_BaseTribal (def KCSG.SettlementLayoutDef/TMM_OgreFaction)
+  ParentName introuvable : VBGE_BaseOutlander (def KCSG.SettlementLayoutDef/TMM_JapaneseDefence)
+  ParentName introuvable : VBGE_BaseOutlander (def KCSG.SettlementLayoutDef/TMM_BaseCorp)
+  ParentName introuvable : VBGE_BaseOutlander (def KCSG.SettlementLayoutDef/TMM_FederationDefence)
+  ParentName introuvable : VBGE_BaseEmpire (def KCSG.SettlementLayoutDef/TMM_SpacerExpedition)

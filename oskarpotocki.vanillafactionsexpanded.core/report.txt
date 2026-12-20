@@ -6,8 +6,8 @@ Note :   touché : The Dead Man's Switch [aoba.deadmanswitch.core] (49 def(s), x
 Note :   touché : Vanilla Cooking Expanded - Sushi [vanillaexpanded.vcookesushi] (16 def(s), xpath : VCE_DeepFriedSushi)
 Note :   touché : ReGrowth 2 [regrowth.botr.core] (13 def(s), xpath : RG_CaravanCamp)
 Note :   touché : Ancient urban ruins [xmb.ancienturbanruins.mo] (12 def(s), xpath : AM_PotatoChipsA)
+Note :   touché : Cinders of the Embergarden [breadmo.cinders] (11 def(s), xpath : Cinder_Mech_WalkerHellfireATGM)
 Note :   touché : The Dead Man's Switch - Synthriada [cephalopod.deadmanswitch.synthriada] (11 def(s), xpath : DMS_Mech_Bullfrog)
-Note :   touché : Cinders of the Embergarden [breadmo.cinders] (10 def(s), xpath : Cinder_Mech_ErodedEXO)
 Note :   touché : Dryads & Gauranlen Trees Rework + Vanilla Ideology Expanded - Dryads: Compatibility - Greater Dryads [redmattis.dryads.greater] (9 def(s), xpath : DVE_GreaterDryad_Clawer)
 Note :   touché : The Dead Man's Switch - AncientCorps [aoba.deadmanswitch.ancientcorps] (8 def(s), xpath : DMS_Mech_Gorod)
 Note :   touché : More Archotech Garbage (Continued) [zal.morearchotechgarbage] (8 def(s), xpath : SuperDuperArchoPlant)
@@ -61,11 +61,10 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/BeautyOutdoors
   ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_SnowOnWalls
   ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_Puddles
+  ReGrowth 2/TundraCotton_MO.xml: MedievalOverhaul.PatchOperation_ToggleSettings
   Ancient urban ruins/InventoryStockGroup.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
   Ancient urban ruins/PatchesReplace.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
   Ancient urban ruins/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  The Dead Man's Switch - Synthriada/Hydra70.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  The Dead Man's Switch - Synthriada/Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Cinders of the Embergarden/BiomeDef.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/BiomeDef
   Cinders of the Embergarden/Apparel_Various.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/ThingDef[defName="Cinder_Apparel_ScavHeavyCoat"]
   Cinders of the Embergarden/Apparel_Various.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/ThingDef[defName="Cinder_Apparel_WorkwearJacket"]
@@ -76,6 +75,8 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Cinders of the Embergarden/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Cinders of the Embergarden/Weapons_Mech.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Cinders of the Embergarden/Weapons_Mounted.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch - Synthriada/Hydra70.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch - Synthriada/Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch - AncientCorps/Guns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Ascension Megacorp/MiliGunsMounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Ascension Megacorp/Weapon_RangeHeavy_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -85,6 +86,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 == Types de def introuvables (DLL absente ?) ==
   AchievementsExpanded.AchievementDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementTabDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
+  Fortified.AerocraftTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.AirDefenseTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.AirDefenseAlertTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.InterceptDebrisProfileDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
@@ -129,7 +131,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        2  ThingDef.replaceTags
 
 == Avertissements ==
-  Mods actifs touchés par les patchs : 38, seuls les 10 plus touchés sont chargés (xpath trop général ?)
+  Mods actifs touchés par les patchs : 39, seuls les 10 plus touchés sont chargés (xpath trop général ?)
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base60mmMortarShell_DF)
   ParentName introuvable : HeavyAmmoBase (def ThingDef/9M311Base)
   ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_9M311_SAM)
@@ -148,57 +150,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : 556x45mmNATOBase (def ThingDef/Ammo_556x45mmNATO_SSAAP)
   ParentName introuvable : Base556x45mmNATOBullet (def ThingDef/Bullet_556x45mmNATO_SSAAP)
   ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_556x45mmNATO_SSAAP)
-  ParentName introuvable : DMS_SyntheticRecipe (def RecipeDef/DMS_Make_Hirsch)
-  ParentName introuvable : DMS_SyntheticRecipe (def RecipeDef/DMS_Make_Facedancer)
-  ParentName introuvable : DMS_SyntheticRecipe (def RecipeDef/DMS_Make_Skylark)
-  ParentName introuvable : SmallAmmoBase (def ThingDef/DMSSRCE_Ammo_300CT_FMJ)
-  ParentName introuvable : SmallAmmoBase (def ThingDef/DMSSRCE_Ammo_300CT_AP)
-  ParentName introuvable : SmallAmmoBase (def ThingDef/DMSSRCE_Ammo_300CT_SSHAP)
-  ParentName introuvable : SmallAmmoBase (def ThingDef/DMSSRCE_Ammo_300CT_HEI)
-  ParentName introuvable : Ammo152x169mmBase (def ThingDef/DMSSRCE_Ammo_152x169_APFSDS)
-  ParentName introuvable : Ammo152x169mmBase (def ThingDef/DMSSRCE_Ammo_152x169_SSHAP)
-  ParentName introuvable : Ammo40x311mmRBase (def ThingDef/DMSSRCE_Ammo_40x311mmR_SSHAP)
-  ParentName introuvable : Ammo40x311mmRBase (def ThingDef/DMSSRCE_Ammo_40x311mmR_ClusterHEI)
-  ParentName introuvable : 20x42mmGrenadeBase (def ThingDef/DMSSRCE_Ammo_20x42mm_HEDP)
-  ParentName introuvable : 20x42mmGrenadeBase (def ThingDef/DMSSRCE_Ammo_20x42mm_ClusterHEI)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_300CT_FMJ)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_300CT_AP)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_300CT_SSHAP)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_300CT_HEI)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_152x169_APFSDS)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_152x169_SSHAP)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_40x311mmR_SSHAP)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_40x311mmR_ClusterHEI)
-  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_20x42mm_HEDP)
-  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_20x42mm_ClusterHEI)
-  ParentName introuvable : BaseBulletCE (def ThingDef/DMSSRCE_Bullet_Hydra70_HEAT)
-  ParentName introuvable : Base762x51mmNATOBullet (def ThingDef/DMSSRCE_Bullet_300CT_FMJ)
-  ParentName introuvable : Base762x51mmNATOBullet (def ThingDef/DMSSRCE_Bullet_300CT_AP)
-  ParentName introuvable : Base762x51mmNATOBullet (def ThingDef/DMSSRCE_Bullet_300CT_SSHAP)
-  ParentName introuvable : Base762x51mmNATOBullet (def ThingDef/DMSSRCE_Bullet_300CT_HEI)
-  ParentName introuvable : Base152x169mmBullet (def ThingDef/DMSSRCE_Bullet_152x169_Sabot)
-  ParentName introuvable : Base152x169mmBullet (def ThingDef/DMSSRCE_Bullet_152x169_APFSDS)
-  ParentName introuvable : Base152x169mmBullet (def ThingDef/DMSSRCE_Bullet_152x169_SSHAP)
-  ParentName introuvable : Base40x311mmRBullet (def ThingDef/DMSSRCE_Bullet_40x311mmR_AP)
-  ParentName introuvable : Base40x311mmRBullet (def ThingDef/DMSSRCE_Bullet_40x311mmR_Sabot)
-  ParentName introuvable : Base40x311mmRBullet (def ThingDef/DMSSRCE_Bullet_40x311mmR_Incendiary)
-  ParentName introuvable : Base40x311mmRBullet (def ThingDef/DMSSRCE_Bullet_40x311mmR_HE)
-  ParentName introuvable : Base40x311mmRBullet (def ThingDef/DMSSRCE_Bullet_40x311mmR_SSHAP)
-  ParentName introuvable : Base40x311mmRBullet (def ThingDef/DMSSRCE_Bullet_40x311mmR_ClusterHEI)
-  ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMSSRCE_Bullet_40x311mmR_Bomblet)
-  ParentName introuvable : Base20x42mmBullet (def ThingDef/DMSSRCE_Bullet_20x42mm_AP)
-  ParentName introuvable : Base20x42mmBullet (def ThingDef/DMSSRCE_Bullet_20x42mm_Incendiary)
-  ParentName introuvable : Base20x42mmGrenadeBullet (def ThingDef/DMSSRCE_Bullet_20x42mm_HE)
-  ParentName introuvable : Base20x42mmBullet (def ThingDef/DMSSRCE_Bullet_20x42mm_APHE)
-  ParentName introuvable : Base20x42mmGrenadeBullet (def ThingDef/DMSSRCE_Bullet_20x42mm_HEDP)
-  ParentName introuvable : Base20x42mmGrenadeBullet (def ThingDef/DMSSRCE_Bullet_20x42mm_EMP)
-  ParentName introuvable : Base20x42mmGrenadeBullet (def ThingDef/DMSSRCE_Bullet_20x42mm_Smoke)
-  ParentName introuvable : Base20x42mmGrenadeBullet (def ThingDef/DMSSRCE_Bullet_20x42mm_ClusterHEI)
-  ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMSSRCE_Bullet_20x42mm_Bomblet)
-  ParentName introuvable : Base9x19mmParaSDBullet (def ThingDef/DMSSRCE_Bullet_9x19SD_AP)
-  ParentName introuvable : Base9x19mmParaSDBullet (def ThingDef/DMSSRCE_Bullet_9x19SD_FMJ)
-  ParentName introuvable : Base9x19mmParaSDBullet (def ThingDef/DMSSRCE_Bullet_9x19SD_HP)
-  ParentName introuvable : BaseBulletCE (def ThingDef/DMSSRCE_Bullet_66mmThermal_Incendiary)
   ParentName introuvable : 81mmMortarShellBaseCraftableBase (def ThingDef/CinderShell_ErosionCE)
   ParentName introuvable : Base81mmMortarShell (def ThingDef/CinderBullet_Shell_ErosionCE)
   ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeCinderShell_ErosionCE)
@@ -280,6 +231,57 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : 762x54mmRBase (def ThingDef/Ammo_762x54mmR_Erosion)
   ParentName introuvable : Base762x54mmRBullet (def ThingDef/Bullet_762x54mmR_Erosion)
   ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_762x54mmR_Erosion)
+  ParentName introuvable : DMS_SyntheticRecipe (def RecipeDef/DMS_Make_Hirsch)
+  ParentName introuvable : DMS_SyntheticRecipe (def RecipeDef/DMS_Make_Facedancer)
+  ParentName introuvable : DMS_SyntheticRecipe (def RecipeDef/DMS_Make_Skylark)
+  ParentName introuvable : SmallAmmoBase (def ThingDef/DMSSRCE_Ammo_300CT_FMJ)
+  ParentName introuvable : SmallAmmoBase (def ThingDef/DMSSRCE_Ammo_300CT_AP)
+  ParentName introuvable : SmallAmmoBase (def ThingDef/DMSSRCE_Ammo_300CT_SSHAP)
+  ParentName introuvable : SmallAmmoBase (def ThingDef/DMSSRCE_Ammo_300CT_HEI)
+  ParentName introuvable : Ammo152x169mmBase (def ThingDef/DMSSRCE_Ammo_152x169_APFSDS)
+  ParentName introuvable : Ammo152x169mmBase (def ThingDef/DMSSRCE_Ammo_152x169_SSHAP)
+  ParentName introuvable : Ammo40x311mmRBase (def ThingDef/DMSSRCE_Ammo_40x311mmR_SSHAP)
+  ParentName introuvable : Ammo40x311mmRBase (def ThingDef/DMSSRCE_Ammo_40x311mmR_ClusterHEI)
+  ParentName introuvable : 20x42mmGrenadeBase (def ThingDef/DMSSRCE_Ammo_20x42mm_HEDP)
+  ParentName introuvable : 20x42mmGrenadeBase (def ThingDef/DMSSRCE_Ammo_20x42mm_ClusterHEI)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_300CT_FMJ)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_300CT_AP)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_300CT_SSHAP)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_300CT_HEI)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_152x169_APFSDS)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_152x169_SSHAP)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_40x311mmR_SSHAP)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_40x311mmR_ClusterHEI)
+  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_20x42mm_HEDP)
+  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_20x42mm_ClusterHEI)
+  ParentName introuvable : BaseBulletCE (def ThingDef/DMSSRCE_Bullet_Hydra70_HEAT)
+  ParentName introuvable : Base762x51mmNATOBullet (def ThingDef/DMSSRCE_Bullet_300CT_FMJ)
+  ParentName introuvable : Base762x51mmNATOBullet (def ThingDef/DMSSRCE_Bullet_300CT_AP)
+  ParentName introuvable : Base762x51mmNATOBullet (def ThingDef/DMSSRCE_Bullet_300CT_SSHAP)
+  ParentName introuvable : Base762x51mmNATOBullet (def ThingDef/DMSSRCE_Bullet_300CT_HEI)
+  ParentName introuvable : Base152x169mmBullet (def ThingDef/DMSSRCE_Bullet_152x169_Sabot)
+  ParentName introuvable : Base152x169mmBullet (def ThingDef/DMSSRCE_Bullet_152x169_APFSDS)
+  ParentName introuvable : Base152x169mmBullet (def ThingDef/DMSSRCE_Bullet_152x169_SSHAP)
+  ParentName introuvable : Base40x311mmRBullet (def ThingDef/DMSSRCE_Bullet_40x311mmR_AP)
+  ParentName introuvable : Base40x311mmRBullet (def ThingDef/DMSSRCE_Bullet_40x311mmR_Sabot)
+  ParentName introuvable : Base40x311mmRBullet (def ThingDef/DMSSRCE_Bullet_40x311mmR_Incendiary)
+  ParentName introuvable : Base40x311mmRBullet (def ThingDef/DMSSRCE_Bullet_40x311mmR_HE)
+  ParentName introuvable : Base40x311mmRBullet (def ThingDef/DMSSRCE_Bullet_40x311mmR_SSHAP)
+  ParentName introuvable : Base40x311mmRBullet (def ThingDef/DMSSRCE_Bullet_40x311mmR_ClusterHEI)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMSSRCE_Bullet_40x311mmR_Bomblet)
+  ParentName introuvable : Base20x42mmBullet (def ThingDef/DMSSRCE_Bullet_20x42mm_AP)
+  ParentName introuvable : Base20x42mmBullet (def ThingDef/DMSSRCE_Bullet_20x42mm_Incendiary)
+  ParentName introuvable : Base20x42mmGrenadeBullet (def ThingDef/DMSSRCE_Bullet_20x42mm_HE)
+  ParentName introuvable : Base20x42mmBullet (def ThingDef/DMSSRCE_Bullet_20x42mm_APHE)
+  ParentName introuvable : Base20x42mmGrenadeBullet (def ThingDef/DMSSRCE_Bullet_20x42mm_HEDP)
+  ParentName introuvable : Base20x42mmGrenadeBullet (def ThingDef/DMSSRCE_Bullet_20x42mm_EMP)
+  ParentName introuvable : Base20x42mmGrenadeBullet (def ThingDef/DMSSRCE_Bullet_20x42mm_Smoke)
+  ParentName introuvable : Base20x42mmGrenadeBullet (def ThingDef/DMSSRCE_Bullet_20x42mm_ClusterHEI)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMSSRCE_Bullet_20x42mm_Bomblet)
+  ParentName introuvable : Base9x19mmParaSDBullet (def ThingDef/DMSSRCE_Bullet_9x19SD_AP)
+  ParentName introuvable : Base9x19mmParaSDBullet (def ThingDef/DMSSRCE_Bullet_9x19SD_FMJ)
+  ParentName introuvable : Base9x19mmParaSDBullet (def ThingDef/DMSSRCE_Bullet_9x19SD_HP)
+  ParentName introuvable : BaseBulletCE (def ThingDef/DMSSRCE_Bullet_66mmThermal_Incendiary)
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Krepost_KordMG)
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Krepost_ECMSystem)
   ParentName introuvable : BaseFragment (def ThingDef/Fragment_APFSDS)

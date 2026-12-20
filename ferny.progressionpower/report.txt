@@ -1,17 +1,17 @@
 ﻿Mod : Progression: Power [ferny.progressionpower]  — version jeu 1.7
-Entrées defs : 47, Keyed : 0
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Power Poles, Power Poles Extended, Ancient urban ruins, Vanilla Factions Expanded - Settlers, Vanilla Helixien Gas Expanded, Vanilla Furniture Expanded - Power, Alpha Animals, Progression: Furniture
+Entrées defs : 52, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Power Poles, Power Poles Extended, Ancient urban ruins, Vanilla Factions Expanded - Settlers, Appliances Expanded, Vanilla Helixien Gas Expanded, Vanilla Furniture Expanded - Power, Alpha Animals, Progression: Furniture
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 2
 Note :   touché : Chemfuel Appliances Expanded (Continued) [huxsby.chemfuelappliances] (3 def(s), xpath : CA_WoodFiredTurbine)
 Note :   touché : ProgressionLESS: Furniture [cruesoe.progressionlessfurniture] (1 def(s), xpath : Ferny_StandingLamp)
-Note : Defs du mod : 46 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 1
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 41 entrées en plus du mod seul
+Note : Defs du mod : 50 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 2
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 46 entrées en plus du mod seul
 Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-    46  ResearchProjectDef
+    51  ResearchProjectDef
      1  ThingDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
@@ -97,3 +97,4 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_MechanoidRendingClaws)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_EcholocativeFeedbackLoop)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_PhotosensitiveExoskeleton)
+  2 traductions reprises d'un autre fichier (textes déplacés par le mod d'un fichier à l'autre)

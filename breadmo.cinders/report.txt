@@ -1,5 +1,5 @@
 ﻿Mod : Cinders of the Embergarden [breadmo.cinders]  — version jeu 1.7
-Entrées defs : 1955, Keyed : 28
+Entrées defs : 1970, Keyed : 28
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Combat Extended, [NL] Facial Animation - WIP, Humanoid Alien Races, The Dead Man's Switch, Fortified Features Framework, Amorphous style pack, The Army Of Fetid Corpses, Dubs Bad Hygiene, Muzzle Flash, Vanilla Weapons Expanded - Heavy Weapons, Ancient amorphous threat, The Dead Man's Switch - AncientCorps, Bread Mo's Valentine's Day apparel
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 5
 Note :   touché : The Dead Man's Switch - Expedition [aoba.deadmanswitch.expedition] (4 def(s), xpath : DMSE_BallisticLaunchSite_MapGen)
@@ -8,7 +8,7 @@ Note :   touché : ReGrowth 2 [regrowth.botr.core] (1 def(s), xpath : RG_Caravan
 Note :   touché : Biotech for Gravship [als.biotechgravship] (1 def(s), patche aussi LargeMechGestator)
 Note :   touché : Fortification - Ballistic [aoba.fortification.ballistic] (1 def(s), xpath : DMSE_EarlyLaunchSite_MapGen)
 Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
-Note : Defs du mod : 1913 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 7
+Note : Defs du mod : 1928 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 7
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 244 entrées en plus du mod seul
 Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 1
 Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.7\Patches\StatPart.xml
@@ -31,10 +31,10 @@ Note : Éléments de liste sans handle ajoutés par patch (index variable selon 
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-   595  ThingDef
+   598  ThingDef
    312  PawnKindDef
    270  BackstoryDef
-   178  WeaponTraitDef
+   190  WeaponTraitDef
    123  RecipeDef
    118  BodyDef
     91  HediffDef
@@ -978,7 +978,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 == Champs texte non marqués ignorés (top 40) ==
      144  SpecificApparelRequirement.requiredTag
      108  FaceAnimationDef.raceName
-      84  WeaponTraitDef.exclusionTags
+      96  WeaponTraitDef.exclusionTags
       82  ProjectilePropertiesCE.casingMoteDefname
       82  ProjectilePropertiesCE.casingFilthDefname
       72  FaceAnimationDef.targetJobs
@@ -1038,6 +1038,3 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : BaseBloodCharger (def ThingDef/BfG_StandardBloodRecharger)
   ParentName introuvable : HemoGestatorBase (def ThingDef/BfG_HemoGestator)
   ParentName introuvable : HemoGestatorBase (def ThingDef/BfG_LargeHemoGestator)
-  Dossier DefInjected corrigé : AlienRace.ThingDef_AlienRace -> ThingDef (RaceDef_Cinder.xml, traductions reprises)
-  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\StatDef\Patches_Stats_Weapons_Ranged.xml
-  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ThingDef\PlasticExplosives.xml

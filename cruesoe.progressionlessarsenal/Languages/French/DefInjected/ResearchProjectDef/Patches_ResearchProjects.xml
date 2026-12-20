@@ -1,6 +1,19 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Introduce basic weaponry for defense against enemies: simple clubs, shivs, axes, maces and spears from wood, bone and stone. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VFET_Weapons.description>Vous permet d'introduire un armement de base pour se défendre : simples massues, surins, haches, masses et lances en bois, en os et en pierre.</VFET_Weapons.description>
+
+  <!-- EN: ranged weapons -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 14) max=26 -->
+  <VFET_Bow.label>armes à distance</VFET_Bow.label>
+
+  <!-- EN: Craft short bows, slings and throwing shards for striking from a distance. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VFET_Bow.description>Vous permet de fabriquer des arcs courts, des frondes et des éclats de lancer pour frapper à distance.</VFET_Bow.description>
+
   <!-- EN: makeshift pistol -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 16) max=26 -->
@@ -38,18 +51,5 @@
     <li>subject_story-&gt;a équipé ses gardes d'aiguillons électriques de contact</li>
     <li>subject_gerund-&gt;la fabrication de matraques étourdissantes</li>
   </VWE_NonLethal.generalRules.rulesStrings>
-
-  <!-- EN: Introduce basic weaponry for defense against enemies: simple clubs, shivs, axes, maces and spears from wood, bone and stone. -->
-  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
-  <VFET_Weapons.description>Vous permet d'introduire un armement de base pour se défendre : simples massues, surins, haches, masses et lances en bois, en os et en pierre.</VFET_Weapons.description>
-
-  <!-- EN: ranged weapons -->
-  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
-  <!-- Limite: ~26 car. (EN: 14) max=26 -->
-  <VFET_Bow.label>armes à distance</VFET_Bow.label>
-
-  <!-- EN: Craft short bows, slings and throwing shards for striking from a distance. -->
-  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
-  <VFET_Bow.description>Vous permet de fabriquer des arcs courts, des frondes et des éclats de lancer pour frapper à distance.</VFET_Bow.description>
 
 </LanguageData>

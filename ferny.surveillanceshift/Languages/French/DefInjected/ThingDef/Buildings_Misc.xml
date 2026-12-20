@@ -1,0 +1,113 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: wall-mounted camera -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <SS_WallCamera.label>caméra murale</SS_WallCamera.label>
+
+  <!-- EN: A surveillance camera mounted to a wall. Must be powered and connected to a surveillance station or router via video cables to function. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SS_WallCamera.description>Une caméra de surveillance fixée à un mur. Doit être alimentée et reliée par des câbles vidéo à un poste de surveillance ou à un routeur pour fonctionner.</SS_WallCamera.description>
+
+  <!-- EN: Camera tower -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <SS_CameraTower.comps.CompRandomBuildingGraphic.optionalNames.0>Tour de caméras</SS_CameraTower.comps.CompRandomBuildingGraphic.optionalNames.0>
+
+  <!-- EN: Alternate -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <SS_CameraTower.comps.CompRandomBuildingGraphic.optionalNames.1>Variante</SS_CameraTower.comps.CompRandomBuildingGraphic.optionalNames.1>
+
+  <!-- EN: camera tower -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <SS_CameraTower.label>tour de caméras</SS_CameraTower.label>
+
+  <!-- EN: A pillar with four mounted cameras, allowing for a full view of the surrounding area. Must be powered and connected to a surveillance station or router via video cables to function. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SS_CameraTower.description>Un pilier équipé de quatre caméras, offrant une vue complète des alentours. Doit être alimenté et relié par des câbles vidéo à un poste de surveillance ou à un routeur pour fonctionner.</SS_CameraTower.description>
+
+  <!-- EN: surveillance station -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <SS_SurveillanceStation.label>poste de surveillance</SS_SurveillanceStation.label>
+
+  <!-- EN: A robust set of monitors for viewing live feeds from surveillance cameras on a video cable network. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SS_SurveillanceStation.description>Un ensemble robuste d'écrans permettant de suivre en direct les images des caméras de surveillance d'un réseau de câbles vidéo.</SS_SurveillanceStation.description>
+
+  <!-- EN: Standard -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <SS_SurveillanceRouter.comps.CompRandomBuildingGraphic.optionalNames.0>Standard</SS_SurveillanceRouter.comps.CompRandomBuildingGraphic.optionalNames.0>
+
+  <!-- EN: Alternate A -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <SS_SurveillanceRouter.comps.CompRandomBuildingGraphic.optionalNames.1>Variante A</SS_SurveillanceRouter.comps.CompRandomBuildingGraphic.optionalNames.1>
+
+  <!-- EN: Alternate B -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <SS_SurveillanceRouter.comps.CompRandomBuildingGraphic.optionalNames.2>Variante B</SS_SurveillanceRouter.comps.CompRandomBuildingGraphic.optionalNames.2>
+
+  <!-- EN: Alternate C -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <SS_SurveillanceRouter.comps.CompRandomBuildingGraphic.optionalNames.3>Variante C</SS_SurveillanceRouter.comps.CompRandomBuildingGraphic.optionalNames.3>
+
+  <!-- EN: surveillance router -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <SS_SurveillanceRouter.label>routeur de surveillance</SS_SurveillanceRouter.label>
+
+  <!-- EN: A hardware that manages and routes surveillance footage from multiple video sources onto a private bandwidth usable by remote surveillance devices for portable monitoring. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SS_SurveillanceRouter.description>Un équipement qui gère et achemine les images de plusieurs sources vidéo sur une bande passante privée, utilisable par les tablettes de surveillance à distance pour une surveillance mobile.</SS_SurveillanceRouter.description>
+
+  <!-- EN: watchtower -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <SS_DominionTower.label>tour de guet</SS_DominionTower.label>
+
+  <!-- EN: An elevated structure used for large-range surveillance of the surrounding area. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SS_DominionTower.description>Une structure surélevée servant à surveiller les alentours sur une grande distance.</SS_DominionTower.description>
+
+  <!-- EN: Dominion tower 1 -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <SS_DominionTower.comps.CompRandomBuildingGraphic.optionalNames.0>Tour Dominion 1</SS_DominionTower.comps.CompRandomBuildingGraphic.optionalNames.0>
+
+  <!-- EN: Dominion tower 2 -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <SS_DominionTower.comps.CompRandomBuildingGraphic.optionalNames.1>Tour Dominion 2</SS_DominionTower.comps.CompRandomBuildingGraphic.optionalNames.1>
+
+  <!-- EN: Dominion tower 3 -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <SS_DominionTower.comps.CompRandomBuildingGraphic.optionalNames.2>Tour Dominion 3</SS_DominionTower.comps.CompRandomBuildingGraphic.optionalNames.2>
+
+  <!-- EN: alert button -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <SS_AlarmTrigger.label>bouton d'alerte</SS_AlarmTrigger.label>
+
+  <!-- EN: A button pressed in distress that triggers linked alarm systems and lights. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SS_AlarmTrigger.description>Un bouton sur lequel on appuie en cas de détresse pour déclencher les alarmes et les lumières qui lui sont reliées.</SS_AlarmTrigger.description>
+
+  <!-- EN: loudspeaker -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <SS_Loudspeaker.label>haut-parleur</SS_Loudspeaker.label>
+
+  <!-- EN: An elevated sound system for broadcasting alerts across the colony. Must be triggered by an existing linked alert button. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SS_Loudspeaker.description>Un système de sonorisation surélevé qui diffuse des alertes dans toute la colonie. Doit être déclenché par un bouton d'alerte qui lui est relié.</SS_Loudspeaker.description>
+
+  <!-- EN: lookout -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <SS_Lookout.label>vigie</SS_Lookout.label>
+
+  <!-- EN: A crude timber platform on lashed stilts. A single sentry can climb up and keep watch over the surrounding land, though not nearly as far as from a proper watchtower. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SS_Lookout.description>Une plateforme rudimentaire en rondins sur des pilotis liés. Une sentinelle peut y monter pour surveiller les terres alentour, mais elle voit bien moins loin que depuis une véritable tour de guet.</SS_Lookout.description>
+
+</LanguageData>

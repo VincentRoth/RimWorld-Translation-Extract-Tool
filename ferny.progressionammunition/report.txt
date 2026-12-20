@@ -1,9 +1,9 @@
 ﻿Mod : Progression: Ammunition [ferny.progressionammunition]  — version jeu 1.7
-Entrées defs : 51, Keyed : 43
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Eventide Warcasket, Forsaken Faction For Alpha Genes, Reel's Turret Pipeline, Trauma Team Missions, Trauma Team Complete, Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded - Factory, Vanilla Factions Expanded - Pirates, Vanilla Furniture Expanded - Security, Vanilla Psycasts Expanded, Vanilla Skills Expanded, Vanilla Weapons Expanded, Vanilla Weapons Expanded - Heavy Weapons, Vehicle Framework, Vanilla Factions Expanded - Tribals, Vanilla Ideology Expanded - Memes and Structures, Vanilla Factions Expanded - Settlers, Vanilla Weapons Expanded - Non-Lethal, Vanilla Weapons Expanded - Tribal, Vanilla Weapons Expanded - Frontier, Vanilla Weapons Expanded - Laser, Ushankas Biological Warfare
+Entrées defs : 51, Keyed : 45
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Det's Xenotypes - Keshig, Eventide Warcasket, Forsaken Faction For Alpha Genes, Medieval Overhaul, Reel's Turret Pipeline, T's Samurai Faction, Trauma Team Missions, Trauma Team Complete, Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded - Factory, Vanilla Factions Expanded - Pirates, Vanilla Furniture Expanded - Security, Vanilla Psycasts Expanded, Vanilla Skills Expanded, Vanilla Weapons Expanded, Vanilla Weapons Expanded - Heavy Weapons, Mythic Ages: Megafauna Bestiary, Vehicle Framework, Roo's Satyr and Faun Xenotypes Expanded, Vanilla Factions Expanded - Tribals, Vanilla Ideology Expanded - Memes and Structures, Vanilla Factions Expanded - Settlers, Vanilla Weapons Expanded - Tribal, Vanilla Weapons Expanded - Non-Lethal, Vanilla Weapons Expanded - Quickdraw, Vanilla Weapons Expanded - Frontier, Vanilla Weapons Expanded - Laser, Vanilla Arsenal, Spacer Arsenal, Ushankas Biological Warfare
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 3
-Note :   touché : Vanilla Weapons Expanded - Quickdraw [vanillaexpanded.vweq] (1 def(s), xpath : VWE_Gun_AutomaticPistol)
 Note :   touché : Alpha Biomes [sarg.alphabiomes] (1 def(s), xpath : AB_WeaponPoisonDart)
+Note :   touché : Vanilla Ranching Expanded [vanillaexpanded.ranching] (1 def(s), xpath : Caravan_Outlander_CombatSupplier)
 Note :   touché : Unique Melee Weapons [shunter.uniquemeleeweapons] (1 def(s), patche aussi MeleeWeapon_Knife, MeleeWeapon_Mace, MeleeWeapon_Axe)
 Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Patches\GrenadeAmmo.xml
 Note : Defs du mod : 50 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 1
@@ -25,6 +25,25 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      1  PawnColumnDef
      1  IssueDef
 
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Medieval Overhaul/Chemfuel_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Component_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ChemfuelMilkable.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ClothChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_LeatherChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MealRetexture.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MetalChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_NoFuelForTorches.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveExostrider.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveHornets.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveJunk.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_SlopDispenser.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_VanillaMineables.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_WoodChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/SetName_Ideology_Buildings.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Schematics.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+
 == Types de def introuvables (DLL absente ?) ==
   VREAndroids.AndroidConvertableGenesDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
   VREAndroids.AndroidGeneDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
@@ -35,7 +54,9 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   AchievementsExpanded.Reward_MapIncident (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.Reward_RandomEvent (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.Reward_RandomQuestItem (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AlphaMemes.RanchAnimalsDef (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
   FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+  GeneticRim.ExtractableAnimalsList (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
        4  SubSoundDef.name
@@ -74,4 +95,17 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BumbledroneWings)
   ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_WaspWings)
   ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_DrainerWings)
+  ParentName introuvable : DBHMosaicBase (def TerrainDef/DankPyon_DBHMosaicClay)
+  ParentName introuvable : BasedWaterTower (def ThingDef/EEG_WaterTowerS)
+  ParentName introuvable : BasedWaterWell (def ThingDef/EGG_AdvancedWell)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_LogBoiler)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_HotWaterTank)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_BurnPit)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_SewageSepticTank)
+  ParentName introuvable : VFEArch_WoodenParquetBase (def TerrainDef/DankPyon_VFEArch_WoodenParquetDarkWood)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/VFEArch_CobblestoneFloorMarble)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/DankPyon_VFEArch_PolishedStoneFloorClay)
+  ParentName introuvable : StoneSlabsBase (def TerrainDef/DankPyon_VFEArch_SlabsClay)
+  ParentName introuvable : FineMetalTileBase (def TerrainDef/DankPyon_VFEArch_FineIronTile)
+  ParentName introuvable : DV_LongrifleBase (def ThingDef/DV_Gun_LaserpulseLongrifle)
   Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ThingCategoryDef\ThingCategories.xml

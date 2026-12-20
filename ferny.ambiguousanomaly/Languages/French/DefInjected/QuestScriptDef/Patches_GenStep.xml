@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->[adjective] [orbital] [stash_noun]</li>
+    <li>questName->[orbital] [stash_noun]</li>
+    <li>adjective->Hidden</li>
+    <li>adjective->Ancient</li>
+    <li>orbital->Orbital</li>
+    <li>orbital->Asteroid</li>
+    <li>stash_noun->Void Research Station</li>
+    <li>stash_noun->Void Research Site</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [adjective] [orbital] [stash_noun] -->
+  <Opportunity_AbandonedAnomalyPlatform.questNameRules.rulesStrings>
+    <li>questName-&gt;[stash_noun] [adjective] [orbital]</li>
+    <li>questName-&gt;[stash_noun] [orbital]</li>
+    <li>adjective-&gt;cachée</li>
+    <li>adjective-&gt;ancienne</li>
+    <li>orbital-&gt;en orbite</li>
+    <li>orbital-&gt;sur un astéroïde</li>
+    <li>stash_noun-&gt;Station de recherche du néant</li>
+    <li>stash_noun-&gt;Base de recherche du néant</li>
+  </Opportunity_AbandonedAnomalyPlatform.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->[discoveryMethod] an unusual asteroid orbiting the planet. The asteroid is shrouded in darkness with a hollow core which contains several structures.\n\nYou hear a distress signal from what sounds to be a researcher that is quickly cut off by a loud paniced scream.\n\nBe warned - the buildings may contain defense systems and possible dark threats.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [discoveryMethod] -->
+  <Opportunity_AbandonedAnomalyPlatform.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[discoveryMethod] un astéroïde inhabituel en orbite autour de la planète. Plongé dans l'obscurité, l'astéroïde possède un cœur creux qui abrite plusieurs structures.\n\nVous captez un signal de détresse qui semble provenir d'un chercheur, vite interrompu par un cri de panique strident.\n\nAttention : les bâtiments pourraient contenir des systèmes de défense, et peut-être de sombres menaces.</li>
+  </Opportunity_AbandonedAnomalyPlatform.questDescriptionRules.rulesStrings>
+
+</LanguageData>

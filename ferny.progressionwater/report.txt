@@ -1,25 +1,46 @@
 ﻿Mod : Progression: Water [ferny.progressionwater]  — version jeu 1.7
-Entrées defs : 118, Keyed : 0
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Dubs Bad Hygiene, [FM] DBH Addon: Expanded Pack, Vanilla Factions Expanded - Tribals, ReplaceLib, Progression: Furniture
+Entrées defs : 128, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Dubs Bad Hygiene, [FM] DBH Addon: Expanded Pack, Medieval Overhaul, Vanilla Furniture Expanded - Factory, Vanilla Factions Expanded - Tribals, ReplaceLib, Progression: Furniture
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 1
 Note :   touché : ProgressionLESS: Water [cruesoe.progressionlesswater] (2 def(s), xpath : Ferny_MedievalBurnPit)
-Note : Defs du mod : 72 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 47
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 119 entrées en plus du mod seul
-Note : Variante « avec dankpyon.medieval.overhaul [non installé] » (defs propres aux conditions, base = toutes conditions sauf dankpyon.medieval.overhaul [non installé]) : 2 clés -> Variantes\dankpyon.medieval.overhaul
+Note : Defs du mod : 78 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 51
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 129 entrées en plus du mod seul
+Note : Variante « avec Medieval Overhaul (dankpyon.medieval.overhaul) » (defs propres aux conditions, base = toutes conditions sauf Medieval Overhaul (dankpyon.medieval.overhaul)) : 2 clés -> Variantes\dankpyon.medieval.overhaul
 Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-   114  ResearchProjectDef
-     4  ThingDef
+   120  ResearchProjectDef
+     8  ThingDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
   Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
-
-== Types de def introuvables (DLL absente ?) ==
-  VEF.Buildings.HiddenDesignatorsDef (mod ferny.progressionfurniture) : type introuvable, repli sur les champs usuels
+  Medieval Overhaul/Chemfuel_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Component_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ChemfuelMilkable.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ClothChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_LeatherChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MealRetexture.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MetalChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_NoFuelForTorches.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveExostrider.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveHornets.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveJunk.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_SlopDispenser.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_VanillaMineables.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_WoodChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/SetName_Ideology_Buildings.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Schematics.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
 
 == Champs texte non marqués ignorés (top 40) ==
        2  ReplaceData.replace
        2  ReplaceData.with
+
+== Avertissements ==
+  ParentName introuvable : VFEArch_WoodenParquetBase (def TerrainDef/DankPyon_VFEArch_WoodenParquetDarkWood)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/VFEArch_CobblestoneFloorMarble)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/DankPyon_VFEArch_PolishedStoneFloorClay)
+  ParentName introuvable : StoneSlabsBase (def TerrainDef/DankPyon_VFEArch_SlabsClay)
+  ParentName introuvable : FineMetalTileBase (def TerrainDef/DankPyon_VFEArch_FineIronTile)

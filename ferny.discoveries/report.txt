@@ -1,6 +1,6 @@
 ﻿Mod : Discoveries [ferny.discoveries]  — version jeu 1.7
-Entrées defs : 0, Keyed : 44
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Helixien Gas Expanded, Vanilla Factions Expanded - Pirates, Vanilla Races Expanded - Android, Biomes! Fossils, Aquariums!, Enhanced Vat Learning, Vanilla Recycling Expanded, Vanilla Furniture Expanded - Power, Alpha Animals, Vanilla Chemfuel Expanded, Vanilla Furniture Expanded, Milk Pipe Network, White Noise, Progression: Factories, Vanilla Psycasts Expanded, Progression: Attire, Vanilla Cooking Expanded - Sushi, Progression: Kitchen, Vanilla Factions Expanded - Classical, Progression: Storage, Generally More Research, Progression: Drugs, Vanilla Factions Expanded - Insectoids 2, Progression: Furniture, Progression: Production, Vanilla Furniture Expanded - Art, Progression: Arsenal, Progression: Agriculture, Vanilla Furniture Expanded - Factory, Vanilla Factions Expanded - Medieval 2, Vanilla Cooking Expanded, Vanilla Plants Expanded, Vanilla Brewing Expanded, Adaptive Primitive Storage, Vanilla Genetics Expanded, Dark Ages : Beasts and Monsters, Vanilla Furniture Expanded - Architect, Vanilla Factions Expanded - Tribals, Alpha Genes
+Entrées defs : 0, Keyed : 45
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Helixien Gas Expanded, Medieval Overhaul, Vanilla Factions Expanded - Pirates, Vanilla Races Expanded - Android, Biomes! Fossils, Aquariums!, T's Samurai Faction, Enhanced Vat Learning, Vanilla Recycling Expanded, Vanilla Furniture Expanded - Power, Alpha Animals, Vanilla Chemfuel Expanded, Vanilla Furniture Expanded, Milk Pipe Network, White Noise, Progression: Factories, Vanilla Psycasts Expanded, Progression: Attire, Vanilla Cooking Expanded - Sushi, Progression: Kitchen, Vanilla Factions Expanded - Classical, Progression: Storage, Generally More Research, Progression: Drugs, Vanilla Factions Expanded - Insectoids 2, Progression: Furniture, Progression: Production, Vanilla Furniture Expanded - Art, Progression: Arsenal, Progression: Agriculture, Vanilla Furniture Expanded - Factory, Vanilla Factions Expanded - Medieval 2, Vanilla Cooking Expanded, Vanilla Plants Expanded, Vanilla Brewing Expanded, Mythic Ages: Megafauna Bestiary, Adaptive Primitive Storage, Vanilla Genetics Expanded, Dark Ages : Beasts and Monsters, Vanilla Furniture Expanded - Architect, Vanilla Factions Expanded - Tribals, Alpha Genes
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 10
 Note :   touché : Alpha Biomes [sarg.alphabiomes] (48 def(s), xpath : AB_JungleTree)
 Note :   touché : Vanilla Landmarks Expanded [vanillaexpanded.vexploratione] (21 def(s), xpath : VEE_Plant_YoungAnimaTree)
@@ -20,6 +20,23 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 == Entrées par type de def ==
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Medieval Overhaul/Chemfuel_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Component_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ChemfuelMilkable.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ClothChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_LeatherChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MealRetexture.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MetalChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_NoFuelForTorches.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveExostrider.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveHornets.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveJunk.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_SlopDispenser.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_VanillaMineables.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_WoodChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/SetName_Ideology_Buildings.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Schematics.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
   Progression: Agriculture/regrowth medieval overhaul patch.xml: MedievalOverhaul.PatchOperation_ToggleSettings
   ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/JoyGiverDef[defName="RG_BatheJoyGiver"]/baseChance
   ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationModOption
@@ -31,6 +48,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/BeautyOutdoors
   ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_SnowOnWalls
   ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_Puddles
+  ReGrowth 2/TundraCotton_MO.xml: MedievalOverhaul.PatchOperation_ToggleSettings
 
 == Types de def introuvables (DLL absente ?) ==
   VanillaMemesExpanded.SupportedDrinksForPreceptDefs (mod oskarpotocki.vfe.pirates) : type introuvable, repli sur les champs usuels
@@ -45,8 +63,9 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   RimBees.BeeCombinationDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
   RimBees.BeeListDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
   VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
-  ProcessorFramework.ProcessDef (mod van.beasts) : type introuvable, repli sur les champs usuels
   VFEProps.PropDef (mod ferny.progressionstorage) : type introuvable, repli sur les champs usuels
+  Vehicles.VehicleBuildDef (mod trickity.samurai.faction) : type introuvable, repli sur les champs usuels
+  Vehicles.VehicleDef (mod trickity.samurai.faction) : type introuvable, repli sur les champs usuels
   FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
@@ -54,6 +73,13 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 
 == Avertissements ==
   Mods actifs touchés par les patchs : 15, seuls les 10 plus touchés sont chargés (xpath trop général ?)
+  ParentName introuvable : DBHMosaicBase (def TerrainDef/DankPyon_DBHMosaicClay)
+  ParentName introuvable : BasedWaterTower (def ThingDef/EEG_WaterTowerS)
+  ParentName introuvable : BasedWaterWell (def ThingDef/EGG_AdvancedWell)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_LogBoiler)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_HotWaterTank)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_BurnPit)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_SewageSepticTank)
   ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
   ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEL_Bullet_LaserRifle)
   ParentName introuvable : BiomesCore_SaltWaterAnimal (def ThingDef/AA_Fangsquid)
@@ -99,18 +125,8 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BumbledroneWings)
   ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_WaspWings)
   ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_DrainerWings)
-  ParentName introuvable : DankPyon_CheeseBase (def ThingDef/DA_MealMufftonCheese)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/DA_PressMufftonCheeseProcess)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/DA_PressGoldfortProcess)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressGoatCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressSheepCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressRoxwoodCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressGoldfortCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressMufftonCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressCapryakCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressDuskhornCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressAminoxBlueCheeseProcess_Electric)
+  ParentName introuvable : VehicleBoatBaseBuildable (def Vehicles.VehicleBuildDef/TSF_Tub_Blueprint)
+  ParentName introuvable : BaseSeaVehicle (def Vehicles.VehicleDef/TSF_Tubboat)
   ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunSynthreadSilk)
   ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunHyperweaveSilk)
   ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_GreaterVileSpit)

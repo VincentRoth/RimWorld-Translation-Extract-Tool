@@ -1,6 +1,6 @@
 ﻿Mod : Progression: Core [ferny.progressioncore]  — version jeu 1.7
-Entrées defs : 51, Keyed : 23
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Dragons Descent, Dryads & Gauranlen Trees Reworked, Vanilla Factions Expanded - Classical, Vanilla Furniture Expanded - Architect, ReBuild: Doors and Corners, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded, Adaptive Primitive Storage, Alpha Biomes, Alpha Vehicles - Neolithic, Ancient mining industry, Vanilla Factions Expanded - Tribals, More animal beds, Biomes! Caverns, Biomes! Core, Biomes! Islands, Camping Tent, Dark Ages : Crypts and Tombs, Dark Ages : Medieval Tools, Dubs Bad Hygiene, Epochs - Incense, Erin's Cottage Collection, Erin's Japanese Furniture, Flooring Floors, Fortifications - Neolithic, Generally More Research, Igloo, Ivory and Jade Carving (Continued), Yaoma Storytellers - Jianghu Jin, Progression: Agriculture, Progression: Warrants, Epochs - Pyrinth, River's Tribal Shoes, River's Tribal Mittens, Stuffed Floors, Tribal Crib, Vanilla Furniture Expanded - Art, Progression: Furniture, Vanilla Furniture Expanded - Farming, Vanilla Factions Expanded - Insectoids 2, War Crimes Expanded 2 Core (Updated), Vanilla Weapons Expanded - Tribal
+Entrées defs : 51, Keyed : 38
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Medieval Overhaul, Dragons Descent, Dryads & Gauranlen Trees Reworked, Vanilla Factions Expanded - Classical, Vanilla Furniture Expanded - Architect, ReBuild: Doors and Corners, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded, Adaptive Primitive Storage, Alpha Biomes, Alpha Vehicles - Neolithic, Ancient mining industry, Vanilla Factions Expanded - Tribals, More animal beds, Apothecary (Continued), Appliances Expanded, Biomes! Caverns, Biomes! Core, Biomes! Islands, Camping Tent, Chicken Nests, Dark Ages : Crypts and Tombs, Dark Ages : Medieval Tools, Doors Expanded, Dubs Bad Hygiene, Epochs - Incense, Erin's Cottage Collection, Erin's Japanese Furniture, Flooring Floors, Fortifications - Neolithic, Generally More Research, Igloo, Ivory and Jade Carving (Continued), Yaoma Storytellers - Jianghu Jin, LWM's Deep Storage, Misc. Training, Mythic Ages: Megafauna Bestiary, Progression: Agriculture, Progression: Warrants, Epochs - Pyrinth, Quarry, River's Tribal Shoes, River's Tribal Mittens, Roo's Minotaur Xenotype, Roo's Satyr and Faun Xenotypes Expanded, Standalone Hot Spring, Stuffed Floors, The Army Of Fetid Corpses, Tribal Crib, [HRK] Vanilla Expanded Extra Embrasures, Vanilla Furniture Expanded - Art, Progression: Furniture, Vanilla Furniture Expanded - Farming, Vanilla Factions Expanded - Insectoids 2, VGP Garden Fabrics, VGP Garden Gourmet, VGP Vegetable Garden, War Crimes Expanded 2 Core (Updated), Vanilla Weapons Expanded - Tribal
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 10
 Note :   touché : Gerrymon's Nautian Style [gm.nautian.style] (7 def(s), xpath : OceanPavestone_Sandstone)
 Note :   touché : Slave Outfits [1.7] [usgiyi.slaveoutfits] (3 def(s), xpath : Apparel_SOU_Bandana)
@@ -10,8 +10,8 @@ Note :   touché : [JPT] Open The Windows [jpt.openthewindows] (1 def(s), xpath 
 Note :   touché : Cash Register (Continued) [orion.cashregister] (1 def(s), xpath : CashRegister_CashRegister)
 Note :   touché : Polyamory Beds (Vanilla Edition) [meltup.polyamorybeds.vanilla] (1 def(s), patche aussi BedrollDouble)
 Note :   touché : Fortifications - Industrial [aoba.fortress.industrial] (1 def(s), xpath : FT_FlagstoneConcrete)
-Note :   touché : Alpha Memes [sarg.alphamemes] (1 def(s), xpath : AM_FlagstonePristineLimestone)
 Note :   touché : Chemfuel Appliances Expanded (Continued) [huxsby.chemfuelappliances] (1 def(s), xpath : CE_ChemfuelStove)
+Note :   touché : Alpha Memes [sarg.alphamemes] (1 def(s), xpath : AM_FlagstonePristineLimestone)
 Note : Defs du mod : 0 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 51
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 36 entrées en plus du mod seul
 Note :   aucune clé modifiée sur les defs des mods touchés
@@ -24,6 +24,49 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      5  RitualOutcomeEffectDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  LWM's Deep Storage/Compatibility_a_CombatExended.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Cannibal_And_Insect_Meals.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Cosmic_Horrors.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Dubs_Bad_Hygiene.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Dubs_Rimatomics.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Equiums.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_FertileFields.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_FishIndustry.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Kaiser_Armory.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Reich_Armory.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_RimCuisine.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_RimCuisine2.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_RimOverhaul.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_RoM-Bones.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_SimpleConcrete.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_SlightlyMoreRealisticWoolProduction.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_SlightlyMoreRealisticWoolProductionRevived.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_SparklingWorlds.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_StockpileForDisaster.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_SurvivalTools.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_ToolsFramework.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_VanillaCookingExpanded.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_VGP_Garden_Fabrics.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_VGP_Vegetable_Garden.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Westerado.xml: LWM.DeepStorage.PatchMessage
+  Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
+  Medieval Overhaul/Chemfuel_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Component_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ChemfuelMilkable.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ClothChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_LeatherChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MealRetexture.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MetalChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_NoFuelForTorches.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveExostrider.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveHornets.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveJunk.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_SlopDispenser.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_VanillaMineables.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_WoodChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/SetName_Ideology_Buildings.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Schematics.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
   ReBuild: Doors and Corners/Options_Patches_Doors.xml: ModSettingsFramework.PatchOperationModOption
   ReBuild: Doors and Corners/Options_Patches_Floor.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/TerrainDef[@Name="RB_TileGrateMetalBase" or defName="RB_SterileGrateTile"]/pathCost
   ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationRadioButtons
@@ -32,7 +75,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ReBuild: Doors and Corners/Anomaly-Toggleable-Patches.xml: ModSettingsFramework.PatchOperationModOption
   Ancient mining industry/Buildings_Security.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Biomes! Caverns/MOPatchesForCompat.xml: MedievalOverhaul.PatchOperation_ToggleSettings
-  Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
   Progression: Agriculture/regrowth medieval overhaul patch.xml: MedievalOverhaul.PatchOperation_ToggleSettings
 
 == Types de def introuvables (DLL absente ?) ==
@@ -48,9 +90,10 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   AchievementsExpanded.AchievementDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementTabDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
   FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+  SeedsPlease.SeedDef (mod mlie.apothecary) : type introuvable, repli sur les champs usuels
   MusicExpanded.ThemeDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
   MusicExpanded.TrackDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
-  SeedsPlease.SeedDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
+  Fortified.AerocraftTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.AirDefenseTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.AirDefenseAlertTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.InterceptDebrisProfileDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
@@ -61,19 +104,50 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Fortified.TransferFlightTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoCategoryDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
 
-== Mods manquants ==
-  Progression: Warrants dépend de pb3n.simplewarrants (introuvable)
-
 == Avertissements ==
   ParentName introuvable : Ammo40x311mmRBase (def ThingDef/Ammo_40x311mmR_Canister)
   ParentName introuvable : Base40x311mmRBullet (def ThingDef/Bullet_40x311mmR_Canister)
   ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_40x311mmR_Canister)
   ParentName introuvable : Ammo40x311mmRBase (def ThingDef/Ammo_Autocannon_Canister)
   ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_Autocannon_Canister)
-  ParentName introuvable : DankPyon_MakeTimberBase (def RecipeDef/BMT_MushroomLog_Make_Planks)
-  ParentName introuvable : DankPyon_MakeTimberBase (def RecipeDef/BMT_MushroomLog_Make_PlanksBulk)
-  ParentName introuvable : DankPyon_MakeTimberBase (def RecipeDef/BMT_MushroomLog_Make_PlanksBulkExtra)
-  ParentName introuvable : DankPyon_MineShaftBase (def RecipeDef/BMT_MakeStoneChunks_Coral)
+  ParentName introuvable : FridgeBase (def ThingDef/LWM_DS_RimFridge_Refrigerator)
+  ParentName introuvable : Ind_DeepMineBase (def RecipeDef/AYWDInd_DeepMineWDCoal)
+  ParentName introuvable : Ind_DeepMineBase (def RecipeDef/AYMTInd_DeepMineWDCoal)
+  ParentName introuvable : Ind_DeepMineBase (def RecipeDef/AYAMInd_DeepMineWDCoal)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYAloeVera)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYAloeVera)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYBelladonna)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYBelladonna)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYCinchona)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYCinchona)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYGarlic)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYGarlic)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYGinger)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYGingerRoot)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYGinkgo)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYGinkgo)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYGinseng)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYGinseng)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYKale)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYKale)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYLavender)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYLavender)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYNettle)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYNettle)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYStarAnise)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYStarAnise)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYStJohnsWort)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYStJohnsWort)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYWhiteWillow)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYWhiteWillow)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYWormwood)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYWormwood)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYYarrow)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYYarrow)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYTurmeric)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYTurmericRoot)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYHenbane)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYHenbaneSeed)
   ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_BrightbellsSeed)
   ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_GleamcapSeed)
   ParentName introuvable : ExtractSeed (def RecipeDef/BMT_ExtractSeed_Gleamcap)
@@ -87,6 +161,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : ExtractSeed (def RecipeDef/BMT_ExtractSeed_RoyalBracket)
   ParentName introuvable : VBE_MixJuiceBase (def RecipeDef/BMT_BlendShimmersmoothie)
   ParentName introuvable : SweetSodaBase (def RecipeDef/BMT_BlendShimmersmoothie)
+  ParentName introuvable : SeedBase (def ThingDef/Seed_VG_Plant_TreeBamboo)
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/BaseFT105mmHowitzerShell)
   ParentName introuvable : HeavyAmmoBase (def ThingDef/128x958mmRShellBase)
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base128x958mmRBullet)
