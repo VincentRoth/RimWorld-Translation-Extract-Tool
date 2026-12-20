@@ -1,0 +1,279 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Roads of the Rim -->
+  <RoadsOfTheRim>Roads of the Rim</RoadsOfTheRim>
+
+  <!-- EN: Construct -->
+  <RoadsOfTheRimAddConstructionSite>Construire</RoadsOfTheRimAddConstructionSite>
+
+  <!-- EN: Create road construction site -->
+  <!-- Contexte: Description / infobulle -->
+  <RoadsOfTheRimAddConstructionSiteDescription>Créer un chantier de route</RoadsOfTheRimAddConstructionSiteDescription>
+
+  <!-- EN: {0} cannot be built in {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RoadsOfTheRim_BiomePreventsConstruction>Impossible de construire : {0} dans ce biome : {1}</RoadsOfTheRim_BiomePreventsConstruction>
+
+  <!-- EN: Cancel construction -->
+  <RoadsOfTheRimRemoveConstructionSite>Annuler la construction</RoadsOfTheRimRemoveConstructionSite>
+
+  <!-- EN: Remove road construction site -->
+  <!-- Contexte: Description / infobulle -->
+  <RoadsOfTheRimRemoveConstructionSiteDescription>Supprimer le chantier de route</RoadsOfTheRimRemoveConstructionSiteDescription>
+
+  <!-- EN: By removing this site, you will lose all resources already consumed: {0} -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <RoadsOfTheRim_ConfirmDestroyResourcesAlreadyConsumed>En supprimant ce chantier, vous perdrez toutes les ressources déjà consommées : {0}</RoadsOfTheRim_ConfirmDestroyResourcesAlreadyConsumed>
+
+  <!-- EN: Construction {0} done -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <RoadsOfTheRim_ConstructionSiteDescription_Main>Construction réalisée à {0}</RoadsOfTheRim_ConstructionSiteDescription_Main>
+
+  <!-- EN: , helped by {0} [{1} work@{2}/sec] -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} [{1} work@{2}/sec] -->
+  <RoadsOfTheRim_ConstructionSiteDescription_Help>, avec l'aide de {0} [{1} travail à {2}/s]</RoadsOfTheRim_ConstructionSiteDescription_Help>
+
+  <!-- EN:  starting in {0} days -->
+  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <RoadsOfTheRim_ConstructionSiteDescription_HelpStartsWhen> début dans {0} jours</RoadsOfTheRim_ConstructionSiteDescription_HelpStartsWhen>
+
+  <!-- EN: . + {0} : Elevation {1}, Hills {2}, Swamps {3}, bridges {4} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} -->
+  <RoadsOfTheRim_ConstructionSiteDescription_CostModifiers>. + {0} : altitude {1}, collines {2}, marais {3}, ponts {4}</RoadsOfTheRim_ConstructionSiteDescription_CostModifiers>
+
+  <!-- EN: {1} {0} left of {2}{3} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {1} {0} {2} {3} -->
+  <RoadsOfTheRim_ConstructionSiteDescription_Resource>{1} : il reste {0} sur {2}{3}</RoadsOfTheRim_ConstructionSiteDescription_Resource>
+
+  <!-- EN: , ISR2G makes work 4 times slower -->
+  <!-- Contexte: Description / infobulle -->
+  <RoadsOfTheRim_ConstructionSiteDescription_ISR2Gwork>, l'ISR2G rend le travail quatre fois plus lent</RoadsOfTheRim_ConstructionSiteDescription_ISR2Gwork>
+
+  <!-- EN: , AISR2G makes work 2 times slower -->
+  <!-- Contexte: Description / infobulle -->
+  <RoadsOfTheRim_ConstructionSiteDescription_AISR2Gwork>, l'AISR2G rend le travail deux fois plus lent</RoadsOfTheRim_ConstructionSiteDescription_AISR2Gwork>
+
+  <!-- EN: , Gathered for free by ISR2G -->
+  <!-- Contexte: Description / infobulle -->
+  <RoadsOfTheRim_ConstructionSiteDescription_ISR2GFree>, collecté gratuitement par l'ISR2G</RoadsOfTheRim_ConstructionSiteDescription_ISR2GFree>
+
+  <!-- EN: , Gathered for free by AISR2G -->
+  <!-- Contexte: Description / infobulle -->
+  <RoadsOfTheRim_ConstructionSiteDescription_AISR2GFree>, collecté gratuitement par l'AISR2G</RoadsOfTheRim_ConstructionSiteDescription_AISR2GFree>
+
+  <!-- EN: Build -->
+  <RoadsOfTheRim_WITab_Caravan_Build>Construction</RoadsOfTheRim_WITab_Caravan_Build>
+
+  <!-- EN: Ask ally for help on road construction (cost: 10 goodwill) -->
+  <RoadsOfTheRim_commsAskHelp>Demander l'aide d'un allié pour construire une route (coût : 10 points de relation)</RoadsOfTheRim_commsAskHelp>
+
+  <!-- EN: No construction sites found -->
+  <RoadsOfTheRim_commsNoSites>Aucun chantier trouvé</RoadsOfTheRim_commsNoSites>
+
+  <!-- EN: This faction is already helping with road construction -->
+  <RoadsOfTheRim_commsAlreadyHelping>Cette faction aide déjà à construire une route</RoadsOfTheRim_commsAlreadyHelping>
+
+  <!-- EN: This faction has helped road construction recently. It can help again in {0} days -->
+  <!-- Conserver tels quels : {0} -->
+  <RoadsOfTheRim_commsHasHelpedRecently>Cette faction a aidé à construire une route récemment. Elle pourra aider de nouveau dans {0} jours</RoadsOfTheRim_commsHasHelpedRecently>
+
+  <!-- EN: {0} is not close enough to help on this construction site -->
+  <!-- Conserver tels quels : {0} -->
+  <RoadsOfTheRim_commsNotClose>{0} n'est pas assez proche pour aider sur ce chantier</RoadsOfTheRim_commsNotClose>
+
+  <!-- EN: {0} is already helping with this construction site -->
+  <!-- Conserver tels quels : {0} -->
+  <RoadsOfTheRim_commsAnotherFactionIsHelping>{0} aide déjà sur ce chantier</RoadsOfTheRim_commsAnotherFactionIsHelping>
+
+  <!-- EN: {0} is not developed enough to build {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RoadsOfTheRim_commsNotDevelopedEnough>{0} n'est pas assez développé pour construire : {1}</RoadsOfTheRim_commsNotDevelopedEnough>
+
+  <!-- EN: Construction sites -->
+  <RoadsOfTheRim_commsSitesList>Chantiers</RoadsOfTheRim_commsSitesList>
+
+  <!-- EN: Cancel - no goodwill cost -->
+  <RoadsOfTheRim_commsCancel>Annuler (sans coût de relation)</RoadsOfTheRim_commsCancel>
+
+  <!-- EN: Help with construction -->
+  <RoadsOfTheRim_FactionStartsHelping>Aide à la construction</RoadsOfTheRim_FactionStartsHelping>
+
+  <!-- EN: {0} has agreed to help build {1}, help will start in {2} days -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <RoadsOfTheRim_FactionStartsHelpingText>{0} a accepté d'aider à construire : {1}. L'aide commencera dans {2} jours</RoadsOfTheRim_FactionStartsHelpingText>
+
+  <!-- EN: Help cancelled -->
+  <RoadsOfTheRim_FactionStopsHelping>Aide annulée</RoadsOfTheRim_FactionStopsHelping>
+
+  <!-- EN: {0} is not your ally any more and has stopped helping on the construction of {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RoadsOfTheRim_FactionStopsHelpingText>{0} n'est plus votre allié et a cessé d'aider à construire : {1}</RoadsOfTheRim_FactionStopsHelpingText>
+
+  <!-- EN: Work -->
+  <RoadsOfTheRimWorkOnSite>Travail</RoadsOfTheRimWorkOnSite>
+
+  <!-- EN: Work on road construction site -->
+  <!-- Contexte: Description / infobulle -->
+  <RoadsOfTheRimWorkOnSiteDescription>Travailler sur le chantier routier</RoadsOfTheRimWorkOnSiteDescription>
+
+  <!-- EN: Road construction reduced to {0} : needed {1} of the workforce to have at least a Construction skill of {2} -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <RoadsOfTheRim_InsufficientConstructionMinLevel>Construction de route réduite à {0} : il faut que {1} des travailleurs aient au moins {2} en Construction</RoadsOfTheRim_InsufficientConstructionMinLevel>
+
+  <!-- EN: Roads of the Rim -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <RoadsOfTheRimSettingsCategoryLabel>Roads of the Rim</RoadsOfTheRimSettingsCategoryLabel>
+
+  <!-- EN: Base multiplier to road building costs -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <RoadsOfTheRimSettingsBaseEffort>Multiplicateur de base du coût de construction des routes</RoadsOfTheRimSettingsBaseEffort>
+
+  <!-- EN: Override standard movement multipliers (requires game restart) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <RoadsOfTheRimSettingsOverrideCosts>Remplacer les multiplicateurs de déplacement standard (redémarrage du jeu nécessaire)</RoadsOfTheRimSettingsOverrideCosts>
+
+  <!-- EN: Elevation at which costs increase starts -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <RoadsOfTheRimSettingsElevationThreshold>Altitude à partir de laquelle les coûts augmentent</RoadsOfTheRimSettingsElevationThreshold>
+
+  <!-- EN: Percentage of resources salvaged from existing roads -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <RoadsOfTheRimSettingsUpgradeRebate>Part des ressources récupérées sur les routes existantes</RoadsOfTheRimSettingsUpgradeRebate>
+
+  <!-- EN: Use In Situ Road Ressource Gatherer -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <RoadsOfTheRimSettingsUseISR2G>Utiliser le collecteur de ressources routières sur site</RoadsOfTheRimSettingsUseISR2G>
+
+  <!-- EN: Working on : {0} [{1} work/sec] -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : {0} [{1} work/sec] -->
+  <RoadsOfTheRim_CaravanInspectStringWorkingOn>Travaille sur : {0} [{1} travail/s]</RoadsOfTheRim_CaravanInspectStringWorkingOn>
+
+  <!-- EN: There is already a construction site here -->
+  <RoadsOfTheRimBuildConstructionSiteAlreadyHere>Il y a déjà un chantier ici</RoadsOfTheRimBuildConstructionSiteAlreadyHere>
+
+  <!-- EN: There is no construction site here -->
+  <RoadsOfTheRimBuildConstructionSiteNotAlreadyHere>Il n'y a pas de chantier ici</RoadsOfTheRimBuildConstructionSiteNotAlreadyHere>
+
+  <!-- EN: {0} (movement: {1}) -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RoadsOfTheRim_CreateConstructionSiteMenuOption>{0} (déplacement : {1})</RoadsOfTheRim_CreateConstructionSiteMenuOption>
+
+  <!-- EN: No better road could be built -->
+  <RoadsOfTheRim_NoBetterRoadCouldBeBuilt>Impossible de construire une meilleure route</RoadsOfTheRim_NoBetterRoadCouldBeBuilt>
+
+  <!-- EN: Must choose a neighbouring tile -->
+  <RoadsOfTheRim_MustPickNeighbouringTile>Vous devez choisir une case voisine</RoadsOfTheRim_MustPickNeighbouringTile>
+
+  <!-- EN: A similar road already exists between those two tiles -->
+  <RoadsOfTheRim_SameRoadAlreadyExists>Une route semblable existe déjà entre ces deux cases</RoadsOfTheRim_SameRoadAlreadyExists>
+
+  <!-- EN: Build road to here -->
+  <RoadsOfTheRim_BuildToHere>Construire une route jusqu'ici</RoadsOfTheRim_BuildToHere>
+
+  <!-- EN: Stop -->
+  <RoadsOfTheRimStopWorkingOnSite>Arrêter</RoadsOfTheRimStopWorkingOnSite>
+
+  <!-- EN: Stop working on construction site -->
+  <!-- Contexte: Description / infobulle -->
+  <RoadsOfTheRimStopWorkingOnSiteDescription>Cesser de travailler sur le chantier</RoadsOfTheRimStopWorkingOnSiteDescription>
+
+  <!-- EN: Everyone is down -->
+  <RotR_EveryoneDown>Tout le monde est à terre</RotR_EveryoneDown>
+
+  <!-- EN: Everyone is having a mental break -->
+  <RotR_EveryoneCrazy>Tout le monde fait une crise mentale</RotR_EveryoneCrazy>
+
+  <!-- EN: Too heavy to move -->
+  <RotR_TooHeavy>Trop lourd pour se déplacer</RotR_TooHeavy>
+
+  <!-- EN: resting at night. Work will resume in the morning. -->
+  <RotR_RestingAtNight>se repose la nuit. Le travail reprendra au matin.</RotR_RestingAtNight>
+
+  <!-- EN: {0} stopped building {1} :  -->
+  <!-- Espaces à conserver : une espace à la fin (texte assemblé par le code) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RotR_CaravanStopped>{0} a cessé de construire : {1} : </RotR_CaravanStopped>
+
+  <!-- EN: {0} resumed building {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RotR_CaravanWakesUp>{0} a repris la construction : {1}</RotR_CaravanWakesUp>
+
+  <!-- EN: {0} unable to build road right now -->
+  <!-- Conserver tels quels : {0} -->
+  <RoadsOfTheRimBuildWorkOnSiteCantWork>{0} ne peut pas construire de route pour le moment</RoadsOfTheRimBuildWorkOnSiteCantWork>
+
+  <!-- EN: {0} found {1} while building {2} and is moving to the next leg -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <RoadsOfTheRim_BetterRoadFound>{0} a trouvé {1} en construisant {2} et passe au tronçon suivant</RoadsOfTheRim_BetterRoadFound>
+
+  <!-- EN: Building {0} (movement difficulty {1}); -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RoadsOfTheRim_siteInspectString>Construction : {0} (difficulté de déplacement {1}) ;</RoadsOfTheRim_siteInspectString>
+
+  <!-- EN: {0} ({1} days) -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RoadsOfTheRim_siteDescription>{0} ({1} jours)</RoadsOfTheRim_siteDescription>
+
+  <!-- EN:  and {0} more -->
+  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <RoadsOfTheRim_siteDescriptionExtra> et {0} de plus</RoadsOfTheRim_siteDescriptionExtra>
+
+  <!-- EN: Site constructing {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RoadsOfTheRim_siteFullName>Chantier : {0}</RoadsOfTheRim_siteFullName>
+
+  <!-- EN:  near {0} -->
+  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
+  <!-- Conserver tels quels : {0} -->
+  <RoadsOfTheRim_siteFullNameNeighbours> près de {0}</RoadsOfTheRim_siteFullNameNeighbours>
+
+  <!-- EN: {0} has ran out of resources to build {1}. Work stopped. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RoadsOfTheRim_CaravanNoResource>{0} n'a plus de ressources pour construire : {1}. Travail arrêté.</RoadsOfTheRim_CaravanNoResource>
+
+  <!-- EN: {0} has no pawn able to build {1}. Work stopped. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RoadsOfTheRim_CaravanNoWork>{0} n'a aucun colon capable de construire : {1}. Travail arrêté.</RoadsOfTheRim_CaravanNoWork>
+
+  <!-- EN: Existing road reduces costs to build {0} by {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RoadsOfTheRim_UpgradeRebate>La route existante réduit le coût de construction ({0}) de {1}</RoadsOfTheRim_UpgradeRebate>
+
+  <!-- EN: {0} {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RoadsOfTheRim_UpgradeRebateDetail>{0} {1}</RoadsOfTheRim_UpgradeRebateDetail>
+
+  <!-- EN: Road built -->
+  <RoadsOfTheRim_RoadBuilt>Route construite</RoadsOfTheRim_RoadBuilt>
+
+  <!-- EN: {0} has been built by {1} -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RoadsOfTheRim_RoadBuiltLetterText>{0} a été construit par {1}</RoadsOfTheRim_RoadBuiltLetterText>
+
+  <!-- EN: your ally -->
+  <RoadsOfTheRim_RoadBuiltByAlly>votre allié</RoadsOfTheRim_RoadBuiltByAlly>
+
+  <!-- EN: Road equipment -->
+  <RoadsOfTheRim_RoadEquipment>Équipement routier</RoadsOfTheRim_RoadEquipment>
+
+  <!-- EN: Installed mod-version: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RoadsOfTheRim_ModVersion>Version du mod installée : {0}</RoadsOfTheRim_ModVersion>
+
+</LanguageData>
