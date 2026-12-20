@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Auto deploy on ship -->
+  <EFF_AutoDeploy>Déploiement automatique sur le vaisseau</EFF_AutoDeploy>
+
+  <!-- EN: Automatically seal breaches anywhere on this gravship. Turning this off leaves existing fields in place. -->
+  <!-- Contexte: Description / infobulle -->
+  <EFF_AutoDeploy_Desc>Referme automatiquement les brèches partout sur ce vaisseau gravitationnel. Désactiver l'option laisse les champs existants en place.</EFF_AutoDeploy_Desc>
+
+  <!-- EN: Dismiss ship fields -->
+  <EFF_DismissAll>Retirer les champs du vaisseau</EFF_DismissAll>
+
+  <!-- EN: Remove every wall, roof and deck field on this gravship. Air will escape through any remaining breaches. -->
+  <!-- Contexte: Description / infobulle -->
+  <EFF_DismissAll_Desc>Retire tous les champs de mur, de toit et de sol de ce vaisseau gravitationnel. L'air s'échappera par les brèches restantes.</EFF_DismissAll_Desc>
+
+  <!-- EN: Dismiss field -->
+  <EFF_Dismiss>Retirer le champ</EFF_Dismiss>
+
+  <!-- EN: Remove this field. Air will escape if the breach is still open. -->
+  <!-- Contexte: Description / infobulle -->
+  <EFF_Dismiss_Desc>Retire ce champ. L'air s'échappera si la brèche est toujours ouverte.</EFF_Dismiss_Desc>
+
+  <!-- EN: Field capacitor -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <EFF_GizmoCapacitor>Condensateur de champ</EFF_GizmoCapacitor>
+
+  <!-- EN: Powered emitters on this gravship need at least 600 units of charge between them to deploy new fields. Charging resumes when the last field dissipates.\n\nIf capacity falls, the emitters keep wall fields active first, followed by deck fields and then roof fields.\n\n{0} -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~353 car. (EN: 270) max=353 -->
+  <EFF_GizmoCapacitor_Tip>Les émetteurs alimentés de ce vaisseau gravitationnel ont besoin d'au moins 600 unités de charge à eux tous pour déployer de nouveaux champs. La recharge reprend quand le dernier champ se dissipe.\n\nSi la capacité baisse, les émetteurs gardent d'abord les champs de mur, puis ceux de sol, puis ceux de toit.\n\n{0}</EFF_GizmoCapacitor_Tip>
+
+  <!-- EN: Ship fields {0} / {1} · Available charge {2} -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <EFF_FieldsActive>Champs du vaisseau {0} / {1} · Charge disponible {2}</EFF_FieldsActive>
+
+  <!-- EN: Charging disabled by EMP: {0} left -->
+  <!-- Conserver tels quels : {0} -->
+  <EFF_EmpDisabled>Recharge bloquée par une IEM : encore {0}</EFF_EmpDisabled>
+
+  <!-- EN: Capacitor drained, cooling down: {0} left (no charging or deploying) -->
+  <!-- Conserver tels quels : {0} -->
+  <EFF_CapacitorCooldown>Condensateur vidé, refroidissement : encore {0} (ni recharge ni déploiement)</EFF_CapacitorCooldown>
+
+  <!-- EN: Not linked to a grav engine. -->
+  <EFF_NoEngine>Non relié à un moteur à graviton.</EFF_NoEngine>
+
+</LanguageData>
