@@ -63,7 +63,7 @@
   <!-- EN: Hide pawn labels below: -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~32 car. (EN: 23) max=32 -->
-  <HidePawnLabelBelow>Cacher les étiquettes de pion en dessous de :</HidePawnLabelBelow>
+  <HidePawnLabelBelow>Cacher les étiquettes de personnage en dessous de :</HidePawnLabelBelow>
 
   <!-- EN: Hide stack labels below: -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
@@ -71,7 +71,7 @@
   <HideThingLabelBelow>Cacher les étiquettes de pile en dessous de :</HideThingLabelBelow>
 
   <!-- EN: Hide dead pawns below: -->
-  <HideDeadPawnsBelow>Cacher les pions morts en dessous de :</HideDeadPawnsBelow>
+  <HideDeadPawnsBelow>Cacher les personnages morts en dessous de :</HideDeadPawnsBelow>
 
   <!-- EN: Show as marker below: -->
   <ShowMarkerBelow>Afficher comme marqueur en dessous de :</ShowMarkerBelow>
@@ -281,66 +281,66 @@
 
   <!-- EN: One matching rule currently uses its own value for this setting. Pawns that match that rule follow the rule; pawns that do not match it still use this setting. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <SettingsHelp_RuleOverrideByRule>Une règle correspondante utilise actuellement sa propre valeur pour ce réglage. Les pions qui correspondent à cette règle suivent la règle ; les autres utilisent encore ce réglage.</SettingsHelp_RuleOverrideByRule>
+  <SettingsHelp_RuleOverrideByRule>Une règle correspondante utilise actuellement sa propre valeur pour ce réglage. Les personnages qui correspondent à cette règle suivent la règle ; les autres utilisent encore ce réglage.</SettingsHelp_RuleOverrideByRule>
 
   <!-- EN: {0} matching rules currently use their own values for this setting. Pawns that match those rules follow the rules; pawns that do not match them still use this setting. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <!-- Conserver tels quels : {0} -->
-  <SettingsHelp_RuleOverrideByRules>{0} règles correspondantes utilisent actuellement leurs propres valeurs pour ce réglage. Les pions qui correspondent à ces règles suivent les règles ; les autres utilisent encore ce réglage.</SettingsHelp_RuleOverrideByRules>
+  <SettingsHelp_RuleOverrideByRules>{0} règles correspondantes utilisent actuellement leurs propres valeurs pour ce réglage. Les personnages qui correspondent à ces règles suivent les règles ; les autres utilisent encore ce réglage.</SettingsHelp_RuleOverrideByRules>
 
   <!-- EN: One matching rule currently chooses a different marker style. That rule can switch matching pawns to vanilla drawing, dots, silhouettes, a custom marker, or no marker; this setting remains the fallback for other pawns. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <SettingsHelp_RuleMarkerStyleByRule>Une règle correspondante choisit actuellement un autre style de marqueur. Elle peut passer les pions concernés en rendu vanilla, points, silhouettes, marqueur personnalisé ou aucun marqueur ; ce réglage reste le choix par défaut pour les autres pions.</SettingsHelp_RuleMarkerStyleByRule>
+  <SettingsHelp_RuleMarkerStyleByRule>Une règle correspondante choisit actuellement un autre style de marqueur. Elle peut passer les personnages concernés en rendu vanilla, points, silhouettes, marqueur personnalisé ou aucun marqueur ; ce réglage reste le choix par défaut pour les autres personnages.</SettingsHelp_RuleMarkerStyleByRule>
 
   <!-- EN: {0} matching rules currently choose different marker styles. Those rules can switch matching pawns to vanilla drawing, dots, silhouettes, custom markers, or no marker; this setting remains the fallback for other pawns. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <!-- Conserver tels quels : {0} -->
-  <SettingsHelp_RuleMarkerStyleByRules>{0} règles correspondantes choisissent actuellement d'autres styles de marqueur. Elles peuvent passer les pions concernés en rendu vanilla, points, silhouettes, marqueurs personnalisés ou aucun marqueur ; ce réglage reste le choix par défaut pour les autres pions.</SettingsHelp_RuleMarkerStyleByRules>
+  <SettingsHelp_RuleMarkerStyleByRules>{0} règles correspondantes choisissent actuellement d'autres styles de marqueur. Elles peuvent passer les personnages concernés en rendu vanilla, points, silhouettes, marqueurs personnalisés ou aucun marqueur ; ce réglage reste le choix par défaut pour les autres personnages.</SettingsHelp_RuleMarkerStyleByRules>
 
   <!-- EN: One matching rule currently has its own marker threshold. Matching pawns switch at that rule's cell size; rules set to default still use this slider. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <SettingsHelp_RuleMarkerThresholdByRule>Une règle correspondante a actuellement son propre seuil de marqueur. Les pions concernés changent à la taille de cellule de cette règle ; les règles sur défaut utilisent encore ce curseur.</SettingsHelp_RuleMarkerThresholdByRule>
+  <SettingsHelp_RuleMarkerThresholdByRule>Une règle correspondante a actuellement son propre seuil de marqueur. Les personnages concernés changent à la taille de cellule de cette règle ; les règles sur défaut utilisent encore ce curseur.</SettingsHelp_RuleMarkerThresholdByRule>
 
   <!-- EN: {0} matching rules currently have their own marker thresholds. Matching pawns switch at the rule's cell size; rules set to default still use this slider. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <!-- Conserver tels quels : {0} -->
-  <SettingsHelp_RuleMarkerThresholdByRules>{0} règles correspondantes ont actuellement leurs propres seuils de marqueur. Les pions concernés changent à la taille de cellule de leur règle ; les règles sur défaut utilisent encore ce curseur.</SettingsHelp_RuleMarkerThresholdByRules>
+  <SettingsHelp_RuleMarkerThresholdByRules>{0} règles correspondantes ont actuellement leurs propres seuils de marqueur. Les personnages concernés changent à la taille de cellule de leur règle ; les règles sur défaut utilisent encore ce curseur.</SettingsHelp_RuleMarkerThresholdByRules>
 
   <!-- EN: One matching rule currently has its own size multiplier. Final marker size is this global size multiplied by the rule value for matching pawns. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <SettingsHelp_RuleSizeMultiplierByRule>Une règle correspondante a actuellement son propre multiplicateur de taille. La taille finale du marqueur est cette taille globale multipliée par la valeur de règle du pion concerné.</SettingsHelp_RuleSizeMultiplierByRule>
+  <SettingsHelp_RuleSizeMultiplierByRule>Une règle correspondante a actuellement son propre multiplicateur de taille. La taille finale du marqueur est cette taille globale multipliée par la valeur de règle du personnage concerné.</SettingsHelp_RuleSizeMultiplierByRule>
 
   <!-- EN: {0} matching rules currently have their own size multipliers. Final marker size is this global size multiplied by the rule value for matching pawns. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <!-- Conserver tels quels : {0} -->
-  <SettingsHelp_RuleSizeMultiplierByRules>{0} règles correspondantes ont actuellement leurs propres multiplicateurs de taille. La taille finale du marqueur est cette taille globale multipliée par la valeur de règle du pion concerné.</SettingsHelp_RuleSizeMultiplierByRules>
+  <SettingsHelp_RuleSizeMultiplierByRules>{0} règles correspondantes ont actuellement leurs propres multiplicateurs de taille. La taille finale du marqueur est cette taille globale multipliée par la valeur de règle du personnage concerné.</SettingsHelp_RuleSizeMultiplierByRules>
 
   <!-- EN: One matching rule currently disables in-map markers. For pawns that match it, marker style and marker threshold do not draw an in-map marker; edge indicators can still draw if the rule allows them. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <SettingsHelp_RuleInsideMarkerByRule>Une règle correspondante désactive actuellement les marqueurs sur la carte. Pour les pions concernés, le style et le seuil de marqueur ne dessinent pas de marqueur sur la carte ; les indicateurs de bord peuvent encore s'afficher si la règle les autorise.</SettingsHelp_RuleInsideMarkerByRule>
+  <SettingsHelp_RuleInsideMarkerByRule>Une règle correspondante désactive actuellement les marqueurs sur la carte. Pour les personnages concernés, le style et le seuil de marqueur ne dessinent pas de marqueur sur la carte ; les indicateurs de bord peuvent encore s'afficher si la règle les autorise.</SettingsHelp_RuleInsideMarkerByRule>
 
   <!-- EN: {0} matching rules currently disable in-map markers. For pawns that match them, marker style and marker threshold do not draw an in-map marker; edge indicators can still draw if the rules allow them. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <!-- Conserver tels quels : {0} -->
-  <SettingsHelp_RuleInsideMarkerByRules>{0} règles correspondantes désactivent actuellement les marqueurs sur la carte. Pour les pions concernés, le style et le seuil de marqueur ne dessinent pas de marqueur sur la carte ; les indicateurs de bord peuvent encore s'afficher si les règles les autorisent.</SettingsHelp_RuleInsideMarkerByRules>
+  <SettingsHelp_RuleInsideMarkerByRules>{0} règles correspondantes désactivent actuellement les marqueurs sur la carte. Pour les personnages concernés, le style et le seuil de marqueur ne dessinent pas de marqueur sur la carte ; les indicateurs de bord peuvent encore s'afficher si les règles les autorisent.</SettingsHelp_RuleInsideMarkerByRules>
 
   <!-- EN: One matching rule currently uses the Off marker style. That suppresses both in-map and edge markers for matching pawns, even when edge indicators are enabled globally or by the rule. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <SettingsHelp_RuleEdgeDisabledByStyleByRule>Une règle correspondante utilise actuellement le style de marqueur Désactivé. Cela supprime les marqueurs sur la carte et au bord pour les pions concernés, même si les indicateurs de bord sont activés globalement ou par la règle.</SettingsHelp_RuleEdgeDisabledByStyleByRule>
+  <SettingsHelp_RuleEdgeDisabledByStyleByRule>Une règle correspondante utilise actuellement le style de marqueur Désactivé. Cela supprime les marqueurs sur la carte et au bord pour les personnages concernés, même si les indicateurs de bord sont activés globalement ou par la règle.</SettingsHelp_RuleEdgeDisabledByStyleByRule>
 
   <!-- EN: {0} matching rules currently use the Off marker style. That suppresses both in-map and edge markers for matching pawns, even when edge indicators are enabled globally or by the rule. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <!-- Conserver tels quels : {0} -->
-  <SettingsHelp_RuleEdgeDisabledByStyleByRules>{0} règles correspondantes utilisent actuellement le style de marqueur Désactivé. Cela supprime les marqueurs sur la carte et au bord pour les pions concernés, même si les indicateurs de bord sont activés globalement ou par la règle.</SettingsHelp_RuleEdgeDisabledByStyleByRules>
+  <SettingsHelp_RuleEdgeDisabledByStyleByRules>{0} règles correspondantes utilisent actuellement le style de marqueur Désactivé. Cela supprime les marqueurs sur la carte et au bord pour les personnages concernés, même si les indicateurs de bord sont activés globalement ou par la règle.</SettingsHelp_RuleEdgeDisabledByStyleByRules>
 
   <!-- EN: One matching rule currently has an explicit normal or selected fill color. Pawn-colored animal edge indicators only replace transparent rule fills, so matching animals keep that rule fill instead of using their pawn color. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <SettingsHelp_RuleAnimalEdgeColorByRule>Une règle correspondante a actuellement une couleur de remplissage normale ou sélectionnée explicite. Les indicateurs animaux colorés par le pion ne remplacent que les remplissages transparents ; les animaux concernés gardent donc le remplissage de règle.</SettingsHelp_RuleAnimalEdgeColorByRule>
+  <SettingsHelp_RuleAnimalEdgeColorByRule>Une règle correspondante a actuellement une couleur de remplissage normale ou sélectionnée explicite. Les indicateurs d'animaux colorés selon la créature ne remplacent que les remplissages transparents ; les animaux concernés gardent donc le remplissage de règle.</SettingsHelp_RuleAnimalEdgeColorByRule>
 
   <!-- EN: {0} matching rules currently have explicit normal or selected fill colors. Pawn-colored animal edge indicators only replace transparent rule fills, so matching animals keep those rule fills instead of using their pawn colors. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <!-- Conserver tels quels : {0} -->
-  <SettingsHelp_RuleAnimalEdgeColorByRules>{0} règles correspondantes ont actuellement des couleurs de remplissage normales ou sélectionnées explicites. Les indicateurs animaux colorés par le pion ne remplacent que les remplissages transparents ; les animaux concernés gardent donc ces remplissages de règle.</SettingsHelp_RuleAnimalEdgeColorByRules>
+  <SettingsHelp_RuleAnimalEdgeColorByRules>{0} règles correspondantes ont actuellement des couleurs de remplissage normales ou sélectionnées explicites. Les indicateurs d'animaux colorés selon la créature ne remplacent que les remplissages transparents ; les animaux concernés gardent donc ces remplissages de règle.</SettingsHelp_RuleAnimalEdgeColorByRules>
 
   <!-- EN: Shows every setting in the familiar order, but with more room and inline help. Use this when you already know roughly where a setting lives.\n\nPick a topic on the left when you want a shorter page with less scrolling. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
@@ -368,20 +368,20 @@ Cela ajuste seulement l'écoute audio. Ce que la caméra montre ne change pas.</
 
   <!-- EN: Small camera behavior switches that apply while playing. They are independent from label and marker rules, so changing them will not alter pawn marker styling. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <SettingsHelp_Camera>Petits interrupteurs de comportement caméra appliqués en jeu. Ils sont indépendants des règles d'étiquettes et de marqueurs, donc ils ne changent pas le style des marqueurs de pions.</SettingsHelp_Camera>
+  <SettingsHelp_Camera>Petits interrupteurs de comportement caméra appliqués en jeu. Ils sont indépendants des règles d'étiquettes et de marqueurs, donc ils ne changent pas le style des marqueurs de personnages.</SettingsHelp_Camera>
 
   <!-- EN: Camera+ can hide pawn labels independently when pawns become visually small, then reveal them near the mouse when needed.\n\nPawn labels also follow each pawn's effective marker rule. Stack-label controls require a global Camera+ marker style because stacks have no pawn-specific rules. -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~374 car. (EN: 286) max=374 -->
-  <SettingsHelp_Labels>Camera+ peut cacher les étiquettes quand les pions deviennent visuellement petits, puis les révéler près de la souris.
+  <SettingsHelp_Labels>Camera+ peut cacher les étiquettes quand les personnages deviennent visuellement petits, puis les révéler près de la souris.
 
-Ces contrôles dépendent d'un style de marqueur Camera+. Le seuil de marqueur peut aussi cacher les étiquettes de pion, car un pion devenu marqueur n'a plus besoin de son étiquette normale.</SettingsHelp_Labels>
+Ces contrôles dépendent d'un style de marqueur Camera+. Le seuil de marqueur peut aussi cacher les étiquettes de personnage, car un personnage devenu marqueur n'a plus besoin de son étiquette normale.</SettingsHelp_Labels>
 
   <!-- EN: Choose what Camera+ draws instead of full pawn bodies at low zoom.\n\nThese settings are defaults for pawns without a matching rule. Matching pawns use their rule for marker replacement and pawn-label behavior. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <SettingsHelp_Markers>Choisissez ce que Camera+ dessine à la place des corps complets des pions à faible zoom.
+  <SettingsHelp_Markers>Choisissez ce que Camera+ dessine à la place des corps complets des personnages à faible zoom.
 
-Ces réglages sont les valeurs par défaut pour les pions sans règle correspondante. Ils décident aussi si les contrôles d'étiquette et de seuil de marqueur ci-dessous sont actifs.</SettingsHelp_Markers>
+Ces réglages sont les valeurs par défaut pour les personnages sans règle correspondante. Ils décident aussi si les contrôles d'étiquette et de seuil de marqueur ci-dessous sont actifs.</SettingsHelp_Markers>
 
   <!-- EN: Animal defaults are separated because colony animals, wild animals, and named pets often need different visibility.\n\nThis policy runs before animal marker rules. If animals are excluded here, animal rules do not get a chance to style them. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
@@ -391,7 +391,7 @@ Cette politique s'applique avant les règles de marqueurs animaux. Si des animau
 
   <!-- EN: Edge indicators show off-screen pawns at the edge of the monitor. They are separate from in-map silhouettes and dots, so a pawn can still have an edge marker even when its map marker behavior differs.\n\nMatching rules can enable or disable edges independently of the global switch. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <SettingsHelp_Edges>Les indicateurs de bord montrent les pions hors écran au bord de l'écran. Ils sont séparés des silhouettes et points sur la carte ; un pion peut donc garder un marqueur de bord même si son marqueur sur la carte diffère.
+  <SettingsHelp_Edges>Les indicateurs de bord montrent les personnages hors écran au bord de l'écran. Ils sont séparés des silhouettes et points sur la carte ; un personnage peut donc garder un marqueur de bord même si son marqueur sur la carte diffère.
 
 L'option de couleur animale ci-dessous ne compte que si les indicateurs de bord sont activés.</SettingsHelp_Edges>
 
@@ -415,7 +415,7 @@ Les emplacements de modificateur peuvent rester vides. Les vues utilisent toujou
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <SettingsHelp_ZoomRange>Définit le zoom visuel le plus proche et le plus éloigné autorisé par Camera+.
 
-Une plage plus large donne plus de liberté, mais les zooms très éloignés rendent visibles plus de pions, objets et marqueurs à chaque image. Les extrémités de vitesse de mouvement et de défilement de bord utilisent cette même plage.</SettingsHelp_ZoomRange>
+Une plage plus large donne plus de liberté, mais les zooms très éloignés rendent visibles plus de personnages, objets et marqueurs à chaque image. Les extrémités de vitesse de mouvement et de défilement de bord utilisent cette même plage.</SettingsHelp_ZoomRange>
 
   <!-- EN: Controls how the zoom wheel moves between the closest and furthest points.\n\nUse a flatter curve for predictable movement, or a stronger curve when you want more precision at one end of the zoom range. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
@@ -437,7 +437,7 @@ Ces valeurs utilisent aussi les extrémités de la plage de zoom. Si la caméra 
 
   <!-- EN: Immediate camera toggles. These affect how the camera reacts to input or game effects, not how pawns and labels are drawn. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <SettingsHelp_CameraBehavior>Interrupteurs caméra immédiats. Ils affectent la réaction de la caméra aux entrées ou aux effets du jeu, pas le dessin des pions et étiquettes.</SettingsHelp_CameraBehavior>
+  <SettingsHelp_CameraBehavior>Interrupteurs caméra immédiats. Ils affectent la réaction de la caméra aux entrées ou aux effets du jeu, pas le dessin des personnages et étiquettes.</SettingsHelp_CameraBehavior>
 
   <!-- EN: Controls how close world sounds feel when using Camera+ zoom levels.\n\nRaise it if distant map activity becomes too quiet or detached; lower it if the whole map sounds unnaturally close. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
@@ -450,11 +450,11 @@ Augmentez si les événements locaux semblent trop lointains en zoom éloigné 
   <!-- Limite: ~337 car. (EN: 257) max=337 -->
   <SettingsHelp_LabelVisibility>Les seuils d'étiquette utilisent la taille de cellule à l'écran, pas le pourcentage de zoom nommé.
 
-Ces réglages ne comptent que quand Camera+ contrôle le rendu des marqueurs. Le style et le seuil de marqueur décident si les corps de pions sont remplacés, ce qui peut aussi cacher les étiquettes normales.</SettingsHelp_LabelVisibility>
+Ces réglages ne comptent que quand Camera+ contrôle le rendu des marqueurs. Le style et le seuil de marqueur décident si les corps de personnages sont remplacés, ce qui peut aussi cacher les étiquettes normales.</SettingsHelp_LabelVisibility>
 
   <!-- EN: Default marker replacement for pawns that are not matched by a rule.\n\nUse vanilla when you want Camera+ zoom behavior without replacing default pawn bodies; use dots or silhouettes when far zoom should stay readable. Matching rules can still replace individual pawns. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <SettingsHelp_MarkerStyle>Remplacement de marqueur par défaut pour les pions sans règle correspondante.
+  <SettingsHelp_MarkerStyle>Remplacement de marqueur par défaut pour les personnages sans règle correspondante.
 
 Utilisez vanilla si vous voulez le zoom Camera+ sans remplacer les corps ; utilisez les points ou silhouettes pour garder le zoom éloigné lisible. Le mode vanilla désactive les contrôles dépendants d'étiquette et de seuil de marqueur.</SettingsHelp_MarkerStyle>
 
@@ -466,7 +466,7 @@ Utile pour garder les animaux de colonie visibles tout en réduisant le bruit de
 
   <!-- EN: Controls whether off-screen pawn markers are drawn by default.\n\nMatching rules can override this switch. Animal edge colors remain editable because a rule can still enable an edge while this default is off. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <SettingsHelp_EdgeIndicators>Contrôle si les marqueurs de pions hors écran sont dessinés et si les marqueurs de bord animaux peuvent hériter des couleurs du pion.
+  <SettingsHelp_EdgeIndicators>Contrôle si les marqueurs de personnages hors écran sont dessinés et si les marqueurs de bord animaux peuvent reprendre les couleurs de la créature.
 
 L'option de couleur dépend de cet interrupteur et se voit surtout quand les remplissages de règles animales sont transparents.</SettingsHelp_EdgeIndicators>
 
@@ -482,7 +482,7 @@ Utilisez ces réglages après le choix du comportement de marqueur ; ce sont de
 
   <!-- EN: Sets the default outline and fill colors for colonist markers when Camera+ is using its built-in player-pawn colors.\n\nThese are fallback colors, not rule colors. Matching rules, custom marker colors from other mods, and animal pawn-color handling can still provide their own colors for the pawns they control. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <SettingsHelp_DefaultColonistMarkerColors>Définit les couleurs de contour et de remplissage par défaut des marqueurs de colons quand Camera+ utilise ses couleurs intégrées pour les pions du joueur.
+  <SettingsHelp_DefaultColonistMarkerColors>Définit les couleurs de contour et de remplissage par défaut des marqueurs de colons quand Camera+ utilise ses couleurs intégrées pour les personnages du joueur.
 
 Ce sont des couleurs de repli, pas des couleurs de règles. Les règles correspondantes, les couleurs de marqueur fournies par d'autres mods et la gestion des couleurs animales peuvent toujours fournir leurs propres couleurs.</SettingsHelp_DefaultColonistMarkerColors>
 
@@ -528,7 +528,7 @@ Augmentez si traverser la carte est lent en zoom éloigné ; baissez si de peti
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <SettingsHelp_ZoomedInEdgeScroll>Défilement de bord près de l'extrémité de zoom la plus proche.
 
-Gardez ce réglage prudent si vous utilisez le bord de l'écran en inspectant des pions ou bâtiments. L'extrémité elle-même se règle dans Plage de zoom.</SettingsHelp_ZoomedInEdgeScroll>
+Gardez ce réglage prudent si vous utilisez le bord de l'écran en inspectant des personnages ou bâtiments. L'extrémité elle-même se règle dans Plage de zoom.</SettingsHelp_ZoomedInEdgeScroll>
 
   <!-- EN: Multiplier of normal movement speed for screen-edge scrolling near the furthest zoom endpoint.\n\nSet this to 0x to disable far-zoom edge scrolling without changing keyboard movement. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
@@ -540,7 +540,7 @@ Cela sert surtout aux longs déplacements sur la carte, donc la valeur peut souv
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <SettingsHelp_ZoomToMouse>Garde stable le point de carte sous le curseur pendant le zoom.
 
-Cela facilite l'inspection d'un pion, bâtiment ou événement précis sans recentrer sans cesse la caméra.</SettingsHelp_ZoomToMouse>
+Cela facilite l'inspection d'un personnage, bâtiment ou événement précis sans recentrer sans cesse la caméra.</SettingsHelp_ZoomToMouse>
 
   <!-- EN: Suppresses vanilla camera shake events.\n\nThis only affects camera movement; it does not remove visual effects that are drawn inside the world. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
@@ -559,7 +559,7 @@ Augmentez si le jeu en zoom éloigné rend les événements locaux trop lointain
   <!-- Limite: ~277 car. (EN: 211) max=277 -->
   <SettingsHelp_MouseRevealsLabels>Quand les étiquettes sont cachées par le zoom, celles proches de la souris peuvent revenir temporairement.
 
-Pour les marqueurs de pions, cela empêche aussi le pion sous le curseur d'être remplacé par son marqueur, ce qui garde l'inspection rapide naturelle.</SettingsHelp_MouseRevealsLabels>
+Pour les marqueurs de personnages, cela empêche aussi le personnage sous le curseur d'être remplacé par son marqueur, ce qui garde l'inspection rapide naturelle.</SettingsHelp_MouseRevealsLabels>
 
   <!-- EN: Hides general map floating text outside RimWorld's closest zoom level. This includes transient feedback such as damage and event text, not only static labels.\n\nThe Mouse reveals labels option also reveals nearby floating text while suppression is enabled. Turn this off to keep all floating feedback visible. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
@@ -568,7 +568,7 @@ Pour les marqueurs de pions, cela empêche aussi le pion sous le curseur d'être
   <!-- EN: Pawn labels are hidden once map cells become smaller than this many screen pixels.\n\nThis threshold is independent of marker style. Pawn labels also disappear while an effective global or matching-rule marker replaces the pawn body. -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~305 car. (EN: 233) max=305 -->
-  <SettingsHelp_HidePawnLabelBelow>Les étiquettes de pion sont cachées quand les cellules de carte deviennent plus petites que ce nombre de pixels à l'écran.
+  <SettingsHelp_HidePawnLabelBelow>Les étiquettes de personnage sont cachées quand les cellules de carte deviennent plus petites que ce nombre de pixels à l'écran.
 
 Les valeurs plus hautes cachent plus tôt en zoom arrière. Les étiquettes peuvent aussi disparaître quand Afficher en marqueur sous commence à remplacer les corps par des marqueurs.</SettingsHelp_HidePawnLabelBelow>
 
@@ -577,23 +577,23 @@ Les valeurs plus hautes cachent plus tôt en zoom arrière. Les étiquettes peuv
   <!-- Limite: ~313 car. (EN: 239) max=313 -->
   <SettingsHelp_HideThingLabelBelow>Les étiquettes de piles sont cachées quand les cellules de carte deviennent plus petites que ce nombre de pixels à l'écran.
 
-Utilisez une valeur plus haute si les étiquettes d'objets dominent l'écran en zoom éloigné. C'est indépendant du style de marqueur de pion une fois le rendu Camera+ actif.</SettingsHelp_HideThingLabelBelow>
+Utilisez une valeur plus haute si les étiquettes d'objets dominent l'écran en zoom éloigné. C'est indépendant du style de marqueur de personnage une fois le rendu Camera+ actif.</SettingsHelp_HideThingLabelBelow>
 
   <!-- EN: Dead pawn rendering is hidden below this cell size.\n\nThis can reduce visual clutter after fights while keeping living pawn markers readable. It is grouped with label visibility because it removes far-zoom visual noise rather than changing marker style. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <SettingsHelp_HideDeadPawnsBelow>Le rendu des pions morts est caché sous cette taille de cellule.
+  <SettingsHelp_HideDeadPawnsBelow>Le rendu des personnages morts est caché sous cette taille de cellule.
 
-Cela peut réduire le bruit visuel après les combats tout en gardant les marqueurs des pions vivants lisibles. C'est groupé avec les étiquettes car cela retire du bruit de zoom éloigné plutôt que de changer le style de marqueur.</SettingsHelp_HideDeadPawnsBelow>
+Cela peut réduire le bruit visuel après les combats tout en gardant les marqueurs des personnages vivants lisibles. C'est groupé avec les étiquettes car cela retire du bruit de zoom éloigné plutôt que de changer le style de marqueur.</SettingsHelp_HideDeadPawnsBelow>
 
   <!-- EN: Chooses the default way Camera+ replaces pawn bodies at low zoom.\n\nThis setting also controls whether the dependent label and marker-threshold settings are active. Choose the fallback style you want for pawns that are not handled by a rule. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <SettingsHelp_DotStyle>Choisit la manière par défaut dont Camera+ remplace les corps des pions à faible zoom.
+  <SettingsHelp_DotStyle>Choisit la manière par défaut dont Camera+ remplace les corps des personnages à faible zoom.
 
-Ce réglage contrôle aussi si les réglages dépendants d'étiquette et de seuil de marqueur sont actifs. Choisissez le style par défaut pour les pions non gérés par une règle.</SettingsHelp_DotStyle>
+Ce réglage contrôle aussi si les réglages dépendants d'étiquette et de seuil de marqueur sont actifs. Choisissez le style par défaut pour les personnages non gérés par une règle.</SettingsHelp_DotStyle>
 
   <!-- EN: The screen-cell size where Camera+ starts replacing pawn bodies with markers.\n\nHigher values switch to markers sooner; lower values keep full pawn bodies visible longer. When replacement starts, normal pawn labels are hidden unless mouse reveal brings them back. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <SettingsHelp_ShowMarkerBelow>Taille de cellule à l'écran où Camera+ commence à remplacer les corps de pions par des marqueurs.
+  <SettingsHelp_ShowMarkerBelow>Taille de cellule à l'écran où Camera+ commence à remplacer les corps de personnages par des marqueurs.
 
 Les valeurs plus hautes passent plus tôt aux marqueurs ; les valeurs plus basses gardent les corps visibles plus longtemps. Quand le remplacement commence, les étiquettes normales sont cachées sauf si la révélation par la souris les ramène.</SettingsHelp_ShowMarkerBelow>
 
@@ -611,7 +611,7 @@ Désactivez sur les cartes où la faune crée trop de bruit de marqueurs ou trop
 
   <!-- EN: When enabled, animal edge indicators can follow pawn colors instead of staying plain.\n\nThis applies to edges enabled globally or by matching rules. Rules with an explicit fill color keep that fill. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <SettingsHelp_AnimalEdgeColors>Quand l'option est activée, les indicateurs de bord animaux peuvent suivre les couleurs du pion au lieu de rester simples.
+  <SettingsHelp_AnimalEdgeColors>Quand l'option est activée, les indicateurs de bord animaux peuvent suivre les couleurs de la créature au lieu de rester simples.
 
 Cela nécessite les indicateurs de bord. Cela change surtout les règles animales dont le remplissage est transparent ; les règles avec remplissage explicite le gardent.</SettingsHelp_AnimalEdgeColors>
 
