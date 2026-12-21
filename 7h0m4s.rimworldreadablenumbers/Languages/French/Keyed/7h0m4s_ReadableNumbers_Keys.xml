@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Readable Numbers -->
+  <!-- Contexte: Option / entrée de menu -->
+  <ReadableNumbers_Option_Mod_Name>Nombres lisibles</ReadableNumbers_Option_Mod_Name>
+
+  <!-- EN: General Settings -->
+  <!-- Contexte: Option / entrée de menu -->
+  <ReadableNumbers_Option_Heading>Paramètres généraux</ReadableNumbers_Option_Heading>
+
+  <!-- EN: Enable Readable Numbers -->
+  <!-- Contexte: Option / entrée de menu -->
+  <ReadableNumbers_Option_Enable>Activer les nombres lisibles</ReadableNumbers_Option_Enable>
+
+  <!-- EN: Restore Default -->
+  <!-- Contexte: Option / entrée de menu -->
+  <ReadableNumbers_Option_RestoreDefault>Restaurer les paramètres par défaut</ReadableNumbers_Option_RestoreDefault>
+
+  <!-- EN: Debug Mode -->
+  <!-- Contexte: Option / entrée de menu -->
+  <ReadableNumbers_Option_Debug>Mode débogage</ReadableNumbers_Option_Debug>
+
+  <!-- EN: Apply decimal format to all numbers -->
+  <!-- Contexte: Option / entrée de menu -->
+  <ReadableNumbers_Option_FormatAllNumbers>Appliquer le format décimal à tous les nombres</ReadableNumbers_Option_FormatAllNumbers>
+
+  <!-- EN: Minimum number length to apply separators: {0} -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Conserver tels quels : {0} -->
+  <ReadableNumbers_Option_MinimumDigitsForSeparatorFormatting>Nombre minimal de chiffres pour appliquer les séparateurs : {0}</ReadableNumbers_Option_MinimumDigitsForSeparatorFormatting>
+
+  <!-- EN: Separators And Decimals -->
+  <ReadableNumbers_SeparatorCharacter_Heading>Séparateurs et décimales</ReadableNumbers_SeparatorCharacter_Heading>
+
+  <!-- EN: Select Desired Format Format: -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <ReadableNumbers_SeparatorCharacter_Label>Sélectionner le format souhaité :</ReadableNumbers_SeparatorCharacter_Label>
+
+  <!-- EN: Comma separator 		| Period decimal -->
+  <ReadableNumbers_SeparatorCharacter_Comma_Period>Virgule comme séparateur | Point comme séparateur décimal</ReadableNumbers_SeparatorCharacter_Comma_Period>
+
+  <!-- EN: Period separator 		| Comma decimal -->
+  <ReadableNumbers_SeparatorCharacter_Period_Comma>Point comme séparateur | Virgule comme séparateur décimal</ReadableNumbers_SeparatorCharacter_Period_Comma>
+
+  <!-- EN: Space separator 		| Period decimal -->
+  <ReadableNumbers_SeparatorCharacter_Space_Period>Espace comme séparateur | Point comme séparateur décimal</ReadableNumbers_SeparatorCharacter_Space_Period>
+
+  <!-- EN: Space separator 		| Comma decimal -->
+  <ReadableNumbers_SeparatorCharacter_Space_Comma>Espace comme séparateur | Virgule comme séparateur décimal</ReadableNumbers_SeparatorCharacter_Space_Comma>
+
+  <!-- EN: Apostrophe separator 	| Period decimal -->
+  <ReadableNumbers_SeparatorCharacter_Apostrophe_Period>Apostrophe comme séparateur | Point comme séparateur décimal</ReadableNumbers_SeparatorCharacter_Apostrophe_Period>
+
+  <!-- EN: Apostrophe separator 	| Comma decimal -->
+  <ReadableNumbers_SeparatorCharacter_Apostrophe_Comma>Apostrophe comme séparateur | Virgule comme séparateur décimal</ReadableNumbers_SeparatorCharacter_Apostrophe_Comma>
+
+  <!-- EN: Custom separator 		| Custom decimal -->
+  <ReadableNumbers_SeparatorCharacter_Custom>Séparateur personnalisé | Séparateur décimal personnalisé</ReadableNumbers_SeparatorCharacter_Custom>
+
+  <!-- EN: Warning: Using custom separators and decimals may cause visual bugs. Use at own risk. -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~113 car. (EN: 85) max=113 -->
+  <ReadableNumbers_SeparatorCharacter_Custom_Warning_Label>Avertissement : les séparateurs personnalisés peuvent provoquer des bogues visuels. À vos risques et périls.</ReadableNumbers_SeparatorCharacter_Custom_Warning_Label>
+
+  <!-- EN: Custom Separator: -->
+  <ReadableNumbers_SeparatorCharacter_Custom_Separator>Séparateur personnalisé :</ReadableNumbers_SeparatorCharacter_Custom_Separator>
+
+  <!-- EN: Custom Decimal: -->
+  <ReadableNumbers_SeparatorCharacter_Custom_Decimal>Séparateur décimal personnalisé :</ReadableNumbers_SeparatorCharacter_Custom_Decimal>
+
+  <!-- EN: Digit Grouping -->
+  <ReadableNumbers_SeparatorGrouping_Heading>Groupement des chiffres</ReadableNumbers_SeparatorGrouping_Heading>
+
+  <!-- EN: Three Digits -->
+  <ReadableNumbers_SeparatorGrouping_ThreeDigit>Trois chiffres</ReadableNumbers_SeparatorGrouping_ThreeDigit>
+
+  <!-- EN: Two And Three Digits -->
+  <ReadableNumbers_SeparatorGrouping_TwoAndThreeDigit>Deux et trois chiffres</ReadableNumbers_SeparatorGrouping_TwoAndThreeDigit>
+
+  <!-- EN: Four Digits -->
+  <ReadableNumbers_SeparatorGrouping_FourDigit>Quatre chiffres</ReadableNumbers_SeparatorGrouping_FourDigit>
+
+  <!-- EN: None -->
+  <ReadableNumbers_SeparatorGrouping_None>Aucun</ReadableNumbers_SeparatorGrouping_None>
+
+  <!-- EN: Cacheing -->
+  <ReadableNumbers_Cache_Heading>Cache</ReadableNumbers_Cache_Heading>
+
+  <!-- EN: Cache: -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <ReadableNumbers_Cache_Label>Cache :</ReadableNumbers_Cache_Label>
+
+  <!-- EN: Used to improve performance by storing the formatted versions of previously encountered text\nThe cache is cleared whenever it reaches the set capacity, to prevent memory useage or delay looking up previous text -->
+  <!-- Contexte: Description / infobulle -->
+  <ReadableNumbers_Cache_Desc>Utilisé pour améliorer les performances en stockant les versions formatées des textes rencontrés précédemment.\n Le cache est effacé lorsque sa capacité maximale est atteinte, afin d'éviter une utilisation excessive de la mémoire ou de retarder la recherche de textes précédents</ReadableNumbers_Cache_Desc>
+
+  <!-- EN: Enable Cache -->
+  <ReadableNumbers_Cache_Enable>Activer le cache</ReadableNumbers_Cache_Enable>
+
+  <!-- EN: Cache Max Capacity (100 - 1,000,000) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~49 car. (EN: 36) max=49 -->
+  <ReadableNumbers_Cache_MaxCapacity_Label>Capacité maximale du cache (100 - 1 000 000)</ReadableNumbers_Cache_MaxCapacity_Label>
+
+  <!-- EN: BlackList -->
+  <ReadableNumbers_BlackList_Heading>Liste noire</ReadableNumbers_BlackList_Heading>
+
+  <!-- EN: Blacklisted Text: -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <ReadableNumbers_Blacklist_Label>Texte mis sur liste noire :</ReadableNumbers_Blacklist_Label>
+
+  <!-- EN: In game text containing any of these strings of characters will be left in its original state -->
+  <!-- Contexte: Description / infobulle -->
+  <ReadableNumbers_Blacklist_Desc>Le texte du jeu contenant l'une de ces séquences de caractères restera dans son état d'origine</ReadableNumbers_Blacklist_Desc>
+
+  <!-- EN: Add pattern here: -->
+  <ReadableNumbers_Blacklist_TextField>Ajouter un motif ici :</ReadableNumbers_Blacklist_TextField>
+
+  <!-- EN: Add -->
+  <ReadableNumbers_Blacklist_Add>Ajouter</ReadableNumbers_Blacklist_Add>
+
+</LanguageData>

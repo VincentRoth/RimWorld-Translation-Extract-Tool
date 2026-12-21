@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: detox -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <BiosculpterDetox_CycleLabel>désintoxication</BiosculpterDetox_CycleLabel>
+
+  <!-- EN: Remove every drug addiction and drug tolerance from the occupant. Withdrawal ends with the addiction that causes it. -->
+  <!-- Contexte: Description / infobulle -->
+  <BiosculpterDetox_CycleDescription>Supprime toutes les addictions et toutes les accoutumances aux drogues de l'occupant. Le sevrage disparaît avec l'addiction qui le cause.</BiosculpterDetox_CycleDescription>
+
+  <!-- EN: Detox Treatment Complete -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <BiosculpterDetox_LetterTitle>Traitement de désintoxication terminé</BiosculpterDetox_LetterTitle>
+
+  <!-- EN: {0} has completed detox treatment in the biosculpter pod. Every drug addiction and drug tolerance that could be treated has been removed. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <BiosculpterDetox_LetterText>{0} a terminé sa désintoxication dans la capsule de biosculptage. Toutes les addictions et toutes les accoutumances aux drogues qui pouvaient être traitées ont été supprimées.</BiosculpterDetox_LetterText>
+
+  <!-- EN: Cured: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <BiosculpterDetox_Cured>Soigné : {0}</BiosculpterDetox_Cured>
+
+  <!-- EN: Detox Complete: Nothing to Treat -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <BiosculpterDetox_NoConditionsLetterTitle>Désintoxication terminée : rien à traiter</BiosculpterDetox_NoConditionsLetterTitle>
+
+  <!-- EN: {0} has completed the detox cycle, but had nothing the cycle could treat. The cycle had no effect. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <BiosculpterDetox_NoConditionsLetterText>{0} a terminé le cycle de désintoxication, mais n'avait rien que celui-ci puisse traiter. Le cycle n'a eu aucun effet.</BiosculpterDetox_NoConditionsLetterText>
+
+  <!-- EN: Nothing this cycle can treat -->
+  <BiosculpterDetox_NoAddictionsToTreat>Rien que ce cycle puisse traiter</BiosculpterDetox_NoAddictionsToTreat>
+
+  <!-- EN: Will treat: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <BiosculpterDetox_WillTreat>Traitera : {0}</BiosculpterDetox_WillTreat>
+
+  <!-- EN: There is nothing this cycle can treat, so it cannot be started. -->
+  <BiosculpterDetox_NoConditionsToTreat>Il n'y a rien que ce cycle puisse traiter, il ne peut donc pas être démarré.</BiosculpterDetox_NoConditionsToTreat>
+
+  <!-- EN: Permanent addictions such as luciferium will be treated. -->
+  <BiosculpterDetox_PermanentAddictionsTreated>Les addictions permanentes comme le luciferium seront traitées.</BiosculpterDetox_PermanentAddictionsTreated>
+
+  <!-- EN: Permanent addictions such as luciferium will not be treated. -->
+  <BiosculpterDetox_PermanentAddictionsSkipped>Les addictions permanentes comme le luciferium ne seront pas traitées.</BiosculpterDetox_PermanentAddictionsSkipped>
+
+  <!-- EN: Biosculpter Detox -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <BiosculpterDetox_SettingsCategory>Biosculpter Detox</BiosculpterDetox_SettingsCategory>
+
+  <!-- EN: Treat permanent addictions -->
+  <BiosculpterDetox_CureIncurableAddictions>Traiter les addictions permanentes</BiosculpterDetox_CureIncurableAddictions>
+
+  <!-- EN: A permanent addiction is one the game itself marks as impossible to cure. Luciferium is the only one in the base game. Turn this on to let the detox cycle remove them. -->
+  <!-- Contexte: Infobulle -->
+  <BiosculpterDetox_CureIncurableAddictionsTooltip>Une addiction permanente est une addiction que le jeu lui-même considère comme impossible à soigner. Dans le jeu de base, seul le luciferium est concerné. Activez cette option pour que le cycle de désintoxication les supprime.</BiosculpterDetox_CureIncurableAddictionsTooltip>
+
+  <!-- EN: Cycle duration: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <BiosculpterDetox_CycleDuration>Durée du cycle : {0}</BiosculpterDetox_CycleDuration>
+
+  <!-- EN: How long a pawn stays in the pod for one detox cycle. The default is {0}. A cycle that has already started keeps the length it started with. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <BiosculpterDetox_CycleDurationTooltip>Durée pendant laquelle un occupant reste dans la capsule pour un cycle de désintoxication. La valeur par défaut est de {0}. Un cycle déjà commencé conserve la durée avec laquelle il a démarré.</BiosculpterDetox_CycleDurationTooltip>
+
+  <!-- EN: Reset to defaults -->
+  <BiosculpterDetox_ResetToDefaults>Réinitialiser les valeurs par défaut</BiosculpterDetox_ResetToDefaults>
+
+</LanguageData>

@@ -18,18 +18,25 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [savage] [warband] -->
   <UMW_OpportunitySite_Warband.questNameRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questName->La [warband_f] [savage_f]</li>
+    <li>questName->Les [warband_m] [savage_m]</li>
+    <li>questName->[warband_f] [savage_f]</li>
+    <li>questName->[warband_m] [savage_m]</li>
+    <li>warband_f->Bande de guerre</li>
+    <li>warband_f->Troupe de guerre</li>
+    <li>warband_m->Maraudeurs</li>
+    <li>warband_m->Pillards</li>
+    <li>warband_m->Guerriers</li>
+    <li>savage_f->sauvage</li>
+    <li>savage_f->indomptée</li>
+    <li>savage_f->féroce</li>
+    <li>savage_f->sanguinaire</li>
+    <li>savage_f->errante</li>
+    <li>savage_m->sauvages</li>
+    <li>savage_m->indomptés</li>
+    <li>savage_m->féroces</li>
+    <li>savage_m->sanguinaires</li>
+    <li>savage_m->errants</li>
   </UMW_OpportunitySite_Warband.questNameRules.rulesStrings>
 
   <!-- EN: 
@@ -40,9 +47,9 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [discoveryMethod] [LEADER_nameDef] [WEAPON_quality] [warbandList] [location] [landmarkName] -->
   <UMW_OpportunitySite_Warband.questDescriptionRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questDescription->[discoveryMethod] l'emplacement d'une bande de guerriers tribaux maraudeurs. Cette troupe de guerre s'en prend depuis un moment aux colonies et aux voyageurs des terres environnantes.\n\nLa bande est dirigée par [LEADER_nameDef], qui possède une arme unique [WEAPON_quality]. Le groupe contient :\n\n[warbandList]\n\nSi vous parvenez à capturer ou à tuer le chef de guerre, vous pouvez prendre l'arme unique.\n\n[location]</li>
+    <li>location(atLandmark==true)->Les guerriers se cachent dans une colonie abandonnée à [landmarkName].</li>
+    <li>location(atLandmark==false)->Les guerriers se cachent dans une colonie abandonnée.</li>
   </UMW_OpportunitySite_Warband.questDescriptionRules.rulesStrings>
 
   <!-- EN: 
@@ -58,15 +65,15 @@
    -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <UMW_OpportunitySite_Warband.questSubjectRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>subject->pillards tribaux</li>
+    <li>subject->guerriers maraudeurs</li>
+    <li>subject->indigènes sauvages</li>
+    <li>questMapFeature->camp de pillards</li>
+    <li>questMapFeature->dessin d'un guerrier tribal</li>
+    <li>questMapFeature->croquis d'une lame forgée par un maître</li>
+    <li>questMapText->pillards dangereux</li>
+    <li>questMapText->une arme forgée par un maître</li>
+    <li>questMapText->guerriers sauvages</li>
   </UMW_OpportunitySite_Warband.questSubjectRules.rulesStrings>
 
 </LanguageData>

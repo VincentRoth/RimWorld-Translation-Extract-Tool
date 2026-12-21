@@ -18,18 +18,18 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [RECIPIENT_definite] [INITIATOR_definite] [attack_noun] [skillAdvMaybe] [RECIPIENT_possessive] [skillAdv] -->
   <UMW_Combat_Parry.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>r_logentry(p=0.4)->[INITIATOR_definite] a porté un [attack_noun], mais [RECIPIENT_definite] l'a reçu sur la garde en croix et détourné.</li>
+    <li>r_logentry(p=0.3)->[RECIPIENT_definite] a paré [skillAdvMaybe] de ses quillons le [attack_noun] porté par [INITIATOR_definite].</li>
+    <li>r_logentry(p=0.3)->[RECIPIENT_definite] a détourné sur sa garde le [attack_noun] porté par [INITIATOR_definite].</li>
+    <li>skillAdvMaybe-></li>
+    <li>skillAdvMaybe->[skillAdv]</li>
+    <li>attack_noun->coup</li>
+    <li>attack_noun->assaut</li>
+    <li>attack_noun->moulinet</li>
+    <li>attack_noun->revers</li>
+    <li>result->mais [RECIPIENT_definite] a paré sur la garde en croix</li>
+    <li>result->mais le [attack_noun] a été détourné sur les quillons</li>
+    <li>result->mais [RECIPIENT_definite] a paré de sa garde</li>
   </UMW_Combat_Parry.rulePack.rulesStrings>
 
 </LanguageData>

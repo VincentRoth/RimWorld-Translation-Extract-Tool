@@ -1,0 +1,102 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Almost There Hours: {0} hours -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <AlmostThereHours_Title>Heures de « presque arrivé » : {0} heures</AlmostThereHours_Title>
+
+  <!-- EN: Night Factor: {0} -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AlmostThereNightFactor_Title>Facteur de nuit : {0}</AlmostThereNightFactor_Title>
+
+  <!-- EN: Traveling At Night -->
+  <AlmostThereNightFactor>Voyager la nuit</AlmostThereNightFactor>
+
+  <!-- EN: Cmon guys, we're almost there! With this enabled, your caravan won't rest when {0} hours away from its target. NOTE: the number of hours that are considered "almost there" can be configured in the mod settings! -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <AlmostThereDesc0>Allez, on y est presque ! Avec ce mode, votre caravane ne se reposera pas quand elle sera à {0} heures ou moins de sa destination. Remarque : le nombre d'heures considéré comme « presque arrivé » se règle dans les paramètres du mod !</AlmostThereDesc0>
+
+  <!-- EN: Caravan will not rest at night. Use at your own risk! -->
+  <!-- Contexte: Description / infobulle -->
+  <AlmostThereDesc1>La caravane ne se reposera pas la nuit. À vos risques et périls !</AlmostThereDesc1>
+
+  <!-- EN: Ignore Almost There, move normally during the day, and rest normally at night. -->
+  <!-- Contexte: Description / infobulle -->
+  <AlmostThereDesc2>Ignorer Presque arrivé : voyager normalement le jour et se reposer normalement la nuit.</AlmostThereDesc2>
+
+  <!-- EN: Almost there! -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <AlmostThereLabel0>Presque arrivé !</AlmostThereLabel0>
+
+  <!-- EN: Never rest -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AlmostThereLabel1>Pas de repos</AlmostThereLabel1>
+
+  <!-- EN: Going normally -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <AlmostThereLabel2>Mouvement normal et repos</AlmostThereLabel2>
+
+  <!-- EN: Default Caravan Mode -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <DefaultCaravanMode_Title>Mode de caravane par défaut</DefaultCaravanMode_Title>
+
+  <!-- EN: Newly created caravans will use this default mode. Note: existing caravans will not change their mode when this option is changed. -->
+  <!-- Contexte: Description / infobulle -->
+  <DefaultCaravanMode_Desc>Les caravanes nouvellement créées utiliseront ce mode par défaut. Remarque : les caravanes existantes ne changeront pas de mode lorsque cette option est modifiée.</DefaultCaravanMode_Desc>
+
+  <!-- EN: Rest Threshold: {0} -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <RestThreshold_Title>Seuil de repos : {0}</RestThreshold_Title>
+
+  <!-- EN: Resume Travel Threshold: {0} -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <ResumeThreshold_Title>Seuil de reprise du voyage : {0}</ResumeThreshold_Title>
+
+  <!-- EN: When the caravan member with the LOWEST rest need drops to or below the Rest Threshold, the caravan is forced to stop and rest. It resumes travelling automatically once EVERY member's rest need is above the Resume Travel Threshold. -->
+  <!-- Contexte: Description / infobulle -->
+  <RestThreshold_Desc>Lorsque le membre de la caravane ayant le besoin de repos LE PLUS BAS descend au niveau du « Seuil de repos » ou en dessous, la caravane est forcée de s'arrêter et de se reposer. Elle repart automatiquement dès que le besoin de repos de TOUS les membres dépasse le « Seuil de reprise du voyage ».</RestThreshold_Desc>
+
+  <!-- EN: IGNORED: the Resume Travel Threshold is not higher than the Rest Threshold, so forced resting is currently disabled. Raise "Resume Travel Threshold" (or lower "Rest Threshold") to enable it. -->
+  <ThresholdsDisabled_Warning>IGNORÉ : le « Seuil de reprise du voyage » n'est pas supérieur au « Seuil de repos », le repos forcé est donc actuellement désactivé. Augmentez le « Seuil de reprise du voyage » (ou baissez le « Seuil de repos ») pour l'activer.</ThresholdsDisabled_Warning>
+
+  <!-- EN: Forced rest (Almost There!): current lowest rest need {0} (rest threshold {1}). Travel resumes once every member is above {2}. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <AlmostThereForceResting>Repos forcé (Almost There !) : besoin de repos le plus bas actuel {0} (seuil de repos {1}). Le voyage reprend lorsque tous les membres dépassent {2}.</AlmostThereForceResting>
+
+  <!-- EN: Almost There!: the caravan is exhausted. The lowest rest need is {0}, at or below the rest threshold {1}. Travel is paused until every member is above {2}, at which point the pause lifts automatically. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <AlmostThereThresholdRestStart_Message>Almost There ! : la caravane est épuisée. Le besoin de repos le plus bas est de {0}, au niveau du seuil de repos ({1}) ou en dessous. Le voyage est mis en pause jusqu'à ce que tous les membres dépassent {2}, moment auquel la pause se lève automatiquement.</AlmostThereThresholdRestStart_Message>
+
+  <!-- EN: Almost There!: everyone has recovered. The lowest rest need is now {0}, above the resume travel threshold {1}. Travel resumes automatically. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <AlmostThereThresholdRestResume_Message>Almost There ! : tout le monde a récupéré. Le besoin de repos le plus bas est maintenant de {0}, au-dessus du seuil de reprise du voyage ({1}). Le voyage reprend automatiquement.</AlmostThereThresholdRestResume_Message>
+
+  <!-- EN: Almost There!: the pause on the caravan's travel cannot be lifted while the members are still exhausted. It can be forced off by lowering the Rest Threshold in the mod settings. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <AlmostThereThresholdCantResume_Message>Almost There ! : la pause du voyage de la caravane ne peut pas être levée tant que les membres sont encore épuisés. Elle peut être forcée en abaissant le « Seuil de repos » dans les paramètres du mod.</AlmostThereThresholdCantResume_Message>
+
+  <!-- EN: Fix vanilla caravan rest bug (optional) -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~53 car. (EN: 39) max=53 -->
+  <FixVanillaRestPhaseBoundary_Title>Corrige le bug de repos des caravanes vanilla (facultatif)</FixVanillaRestPhaseBoundary_Title>
+
+  <!-- EN: This bug is not caused by this mod - it is in the base game: when the camera is not on the world map, some caravan members' rest need can go down instead of up, and it only recovers once you switch back to the world map. Ticking this widens one timing check by a single tick so those members count as resting again. It takes effect immediately. -->
+  <!-- Contexte: Description / infobulle -->
+  <FixVanillaRestPhaseBoundary_Desc>Ce bug n'est pas causé par ce mod, il vient du jeu de base : lorsque la caméra n'est pas sur la carte du monde, le besoin de repos de certains membres de la caravane peut baisser au lieu d'augmenter, et il ne redevient normal qu'une fois revenu sur la carte du monde. Cocher cette option élargit d'un seul tick l'un des contrôles de timing, pour que ces membres soient de nouveau comptés comme en train de se reposer. Elle prend effet immédiatement.</FixVanillaRestPhaseBoundary_Desc>
+
+</LanguageData>

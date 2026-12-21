@@ -1,0 +1,146 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Copy -->
+  <HugsLogPublisher.copy>Copier</HugsLogPublisher.copy>
+
+  <!-- EN: Share log -->
+  <!-- Contexte: Texte de bouton - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <HugsLogPublisher.shareBtn>Partager les logs</HugsLogPublisher.shareBtn>
+
+  <!-- EN: Upload log file and get a link that you can share with others -->
+  <!-- Contexte: Texte de bouton - très court -->
+  <!-- Limite: ~82 car. (EN: 61) max=82 -->
+  <HugsLogPublisher.shareBtnDescr>Téléverser le fichier de log et obtenir un lien à partager</HugsLogPublisher.shareBtnDescr>
+
+  <!-- EN: Confirm -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <HugsLogPublisher.shareConfirmTitle>Confirmer</HugsLogPublisher.shareConfirmTitle>
+
+  <!-- EN: Upload game logs now?\n\nThis will post your game logs to a public server and give you the link to share with others. This is useful if you need help fixing a problem or would like to report an issue to a mod author.\n\nNote that a RimWorld log file includes information about your computer hardware and operating system. Your username and game installation directory will be redacted from the log before uploading. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <HugsLogPublisher.shareConfirmMessage>Téléverser les logs de jeu maintenant ?\n\nCela publiera vos logs de jeu sur un serveur public et vous donnera le lien à partager avec d'autres. C'est utile si vous avez besoin d'aide pour résoudre un problème ou si vous souhaitez signaler un bug à un auteur de mod.\n\nAucune information privée ne sera partagée.</HugsLogPublisher.shareConfirmMessage>
+
+  <!-- EN: Log publisher -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <HugsLogPublisher.publisherTitle>Publication des logs</HugsLogPublisher.publisherTitle>
+
+  <!-- EN: Uploading{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <HugsLogPublisher.uploading>Téléversement{0}</HugsLogPublisher.uploading>
+
+  <!-- EN: Getting link{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <HugsLogPublisher.shortening>Obtention du lien{0}</HugsLogPublisher.shortening>
+
+  <!-- EN: Upload complete! -->
+  <HugsLogPublisher.uploaded>Téléversement terminé !</HugsLogPublisher.uploaded>
+
+  <!-- EN: Upload error: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <HugsLogPublisher.uploadError>Erreur de téléversement : {0}</HugsLogPublisher.uploadError>
+
+  <!-- EN: Copied to clipboard. -->
+  <HugsLogPublisher.copiedToClipboard>Copié dans le presse-papiers.</HugsLogPublisher.copiedToClipboard>
+
+  <!-- EN: Abort -->
+  <!-- Contexte: Texte de bouton - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <HugsLogPublisher.abortBtn>Annuler</HugsLogPublisher.abortBtn>
+
+  <!-- EN: Retry -->
+  <!-- Contexte: Texte de bouton - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <HugsLogPublisher.retryBtn>Réessayer</HugsLogPublisher.retryBtn>
+
+  <!-- EN: Open in browser -->
+  <!-- Contexte: Texte de bouton - très court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <HugsLogPublisher.browseBtn>Ouvrir dans le navigateur</HugsLogPublisher.browseBtn>
+
+  <!-- EN: Use recommended settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <HugsLogPublisher.useRecommendedSettings>Utiliser les paramètres recommandés</HugsLogPublisher.useRecommendedSettings>
+
+  <!-- EN: Use URL shortener -->
+  <HugsLogPublisher.shortUrls>Utiliser un raccourcisseur d'URL</HugsLogPublisher.shortUrls>
+
+  <!-- EN: Produces a shorter link when uploading. Not recommended on Steam- short links are automatically removed. -->
+  <!-- Contexte: Infobulle -->
+  <HugsLogPublisher.shortUrls_tip>Produit un lien plus court lors du téléversement. Non recommandé sur Steam – les liens courts sont automatiquement supprimés.</HugsLogPublisher.shortUrls_tip>
+
+  <!-- EN: Include platform information -->
+  <HugsLogPublisher.platformInfo>Inclure les informations de la plateforme</HugsLogPublisher.platformInfo>
+
+  <!-- EN: If you disable this option, the log publisher will attempt to redact information about your computer hardware and operating system from the log file. Note that this can make troubleshooting certain issues more difficult for the person you are sharing your log with. -->
+  <!-- Contexte: Infobulle -->
+  <HugsLogPublisher.platformInfo_tip>Si vous désactivez cette option, la publication tentera de retirer du fichier de log les informations sur le matériel et le système d'exploitation de votre ordinateur. Cela peut rendre certains problèmes plus difficiles à résoudre pour la personne avec qui vous partagez votre log.</HugsLogPublisher.platformInfo_tip>
+
+  <!-- EN: Compact message stacktraces -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <HugsLogPublisher.compactLogMessageStacktraces>Compacter les traces d'appels des messages</HugsLogPublisher.compactLogMessageStacktraces>
+
+  <!-- EN: [Experimental] When enabled, the publisher will attempt to trim the stacktrace of every log message, leaving only the call site of the log method. Significantly reduces log file size. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : [Experimental] -->
+  <HugsLogPublisher.compactLogMessageStacktraces_tip>[Expérimental] Si cette option est activée, la publication tentera de raccourcir la trace d'appels de chaque message du log pour ne garder que l'endroit où la méthode de log a été appelée. Réduit nettement la taille du fichier de log.</HugsLogPublisher.compactLogMessageStacktraces_tip>
+
+  <!-- EN: Allow unlimited log size -->
+  <HugsLogPublisher.unlimitedLogSize>Autoriser une taille de log illimitée</HugsLogPublisher.unlimitedLogSize>
+
+  <!-- EN: When disabled, log size is limited to 10K lines to prevent very long logs from causing issues. -->
+  <!-- Contexte: Infobulle -->
+  <HugsLogPublisher.unlimitedLogSize_tip>Lorsque désactivé, la taille du log est limitée à 10 000 lignes pour éviter que des logs très longs ne causent des problèmes.</HugsLogPublisher.unlimitedLogSize_tip>
+
+  <!-- EN: Use alternative sharing service -->
+  <HugsLogPublisher.alternativePlatform>Utiliser un autre service de partage</HugsLogPublisher.alternativePlatform>
+
+  <!-- EN: Use an alternative online platform (paste.gg) as the upload destination. Useful if GitHub is not working. -->
+  <!-- Contexte: Infobulle -->
+  <HugsLogPublisher.alternativePlatform_tip>Utilise une autre plateforme en ligne (paste.gg) comme destination du téléversement. Utile si GitHub ne fonctionne pas.</HugsLogPublisher.alternativePlatform_tip>
+
+  <!-- EN: Use previous log file -->
+  <HugsLogPublisher.usePreviousLog>Utiliser le fichier de log précédent</HugsLogPublisher.usePreviousLog>
+
+  <!-- EN: Instead of uploading the current log file, upload the one from the previous game session. Useful if the game closed / crashed to desktop. -->
+  <!-- Contexte: Infobulle -->
+  <HugsLogPublisher.usePreviousLog_tip>Au lieu du fichier de log actuel, téléverse celui de la session de jeu précédente. Utile si le jeu s'est fermé ou a planté.</HugsLogPublisher.usePreviousLog_tip>
+
+  <!-- EN: Upload failed. Looks like sharing via GitHub is currently unavailable. You can try again using an alternative sharing service (paste.gg) by clicking "Retry" below. -->
+  <HugsLogPublisher.errorTryAlternativePlatformHint>Échec du téléversement. Le partage via GitHub semble indisponible pour le moment. Vous pouvez réessayer avec un autre service de partage (paste.gg) en cliquant sur « Réessayer » ci-dessous.</HugsLogPublisher.errorTryAlternativePlatformHint>
+
+  <!-- EN: GitHub access token -->
+  <HugsLogPublisher.githubToken>Jeton d'accès GitHub</HugsLogPublisher.githubToken>
+
+  <!-- EN: Publishes logs to your own GitHub account when set. Paste a token from GitHub > Settings > Developer Settings > Personal access tokens. Leave blank to publish to the public HugsLib account.\n\nLogs published to your account can only be viewed by others using a link. -->
+  <!-- Contexte: Infobulle -->
+  <HugsLogPublisher.githubToken_tip>Si un jeton est renseigné, les logs sont publiés sur votre propre compte GitHub. Collez un jeton obtenu dans GitHub &gt; Settings &gt; Developer Settings &gt; Personal access tokens. Laissez vide pour publier sur le compte public de HugsLib.\n\nLes logs publiés sur votre compte ne peuvent être consultés par d'autres qu'au moyen d'un lien.</HugsLogPublisher.githubToken_tip>
+
+  <!-- EN: To clipboard -->
+  <!-- Contexte: Texte de bouton - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <HugsLogPublisher.toClipboardBtn>Vers le presse-papiers</HugsLogPublisher.toClipboardBtn>
+
+  <!-- EN: Upload -->
+  <!-- Contexte: Texte de bouton - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <HugsLogPublisher.uploadBtn>Téléverser</HugsLogPublisher.uploadBtn>
+
+  <!-- EN: Files -->
+  <!-- Contexte: Texte de bouton - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <HugsLogPublisher.filesBtn>Fichiers</HugsLogPublisher.filesBtn>
+
+  <!-- EN: Open log file -->
+  <HugsLogPublisher.openLogFile>Ouvrir le fichier de log</HugsLogPublisher.openLogFile>
+
+  <!-- EN: Open save folder -->
+  <HugsLogPublisher.openSaveDir>Ouvrir le dossier des sauvegardes</HugsLogPublisher.openSaveDir>
+
+  <!-- EN: Open mods folder -->
+  <HugsLogPublisher.openModsDir>Ouvrir le dossier des mods</HugsLogPublisher.openModsDir>
+
+</LanguageData>

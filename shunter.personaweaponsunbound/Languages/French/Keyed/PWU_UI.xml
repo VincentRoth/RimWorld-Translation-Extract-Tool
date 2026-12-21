@@ -1,0 +1,737 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Customize persona: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_CustomizeWeapon>Personnaliser la conscience : {0}</PWU_CustomizeWeapon>
+
+  <!-- EN: requires {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_RequiresResearch>nécessite la recherche « {0} »</PWU_RequiresResearch>
+
+  <!-- EN: requires a {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_RequiresWorkbench>nécessite {0}</PWU_RequiresWorkbench>
+
+  <!-- EN: no suitable workbench -->
+  <PWU_NoSuitableWorkbench>aucun établi adapté</PWU_NoSuitableWorkbench>
+
+  <!-- EN: requires {0} quality or better -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_RequiresMinimumQuality>nécessite la qualité « {0} » ou mieux</PWU_RequiresMinimumQuality>
+
+  <!-- EN: requires {0} expertise -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_RequiresExpertise>nécessite l'expertise en {0}</PWU_RequiresExpertise>
+
+  <!-- EN: no colonist has {0} level {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <PWU_NoColonistWithSkill>aucun colon n'a de compétence en {0} de niveau {1}</PWU_NoColonistWithSkill>
+
+  <!-- EN: no colonist on this map has {0} level {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <PWU_NoColonistOnMapWithSkill>aucun colon de cette carte n'a de compétence en {0} de niveau {1}</PWU_NoColonistOnMapWithSkill>
+
+  <!-- EN: no colonist has {0} expertise -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_NoColonistWithExpertise>aucun colon n'a l'expertise en {0}</PWU_NoColonistWithExpertise>
+
+  <!-- EN: no colonist on this map has {0} expertise -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_NoColonistOnMapWithExpertise>aucun colon de cette carte n'a l'expertise en {0}</PWU_NoColonistOnMapWithExpertise>
+
+  <!-- EN: hacking -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <PWU_HackingFallbackLabel>piratage</PWU_HackingFallbackLabel>
+
+  <!-- EN: weaponsmithing -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <PWU_WeaponsmithingFallbackLabel>armurerie</PWU_WeaponsmithingFallbackLabel>
+
+  <!-- EN: Customize persona -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <PWU_CustomizeGizmoLabel>Personnaliser la conscience</PWU_CustomizeGizmoLabel>
+
+  <!-- EN: Select a colonist to customize this weapon at a nearby workbench. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~87 car. (EN: 65) max=87 -->
+  <PWU_CustomizeGizmoDesc>Choisissez un colon pour personnaliser cette arme sur un établi proche.</PWU_CustomizeGizmoDesc>
+
+  <!-- EN: no persona variant -->
+  <PWU_DevNoPersonaVariant>aucune variante intelligente</PWU_DevNoPersonaVariant>
+
+  <!-- EN: base variant upgrades disabled -->
+  <PWU_DevDefConversionDisabled>amélioration des variantes de base désactivée</PWU_DevDefConversionDisabled>
+
+  <!-- EN: Cancel -->
+  <PWU_Cancel>Annuler</PWU_Cancel>
+
+  <!-- EN: Reset -->
+  <PWU_Reset>Réinitialiser</PWU_Reset>
+
+  <!-- EN: Confirm -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <PWU_Confirm>Confirmer</PWU_Confirm>
+
+  <!-- EN: Randomize -->
+  <PWU_Randomize>Aléatoire</PWU_Randomize>
+
+  <!-- EN: Traits -->
+  <PWU_TabTraits>Traits</PWU_TabTraits>
+
+  <!-- EN: Memory -->
+  <PWU_TabMemory>Mémoire</PWU_TabMemory>
+
+  <!-- EN: Texture -->
+  <PWU_TabTexture>Texture</PWU_TabTexture>
+
+  <!-- EN: This weapon is an ideology relic. Its name can only be changed when forming or reforming an ideoligion. -->
+  <!-- Contexte: Infobulle -->
+  <PWU_RelicNameTooltip>Cette arme est une relique idéologique. Son nom ne peut être modifié qu'en créant ou en réformant une idéoligion.</PWU_RelicNameTooltip>
+
+  <!-- EN: Select at least one trait first -->
+  <PWU_SelectTraitFirst>Sélectionnez d'abord au moins un trait</PWU_SelectTraitFirst>
+
+  <!-- EN: Auto-regenerate name when traits change -->
+  <PWU_AutoRegenName>Régénérer le nom automatiquement quand les traits changent</PWU_AutoRegenName>
+
+  <!-- EN: Hide negative traits -->
+  <PWU_HideNegativeTraits>Masquer les traits négatifs</PWU_HideNegativeTraits>
+
+  <!-- EN: Net refund:  -->
+  <!-- Espaces à conserver : une espace à la fin (texte assemblé par le code) -->
+  <PWU_NetRefund>Remboursement net : </PWU_NetRefund>
+
+  <!-- EN: None -->
+  <PWU_RefundNone>Aucun</PWU_RefundNone>
+
+  <!-- EN: Net cost:  -->
+  <!-- Espaces à conserver : une espace à la fin (texte assemblé par le code) -->
+  <PWU_NetCost>Coût net : </PWU_NetCost>
+
+  <!-- EN: Free -->
+  <PWU_CostFree>Gratuit</PWU_CostFree>
+
+  <!-- EN: Missing resources -->
+  <PWU_MissingResources>Ressources manquantes</PWU_MissingResources>
+
+  <!-- EN: Required materials are insufficient, forbidden, reserved by another pawn, or unreachable from this pawn's position. -->
+  <PWU_NotEnoughMaterials>Les matériaux requis sont insuffisants, interdits, réservés par un autre personnage, ou inaccessibles depuis la position de ce personnage.</PWU_NotEnoughMaterials>
+
+  <!-- EN: Could not customize {0}: no viable haul plan. -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_CouldNotStartPlanInfeasible>Impossible de personnaliser « {0} » : aucun plan de transport viable.</PWU_CouldNotStartPlanInfeasible>
+
+  <!-- EN: Could not customize {0}: failed to reserve {1} x{2}. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <PWU_CouldNotStartReservationConflict>Impossible de personnaliser « {0} » : échec de la réservation de {1} x{2}.</PWU_CouldNotStartReservationConflict>
+
+  <!-- EN: Could not customize {0}: failed to reserve {1} x{2} (held by {3}). -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <PWU_CouldNotStartReservationConflictHeldBy>Impossible de personnaliser « {0} » : échec de la réservation de {1} x{2} (détenu par {3}).</PWU_CouldNotStartReservationConflictHeldBy>
+
+  <!-- EN: Could not customize {0}: internal error. See log. -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_CouldNotStartInternalError>Impossible de personnaliser « {0} » : erreur interne. Consultez le journal.</PWU_CouldNotStartInternalError>
+
+  <!-- EN: Effects: -->
+  <PWU_Effects>Effets :</PWU_Effects>
+
+  <!-- EN: Damage type -->
+  <PWU_DamageType>Type de dégâts</PWU_DamageType>
+
+  <!-- EN: Extra damage -->
+  <PWU_ExtraDamage>Dégâts supplémentaires</PWU_ExtraDamage>
+
+  <!-- EN: Burst speed -->
+  <PWU_BurstSpeed>Cadence de tir</PWU_BurstSpeed>
+
+  <!-- EN: Burst count -->
+  <PWU_BurstCount>Nombre de tirs par rafale</PWU_BurstCount>
+
+  <!-- EN: Stopping power -->
+  <PWU_StoppingPower>Puissance d'arrêt</PWU_StoppingPower>
+
+  <!-- EN: Ignores accuracy penalties -->
+  <PWU_IgnoresAccuracyPenalties>Ignore les pénalités de précision</PWU_IgnoresAccuracyPenalties>
+
+  <!-- EN: Already applied -->
+  <PWU_AlreadyApplied>Déjà appliqué</PWU_AlreadyApplied>
+
+  <!-- EN: Maximum traits reached -->
+  <PWU_MaxTraitsReached>Nombre maximal de traits atteint</PWU_MaxTraitsReached>
+
+  <!-- EN: Conflicts with {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_ConflictsWith>En conflit avec « {0} »</PWU_ConflictsWith>
+
+  <!-- EN: Cannot be the only trait -->
+  <PWU_CannotBeOnlyTrait>Ne peut pas être le seul trait</PWU_CannotBeOnlyTrait>
+
+  <!-- EN: {0} cannot be the only trait -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_TraitCannotBeOnlyTrait>« {0} » ne peut pas être le seul trait</PWU_TraitCannotBeOnlyTrait>
+
+  <!-- EN: Must disarm from hostile -->
+  <PWU_OnlyOnHostiles>À débloquer en désarmant un hostile</PWU_OnlyOnHostiles>
+
+  <!-- EN: Warning: this is the only weapon in your pool with this trait. Removing it will remove the trait from the pool of traits you can apply to other weapons. -->
+  <PWU_LastTraitSourceWarning>Avertissement : c'est la seule arme de votre réserve à posséder ce trait. Le retirer supprimera ce trait de la réserve de traits que vous pouvez appliquer à d'autres armes.</PWU_LastTraitSourceWarning>
+
+  <!-- EN: Adding this trait makes the weapon free-wielding, severing its bond with {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_NeverBondSeversBond>Ajouter ce trait rend l'arme libre d'usage, ce qui rompt son lien avec {0}.</PWU_NeverBondSeversBond>
+
+  <!-- EN: Reverting this weapon to its base form will sever its bond with {0}. Continue? -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_BondSeveredWarning>Rétablir la forme de base de cette arme rompra son lien avec {0}. Continuer ?</PWU_BondSeveredWarning>
+
+  <!-- EN: No traits match your search. -->
+  <PWU_NoTraitsMatchSearch>Aucun trait ne correspond à votre recherche.</PWU_NoTraitsMatchSearch>
+
+  <!-- EN: No traits available yet.\n\nEncounter persona weapons via Empire traders, quests, relics, or hostiles\nto unlock their traits for customization. -->
+  <PWU_NoTraitsDiscovered>Aucun trait disponible pour le moment.\n\nRencontrez des armes intelligentes auprès des marchands de l'empire brisé, lors de quêtes, sous forme de reliques ou aux mains d'hostiles\npour débloquer leurs traits et pouvoir les appliquer.</PWU_NoTraitsDiscovered>
+
+  <!-- EN: All available traits for this weapon are negative. Disable "Hide negative traits" below to view them. -->
+  <PWU_NoTraitsAfterHideNegative>Tous les traits disponibles pour cette arme sont négatifs. Désactivez « Masquer les traits négatifs » ci-dessous pour les afficher.</PWU_NoTraitsAfterHideNegative>
+
+  <!-- EN: No traits are compatible with this weapon. -->
+  <PWU_NoTraitsAvailable>Aucun trait n'est compatible avec cette arme.</PWU_NoTraitsAvailable>
+
+  <!-- EN: The weapon must host a persona before its memory can be wiped. -->
+  <PWU_MemoryRequiresPersona>L'arme doit héberger une conscience avant que sa mémoire puisse être effacée.</PWU_MemoryRequiresPersona>
+
+  <!-- EN: No change -->
+  <PWU_MemoryNoWipe>Aucun changement</PWU_MemoryNoWipe>
+
+  <!-- EN: Wipe bonding -->
+  <PWU_MemoryWipeBonding>Effacer le lien</PWU_MemoryWipeBonding>
+
+  <!-- EN: Erase the persona's bond, and its kill memory with it. The weapon returns to bonding with the next pawn to equip it. -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_MemoryWipeBondingDesc>Efface le lien de la conscience, et avec lui sa mémoire des victimes. L'arme se liera de nouveau au prochain personnage qui l'équipera.</PWU_MemoryWipeBondingDesc>
+
+  <!-- EN: Wipe kill tracker -->
+  <PWU_MemoryWipeKillTracker>Effacer le registre des victimes</PWU_MemoryWipeKillTracker>
+
+  <!-- EN: Erase the persona's memory of its kills. The bond is untouched. -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_MemoryWipeKillTrackerDesc>Efface la mémoire des victimes de la conscience. Le lien n'est pas affecté.</PWU_MemoryWipeKillTrackerDesc>
+
+  <!-- EN: Last kill: {0} days ago -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_MemoryLastKill>Dernière victime : il y a {0} jours</PWU_MemoryLastKill>
+
+  <!-- EN: Not bonded -->
+  <PWU_MemoryNotBonded>Aucun lien</PWU_MemoryNotBonded>
+
+  <!-- EN: No kills remembered -->
+  <PWU_MemoryNoKillMemory>Aucune victime mémorisée</PWU_MemoryNoKillMemory>
+
+  <!-- EN: The freewielder trait already severs the bond -->
+  <PWU_MemoryBondSeveredByTrait>Le trait « porteur libre » rompt déjà le lien</PWU_MemoryBondSeveredByTrait>
+
+  <!-- EN: Severing the bond wipes kill memory too -->
+  <PWU_MemoryKillWipedByTrait>Rompre le lien efface aussi la mémoire des victimes</PWU_MemoryKillWipedByTrait>
+
+  <!-- EN: memory wipe -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <PWU_MemoryWipeLabel>effacement de mémoire</PWU_MemoryWipeLabel>
+
+  <!-- EN: This weapon has no texture customization options. -->
+  <!-- Contexte: Option / entrée de menu -->
+  <PWU_NoTextureOptions>Cette arme n'a aucune option de personnalisation de texture.</PWU_NoTextureOptions>
+
+  <!-- EN: Rolling appearance... -->
+  <PWU_TextureRollingPlaceholder>Tirage de l'apparence...</PWU_TextureRollingPlaceholder>
+
+  <!-- EN: Reset appearance -->
+  <PWU_ResetTexture>Réinitialiser l'apparence</PWU_ResetTexture>
+
+  <!-- EN: weapon -->
+  <PWU_WeaponFallback>arme</PWU_WeaponFallback>
+
+  <!-- EN: Customizing {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_CustomizingWeapon>Personnalisation de « {0} »</PWU_CustomizingWeapon>
+
+  <!-- EN: Adding {0} to {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <PWU_AddingTrait>Ajout de « {0} » à « {1} »</PWU_AddingTrait>
+
+  <!-- EN: Removing {0} from {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <PWU_RemovingTrait>Retrait de « {0} » de « {1} »</PWU_RemovingTrait>
+
+  <!-- EN: Renaming {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_RenamingWeapon>Changement de nom de « {0} »</PWU_RenamingWeapon>
+
+  <!-- EN: Wiping memory of {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_WipingMemory>Effacement de la mémoire de « {0} »</PWU_WipingMemory>
+
+  <!-- EN: Updating appearance of {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_RestylingWeapon>Mise à jour de l'apparence de « {0} »</PWU_RestylingWeapon>
+
+  <!-- EN: Placing {0} on {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <PWU_PlacingWeapon>Dépôt de « {0} » sur « {1} »</PWU_PlacingWeapon>
+
+  <!-- EN: Gathering materials for {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_GatheringMaterials>Collecte des matériaux pour « {0} »</PWU_GatheringMaterials>
+
+  <!-- EN: Admiring work -->
+  <PWU_AdmiringWork>Admiration du travail</PWU_AdmiringWork>
+
+  <!-- EN: {0} customization interrupted: ingredients lost before {1} could be applied. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <PWU_IngredientShortfall>Personnalisation de « {0} » interrompue : ingrédients perdus avant que « {1} » ne puisse être appliqué.</PWU_IngredientShortfall>
+
+  <!-- EN: {0} customization interrupted: workbench is no longer available. -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_BailWorkbenchUnavailable>Personnalisation de « {0} » interrompue : l'établi n'est plus disponible.</PWU_BailWorkbenchUnavailable>
+
+  <!-- EN: {0} customization interrupted: workbench became unreachable. -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_BailWorkbenchUnreachable>Personnalisation de « {0} » interrompue : l'établi est devenu inaccessible.</PWU_BailWorkbenchUnreachable>
+
+  <!-- EN: {0} customization interrupted: workbench has no power or fuel. -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_BailWorkbenchInactive>Personnalisation de « {0} » interrompue : l'établi n'a plus d'énergie ni de carburant.</PWU_BailWorkbenchInactive>
+
+  <!-- EN: {0} customization interrupted: weapon was lost. -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_BailWeaponLost>Personnalisation de « {0} » interrompue : l'arme a été perdue.</PWU_BailWeaponLost>
+
+  <!-- EN: {0} customization interrupted: weapon is no longer accessible. -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_BailWeaponInaccessible>Personnalisation de « {0} » interrompue : l'arme n'est plus accessible.</PWU_BailWeaponInaccessible>
+
+  <!-- EN: {0} customization interrupted: an ingredient was lost while hauling. -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_BailIngredientLost>Personnalisation de « {0} » interrompue : un ingrédient a été perdu pendant le transport.</PWU_BailIngredientLost>
+
+  <!-- EN: {0} customization interrupted: a required ingredient became unreachable. -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_BailIngredientUnreachable>Personnalisation de « {0} » interrompue : un ingrédient requis est devenu inaccessible.</PWU_BailIngredientUnreachable>
+
+  <!-- EN: {0} customization interrupted: no room near the workbench to place an ingredient. -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_BailIngredientPlacementFailed>Personnalisation de « {0} » interrompue : pas de place près de l'établi pour déposer un ingrédient.</PWU_BailIngredientPlacementFailed>
+
+  <!-- EN: {0} customization interrupted: could not pick up the weapon. -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_BailCarryStartFailed>Personnalisation de « {0} » interrompue : impossible de ramasser l'arme.</PWU_BailCarryStartFailed>
+
+  <!-- EN: {0} customization interrupted: an error occurred while adding {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <PWU_BailOpAddTraitFailed>Personnalisation de « {0} » interrompue : une erreur est survenue lors de l'ajout de « {1} ».</PWU_BailOpAddTraitFailed>
+
+  <!-- EN: {0} customization interrupted: an error occurred while removing {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <PWU_BailOpRemoveTraitFailed>Personnalisation de « {0} » interrompue : une erreur est survenue lors du retrait de « {1} ».</PWU_BailOpRemoveTraitFailed>
+
+  <!-- EN: {0} customization interrupted: an error occurred while renaming the weapon. -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_BailOpRenameFailed>Personnalisation de « {0} » interrompue : une erreur est survenue lors du changement de nom de l'arme.</PWU_BailOpRenameFailed>
+
+  <!-- EN: {0} customization interrupted: an error occurred while wiping the persona's memory. -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_BailOpMemoryFailed>Personnalisation de « {0} » interrompue : une erreur est survenue lors de l'effacement de la mémoire de la conscience.</PWU_BailOpMemoryFailed>
+
+  <!-- EN: {0} customization interrupted: an error occurred while updating its appearance. -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_BailOpRestyleFailed>Personnalisation de « {0} » interrompue : une erreur est survenue lors de la mise à jour de son apparence.</PWU_BailOpRestyleFailed>
+
+  <!-- EN: {0} customization failed unexpectedly. -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_BailUnexpected>La personnalisation de « {0} » a échoué de manière inattendue.</PWU_BailUnexpected>
+
+  <!-- EN: {0} customization interrupted: the customization dialog could not be opened. See log. -->
+  <!-- Contexte: Texte de dialogue -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_BailDialogOpenFailed>Personnalisation de « {0} » interrompue : la fenêtre de personnalisation n'a pas pu être ouverte. Consultez le journal.</PWU_BailDialogOpenFailed>
+
+  <!-- EN: {0} customization dialog errored and was closed. See log. -->
+  <!-- Contexte: Texte de dialogue -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_DialogErrored>La fenêtre de personnalisation de « {0} » a rencontré une erreur et a été fermée. Consultez le journal.</PWU_DialogErrored>
+
+  <!-- EN: Persona Weapons Unbound -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <PWU_SettingsCategory>Armes intelligentes libérées</PWU_SettingsCategory>
+
+  <!-- EN: Progression -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <PWU_SettingsProgression>Progression</PWU_SettingsProgression>
+
+  <!-- EN: Trait costs -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <PWU_SettingsTraitCosts>Coût des traits</PWU_SettingsTraitCosts>
+
+  <!-- EN: Memory costs -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <PWU_SettingsMemoryCosts>Coût des effacements de mémoire</PWU_SettingsMemoryCosts>
+
+  <!-- EN: Prerequisites -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <PWU_SettingsPrerequisites>Prérequis</PWU_SettingsPrerequisites>
+
+  <!-- EN: Crafting recipes -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <PWU_SettingsCraftingRecipes>Recettes de fabrication</PWU_SettingsCraftingRecipes>
+
+  <!-- EN: Ingredient hauling -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <PWU_SettingsHaulPlanner>Transport des ingrédients</PWU_SettingsHaulPlanner>
+
+  <!-- EN: Miscellaneous -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <PWU_SettingsMiscellaneous>Divers</PWU_SettingsMiscellaneous>
+
+  <!-- EN: VEF texture customization -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <PWU_SettingsVpweIntegration>Personnalisation des textures VEF</PWU_SettingsVpweIntegration>
+
+  <!-- EN:  (default) -->
+  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
+  <PWU_DefaultSuffix> (par défaut)</PWU_DefaultSuffix>
+
+  <!-- EN:  (recommended) -->
+  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
+  <PWU_RecommendedSuffix> (recommandé)</PWU_RecommendedSuffix>
+
+  <!-- EN:  (vanilla) -->
+  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
+  <PWU_VanillaSuffix> (vanilla)</PWU_VanillaSuffix>
+
+  <!-- EN:  (experimental) -->
+  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
+  <PWU_ExperimentalSuffix> (expérimental)</PWU_ExperimentalSuffix>
+
+  <!-- EN:  (requires restart) -->
+  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
+  <PWU_RestartRequiredSuffix> (redémarrage requis)</PWU_RestartRequiredSuffix>
+
+  <!-- EN:  (unavailable) -->
+  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
+  <PWU_UnavailableSuffix> (indisponible)</PWU_UnavailableSuffix>
+
+  <!-- EN: First trait costs an AI persona core -->
+  <PWU_FirstTraitCostsPersonaCore>Le premier trait coûte un noyau IA de personnalité</PWU_FirstTraitCostsPersonaCore>
+
+  <!-- EN: When enabled (default), adding the first trait to a base weapon installs an AI persona core, which is refunded when the last trait is removed and the weapon reverts to base. When disabled, the first trait added and the last trait removed are priced like any other change: advanced components (scaled by weapon quality per the table below), which are never refunded. -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_FirstTraitCostsPersonaCoreDesc>Activé par défaut, ajouter le premier trait à une arme de base y installe un noyau IA de personnalité, qui est remboursé lorsque le dernier trait est retiré et que l'arme revient à sa forme de base. Désactivé, le premier trait ajouté et le dernier trait retiré sont facturés comme n'importe quel autre changement : des composants avancés (proportionnels à la qualité de l'arme selon le tableau ci-dessous), qui ne sont jamais remboursés.</PWU_FirstTraitCostsPersonaCoreDesc>
+
+  <!-- EN: Base component cost per trait change: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_TraitChangeBaseComponentCost>Coût de base en composants par changement de trait : {0}</PWU_TraitChangeBaseComponentCost>
+
+  <!-- EN: Advanced components charged for every trait change that doesn't cross the base/persona boundary (both additions and removals cost, neither refunds). Charged regardless of the weapon's quality. Installing a persona core on the first trait, or refunding it on the last, is unaffected by this setting. -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_TraitChangeBaseComponentCostDesc>Composants avancés facturés pour chaque changement de trait qui ne franchit pas la frontière entre forme de base et forme intelligente (les ajouts comme les retraits coûtent, aucun ne rembourse). Facturés quelle que soit la qualité de l'arme. L'installation d'un noyau IA de personnalité sur le premier trait, ou son remboursement sur le dernier, n'est pas affectée par ce paramètre.</PWU_TraitChangeBaseComponentCostDesc>
+
+  <!-- EN: Quality surcharge threshold: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_TraitChangeQualitySurchargeThreshold>Seuil de surcoût de qualité : {0}</PWU_TraitChangeQualitySurchargeThreshold>
+
+  <!-- EN: The weapon quality tier at which the per-level component surcharge below starts applying. Trait changes on weapons at or below this quality cost only the base component amount. -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_TraitChangeQualitySurchargeThresholdDesc>Le palier de qualité à partir duquel le surcoût en composants par niveau ci-dessous commence à s'appliquer. Les changements de trait sur des armes de qualité inférieure ou égale à ce seuil ne coûtent que le montant de base en composants.</PWU_TraitChangeQualitySurchargeThresholdDesc>
+
+  <!-- EN: Quality surcharge per level: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_TraitChangeQualitySurchargePerLevel>Surcoût de qualité par niveau : {0}</PWU_TraitChangeQualitySurchargePerLevel>
+
+  <!-- EN: Extra advanced components charged per quality tier above the surcharge threshold. For example, at the default threshold (Normal) and per-level value (1), a Masterwork weapon costs 3 more components per trait change than the base amount. -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_TraitChangeQualitySurchargePerLevelDesc>Composants avancés supplémentaires facturés par palier de qualité au-dessus du seuil de surcoût. Par exemple, avec le seuil par défaut (normal) et la valeur par niveau par défaut (1), une arme de qualité merveille coûte 3 composants de plus par changement de trait que le montant de base.</PWU_TraitChangeQualitySurchargePerLevelDesc>
+
+  <!-- EN: Advanced components required per trait change, by weapon quality: -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~87 car. (EN: 65) max=87 -->
+  <PWU_CostTableHeader>Composants avancés requis par changement de trait, selon la qualité de l'arme :</PWU_CostTableHeader>
+
+  <!-- EN: - -->
+  <PWU_CostTableNotApplicable>-</PWU_CostTableNotApplicable>
+
+  <!-- EN: Weapons of this quality can't be customized: the minimum weapon quality prerequisite is set to {0}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_CostTableNotApplicableDesc>Les armes de cette qualité ne peuvent pas être personnalisées : la qualité minimale requise est réglée sur « {0} ».</PWU_CostTableNotApplicableDesc>
+
+  <!-- EN: Bond wipe component cost: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_WipeBondingComponentCost>Coût en composants pour effacer le lien : {0}</PWU_WipeBondingComponentCost>
+
+  <!-- EN: Advanced components charged to wipe a persona weapon's bond, returning it to bond-on-next-equip. -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_WipeBondingComponentCostDesc>Composants avancés facturés pour effacer le lien d'une arme intelligente, ce qui la fait se lier de nouveau au prochain porteur qui l'équipe.</PWU_WipeBondingComponentCostDesc>
+
+  <!-- EN: Kill tracker wipe component cost: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_WipeKillTrackerComponentCost>Coût en composants pour effacer le registre des victimes : {0}</PWU_WipeKillTrackerComponentCost>
+
+  <!-- EN: Advanced components charged to wipe a persona weapon's kill memory. -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_WipeKillTrackerComponentCostDesc>Composants avancés facturés pour effacer la mémoire des victimes d'une arme intelligente.</PWU_WipeKillTrackerComponentCostDesc>
+
+  <!-- EN: Minimum weapon quality: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_MinimumQuality>Qualité minimale de l'arme : {0}</PWU_MinimumQuality>
+
+  <!-- EN: Restrict customization to weapons of at least this quality. Awful imposes no restriction. Weapons below the minimum will still show the customization option, but it will be disabled with an explanation. -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_MinimumQualityDesc>Limite la personnalisation aux armes possédant au moins cette qualité. La qualité horrible n'impose aucune restriction. Les armes en dessous du minimum afficheront toujours l'option de personnalisation, mais celle-ci sera désactivée avec une explication.</PWU_MinimumQualityDesc>
+
+  <!-- EN: Require customization research -->
+  <PWU_RequireCustomizationResearch>Exiger la recherche de personnalisation</PWU_RequireCustomizationResearch>
+
+  <!-- EN: Require the completion of the {0} research project before customizing weapons. When disabled, the project is hidden from the research tree. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_RequireCustomizationResearchDesc>Exige que le projet de recherche « {0} » soit terminé avant de pouvoir personnaliser des armes. Désactivé, le projet est masqué dans l'arbre de recherche.</PWU_RequireCustomizationResearchDesc>
+
+  <!-- EN: Techprints required: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_TechprintCount>Schémas techniques requis : {0}</PWU_TechprintCount>
+
+  <!-- EN: Number of {0} techprints required to complete the research, on top of its research point cost. Setting this to 0 removes the techprint requirement entirely and stops traders from stocking the print. Takes effect immediately, no restart needed. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_TechprintCountDesc>Nombre de schémas techniques de « {0} » nécessaires pour terminer la recherche, en plus de son coût en points de recherche. Réglez ceci sur 0 pour supprimer entièrement l'exigence de schémas techniques et empêcher les marchands d'en proposer. Prend effet immédiatement, sans redémarrage.</PWU_TechprintCountDesc>
+
+  <!-- EN: Another mod has removed the {0} techprint from the game, so the research will not require one. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_TechprintCountUnavailableDesc>Un autre mod a retiré du jeu le schéma technique de « {0} », donc la recherche n'en exigera aucun.</PWU_TechprintCountUnavailableDesc>
+
+  <!-- EN: Require minimum skill -->
+  <PWU_SkillCheckEnable>Exiger un niveau minimal de compétence</PWU_SkillCheckEnable>
+
+  <!-- EN: Require a skill before a weapon's persona can be customized. Choose whose skill is checked, which skill, and what is required below. -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_SkillCheckEnableDesc>Exige un niveau de compétence avant que la conscience d'une arme puisse être personnalisée. Choisissez ci-dessous de qui la compétence est vérifiée, laquelle, et ce qui est exigé.</PWU_SkillCheckEnableDesc>
+
+  <!-- EN: Skill check applies to -->
+  <PWU_SkillCheckSubject>La vérification de compétence s'applique à</PWU_SkillCheckSubject>
+
+  <!-- EN: Whose skill is checked. Which skill, and what is required, are set below. -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_SkillCheckSubjectDesc>De qui la compétence est vérifiée. La compétence concernée et ce qui est exigé se règlent ci-dessous.</PWU_SkillCheckSubjectDesc>
+
+  <!-- EN: No one -->
+  <PWU_SkillCheckSubjectNone>Personne</PWU_SkillCheckSubjectNone>
+
+  <!-- EN: Any pawn can customize persona weapons. -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_SkillCheckSubjectNoneDesc>N'importe quel personnage peut personnaliser des armes intelligentes.</PWU_SkillCheckSubjectNoneDesc>
+
+  <!-- EN: The pawn doing the customization -->
+  <PWU_SkillCheckSubjectPawn>Le personnage qui effectue la personnalisation</PWU_SkillCheckSubjectPawn>
+
+  <!-- EN: The pawn ordered to customize the weapon must meet the requirement. When selecting a pawn for a weapon on the ground, hovering an under-skilled colonist shows their shortfall. -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_SkillCheckSubjectPawnDesc>Le personnage chargé de personnaliser l'arme doit remplir l'exigence. Lorsque vous choisissez un personnage pour une arme posée au sol, survoler un colon insuffisamment qualifié affiche ce qui lui manque.</PWU_SkillCheckSubjectPawnDesc>
+
+  <!-- EN: The most skilled colonist on the map -->
+  <PWU_SkillCheckSubjectMap>Le colon le plus qualifié de la carte</PWU_SkillCheckSubjectMap>
+
+  <!-- EN: Any colonist on the weapon's map may meet the requirement on the colony's behalf. The pawn doing the work does not need the skill themselves. -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_SkillCheckSubjectMapDesc>N'importe quel colon de la carte de l'arme peut remplir l'exigence au nom de la colonie. Le personnage qui fait le travail n'a pas besoin de posséder lui-même la compétence.</PWU_SkillCheckSubjectMapDesc>
+
+  <!-- EN: The most skilled colonist anywhere -->
+  <PWU_SkillCheckSubjectWorld>Le colon le plus qualifié où qu'il soit</PWU_SkillCheckSubjectWorld>
+
+  <!-- EN: Any colonist anywhere in the world, including caravans and transports, may meet the requirement on the colony's behalf. -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_SkillCheckSubjectWorldDesc>N'importe quel colon, où qu'il soit dans le monde, y compris dans des caravanes et des transports, peut remplir l'exigence au nom de la colonie.</PWU_SkillCheckSubjectWorldDesc>
+
+  <!-- EN: Has no effect while the skill check applies to no one. -->
+  <PWU_SkillCheckNoEffect>N'a aucun effet tant que la vérification de compétence ne s'applique à personne.</PWU_SkillCheckNoEffect>
+
+  <!-- EN: Skill checked -->
+  <PWU_SkillCheckSkill>Compétence vérifiée</PWU_SkillCheckSkill>
+
+  <!-- EN: Which skill the check reads. Reprogramming a persona is closer to hacking its AI than reworking the weapon, so Intellectual is the default. Choose Crafting to treat it as workbench craftsmanship instead. -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_SkillCheckSkillDesc>La compétence que lit la vérification. Reprogrammer une conscience s'apparente davantage à pirater son IA qu'à retravailler l'arme : Intellectuel est donc le choix par défaut. Choisissez Artisanat pour y voir plutôt un travail d'artisanat à l'établi.</PWU_SkillCheckSkillDesc>
+
+  <!-- EN: Check the pawn's Intellectual skill: the persona is reprogrammed by hacking its AI. -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_SkillCheckSkillIntellectualDesc>Vérifie la compétence Intellectuel du personnage : la conscience est reprogrammée en piratant son IA.</PWU_SkillCheckSkillIntellectualDesc>
+
+  <!-- EN: Check the pawn's Crafting skill: the persona is reworked as a piece of craftsmanship at the bench. -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_SkillCheckSkillCraftingDesc>Vérifie la compétence Artisanat du personnage : la conscience est retravaillée comme une pièce d'artisanat à l'établi.</PWU_SkillCheckSkillCraftingDesc>
+
+  <!-- EN: Skill requirement -->
+  <PWU_SkillCheckKind>Niveau exigé</PWU_SkillCheckKind>
+
+  <!-- EN: What the checked pawn must have. Every level below is required in the checked skill. -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_SkillCheckKindDesc>Ce que doit posséder le personnage vérifié. Chaque niveau ci-dessous est exigé dans la compétence vérifiée.</PWU_SkillCheckKindDesc>
+
+  <!-- EN: Based on the weapon's crafting recipe -->
+  <PWU_SkillCheckKindRecipe>Selon la recette de fabrication de l'arme</PWU_SkillCheckKindRecipe>
+
+  <!-- EN: Require the skill level the weapon's crafting recipe demands, so whoever could craft a weapon could reprogram its persona. Weapons without a recipe, or whose only recipe is disabled above, require a minimum set by tech level: {0}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_SkillCheckKindRecipeDesc>Exige le niveau de compétence que demande la recette de fabrication de l'arme, de sorte que quiconque pourrait fabriquer une arme pourrait aussi reprogrammer sa conscience. Les armes sans recette, ou dont la seule recette est désactivée ci-dessus, exigent un niveau minimal fixé selon le niveau technique : {0}.</PWU_SkillCheckKindRecipeDesc>
+
+  <!-- EN: {0} {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <PWU_SkillCheckTierEntry>{0} {1}</PWU_SkillCheckTierEntry>
+
+  <!-- EN: Based on the weapon's tech level ({0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_SkillCheckKindTechTier>Selon le niveau technique de l'arme ({0})</PWU_SkillCheckKindTechTier>
+
+  <!-- EN: Require a minimum skill level set by the weapon's tech level, ignoring its crafting recipe: {0}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_SkillCheckKindTechTierDesc>Exige un niveau de compétence minimal fixé par le niveau technique de l'arme, sans tenir compte de sa recette de fabrication : {0}.</PWU_SkillCheckKindTechTierDesc>
+
+  <!-- EN: Minimum {0} skill: {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <PWU_SkillCheckKindFlat>Niveau minimal en {0} : {1}</PWU_SkillCheckKindFlat>
+
+  <!-- EN: Require at least this {0} skill level for every weapon. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_SkillCheckKindFlatDesc>Exige au moins ce niveau en {0} pour toutes les armes.</PWU_SkillCheckKindFlatDesc>
+
+  <!-- EN: Adjusting this selects the minimum skill option. -->
+  <PWU_SkillCheckFlatSliderSelects>Ajuster ceci sélectionne l'option de niveau minimal.</PWU_SkillCheckFlatSliderSelects>
+
+  <!-- EN: {0} expertise (Vanilla Skills Expanded) -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_SkillCheckKindExpertise>Expertise en {0} (Vanilla Skills Expanded)</PWU_SkillCheckKindExpertise>
+
+  <!-- EN: Require the {0} expertise from Vanilla Skills Expanded. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_SkillCheckKindExpertiseDesc>Exige l'expertise en {0} de Vanilla Skills Expanded.</PWU_SkillCheckKindExpertiseDesc>
+
+  <!-- EN: Enable monosword crafting recipe -->
+  <PWU_EnableMonoswordRecipe>Activer la recette de l'épée mono-moléculaire</PWU_EnableMonoswordRecipe>
+
+  <!-- EN: Show the "{0}" bill at the {1} (requires {2} research). Disabling this only hides it from the add-bill menu; bills already queued keep producing. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <PWU_EnableMonoswordRecipeDesc>Affiche la tâche « {0} » à l'{1} (nécessite la recherche « {2} »). La désactiver la masque seulement dans le menu d'ajout de tâche. Les tâches déjà en file continuent de produire.</PWU_EnableMonoswordRecipeDesc>
+
+  <!-- EN: Enable plasmasword crafting recipe -->
+  <PWU_EnablePlasmaswordRecipe>Activer la recette de l'épée plasmique</PWU_EnablePlasmaswordRecipe>
+
+  <!-- EN: Show the "{0}" bill at the {1} (requires {2} research). Disabling this only hides it from the add-bill menu; bills already queued keep producing. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <PWU_EnablePlasmaswordRecipeDesc>Affiche la tâche « {0} » à l'{1} (nécessite la recherche « {2} »). La désactiver la masque seulement dans le menu d'ajout de tâche. Les tâches déjà en file continuent de produire.</PWU_EnablePlasmaswordRecipeDesc>
+
+  <!-- EN: Enable zeushammer crafting recipe -->
+  <PWU_EnableZeushammerRecipe>Activer la recette du marteau de Zeus</PWU_EnableZeushammerRecipe>
+
+  <!-- EN: Show the "{0}" bill at the {1} (requires {2} research). Disabling this only hides it from the add-bill menu; bills already queued keep producing. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <PWU_EnableZeushammerRecipeDesc>Affiche la tâche « {0} » à l'{1} (nécessite la recherche « {2} »). La désactiver la masque seulement dans le menu d'ajout de tâche. Les tâches déjà en file continuent de produire.</PWU_EnableZeushammerRecipeDesc>
+
+  <!-- EN: Enable persona core crafting recipe -->
+  <PWU_EnablePersonaCoreRecipe>Activer la recette du noyau IA de personnalité</PWU_EnablePersonaCoreRecipe>
+
+  <!-- EN: Show the "{0}" bill at the {1} (requires {2} research). Off by default, since vanilla persona cores can only be found or traded for. Bills already queued keep producing either way. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <PWU_EnablePersonaCoreRecipeDesc>Affiche la tâche « {0} » à l'{1} (nécessite la recherche « {2} »). Désactivé par défaut, car dans le jeu de base un noyau IA de personnalité ne peut être que trouvé ou acheté. Les tâches déjà en file continuent de produire dans les deux cas.</PWU_EnablePersonaCoreRecipeDesc>
+
+  <!-- EN: Persona core component cost: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_PersonaCoreRecipeComponentCost>Coût en composants du noyau IA : {0}</PWU_PersonaCoreRecipeComponentCost>
+
+  <!-- EN: Advanced components required to craft one persona core. Takes effect immediately, no restart needed; queued bills are repriced too. -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_PersonaCoreRecipeComponentCostDesc>Composants avancés nécessaires pour fabriquer un noyau IA de personnalité. Prend effet immédiatement, sans redémarrage. Les tâches en file sont également retarifées.</PWU_PersonaCoreRecipeComponentCostDesc>
+
+  <!-- EN: Persona core crafting skill required: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PWU_PersonaCoreRecipeMinSkill>Niveau d'artisanat requis pour le noyau IA : {0}</PWU_PersonaCoreRecipeMinSkill>
+
+  <!-- EN: Minimum Crafting skill a colonist needs to work the persona core bill. Setting this to 0 removes the skill requirement entirely. Takes effect immediately, no restart needed. -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_PersonaCoreRecipeMinSkillDesc>Niveau minimal en artisanat qu'un colon doit avoir pour travailler sur la tâche du noyau IA de personnalité. Réglez ceci sur 0 pour supprimer entièrement l'exigence de niveau. Prend effet immédiatement, sans redémarrage.</PWU_PersonaCoreRecipeMinSkillDesc>
+
+  <!-- EN: Allow weapon def conversion -->
+  <PWU_AllowDefConversion>Autoriser la conversion de def d'arme</PWU_AllowDefConversion>
+
+  <!-- EN: Allow weapons to convert between base and persona defs during customization. When disabled, only already-persona weapons can be customized, and removing all traits keeps the weapon as a zero-trait persona weapon instead of reverting to its base weapon. -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_AllowDefConversionDesc>Autorise les armes à passer de leur def de base à leur def intelligente, et inversement, pendant la personnalisation. Désactivé, seules les armes déjà intelligentes peuvent être personnalisées, et retirer tous les traits conserve l'arme comme arme intelligente sans aucun trait au lieu de la ramener à son arme de base.</PWU_AllowDefConversionDesc>
+
+  <!-- EN: Enforce trait count limit -->
+  <PWU_EnforceMaxTraitLimit>Appliquer la limite du nombre de traits</PWU_EnforceMaxTraitLimit>
+
+  <!-- EN: Vanilla persona weapons generate with no more than two traits. Enable this to enforce the same limit during customization. Disable to allow any number of traits (other rules such as exclusion restrictions still apply). -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_EnforceMaxTraitLimitDesc>Les armes intelligentes du jeu de base ne sont générées qu'avec deux traits au maximum. Activez ceci pour appliquer la même limite lors de la personnalisation. Désactivez pour autoriser n'importe quel nombre de traits (les autres règles, comme les restrictions d'exclusion, s'appliquent toujours).</PWU_EnforceMaxTraitLimitDesc>
+
+  <!-- EN: Enforce sole-trait restrictions -->
+  <PWU_EnforceSoleTrait>Appliquer les restrictions de trait unique</PWU_EnforceSoleTrait>
+
+  <!-- EN: Some traits cannot be the only trait on a weapon during vanilla generation. Enable this to enforce the same restriction during customization. -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_EnforceSoleTraitDesc>Certains traits ne peuvent pas être le seul trait d'une arme lors de la génération du jeu de base. Activez ceci pour appliquer la même restriction lors de la personnalisation.</PWU_EnforceSoleTraitDesc>
+
+  <!-- EN: Restrict available traits to discovered weapons -->
+  <PWU_RestrictTraitsToDiscovered>Limiter les traits disponibles aux armes découvertes</PWU_RestrictTraitsToDiscovered>
+
+  <!-- EN: A lightweight progression system: when enabled, the customization dialog only offers traits found on persona weapons the colony has seen: unfogged and unsealed on a loaded map, or carried in a player-faction caravan. Weapons carried by hostiles count too, but their traits stay disabled until the weapon is captured. No persistent state is added to saves; toggling this off restores the full trait list immediately. -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_RestrictTraitsToDiscoveredDesc>Un système de progression léger : activé, la fenêtre de personnalisation ne propose que les traits trouvés sur des armes intelligentes que la colonie a vues, c'est-à-dire dévoilées et descellées sur une carte chargée, ou transportées dans une caravane de la faction du joueur. Les armes portées par des hostiles comptent aussi, mais leurs traits restent désactivés jusqu'à la capture de l'arme. Aucun état persistant n'est ajouté aux sauvegardes. Désactiver cette option rétablit immédiatement la liste complète des traits.</PWU_RestrictTraitsToDiscoveredDesc>
+
+  <!-- EN: Enable ground weapon right-click menu -->
+  <PWU_EnableGroundCustomization>Activer le menu contextuel des armes au sol</PWU_EnableGroundCustomization>
+
+  <!-- EN: Show "Customize" options when right-clicking weapons on the ground. Disable this to reduce float menu clutter, especially with storage mods that stack items in the same cell. Weapons can still be customized by selecting them and using the gizmo button. -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_EnableGroundCustomizationDesc>Affiche les options « Personnaliser » lors d'un clic droit sur les armes au sol. Désactivez ceci pour alléger le menu contextuel, en particulier avec les mods de stockage qui empilent les objets sur une même case. Les armes peuvent toujours être personnalisées en les sélectionnant et en utilisant le bouton de commande.</PWU_EnableGroundCustomizationDesc>
+
+  <!-- EN: Integrate VEF texture customization -->
+  <PWU_IntegrateVpweCustomization>Intégrer la personnalisation de textures VEF</PWU_IntegrateVpweCustomization>
+
+  <!-- EN: Add a Texture tab to PWU's customization dialog for editing the composed appearance (grip, blade, and similar parts) of any persona weapon built on Vanilla Expanded Framework's texture composition: the weapons from Vanilla Persona Weapons Expanded, the Archoblade from Vanilla Races Expanded - Archons, and anything else using the same system. Also hides VEF's own separate "Customize" ground float-menu option wherever PWU's own customize option is available, giving you one unified place to edit a persona weapon instead of two competing menu entries. Enabled by default; disable this to keep the separate VEF workflow untouched. -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_IntegrateVpweCustomizationDesc>Ajoute un onglet Texture à la fenêtre de personnalisation de PWU pour modifier l'apparence composée (poignée, lame et pièces similaires) de toute arme intelligente construite sur la composition de textures du Vanilla Expanded Framework : les armes de Vanilla Persona Weapons Expanded, l'Archoblade de Vanilla Races Expanded - Archons, et tout autre contenu utilisant le même système. Masque également l'option « Personnaliser » distincte de VEF dans le menu contextuel au sol partout où l'option de personnalisation de PWU est disponible, ce qui vous donne un seul endroit unifié pour modifier une arme intelligente au lieu de deux entrées de menu concurrentes. Activé par défaut. Désactivez ceci pour laisser le flux VEF distinct intact.</PWU_IntegrateVpweCustomizationDesc>
+
+  <!-- EN: Sequential -->
+  <PWU_HaulPlannerSequential>Séquentiel</PWU_HaulPlannerSequential>
+
+  <!-- EN: Vanilla behavior. Pawns carry up to one ingredient stack at a time, always grabbing the nearest first. Simple and predictable, but means lots of short trips for resource-heavy customizations. -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_HaulPlannerSequentialDesc>Comportement du jeu de base. Les personnages transportent au plus une pile d'ingrédients à la fois, en prenant toujours la plus proche d'abord. Simple et prévisible, mais cela implique de nombreux petits trajets pour les personnalisations gourmandes en ressources.</PWU_HaulPlannerSequentialDesc>
+
+  <!-- EN: Sweep -->
+  <PWU_HaulPlannerSweep>Balayage</PWU_HaulPlannerSweep>
+
+  <!-- EN: Pawns plan ahead and use spare inventory space to carry more at once, while also routing more efficiently between pickups. Far fewer trips than Sequential, with negligible planning overhead. -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_HaulPlannerSweepDesc>Les personnages planifient à l'avance et utilisent l'espace libre de leur inventaire pour transporter davantage en une fois, tout en optimisant leur trajet entre les ramassages. Beaucoup moins de trajets qu'en mode Séquentiel, pour un coût de planification négligeable.</PWU_HaulPlannerSweepDesc>
+
+  <!-- EN: Thorough -->
+  <PWU_HaulPlannerThorough>Exhaustif</PWU_HaulPlannerThorough>
+
+  <!-- EN: Like Sweep, but also weighs which stacks to draw from when the map has multiple candidates, rather than always taking the closest. Slower to plan, but usually finds the shortest runs when ingredients are scattered or carrying capacity is tight. Falls back to Sweep for hauls too complex to fully analyze. -->
+  <!-- Contexte: Description / infobulle -->
+  <PWU_HaulPlannerThoroughDesc>Comme Balayage, mais évalue en plus dans quelles piles puiser lorsque la carte en propose plusieurs, au lieu de toujours prendre la plus proche. Plus lent à planifier, mais trouve généralement les trajets les plus courts quand les ingrédients sont dispersés ou que la capacité de transport est limitée. Revient au mode Balayage pour les transports trop complexes à analyser entièrement.</PWU_HaulPlannerThoroughDesc>
+
+</LanguageData>

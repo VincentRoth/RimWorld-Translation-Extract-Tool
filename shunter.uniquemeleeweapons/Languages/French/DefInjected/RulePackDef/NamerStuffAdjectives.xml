@@ -9,9 +9,9 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [stuff_adjective] [weapon_noun] [badass_noun] -->
   <UMW_NamerStuffAdjectives.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>weapon_adjective->en [stuff_adjective]</li>
+    <li>r_weapon_name(p=0.4)->[weapon_noun] en [stuff_adjective]</li>
+    <li>r_weapon_name(p=0.3)->[badass_noun] en [stuff_adjective]</li>
   </UMW_NamerStuffAdjectives.rulePack.rulesStrings>
 
 </LanguageData>
