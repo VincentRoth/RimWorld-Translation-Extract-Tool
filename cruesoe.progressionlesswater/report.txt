@@ -1,6 +1,6 @@
 ﻿Mod : ProgressionLESS: Water [cruesoe.progressionlesswater]  — version jeu 1.7
 Entrées defs : 62, Keyed : 0
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Dubs Bad Hygiene, ProgressionLESS: Furniture, Progression: Furniture, [FM] DBH Addon: Expanded Pack, Medieval Overhaul, Vanilla Factions Expanded - Tribals, ReplaceLib
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Dubs Bad Hygiene, ProgressionLESS: Furniture, Progression: Furniture, [FM] DBH Addon: Expanded Pack, Medieval Overhaul, Vanilla Furniture Expanded - Factory, Vanilla Factions Expanded - Tribals, ReplaceLib
 Note : Defs du mod : 16 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 47
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 63 entrées en plus du mod seul
 Note : Variante « avec Medieval Overhaul (dankpyon.medieval.overhaul) » (defs propres aux conditions, base = toutes conditions sauf Medieval Overhaul (dankpyon.medieval.overhaul)) : 1 clés -> Variantes\dankpyon.medieval.overhaul
@@ -30,12 +30,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Medieval Overhaul/SetName_Ideology_Buildings.xml: MedievalOverhaul.PatchOperation_ToggleSettings
   Medieval Overhaul/Schematics.xml: MedievalOverhaul.PatchOperation_ToggleSettings
   Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
-
-== Types de def introuvables (DLL absente ?) ==
-  ProcessorFramework.ProcessDef (mod dankpyon.medieval.overhaul) : type introuvable, repli sur les champs usuels
-
-== Mods manquants ==
-  Medieval Overhaul dépend de syrchalis.processor.framework (introuvable)
 
 == Champs texte non marqués ignorés (top 40) ==
        2  ReplaceData.replace

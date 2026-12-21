@@ -138,6 +138,17 @@
   <!-- Contexte: Infobulle -->
   <FP_AgingTooltip>Détermine de combien de jours un vétéran vieillit par cycle de vieillissement du monde. La valeur par défaut est de 60 jours (1 an).</FP_AgingTooltip>
 
+  <!-- EN: Keep deceased veteran records: {0} days -->
+  <!-- Conserver tels quels : {0} -->
+  <FP_DeceasedHistoryDays>Garder la trace des vétérans morts : {0} jours</FP_DeceasedHistoryDays>
+
+  <!-- EN: Keep deceased veteran records: Forever -->
+  <FP_DeceasedHistoryDaysInfinity>Garder la trace des vétérans morts : toujours</FP_DeceasedHistoryDaysInfinity>
+
+  <!-- EN: How many in-game days deceased veterans remain in the history list after death. Set to 0 to keep records forever. -->
+  <!-- Contexte: Infobulle -->
+  <FP_DeceasedHistoryDaysTooltip>Nombre de jours de jeu pendant lesquels un vétéran mort reste dans l'historique après sa mort. 0 pour le garder toujours.</FP_DeceasedHistoryDaysTooltip>
+
   <!-- EN: Show Memory Button in Action Panel (Gizmo) -->
   <!-- Contexte: Texte de bouton - TRÈS court -->
   <!-- Limite: ~57 car. (EN: 42) max=57 -->
@@ -388,5 +399,9 @@
   <!-- EN: Determines how long to keep event records. Older records are automatically pruned annually. -->
   <!-- Contexte: Infobulle -->
   <FP_EventHistoryLimitTooltip>Détermine combien de temps conserver les enregistrements d'événements. Les plus anciens sont élagués automatiquement chaque année.</FP_EventHistoryLimitTooltip>
+
+  <!-- EN: Adopted faction ideology: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <FP_Event_IdeoConvert>A adopté l'idéologie de sa faction : {0}</FP_Event_IdeoConvert>
 
 </LanguageData>

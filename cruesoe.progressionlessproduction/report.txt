@@ -1,32 +1,53 @@
 ﻿Mod : ProgressionLESS: Production [cruesoe.progressionlessproduction]  — version jeu 1.7
-Entrées defs : 32, Keyed : 0
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : ProgressionLESS: Furniture, Node Research, Vanilla Furniture Expanded - Production, Alpha Crafts, Vanilla Factions Expanded - Medieval 2, ProgressionLESS: Attire, Progression: Attire, Industrial Hardleather, Concrete and Cheese, Chemfuel Appliances Expanded (Continued), Vanilla Chemfuel Expanded, Vanilla Helixien Gas Expanded, Helixien Gas Production, Manipulator Beam Emitter, Progression: Storage, ProgressionLESS: Storage, Progression: Furniture, Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Tribals, Generally More Research, Progression: Kitchen, ProgressionLESS: Kitchen, Vanilla Expanded Framework
-Note : Defs du mod : 20 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 12
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 25 entrées en plus du mod seul
+Entrées defs : 33, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : ProgressionLESS: Furniture, Node Research, Medieval Overhaul, Vanilla Factions Expanded - Tribals, Vanilla Furniture Expanded - Production, Alpha Crafts, Vanilla Factions Expanded - Medieval 2, ProgressionLESS: Attire, Progression: Attire, Industrial Hardleather, Concrete and Cheese, Mythic Ages: Megafauna Bestiary, Appliances Expanded, Chemfuel Appliances Expanded (Continued), Vanilla Chemfuel Expanded, Vanilla Helixien Gas Expanded, Helixien Gas Production, Manipulator Beam Emitter, Progression: Storage, ProgressionLESS: Storage, Vanilla Factions Expanded - Classical, Progression: Furniture, Generally More Research, Progression: Kitchen, ProgressionLESS: Kitchen, Vanilla Expanded Framework
+Note : Defs du mod : 18 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 15
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 26 entrées en plus du mod seul
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
     29  ResearchProjectDef
-     3  ThingDef
+     4  ThingDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Medieval Overhaul/Chemfuel_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Component_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ChemfuelMilkable.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ClothChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_LeatherChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MealRetexture.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MetalChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_NoFuelForTorches.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveExostrider.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveHornets.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveJunk.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_SlopDispenser.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_VanillaMineables.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_WoodChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/SetName_Ideology_Buildings.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Schematics.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
 
 == Types de def introuvables (DLL absente ?) ==
   VFEProps.PropDef (mod ferny.progressionstorage) : type introuvable, repli sur les champs usuels
   VanillaCookingExpandedVariety.BlacklistedIngredientDefs (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
   VanillaCookingExpandedVariety.BlacklistedFoodDefs (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
   VSE.Expertise.ExpertiseDef (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
-  ProcessorFramework.ProcessDef (mod cruesoe.progressionlesskitchen) : type introuvable, repli sur les champs usuels
-  ProcessorFramework.ProcessDef (mod ferny.progressionkitchen) : type introuvable, repli sur les champs usuels
+  UIRethemed.Core.ModThemeDef (mod ferny.noderesearch) : type introuvable, repli sur les champs usuels
   VFEProps.PropDef (mod cruesoe.progressionlessstorage) : type introuvable, repli sur les champs usuels
 
 == Avertissements ==
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressGoatCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressSheepCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressRoxwoodCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressGoldfortCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressMufftonCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressCapryakCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressDuskhornCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressAminoxBlueCheeseProcess_Electric)
-  Passes « toutes conditions sauf » limitées à 12 : ProgressionLESS: Storage (cruesoe.progressionlessstorage) et les suivants non essayés
+  ParentName introuvable : DBHMosaicBase (def TerrainDef/DankPyon_DBHMosaicClay)
+  ParentName introuvable : BasedWaterTower (def ThingDef/EEG_WaterTowerS)
+  ParentName introuvable : BasedWaterWell (def ThingDef/EGG_AdvancedWell)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_LogBoiler)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_HotWaterTank)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_BurnPit)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_SewageSepticTank)
+  ParentName introuvable : VFEArch_WoodenParquetBase (def TerrainDef/DankPyon_VFEArch_WoodenParquetDarkWood)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/VFEArch_CobblestoneFloorMarble)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/DankPyon_VFEArch_PolishedStoneFloorClay)
+  ParentName introuvable : StoneSlabsBase (def TerrainDef/DankPyon_VFEArch_SlabsClay)
+  ParentName introuvable : FineMetalTileBase (def TerrainDef/DankPyon_VFEArch_FineIronTile)
+  Passes « toutes conditions sauf » limitées à 12 : Progression: Storage (ferny.progressionstorage) et les suivants non essayés

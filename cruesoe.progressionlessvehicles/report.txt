@@ -1,14 +1,17 @@
 ﻿Mod : ProgressionLESS: Vehicles [cruesoe.progressionlessvehicles]  — version jeu 1.7
-Entrées defs : 283, Keyed : 81
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Node Research, Snow Crawler (Continued), Vanilla Vehicles Expanded, Vanilla Vehicles Expanded - Tier 3, Titan Vehicles (Continued), Engine Industries, Alpha Vehicles - Early Cars, Alpha Vehicles - Age of Sail, Medieval Overhaul, Progression: Furniture, ProgressionLESS: Furniture, Vanilla Factions Expanded - Tribals, ReplaceLib, Vanilla Vehicles Expanded - Upgrades
-Note : Defs du mod : 39 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 242
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 159 entrées en plus du mod seul
+Entrées defs : 289, Keyed : 81
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Node Research, Snow Crawler (Continued), Vanilla Vehicles Expanded, Vanilla Vehicles Expanded - Tier 3, Titan Vehicles (Continued), Engine Industries, Alpha Vehicles - Early Cars, Alpha Vehicles - Age of Sail, Odyssey Transport Shuttle, Orca Shuttle, Medieval Overhaul, Trauma Team Missions, Progression: Furniture, ProgressionLESS: Furniture, Vanilla Factions Expanded - Tribals, ReplaceLib
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 1
+Note :   touché : Vanilla Vehicles Expanded - Upgrades [oskarpotocki.vanillavehiclesexpandedupgrades] (1 def(s), xpath : VVE_BangBus_UpgradeTree)
+Note : Defs du mod : 39 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 243
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 158 entrées en plus du mod seul
+Note :   clés sur les defs de oskarpotocki.vanillavehiclesexpandedupgrades : 5
 Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 2
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
    200  ThingDef
-    67  ResearchProjectDef
+    73  ResearchProjectDef
     14  Vehicles.VehicleTurretDef
      1  ResearchTabDef
      1  BetterResearchMenu.ResearchClusterDef
@@ -33,10 +36,8 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
 
 == Types de def introuvables (DLL absente ?) ==
-  ProcessorFramework.ProcessDef (mod dankpyon.medieval.overhaul) : type introuvable, repli sur les champs usuels
-
-== Mods manquants ==
-  Medieval Overhaul dépend de syrchalis.processor.framework (introuvable)
+  UIRethemed.Core.ModThemeDef (mod ferny.noderesearch) : type introuvable, repli sur les champs usuels
+  IsoRim.ModelDef (mod toshtaru.odyssey.transport.shuttle) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
        2  ReplaceData.replace

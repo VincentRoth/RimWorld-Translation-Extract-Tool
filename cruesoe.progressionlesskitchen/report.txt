@@ -1,10 +1,10 @@
 ﻿Mod : ProgressionLESS: Kitchen [cruesoe.progressionlesskitchen]  — version jeu 1.7
-Entrées defs : 82, Keyed : 0
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Node Research, Medieval Overhaul, Vanilla Factions Expanded - Tribals, Vanilla Cooking Expanded - Stews, Vanilla Cooking Expanded - Sushi, Vanilla Brewing Expanded, Vanilla Cooking Expanded, Chemfuel Appliances Expanded (Continued), Vanilla Chemfuel Expanded, Vanilla Furniture Expanded - Production, Industrial Hardleather, Concrete and Cheese, Vanilla Factions Expanded - Classical, Vanilla Helixien Gas Expanded, Helixien Gas Production, Dark Ages : Beasts and Monsters, Alpha Crafts, Vanilla Cooking Expanded - Haute, Vanilla Cooking Expanded - Bakery, Erin's Cottage Collection, Vanilla Plants Expanded - More Plants, Vanilla Plants Expanded, Progression: Furniture, ProgressionLESS: Furniture, Progression: Arsenal, ProgressionLESS: Arsenal, Generally More Research, Vanilla Factions Expanded - Medieval 2, Alpha Animals, Vanilla Genetics Expanded, Royal Thrumbos (Continued)
+Entrées defs : 86, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Node Research, Medieval Overhaul, Vanilla Factions Expanded - Tribals, Vanilla Cooking Expanded - Stews, Vanilla Cooking Expanded - Sushi, Vanilla Brewing Expanded, Vanilla Cooking Expanded, Appliances Expanded, Chemfuel Appliances Expanded (Continued), Vanilla Chemfuel Expanded, Vanilla Furniture Expanded - Production, Industrial Hardleather, Concrete and Cheese, Vanilla Factions Expanded - Classical, Vanilla Helixien Gas Expanded, Helixien Gas Production, Det's Xenotypes - Keshig, Dark Ages : Beasts and Monsters, Mythic Ages: Megafauna Bestiary, Alpha Crafts, Vanilla Cooking Expanded - Haute, Vanilla Cooking Expanded - Bakery, Erin's Cottage Collection, Vanilla Plants Expanded - More Plants, Vanilla Plants Expanded, Progression: Furniture, ProgressionLESS: Furniture, Progression: Arsenal, ProgressionLESS: Arsenal, Generally More Research, Vanilla Factions Expanded - Medieval 2, Alpha Animals, Vanilla Genetics Expanded, Royal Thrumbos (Continued)
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 1
 Note :   touché : Simple Immersion - VBE Coffees and Teas [nishe.sicoffeesandteas] (1 def(s), xpath : SI_TeaCounter)
-Note : Defs du mod : 22 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 60
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 71 entrées en plus du mod seul
+Note : Defs du mod : 22 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 64
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 75 entrées en plus du mod seul
 Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 4
 Note : Clés présentes dans plusieurs variantes : 3 (ex. ResearchProjectDef/Ferny_FueledStove.description : vanillaexpanded.vcookestews, vanillaexpanded.vcookesushi, vanillaexpanded.vcooke, vanillaexpanded.vcookehaute, vanillaexpanded.vcookebakery)
 Note : Variante « avec Medieval Overhaul (dankpyon.medieval.overhaul) » : 1 clés au texte différent, 0 propres à cette variante -> Variantes\dankpyon.medieval.overhaul
@@ -19,7 +19,7 @@ Note : Éléments de liste sans handle ajoutés par patch, textes plus profonds 
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-    29  RecipeDef
+    33  RecipeDef
     28  ResearchProjectDef
     25  ThingDef
 
@@ -43,7 +43,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
 
 == Types de def introuvables (DLL absente ?) ==
-  ProcessorFramework.ProcessDef (mod dankpyon.medieval.overhaul) : type introuvable, repli sur les champs usuels
+  UIRethemed.Core.ModThemeDef (mod ferny.noderesearch) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
   VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
@@ -60,16 +60,13 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   RimBees.BeeCombinationDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
   RimBees.BeeListDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
   VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
-  VEF.Buildings.HiddenDesignatorsDef (mod cruesoe.progressionlesskitchen) : type introuvable, repli sur les champs usuels
   VCE_Fishing.BiomeTempDef (mod van.beasts) : type introuvable, repli sur les champs usuels
   VCE_Fishing.FishDef (mod van.beasts) : type introuvable, repli sur les champs usuels
-
-== Mods manquants ==
-  Medieval Overhaul dépend de syrchalis.processor.framework (introuvable)
 
 == Champs texte non marqués ignorés (top 40) ==
       15  ReplaceData.replace
       15  ReplaceData.with
+      10  ProcessDef.filledGraphicSuffix
 
 == Avertissements ==
   ParentName introuvable : DBHMosaicBase (def TerrainDef/DankPyon_DBHMosaicClay)
@@ -169,5 +166,4 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_EcholocativeFeedbackLoop)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_PhotosensitiveExoskeleton)
   ParentName introuvable : VCEF_RawFishBase (def ThingDef/DA_RawTadpole)
-  Passes « toutes conditions sauf » limitées à 12 : veterano.mythicages.megafaunabestiary [non installé] et les suivants non essayés
-  Fichier plus produit par l'extraction, supprimé (traductions reprises dans les fichiers où le mod a déplacé ses textes) : DefInjected\ThingDef\Patches_cheese_buildings.xml
+  Passes « toutes conditions sauf » limitées à 12 : Dark Ages : Beasts and Monsters (van.beasts) et les suivants non essayés

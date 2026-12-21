@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Local Flight - Odyssey -->
+  <LFO_Name>Local Flight - Odyssey</LFO_Name>
+
+  <!-- EN: Local flight -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <LFO_Command>Vol local</LFO_Command>
+
+  <!-- EN: Choose a landing cell on this map. Local flights use the configured fuel cost and preserve the shuttle's world-travel cooldown. -->
+  <!-- Contexte: Description / infobulle -->
+  <LFO_Description>Choisissez une case d'atterrissage sur cette carte. Les vols locaux consomment la quantité de chemfuel réglée et ne déclenchent pas le temps de recharge des voyages vers le monde.</LFO_Description>
+
+  <!-- EN: Allow local flight without a pilot -->
+  <LFO_AllowWithoutPilot>Autoriser le vol local sans pilote</LFO_AllowWithoutPilot>
+
+  <!-- EN: Chemfuel per local flight -->
+  <LFO_FuelCost>Chemfuel par vol local</LFO_FuelCost>
+
+  <!-- EN: Range: 0–1,000. Enter 0 to fly with an empty tank. -->
+  <LFO_ZeroFuel>Plage : 0 à 1 000. Saisissez 0 pour voler avec un réservoir vide.</LFO_ZeroFuel>
+
+  <!-- EN: Fast local flight -->
+  <LFO_FastFlight>Vol local rapide</LFO_FastFlight>
+
+  <!-- EN: Plays takeoff and landing at double speed on new local flights. -->
+  <!-- Contexte: Infobulle -->
+  <LFO_FastFlightTip>Joue le décollage et l'atterrissage à vitesse double pour les nouveaux vols locaux.</LFO_FastFlightTip>
+
+  <!-- EN: Local Flight is disabled. Check the log for a compatibility or launch error. -->
+  <LFO_PatchesUnavailable>Le vol local est désactivé. Consultez le journal pour une erreur de compatibilité ou de lancement.</LFO_PatchesUnavailable>
+
+  <!-- EN: This shuttle is not available for local flight. -->
+  <LFO_Unavailable>Cette navette n'est pas disponible pour un vol local.</LFO_Unavailable>
+
+  <!-- EN: Local Flight requires a transport group containing only this shuttle. -->
+  <LFO_SingleShuttle>Le vol local demande un groupe de transport qui ne contient que cette navette.</LFO_SingleShuttle>
+
+  <!-- EN: The shuttle or landing destination is no longer available. -->
+  <LFO_NoLanding>La navette ou la destination d'atterrissage n'est plus disponible.</LFO_NoLanding>
+
+  <!-- EN: Local flight did not complete. Check the log; if a launch error occurred, reload your pre-flight save. -->
+  <LFO_LaunchFailed>Le vol local n'a pas abouti. Consultez le journal ; en cas d'erreur de lancement, rechargez votre sauvegarde d'avant le vol.</LFO_LaunchFailed>
+
+  <!-- EN: Fast local flight is unavailable. Flights use normal animation speed. -->
+  <LFO_FastFlightUnavailable>Le vol local rapide est indisponible. Les vols utilisent la vitesse d'animation normale.</LFO_FastFlightUnavailable>
+
+</LanguageData>

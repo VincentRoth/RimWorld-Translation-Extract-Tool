@@ -1,6 +1,6 @@
 ﻿Mod : Many Many Many Mods Modularized - Integrations - Buildings [danzinagri.mmmm.integrations.buildings]  — version jeu 1.7
-Entrées defs : 76, Keyed : 2
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Animals Expanded — Waste Animals, Vanilla Cooking Expanded - Sushi, Progression: Furniture, Vanilla Plants Expanded - Mushrooms, Vanilla Gravship Expanded - Chapter 1, Alpha Genes, Alpha Memes, Vanilla Furniture Expanded - Spacer Module, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded - Medical Module, Vanilla Furniture Expanded, Vanilla Furniture Expanded - Architect, Alpha Biomes, Big and Small - Framework, Vanilla Cooking Expanded - Haute, Vanilla Cooking Expanded, Vanilla Factions Expanded - Classical, Vanilla Brewing Expanded, Vanilla Factions Expanded - Settlers, Vanilla Psycasts Expanded, Vanilla Factions Expanded - Empire, Vanilla Genetics Expanded, Vanilla Furniture Expanded - Art, Vanilla Furniture Expanded - Power, Vanilla Quests Expanded - Ancients, Erin's Japanese Furniture, Ancient urban ruins, Alpha Crafts, Alpha Animals, Dragons Descent, Dark Ages : Beasts and Monsters, Vanilla Factions Expanded - Deserters, Dragon Genetics, Biomes! Prehistoric, ReBuild: Doors and Corners, Gulden Biome (Continued)
+Entrées defs : 102, Keyed : 2
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Animals Expanded — Waste Animals, Vanilla Cooking Expanded - Sushi, Big and Small Furniture, Progression: Furniture, Vanilla Plants Expanded - Mushrooms, Vanilla Gravship Expanded - Chapter 1, Alpha Genes, Alpha Memes, Vanilla Furniture Expanded - Spacer Module, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded - Medical Module, Vanilla Furniture Expanded, Vanilla Furniture Expanded - Architect, Alpha Biomes, Big and Small - Framework, Vanilla Cooking Expanded - Haute, Vanilla Cooking Expanded, Vanilla Factions Expanded - Classical, Vanilla Brewing Expanded, Vanilla Factions Expanded - Settlers, Vanilla Psycasts Expanded, Vanilla Factions Expanded - Empire, Vanilla Genetics Expanded, Vanilla Furniture Expanded - Art, Vanilla Furniture Expanded - Power, Vanilla Quests Expanded - Ancients, Erin's Japanese Furniture, Dubs Bad Hygiene, Ancient urban ruins, Alpha Crafts, Alpha Animals, Mythic Ages: Megafauna Bestiary, Dragons Descent, Dark Ages : Beasts and Monsters, Vanilla Factions Expanded - Deserters, Dragon Genetics, Biomes! Prehistoric, ReBuild: Doors and Corners, Gulden Biome (Continued)
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 8
 Note :   touché : More Archotech Garbage (Continued) [zal.morearchotechgarbage] (6 def(s), xpath : CookMealArchoVeg)
 Note :   touché : Polyamory Beds (Vanilla Edition) [meltup.polyamorybeds.vanilla] (5 def(s), xpath : Triple_Ergonomic)
@@ -10,13 +10,13 @@ Note :   touché : Ancient hydroponic farm facilities [xmb.ancienthydroponicfarm
 Note :   touché : ProgressionLESS: Kitchen [cruesoe.progressionlesskitchen] (2 def(s), xpath : CookFoodOnAStick)
 Note :   touché : Fortification Industrial - Citadel [aoba.fortress.industrial.citadel] (1 def(s), xpath : FTC_KitchenCookMealSimple)
 Note :   touché : Aquariums! [nightmare.aquariums] (1 def(s), patche aussi Hopper)
-Note : Defs du mod : 76 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 76 entrées en plus du mod seul
+Note : Defs du mod : 102 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 102 entrées en plus du mod seul
 Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-    76  TerrainDef
+   102  TerrainDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
   Gulden Biome (Continued)/BerryFungusPatch.xml: GuldenBiome.FungusIsFungus  xpath=Defs/ThingDef[defName="GuldenRawFungus"]/ingestible/foodType
@@ -31,6 +31,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Ancient urban ruins/InventoryStockGroup.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
   Ancient urban ruins/PatchesReplace.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
   Ancient urban ruins/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
 
 == Types de def introuvables (DLL absente ?) ==
   AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
@@ -64,6 +65,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ProcessorFramework.ProcessDef (mod van.beasts) : type introuvable, repli sur les champs usuels
   ReplaceLib.ReplacerDef (mod ferny.progressionfurniture) : type introuvable, repli sur les champs usuels
   FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+  Fortified.AerocraftTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.AirDefenseTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.AirDefenseAlertTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.InterceptDebrisProfileDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
@@ -77,6 +79,9 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   AdaptiveStorage.GraphicsDef (mod zal.morearchotechgarbage) : type introuvable, repli sur les champs usuels
 
 == Avertissements ==
+  ParentName introuvable : DankPyon_ArtableBedBase (def ThingDef/BS_Giant_RoyalTudorBed)
+  ParentName introuvable : DankPyon_BedWithQualityBase (def ThingDef/BS_Giant_BedFur)
+  ParentName introuvable : DankPyon_ArtableBedBase (def ThingDef/BS_Giant_BedFurDouble)
   ParentName introuvable : GothicDimondsTile (def TerrainDef/Tile_DimondAurelian)
   ParentName introuvable : GothicRosetteTile (def TerrainDef/Tile_RosetteAurelian)
   ParentName introuvable : GothicSmallStarsTile (def TerrainDef/Tile_SmallStarsAurelian)
@@ -199,6 +204,9 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_MechanoidRendingClaws)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_EcholocativeFeedbackLoop)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_PhotosensitiveExoskeleton)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/MA_PressCapryakCheeseProcess)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/MA_PressDuskhornCheeseProcess)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/MA_PressAminoxBlueCheeseProcess)
   ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressCheeseProcess_Electric)
   ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressGoatCheeseProcess_Electric)
   ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressSheepCheeseProcess_Electric)
@@ -257,7 +265,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : LargeShipChunkBase (def ThingDef/ShipChunk_MAG_small)
   ParentName introuvable : AbstractHeronDoorBase (def ThingDef/PH_MAG_DoorDouble)
   ParentName introuvable : AbstractHeronDoorBase (def ThingDef/PH_MAG_DoorTriple)
-  ParentName introuvable : BasedWaterTower (def ThingDef/MAG_ArchotechWaterThing)
   ParentName introuvable : LWM_DeepStorage (def ThingDef/MAG_LWM_BoxOne)
   ParentName introuvable : BuildingShipBase (def ThingDef/MAG_Ship_Engine_Small)
   ParentName introuvable : AdaptiveStorageBase (def ThingDef/MAG_ASF_BoxOne)
@@ -269,3 +276,5 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : BlanketBase (def ThingDef/TripleRoyalBlanket)
   ParentName introuvable : BlanketBase (def ThingDef/QuadRoyalBlanket)
   ParentName introuvable : BlanketBase (def ThingDef/PentaRoyalBlanket)
+  Fichier plus produit par l'extraction, supprimé (traductions reprises dans les fichiers où le mod a déplacé ses textes) : DefInjected\TerrainDef\TerrainDefs_Floors.xml
+  52 traductions reprises d'un autre fichier (textes déplacés par le mod d'un fichier à l'autre)
