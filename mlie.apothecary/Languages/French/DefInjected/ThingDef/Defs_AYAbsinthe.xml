@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Drink {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <AYAbsinthe.ingestible.ingestCommandString>Boire {0}</AYAbsinthe.ingestible.ingestCommandString>
+
+  <!-- EN: Drinking {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <AYAbsinthe.ingestible.ingestReportString>Boit {0}.</AYAbsinthe.ingestible.ingestReportString>
+
+  <!-- EN: Absinthe -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <AYAbsinthe.label>Absinthe</AYAbsinthe.label>
+
+  <!-- EN: Absinthe is historically described as a distilled, highly alcoholic beverage. It is an anise-flavoured spirit derived from botanicals, including the flowers and leaves of Artemisia absinthium (Wormwood), sometimes together with medicinal and culinary herbs. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AYAbsinthe.description>L'absinthe est historiquement décrite comme une boisson distillée à forte teneur en alcool. Il s'agit d'un spiritueux aromatisé à l'anis, issu de plantes, notamment les fleurs et les feuilles d'Artemisia absinthium (absinthe), parfois associées à des herbes médicinales et culinaires.</AYAbsinthe.description>
+
+  <!-- EN: bottle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AYAbsinthe.tools.bottle.label>bouteille</AYAbsinthe.tools.bottle.label>
+
+  <!-- EN: neck -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AYAbsinthe.tools.neck.label>goulot</AYAbsinthe.tools.neck.label>
+
+  <!-- EN: Absinthe Mash -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <AYAbsintheMash.label>Moût d'absinthe</AYAbsintheMash.label>
+
+  <!-- EN: Un-fermented asbsinthe materials. This substance needs to ferment. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AYAbsintheMash.description>Matières premières d'absinthe non fermentées. Cette substance doit fermenter.</AYAbsintheMash.description>
+
+</LanguageData>

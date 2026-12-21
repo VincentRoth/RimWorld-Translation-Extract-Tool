@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Bucket (Wood Ash) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <AYWoodAsh_Bucket.label>Seau (cendres de bois)</AYWoodAsh_Bucket.label>
+
+  <!-- EN: A bucket full of wood ash. Can be thrown onto areas where trees grow to slightly improve their growth, remove blight from plants and prevent fires from catching. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AYWoodAsh_Bucket.description>Un seau rempli de cendres de bois. Peut être jeté là où poussent des arbres pour améliorer légèrement leur croissance, éliminer le mildiou des plantes et empêcher les incendies de prendre.</AYWoodAsh_Bucket.description>
+
+  <!-- EN: Bucket (Wood Ash) -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AYWoodAsh_Bucket.verbs.Verb_ShootOneUse.label>Seau (cendres de bois)</AYWoodAsh_Bucket.verbs.Verb_ShootOneUse.label>
+
+  <!-- EN: Wood Ash -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <Bullet_AYWoodAsh.label>Cendre de bois</Bullet_AYWoodAsh.label>
+
+  <!-- EN: Wood Ash -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <AYWoodAsh_Filth.label>Cendre de bois</AYWoodAsh_Filth.label>
+
+  <!-- EN: Ash/Plant Scraps -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <AYAshScrap_Filth.label>Cendres / Déchets végétaux</AYAshScrap_Filth.label>
+
+</LanguageData>

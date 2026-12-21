@@ -1,0 +1,197 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Prefer Steam overlay for links -->
+  <UTI.preferOverlay>Préférer la surcouche Steam pour les liens</UTI.preferOverlay>
+
+  <!-- EN: When opening a mod-page, will prefer to launch it in the Steam overlay instead of the default browser -->
+  <UTI.preferOverlaytt>À l'ouverture de la page d'un mod, l'afficher de préférence dans la surcouche Steam plutôt que dans le navigateur par défaut</UTI.preferOverlaytt>
+
+  <!-- EN: Verbose logging -->
+  <UTI.veboseLogging>Journalisation détaillée</UTI.veboseLogging>
+
+  <!-- EN: For debugging mostly -->
+  <UTI.veboseLoggingtt>Surtout pour le débogage</UTI.veboseLoggingtt>
+
+  <!-- EN: Waiting for steam to process unsubscription -->
+  <UTI.waitingUnsub>Attente du traitement du désabonnement par Steam</UTI.waitingUnsub>
+
+  <!-- EN: Waiting for steam to process subscription -->
+  <UTI.waitingSub>Attente du traitement de l'abonnement par Steam</UTI.waitingSub>
+
+  <!-- EN: Showing relevant replacements -->
+  <UTI.showingRelevant>Remplacements pertinents affichés</UTI.showingRelevant>
+
+  <!-- EN: Showing all replacements -->
+  <UTI.showingAll>Tous les remplacements affichés</UTI.showingAll>
+
+  <!-- EN: Only show compatible replacements -->
+  <UTI.onlyRelevantInfo>Ne montrer que les remplacements compatibles</UTI.onlyRelevantInfo>
+
+  <!-- EN: Only show compatible replacements -->
+  <UTI.onlyRelevant>Ne montrer que les remplacements compatibles</UTI.onlyRelevant>
+
+  <!-- EN: Will not show replacements that do not support the installed version of the game -->
+  <UTI.onlyRelevanttt>Masque les remplacements qui ne prennent pas en charge la version installée du jeu</UTI.onlyRelevanttt>
+
+  <!-- EN: Always show replacement button -->
+  <UTI.alwaysShow>Toujours montrer le bouton de remplacement</UTI.alwaysShow>
+
+  <!-- EN: Will show the button to open the replacement-window even if there are no replacements found -->
+  <UTI.alwaysShowtt>Affiche le bouton de la fenêtre des remplacements même si aucun remplacement n'est trouvé</UTI.alwaysShowtt>
+
+  <!-- EN: By:  -->
+  <!-- Espaces à conserver : une espace à la fin (texte assemblé par le code) -->
+  <UTI.author>Par : </UTI.author>
+
+  <!-- EN: NOTE: Replacement does not support this version of RimWorld ({0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <UTI.notUpdated>NOTE : le remplacement ne prend pas en charge cette version de RimWorld ({0})</UTI.notUpdated>
+
+  <!-- EN: Replace mod -->
+  <UTI.replace>Remplacer le mod</UTI.replace>
+
+  <!-- EN: Failed to fetch info about latest version, could not connect to GitHub -->
+  <!-- Contexte: Infobulle -->
+  <UTI.FailedToFetchTooltip>Échec de la récupération des informations sur la dernière version, impossible de se connecter à GitHub</UTI.FailedToFetchTooltip>
+
+  <!-- EN: outdated -->
+  <UTI.notUsingLatestVersion>obsolète</UTI.notUsingLatestVersion>
+
+  <!-- EN: You are not using the latest version of the mod, suggestions may be out of date! -->
+  <!-- Contexte: Infobulle -->
+  <UTI.notUsingLatestVersionTooltip>Vous n'utilisez pas la dernière version du mod, les suggestions peuvent être obsolètes !</UTI.notUsingLatestVersionTooltip>
+
+  <!-- EN: up-to-date -->
+  <UTI.usingLatestVersion>à jour</UTI.usingLatestVersion>
+
+  <!-- EN: You are using the latest version of the mod, nice! -->
+  <!-- Contexte: Infobulle -->
+  <UTI.usingLatestVersionTooltip>Vous utilisez la dernière version du mod, parfait !</UTI.usingLatestVersionTooltip>
+
+  <!-- EN: Active mods changed, opening mod-config to enable and sort before restart -->
+  <UTI.activeModsChanged>Mods actifs modifiés : ouverture de la liste des mods pour les activer et les trier avant le redémarrage</UTI.activeModsChanged>
+
+  <!-- EN: Adding new mods to the active mod-list -->
+  <UTI.activatingMods>Ajout de nouveaux mods à la liste des mods actifs</UTI.activatingMods>
+
+  <!-- EN: {0} is incompatible with an active mod: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <UTI.incompatibility>{0} est incompatible avec un mod actif : {0}</UTI.incompatibility>
+
+  <!-- EN: Checking if prerequirements are installed -->
+  <UTI.checkingRequirements>Vérification de l'installation des prérequis</UTI.checkingRequirements>
+
+  <!-- EN: Modlist updated, will require a restart when closing this window -->
+  <UTI.modlistChanged>Liste des mods mise à jour, un redémarrage sera nécessaire à la fermeture de cette fenêtre</UTI.modlistChanged>
+
+  <!-- EN: Subscribing to {0} with Steam-id {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <UTI.subscribing>Abonnement à {0} (identifiant Steam {1})</UTI.subscribing>
+
+  <!-- EN: Subscribed to {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <UTI.subscribed>Abonné à {0}</UTI.subscribed>
+
+  <!-- EN: Mods are being replaced, are you sure you what to abort the process? -->
+  <UTI.reallyAbort>Des mods sont en cours de remplacement, voulez-vous vraiment interrompre l'opération ?</UTI.reallyAbort>
+
+  <!-- EN: Replacing {0} (Mod {1} of {2}) -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <UTI.replacing>Remplacement de {0} (mod {1} sur {2})</UTI.replacing>
+
+  <!-- EN: Select none -->
+  <UTI.selectNone>Ne rien sélectionner</UTI.selectNone>
+
+  <!-- EN: Select all -->
+  <UTI.selectAll>Tout sélectionner</UTI.selectAll>
+
+  <!-- EN: Update {0} selected mods -->
+  <!-- Conserver tels quels : {0} -->
+  <UTI.updateSelected>Mettre à jour les {0} mods sélectionnés</UTI.updateSelected>
+
+  <!-- EN: Unsubscribing to {0} ({1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <UTI.unsubscribing>Désabonnement de {0} ({1})</UTI.unsubscribing>
+
+  <!-- EN: Unsubscribed to {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <UTI.unsubscribed>Désabonné de {0}</UTI.unsubscribed>
+
+  <!-- EN: Failed to subscribe to {0} ({1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <UTI.failedToSubscribe>Échec de l'abonnement à {0} ({1})</UTI.failedToSubscribe>
+
+  <!-- EN: Failed to unsubscribe from {0} ({1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <UTI.failedToUnsubscribe>Échec du désabonnement de {0} ({1})</UTI.failedToUnsubscribe>
+
+  <!-- EN: A mod is being replaced, please wait until completed -->
+  <UTI.alreadyReplacing>Un mod est en cours de remplacement, veuillez patienter jusqu'à ce qu'il soit terminé.</UTI.alreadyReplacing>
+
+  <!-- EN: Will restart on close -->
+  <UTI.restartNeeded>Redémarrage à la fermeture</UTI.restartNeeded>
+
+  <!-- EN: Waiting for mod to download, will time out after one minute -->
+  <UTI.stillWaiting>Attente du téléchargement du mod, expiration au bout d'une minute</UTI.stillWaiting>
+
+  <!-- EN: Original\n{0}\nAuthor: {2}\nVersions: {4}\n\nReplacement\n{1}\nAuthor: {3}\nVersions: {5} -->
+  <!-- Conserver tels quels : {0} {2} {4} {1} {3} {5} -->
+  <UTI.replaceMod>Original\n{0}\nAuteur : {2}\nVersions : {4}\n\nRemplacement\n{1}\nAuteur : {3}\nVersions : {5}</UTI.replaceMod>
+
+  <!-- EN: Original\n{0}\nAuthor: {2}\nVersions: {4}\n\nReplacement\n{1}\nAuthor: {3}\nVersions: {5}\n\nNOTE: Since the mod is currently active, a restart will be triggered when you close the replacement-list to apply the new mod. -->
+  <!-- Conserver tels quels : {0} {2} {4} {1} {3} {5} -->
+  <UTI.replaceModActive>Original\n{0}\nAuteur : {2}\nVersions : {4}\n\nRemplacement\n{1}\nAuteur : {3}\nVersions : {5}\n\nNOTE : comme le mod est actuellement actif, le jeu redémarrera à la fermeture de la liste des remplacements pour appliquer le nouveau mod.</UTI.replaceModActive>
+
+  <!-- EN: Replace {0} mods? -->
+  <!-- Conserver tels quels : {0} -->
+  <UTI.replaceMultipleMods>Remplacer {0} mods ?</UTI.replaceMultipleMods>
+
+  <!-- EN: Replace {0} mods?\n\nNOTE: Since one or more mods are currently active, a restart will be triggered when you close the mod-window after sorting the new mods. -->
+  <!-- Conserver tels quels : {0} -->
+  <UTI.replaceMultipleModsActive>Remplacer {0} mods ?\n\nNOTE : comme un ou plusieurs mods sont actuellement actifs, le jeu redémarrera à la fermeture de la fenêtre des mods, après le tri des nouveaux mods.</UTI.replaceMultipleModsActive>
+
+  <!-- EN: Replacement progress -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <UTI.replacementStatus>Progression du remplacement</UTI.replacementStatus>
+
+  <!-- EN: Replaced "{0}" with "{1}" -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <UTI.modReplaced>« {0} » remplacé par « {1} »</UTI.modReplaced>
+
+  <!-- EN: Found replacements: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <UTI.foundReplacements>Remplacements trouvés : {0}</UTI.foundReplacements>
+
+  <!-- EN: Installed mod-version: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <UTI.modVersion>Version installée du mod : {0}</UTI.modVersion>
+
+  <!-- EN: {0} replacements -->
+  <!-- Conserver tels quels : {0} -->
+  <UTI.replacements>{0} remplacements</UTI.replacements>
+
+  <!-- EN: Checking all mods -->
+  <UTI.checkingAll>Vérification de tous les mods</UTI.checkingAll>
+
+  <!-- EN: Checking enabled mods -->
+  <UTI.checkingEnabled>Vérification des mods activés</UTI.checkingEnabled>
+
+  <!-- EN: Check all mods -->
+  <UTI.allMods>Vérifier tous les mods</UTI.allMods>
+
+  <!-- EN: Will check all installed mods for replacements instead of only the currently loaded -->
+  <UTI.allModstt>Cherche des remplacements pour tous les mods installés, pas seulement pour ceux qui sont chargés</UTI.allModstt>
+
+  <!-- EN: Mod is loaded from the Steam mod-folder -->
+  <UTI.steamMod>Le mod est chargé depuis le dossier des mods de Steam</UTI.steamMod>
+
+  <!-- EN: Mod is loaded from the local mod-folder -->
+  <UTI.localMod>Le mod est chargé depuis le dossier local des mods</UTI.localMod>
+
+  <!-- EN: {0} is a local mod, skipping unsubscribing -->
+  <!-- Conserver tels quels : {0} -->
+  <UTI.cantUnsubscribe>{0} est un mod local : pas de désabonnement</UTI.cantUnsubscribe>
+
+</LanguageData>

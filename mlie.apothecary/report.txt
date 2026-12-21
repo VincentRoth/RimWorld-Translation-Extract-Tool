@@ -1,0 +1,110 @@
+﻿Mod : Apothecary (Continued) [mlie.apothecary]  — version jeu 1.7
+Entrées defs : 936, Keyed : 11
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Dubs Bad Hygiene, VGP Vegetable Garden, LWM's Deep Storage, Smokeleaf Industry Reborn, Vanilla Furniture Expanded, Vanilla Furniture Expanded - Production, VGP Garden Tools, VGP Garden Gourmet
+Note : Defs du mod : 936 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 108 entrées en plus du mod seul
+Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 788 clés defs + 11 Keyed. Couverture des textes extraits : 809/947 (85 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 138.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   435  RecipeDef
+   313  ThingDef
+    88  HediffDef
+    26  ResearchProjectDef
+    22  ThoughtDef
+    17  SeedsPlease.SeedDef
+    14  ThingCategoryDef
+     9  WorkGiverDef
+     4  DamageDef
+     4  TerrainDef
+     2  NeedDef
+     1  ChemicalDef
+     1  ResearchTabDef
+
+== Traduction déjà fournie par le mod ==
+  Le mod embarque déjà une traduction (French) : 788 clés defs + 11 Keyed. Couverture des textes extraits : 809/947 (85 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 138.
+  Anciennes clés indexées dans la traduction du mod : 0 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
+  Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 0
+  Entrées extraites sans traduction dans le mod : 138 defs, 0 Keyed
+       87  RecipeDef  ex: MakeCharcoalToCharcoalBenches.label
+       27  HediffDef  ex: AYElixirCalmingHigh.labelNoun
+       17  SeedsPlease.SeedDef  ex: Seed_AYAloeVera.label
+        5  ThingDef  ex: AYNettleHemp.stuffProps.stuffAdjective
+        2  ThoughtDef  ex: AYLavSoap.stages.clean_smell.labelSocial
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
+  LWM's Deep Storage/Compatibility_a_CombatExended.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Cannibal_And_Insect_Meals.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Cosmic_Horrors.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Dubs_Bad_Hygiene.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Dubs_Rimatomics.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Equiums.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_FertileFields.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_FishIndustry.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Kaiser_Armory.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Reich_Armory.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_RimCuisine.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_RimCuisine2.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_RimOverhaul.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_RoM-Bones.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_SimpleConcrete.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_SlightlyMoreRealisticWoolProduction.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_SlightlyMoreRealisticWoolProductionRevived.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_SparklingWorlds.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_StockpileForDisaster.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_SurvivalTools.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_ToolsFramework.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_VanillaCookingExpanded.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_VGP_Garden_Fabrics.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_VGP_Vegetable_Garden.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Westerado.xml: LWM.DeepStorage.PatchMessage
+
+== Types de def introuvables (DLL absente ?) ==
+  ProcessorFramework.ProcessDef (mod dismarzero.vgp.vgpgardentools) : type introuvable, repli sur les champs usuels
+  SeedsPlease.SeedDef (mod mlie.apothecary) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+       6  CompProperties_AYCompostBin.productOne
+       6  CompProperties_AYCompostBin.productTwo
+
+== Avertissements ==
+  ParentName introuvable : SeedBase (def ThingDef/Seed_VG_Plant_TreeBamboo)
+  ParentName introuvable : FridgeBase (def ThingDef/LWM_DS_RimFridge_Refrigerator)
+  ParentName introuvable : Ind_DeepMineBase (def RecipeDef/AYWDInd_DeepMineWDCoal)
+  ParentName introuvable : Ind_DeepMineBase (def RecipeDef/AYMTInd_DeepMineWDCoal)
+  ParentName introuvable : Ind_DeepMineBase (def RecipeDef/AYAMInd_DeepMineWDCoal)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYAloeVera)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYAloeVera)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYBelladonna)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYBelladonna)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYCinchona)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYCinchona)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYGarlic)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYGarlic)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYGinger)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYGingerRoot)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYGinkgo)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYGinkgo)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYGinseng)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYGinseng)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYKale)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYKale)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYLavender)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYLavender)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYNettle)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYNettle)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYStarAnise)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYStarAnise)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYStJohnsWort)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYStJohnsWort)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYWhiteWillow)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYWhiteWillow)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYWormwood)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYWormwood)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYYarrow)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYYarrow)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYTurmeric)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYTurmericRoot)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/Seed_AYHenbane)
+  ParentName introuvable : ExtractSeed (def RecipeDef/ExtractSeed_AYHenbaneSeed)

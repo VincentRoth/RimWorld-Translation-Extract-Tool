@@ -1,0 +1,107 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Impassable Map Maker -->
+  <ImpassableMapMaker>Impassable Map Maker</ImpassableMapMaker>
+
+  <!-- EN: Open Area Max Offset From Middle -->
+  <ImpassableMapMaker.OpenAreaMaxOffsetFromMiddle>Décalage maximal de la zone centrale par rapport au milieu</ImpassableMapMaker.OpenAreaMaxOffsetFromMiddle>
+
+  <!-- EN: World Map Movement Difficulty -->
+  <ImpassableMapMaker.WorldMapMovementDifficulty>Difficulté de déplacement sur la carte du monde</ImpassableMapMaker.WorldMapMovementDifficulty>
+
+  <!-- EN: Mountain Shape -->
+  <ImpassableMapMaker.MountainShape>Forme de la montagne</ImpassableMapMaker.MountainShape>
+
+  <!-- EN: Square -->
+  <ImpassableMapMaker.ShapeSquare>Carré</ImpassableMapMaker.ShapeSquare>
+
+  <!-- EN: Round -->
+  <ImpassableMapMaker.ShapeRound>Rond</ImpassableMapMaker.ShapeRound>
+
+  <!-- EN: Fill -->
+  <ImpassableMapMaker.ShapeFill>Plein</ImpassableMapMaker.ShapeFill>
+
+  <!-- EN: Scattered Rocks -->
+  <ImpassableMapMaker.ScatteredRocks>Rochers épars</ImpassableMapMaker.ScatteredRocks>
+
+  <!-- EN: Has Middle Area -->
+  <ImpassableMapMaker.HasMiddleArea>Avec une zone centrale</ImpassableMapMaker.HasMiddleArea>
+
+  <!-- EN: Start In Middle Area -->
+  <ImpassableMapMaker.StartInMiddleArea>Commencer dans la zone centrale</ImpassableMapMaker.StartInMiddleArea>
+
+  <!-- EN: Middle Area Shape -->
+  <ImpassableMapMaker.MiddleAreaShape>Forme de la zone centrale</ImpassableMapMaker.MiddleAreaShape>
+
+  <!-- EN: Roofless Edge Buffer -->
+  <ImpassableMapMaker.RooflessEdgeBuffer>Marge de bordure sans toit</ImpassableMapMaker.RooflessEdgeBuffer>
+
+  <!-- EN: Distance from the edge that will have no roof. Setting to 0 will prevent anything from spawning from the edge of the map. -->
+  <!-- Contexte: Description / infobulle -->
+  <ImpassableMapMaker.RooflessEdgeBufferDesc>Distance depuis le bord de la carte sur laquelle il n'y aura pas de toit. À 0, rien ne pourra apparaître depuis le bord de la carte.</ImpassableMapMaker.RooflessEdgeBufferDesc>
+
+  <!-- EN: Cover Road and River -->
+  <ImpassableMapMaker.CoverRoadAndRiver>Couvrir les routes et rivières</ImpassableMapMaker.CoverRoadAndRiver>
+
+  <!-- EN: Will place thick roof over road and river tiles. If there's an open area, that will remain uncovered. If roofless edge buffer is 0 nothing will spawn on the road/river. If roof edge buffer is greater than 0 a part of the road/river will be roofless on the edge of the map. -->
+  <!-- Contexte: Description / infobulle -->
+  <ImpassableMapMaker.CoverRoadAndRiverDesc>Place un toit épais au-dessus des cases de route et de rivière. La zone centrale, s'il y en a une, reste découverte. Si la marge de bordure sans toit vaut 0, rien n'apparaîtra sur la route ou la rivière. Si elle est supérieure à 0, une partie de la route ou de la rivière restera sans toit au bord de la carte.</ImpassableMapMaker.CoverRoadAndRiverDesc>
+
+  <!-- EN: Middle Area Size -->
+  <ImpassableMapMaker.OpenAreaSize>Taille de la zone centrale</ImpassableMapMaker.OpenAreaSize>
+
+  <!-- EN: Width -->
+  <ImpassableMapMaker.Width>Largeur</ImpassableMapMaker.Width>
+
+  <!-- EN: Height -->
+  <ImpassableMapMaker.Height>Hauteur</ImpassableMapMaker.Height>
+
+  <!-- EN: Outer Radius -->
+  <ImpassableMapMaker.OuterRadius>Rayon extérieur</ImpassableMapMaker.OuterRadius>
+
+  <!-- EN: Open-Area Radius -->
+  <ImpassableMapMaker.InnerRadius>Rayon de la zone centrale</ImpassableMapMaker.InnerRadius>
+
+  <!-- EN: Edge Buffer -->
+  <ImpassableMapMaker.EdgeBuffer>Marge de bordure</ImpassableMapMaker.EdgeBuffer>
+
+  <!-- EN: Smaller -->
+  <ImpassableMapMaker.Smaller>Plus petit</ImpassableMapMaker.Smaller>
+
+  <!-- EN: Larger -->
+  <ImpassableMapMaker.Larger>Plus grand</ImpassableMapMaker.Larger>
+
+  <!-- EN: 6 seems to be the minimum for functional play. -->
+  <ImpassableMapMaker.EdgeBufferWarning>6 semble être le minimum pour une partie jouable.</ImpassableMapMaker.EdgeBufferWarning>
+
+  <!-- EN: Middle Area Wall Smoothness -->
+  <ImpassableMapMaker.MiddleOpeningWallSmoothnes>Lissage des murs de la zone centrale</ImpassableMapMaker.MiddleOpeningWallSmoothnes>
+
+  <!-- EN: Smooth -->
+  <ImpassableMapMaker.Smooth>Lisse</ImpassableMapMaker.Smooth>
+
+  <!-- EN: Rough -->
+  <ImpassableMapMaker.Rough>Irrégulier</ImpassableMapMaker.Rough>
+
+  <!-- EN: Include Quarry Spot -->
+  <ImpassableMapMaker.IncludeQuarySpot>Inclure un emplacement de carrière</ImpassableMapMaker.IncludeQuarySpot>
+
+  <!-- EN: Default -->
+  <ImpassableMapMaker.Default>Par défaut</ImpassableMapMaker.Default>
+
+  <!-- EN: True Random -->
+  <ImpassableMapMaker.TrueRandom>Vraiment aléatoire</ImpassableMapMaker.TrueRandom>
+
+  <!-- EN: Installed mod-version: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <ImpassableMapMaker.CurrentModVersion>Version installée du mod : {0}</ImpassableMapMaker.CurrentModVersion>
+
+  <!-- EN: Will always produce a different map even if the tile is selected from the same world -->
+  <!-- Contexte: Description / infobulle -->
+  <ImpassableMapMaker.TrueRandomDesc>Produit toujours une carte différente, même si la même case est choisie dans le même monde</ImpassableMapMaker.TrueRandomDesc>
+
+  <!-- EN: No quests on impassable tiles -->
+  <ImpassableMapMaker.NoQuestsOnImpassable>Pas de quêtes sur les cases impraticables</ImpassableMapMaker.NoQuestsOnImpassable>
+
+</LanguageData>

@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: socialite -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Socialize.label>nouer des liens</Socialize.label>
+
+  <!-- EN: 
+    <li>r_logentry->[INITIATOR_nameDef] suggested that [INITIATOR_nameDef] and [RECIPIENT_nameDef] are connected to the red strings of fate.</li>
+    <li>r_logentry->[INITIATOR_nameDef] suggestes [RECIPIENT_nameDef] that they should grab a bottle of cold beer and hang out.</li>
+    <li>r_logentry->[INITIATOR_nameDef] compliments [RECIPIENT_nameDef] about how lovely they look.</li>
+    <li>r_logentry->[INITIATOR_nameDef] invites [RECIPIENT_nameDef] for a dinner.</li>
+    <li>r_logentry->Are you a piece of flake [RECIPIENT_nameDef]? Because I am addicted to you.</li>
+   -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] [RECIPIENT_nameDef] -->
+  <Socialize.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a affirmé que [INITIATOR_nameDef] et [RECIPIENT_nameDef] étaient liés par le fil rouge du destin.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a proposé à [RECIPIENT_nameDef] de partager une bière bien fraîche.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a complimenté [RECIPIENT_nameDef] sur son charme.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a invité [RECIPIENT_nameDef] à dîner.</li>
+    <li>r_logentry-&gt;Tu ne serais pas une dose de flake, [RECIPIENT_nameDef] ? Parce que je suis accro à toi.</li>
+  </Socialize.logRulesInitiator.rulesStrings>
+
+</LanguageData>

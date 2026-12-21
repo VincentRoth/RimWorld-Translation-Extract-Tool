@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: automaton handcannon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <Gun_AutomatonHandCannon.label>canon à main d'automate</Gun_AutomatonHandCannon.label>
+
+  <!-- EN: A six-barreled handcannon wielded by the automaton soldiers. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_AutomatonHandCannon.description>Un canon à main à six tubes manié par les soldats automates.</Gun_AutomatonHandCannon.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Gun_AutomatonHandCannon.tools.stock.label>crosse</Gun_AutomatonHandCannon.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Gun_AutomatonHandCannon.tools.barrel.label>canon</Gun_AutomatonHandCannon.tools.barrel.label>
+
+  <!-- EN: automaton handcannon -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <Gun_AutomatonHandCannon.verbs.Verb_Shoot.label>canon à main d'automate</Gun_AutomatonHandCannon.verbs.Verb_Shoot.label>
+
+  <!-- EN: handcannon bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <Bullet_AutomatonHandCannon.label>balle de canon à main</Bullet_AutomatonHandCannon.label>
+
+  <!-- EN: automaton hand blade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <Melee_AutomatonHandBlade.label>lame de poing d'automate</Melee_AutomatonHandBlade.label>
+
+  <!-- EN: An sharp hand blade wielded by an automaton soldier. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Melee_AutomatonHandBlade.description>Une lame tranchante maniée par un soldat automate.</Melee_AutomatonHandBlade.description>
+
+  <!-- EN: edge -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <Melee_AutomatonHandBlade.tools.edge.label>tranchant</Melee_AutomatonHandBlade.tools.edge.label>
+
+  <!-- EN: blade tip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Melee_AutomatonHandBlade.tools.blade_tip.label>pointe de la lame</Melee_AutomatonHandBlade.tools.blade_tip.label>
+
+</LanguageData>

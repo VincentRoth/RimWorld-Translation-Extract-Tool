@@ -1,0 +1,542 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: socialize -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Socialize.label>nouer des liens</Socialize.label>
+
+  <!-- EN: Natural effects during socializations. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <Socialize.description>Effets naturels des interactions sociales.</Socialize.description>
+
+  <!-- EN: for -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <Socialize.targetPrefix>pour</Socialize.targetPrefix>
+
+  <!-- EN: socialize -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Socialize.labelNoun>TODO</Socialize.labelNoun>
+
+  <!-- EN: hyper-regenerative -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <HyperRegenerative.label>hyper-régénératif</HyperRegenerative.label>
+
+  <!-- EN: An innate ability that regenerates wounds incredibly fast. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <HyperRegenerative.description>Une capacité innée qui permet de régénérer les blessures à une vitesse incroyable.</HyperRegenerative.description>
+
+  <!-- EN: hyper-regenerative -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <HyperRegenerative.labelNoun>TODO</HyperRegenerative.labelNoun>
+
+  <!-- EN: high on adrenaline -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AdrenalineHigh.label>plein d'adrénaline</AdrenalineHigh.label>
+
+  <!-- EN: an adrenaline high -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AdrenalineHigh.labelNoun>une montée d'adrénaline</AdrenalineHigh.labelNoun>
+
+  <!-- EN: Bursts of chemicals are coursing in the bloodstream. Eliminating all pain, reduce bleeding, and increase movement and healing speed. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AdrenalineHigh.description>L'adrénaline afflue dans le sang, supprime toute douleur, ralentit les saignements et accélère le déplacement comme la guérison.</AdrenalineHigh.description>
+
+  <!-- EN: blade heart -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <BladeHeartDicipline.label>cœur de lame</BladeHeartDicipline.label>
+
+  <!-- EN: A powerful condition that allows a carrier to inflict aura damage, while having the chance to inflict armor bane when hitting the armor. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BladeHeartDicipline.description>Une puissante discipline qui permet à son porteur d'infliger des dégâts d'aura et, lorsqu'il frappe une cible protégée, de provoquer parfois le fléau des armures.</BladeHeartDicipline.description>
+
+  <!-- EN: aura impact -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BladeHeartDicipline.comps.HediffComp_VerbGiver.tools.aura_impact.label>impact de l'aura</BladeHeartDicipline.comps.HediffComp_VerbGiver.tools.aura_impact.label>
+
+  <!-- EN: blade heart -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <BladeHeartDicipline.labelNoun>TODO</BladeHeartDicipline.labelNoun>
+
+  <!-- EN: {0} in the {1} -->
+  <!-- Contexte: HediffDef : nom joli (journal de soins) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <ArmorBaneDamage.labelNounPretty>{0} - {1}</ArmorBaneDamage.labelNounPretty>
+
+  <!-- EN: bandaged -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <ArmorBaneDamage.comps.HediffComp_TendDuration.labelTendedWell>bandé</ArmorBaneDamage.comps.HediffComp_TendDuration.labelTendedWell>
+
+  <!-- EN: tended -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <ArmorBaneDamage.comps.HediffComp_TendDuration.labelTendedWellInner>soignée</ArmorBaneDamage.comps.HediffComp_TendDuration.labelTendedWellInner>
+
+  <!-- EN: tended -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vgeneticse) : à relire -->
+  <ArmorBaneDamage.comps.HediffComp_TendDuration.labelSolidTendedWell>soigné</ArmorBaneDamage.comps.HediffComp_TendDuration.labelSolidTendedWell>
+
+  <!-- EN: armor bane scar -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <ArmorBaneDamage.comps.HediffComp_GetsPermanent.permanentLabel>cicatrice du fléau des armures</ArmorBaneDamage.comps.HediffComp_GetsPermanent.permanentLabel>
+
+  <!-- EN: Corroded off -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <ArmorBaneDamage.injuryProps.destroyedLabel>Corrodé</ArmorBaneDamage.injuryProps.destroyedLabel>
+
+  <!-- EN: Corroded away -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <ArmorBaneDamage.injuryProps.destroyedOutLabel>Corrodé</ArmorBaneDamage.injuryProps.destroyedOutLabel>
+
+  <!-- EN: armor bane -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <ArmorBaneDamage.label>fléau des armures</ArmorBaneDamage.label>
+
+  <!-- EN: armor bane -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <ArmorBaneDamage.labelNoun>fléau des armures</ArmorBaneDamage.labelNoun>
+
+  <!-- EN: An armor bane. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <ArmorBaneDamage.description>Une blessure provoquée par le fléau des armures.</ArmorBaneDamage.description>
+
+  <!-- EN: {0} in the {1} -->
+  <!-- Contexte: HediffDef : nom joli (journal de soins) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <WitheringDamage.labelNounPretty>{0} - {1}</WitheringDamage.labelNounPretty>
+
+  <!-- EN: bandaged -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <WitheringDamage.comps.HediffComp_TendDuration.labelTendedWell>bandé</WitheringDamage.comps.HediffComp_TendDuration.labelTendedWell>
+
+  <!-- EN: tended -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <WitheringDamage.comps.HediffComp_TendDuration.labelTendedWellInner>soignée</WitheringDamage.comps.HediffComp_TendDuration.labelTendedWellInner>
+
+  <!-- EN: tended -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vgeneticse) : à relire -->
+  <WitheringDamage.comps.HediffComp_TendDuration.labelSolidTendedWell>soigné</WitheringDamage.comps.HediffComp_TendDuration.labelSolidTendedWell>
+
+  <!-- EN: withered scar -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <WitheringDamage.comps.HediffComp_GetsPermanent.permanentLabel>cicatrice flétrie</WitheringDamage.comps.HediffComp_GetsPermanent.permanentLabel>
+
+  <!-- EN: Withered off -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <WitheringDamage.injuryProps.destroyedLabel>Flétri</WitheringDamage.injuryProps.destroyedLabel>
+
+  <!-- EN: Withered away -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <WitheringDamage.injuryProps.destroyedOutLabel>Dépéri</WitheringDamage.injuryProps.destroyedOutLabel>
+
+  <!-- EN: wither -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <WitheringDamage.label>flétrissement</WitheringDamage.label>
+
+  <!-- EN: wither -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <WitheringDamage.labelNoun>flétrissement</WitheringDamage.labelNoun>
+
+  <!-- EN: An withering damage. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <WitheringDamage.description>Une blessure provoquée par le flétrissement.</WitheringDamage.description>
+
+  <!-- EN: {0} in the {1} -->
+  <!-- Contexte: HediffDef : nom joli (journal de soins) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FireArmorBane.labelNounPretty>{0} - {1}</FireArmorBane.labelNounPretty>
+
+  <!-- EN: bandaged -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <FireArmorBane.comps.HediffComp_TendDuration.labelTendedWell>bandé</FireArmorBane.comps.HediffComp_TendDuration.labelTendedWell>
+
+  <!-- EN: tended -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <FireArmorBane.comps.HediffComp_TendDuration.labelTendedWellInner>soignée</FireArmorBane.comps.HediffComp_TendDuration.labelTendedWellInner>
+
+  <!-- EN: tended -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vgeneticse) : à relire -->
+  <FireArmorBane.comps.HediffComp_TendDuration.labelSolidTendedWell>soigné</FireArmorBane.comps.HediffComp_TendDuration.labelSolidTendedWell>
+
+  <!-- EN: severe burn scar -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <FireArmorBane.comps.HediffComp_GetsPermanent.permanentLabel>cicatrice de brûlure grave</FireArmorBane.comps.HediffComp_GetsPermanent.permanentLabel>
+
+  <!-- EN: Burned off -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <FireArmorBane.injuryProps.destroyedLabel>Brûlé</FireArmorBane.injuryProps.destroyedLabel>
+
+  <!-- EN: Burned away -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <FireArmorBane.injuryProps.destroyedOutLabel>Réduit en cendres</FireArmorBane.injuryProps.destroyedOutLabel>
+
+  <!-- EN: heat armor down -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FireArmorBane.label>protection thermique réduite</FireArmorBane.label>
+
+  <!-- EN: heat armor bane -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FireArmorBane.labelNoun>fléau thermique</FireArmorBane.labelNoun>
+
+  <!-- EN: A fire vulnerability. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FireArmorBane.description>Une vulnérabilité au feu.</FireArmorBane.description>
+
+  <!-- EN: shadow walker cloak -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <ShadowCloakz.label>cape du marcheur de l'ombre</ShadowCloakz.label>
+
+  <!-- EN: A technique that renders the user invisible, all while boosting melee damage significantly. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <ShadowCloakz.description>Une technique qui rend l'utilisateur invisible, tout en augmentant considérablement les dégâts infligés au corps à corps.</ShadowCloakz.description>
+
+  <!-- EN: shadow walker cloak -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <ShadowCloakz.labelNoun>TODO</ShadowCloakz.labelNoun>
+
+  <!-- EN: chi corruption -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <ChiCorruption.label>corruption du chi</ChiCorruption.label>
+
+  <!-- EN: A vile energy that can take hold of any sentient beings, be it humanoids or machines, where it can slowly weaken them and slowly inflict damage over time. All of this was possible by allowing the corrupted chi to rampage violently inside the target without regards of their well being. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <ChiCorruption.description>Une énergie pervertie capable d'infecter aussi bien les êtres conscients que les machines. Le chi corrompu se déchaîne dans sa cible, l'affaiblit progressivement et lui inflige des blessures de plus en plus graves.</ChiCorruption.description>
+
+  <!-- EN: minor -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <ChiCorruption.stages.minor.label>légère</ChiCorruption.stages.minor.label>
+
+  <!-- EN: moderate -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <ChiCorruption.stages.moderate.label>modérée</ChiCorruption.stages.moderate.label>
+
+  <!-- EN: major -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <ChiCorruption.stages.major.label>grave</ChiCorruption.stages.major.label>
+
+  <!-- EN: serious -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <ChiCorruption.stages.serious.label>critique</ChiCorruption.stages.serious.label>
+
+  <!-- EN: chi corruption -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <ChiCorruption.labelNoun>TODO</ChiCorruption.labelNoun>
+
+  <!-- EN: {0} in the {1} -->
+  <!-- Contexte: HediffDef : nom joli (journal de soins) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <CorruptChi.labelNounPretty>{0} - {1}</CorruptChi.labelNounPretty>
+
+  <!-- EN: corrupt chi -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <CorruptChi.label>chi corrompu</CorruptChi.label>
+
+  <!-- EN: A severe injury caused by corrupted chi. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <CorruptChi.description>Une blessure grave causée par du chi corrompu.</CorruptChi.description>
+
+  <!-- EN: bandaged -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <CorruptChi.comps.HediffComp_TendDuration.labelTendedWell>bandé</CorruptChi.comps.HediffComp_TendDuration.labelTendedWell>
+
+  <!-- EN: tended -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <CorruptChi.comps.HediffComp_TendDuration.labelTendedWellInner>soignée</CorruptChi.comps.HediffComp_TendDuration.labelTendedWellInner>
+
+  <!-- EN: tended -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vgeneticse) : à relire -->
+  <CorruptChi.comps.HediffComp_TendDuration.labelSolidTendedWell>soigné</CorruptChi.comps.HediffComp_TendDuration.labelSolidTendedWell>
+
+  <!-- EN: corrupt chi scar -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <CorruptChi.comps.HediffComp_GetsPermanent.permanentLabel>cicatrice de chi corrompu</CorruptChi.comps.HediffComp_GetsPermanent.permanentLabel>
+
+  <!-- EN: Lost to rampaging chi -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <CorruptChi.injuryProps.destroyedLabel>Détruit par le chi déchaîné</CorruptChi.injuryProps.destroyedLabel>
+
+  <!-- EN: Lost to rampaging chi -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <CorruptChi.injuryProps.destroyedOutLabel>Détruit par le chi déchaîné</CorruptChi.injuryProps.destroyedOutLabel>
+
+  <!-- EN: corrupt chi -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <CorruptChi.labelNoun>TODO</CorruptChi.labelNoun>
+
+  <!-- EN: dark constitution -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DarkConstitution.label>constitution sombre</DarkConstitution.label>
+
+  <!-- EN: A natural condition only present from hunterphages. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <DarkConstitution.description>Une condition naturelle propre aux hunterphages.</DarkConstitution.description>
+
+  <!-- EN: dark constitution -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DarkConstitution.labelNoun>TODO</DarkConstitution.labelNoun>
+
+  <!-- EN: corrosive acid -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <CorrosiveAcid.label>acide corrosif</CorrosiveAcid.label>
+
+  <!-- EN: A lethal solution that slowly eats away at any target, while lowering their move speed and manipulation over time. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <CorrosiveAcid.description>Un acide mortel qui ronge lentement sa cible et réduit progressivement sa vitesse de déplacement ainsi que sa capacité de manipulation.</CorrosiveAcid.description>
+
+  <!-- EN: minor -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <CorrosiveAcid.stages.minor.label>léger</CorrosiveAcid.stages.minor.label>
+
+  <!-- EN: moderate -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <CorrosiveAcid.stages.moderate.label>modéré</CorrosiveAcid.stages.moderate.label>
+
+  <!-- EN: major -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <CorrosiveAcid.stages.major.label>grave</CorrosiveAcid.stages.major.label>
+
+  <!-- EN: corrosive acid -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <CorrosiveAcid.labelNoun>TODO</CorrosiveAcid.labelNoun>
+
+  <!-- EN: {0} in the {1} -->
+  <!-- Contexte: HediffDef : nom joli (journal de soins) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <CorrosiveDamage.labelNounPretty>{0} - {1}</CorrosiveDamage.labelNounPretty>
+
+  <!-- EN: corrosive damage -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <CorrosiveDamage.label>dégâts corrosifs</CorrosiveDamage.label>
+
+  <!-- EN: A severe injury caused by corrosive acid. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <CorrosiveDamage.description>Blessure grave causée par un acide corrosif.</CorrosiveDamage.description>
+
+  <!-- EN: bandaged -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <CorrosiveDamage.comps.HediffComp_TendDuration.labelTendedWell>bandé</CorrosiveDamage.comps.HediffComp_TendDuration.labelTendedWell>
+
+  <!-- EN: tended -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <CorrosiveDamage.comps.HediffComp_TendDuration.labelTendedWellInner>soignée</CorrosiveDamage.comps.HediffComp_TendDuration.labelTendedWellInner>
+
+  <!-- EN: tended -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vgeneticse) : à relire -->
+  <CorrosiveDamage.comps.HediffComp_TendDuration.labelSolidTendedWell>soigné</CorrosiveDamage.comps.HediffComp_TendDuration.labelSolidTendedWell>
+
+  <!-- EN: acid scar -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <CorrosiveDamage.comps.HediffComp_GetsPermanent.permanentLabel>cicatrice d'acide</CorrosiveDamage.comps.HediffComp_GetsPermanent.permanentLabel>
+
+  <!-- EN: Lost to corrosive acid -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <CorrosiveDamage.injuryProps.destroyedLabel>Détruit par un acide corrosif</CorrosiveDamage.injuryProps.destroyedLabel>
+
+  <!-- EN: Lost to corrosive acid -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <CorrosiveDamage.injuryProps.destroyedOutLabel>Détruit par un acide corrosif</CorrosiveDamage.injuryProps.destroyedOutLabel>
+
+  <!-- EN: corrosive damage -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <CorrosiveDamage.labelNoun>TODO</CorrosiveDamage.labelNoun>
+
+  <!-- EN: phantom of death -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <PhantomOfDeath.label>fantôme de la mort</PhantomOfDeath.label>
+
+  <!-- EN: A powerful aura containing the essence of death. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <PhantomOfDeath.description>Une aura puissante renfermant l'essence même de la mort.</PhantomOfDeath.description>
+
+  <!-- EN: death impact -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <PhantomOfDeath.comps.HediffComp_VerbGiver.tools.death_impact.label>impact de la mort</PhantomOfDeath.comps.HediffComp_VerbGiver.tools.death_impact.label>
+
+  <!-- EN: phantom of death -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <PhantomOfDeath.labelNoun>TODO</PhantomOfDeath.labelNoun>
+
+  <!-- EN: Instant kill -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <InstantDeath.label>mort instantanée</InstantDeath.label>
+
+  <!-- EN: Death. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <InstantDeath.description>Mort.</InstantDeath.description>
+
+  <!-- EN: Instant kill -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <InstantDeath.labelNoun>TODO</InstantDeath.labelNoun>
+
+  <!-- EN: Stake Driver Gloves -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <StakeDriverGloves.label>gants à enfonce-pieux</StakeDriverGloves.label>
+
+  <!-- EN: Some effects after wearing a pair of stake driver gloves. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <StakeDriverGloves.description>Les gants à enfonce-pieux permettent des attaques de mêlée dévastatrices, mais réduisent légèrement la manipulation.</StakeDriverGloves.description>
+
+  <!-- EN: stake driver -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <StakeDriverGloves.comps.HediffComp_VerbGiver.tools.stake_driver.label>enfonce-pieux</StakeDriverGloves.comps.HediffComp_VerbGiver.tools.stake_driver.label>
+
+  <!-- EN: Stake Driver Gloves -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <StakeDriverGloves.labelNoun>TODO</StakeDriverGloves.labelNoun>
+
+  <!-- EN: Shadow Walker Coat -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <ShadowWalkerCoat.label>manteau de marcheur de l'ombre</ShadowWalkerCoat.label>
+
+  <!-- EN: Some effects after wearing a shadow walker coat. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <ShadowWalkerCoat.description>Le manteau de marcheur de l'ombre augmente légèrement le déplacement et la manipulation.</ShadowWalkerCoat.description>
+
+  <!-- EN: Shadow Walker Coat -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <ShadowWalkerCoat.labelNoun>TODO</ShadowWalkerCoat.labelNoun>
+
+  <!-- EN: Shadow Walker Feathered Coat -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <ShadowWalkerFeatheredCoat.label>manteau à plumes de marcheur de l'ombre</ShadowWalkerFeatheredCoat.label>
+
+  <!-- EN: Some effects after wearing a shadow walker feathered coat. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <ShadowWalkerFeatheredCoat.description>Le manteau à plumes de marcheur de l'ombre augmente le déplacement et améliore légèrement la manipulation.</ShadowWalkerFeatheredCoat.description>
+
+  <!-- EN: Shadow Walker Feathered Coat -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <ShadowWalkerFeatheredCoat.labelNoun>TODO</ShadowWalkerFeatheredCoat.labelNoun>
+
+  <!-- EN: Shadow Guards -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <ShadowGuards.label>gantelets d'ombre</ShadowGuards.label>
+
+  <!-- EN: Some effects after wearing a pair of shadow guards. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <ShadowGuards.description>Les gantelets d'ombre augmentent légèrement la manipulation.</ShadowGuards.description>
+
+  <!-- EN: Shadow Guards -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <ShadowGuards.labelNoun>TODO</ShadowGuards.labelNoun>
+
+  <!-- EN: Shadow Stubs -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <ShadowStubs.label>bottes d'ombre</ShadowStubs.label>
+
+  <!-- EN: Some effects after wearing a pair of shadow stubs. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <ShadowStubs.description>Les bottes d'ombre augmentent légèrement le déplacement et la manipulation.</ShadowStubs.description>
+
+  <!-- EN: Shadow Stubs -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <ShadowStubs.labelNoun>TODO</ShadowStubs.labelNoun>
+
+  <!-- EN: Rogue Hood -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <RogueHood.label>capuche de brigand</RogueHood.label>
+
+  <!-- EN: Some effects after wearing a rogue hood. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <RogueHood.description>La capuche de brigand augmente légèrement la conscience.</RogueHood.description>
+
+  <!-- EN: Rogue Hood -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <RogueHood.labelNoun>TODO</RogueHood.labelNoun>
+
+  <!-- EN: Phantom Hood -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <PhantomHood.label>capuche fantôme</PhantomHood.label>
+
+  <!-- EN: Some effects after wearing a phantom hood. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <PhantomHood.description>La capuche fantôme augmente légèrement la vue et la conscience.</PhantomHood.description>
+
+  <!-- EN: Phantom Hood -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <PhantomHood.labelNoun>TODO</PhantomHood.labelNoun>
+
+  <!-- EN: Crow Feathered Hood -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <CrowFeatheredHood.label>capuche à plumes de corbeau</CrowFeatheredHood.label>
+
+  <!-- EN: Some effects after wearing a crow feathered hood. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <CrowFeatheredHood.description>La capuche à plumes de corbeau augmente légèrement la conscience et améliore le développement de l'immunité.</CrowFeatheredHood.description>
+
+  <!-- EN: Crow Feathered Hood -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <CrowFeatheredHood.labelNoun>TODO</CrowFeatheredHood.labelNoun>
+
+</LanguageData>

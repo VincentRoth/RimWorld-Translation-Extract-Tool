@@ -1,0 +1,491 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: blunderbuss -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <Gun_Blunderbuss.label>tromblon</Gun_Blunderbuss.label>
+
+  <!-- EN: One of the earlier shotgun used by the pirates of old, now used by hunterphages as a tool for short-range slaughter. Like standard shotguns, it can fire five pellets simultaneously and can inflict decent amounts of damage.\n\nDesigns for these weapons were obviously originated by the humans, but the hunters workshop modified these weapons for the covenant's convience, allowing these firearms to have a low chance to inflict tremendous amounts of damage in a single hit. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_Blunderbuss.description>L'une des premières armes dispersantes utilisées par les pirates d'autrefois, désormais adoptée par les hunterphages pour les massacres à courte portée. Comme les fusils à pompe classiques, elle tire simultanément cinq plombs et inflige des dégâts considérables.\n\nCes armes ont bien sûr été conçues à l'origine par les humains, mais l'atelier des chasseurs les a modifiées pour les besoins du Pacte : elles ont une faible chance d'infliger des dégâts considérables en un seul coup.</Gun_Blunderbuss.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Gun_Blunderbuss.tools.stock.label>crosse</Gun_Blunderbuss.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Gun_Blunderbuss.tools.barrel.label>canon</Gun_Blunderbuss.tools.barrel.label>
+
+  <!-- EN: blunderbuss -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <Gun_Blunderbuss.verbs.Verb_Shoot.label>tromblon</Gun_Blunderbuss.verbs.Verb_Shoot.label>
+
+  <!-- EN: Flintlock pellet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Bullet_Blunderbuss.label>plomb de tromblon</Bullet_Blunderbuss.label>
+
+  <!-- EN: blunderbuss long gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <Gun_BlunderbussLongGun.label>tromblon à canon long</Gun_BlunderbussLongGun.label>
+
+  <!-- EN: A long gun version of the blunderbuss, although inferior to the regular flintlock long gun in terms of range, it is the only firearm in its class that can fire multiple pellets in short to medium range.\n\nDesigns for these weapons were obviously originated by the humans, but the hunters workshop modified these weapons for the covenant's convience, allowing these firearms to have a low chance to inflict tremendous amounts of damage in a single hit. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_BlunderbussLongGun.description>Une version à canon long du tromblon. Moins performante en portée que le fusil long à silex, c'est la seule arme à feu de sa catégorie capable de tirer plusieurs plombs à courte et moyenne portée.\n\nCes armes ont bien sûr été conçues à l'origine par les humains, mais l'atelier des chasseurs les a modifiées pour les besoins du Pacte : elles ont une faible chance d'infliger des dégâts considérables en un seul coup.</Gun_BlunderbussLongGun.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Gun_BlunderbussLongGun.tools.stock.label>crosse</Gun_BlunderbussLongGun.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Gun_BlunderbussLongGun.tools.barrel.label>canon</Gun_BlunderbussLongGun.tools.barrel.label>
+
+  <!-- EN: blunderbuss long gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <Gun_BlunderbussLongGun.verbs.Verb_Shoot.label>tromblon à canon long</Gun_BlunderbussLongGun.verbs.Verb_Shoot.label>
+
+  <!-- EN: Flintlock pellet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Bullet_BlunderbussLongGun.label>plomb de tromblon</Bullet_BlunderbussLongGun.label>
+
+  <!-- EN: flintlock rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <Gun_FlintlockRifle.label>fusil à silex</Gun_FlintlockRifle.label>
+
+  <!-- EN: One of the earliest firearm ever created, and a reliable firearm to bring in both hunting and colony defense.\n\nDesigns for these weapons were obviously originated by the humans, but the hunters workshop modified these weapons for the covenant's convience, allowing these firearms to have a low chance to inflict tremendous amounts of damage in a single hit. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_FlintlockRifle.description>L'une des toutes premières armes à feu jamais créées, et une arme fiable tant pour la chasse que pour la défense de la colonie.\n\nCes armes ont bien sûr été conçues à l'origine par les humains, mais l'atelier des chasseurs les a modifiées pour les besoins du Pacte : elles ont une faible chance d'infliger des dégâts considérables en un seul coup.</Gun_FlintlockRifle.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Gun_FlintlockRifle.tools.stock.label>crosse</Gun_FlintlockRifle.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Gun_FlintlockRifle.tools.barrel.label>canon</Gun_FlintlockRifle.tools.barrel.label>
+
+  <!-- EN: flintlock rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Gun_FlintlockRifle.verbs.Verb_Shoot.label>fusil à silex</Gun_FlintlockRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: flintlock bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Bullet_FlintlockBasic.label>balle pour arme à silex</Bullet_FlintlockBasic.label>
+
+  <!-- EN: flintlock long gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <Gun_FlintlockLongGun.label>fusil long à silex</Gun_FlintlockLongGun.label>
+
+  <!-- EN: A longer-ranged flintlock long gun used in large defensive fortresses. It possess better range and an improved damage, though in exchange, it takes a longer time than normal to fire a bullet in regular intervals.\n\nDesigns for these weapons were obviously originated by the humans, but the hunters workshop modified these weapons for the covenant's convience, allowing these firearms to have a low chance to inflict tremendous amounts of damage in a single hit. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_FlintlockLongGun.description>Un fusil long à silex de plus grande portée, utilisé dans les grandes forteresses défensives. Il a une meilleure portée et inflige plus de dégâts, mais il tire plus lentement que la normale.\n\nCes armes ont bien sûr été conçues à l'origine par les humains, mais l'atelier des chasseurs les a modifiées pour les besoins du Pacte : elles ont une faible chance d'infliger des dégâts considérables en un seul coup.</Gun_FlintlockLongGun.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Gun_FlintlockLongGun.tools.stock.label>crosse</Gun_FlintlockLongGun.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Gun_FlintlockLongGun.tools.barrel.label>canon</Gun_FlintlockLongGun.tools.barrel.label>
+
+  <!-- EN: flintlock long gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Gun_FlintlockLongGun.verbs.Verb_Shoot.label>fusil long à silex</Gun_FlintlockLongGun.verbs.Verb_Shoot.label>
+
+  <!-- EN: flintlock bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Bullet_FlintlockLongGun.label>balle pour arme à silex</Bullet_FlintlockLongGun.label>
+
+  <!-- EN: percussion rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Gun_PercussionRifle.label>fusil à percussion</Gun_PercussionRifle.label>
+
+  <!-- EN: An upgraded version of the flintlock firearms, which uses percussion caps to ignite the blackpowder inside the chamber. Thanks to the gun barrel's pentagon rifling, the projectile can travel in an even longer distance, and penetrate even the toughest armors.\n\nDesigns for these weapons were obviously originated by the humans, but the hunters workshop modified these weapons for the covenant's convience, allowing these firearms to have a low chance to inflict tremendous amounts of damage in a single hit. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_PercussionRifle.description>Une version améliorée des armes à silex, qui utilise des capsules à percussion pour enflammer la poudre noire dans la chambre. Grâce aux rayures pentagonales du canon, le projectile porte encore plus loin et perce même les armures les plus résistantes.\n\nCes armes ont bien sûr été conçues à l'origine par les humains, mais l'atelier des chasseurs les a modifiées pour les besoins du Pacte : elles ont une faible chance d'infliger des dégâts considérables en un seul coup.</Gun_PercussionRifle.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Gun_PercussionRifle.tools.stock.label>crosse</Gun_PercussionRifle.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Gun_PercussionRifle.tools.barrel.label>canon</Gun_PercussionRifle.tools.barrel.label>
+
+  <!-- EN: percussion rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Gun_PercussionRifle.verbs.Verb_Shoot.label>fusil à percussion</Gun_PercussionRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: sharp bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <Bullet_PercussionBasic.label>balle perforante</Bullet_PercussionBasic.label>
+
+  <!-- EN: percussion long gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <Gun_PercussionLongGun.label>fusil long à percussion</Gun_PercussionLongGun.label>
+
+  <!-- EN: A long gun version of the percussion rifle, which possess longer range and better armor penetration.\n\nDesigns for these weapons were obviously originated by the humans, but the hunters workshop modified these weapons for the covenant's convience, allowing these firearms to have a low chance to inflict tremendous amounts of damage in a single hit. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_PercussionLongGun.description>Une version à canon long du fusil à percussion, avec une plus grande portée et une meilleure pénétration d'armure.\n\nCes armes ont bien sûr été conçues à l'origine par les humains, mais l'atelier des chasseurs les a modifiées pour les besoins du Pacte : elles ont une faible chance d'infliger des dégâts considérables en un seul coup.</Gun_PercussionLongGun.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Gun_PercussionLongGun.tools.stock.label>crosse</Gun_PercussionLongGun.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Gun_PercussionLongGun.tools.barrel.label>canon</Gun_PercussionLongGun.tools.barrel.label>
+
+  <!-- EN: percussion long gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <Gun_PercussionLongGun.verbs.Verb_Shoot.label>fusil long à percussion</Gun_PercussionLongGun.verbs.Verb_Shoot.label>
+
+  <!-- EN: sharp bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <Bullet_PercussionLongGun.label>balle perforante</Bullet_PercussionLongGun.label>
+
+  <!-- EN: scoped percussion long gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <Gun_ScopedPercussionLongGun.label>fusil long à percussion avec lunette</Gun_ScopedPercussionLongGun.label>
+
+  <!-- EN: A long gun version of the percussion rifle, which possess longer range and better armor penetration, and now outfitted with a scope which offers the wielder with increased ranged weapon accuracy.\n\nDesigns for these weapons were obviously originated by the humans, but the hunters workshop modified these weapons for the covenant's convience, allowing these firearms to have a low chance to inflict tremendous amounts of damage in a single hit. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_ScopedPercussionLongGun.description>Une version à canon long du fusil à percussion, avec une plus grande portée et une meilleure pénétration d'armure, désormais équipée d'une lunette qui améliore la précision à distance.\n\nCes armes ont bien sûr été conçues à l'origine par les humains, mais l'atelier des chasseurs les a modifiées pour les besoins du Pacte : elles ont une faible chance d'infliger des dégâts considérables en un seul coup.</Gun_ScopedPercussionLongGun.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Gun_ScopedPercussionLongGun.tools.stock.label>crosse</Gun_ScopedPercussionLongGun.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Gun_ScopedPercussionLongGun.tools.barrel.label>canon</Gun_ScopedPercussionLongGun.tools.barrel.label>
+
+  <!-- EN: scoped percussion long gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <Gun_ScopedPercussionLongGun.verbs.Verb_Shoot.label>fusil long à percussion avec lunette</Gun_ScopedPercussionLongGun.verbs.Verb_Shoot.label>
+
+  <!-- EN: revolving rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <Gun_RevolvingRifle.label>fusil à barillet</Gun_RevolvingRifle.label>
+
+  <!-- EN: A single-action percussion revolving rifle. Thanks to its cylinder, the rifle can fire 5 sharp bullets in a consistent pace, and has a viable armor penetration.\n\nDesigns for these weapons were obviously originated by the humans, but the hunters workshop modified these weapons for the covenant's convience, allowing these firearms to have a low chance to inflict tremendous amounts of damage in a single hit. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_RevolvingRifle.description>Un fusil à barillet à percussion et à simple action. Grâce à son barillet, il tire 5 balles acérées à un rythme régulier, avec une bonne pénétration d'armure.\n\nCes armes ont bien sûr été conçues à l'origine par les humains, mais l'atelier des chasseurs les a modifiées pour les besoins du Pacte : elles ont une faible chance d'infliger des dégâts considérables en un seul coup.</Gun_RevolvingRifle.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Gun_RevolvingRifle.tools.stock.label>crosse</Gun_RevolvingRifle.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Gun_RevolvingRifle.tools.barrel.label>canon</Gun_RevolvingRifle.tools.barrel.label>
+
+  <!-- EN: revolving rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Gun_RevolvingRifle.verbs.Verb_Shoot.label>fusil à barillet</Gun_RevolvingRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: sharp bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <Bullet_RevolverTypeBasic.label>balle perforante</Bullet_RevolverTypeBasic.label>
+
+  <!-- EN: revolving long gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <Gun_RevolvingLongGun.label>fusil long à barillet</Gun_RevolvingLongGun.label>
+
+  <!-- EN: A long gun version of the revolving rifle. The revolving long gun possess a slow fire rate but compensates with better accuracy with each hit.\n\nDesigns for these weapons were obviously originated by the humans, but the hunters workshop modified these weapons for the covenant's convience, allowing these firearms to have a low chance to inflict tremendous amounts of damage in a single hit. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_RevolvingLongGun.description>Une version à canon long du fusil à barillet. Sa cadence de tir est lente, mais chaque tir est plus précis.\n\nCes armes ont bien sûr été conçues à l'origine par les humains, mais l'atelier des chasseurs les a modifiées pour les besoins du Pacte : elles ont une faible chance d'infliger des dégâts considérables en un seul coup.</Gun_RevolvingLongGun.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Gun_RevolvingLongGun.tools.stock.label>crosse</Gun_RevolvingLongGun.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Gun_RevolvingLongGun.tools.barrel.label>canon</Gun_RevolvingLongGun.tools.barrel.label>
+
+  <!-- EN: revolving long gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Gun_RevolvingLongGun.verbs.Verb_Shoot.label>fusil long à barillet</Gun_RevolvingLongGun.verbs.Verb_Shoot.label>
+
+  <!-- EN: sharp bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <Bullet_RevolverLongGun.label>balle perforante</Bullet_RevolverLongGun.label>
+
+  <!-- EN: scoped revolving long gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <Gun_ScopedRevolvingLongGun.label>fusil long à barillet avec lunette</Gun_ScopedRevolvingLongGun.label>
+
+  <!-- EN: A long gun version of the revolving rifle. The revolving long gun possess a slow fire rate but compensates with better accuracy with each hit, and now outfited with a scope which further increases the weapon's accuracy.\n\nDesigns for these weapons were obviously originated by the humans, but the hunters workshop modified these weapons for the covenant's convience, allowing these firearms to have a low chance to inflict tremendous amounts of damage in a single hit. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_ScopedRevolvingLongGun.description>Une version à canon long du fusil à barillet. Sa cadence de tir est lente, mais chaque tir est plus précis, et une lunette améliore encore sa précision.\n\nCes armes ont bien sûr été conçues à l'origine par les humains, mais l'atelier des chasseurs les a modifiées pour les besoins du Pacte : elles ont une faible chance d'infliger des dégâts considérables en un seul coup.</Gun_ScopedRevolvingLongGun.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Gun_ScopedRevolvingLongGun.tools.stock.label>crosse</Gun_ScopedRevolvingLongGun.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Gun_ScopedRevolvingLongGun.tools.barrel.label>canon</Gun_ScopedRevolvingLongGun.tools.barrel.label>
+
+  <!-- EN: scoped revolving long gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <Gun_ScopedRevolvingLongGun.verbs.Verb_Shoot.label>fusil long à barillet avec lunette</Gun_ScopedRevolvingLongGun.verbs.Verb_Shoot.label>
+
+  <!-- EN: frontier revolver -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <Gun_FrontierRevolver.label>revolver de la frontière</Gun_FrontierRevolver.label>
+
+  <!-- EN: An ancient but reliable single-action percussion revolver found in the holsters of numerous settlers throughout the rim. Unlike the rest of the revolver-type firearms, the frontier revolver has a slightly faster fire rate, a slightly lower warm-up time, and each shot packs a mean punch.\n\nDesigns for these weapons were obviously originated by the humans, but the hunters workshop modified these weapons for the covenant's convience, allowing these firearms to have a low chance to inflict tremendous amounts of damage in a single hit. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_FrontierRevolver.description>Un revolver à percussion et à simple action, ancien mais fiable, présent dans l'étui de nombreux colons des mondes périphériques. Contrairement aux autres revolvers, il tire un peu plus vite, se prépare un peu plus rapidement, et chaque tir fait mal.\n\nCes armes ont bien sûr été conçues à l'origine par les humains, mais l'atelier des chasseurs les a modifiées pour les besoins du Pacte : elles ont une faible chance d'infliger des dégâts considérables en un seul coup.</Gun_FrontierRevolver.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Gun_FrontierRevolver.tools.stock.label>crosse</Gun_FrontierRevolver.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Gun_FrontierRevolver.tools.barrel.label>canon</Gun_FrontierRevolver.tools.barrel.label>
+
+  <!-- EN: frontier revolver -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Gun_FrontierRevolver.verbs.Verb_Shoot.label>revolver de la frontière</Gun_FrontierRevolver.verbs.Verb_Shoot.label>
+
+  <!-- EN: revolver bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <Bullet_RevolverFrontier.label>balle de revolver</Bullet_RevolverFrontier.label>
+
+  <!-- EN: hunters flame sprayer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <Gun_HuntersFlamesprayer.label>lance-flammes des chasseurs</Gun_HuntersFlamesprayer.label>
+
+  <!-- EN: A hand-held flame thrower that was used to burn insect hives and sangophages. Regardless of its size, this mini flamer can spread a sea of inferno at short range, and it can do so in a matter of seconds. A perfect weapon to use in kill boxes by funneling enemies in a tight corridor, and blasting them once they reach the exit. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_HuntersFlamesprayer.description>Un lance-flammes portatif conçu pour brûler les ruches d'insectes et les sanguophages. Malgré sa petite taille, il peut déclencher en quelques secondes un véritable brasier à courte portée. Il est idéal dans les couloirs défensifs, où les ennemis regroupés ne peuvent échapper aux flammes.</Gun_HuntersFlamesprayer.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Gun_HuntersFlamesprayer.tools.stock.label>crosse</Gun_HuntersFlamesprayer.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Gun_HuntersFlamesprayer.tools.barrel.label>canon</Gun_HuntersFlamesprayer.tools.barrel.label>
+
+  <!-- EN: hunters flame sprayer -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Gun_HuntersFlamesprayer.verbs.Verb_SpewFire.label>lance-flammes des chasseurs</Gun_HuntersFlamesprayer.verbs.Verb_SpewFire.label>
+
+  <!-- EN: six barrel magnum -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <Gun_SixBarrelMagnum.label>magnum à six canons</Gun_SixBarrelMagnum.label>
+
+  <!-- EN: A bizarre piece of firearm with 6 gun barrels placed in a revolver-like manner. Besides the bizarre design, the weapon functions the same as a revolver in terms of firing and reloading, and can inflict devastating amounts of damage from close to medium range. Such a weapon was believed to be used to hunt witches.\n\nDesigns for these weapons were obviously originated by the humans, but the hunters workshop modified these weapons for the covenant's convience, allowing these firearms to have a low chance to inflict tremendous amounts of damage in a single hit. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_SixBarrelMagnum.description>Une étrange arme à feu dont les 6 canons sont disposés comme le barillet d'un revolver. Malgré son allure bizarre, elle tire et se recharge comme un revolver, et inflige des dégâts dévastateurs à courte et moyenne portée. On pense qu'elle servait à chasser les sorcières.\n\nCes armes ont bien sûr été conçues à l'origine par les humains, mais l'atelier des chasseurs les a modifiées pour les besoins du Pacte : elles ont une faible chance d'infliger des dégâts considérables en un seul coup.</Gun_SixBarrelMagnum.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Gun_SixBarrelMagnum.tools.stock.label>crosse</Gun_SixBarrelMagnum.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Gun_SixBarrelMagnum.tools.barrel.label>canon</Gun_SixBarrelMagnum.tools.barrel.label>
+
+  <!-- EN: six barrel magnum -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Gun_SixBarrelMagnum.verbs.Verb_Shoot.label>magnum à six canons</Gun_SixBarrelMagnum.verbs.Verb_Shoot.label>
+
+  <!-- EN: magnum bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Bullet_SixBarrelz.label>balle de magnum</Bullet_SixBarrelz.label>
+
+  <!-- EN: turret magnum -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Gun_TurretMagnum.label>tourelle magnum</Gun_TurretMagnum.label>
+
+  <!-- EN: A medium-ranged small arms that fires ten shots in a single exchange. The ability to fire ten times were made possible due to the design of its cylinder which was disc shaped, and its circumference is where the bullets are loaded.\n\nDesigns for these weapons were obviously originated by the humans, but the hunters workshop modified these weapons for the covenant's convience, allowing these firearms to have a low chance to inflict tremendous amounts of damage in a single hit. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_TurretMagnum.description>Une arme de poing de moyenne portée qui tire dix coups d'affilée. Cette cadence est due à son barillet en forme de disque, dont les balles sont chargées sur la circonférence.\n\nCes armes ont bien sûr été conçues à l'origine par les humains, mais l'atelier des chasseurs les a modifiées pour les besoins du Pacte : elles ont une faible chance d'infliger des dégâts considérables en un seul coup.</Gun_TurretMagnum.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Gun_TurretMagnum.tools.stock.label>crosse</Gun_TurretMagnum.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Gun_TurretMagnum.tools.barrel.label>canon</Gun_TurretMagnum.tools.barrel.label>
+
+  <!-- EN: turret magnum -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <Gun_TurretMagnum.verbs.Verb_Shoot.label>tourelle magnum</Gun_TurretMagnum.verbs.Verb_Shoot.label>
+
+  <!-- EN: magnum bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Bullet_TenBarrelz.label>balle de magnum</Bullet_TenBarrelz.label>
+
+  <!-- EN: enouy revolver -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <Gun_EnouyRevolver.label>revolver Enouy</Gun_EnouyRevolver.label>
+
+  <!-- EN: A variant of the traditional revolver with 8 revolver cylinders joined together in a revolver-like manner, allowing for faster reload speed by rotating the empty revolver cylinder with the other cylinder.\n\nDesigns for these weapons were obviously originated by the humans, but the hunters workshop modified these weapons for the covenant's convience, allowing these firearms to have a low chance to inflict tremendous amounts of damage in a single hit. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_EnouyRevolver.description>Une variante du revolver classique dont 8 barillets sont assemblés comme ceux d'un revolver : en faisant tourner le barillet vide pour passer au suivant, l'arme se recharge plus vite.\n\nCes armes ont bien sûr été conçues à l'origine par les humains, mais l'atelier des chasseurs les a modifiées pour les besoins du Pacte : elles ont une faible chance d'infliger des dégâts considérables en un seul coup.</Gun_EnouyRevolver.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Gun_EnouyRevolver.tools.stock.label>crosse</Gun_EnouyRevolver.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Gun_EnouyRevolver.tools.barrel.label>canon</Gun_EnouyRevolver.tools.barrel.label>
+
+  <!-- EN: enouy revolver -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Gun_EnouyRevolver.verbs.Verb_Shoot.label>revolver Enouy</Gun_EnouyRevolver.verbs.Verb_Shoot.label>
+
+  <!-- EN: volley rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <Gun_VolleyRifle.label>fusil à salve</Gun_VolleyRifle.label>
+
+  <!-- EN: An exotic rifle, and an alternative for the blunderbuss. The volley rifle is basically 7 rifled cylinders combined into one cylinder, where once fired at the same time, can reach the destined target with great accuracy and range.\n\nDesigns for these weapons were obviously originated by the humans, but the hunters workshop modified these weapons for the covenant's convience, allowing these firearms to have a low chance to inflict tremendous amounts of damage in a single hit. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_VolleyRifle.description>Un fusil exotique, autre choix que le tromblon. Le fusil à salve réunit 7 canons rayés en un seul bloc : tirés en même temps, ils atteignent leur cible avec une grande précision et une grande portée.\n\nCes armes ont bien sûr été conçues à l'origine par les humains, mais l'atelier des chasseurs les a modifiées pour les besoins du Pacte : elles ont une faible chance d'infliger des dégâts considérables en un seul coup.</Gun_VolleyRifle.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Gun_VolleyRifle.tools.stock.label>crosse</Gun_VolleyRifle.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Gun_VolleyRifle.tools.barrel.label>canon</Gun_VolleyRifle.tools.barrel.label>
+
+  <!-- EN: volley rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <Gun_VolleyRifle.verbs.Verb_Shoot.label>fusil à salve</Gun_VolleyRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: marauder cannon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <Gun_MarauderCannon.label>canon maraudeur</Gun_MarauderCannon.label>
+
+  <!-- EN: A hand held cannon that was once used in naval warships, now repurposed as a hand-held heavy weapon used by the powder keg hunters. It possess devastating firepower and incredible range, which allows the user to take-out groups of enemies at long distances. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_MarauderCannon.description>Un canon autrefois utilisé à bord des navires de guerre, puis transformé en arme lourde portative par les chasseurs Powder Keg. Sa puissance de feu dévastatrice et sa portée exceptionnelle permettent d'éliminer des groupes d'ennemis à longue distance.</Gun_MarauderCannon.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Gun_MarauderCannon.tools.barrel.label>canon</Gun_MarauderCannon.tools.barrel.label>
+
+  <!-- EN: marauder cannon -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Gun_MarauderCannon.verbs.Verb_Shoot.label>canon maraudeur</Gun_MarauderCannon.verbs.Verb_Shoot.label>
+
+  <!-- EN: cannon ball -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <Bullet_MarauderCannon.label>boulet de canon</Bullet_MarauderCannon.label>
+
+  <!-- EN: marauder gatling gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <Gun_MarauderGatling.label>mitrailleuse Gatling du maraudeur</Gun_MarauderGatling.label>
+
+  <!-- EN: A hand held, machine powered gatling gun wielded by the powder keg hunters. It is both bulky, heavy to use, and it relies on a chemfuel powered machine to fire 30 rounds of bullets against groups of enemies, but it does get the job done in providing crowd control and supressive fire againsts any enemies.\n\nDesigns for these weapons were obviously originated by the humans, but the hunters workshop modified these weapons for the covenant's convience, allowing these firearms to have a low chance to inflict tremendous amounts of damage in a single hit. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_MarauderGatling.description>Une mitrailleuse Gatling portative, actionnée par un mécanisme et maniée par les chasseurs Powder Keg. Encombrante et lourde, elle dépend d'un moteur au chemfuel pour tirer 30 balles sur des groupes d'ennemis, mais elle remplit son office : contrôle des foules et tir de suppression contre tous les ennemis.\n\nCes armes ont bien sûr été conçues à l'origine par les humains, mais l'atelier des chasseurs les a modifiées pour les besoins du Pacte : elles ont une faible chance d'infliger des dégâts considérables en un seul coup.</Gun_MarauderGatling.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Gun_MarauderGatling.tools.barrel.label>canon</Gun_MarauderGatling.tools.barrel.label>
+
+  <!-- EN: marauder gatling gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <Gun_MarauderGatling.verbs.Verb_Shoot.label>mitrailleuse Gatling du maraudeur</Gun_MarauderGatling.verbs.Verb_Shoot.label>
+
+  <!-- EN: gatling bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <Bullet_MarauderGatling.label>balle de mitrailleuse Gatling</Bullet_MarauderGatling.label>
+
+</LanguageData>

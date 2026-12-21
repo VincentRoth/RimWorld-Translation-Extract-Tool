@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Wood Ash -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <AYWoodAshDmg.label>Cendre de bois</AYWoodAshDmg.label>
+
+  <!-- EN: {0} has been killed. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <AYWoodAshDmg.deathMessage>{0} a été tu{PAWN_gender ? é : ée : é(e)}.</AYWoodAshDmg.deathMessage>
+
+</LanguageData>
