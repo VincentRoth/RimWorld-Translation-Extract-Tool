@@ -56,7 +56,8 @@ public static class StringsFiles
 
         var seen = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         var todo = new List<(string src, string rel)>();
-        foreach (var folder in mod.Folders)
+        // like the game: version folder before the root (see Extraction.LanguageFiles), conditional folders last
+        foreach (var folder in mod.Folders.Where(f => !mod.ConditionalFolders.Contains(f)).Reverse().Concat(mod.Folders.Where(mod.ConditionalFolders.Contains)).ToList())
         {
             var sdir = Path.Combine(folder, "Languages", "English", "Strings");
             if (!Directory.Exists(sdir)) continue;

@@ -71,7 +71,7 @@ function Fix-Text([string]$text) {
     # 3. Space before : ; ! ? (not for 10:30, ://, nor at the very start).
     $s = [regex]::Replace($s, '(?<=[!?])[   ]+(?=[!?])', '')                 # "? !" -> "?!"
     $s = [regex]::Replace($s, '(?<=[^\s!?;:])[   ]*(?=[;!?])', $nb)          # word; word! word? (first of a run)
-    $s = [regex]::Replace($s, '(?<=[^\s\d!?;:])[   ]*:(?!//)(?!\d\d)', ($nb + ':'))  # word: -> word :  (10:30 and {0}:00 untouched)
+    $s = [regex]::Replace($s, '(?<=[^\s\d!?;:])[   ]*:(?!//)(?!:)(?!\d\d)', ($nb + ':'))  # word: -> word :  (10:30 and {0}:00 untouched)
     $s = [regex]::Replace($s, '(?<=\d)[  ]+:', ($nb + ':'))                      # "3 :" keeps its space, as nbsp
     # 4. Non-breaking space before % after a number or a symbol ("25%", "{0}%" -> "25 %", "{0} %"); not "%%", "%s".
     $s = [regex]::Replace($s, ('(?<=[\d' + $mark + '])[ ' + [char]0x202F + ']*%(?![\w%])'), ($nb + '%'))

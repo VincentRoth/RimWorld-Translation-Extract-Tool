@@ -577,28 +577,69 @@ public sealed class Extraction
     public List<KeyedEntry> ExtractKeyed(ModMeta mod, Dictionary<string, List<string>> usages)
     {
         var res = new List<KeyedEntry>();
-        var seen = new HashSet<string>();
-        foreach (var folder in mod.Folders)
+        var index = new Dictionary<string, int>(StringComparer.Ordinal);   // key -> position in res
+        foreach (var (f, conditional, hidden) in LanguageFiles(mod, "Keyed", "*.xml"))
         {
-            var dir = Path.Combine(folder, "Languages", "English", "Keyed");
-            if (!Directory.Exists(dir)) continue;
-            foreach (var f in Directory.EnumerateFiles(dir, "*.xml", SearchOption.AllDirectories).OrderBy(x => x, StringComparer.OrdinalIgnoreCase))
+            try
             {
-                try
+                var d = new XmlDocument(); d.Load(f);
+                var inFile = new HashSet<string>(StringComparer.Ordinal);
+                foreach (var e in d.DocumentElement!.ChildNodes.OfType<XmlElement>())
                 {
-                    var d = new XmlDocument(); d.Load(f);
-                    foreach (var e in d.DocumentElement!.ChildNodes.OfType<XmlElement>())
-                    {
-                        if (!seen.Add(e.Name)) continue;
-                        var ke = new KeyedEntry { File = System.IO.Path.GetFileName(f), Key = e.Name, Value = NormKeyed(e.InnerText) };
-                        if (usages.TryGetValue(e.Name, out var u)) ke.Usages = u;
-                        res.Add(ke);
-                    }
+                    if (!inFile.Add(e.Name)) continue;   // twice in one file: the game keeps the first
+                    bool known = index.TryGetValue(e.Name, out var at);
+                    if (known && (conditional || hidden)) continue;  // the base keeps the text of the mod alone
+                    var ke = new KeyedEntry { File = System.IO.Path.GetFileName(f), Key = e.Name, Value = NormKeyed(e.InnerText) };
+                    if (hidden) ke.Note = "Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore";
+                    if (usages.TryGetValue(e.Name, out var u)) ke.Usages = u;
+                    if (known) res[at] = ke;             // in two files: the game keeps the last one read
+                    else { index[e.Name] = res.Count; res.Add(ke); }
                 }
-                catch (Exception ex) { rep.Warn($"Keyed illisible {f}: {ex.Message}"); }
             }
+            catch (Exception ex) { rep.Warn($"Keyed illisible {f}: {ex.Message}"); }
         }
         return res;
+    }
+
+    /// <summary>
+    /// English language files in the order the game reads them (LoadedLanguage.LoadData): folders from the highest
+    /// priority (version folder) to the root, and one file per relative path, the first met (22/12/2026, Rimatomics:
+    /// 1.7\Languages\English\Keyed\x.xml hides Languages\English\Keyed\x.xml). Conditional folders (IfModActive…) come
+    /// last, in declaration order, and hide nothing: they only add what the mod alone does not have. Hidden files are
+    /// returned at the very end: their keys missing everywhere else may still be used by the code (VFE Security).
+    /// </summary>
+    public static IEnumerable<(string file, bool conditional, bool hidden)> LanguageFiles(ModMeta mod, string sub, string pattern)
+    {
+        var seen = new HashSet<string>(StringComparer.Ordinal);   // case-sensitive, like the game
+        var folders = ReadingOrder(mod);
+        var masked = new List<string>();
+        foreach (var (folder, conditional) in folders)
+        {
+            var dir = Path.Combine(folder, "Languages", "English", sub);
+            if (!Directory.Exists(dir)) continue;
+            foreach (var f in Directory.EnumerateFiles(dir, pattern, SearchOption.AllDirectories).OrderBy(x => x, StringComparer.OrdinalIgnoreCase))
+                if (conditional || seen.Add(Path.GetRelativePath(dir, f))) yield return (f, conditional, false);
+                else masked.Add(f);
+        }
+        foreach (var f in masked) yield return (f, false, true);
+    }
+
+    /// <summary>Load folders in the game's reading order (highest priority first), conditional folders last.</summary>
+    public static List<(string folder, bool conditional)> ReadingOrder(ModMeta mod) =>
+        mod.Folders.Where(f => !mod.ConditionalFolders.Contains(f)).Reverse().Select(f => (f, false))
+            .Concat(mod.Folders.Where(mod.ConditionalFolders.Contains).Select(f => (f, true))).ToList();
+
+    /// <summary>
+    /// The language folder the game reads in a load folder (LoadedLanguage.AllDirectories): "French (Français)" if it
+    /// exists, else "French"; never both. Null when there is none.
+    /// </summary>
+    public static string? LanguageDir(string folder, string lang)
+    {
+        var root = Path.Combine(folder, "Languages");
+        if (!Directory.Exists(root)) return null;
+        var dirs = Directory.GetDirectories(root);
+        return dirs.FirstOrDefault(d => Path.GetFileName(d).StartsWith(lang + " (", StringComparison.OrdinalIgnoreCase))
+            ?? dirs.FirstOrDefault(d => Path.GetFileName(d).Equals(lang, StringComparison.OrdinalIgnoreCase));
     }
 }
 

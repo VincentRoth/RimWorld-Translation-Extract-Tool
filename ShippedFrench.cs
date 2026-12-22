@@ -21,29 +21,28 @@ public sealed class ShippedFrench
     {
         var s = new ShippedFrench();
         if (mod.Official) return s;
-        foreach (var folder in mod.Folders.Distinct())
+        // like the game: one language folder per load folder, and a file hidden by the same path in a folder of
+        // higher priority (1.7\ over the root) is not read, so its keys do not count (22/12/2026)
+        var seen = new HashSet<string>(StringComparer.Ordinal);
+        foreach (var (folder, conditional) in Extraction.ReadingOrder(mod))
         {
-            var langRoot = Path.Combine(folder, "Languages");
-            if (!Directory.Exists(langRoot)) continue;
-            foreach (var d in Directory.GetDirectories(langRoot))
+            var d = Extraction.LanguageDir(folder, lang);
+            if (d == null) continue;
+            s.Dirs.Add(d);
+            foreach (var f in Directory.EnumerateFiles(d, "*.xml", SearchOption.AllDirectories))
             {
-                var name = Path.GetFileName(d);
-                if (!name.StartsWith(lang, StringComparison.OrdinalIgnoreCase)) continue;
-                s.Dirs.Add(d);
-                foreach (var f in Directory.EnumerateFiles(d, "*.xml", SearchOption.AllDirectories))
+                var rel = f[(d.Length + 1)..].Replace('\\', '/');
+                bool isKeyed = rel.StartsWith("Keyed/", StringComparison.OrdinalIgnoreCase);
+                bool isDef = rel.StartsWith("DefInjected/", StringComparison.OrdinalIgnoreCase);
+                if (!isKeyed && !isDef) continue;
+                if (!conditional && !seen.Add(Path.GetFileName(d) + "/" + rel)) continue;
+                try
                 {
-                    var rel = f[(d.Length + 1)..].Replace('\\', '/');
-                    bool isKeyed = rel.StartsWith("Keyed/", StringComparison.OrdinalIgnoreCase);
-                    bool isDef = rel.StartsWith("DefInjected/", StringComparison.OrdinalIgnoreCase);
-                    if (!isKeyed && !isDef) continue;
-                    try
-                    {
-                        var doc = XDocument.Load(f);
-                        foreach (var el in doc.Root?.Elements() ?? Enumerable.Empty<XElement>())
-                            (isKeyed ? s.KeyedKeys : s.DefKeys).Add(LangXml.Read(el).key);
-                    }
-                    catch (Exception ex) { rep.Warn($"Traduction fournie illisible {f}: {ex.Message}"); }
+                    var doc = XDocument.Load(f);
+                    foreach (var el in doc.Root?.Elements() ?? Enumerable.Empty<XElement>())
+                        (isKeyed ? s.KeyedKeys : s.DefKeys).Add(LangXml.Read(el).key);
                 }
+                catch (Exception ex) { rep.Warn($"Traduction fournie illisible {f}: {ex.Message}"); }
             }
         }
         return s;
