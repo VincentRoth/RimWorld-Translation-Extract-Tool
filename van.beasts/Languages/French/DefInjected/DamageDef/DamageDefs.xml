@@ -19,7 +19,7 @@
   <!-- EN: {0} has been bit to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <DA_KarabalBite.deathMessage>{0} a été mord{0_gender ? u : ue : u(e)} à mort.</DA_KarabalBite.deathMessage>
+  <DA_KarabalBite.deathMessage>{0} a été mord{PAWN_gender ? u : ue : u(e)} à mort.</DA_KarabalBite.deathMessage>
 
   <!-- EN: quill-sting -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -38,7 +38,7 @@
   <!-- EN: {0} has been rammed to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <DA_Rambash.deathMessage>{0} a été percut{0_gender ? é : ée : é(e)} à mort.</DA_Rambash.deathMessage>
+  <DA_Rambash.deathMessage>{0} a été percut{PAWN_gender ? é : ée : é(e)} à mort.</DA_Rambash.deathMessage>
 
   <!-- EN: witchort secretion -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -47,7 +47,7 @@
   <!-- EN: {0} has been bit to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <DA_WitchortSecretion.deathMessage>{0} a été mord{0_gender ? u : ue : u(e)} à mort.</DA_WitchortSecretion.deathMessage>
+  <DA_WitchortSecretion.deathMessage>{0} a été mord{PAWN_gender ? u : ue : u(e)} à mort.</DA_WitchortSecretion.deathMessage>
 
   <!-- EN: crestel bite -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -56,7 +56,7 @@
   <!-- EN: {0} has been bit to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <DA_CrestelBite.deathMessage>{0} a été mord{0_gender ? u : ue : u(e)} à mort.</DA_CrestelBite.deathMessage>
+  <DA_CrestelBite.deathMessage>{0} a été mord{PAWN_gender ? u : ue : u(e)} à mort.</DA_CrestelBite.deathMessage>
 
   <!-- EN: devour -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->

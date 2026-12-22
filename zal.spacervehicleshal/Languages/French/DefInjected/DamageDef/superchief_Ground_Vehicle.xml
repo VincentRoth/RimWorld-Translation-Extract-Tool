@@ -20,7 +20,7 @@
   <!-- EN: {0} has burned to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <JAHV_Burn.deathMessage>{0} est mort{0_gender ? : e} brûlé{0_gender ? : e}.</JAHV_Burn.deathMessage>
+  <JAHV_Burn.deathMessage>{0} est mort{PAWN_gender ? : e} brûlé{PAWN_gender ? : e}.</JAHV_Burn.deathMessage>
 
   <!-- EN: EMP -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->

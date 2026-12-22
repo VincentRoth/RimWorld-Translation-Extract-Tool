@@ -8,7 +8,7 @@
   <!-- EN: {0} has been killed. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <!-- Conserver tels quels : {0} -->
-  <VPE_NeuralHeatBlast.deathMessage>{0} a été {0_gender ? tué : tuée : tué(e)}.</VPE_NeuralHeatBlast.deathMessage>
+  <VPE_NeuralHeatBlast.deathMessage>{0} a été {PAWN_gender ? tué : tuée : tué(e)}.</VPE_NeuralHeatBlast.deathMessage>
 
   <!-- EN: rot -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -17,6 +17,6 @@
   <!-- EN: {0} has been rotted to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <VPE_Rot.deathMessage>{0} a été {0_gender ? décomposé : décomposée : décomposé(e)} jusqu'à la mort.</VPE_Rot.deathMessage>
+  <VPE_Rot.deathMessage>{0} a été {PAWN_gender ? décomposé : décomposée : décomposé(e)} jusqu'à la mort.</VPE_Rot.deathMessage>
 
 </LanguageData>
