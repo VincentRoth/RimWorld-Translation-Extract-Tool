@@ -9,12 +9,12 @@
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
   <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
-  <CoreBlast.deathMessage>{0} est mort dans une explosion.</CoreBlast.deathMessage>
+  <CoreBlast.deathMessage>{0} est mor{PAWN_gender ? t : te : t(e)} dans une explosion.</CoreBlast.deathMessage>
 
   <!-- EN: {0} has burned to a crisp. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <ArcDischarge.deathMessage>{0} a fini carbonisé.</ArcDischarge.deathMessage>
+  <ArcDischarge.deathMessage>{0} a fini carbonis{PAWN_gender ? é : ée : é(e)}.</ArcDischarge.deathMessage>
 
   <!-- EN: Arc Discharge -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -23,7 +23,7 @@
   <!-- EN: {0} has burned to a crisp. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <LaserDischarge.deathMessage>{0} a fini carbonisé.</LaserDischarge.deathMessage>
+  <LaserDischarge.deathMessage>{0} a fini carbonis{PAWN_gender ? é : ée : é(e)}.</LaserDischarge.deathMessage>
 
   <!-- EN: Laser Discharge -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
