@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: shard lance turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <RM_Turret_AutoShardLance.label>tourelle lance à éclats</RM_Turret_AutoShardLance.label>
+
+  <!-- EN: A rail-assisted crystalline turret capable of launching unstable shards at a dizzying speed towards targets.\n\nShould enough shards hit the same target to hit critical mass, the energy will destabilise and trigger an explosion. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_Turret_AutoShardLance.description>Une tourelle cristalline assistée par rail, capable de lancer des éclats instables à une vitesse vertigineuse.\n\nSi assez d'éclats touchent la même cible pour atteindre la masse critique, l'énergie se déstabilise et provoque une explosion.</RM_Turret_AutoShardLance.description>
+
+  <!-- EN: Shots until out of battery -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <RM_Turret_AutoShardLance.comps.CompRefuelable.fuelLabel>Tirs restants</RM_Turret_AutoShardLance.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Battery level -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <RM_Turret_AutoShardLance.comps.CompRefuelable.fuelGizmoLabel>Niveau de batterie</RM_Turret_AutoShardLance.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot shoot: Out of battery -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <RM_Turret_AutoShardLance.comps.CompRefuelable.outOfFuelMessage>Tir impossible : batterie épuisée</RM_Turret_AutoShardLance.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: auto shard lance -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <RM_Gun_AutoShardLance.label>lance à éclats automatique</RM_Gun_AutoShardLance.label>
+
+  <!-- EN: A salvaged mechanoid shard lance made to be mounted on a turret. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_Gun_AutoShardLance.description>Une lance à éclats mécanoïde récupérée, adaptée pour être montée sur une tourelle.</RM_Gun_AutoShardLance.description>
+
+  <!-- EN: auto shard lance -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <RM_Gun_AutoShardLance.verbs.Verb_Shoot.label>lance à éclats automatique</RM_Gun_AutoShardLance.verbs.Verb_Shoot.label>
+
+  <!-- EN: shard swarmer turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <RM_Turret_AutoShardSwarmer.label>tourelle à essaim d'éclats</RM_Turret_AutoShardSwarmer.label>
+
+  <!-- EN: A large crystalline turret capable of launching a large volley of homing shards towards targets. While slow, the shards will home in on their target.\n\nShould enough shards hit the same target to hit critical mass, the energy will destabilise and trigger an explosion. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_Turret_AutoShardSwarmer.description>Une grande tourelle cristalline, capable de lancer une large volée d'éclats à tête chercheuse. Ils sont lents, mais se dirigent vers leur cible.\n\nSi assez d'éclats touchent la même cible pour atteindre la masse critique, l'énergie se déstabilise et provoque une explosion.</RM_Turret_AutoShardSwarmer.description>
+
+  <!-- EN: Shots until out of battery -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <RM_Turret_AutoShardSwarmer.comps.CompRefuelable.fuelLabel>Tirs restants</RM_Turret_AutoShardSwarmer.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Battery level -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <RM_Turret_AutoShardSwarmer.comps.CompRefuelable.fuelGizmoLabel>Niveau de batterie</RM_Turret_AutoShardSwarmer.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot shoot: Out of battery -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <RM_Turret_AutoShardSwarmer.comps.CompRefuelable.outOfFuelMessage>Tir impossible : batterie épuisée</RM_Turret_AutoShardSwarmer.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: auto hshard swarmer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <RM_Gun_AutoShardSwarmer.label>lance-essaim d'éclats automatique</RM_Gun_AutoShardSwarmer.label>
+
+  <!-- EN: A salvaged mechanoid shard swarmer made to be mounted on a turret. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_Gun_AutoShardSwarmer.description>Un lance-essaim d'éclats mécanoïde récupéré, adapté pour être monté sur une tourelle.</RM_Gun_AutoShardSwarmer.description>
+
+  <!-- EN: auto hshard swarmer -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <RM_Gun_AutoShardSwarmer.verbs.Verb_Shoot.label>lance-essaim d'éclats automatique</RM_Gun_AutoShardSwarmer.verbs.Verb_Shoot.label>
+
+</LanguageData>

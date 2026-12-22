@@ -1,0 +1,180 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: jump -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <RM_Apparel_SkimmerPack.comps.CompApparelReloadable.chargeNoun>saut</RM_Apparel_SkimmerPack.comps.CompApparelReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <RM_Apparel_SkimmerPack.comps.CompApparelReloadable.cooldownGerund>en recharge</RM_Apparel_SkimmerPack.comps.CompApparelReloadable.cooldownGerund>
+
+  <!-- EN: skimmer pack -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <RM_Apparel_SkimmerPack.label>pack Skimmer</RM_Apparel_SkimmerPack.label>
+
+  <!-- EN: A single-person burst rocket for short-ranged flight repurposed from a harpy mechanoid. With its integrated harness and guidance assistant, the jump pack allows anyone to leap long distances at high speed, even over obstacles. It can not be recharged and has limited uses.\n\nSome spacer tech militaries have melee combat specialists who use jump packs to bypass obstacles and rapidly close with the enemy. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_Apparel_SkimmerPack.description>Une fusée à usage individuel pour les vols courts, récupérée sur un mécanoïde harpie. Avec son harnais et son assistant de guidage intégrés, ce pack dorsal permet à n'importe qui de faire de grands bonds à toute vitesse, même par-dessus des obstacles. Il ne se recharge pas et son nombre d'utilisations est limité.\n\nCertaines armées de technologie spatiale ont des spécialistes du corps à corps qui s'en servent pour franchir les obstacles et fondre sur l'ennemi.</RM_Apparel_SkimmerPack.description>
+
+  <!-- EN: jump -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <RM_Apparel_SkimmerPack.verbs.jump.label>saut</RM_Apparel_SkimmerPack.verbs.jump.label>
+
+  <!-- EN: plasma bane -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <RM_MeleeWeapon_PlasmaBane.label>fléau plasmique</RM_MeleeWeapon_PlasmaBane.label>
+
+  <!-- EN: A twin, metal-cored dagger with a cutting edge. Plasma wraps around each core individually, held in place with a strong energy field. Targets are sliced by the delicate energy field, as well as burned or ignited by the plasma sheath.\n\nThe plasma technology is considerably more advanced compared to more simple examples, preventing injury to the user. However, this makes it especially difficult to replicate. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_MeleeWeapon_PlasmaBane.description>Une dague double à noyaux métalliques, munie d'un tranchant. Le plasma enveloppe chaque noyau, maintenu par un puissant champ d'énergie. Ce champ délicat tranche les cibles, tandis que la gaine de plasma les brûle ou les enflamme.\n\nSa technologie est bien plus avancée que celle des modèles simples et évite à l'utilisateur de se blesser, mais elle est aussi très difficile à reproduire.</RM_MeleeWeapon_PlasmaBane.description>
+
+  <!-- EN: points -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <RM_MeleeWeapon_PlasmaBane.tools.points.label>pointes</RM_MeleeWeapon_PlasmaBane.tools.points.label>
+
+  <!-- EN: left edge -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <RM_MeleeWeapon_PlasmaBane.tools.left_edge.label>tranchant gauche</RM_MeleeWeapon_PlasmaBane.tools.left_edge.label>
+
+  <!-- EN: right edge -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <RM_MeleeWeapon_PlasmaBane.tools.right_edge.label>tranchant droit</RM_MeleeWeapon_PlasmaBane.tools.right_edge.label>
+
+  <!-- EN: plasma sword -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <RM_MeleeWeapon_PlasmaSword.label>épée plasmique</RM_MeleeWeapon_PlasmaSword.label>
+
+  <!-- EN: A long, twin, metal-cored sword with a cutting edge. Plasma wraps around each intricate core individually, held in place with a powerful energy field. Targets are sliced by the precise energy field, as well as burned or ignited by the plasma sheath. The complexity of the core gives it a particularly lethal edge.\n\nThe plasma technology is considerably more advanced compared to more simple examples, preventing injury to the user. However, this makes it especially difficult to replicate. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_MeleeWeapon_PlasmaSword.description>Une longue épée double à noyaux métalliques, munie d'un tranchant. Le plasma enveloppe chaque noyau, maintenu par un puissant champ d'énergie. Ce champ précis tranche les cibles, tandis que la gaine de plasma les brûle ou les enflamme. La complexité du noyau rend son tranchant particulièrement mortel.\n\nSa technologie est bien plus avancée que celle des modèles simples et évite à l'utilisateur de se blesser, mais elle est aussi très difficile à reproduire.</RM_MeleeWeapon_PlasmaSword.description>
+
+  <!-- EN: points -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <RM_MeleeWeapon_PlasmaSword.tools.points.label>pointes</RM_MeleeWeapon_PlasmaSword.tools.points.label>
+
+  <!-- EN: left edge -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <RM_MeleeWeapon_PlasmaSword.tools.left_edge.label>tranchant gauche</RM_MeleeWeapon_PlasmaSword.tools.left_edge.label>
+
+  <!-- EN: right edge -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <RM_MeleeWeapon_PlasmaSword.tools.right_edge.label>tranchant droit</RM_MeleeWeapon_PlasmaSword.tools.right_edge.label>
+
+  <!-- EN: weather control chip -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <RM_ChipWeather.label>puce de contrôle météo</RM_ChipWeather.label>
+
+  <!-- EN: A small control chip used to control a weather controller. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_ChipWeather.description>Une petite puce qui permet de commander un contrôleur météo.</RM_ChipWeather.description>
+
+  <!-- EN: climate adjuster chip -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <RM_ChipClimate.label>puce de terraformeur</RM_ChipClimate.label>
+
+  <!-- EN: A small control chip used to control a climate adjuster. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_ChipClimate.description>Une petite puce qui permet de commander un terraformeur.</RM_ChipClimate.description>
+
+  <!-- EN: sun blocker chip -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <RM_ChipBlocker.label>puce d'occultateur solaire</RM_ChipBlocker.label>
+
+  <!-- EN: A small control chip used to control a sun blocker. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_ChipBlocker.description>Une petite puce qui permet de commander un occultateur solaire.</RM_ChipBlocker.description>
+
+  <!-- EN: weather controller -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <RM_WeatherController.label>contrôleur météo</RM_WeatherController.label>
+
+  <!-- EN: An ultratech device for controlling weather. Using chemicals and exotic fields, it forces the weather into a particular configuration. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_WeatherController.description>Un appareil ultratech qui contrôle la météo. À l'aide de produits chimiques et de champs exotiques, il lui impose une configuration précise.</RM_WeatherController.description>
+
+  <!-- EN: climate adjuster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <RM_ClimateAdjuster.label>terraformeur</RM_ClimateAdjuster.label>
+
+  <!-- EN: An ultratech device for controlling climate. Using chemicals and exotic fields to manipulate the atmosphere, it shifts the temperature in this region of the world. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_ClimateAdjuster.description>Un appareil ultratech qui contrôle le climat. À l'aide de produits chimiques et de champs exotiques, il manipule l'atmosphère et modifie la température de cette région du monde.</RM_ClimateAdjuster.description>
+
+  <!-- EN: sun blocker -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <RM_SunBlocker.label>occultateur solaire</RM_SunBlocker.label>
+
+  <!-- EN: An ultratech machine that generates a sheet of exotic fields at high altitude, turning the sky opaque and blocking the sun. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_SunBlocker.description>Une machine ultratech qui génère une nappe de champs exotiques à haute altitude, rendant le ciel opaque et bloquant le soleil.</RM_SunBlocker.description>
+
+  <!-- EN: ancient EMI dynamo -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <RM_AncientShipEMIDynamo.label>ancienne dynamo IEM</RM_AncientShipEMIDynamo.label>
+
+  <!-- EN: A massive, ancient, ship-mounted electromagnetic interference generator. It interferes with or shuts down electrical devices in nearby regions. This element is usually a part of a much larger ship. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_AncientShipEMIDynamo.description>Un énorme et ancien générateur d'interférences électromagnétiques de vaisseau. Il perturbe ou éteint les appareils électriques des régions voisines. Cet élément fait généralement partie d'un vaisseau beaucoup plus grand.</RM_AncientShipEMIDynamo.description>
+
+  <!-- EN: ancient psychic suppressor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <RM_AncientPsychicSuppressor.label>ancien suppresseur psychique</RM_AncientPsychicSuppressor.label>
+
+  <!-- EN: An ancient ship-mounted archotech device that generates a massive psychic suppression field tuned to a particular gender. People of that gender have their psychic activity suppressed, reducing their consciousness. The effect is modulated by an individual's psychic sensitivity. This element is usually a part of a much larger ship. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_AncientPsychicSuppressor.description>Un ancien appareil archotech de vaisseau, qui génère un immense champ de suppression psychique réglé sur un sexe précis. L'activité psychique des personnes de ce sexe est inhibée, ce qui réduit leur conscience. L'effet dépend de la sensibilité psychique de chacun. Cet élément fait généralement partie d'un vaisseau beaucoup plus grand.</RM_AncientPsychicSuppressor.description>
+
+  <!-- EN: ancientpsychic droner -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <RM_AncientPsychicDroner.label>ancien drone psychique</RM_AncientPsychicDroner.label>
+
+  <!-- EN: An ancient ship-mounted archotech device transmitting the thoughts of a mad superintelligence. It generates a massive psychic drone tuned to one gender and affecting a whole region of the planet. People of that gender will be disturbed by the effect, reducing their mood and possibly driving them insane. The effect is modulated by an individual's psychic sensitivity. It can be destroyed to obtain valuable, exotic resources. This element is usually a part of a much larger ship. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_AncientPsychicDroner.description>Un ancien appareil archotech de vaisseau, qui transmet les pensées d'une superintelligence folle. Il émet une immense onde psychique réglée sur un sexe, qui touche toute une région de la planète. Les personnes de ce sexe en sont perturbées : leur humeur baisse et elles peuvent sombrer dans la folie. L'effet dépend de la sensibilité psychique de chacun. Le détruire permet d'obtenir de précieuses ressources exotiques. Cet élément fait généralement partie d'un vaisseau beaucoup plus grand.</RM_AncientPsychicDroner.description>
+
+  <!-- EN: ancient low shield -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <RM_AncientBulletShield.label>ancien bouclier bas</RM_AncientBulletShield.label>
+
+  <!-- EN: A shielding device which projects a momentum repulsor field. Shots can go out, but not in. This one is tuned to low angles, so it will block ground-level projectiles like bullets. The unit can be temporarily disabled by EMP attacks, either by shocking the projector unit itself, or using EMP munitions on the shield. This element is usually a part of a much larger ship. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_AncientBulletShield.description>Un appareil qui projette un champ répulseur de quantité de mouvement. Les tirs peuvent sortir, mais pas entrer. Celui-ci est réglé sur les angles faibles et bloque les projectiles tirés au sol, comme les balles. Une attaque IEM peut le désactiver temporairement, en touchant le projecteur lui-même ou le bouclier avec des munitions IEM. Cet élément fait généralement partie d'un vaisseau beaucoup plus grand.</RM_AncientBulletShield.description>
+
+  <!-- EN: ancient high shield -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <RM_AncientMortarShield.label>ancien bouclier haut</RM_AncientMortarShield.label>
+
+  <!-- EN: An ancient shielding device which projects a momentum repulsor field. Shots can go out, but not in. This one is tuned to high angles, so it will block mortar rounds. The unit can be temporarily disabled by EMP attacks, either by shocking the projector unit itself, or using EMP munitions on the shield. This element is usually a part of a much larger ship. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_AncientMortarShield.description>Un ancien appareil qui projette un champ répulseur de quantité de mouvement. Les tirs peuvent sortir, mais pas entrer. Celui-ci est réglé sur les angles élevés et bloque les obus de mortier. Une attaque IEM peut le désactiver temporairement, en touchant le projecteur lui-même ou le bouclier avec des munitions IEM. Cet élément fait généralement partie d'un vaisseau beaucoup plus grand.</RM_AncientMortarShield.description>
+
+</LanguageData>

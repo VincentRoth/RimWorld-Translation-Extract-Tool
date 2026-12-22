@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: laser beam -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <RM_BeamGraphic.label>rayon laser</RM_BeamGraphic.label>
+
+  <!-- EN: optical laser -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <RM_Gun_LocustLaser.label>laser optique</RM_Gun_LocustLaser.label>
+
+  <!-- EN: The Locust’s primary beam weapon, powerful enough to melt reinforced plasteel and vaporise flesh. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_Gun_LocustLaser.description>La principale arme à rayon de la locuste, assez puissante pour faire fondre du plastacier renforcé et vaporiser la chair.</RM_Gun_LocustLaser.description>
+
+  <!-- EN: optical laser -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <RM_Gun_LocustLaser.verbs.Verb_Shoot.label>laser optique</RM_Gun_LocustLaser.verbs.Verb_Shoot.label>
+
+  <!-- EN: laser beam -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <RM_Bullet_LocustLaser.label>rayon laser</RM_Bullet_LocustLaser.label>
+
+  <!-- EN: A focused laser beam. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_Bullet_LocustLaser.description>Un rayon laser concentré.</RM_Bullet_LocustLaser.description>
+
+</LanguageData>

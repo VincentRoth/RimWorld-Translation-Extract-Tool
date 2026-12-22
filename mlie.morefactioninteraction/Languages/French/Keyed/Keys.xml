@@ -1,0 +1,290 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Reject -->
+  <MFI_Reject>Rejeter</MFI_Reject>
+
+  <!-- EN: Installed mod-version: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MFI_CurrentModVersion>Version installée du mod : {0}</MFI_CurrentModVersion>
+
+  <!-- EN: Enable annual expo -->
+  <MFI_enableannualexpo>Activer l'exposition annuelle</MFI_enableannualexpo>
+
+  <!-- EN: Since this event seem to be causing issues for some users, it can be disabled here -->
+  <!-- Contexte: Infobulle -->
+  <MFI_enableannualexpotooltip>Cet événement semble poser des problèmes à certains utilisateurs : il peut être désactivé ici</MFI_enableannualexpotooltip>
+
+  <!-- EN: How much time it takes for pirates to upgrade their outposts to bases -->
+  <MFI_ticksToUpgrade>Temps avant que les pirates transforment leurs avant-postes en bases</MFI_ticksToUpgrade>
+
+  <!-- EN: Larger values means that pirates take longer to change outposts into bases. -->
+  <!-- Contexte: Description / infobulle -->
+  <MFI_ticksToUpgradeDesc>Plus la valeur est élevée, plus les pirates mettent de temps à transformer leurs avant-postes en bases.</MFI_ticksToUpgradeDesc>
+
+  <!-- EN: Pirate outpost spawn rate -->
+  <MFI_pirateBaseUpgraderModifier>Fréquence d'apparition des avant-postes de pirates</MFI_pirateBaseUpgraderModifier>
+
+  <!-- EN: Higher values means an increased chance of pirates spreading. Low values = lazy pirates. -->
+  <!-- Contexte: Description / infobulle -->
+  <MFI_pirateBaseUpgraderModifierDesc>Plus la valeur est élevée, plus les pirates risquent de s'étendre. Valeur basse = pirates paresseux.</MFI_pirateBaseUpgraderModifierDesc>
+
+  <!-- EN: Time modifier between faction interaction -->
+  <MFI_timeModifierBetweenFactionInteraction>Modificateur du temps entre les interactions de factions</MFI_timeModifierBetweenFactionInteraction>
+
+  <!-- EN: Higher values means more time between friendly faction interactions. Scales positively with Goodwill (more goodwil = more visits) and negatively with amount of friendly factions (lots of friends = fewer visits per friend, total roughly the same. For those that have dozens of faction mods installed). -->
+  <!-- Contexte: Description / infobulle -->
+  <MFI_timeModifierBetweenFactionInteractionDesc>Plus la valeur est élevée, plus les interactions avec les factions amies sont espacées. Elles augmentent avec les relations (meilleures relations = plus de visites) et diminuent avec le nombre de factions amies (beaucoup d'amis = moins de visites par ami, pour un total à peu près identique ; utile avec des dizaines de mods de factions).</MFI_timeModifierBetweenFactionInteractionDesc>
+
+  <!-- EN: Do not affect traders -->
+  <MFI_doNotAffectTraders>Ne pas affecter les marchands</MFI_doNotAffectTraders>
+
+  <!-- EN: The modified faction interactions will not affect trade-caravans. -->
+  <!-- Contexte: Description / infobulle -->
+  <MFI_doNotAffectTradersDesc>Les interactions modifiées n'affecteront pas les caravanes marchandes.</MFI_doNotAffectTradersDesc>
+
+  <!-- EN: Modifier to silver brought by traders (scales with interaction frequency) -->
+  <MFI_traderWealthOffsetFromTimesTraded>Modificateur de l'argent apporté par les marchands (selon la fréquence des interactions)</MFI_traderWealthOffsetFromTimesTraded>
+
+  <!-- EN: Bandit outpost upgraded -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MFI_LetterLabelBanditOutpostUpgraded>Avant-poste de bandits agrandi</MFI_LetterLabelBanditOutpostUpgraded>
+
+  <!-- EN: Pirates from {0} have upgraded a nearby outpost to a base!\n\nThey'll send out occasional raiding parties to test your defences, and to settle new outposts that may become bases. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <MFI_LetterBanditOutpostUpgraded>Des pirates de {0} ont transformé un avant-poste voisin en base !\n\nIls enverront de temps en temps des pillards pour tester vos défenses et fonderont de nouveaux avant-postes, qui pourront devenir des bases.</MFI_LetterBanditOutpostUpgraded>
+
+  <!-- EN: Desperate trader -->
+  <MFI_DesperateTrader>Marchand aux abois</MFI_DesperateTrader>
+
+  <!-- EN: {0} thanks you. Their trade caravan will arrive in about {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MFI_TraderSent>{0} vous remercie. Leur caravane marchande arrivera dans environ {1}.</MFI_TraderSent>
+
+  <!-- EN: trader -->
+  <MFI_Trader>marchand</MFI_Trader>
+
+  <!-- EN: Caravan can't move during harvesting work. -->
+  <MFI_CaravanWorking>La caravane ne peut pas se déplacer pendant la récolte.</MFI_CaravanWorking>
+
+  <!-- EN: The two opposing faction leaders {0} and {1} each made quarters in opposite corners of the make-shift camp. Tensions are high as your negotiator {2} walks in. The past few days have been taxing on all parties involved, and your negotiator knows that what they'll say can have far reaching consequences.\n\n{2} has the following options: -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <MFI_FactionWarPeaceTalksIntroduction>Les deux chefs de faction rivaux, {0} et {1}, ont chacun installé leurs quartiers dans un coin opposé du camp de fortune. La tension est forte à l'arrivée de votre négociateur, {2}. Les derniers jours ont été éprouvants pour tous, et votre négociateur sait que ses paroles peuvent avoir de lourdes conséquences.\n\n{2} a les possibilités suivantes :</MFI_FactionWarPeaceTalksIntroduction>
+
+  <!-- EN: Curry favour with {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MFI_FactionWarPeaceTalksCurryFavour>S'attirer les faveurs de {0}</MFI_FactionWarPeaceTalksCurryFavour>
+
+  <!-- EN: Sabotage the peace talks to better the colony -->
+  <MFI_FactionWarPeaceTalksSabotage>Saboter les pourparlers de paix au profit de la colonie</MFI_FactionWarPeaceTalksSabotage>
+
+  <!-- EN: Broker peace between the two factions -->
+  <MFI_FactionWarPeaceTalksBrokerPeace>Négocier la paix entre les deux factions</MFI_FactionWarPeaceTalksBrokerPeace>
+
+  <!-- EN: The talks were a disaster. Neither faction appreciated your negotiator's attempt to butter up {0}. Efforts to seek out a victor in the strife were considered an act of aggression and the peace talks broke down as a result.\n\nRelations with {0} have deteriorated somewhat.\n\nRelations with {1} have deteriorated massively. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MFI_FactionWarFavourFactionDisaster>Les pourparlers ont été un désastre. Aucune faction n'a apprécié que votre négociateur essaie d'amadouer {0}. Vouloir désigner un vainqueur a été perçu comme un acte d'agression et les pourparlers ont été rompus.\n\nLes relations avec {0} se sont un peu dégradées.\n\nLes relations avec {1} se sont énormément dégradées.</MFI_FactionWarFavourFactionDisaster>
+
+  <!-- EN: The talks have backfired. While faction delegates discussed key differences, dissuasions your negotiator made were seen as unconstructive towards the goals and the talks soon broke down.\n\nRelations with {0} deteriorated.\n\nRelations with {1} have deteriorated massively. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MFI_FactionWarFavourFactionBackFire>Les pourparlers se sont retournés contre vous. Pendant que les délégués discutaient de leurs principaux désaccords, les objections de votre négociateur ont été jugées peu constructives et les discussions ont vite tourné court.\n\nLes relations avec {0} se sont dégradées.\n\nLes relations avec {1} se sont énormément dégradées.</MFI_FactionWarFavourFactionBackFire>
+
+  <!-- EN: The talks floundered. Faction delegates expressed their key issues clearly, but your negotiator was not able to make any meaningful contributions to the peace talks.\n\nRelations with {0} have increased somewhat.\n\nRelations with {1} deteriorated considerably. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MFI_FactionWarFavourFactionFlounder>Les pourparlers se sont enlisés. Les délégués ont clairement exposé leurs griefs, mais votre négociateur n'a rien pu apporter d'utile.\n\nLes relations avec {0} se sont un peu améliorées.\n\nLes relations avec {1} se sont considérablement dégradées.</MFI_FactionWarFavourFactionFlounder>
+
+  <!-- EN: The talks were a success. Your negotiator managed to convince {1} to make amends with {0}, and their delegates hammered out a basic treaty.\n\nRelations with {0} increased considerably.\n\nRelations with {1} deteriorated somewhat. -->
+  <!-- Conserver tels quels : {1} {0} -->
+  <MFI_FactionWarFavourFactionSuccess>Les pourparlers ont été un succès. Votre négociateur a convaincu {1} de se racheter auprès de {0}, et leurs délégués ont mis au point un premier traité.\n\nLes relations avec {0} se sont considérablement améliorées.\n\nLes relations avec {1} se sont un peu dégradées.</MFI_FactionWarFavourFactionSuccess>
+
+  <!-- EN: The talks were a great triumph! Your negotiator played a large role in convincing {1} to pay reparations for past aggressions, much to the delight of {0}.\n\nRelations with {0} increased massively.\n\nRelations with {1} deteriorated. -->
+  <!-- Conserver tels quels : {1} {0} -->
+  <MFI_FactionWarFavourFactionTriumph>Les pourparlers ont été un triomphe ! Votre négociateur a largement contribué à convaincre {1} de payer des réparations pour ses agressions passées, à la grande joie de {0}.\n\nLes relations avec {0} se sont énormément améliorées.\n\nLes relations avec {1} se sont dégradées.</MFI_FactionWarFavourFactionTriumph>
+
+  <!-- EN: The sabotage was a massive failure. The delegates quickly uncovered your negotiator's intent and both factions turned against you! Your caravan made a hurried departure, but warriors from both factions caught up with it and attacked!\n\nRelations with {0} have broken down. They are now hostile towards you.\n\nRelations with {1} have broken down. They are now hostile towards you. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MFI_FactionWarSabotageDisaster>Le sabotage a été un échec retentissant. Les délégués ont vite découvert les intentions de votre négociateur et les deux factions se sont retournées contre vous ! Votre caravane est partie en toute hâte, mais des guerriers des deux factions l'ont rattrapée et attaquée !\n\nLes relations avec {0} sont rompues. Cette faction vous est maintenant hostile.\n\nLes relations avec {1} sont rompues. Cette faction vous est maintenant hostile.</MFI_FactionWarSabotageDisaster>
+
+  <!-- EN: The sabotage has backfired. Not long after delegates exchanged pleasantries, they caught on to the unconstructive nature of your negotiator and excluded them from the talks.\n\nRelations with {0} deteriorated massively.\n\nRelations with {1} deteriorated massively. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MFI_FactionWarSabotageBackFire>Le sabotage s'est retourné contre vous. Peu après les politesses d'usage, les délégués ont compris que votre négociateur n'avait rien de constructif et l'ont exclu des discussions.\n\nLes relations avec {0} se sont énormément dégradées.\n\nLes relations avec {1} se sont énormément dégradées.</MFI_FactionWarSabotageBackFire>
+
+  <!-- EN: The sabotage floundered. Your negotiator proved unable to get a word in or provide meaningful contributions to the peace talks one way or the other.\n\nRelations with {0} and {1} remain unchanged. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MFI_FactionWarSabotageFlounder>Le sabotage n'a rien donné. Votre négociateur n'a pas réussi à placer un mot ni à influencer les pourparlers, dans un sens ou dans l'autre.\n\nLes relations avec {0} et {1} restent inchangées.</MFI_FactionWarSabotageFlounder>
+
+  <!-- EN: The sabotage was a dubious success. While delegates bickered over important issues, your negotiator navigated the political minefield and left an amicable impression on both factions while ensuring no actual progress was made.\n\nRelations with {0} increased considerably.\n\nRelations with {1} increased considerably. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MFI_FactionWarSabotageSuccess>Le sabotage a été un succès douteux. Pendant que les délégués se chamaillaient sur des questions importantes, votre négociateur a évité tous les pièges politiques et laissé une bonne impression aux deux factions, tout en veillant à ce que rien n'avance.\n\nLes relations avec {0} se sont considérablement améliorées.\n\nLes relations avec {1} se sont considérablement améliorées.</MFI_FactionWarSabotageSuccess>
+
+  <!-- EN: The sabotage was a great triumph of sorts! Delegates were expertly played out against one another, and not long after the initial greetings, the discussion broke down into insults and recriminations while both aggressors were left with a very favourable impression of your faction.\n\nRelations with {0} have increased immensely.\n\nRelations with {1} have increased immensely. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MFI_FactionWarSabotageTriumph>Le sabotage a été un triomphe, à sa façon ! Les délégués ont été habilement montés les uns contre les autres. Peu après les salutations, la discussion a dégénéré en insultes et en reproches, tandis que les deux camps gardaient une excellente impression de votre faction.\n\nLes relations avec {0} se sont immensément améliorées.\n\nLes relations avec {1} se sont immensément améliorées.</MFI_FactionWarSabotageTriumph>
+
+  <!-- EN: The talks were a disaster. The delegates barely got past their initial greetings before the discussion broke down into insults and recriminations. Nothing your negotiator said was met with any approval, and relations with both opposing factions are worse than before.\n\nRelations with {0} deteriorated.\n\nRelations with {1} deteriorated. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MFI_FactionWarBrokerPeaceDisaster>Les pourparlers ont été un désastre. À peine les salutations terminées, la discussion a dégénéré en insultes et en reproches. Rien de ce qu'a dit votre négociateur n'a été approuvé, et les relations avec les deux factions sont pires qu'avant.\n\nLes relations avec {0} se sont dégradées.\n\nLes relations avec {1} se sont dégradées.</MFI_FactionWarBrokerPeaceDisaster>
+
+  <!-- EN: The talks have backfired. Despite exchanging some pleasantries, the delegates made no progress on substantive issues, and multiple statements were interpreted as insults. They've decided to resume and reschedule the peace talks for a later date.\n\nRelations with {0} remain unchanged.\n\nRelations with {1} remain unchanged. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MFI_FactionWarBrokerPeaceBackFire>Les pourparlers ont mal tourné. Malgré quelques politesses, les délégués n'ont pas avancé sur le fond et plusieurs déclarations ont été prises pour des insultes. Ils ont décidé de reporter la suite à une date ultérieure.\n\nLes relations avec {0} restent inchangées.\n\nLes relations avec {1} restent inchangées.</MFI_FactionWarBrokerPeaceBackFire>
+
+  <!-- EN: The talks floundered. Delegates managed to communicate clearly and with basic respect, but were not able to make progress on any genuine issues until your negotiator arrived. They played a large part in assuaging fears and smoothing over ruffled feathers.\n\nRelations with {0} have increased somewhat.\n\nRelations with {1} have increased somewhat. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MFI_FactionWarBrokerPeaceFlounder>Les pourparlers se sont enlisés. Les délégués ont réussi à se parler clairement et avec un minimum de respect, mais rien n'a vraiment avancé avant l'arrivée de votre négociateur, qui a beaucoup contribué à apaiser les craintes et les susceptibilités.\n\nLes relations avec {0} se sont un peu améliorées.\n\nLes relations avec {1} se sont un peu améliorées.</MFI_FactionWarBrokerPeaceFlounder>
+
+  <!-- EN: The talks were a success. Thanks in no small part to your negotiator, delegates reached new mutual understanding on several substantial issues.\n\nRelations with {0} have increased considerably.\n\nRelations with {1} have increased considerably. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MFI_FactionWarBrokerPeaceSuccess>Les pourparlers ont été un succès. En grande partie grâce à votre négociateur, les délégués se sont entendus sur plusieurs questions importantes.\n\nLes relations avec {0} se sont considérablement améliorées.\n\nLes relations avec {1} se sont considérablement améliorées.</MFI_FactionWarBrokerPeaceSuccess>
+
+  <!-- EN: The talks were a great triumph! Your negotiator quickly connected the delegates and paved the way to truly see each others' perspective on the most difficult issues of the day.\n\nRelations with {0} have increased immensely.\n\nRelations with {1} have increased immensely. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MFI_FactionWarBrokerPeaceTriumph>Les pourparlers ont été un triomphe ! Votre négociateur a vite rapproché les délégués et leur a permis de vraiment comprendre le point de vue de l'autre sur les questions les plus difficiles.\n\nLes relations avec {0} se sont immensément améliorées.\n\nLes relations avec {1} se sont immensément améliorées.</MFI_FactionWarBrokerPeaceTriumph>
+
+  <!-- EN: Faction war progress -->
+  <MFI_FactionWarProgress>Avancement de la guerre entre factions</MFI_FactionWarProgress>
+
+  <!-- EN: Faction unrest is brewing -->
+  <MFI_UnrestIsBrewing>Des tensions montent entre factions</MFI_UnrestIsBrewing>
+
+  <!-- EN: Faction base attacked -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MFI_FactionWarBaseBattleTookPlaceLabel>Base de faction attaquée</MFI_FactionWarBaseBattleTookPlaceLabel>
+
+  <!-- EN: A base belonging to {0} was attacked by {1}! -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MFI_FactionWarBaseAttacked>Une base de {0} a été attaquée par {1} !</MFI_FactionWarBaseAttacked>
+
+  <!-- EN: They were unable to defend themselves against the onslaught and have taken a heavy hit. -->
+  <MFI_FactionWarBaseDefeated>Ses défenseurs n'ont pas pu résister à l'assaut et ont subi de lourdes pertes.</MFI_FactionWarBaseDefeated>
+
+  <!-- EN: After driving out {0}, the faction of {1} has now taken over the base and claimed ownership of the surrounding area. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MFI_FactionWarBaseTakenOver>Après en avoir chassé {0}, {1} a pris le contrôle de la base et revendique les environs.</MFI_FactionWarBaseTakenOver>
+
+  <!-- EN: Attackers from {1} pillaged the base and then burned it down. This is a heavy blow for {0}. -->
+  <!-- Conserver tels quels : {1} {0} -->
+  <MFI_FactionWarBaseDestroyed>Les assaillants de {1} ont pillé la base, puis l'ont incendiée. C'est un coup dur pour {0}.</MFI_FactionWarBaseDestroyed>
+
+  <!-- EN: Defenders successfully held off against the attack and quickly repelled them. {0} considers this a win in the great faction war. -->
+  <!-- Conserver tels quels : {0} -->
+  <MFI_FactionWarBaseSuccessfullyDefended>Les défenseurs ont tenu bon et vite repoussé l'attaque. {0} y voit une victoire dans la grande guerre des factions.</MFI_FactionWarBaseSuccessfullyDefended>
+
+  <!-- EN: Faction war started -->
+  <MFI_FactionWarStarted>Une guerre entre factions a commencé</MFI_FactionWarStarted>
+
+  <!-- EN: A war between {0} and {1} has broken out. They will occasionally launch attacks on each others bases. If you favoured one faction over the other, they may call upon you for help.\n\nYou can keep track of the faction war in the Factions tab. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MFI_FactionWarExplanation>Une guerre a éclaté entre {0} et {1}. De temps en temps, chaque faction attaquera les bases de l'autre. Si vous avez favorisé l'une d'elles, elle pourra vous demander de l'aide.\n\nVous pouvez suivre la guerre dans l'onglet Factions.</MFI_FactionWarExplanation>
+
+  <!-- EN: Faction war resolved -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MFI_FactionWarOverLabel>Guerre entre factions terminée</MFI_FactionWarOverLabel>
+
+  <!-- EN: After many battles and great losses, the war between {0} and {1} is over. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MFI_FactionWarOver>Après de nombreuses batailles et de lourdes pertes, la guerre entre {0} et {1} est terminée.</MFI_FactionWarOver>
+
+  <!-- EN: Peace talks outcome -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MFI_FactionWarLeaderDecidedLabel>Issue des pourparlers de paix</MFI_FactionWarLeaderDecidedLabel>
+
+  <!-- EN: The peace talks have ended in failure, and a war between {0} and {1} has broken out. They will occasionally launch attacks on each others bases. If you favoured one faction over the other, they may call upon you for help.\n\nYou can keep track of the faction war in the Factions tab. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MFI_FactionWarLeaderDecidedOnWar>Les pourparlers de paix ont échoué et une guerre a éclaté entre {0} et {1}. De temps en temps, chaque faction attaquera les bases de l'autre. Si vous avez favorisé l'une d'elles, elle pourra vous demander de l'aide.\n\nVous pouvez suivre la guerre dans l'onglet Factions.</MFI_FactionWarLeaderDecidedOnWar>
+
+  <!-- EN: The peace talks have ended. Tensions have been alleviated and the factions of {0} and {1} have reached an initial agreement. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MFI_FactionWarLeaderDecidedAgainstWar>Les pourparlers de paix sont terminés. Les tensions sont apaisées et {0} et {1} ont conclu un premier accord.</MFI_FactionWarLeaderDecidedAgainstWar>
+
+  <!-- EN: need {0} steel near trade beacons -->
+  <!-- Conserver tels quels : {0} -->
+  <MFI_SellingWarBondsNeedSteelLaunchable>il faut {0} acier près de balises commerciales</MFI_SellingWarBondsNeedSteelLaunchable>
+
+  <!-- EN: {0} annual expo -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MFI_AnnualExpoLetterLabel>{0} exposition annuelle</MFI_AnnualExpoLetterLabel>
+
+  <!-- EN: It is time for the {0} annual {1} exposition, and your faction has been invited. This year's host is {2} and the theme is {3}. {4}\n\nThe annual exposition is a highly respected peaceful gathering. It has historically been used by almost all factions as an opportunity to exchange culture, experiences, and to show off. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} -->
+  <MFI_AnnualExpoLetterText>C'est l'heure de la {0} exposition annuelle de {1}, et votre faction y est invitée. L'hôte de cette année est {2}, et le thème est {3}. {4}\n\nL'exposition annuelle est un rassemblement pacifique très respecté. Presque toutes les factions en ont toujours profité pour échanger leur culture et leurs expériences, et pour se mettre en valeur.</MFI_AnnualExpoLetterText>
+
+  <!-- EN: Your caravan has arrived at the annual exposition. As this year's theme is {0}, there are many experts on that topic here. Most of them are preparing, while others have already started showing off their skills.\n\nThe expo is a hodge-podge of stalls, some modest and made of locally sourced materials while others are high-tech pre-fabs from Urb worlds. They form a circle around the main stage, where {1}.\n\nSurely it'll be used for something more useful later. -->
+  <!-- Contexte: Texte de dialogue -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MFI_AnnualExpoDialogueIntroduction>Votre caravane est arrivée à l'exposition annuelle. Le thème de cette année étant {0}, de nombreux experts en la matière sont présents. La plupart se préparent, d'autres ont déjà commencé à montrer leurs talents.\n\nL'exposition est un assemblage hétéroclite de stands : certains, modestes, sont faits de matériaux locaux, d'autres sont des préfabriqués high-tech venus de mondes urbains. Ils forment un cercle autour de la scène principale, où {1}.\n\nElle servira sûrement à quelque chose de plus utile plus tard.</MFI_AnnualExpoDialogueIntroduction>
+
+  <!-- EN: Let's get started! -->
+  <!-- Contexte: Option / entrée de menu -->
+  <MFI_AnnualExpoFirstOption>C'est parti !</MFI_AnnualExpoFirstOption>
+
+  <!-- EN: A new way of preserving Pemmican so it no longer rots. -->
+  <MFI_buffPemmican>Une nouvelle façon de conserver le pemmican, qui ne pourrit plus.</MFI_buffPemmican>
+
+  <!-- EN: You learn about overclocking; getting more performance by tweaking the millivoltage coursing through the half-moon coil windings on the reed switches. The {0} now has an increased range and effect, at the cost of an increased power consumption and longevity. -->
+  <!-- Conserver tels quels : {0} -->
+  <MFI_buffEmanator>Vous découvrez le surcadençage : de meilleures performances en ajustant les millivolts qui parcourent les bobinages en demi-lune des interrupteurs à lames. {0} : portée et effet augmentés, au prix d'une consommation d'énergie et d'une longévité accrues.</MFI_buffEmanator>
+
+  <!-- EN: Through removal of Panel A labelled 'Service Latch' and activation of now-exposed Rockerswitch type 2-A labelled 'GO FASTER' the {0} now produces {1} more often. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MFI_buffChemfuel>Il suffisait de retirer le panneau A, marqué « Trappe d'entretien », et d'actionner l'interrupteur à bascule 2-A ainsi révélé, marqué « PLUS VITE » : {0} produit maintenant plus souvent ({1}).</MFI_buffChemfuel>
+
+  <!-- EN: By steeping it longer, {0} is now more potent. Truly a marvel of modern engineering. -->
+  <!-- Conserver tels quels : {0} -->
+  <MFI_buffPsychite>Infusé plus longtemps, {0} est maintenant plus fort. Une vraie merveille de l'ingénierie moderne.</MFI_buffPsychite>
+
+  <!-- EN: Since you didn't have it yet, they gave you {0}! -->
+  <!-- Conserver tels quels : {0} -->
+  <MFI_SinceYouSuckAndDidntHaveIt>Comme vous ne l'aviez pas encore, ils vous ont donné {0} !</MFI_SinceYouSuckAndDidntHaveIt>
+
+  <!-- EN: The artwork your caravan brought along to the expo took second place at the judging competition, but it was a favourite with the audience. One pundit approached your caravan after the show and offered to buy {0} for {1}, which the judges estimated the market value to be at {2}. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <MFI_culturalSwapOutcomeWhoaYouActuallyBroughtArt>L'œuvre apportée par votre caravane n'a obtenu que la deuxième place auprès des juges, mais elle a conquis le public. Après l'exposition, un connaisseur vous a abordés et a proposé d'acheter {0} pour {1}. Les juges estiment sa valeur marchande à {2}.</MFI_culturalSwapOutcomeWhoaYouActuallyBroughtArt>
+
+  <!-- EN: {0} has gained {1} {2} experience. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <MFI_AnnualExpoXPGain>{0} a gagné {1} points d'expérience ({2}).</MFI_AnnualExpoXPGain>
+
+  <!-- EN: A few bruises, a minor concussion, and a couple of dented egos. -->
+  <MFI_AnnualExpoMedicalEmergency>Quelques bleus, une légère commotion et quelques egos cabossés.</MFI_AnnualExpoMedicalEmergency>
+
+  <!-- EN: A sprained ankle, sore muscles, and an embarrassing wardrobe malfunction. -->
+  <MFI_AnnualExpoMedicalEmergencySerious>Une cheville foulée, des courbatures et un incident vestimentaire embarrassant.</MFI_AnnualExpoMedicalEmergencySerious>
+
+  <!-- EN: No conscious, capable representative. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <MFI_AnnualExpoMessageNoRepresentative>Aucun représentant conscient et capable.</MFI_AnnualExpoMessageNoRepresentative>
+
+  <!-- EN: Squatters -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <MFI_LetterLabelSquatters>Squatteurs</MFI_LetterLabelSquatters>
+
+  <!-- EN: A group of squatters from {0} made camp in a nearby empty settlement and decided to take up permanent residence in the ruins there. They've called their new home {1}. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MFI_LetterSquatters>Des squatteurs de {0} ont campé dans une colonie abandonnée voisine et décidé de s'installer pour de bon dans ses ruines. Ils ont nommé leur nouveau foyer {1}.</MFI_LetterSquatters>
+
+  <!-- EN: Estimated time of completion -->
+  <MFI_EstTimeOfCompletion>Fin estimée dans</MFI_EstTimeOfCompletion>
+
+  <!-- EN: Road works -->
+  <MFI_RoadWorks>Travaux routiers</MFI_RoadWorks>
+
+  <!-- EN: A new section of road has been completed. -->
+  <MFI_RoadSectionCompleted>Un nouveau tronçon de route est terminé.</MFI_RoadSectionCompleted>
+
+  <!-- EN: {0} proposes an idea that they believe will increase trade and economic prosperity in the region. They want to build a road of {1} tiles long, starting at their settlement. To offset the cost of materials and labour they ask all settlements in their general vicinity for a single contribution of {2} silver.\n\nIf you do not give them the requested amount, they will invest their efforts elsewhere. -->
+  <!-- Contexte: Texte de dialogue -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <MFI_RoadWorksDialogue>{0} a une idée qui, selon ses habitants, développera le commerce et la prospérité de la région : construire une route de {1} cases à partir de leur colonie. Pour couvrir le coût des matériaux et de la main-d'œuvre, ils demandent à toutes les colonies des environs une contribution unique de {2} pièces d'argent.\n\nSi vous ne leur donnez pas la somme demandée, ils investiront leurs efforts ailleurs.</MFI_RoadWorksDialogue>
+
+</LanguageData>

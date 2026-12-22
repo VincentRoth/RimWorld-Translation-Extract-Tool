@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: immolator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <RM_Gun_PlasmaImmolator.label>immolateur</RM_Gun_PlasmaImmolator.label>
+
+  <!-- EN: A powerful energy pulse assault cannon. Fires a small burst of ultra-high-energy projectiles that explode on impact. Quite large and unstable, damaging and igniting anything at point of impact. However, they are innately inaccurate and intended for suppression rather than direct fire. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_Gun_PlasmaImmolator.description>Un puissant canon d'assaut à impulsion énergétique. Il tire une courte rafale de projectiles à très haute énergie qui explosent à l'impact. Gros et instables, ils endommagent et enflamment tout à l'endroit touché. Ils sont toutefois imprécis et servent davantage à la suppression qu'au tir direct.</RM_Gun_PlasmaImmolator.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <RM_Gun_PlasmaImmolator.tools.barrel.label>canon</RM_Gun_PlasmaImmolator.tools.barrel.label>
+
+  <!-- EN: shielding -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <RM_Gun_PlasmaImmolator.tools.shielding.label>blindage</RM_Gun_PlasmaImmolator.tools.shielding.label>
+
+  <!-- EN: immolator -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <RM_Gun_PlasmaImmolator.verbs.Verb_Shoot.label>immolateur</RM_Gun_PlasmaImmolator.verbs.Verb_Shoot.label>
+
+  <!-- EN: immolator shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <RM_Bullet_PlasmaImmolator.label>tir d'immolateur</RM_Bullet_PlasmaImmolator.label>
+
+  <!-- EN: hellgator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <RM_Gun_PlasmaHellgator.label>Hellgator</RM_Gun_PlasmaHellgator.label>
+
+  <!-- EN: An incredibly powerful energy pulse artillery cannon. Fires a single, unstable projectile of pure energy at long range that explodes violently on impact. Very inaccurate as it is meant to hit large targets, while the explosion will ignite anything nearby and melt through starship-grade armour plating.\n\nAs the intended use is for sieges and planetary defences, the weapon cannot be aimed below a certain angle. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_Gun_PlasmaHellgator.description>Un canon d'artillerie à impulsion énergétique incroyablement puissant. Il tire à longue portée un unique projectile instable d'énergie pure, qui explose violemment à l'impact. Conçu pour toucher de grandes cibles, il est très imprécis, mais l'explosion enflamme tout aux alentours et fait fondre jusqu'au blindage d'un vaisseau spatial.\n\nPrévue pour les sièges et la défense planétaire, l'arme ne peut pas viser en dessous d'un certain angle.</RM_Gun_PlasmaHellgator.description>
+
+  <!-- EN: hellgator -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <RM_Gun_PlasmaHellgator.verbs.Verb_Shoot.label>Hellgator</RM_Gun_PlasmaHellgator.verbs.Verb_Shoot.label>
+
+  <!-- EN: encapsulated plasma -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <RM_Bullet_PlasmaHellgator.label>plasma encapsulé</RM_Bullet_PlasmaHellgator.label>
+
+  <!-- EN: immolator grenade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <RM_Weapon_GrenadePlasmaImmolator.label>grenade immolatrice</RM_Weapon_GrenadePlasmaImmolator.label>
+
+  <!-- EN: A stack of antipersonnel plasma pulse grenades. The resulting explosion will ignite anything nearby. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_Weapon_GrenadePlasmaImmolator.description>Un lot de grenades antipersonnel à impulsion de plasma. L'explosion enflamme tout aux alentours.</RM_Weapon_GrenadePlasmaImmolator.description>
+
+  <!-- EN: throw immolator grenade -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <RM_Weapon_GrenadePlasmaImmolator.verbs.throw_immolator_grenade.label>lancer une grenade immolatrice</RM_Weapon_GrenadePlasmaImmolator.verbs.throw_immolator_grenade.label>
+
+  <!-- EN: immolator grenade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <RM_Proj_GrenadeImmolator.label>grenade immolatrice</RM_Proj_GrenadeImmolator.label>
+
+</LanguageData>

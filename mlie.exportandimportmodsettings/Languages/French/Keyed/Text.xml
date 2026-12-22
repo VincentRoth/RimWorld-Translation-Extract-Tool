@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Installed mod-version: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <EIMS.modVersion>Version installée du mod : {0}</EIMS.modVersion>
+
+  <!-- EN: Will overwrite the current mod-settings of the mod with the settings-file at {0} -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <EIMS.ImportTooltip>Écrase les paramètres actuels du mod avec le fichier de paramètres situé dans {0}</EIMS.ImportTooltip>
+
+  <!-- EN: No settings-file found to import from {0} -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <EIMS.ImportTooltipInactive>Aucun fichier de paramètres à importer dans {0}</EIMS.ImportTooltipInactive>
+
+  <!-- EN: NOTE: This will overwrite the current mod-settings of the mod with the settings-file at {0}. Depending on the mod this may trigger errors or warning as the mod will be reloaded using these updated values. A restart may be required to fully apply the values. Continue? -->
+  <!-- Conserver tels quels : {0} -->
+  <EIMS.ImportVerify>REMARQUE : cette opération écrasera les paramètres actuels du mod avec le fichier de paramètres situé dans {0}. Selon le mod, cela peut provoquer des erreurs ou des avertissements, car il sera rechargé avec ces nouvelles valeurs. Un redémarrage peut être nécessaire pour les appliquer entièrement. Continuer ?</EIMS.ImportVerify>
+
+  <!-- EN: NOTE: This will overwrite the current mod-settings of all mods with the settings-files at {0} if they are different. Depending on the mods this may trigger errors or warning as the mods will be reloaded using these updated values. A restart is probably required to fully apply the values. Continue? -->
+  <!-- Conserver tels quels : {0} -->
+  <EIMS.ImportAllVerify>REMARQUE : cette opération écrasera les paramètres actuels de tous les mods avec les fichiers de paramètres situés dans {0}, s'ils sont différents. Selon les mods, cela peut provoquer des erreurs ou des avertissements, car ils seront rechargés avec ces nouvelles valeurs. Un redémarrage est probablement nécessaire pour les appliquer entièrement. Continuer ?</EIMS.ImportAllVerify>
+
+  <!-- EN: Will export a copy of the current settings to {0} -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <EIMS.ExportTooltip>Exporte une copie des paramètres actuels vers {0}</EIMS.ExportTooltip>
+
+  <!-- EN: Exported mod-settings for {0} to {1} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <EIMS.ExportedSettings>Paramètres de {0} exportés vers {1}</EIMS.ExportedSettings>
+
+  <!-- EN: Imported mod-settings for {0} from {1}, please reopen settings to verify. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <EIMS.ImportedSettings>Paramètres de {0} importés depuis {1}. Rouvrez les paramètres pour vérifier.</EIMS.ImportedSettings>
+
+  <!-- EN: Failed to import settings for {0} from {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <EIMS.FailedToImport>Impossible d'importer les paramètres de {0} depuis {1}</EIMS.FailedToImport>
+
+  <!-- EN: Failed to import settings for {0} from {1}, file not found -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <EIMS.FailedToFindFile>Impossible d'importer les paramètres de {0} depuis {1} : fichier introuvable</EIMS.FailedToFindFile>
+
+  <!-- EN: Failed to export settings for {0} to {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <EIMS.FailedToExport>Impossible d'exporter les paramètres de {0} vers {1}</EIMS.FailedToExport>
+
+  <!-- EN: Cound not verify that the path exists, will not be able to save it -->
+  <EIMS.SaveLocationMissing>Impossible de vérifier que le chemin existe : il ne pourra pas être enregistré</EIMS.SaveLocationMissing>
+
+  <!-- EN: Export/Import button placement -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <EIMS.ButtonsLocation>Emplacement des boutons d'export et d'import</EIMS.ButtonsLocation>
+
+  <!-- EN: Export/Import location -->
+  <EIMS.SaveLocation>Dossier d'export et d'import</EIMS.SaveLocation>
+
+  <!-- EN: Where folder where mod-configs are exported to and read from -->
+  <EIMS.SaveLocationTT>Dossier où les paramètres des mods sont exportés et lus</EIMS.SaveLocationTT>
+
+  <!-- EN: Export mod-settings for all active-mods -->
+  <EIMS.ExportAllActive>Exporter les paramètres de tous les mods actifs</EIMS.ExportAllActive>
+
+  <!-- EN: Import existing mod-settings for all active-mods -->
+  <EIMS.ImportAllActive>Importer les paramètres existants de tous les mods actifs</EIMS.ImportAllActive>
+
+  <!-- EN: Exported {0} mod-settings to {1} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <EIMS.ExportedAllSettings>Paramètres de {0} mods exportés vers {1}</EIMS.ExportedAllSettings>
+
+  <!-- EN: Imported {0} mod-settings (skipped {1} since they were identical) from {2} and reloaded the relevant mods, you might need to restart the game to apply them properly. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <EIMS.ImportedAllSettings>Paramètres de {0} mods importés depuis {2} ({1} ignorés car identiques) et mods concernés rechargés. Il faudra peut-être redémarrer le jeu pour les appliquer correctement.</EIMS.ImportedAllSettings>
+
+  <!-- EN: Imported {0} mod-settings (skipped {1} since they were identical, {2} active mods had no settings to import) from {3} and reloaded the relevant mods, you might need to restart the game to apply them properly. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <EIMS.ImportedAllSettingsNew>Paramètres de {0} mods importés depuis {3} ({1} ignorés car identiques, {2} mods actifs sans paramètres à importer) et mods concernés rechargés. Il faudra peut-être redémarrer le jeu pour les appliquer correctement.</EIMS.ImportedAllSettingsNew>
+
+</LanguageData>

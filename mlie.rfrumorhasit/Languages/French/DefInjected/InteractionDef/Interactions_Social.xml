@@ -1,0 +1,143 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: chatted about someone -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <ChattedAboutSomeone.label>discussion sur quelqu'un</ChattedAboutSomeone.label>
+
+  <!-- EN: 
+    <li>r_logentry->[INITIATOR_nameDef] chatted with [RECIPIENT_nameDef] about the other colonists.</li>
+   -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] [RECIPIENT_nameDef] -->
+  <ChattedAboutSomeone.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a discuté des autres colons avec [RECIPIENT_nameDef].</li>
+  </ChattedAboutSomeone.logRulesInitiator.rulesStrings>
+
+  <!-- EN: make peace -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Apologize.label>faire la paix</Apologize.label>
+
+  <!-- EN: 
+    <li>r_logentry->[INITIATOR_nameDef] apologized to [RECIPIENT_nameDef].</li>
+   -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] [RECIPIENT_nameDef] -->
+  <Apologize.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a présenté ses excuses à [RECIPIENT_nameDef].</li>
+  </Apologize.logRulesInitiator.rulesStrings>
+
+  <!-- EN: 
+    <li>r_logentry->[RECIPIENT_nameDef] was apologized to by [INITIATOR_nameDef].</li>
+   -->
+  <!-- Conserver tels quels : [RECIPIENT_nameDef] [INITIATOR_nameDef] -->
+  <Apologize.logRulesRecipient.rulesStrings>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef] a reçu les excuses de [INITIATOR_nameDef].</li>
+  </Apologize.logRulesRecipient.rulesStrings>
+
+  <!-- EN: make peace -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MakePeace.label>faire la paix</MakePeace.label>
+
+  <!-- EN: 
+    <li>r_logentry->[INITIATOR_nameDef] tried to convince [RECIPIENT_nameDef] to forgive a slight.</li>
+   -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] [RECIPIENT_nameDef] -->
+  <MakePeace.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a essayé de convaincre [RECIPIENT_nameDef] de pardonner un affront.</li>
+  </MakePeace.logRulesInitiator.rulesStrings>
+
+  <!-- EN: 
+    <li>r_logentry->[RECIPIENT_nameDef] was asked by [INITIATOR_nameDef] to forgive a slight.</li>
+   -->
+  <!-- Conserver tels quels : [RECIPIENT_nameDef] [INITIATOR_nameDef] -->
+  <MakePeace.logRulesRecipient.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a demandé à [RECIPIENT_nameDef] de pardonner un affront.</li>
+  </MakePeace.logRulesRecipient.rulesStrings>
+
+  <!-- EN: shared secret -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <SharedSecret.label>secret partagé</SharedSecret.label>
+
+  <!-- EN: 
+    <li>r_logentry->[INITIATOR_nameDef] shared a secret with [RECIPIENT_nameDef].</li>
+   -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] [RECIPIENT_nameDef] -->
+  <SharedSecret.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a partagé un secret avec [RECIPIENT_nameDef].</li>
+  </SharedSecret.logRulesInitiator.rulesStrings>
+
+  <!-- EN: 
+    <li>r_logentry->[INITIATOR_nameDef] shared a secret with [RECIPIENT_nameDef].</li>
+   -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] [RECIPIENT_nameDef] -->
+  <SharedSecret.logRulesRecipient.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a partagé un secret avec [RECIPIENT_nameDef].</li>
+  </SharedSecret.logRulesRecipient.rulesStrings>
+
+  <!-- EN: reveal secret -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <RevealSecret.label>révéler un secret</RevealSecret.label>
+
+  <!-- EN: 
+    <li>r_logentry->[INITIATOR_nameDef] revealed another colonist's secret to [RECIPIENT_nameDef].</li>
+   -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] [RECIPIENT_nameDef] -->
+  <RevealSecret.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a révélé le secret d'un autre colon à [RECIPIENT_nameDef].</li>
+  </RevealSecret.logRulesInitiator.rulesStrings>
+
+  <!-- EN: 
+    <li>r_logentry->[RECIPIENT_nameDef] was told another colonist's secret by [INITIATOR_nameDef].</li>
+   -->
+  <!-- Conserver tels quels : [RECIPIENT_nameDef] [INITIATOR_nameDef] -->
+  <RevealSecret.logRulesRecipient.rulesStrings>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef] a appris de [INITIATOR_nameDef] le secret d'un autre colon.</li>
+  </RevealSecret.logRulesRecipient.rulesStrings>
+
+  <!-- EN: spread rumors -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <SpreadRumors.label>répandre des rumeurs</SpreadRumors.label>
+
+  <!-- EN: 
+    <li>r_logentry->[INITIATOR_nameDef] spread a rumor to [RECIPIENT_nameDef].</li>
+   -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] [RECIPIENT_nameDef] -->
+  <SpreadRumors.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a rapporté une rumeur à [RECIPIENT_nameDef].</li>
+  </SpreadRumors.logRulesInitiator.rulesStrings>
+
+  <!-- EN: 
+    <li>r_logentry->[RECIPIENT_nameDef] heard a rumor from [INITIATOR_nameDef].</li>
+   -->
+  <!-- Conserver tels quels : [RECIPIENT_nameDef] [INITIATOR_nameDef] -->
+  <SpreadRumors.logRulesRecipient.rulesStrings>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef] a entendu une rumeur de la bouche de [INITIATOR_nameDef].</li>
+  </SpreadRumors.logRulesRecipient.rulesStrings>
+
+  <!-- EN: culture clash -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <CultureClash.label>choc des cultures</CultureClash.label>
+
+  <!-- EN: 
+    <li>r_logentry->[INITIATOR_nameDef] accidentally insulted [RECIPIENT_nameDef],</li>
+   -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] [RECIPIENT_nameDef] -->
+  <CultureClash.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a vexé [RECIPIENT_nameDef] sans le vouloir,</li>
+  </CultureClash.logRulesInitiator.rulesStrings>
+
+  <!-- EN: 
+    <li>r_logentry->[RECIPIENT_nameDef] was insulted by [INITIATOR_nameDef],</li>
+   -->
+  <!-- Conserver tels quels : [RECIPIENT_nameDef] [INITIATOR_nameDef] -->
+  <CultureClash.logRulesRecipient.rulesStrings>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef] a subi une insulte de [INITIATOR_nameDef],</li>
+  </CultureClash.logRulesRecipient.rulesStrings>
+
+</LanguageData>

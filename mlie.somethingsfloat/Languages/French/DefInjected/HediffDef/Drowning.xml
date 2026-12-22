@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: drowning -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <STF_Drowning.label>noyade</STF_Drowning.label>
+
+  <!-- EN: Pawn is struggling to keep above the water and is risking drowning. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <STF_Drowning.description>Le personnage a du mal à rester à la surface de l'eau et risque de se noyer.</STF_Drowning.description>
+
+  <!-- EN: initial -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <STF_Drowning.stages.initial.label>initiale</STF_Drowning.stages.initial.label>
+
+  <!-- EN: serious -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <STF_Drowning.stages.serious.label>grave</STF_Drowning.stages.serious.label>
+
+  <!-- EN: critical -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <STF_Drowning.stages.critical.label>critique</STF_Drowning.stages.critical.label>
+
+  <!-- EN: drowning -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : garwel.celsius) : à relire -->
+  <STF_Drowning.labelNoun>noyade</STF_Drowning.labelNoun>
+
+</LanguageData>

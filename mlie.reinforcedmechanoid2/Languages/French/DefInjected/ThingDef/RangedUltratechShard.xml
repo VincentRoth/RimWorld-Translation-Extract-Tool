@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: shard launcher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <RM_Gun_ShardLauncher.label>lanceur d'éclats</RM_Gun_ShardLauncher.label>
+
+  <!-- EN: A small crystalline weapons system. By shearing a larger crystal into shards, the ammunition can then be launched and automatically home in on the target painted by the weapon.\n\nWhile the shards move comparatively slowly, their intention is not to injure the enemy by themselves. Should enough shards hit the same target to hit critical mass, the energy will destabilise and trigger an explosion. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_Gun_ShardLauncher.description>Un petit système d'arme cristallin. Un gros cristal y est cisaillé en éclats, qui servent de munitions et se dirigent d'eux-mêmes vers la cible désignée par l'arme.\n\nAssez lents, les éclats ne sont pas faits pour blesser l'ennemi à eux seuls. Si assez d'éclats touchent la même cible pour atteindre la masse critique, l'énergie se déstabilise et provoque une explosion.</RM_Gun_ShardLauncher.description>
+
+  <!-- EN: grip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <RM_Gun_ShardLauncher.tools.grip.label>poignée</RM_Gun_ShardLauncher.tools.grip.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <RM_Gun_ShardLauncher.tools.barrel.label>canon</RM_Gun_ShardLauncher.tools.barrel.label>
+
+  <!-- EN: crystal -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <RM_Gun_ShardLauncher.tools.crystal.label>cristal</RM_Gun_ShardLauncher.tools.crystal.label>
+
+  <!-- EN: shard launcher -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <RM_Gun_ShardLauncher.verbs.Verb_Shoot.label>lanceur d'éclats</RM_Gun_ShardLauncher.verbs.Verb_Shoot.label>
+
+  <!-- EN: shard shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <RM_Bullet_ShardLauncher.label>tir d'éclat</RM_Bullet_ShardLauncher.label>
+
+  <!-- EN: shard lance -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <RM_Gun_ShardLance.label>lance à éclats</RM_Gun_ShardLance.label>
+
+  <!-- EN: A rail-assisted crystalline weapons system. By shearing a large crystal into shards, the ammunition can then be launched by the acceleration rail towards the target.\n\nThis variant doesn’t include a painting system, as such the projectiles lack homing capabilities. Should enough shards hit the same target to hit critical mass, the energy will destabilise and trigger an explosion. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_Gun_ShardLance.description>Un système d'arme cristallin assisté par rail. Un gros cristal y est cisaillé en éclats, que le rail d'accélération propulse vers la cible.\n\nCette variante n'a pas de système de désignation : ses projectiles ne sont pas guidés. Si assez d'éclats touchent la même cible pour atteindre la masse critique, l'énergie se déstabilise et provoque une explosion.</RM_Gun_ShardLance.description>
+
+  <!-- EN: grip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <RM_Gun_ShardLance.tools.grip.label>poignée</RM_Gun_ShardLance.tools.grip.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <RM_Gun_ShardLance.tools.barrel.label>canon</RM_Gun_ShardLance.tools.barrel.label>
+
+  <!-- EN: crystal -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <RM_Gun_ShardLance.tools.crystal.label>cristal</RM_Gun_ShardLance.tools.crystal.label>
+
+  <!-- EN: shard lance -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <RM_Gun_ShardLance.verbs.Verb_Shoot.label>lance à éclats</RM_Gun_ShardLance.verbs.Verb_Shoot.label>
+
+  <!-- EN: shard shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <RM_Bullet_ShardLance.label>tir d'éclat</RM_Bullet_ShardLance.label>
+
+  <!-- EN: shard swarmer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <RM_Gun_ShardSwarmer.label>lance-essaim d'éclats</RM_Gun_ShardSwarmer.label>
+
+  <!-- EN: A large crystalline weapons system. By shearing massive crystals into shards, the ammunition can then be launched and automatically home in on the target painted by the weapon. However, as it is so bulky and unwieldy, it cannot properly track targets at close range.\n\nWhile the shards move comparatively slowly, they are fired in a massive swarm in order to more likely trigger their intended effect. Should enough shards hit the same target to hit critical mass, the energy will destabilise and trigger an explosion. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_Gun_ShardSwarmer.description>Un grand système d'arme cristallin. D'énormes cristaux y sont cisaillés en éclats, qui servent de munitions et se dirigent d'eux-mêmes vers la cible désignée par l'arme. Trop encombrant et peu maniable, il suit mal les cibles à courte portée.\n\nLes éclats sont assez lents, mais tirés en un essaim massif qui a plus de chances de produire l'effet voulu. Si assez d'éclats touchent la même cible pour atteindre la masse critique, l'énergie se déstabilise et provoque une explosion.</RM_Gun_ShardSwarmer.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <RM_Gun_ShardSwarmer.tools.barrel.label>canon</RM_Gun_ShardSwarmer.tools.barrel.label>
+
+  <!-- EN: crystal -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <RM_Gun_ShardSwarmer.tools.crystal.label>cristal</RM_Gun_ShardSwarmer.tools.crystal.label>
+
+  <!-- EN: shard swarmer -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <RM_Gun_ShardSwarmer.verbs.Verb_Shoot.label>lance-essaim d'éclats</RM_Gun_ShardSwarmer.verbs.Verb_Shoot.label>
+
+  <!-- EN: shard shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <RM_Bullet_ShardSwarmer.label>tir d'éclat</RM_Bullet_ShardSwarmer.label>
+
+</LanguageData>

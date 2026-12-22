@@ -1,0 +1,146 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Installed mod-version: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CropRotation.ModVersion>Version installée du mod : {0}</CropRotation.ModVersion>
+
+  <!-- EN: Change per each crop-cycle calculation: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CropRotation.ChangeValue>Variation par cycle de culture : {0}</CropRotation.ChangeValue>
+
+  <!-- EN: When calculating yield, this is the amount added/removed per previous crop planted. This is limited by the maximum history-count defined below. -->
+  <CropRotation.ChangeValueTT>Lors du calcul du rendement, quantité ajoutée ou retirée pour chaque culture précédente. Elle est limitée par l'historique maximal défini ci-dessous.</CropRotation.ChangeValueTT>
+
+  <!-- EN: Maximum yield multiplier: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CropRotation.HighLimit>Multiplicateur de rendement maximal : {0}</CropRotation.HighLimit>
+
+  <!-- EN: The highest multiplier for good crop-rotation -->
+  <CropRotation.HighLimitTT>Le multiplicateur le plus élevé, pour une bonne rotation des cultures</CropRotation.HighLimitTT>
+
+  <!-- EN: Minimum yield multiplier: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CropRotation.LowLimit>Multiplicateur de rendement minimal : {0}</CropRotation.LowLimit>
+
+  <!-- EN: The lowest multiplier for lack of crop-rotation -->
+  <CropRotation.LowLimitTT>Le multiplicateur le plus faible, en l'absence de rotation des cultures</CropRotation.LowLimitTT>
+
+  <!-- EN: Maximum crop-history: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CropRotation.MaxHistory>Historique maximal des cultures : {0}</CropRotation.MaxHistory>
+
+  <!-- EN: The amount of previous crops planted to take into account when calculating yield-changes -->
+  <CropRotation.MaxHistoryTT>Le nombre de cultures précédentes prises en compte dans le calcul du rendement</CropRotation.MaxHistoryTT>
+
+  <!-- EN: Crop-rotation multiplier: x{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CropRotation.CropRotationMultiplier>Multiplicateur de rotation des cultures : x{0}</CropRotation.CropRotationMultiplier>
+
+  <!-- EN: Lowered yield (average): {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CropRotation.ZoneLowYield>Rendement réduit (moyenne) : {0}</CropRotation.ZoneLowYield>
+
+  <!-- EN: Increased yield (average): {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CropRotation.ZoneHighYield>Rendement augmenté (moyenne) : {0}</CropRotation.ZoneHighYield>
+
+  <!-- EN: Lowered yield: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CropRotation.ModifiedYieldLowInfo>Rendement réduit : {0}</CropRotation.ModifiedYieldLowInfo>
+
+  <!-- EN: Lowered yield -->
+  <CropRotation.ModifiedYieldLow>Rendement réduit</CropRotation.ModifiedYieldLow>
+
+  <!-- EN: Increased yield: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CropRotation.ModifiedYieldHighInfo>Rendement augmenté : {0}</CropRotation.ModifiedYieldHighInfo>
+
+  <!-- EN: Increased yield -->
+  <CropRotation.ModifiedYieldHigh>Rendement augmenté</CropRotation.ModifiedYieldHigh>
+
+  <!-- EN: Due to lack of crop rotation the yield when harvesting will be lowered.\nTry to change your sown crops regularly to increase yield. -->
+  <CropRotation.ModifiedYieldLowTT>Faute de rotation des cultures, le rendement de la récolte sera réduit.\nChangez régulièrement de culture pour l'augmenter.</CropRotation.ModifiedYieldLowTT>
+
+  <!-- EN: Due to good crop rotation the yield when harvesting will be increased. -->
+  <CropRotation.ModifiedYieldHighTT>Grâce à une bonne rotation des cultures, le rendement de la récolte sera augmenté.</CropRotation.ModifiedYieldHighTT>
+
+  <!-- EN: Determine which extra plant should be sown here. Pawns will alternate between all defined crops. -->
+  <!-- Contexte: Description / infobulle -->
+  <CropRotation.ExtraPlantDesc>Choisissez la plante supplémentaire à semer ici. Les colons alterneront entre toutes les cultures choisies.</CropRotation.ExtraPlantDesc>
+
+  <!-- EN: Extra plants -->
+  <CropRotation.NoExtraPlantSelected>Plantes supplémentaires</CropRotation.NoExtraPlantSelected>
+
+  <!-- EN: Selected plant will only be planted during {0} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <CropRotation.ExtraPlantForSeasonDesc>La plante choisie ne sera semée que pendant : {0}</CropRotation.ExtraPlantForSeasonDesc>
+
+  <!-- EN: Require three different crops for improvement -->
+  <CropRotation.RequireThree>Exiger trois cultures différentes pour un gain</CropRotation.RequireThree>
+
+  <!-- EN: If checked only zones that rotates between three or more crops will see an increase in yield. Rotation of two crops will just not make the yield lower. -->
+  <CropRotation.RequireThreeTT>Si cette option est cochée, seules les zones qui alternent entre trois cultures ou plus verront leur rendement augmenter. Alterner deux cultures évite seulement qu'il baisse.</CropRotation.RequireThreeTT>
+
+  <!-- EN: Rotating crops still lowers yield -->
+  <CropRotation.AlwaysLower>La rotation réduit quand même le rendement</CropRotation.AlwaysLower>
+
+  <!-- EN: If checked rotating crops will still lower yield but at half the speed of not switching crops.  -->
+  <!-- Espaces à conserver : une espace à la fin (texte assemblé par le code) -->
+  <CropRotation.AlwaysLowerTT>Si cette option est cochée, le rendement baisse même avec une rotation, mais deux fois moins vite que sans changer de culture.</CropRotation.AlwaysLowerTT>
+
+  <!-- EN: Burning crops increases yield -->
+  <CropRotation.FireIncreases>Le brûlage des cultures augmente le rendement</CropRotation.FireIncreases>
+
+  <!-- EN: If a crop is destroyed by fire, a part of its growth-percent are added to the current yield-calculations. -->
+  <CropRotation.FireIncreasesTT>Si une culture est détruite par le feu, une partie de sa croissance est ajoutée au calcul du rendement.</CropRotation.FireIncreasesTT>
+
+  <!-- EN: Percent of burned plants growth to add to next yield: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CropRotation.FireIncreasePercent>Part de la croissance des plantes brûlées ajoutée au rendement suivant : {0}</CropRotation.FireIncreasePercent>
+
+  <!-- EN: How much of the burned plants growth-percent will be added to the next crops yield when burned. -->
+  <CropRotation.FireIncreasePercentTT>La part de la croissance des plantes brûlées qui sera ajoutée au rendement de la culture suivante.</CropRotation.FireIncreasePercentTT>
+
+  <!-- EN: Cells left unsown will slowly regain yield -->
+  <CropRotation.TimeIncreases>Les cases non semées regagnent peu à peu du rendement</CropRotation.TimeIncreases>
+
+  <!-- EN: If left unsown, cells will slowly regain yield up to 100% over time -->
+  <CropRotation.TimeIncreasesTT>Si elles ne sont pas semées, les cases regagnent peu à peu du rendement, jusqu'à 100 %.</CropRotation.TimeIncreasesTT>
+
+  <!-- EN: Yield percent regained per quandrum left empty: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CropRotation.TimeIncreasesPerQuandrum>Rendement regagné par saison sans semis : {0}</CropRotation.TimeIncreasesPerQuandrum>
+
+  <!-- EN: Over one Quandrum this is how much yield is regained, up to a maximum of 100% yield. -->
+  <CropRotation.TimeIncreasesPerQuandrumTT>Le rendement regagné en une saison, jusqu'à un maximum de 100 %.</CropRotation.TimeIncreasesPerQuandrumTT>
+
+  <!-- EN: Verbose logging -->
+  <CropRotation.VerboseLogging>Journalisation détaillée</CropRotation.VerboseLogging>
+
+  <!-- EN: For debugging and extra info -->
+  <CropRotation.VerboseLoggingTT>Pour le débogage et des informations supplémentaires</CropRotation.VerboseLoggingTT>
+
+  <!-- EN: Burn crops -->
+  <CropRotation.BurnCrops>Brûler les cultures</CropRotation.BurnCrops>
+
+  <!-- EN: Burns down all crops on the field to improve yield -->
+  <CropRotation.BurnCropsTT>Brûle toutes les cultures du champ pour améliorer le rendement</CropRotation.BurnCropsTT>
+
+  <!-- EN: Dynamic/ Seasonal -->
+  <CropRotation.SwitchExtraCropType>Dynamique / saisonnier</CropRotation.SwitchExtraCropType>
+
+  <!-- EN: Switches between dynamic extra crops and seasonal extra crops -->
+  <CropRotation.SwitchExtraCropTypeTT>Bascule entre des cultures supplémentaires dynamiques et saisonnières</CropRotation.SwitchExtraCropTypeTT>
+
+  <!-- EN: Auto-rotation requires research -->
+  <CropRotation.RequireResearch>La rotation automatique nécessite une recherche</CropRotation.RequireResearch>
+
+  <!-- EN: To automatically rotate the crops of the fields you will need to complete research-projects first -->
+  <CropRotation.RequireResearchTT>Pour alterner automatiquement les cultures des champs, il faut d'abord terminer des projets de recherche</CropRotation.RequireResearchTT>
+
+  <!-- EN: NOTE: To change this option you cannot have a game loaded\nTo automatically rotate the crops of the fields you will need to complete research-projects first -->
+  <CropRotation.RequireResearchOngoingTT>REMARQUE : cette option ne peut pas être changée quand une partie est chargée\nPour alterner automatiquement les cultures des champs, il faut d'abord terminer des projets de recherche</CropRotation.RequireResearchOngoingTT>
+
+</LanguageData>

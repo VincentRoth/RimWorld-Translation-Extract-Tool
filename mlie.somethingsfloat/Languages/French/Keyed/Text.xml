@@ -1,0 +1,253 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Verbose Logging -->
+  <STF.VerboseLogging>Journalisation détaillée</STF.VerboseLogging>
+
+  <!-- EN: Debug Logging -->
+  <STF.DebugLogging>Journalisation de débogage</STF.DebugLogging>
+
+  <!-- EN: Reset -->
+  <STF.Reset>Réinitialiser</STF.Reset>
+
+  <!-- EN: For a bit more info, can be used to find the cause of issues. -->
+  <STF.VerboseLoggingTT>Donne un peu plus d'informations, pour trouver la cause d'un problème.</STF.VerboseLoggingTT>
+
+  <!-- EN: Logs everything, this is really just usable when developing the mod -->
+  <STF.DebugLoggingTT>Enregistre tout ; utile seulement pour développer le mod</STF.DebugLoggingTT>
+
+  <!-- EN: No notifications -->
+  <STF.NoNotifications>Aucune notification</STF.NoNotifications>
+
+  <!-- EN: Do not give any notifications about events in this mod -->
+  <STF.NoNotificationsTT>N'affiche aucune notification sur les événements de ce mod</STF.NoNotificationsTT>
+
+  <!-- EN: Forbid when leaving stockpile -->
+  <STF.ForbidWhenMoving>Interdire les objets qui quittent une zone de stockage</STF.ForbidWhenMoving>
+
+  <!-- EN: Will forbid any item that floats away from a stockpile that allows the item. This will stop pawns from constantly try to return items that float away. -->
+  <STF.ForbidWhenMovingTT>Interdit tout objet qui dérive hors d'une zone de stockage l'acceptant. Les colons n'essaieront donc pas sans cesse de rapporter les objets emportés.</STF.ForbidWhenMovingTT>
+
+  <!-- EN: Relative floating-speed {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <STF.RelativeFloatSpeed>Vitesse de dérive relative : {0}</STF.RelativeFloatSpeed>
+
+  <!-- EN: A slower floating speed will cause item positions to change less frequently and lower the performance need for the mod. -->
+  <STF.RelativeFloatSpeedTT>Avec une dérive plus lente, les objets changent moins souvent de position et le mod demande moins de ressources.</STF.RelativeFloatSpeedTT>
+
+  <!-- EN: Things can float under bridges/ice -->
+  <STF.FloatUnderBridges>Les objets peuvent flotter sous les ponts et la glace</STF.FloatUnderBridges>
+
+  <!-- EN: Things will float under bridges/ice, their texture being hidden during the path -->
+  <STF.FloatUnderBridgesTT>Les objets passent sous les ponts et la glace ; leur texture est masquée pendant le trajet</STF.FloatUnderBridgesTT>
+
+  <!-- EN:    Notify on items under bridges -->
+  <!-- Espaces à conserver : 3 espaces au début (texte assemblé par le code) -->
+  <STF.FloatUnderBridgesInfo>   Signaler les objets sous les ponts</STF.FloatUnderBridgesInfo>
+
+  <!-- EN: Show a message when there are items floating under bridges -->
+  <STF.FloatUnderBridgesInfoTT>Affiche un message lorsque des objets flottent sous les ponts</STF.FloatUnderBridgesInfoTT>
+
+  <!-- EN: Things can wash up on land -->
+  <STF.AllowStranding>Les objets peuvent s'échouer sur la terre ferme</STF.AllowStranding>
+
+  <!-- EN: When floating near land, things may wash up on the shore -->
+  <STF.AllowStrandingTT>Les objets qui flottent près de la terre peuvent s'échouer sur le rivage</STF.AllowStrandingTT>
+
+  <!-- EN: Downed pawns float -->
+  <STF.DownedPawnsFloat>Les personnages à terre flottent</STF.DownedPawnsFloat>
+
+  <!-- EN: Pawns that are downed will also float, but at a slower rate than corpses. -->
+  <STF.DownedPawnsFloatTT>Les personnages à terre flottent aussi, mais dérivent plus lentement que les cadavres.</STF.DownedPawnsFloatTT>
+
+  <!-- EN: Downed pawns in non-shallow water can drown -->
+  <STF.DownedPawnsDrown>Les personnages à terre en eau profonde peuvent se noyer</STF.DownedPawnsDrown>
+
+  <!-- EN: Pawns that are downed in non-shallow water can drown. Helmets with vacuum resistance or the EVA-tag will prevent this. -->
+  <STF.DownedPawnsDrownTT>Les personnages à terre dans une eau qui n'est pas peu profonde peuvent se noyer. Les casques résistants au vide ou portant l'étiquette EVA l'évitent.</STF.DownedPawnsDrownTT>
+
+  <!-- EN: Pawns can loose footing in moving water -->
+  <STF.PawnsCanFall>Les personnages peuvent perdre pied dans l'eau mouvante</STF.PawnsCanFall>
+
+  <!-- EN: There is a chance that pawns can slip in moving water and become downed for a little while. This scales with their manipulation-skill -->
+  <STF.PawnsCanFallTT>Les personnages peuvent glisser dans l'eau mouvante et se retrouver à terre un petit moment. Le risque dépend de leur capacité de manipulation</STF.PawnsCanFallTT>
+
+  <!-- EN: Manipulation threshold: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <STF.ManipulationThreshold>Seuil de manipulation : {0}</STF.ManipulationThreshold>
+
+  <!-- EN: The manipulation value below witch pawns can loose their footing when walking in water -->
+  <STF.ManipulationThresholdTT>La valeur de manipulation en dessous de laquelle les personnages peuvent perdre pied en marchant dans l'eau</STF.ManipulationThresholdTT>
+
+  <!-- EN: Relative fall-chance in shallow waters: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <STF.RelativeChanceInShallows>Risque de chute relatif en eau peu profonde : {0}</STF.RelativeChanceInShallows>
+
+  <!-- EN: Chance of loosing footing in shallow waters is further limited by this setting. Shallow waters include all with "shallow" in the name or that can dry into something else, like Marsh. -->
+  <STF.RelativeChanceInShallowsTT>Ce réglage réduit encore le risque de perdre pied en eau peu profonde. Sont comptées toutes les eaux dont le nom contient « shallow » ou qui peuvent s'assécher, comme les marais.</STF.RelativeChanceInShallowsTT>
+
+  <!-- EN: Use smooth floating animation -->
+  <STF.SmoothAnimation>Animation de dérive fluide</STF.SmoothAnimation>
+
+  <!-- EN: Things will move smoothly from cell to cell when floating. This adds some calculations so disable it if you notice a performance loss. -->
+  <STF.SmoothAnimationTT>Les objets flottants glissent doucement d'une case à l'autre. Cela ajoute des calculs : désactivez l'option si le jeu ralentit.</STF.SmoothAnimationTT>
+
+  <!-- EN:    Add bobbing animation -->
+  <!-- Espaces à conserver : 3 espaces au début (texte assemblé par le code) -->
+  <STF.Bobbing>   Animation de ballottement</STF.Bobbing>
+
+  <!-- EN: Floating things will move in a small circular motion. -->
+  <STF.BobbingTT>Les objets flottants décrivent de petits cercles.</STF.BobbingTT>
+
+  <!-- EN: Allow caught items -->
+  <STF.AllowOnStuck>Autoriser les objets retenus</STF.AllowOnStuck>
+
+  <!-- EN: Will automatically allow items that gets stuck in a net or blocked by bars -->
+  <STF.AllowOnStuckTT>Autorise automatiquement les objets pris dans un filet ou bloqués par des barreaux</STF.AllowOnStuckTT>
+
+  <!-- EN: Despawn at map-edge -->
+  <STF.DespawnAtMapEdge>Faire disparaître les objets au bord de la carte</STF.DespawnAtMapEdge>
+
+  <!-- EN: Floating things will despawn instead of being stopped by the map edge. -->
+  <STF.DespawnAtMapEdgeTT>Les objets flottants disparaissent au lieu d'être arrêtés par le bord de la carte.</STF.DespawnAtMapEdgeTT>
+
+  <!-- EN: Spawning of items is disabled in the mod-settings -->
+  <STF.SpawnNewItemsDisabled>L'apparition d'objets est désactivée dans les paramètres du mod</STF.SpawnNewItemsDisabled>
+
+  <!-- EN: Spawn items at river map-edge -->
+  <STF.SpawnNewItems>Faire apparaître des objets là où la rivière touche le bord de la carte</STF.SpawnNewItems>
+
+  <!-- EN: Things can spawn at the edge of the map if there is a river flowing. -->
+  <STF.SpawnNewItemsTT>Des objets peuvent apparaître au bord de la carte si une rivière la traverse.</STF.SpawnNewItemsTT>
+
+  <!-- EN: Maximum value of spawned items: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <STF.MaxSpawnValue>Valeur maximale des objets qui apparaissent : {0}</STF.MaxSpawnValue>
+
+  <!-- EN: The maximum value of each stack of items spawned -->
+  <STF.MaxSpawnValueTT>La valeur maximale de chaque pile d'objets qui apparaît</STF.MaxSpawnValueTT>
+
+  <!-- EN: Minimum time between items spawning: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <STF.MinTimeBetweenItems>Temps minimum entre deux apparitions : {0}</STF.MinTimeBetweenItems>
+
+  <!-- EN: The minimum time between things spawning in the river. -->
+  <STF.MinTimeBetweenItemsTT>Le temps minimum entre deux apparitions d'objets dans la rivière.</STF.MinTimeBetweenItemsTT>
+
+  <!-- EN: Forbid spawning items -->
+  <STF.ForbidSpawningItems>Interdire les objets qui apparaissent</STF.ForbidSpawningItems>
+
+  <!-- EN: Items spawning in the river will by default be forbidden -->
+  <STF.ForbidSpawningItemsTT>Les objets qui apparaissent dans la rivière seront interdits par défaut</STF.ForbidSpawningItemsTT>
+
+  <!-- EN: Mark spawning items to be hauled urgently -->
+  <STF.HaulUrgently>Marquer les objets qui apparaissent à transporter d'urgence</STF.HaulUrgently>
+
+  <!-- EN: Items spawning in the river will by default be marked to be hauled urgently -->
+  <STF.HaulUrgentlyTT>Les objets qui apparaissent dans la rivière seront par défaut marqués à transporter d'urgence</STF.HaulUrgentlyTT>
+
+  <!-- EN: Allow living (downed) pawns to spawn -->
+  <STF.SpawnLivingPawns>Permettre l'apparition de personnages vivants (à terre)</STF.SpawnLivingPawns>
+
+  <!-- EN: Living, but downed, pawns can spawn. You can choose to rescue them if you want. -->
+  <STF.SpawnLivingPawnsTT>Des personnages vivants, mais à terre, peuvent apparaître. À vous de choisir de les secourir ou non.</STF.SpawnLivingPawnsTT>
+
+  <!-- EN: Allow spawning in on ocean-tiles -->
+  <STF.SpawnInOceanTiles>Permettre l'apparition d'objets dans l'océan</STF.SpawnInOceanTiles>
+
+  <!-- EN: Things can also spawn in on edge-tiles of ocean/space, no guarantees for it to stay on the map. -->
+  <STF.SpawnInOceanTilesTT>Des objets peuvent aussi apparaître sur les cases du bord de type océan ou espace, sans garantie qu'ils restent sur la carte.</STF.SpawnInOceanTilesTT>
+
+  <!-- EN: Allow fertilized eggs to spawn -->
+  <STF.SpawnFertilizedEggs>Permettre l'apparition d'œufs fécondés</STF.SpawnFertilizedEggs>
+
+  <!-- EN: Fertilized eggs can spawn, hatched animals from these eggs will be considered part of the colony. -->
+  <STF.SpawnFertilizedEggsTT>Des œufs fécondés peuvent apparaître ; les animaux qui en naissent feront partie de la colonie.</STF.SpawnFertilizedEggsTT>
+
+  <!-- EN: Notify on all spawning items -->
+  <STF.NotifyOfSpawningItems>Signaler toutes les apparitions d'objets</STF.NotifyOfSpawningItems>
+
+  <!-- EN: Will show a message about anything spawning in the river -->
+  <STF.NotifyOfSpawningItemsTT>Affiche un message pour tout ce qui apparaît dans la rivière</STF.NotifyOfSpawningItemsTT>
+
+  <!-- EN: Reserved items will not move -->
+  <STF.ReservedItemsWillNotMove>Les objets réservés ne bougent pas</STF.ReservedItemsWillNotMove>
+
+  <!-- EN: Will make items that are reserved to be used in a toil to stay still to not cause issues when working -->
+  <STF.ReservedItemsWillNotMoveTT>Les objets réservés pour une tâche restent en place, afin de ne pas gêner le travail</STF.ReservedItemsWillNotMoveTT>
+
+  <!-- EN: Warn about any drowning non-enemy -->
+  <STF.WarnForAllFriendlyPawns>Prévenir de la noyade de tout non-ennemi</STF.WarnForAllFriendlyPawns>
+
+  <!-- EN: Will notify about any non-enemy drowning -->
+  <STF.WarnForAllFriendlyPawnsTT>Vous prévient quand un personnage non ennemi se noie</STF.WarnForAllFriendlyPawnsTT>
+
+  <!-- EN: Any item will float away in space -->
+  <STF.AnythingFloatsInSpace>Tous les objets dérivent dans l'espace</STF.AnythingFloatsInSpace>
+
+  <!-- EN: If enabled, any item will float away in space. If disabled, only chunks will float away. -->
+  <STF.AnythingFloatsInSpaceTT>Si cette option est activée, tous les objets dérivent dans l'espace. Sinon, seuls les gravats dérivent.</STF.AnythingFloatsInSpaceTT>
+
+  <!-- EN: Pawns floating away -->
+  <STF.PawnIsFloatingAway>Personnages emportés par l'eau</STF.PawnIsFloatingAway>
+
+  <!-- EN: {0} is downed and floating away in the water. -->
+  <!-- Conserver tels quels : {0} -->
+  <STF.PawnIsFloatingAwayTT>À terre et emporté par l'eau : {0}.</STF.PawnIsFloatingAwayTT>
+
+  <!-- EN: Things floating under bridges/ice -->
+  <STF.ThingsUnderBridge>Objets flottant sous les ponts ou la glace</STF.ThingsUnderBridge>
+
+  <!-- EN: Things that are currently floating under bridges/ice: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <STF.ThingsUnderBridgeTT>Objets qui flottent en ce moment sous les ponts ou la glace : {0}</STF.ThingsUnderBridgeTT>
+
+  <!-- EN: {0} appeared floating down the river -->
+  <!-- Conserver tels quels : {0} -->
+  <STF.ThingsFloatedIntoTheMap>Apparition au fil de la rivière : {0}</STF.ThingsFloatedIntoTheMap>
+
+  <!-- EN: {0} appeared floating in the ocean -->
+  <!-- Conserver tels quels : {0} -->
+  <STF.ThingsFloatedInFromTheOcean>Apparition dans l'océan : {0}</STF.ThingsFloatedInFromTheOcean>
+
+  <!-- EN: {0} appeared floating in from space -->
+  <!-- Conserver tels quels : {0} -->
+  <STF.ThingsFloatedInFromSpace>Apparition depuis l'espace : {0}</STF.ThingsFloatedInFromSpace>
+
+  <!-- EN: {0} is downed in the water and drowning, they are in desperate need of rescue! -->
+  <!-- Conserver tels quels : {0} -->
+  <STF.PawnIsDrowning>{0} est à terre dans l'eau et se noie : il faut intervenir d'urgence !</STF.PawnIsDrowning>
+
+  <!-- EN: {0} has lost their footing in the flowing water! -->
+  <!-- Conserver tels quels : {0} -->
+  <STF.PawnHasFallen>{0} a perdu pied dans l'eau mouvante !</STF.PawnHasFallen>
+
+  <!-- EN: {0} has lost their footing in the flowing water and is now floating away! -->
+  <!-- Conserver tels quels : {0} -->
+  <STF.PawnHasFallenAndFloats>{0} a perdu pied dans l'eau mouvante et se fait emporter !</STF.PawnHasFallenAndFloats>
+
+  <!-- EN: {0} has floated away -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <STF.PawnIsLostTitle>{0} : disparition au fil de l'eau</STF.PawnIsLostTitle>
+
+  <!-- EN: You failed to rescue {0} from the flowing water, and they have now floated out of sight. Hopefully they can save themselves but you may never see them again. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <STF.PawnIsLostMessage>Vous n'avez pas réussi à sauver {0} de l'eau mouvante, qui l'a emporté hors de vue. Avec un peu de chance, {0} s'en sortira, mais vous ne vous reverrez peut-être jamais.</STF.PawnIsLostMessage>
+
+  <!-- EN: Someone is struggling in the river -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <STF.PawnSpawnedTitle>Quelqu'un se débat dans la rivière</STF.PawnSpawnedTitle>
+
+  <!-- EN: You notice someone in the water, they signal you for help -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <STF.PawnSpawnedMessage>Vous remarquez quelqu'un dans l'eau, qui vous fait signe de l'aider</STF.PawnSpawnedMessage>
+
+  <!-- EN: Installed mod-version: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <STF.CurrentModVersion>Version installée du mod : {0}</STF.CurrentModVersion>
+
+</LanguageData>

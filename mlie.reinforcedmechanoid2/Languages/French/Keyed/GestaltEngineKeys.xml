@@ -1,0 +1,116 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Upgrade -->
+  <RM.Upgrade>Améliorer</RM.Upgrade>
+
+  <!-- EN: Upgrade the gestalt. This will make it consume more power, push more heat but also be more capable and able to control more mechanoids. -->
+  <!-- Contexte: Description / infobulle -->
+  <RM.UpgradeDesc>Améliorer le moteur gestalt. Il consommera plus d'énergie et dégagera plus de chaleur, mais sera plus performant et pourra contrôler plus de mécanoïdes.</RM.UpgradeDesc>
+
+  <!-- EN: Downgrade -->
+  <RM.Downgrade>Rétrograder</RM.Downgrade>
+
+  <!-- EN: Downgrade the gestalt. Reduces power consumption, pushes less heat but also be less capable and able to control fewer mechanoids. -->
+  <!-- Contexte: Description / infobulle -->
+  <RM.DowngradeDesc>Rétrograder le moteur gestalt. Il consommera moins d'énergie et dégagera moins de chaleur, mais sera moins performant et contrôlera moins de mécanoïdes.</RM.DowngradeDesc>
+
+  <!-- EN: Upgrading -->
+  <RM.Upgrading>Amélioration</RM.Upgrading>
+
+  <!-- EN: Downgrading -->
+  <RM.Downgrading>Rétrogradation</RM.Downgrading>
+
+  <!-- EN: Upgrade in process! {0} completed. -->
+  <!-- Conserver tels quels : {0} -->
+  <RM.UpgradeInProcess>Amélioration en cours ! Avancement : {0}.</RM.UpgradeInProcess>
+
+  <!-- EN: Downgrade in process! {0} completed. -->
+  <!-- Conserver tels quels : {0} -->
+  <RM.DowngradeInProcess>Rétrogradation en cours ! Avancement : {0}.</RM.DowngradeInProcess>
+
+  <!-- EN: Current level: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RM.Level>Niveau actuel : {0}</RM.Level>
+
+  <!-- EN: Hacking biocoded equipment: Failed, {0} destroyed! -->
+  <!-- Conserver tels quels : {0} -->
+  <RM.HackingBiocodedFailed>Piratage d'équipement biocodé : échec, objet détruit ({0}) !</RM.HackingBiocodedFailed>
+
+  <!-- EN: Hacking biocoded equipment: Successful! {0} is unlocked. -->
+  <!-- Conserver tels quels : {0} -->
+  <RM.HackingBiocodedSuccess>Piratage d'équipement biocodé : réussite ! Objet déverrouillé : {0}.</RM.HackingBiocodedSuccess>
+
+  <!-- EN: On cooldown for {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RM.OnCooldown>En recharge pendant {0}</RM.OnCooldown>
+
+  <!-- EN: {0} finished upgrading. -->
+  <!-- Conserver tels quels : {0} -->
+  <RM.FinishedUpgrade>Amélioration terminée : {0}.</RM.FinishedUpgrade>
+
+  <!-- EN: {0} finished downgrading. -->
+  <!-- Conserver tels quels : {0} -->
+  <RM.FinishedDowngrade>Rétrogradation terminée : {0}.</RM.FinishedDowngrade>
+
+  <!-- EN: Connect mechanoid -->
+  <RM.ConnectMechanoid>Connecter un mécanoïde</RM.ConnectMechanoid>
+
+  <!-- EN: Take over command of a colony mechanoid -->
+  <!-- Contexte: Description / infobulle -->
+  <RM.ConnectMechanoidDesc>Prendre le commandement d'un mécanoïde de la colonie</RM.ConnectMechanoidDesc>
+
+  <!-- EN: Incapable of connecting mechanoid -->
+  <RM.IncapableOfConnectingMechanoid>Incapable de connecter un mécanoïde</RM.IncapableOfConnectingMechanoid>
+
+  <!-- EN: Busy connecting mechanoid -->
+  <RM.BusyConnectingMechanoid>Connexion d'un mécanoïde en cours</RM.BusyConnectingMechanoid>
+
+  <!-- EN: Connecting would exceed gestalt's bandwidth! -->
+  <RM.NotEnoughBandwidth>Cette connexion dépasserait la bande passante du moteur gestalt !</RM.NotEnoughBandwidth>
+
+  <!-- EN: Hack hostile mechanoid -->
+  <RM.HackMechanoid>Pirater un mécanoïde hostile</RM.HackMechanoid>
+
+  <!-- EN: Will take control of the an enemy mechanoid. This will take some time and will have a long cooldown -->
+  <!-- Contexte: Description / infobulle -->
+  <RM.HackMechanoidDesc>Prend le contrôle d'un mécanoïde ennemi. L'opération est longue et son temps de recharge aussi</RM.HackMechanoidDesc>
+
+  <!-- EN: Cannot add: Gestalt level too low. -->
+  <RM.CannotAddGestaltControlled>Ajout impossible : niveau du moteur gestalt trop bas.</RM.CannotAddGestaltControlled>
+
+  <!-- EN: Gestalt engine level: {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <GE.StatsReport_GestaltLevel>Niveau du moteur gestalt : {0}</GE.StatsReport_GestaltLevel>
+
+  <!-- EN: Gestalt engine focus offset per level -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~51 car. (EN: 37) max=51 -->
+  <GE.StatsReport_GestaltLevelAbstract>Bonus de focalisation par niveau du moteur gestalt</GE.StatsReport_GestaltLevelAbstract>
+
+  <!-- EN: Heat per second: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <GE.HeatPerSecond>Chaleur par seconde : {0}</GE.HeatPerSecond>
+
+  <!-- EN: Research points per second: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <GE.ResearchPointsPerSecond>Points de recherche par seconde : {0}</GE.ResearchPointsPerSecond>
+
+  <!-- EN: Total mech bandwidth: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <GE.TotalMechBandwidth>Bande passante totale : {0}</GE.TotalMechBandwidth>
+
+  <!-- EN: Total control groups: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <GE.TotalControlGroups>Nombre total de groupes de contrôle : {0}</GE.TotalControlGroups>
+
+  <!-- EN: Unlocks recipes: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <GE.UnlocksRecipes>Recettes débloquées : {0}</GE.UnlocksRecipes>
+
+  <!-- EN: Gestalt-mechs allowed in caravans -->
+  <GE.AllowsCaravans>Mécanoïdes gestalt autorisés dans les caravanes</GE.AllowsCaravans>
+
+</LanguageData>

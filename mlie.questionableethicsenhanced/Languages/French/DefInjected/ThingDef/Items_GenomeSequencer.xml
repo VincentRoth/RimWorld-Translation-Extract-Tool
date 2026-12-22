@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: genome sequencer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <QE_GenomeSequencer.label>séquenceur de génome</QE_GenomeSequencer.label>
+
+  <!-- EN: A set of tools used for sequencing genomes of living or dead pawns.\n\nTo sequence a living pawn, queue up the 'Sequence Genome' surgery. To sequence a dead pawn, select a living pawn, then right-click this, choose 'Salvage genome', and select the corpse.\n\nThe chance of success scales with the surgeon's Medicine skill. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <QE_GenomeSequencer.description>Un ensemble d'outils pour séquencer le génome de personnages vivants ou morts.\n\nPour un personnage vivant, programmez l'opération « séquencer le génome ». Pour un mort, sélectionnez un personnage vivant, faites un clic droit sur cet objet, choisissez « Récupérer le génome d'un cadavre », puis sélectionnez le cadavre.\n\nLes chances de réussite dépendent de la compétence en Médecine du chirurgien.</QE_GenomeSequencer.description>
+
+  <!-- EN: genome sequence template -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <QE_GenomeSequencerFilled.label>modèle de séquence de génome</QE_GenomeSequencerFilled.label>
+
+  <!-- EN: A slab of data filled with the full genome of a living being. It is used during cloning to apply the characteristics you see below to a newly-grown clone. Select a Cloning Vat, then click the 'Start growing' gizmo to use this template. This is not consumed -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <QE_GenomeSequencerFilled.description>Une plaque de données contenant le génome complet d'un être vivant. Lors du clonage, il donne au nouveau clone les caractéristiques indiquées ci-dessous. Sélectionnez une cuve de clonage, puis cliquez sur le bouton « Lancer la culture » pour utiliser ce modèle. Il n'est pas consommé</QE_GenomeSequencerFilled.description>
+
+</LanguageData>

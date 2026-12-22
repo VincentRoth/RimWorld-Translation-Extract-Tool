@@ -1,0 +1,103 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>sent->[RECIPIENT_nameDef] did not agree to forgive.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [RECIPIENT_nameDef] -->
+  <Sentence_MakePeaceFailed.rulePack.rulesStrings>
+    <li>sent-&gt;[RECIPIENT_nameDef] a refusé de pardonner.</li>
+  </Sentence_MakePeaceFailed.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>sent->[RECIPIENT_nameDef] agreed to let the slight go.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [RECIPIENT_nameDef] -->
+  <Sentence_MakePeaceSucceeded.rulePack.rulesStrings>
+    <li>sent-&gt;[RECIPIENT_nameDef] a accepté d'oublier l'affront.</li>
+  </Sentence_MakePeaceSucceeded.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>sent->[RECIPIENT_nameDef] did not accept the apology.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [RECIPIENT_nameDef] -->
+  <Sentence_ApologyFailed.rulePack.rulesStrings>
+    <li>sent-&gt;[RECIPIENT_nameDef] n'a pas accepté les excuses.</li>
+  </Sentence_ApologyFailed.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>sent->[RECIPIENT_nameDef] accepted the apology.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [RECIPIENT_nameDef] -->
+  <Sentence_ApologySucceeded.rulePack.rulesStrings>
+    <li>sent-&gt;[RECIPIENT_nameDef] a accepté les excuses.</li>
+  </Sentence_ApologySucceeded.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>sent->The apology was heartfelt, and brought [RECIPIENT_nameDef] and [INITIATOR_nameDef] closer together.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [RECIPIENT_nameDef] [INITIATOR_nameDef] -->
+  <Sentence_ApologySucceededBig.rulePack.rulesStrings>
+    <li>sent-&gt;Ces excuses sincères ont rapproché [RECIPIENT_nameDef] et [INITIATOR_nameDef].</li>
+  </Sentence_ApologySucceededBig.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>sent->as [INITIATOR_nameDef] has a poor understanding of colonial cultures.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] -->
+  <Sentence_CC_Colonist.rulePack.rulesStrings>
+    <li>sent-&gt;car [INITIATOR_nameDef] comprend mal les cultures coloniales.</li>
+  </Sentence_CC_Colonist.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>sent->as [INITIATOR_nameDef] has a poor understanding of glitterworld cultures.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] -->
+  <Sentence_CC_Glitterworld.rulePack.rulesStrings>
+    <li>sent-&gt;car [INITIATOR_nameDef] comprend mal les cultures des mondes avancés.</li>
+  </Sentence_CC_Glitterworld.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>sent->as [INITIATOR_nameDef] has a poor understanding of urbworld cultures.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] -->
+  <Sentence_CC_Urbworld.rulePack.rulesStrings>
+    <li>sent-&gt;car [INITIATOR_nameDef] comprend mal les cultures des mondes urbains.</li>
+  </Sentence_CC_Urbworld.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>sent->as [INITIATOR_nameDef] has a poor understanding of tribal cultures.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] -->
+  <Sentence_CC_Tribal.rulePack.rulesStrings>
+    <li>sent-&gt;car [INITIATOR_nameDef] comprend mal les cultures tribales.</li>
+  </Sentence_CC_Tribal.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>sent->as [INITIATOR_nameDef] has a poor understanding of midworld cultures.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] -->
+  <Sentence_CC_Midworld.rulePack.rulesStrings>
+    <li>sent-&gt;car [INITIATOR_nameDef] comprend mal les cultures des mondes intermédiaires.</li>
+  </Sentence_CC_Midworld.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>sent->as [INITIATOR_nameDef] has a poor understanding of imperial cultures.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] -->
+  <Sentence_CC_Imperial.rulePack.rulesStrings>
+    <li>sent-&gt;car [INITIATOR_nameDef] comprend mal les cultures impériales.</li>
+  </Sentence_CC_Imperial.rulePack.rulesStrings>
+
+</LanguageData>

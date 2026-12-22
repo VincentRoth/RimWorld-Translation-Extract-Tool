@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {PAWN_nameDef} always says exactly what's on {PAWN_possessive} mind, especially if it's bugging {PAWN_objective}. That tends to rub people the wrong way. At least {PAWN_pronoun} doesn't mind being insulted or slighted either. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_possessive} {PAWN_objective} {PAWN_pronoun} -->
+  <!-- FR du jeu de base : {PAWN_nameDef} dit toujours ce qu'{PAWN_pronoun} pense, tout spécialement si cela l'énerve ! En général, les gens apprécient moyennement… -->
+  <Abrasive.degreeDatas.abrasive.description>{PAWN_nameDef} dit toujours exactement ce qui lui passe par la tête, surtout quand quelque chose l'agace. Les gens le prennent souvent mal. Au moins, les insultes et les affronts ne lui font rien non plus.</Abrasive.degreeDatas.abrasive.description>
+
+  <!-- EN: For {PAWN_nameDef}, it's degrading to have a less impressive bedroom than someone else. {PAWN_pronoun} gets a mood loss if any colonist has a more impressive bedroom. At least {PAWN_pronoun} isn't as affected by prisoners or colonists dying and {PAWN_pronoun} doesn't mind wearing a dead person's clothing. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} -->
+  <!-- FR du jeu de base : Pour {PAWN_nameDef}, il est dégradant d'avoir une chambre moins impressionnante que quelqu'un d'autre. {PAWN_pronoun} est de mauvaise humeur si un colon dispose d'une chambre plus impressionnante que la sienne. -->
+  <Jealous.degreeDatas.jealous.description>Pour {PAWN_nameDef}, avoir une chambre moins impressionnante que celle d'un autre est humiliant. {PAWN_pronoun} perd de l'humeur si un colon a une chambre plus impressionnante. Au moins, la mort de prisonniers ou de colons l'affecte moins et porter les vêtements d'un mort ne lui fait rien.</Jealous.degreeDatas.jealous.description>
+
+  <!-- EN: {PAWN_nameDef} loves fire. {PAWN_pronoun} will never extinguish fires. To relieve stress, {PAWN_pronoun} will occasionally go on random fire starting sprees. This happens more often if {PAWN_possessive} mood is low. Somehow this fascination with fire leads to a lot more inspiration. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} {PAWN_possessive} -->
+  <!-- FR du jeu de base : {PAWN_nameDef} aime le feu. {PAWN_pronoun} n'éteindra jamais les incendies et provoquera occasionnellement des incendies aléatoires. {PAWN_pronoun} sera heur{PAWN_gender ? eux : euse : eux/euse} autour des flammes, et plus heur{PAWN_gender ? eux : euse : eux/euse} encore lorsqu'{PAWN_pronoun} utilisera une arme incendiaire. -->
+  <Pyromaniac.degreeDatas.pyromaniac.description>{PAWN_nameDef} adore le feu. {PAWN_pronoun} n'éteindra jamais un incendie. Pour évacuer son stress, {PAWN_pronoun} aura parfois des impulsions pyromanes, plus souvent si son humeur est basse. Curieusement, cette fascination pour le feu lui donne beaucoup plus d'inspiration.</Pyromaniac.degreeDatas.pyromaniac.description>
+
+  <!-- EN: {PAWN_nameDef} is weak and cowardly. Even a little pain will immobilize {PAWN_objective}. At least {PAWN_pronoun} is really good at running and for whatever reason seems to be nearly immune to toxic substances. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_objective} {PAWN_pronoun} -->
+  <!-- FR du jeu de base : {PAWN_nameDef} est faible et peureu{PAWN_gender ? x : se : x(se)}. La moindre douleur l'immobilise. -->
+  <Wimp.degreeDatas.wimp.description>{PAWN_nameDef} est faible et lâche. La moindre douleur suffit à l'immobiliser. Au moins, {PAWN_pronoun} court très bien et, pour une raison inconnue, semble presque immunisé{PAWN_gender ? : e} contre les substances toxiques.</Wimp.degreeDatas.wimp.description>
+
+  <!-- EN: {PAWN_nameDef} has never learned how to learn. The motivation and talent is there, {PAWN_pronoun} just needs time and patience. \n\n    Each skill point increases global learning factor by 2% -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} -->
+  <!-- FR du jeu de base : {PAWN_nameDef} est peu rapide dans l'apprentissage. {PAWN_pronoun} apprend beaucoup plus lentement que les autres. -->
+  <SlowLearner.degreeDatas.slow_learner.description>{PAWN_nameDef} n'a jamais appris à apprendre. La motivation et le talent sont là, il faut seulement du temps et de la patience. \n\n    Chaque point de compétence augmente le facteur d'apprentissage global de 2 %</SlowLearner.degreeDatas.slow_learner.description>
+
+  <!-- EN: {PAWN_nameDef} has thick skin, dense flesh, and durable bones. {PAWN_pronoun} takes much less damage than other people from the same blows. {PAWN_pronoun} stands solid like a rock, and equally unmovable. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} -->
+  <!-- FR du jeu de base : {PAWN_nameDef} a la peau dure, la chair épaisse et les os solides. {PAWN_pronoun} subit bien moins de dommages que les autres pour un même coup. {PAWN_pronoun} est extrêmement difficile à tuer. -->
+  <Tough.degreeDatas.tough.description>{PAWN_nameDef} a la peau épaisse, la chair dense et les os solides. À coups égaux, {PAWN_pronoun} subit bien moins de dégâts que les autres. {PAWN_pronoun} tient bon comme un roc, tout aussi impossible à déplacer.</Tough.degreeDatas.tough.description>
+
+  <!-- EN: {PAWN_nameDef}'s life revolves around food. {PAWN_pronoun} gets hungry quickly but also eats faster, cooks faster and knows his ingredients, barely ever causing food poisoning. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} -->
+  <!-- FR du jeu de base : {PAWN_nameDef} vit pour manger. {PAWN_pronoun} a vite faim, et sera parfois submerg{PAWN_gender ? é : ée : é(e)} par l'envie de manger de façon vorace, même quand {PAWN_pronoun} n'a pas faim. -->
+  <Gourmand.degreeDatas.gourmand.description>La vie de {PAWN_nameDef} tourne autour de la nourriture. {PAWN_pronoun} a vite faim, mais mange et cuisine aussi plus vite et connaît bien ses ingrédients : ses plats ne provoquent presque jamais d'intoxication alimentaire.</Gourmand.degreeDatas.gourmand.description>
+
+</LanguageData>

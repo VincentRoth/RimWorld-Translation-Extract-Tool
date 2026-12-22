@@ -1,0 +1,144 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: charge lance pistol -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <RM_Gun_ChargeLancePistol.label>pistolet lance-charges</RM_Gun_ChargeLancePistol.label>
+
+  <!-- EN: A small pulse-charged rail-assisted lance pistol. It fires a single small projectile at high velocity, charging it with unstable energy as it leaves the acceleration rail.\n\nThis variant functions like a precision handgun with a compensator, allowing it to fire consistent, accurate shots that are more powerful. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_Gun_ChargeLancePistol.description>Un petit pistolet lance-charges à impulsion, assisté par rail. Il tire un seul petit projectile à haute vélocité, chargé d'énergie instable à sa sortie du rail d'accélération.\n\nCette variante fonctionne comme une arme de poing de précision munie d'un compensateur : ses tirs sont réguliers, précis et plus puissants.</RM_Gun_ChargeLancePistol.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <RM_Gun_ChargeLancePistol.tools.barrel.label>canon</RM_Gun_ChargeLancePistol.tools.barrel.label>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <RM_Gun_ChargeLancePistol.tools.stock.label>crosse</RM_Gun_ChargeLancePistol.tools.stock.label>
+
+  <!-- EN: charge lance pistol -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <RM_Gun_ChargeLancePistol.verbs.Verb_Shoot.label>pistolet lance-charges</RM_Gun_ChargeLancePistol.verbs.Verb_Shoot.label>
+
+  <!-- EN: charge lance shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <RM_Bullet_ChargeLancePistol.label>tir de lance-charges</RM_Bullet_ChargeLancePistol.label>
+
+  <!-- EN: charge lance rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <RM_Gun_ChargeLanceRifle.label>fusil lance-charges</RM_Gun_ChargeLanceRifle.label>
+
+  <!-- EN: An ergonomic pulse-charged rail-assisted lance rifle. Fires a three-round burst shot at high velocity, charging them with unstable energy as they leave the acceleration rail. Less accurate compared to a single shot, the intention is to intimidate as much as it is to maim. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_Gun_ChargeLanceRifle.description>Un fusil lance-charges ergonomique à impulsion, assisté par rail. Il tire une rafale de trois projectiles à haute vélocité, chargés d'énergie instable à leur sortie du rail d'accélération. Moins précis que le tir unique, il est fait pour intimider autant que pour mutiler.</RM_Gun_ChargeLanceRifle.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <RM_Gun_ChargeLanceRifle.tools.barrel.label>canon</RM_Gun_ChargeLanceRifle.tools.barrel.label>
+
+  <!-- EN: charge lance rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <RM_Gun_ChargeLanceRifle.verbs.Verb_Shoot.label>fusil lance-charges</RM_Gun_ChargeLanceRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: charge shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <Bullet_ChargeLanceRifle.label>tir à impulsion</Bullet_ChargeLanceRifle.label>
+
+  <!-- EN: charge pistol -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <RM_Gun_ChargePistol.label>pistolet à impulsion</RM_Gun_ChargePistol.label>
+
+  <!-- EN: A charged-shot burst-fire sidearm. Pulse-charge technology charges each shot with unstable energy as it leaves the barrel. Released on impact, the charged energy greatly increases the damage done.\n\nDesigned as a sidearm for infantry mechanoids with manipulators similar to human hands. The attached blade gives it superior melee viability. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_Gun_ChargePistol.description>Une arme de poing à impulsion qui tire en rafale. Sa technologie charge chaque tir d'une énergie instable à la sortie du canon. Libérée à l'impact, cette énergie augmente beaucoup les dégâts.\n\nConçue comme arme de poing pour les mécanoïdes d'infanterie dont les manipulateurs ressemblent à des mains humaines. Sa lame la rend plus efficace en mêlée.</RM_Gun_ChargePistol.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <RM_Gun_ChargePistol.tools.barrel.label>canon</RM_Gun_ChargePistol.tools.barrel.label>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <RM_Gun_ChargePistol.tools.stock.label>crosse</RM_Gun_ChargePistol.tools.stock.label>
+
+  <!-- EN: blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <RM_Gun_ChargePistol.tools.blade.label>lame</RM_Gun_ChargePistol.tools.blade.label>
+
+  <!-- EN: charge pistol -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <RM_Gun_ChargePistol.verbs.Verb_Shoot.label>pistolet à impulsion</RM_Gun_ChargePistol.verbs.Verb_Shoot.label>
+
+  <!-- EN: charge shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <RM_Bullet_ChargePistol.label>tir à impulsion</RM_Bullet_ChargePistol.label>
+
+  <!-- EN: inferno shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <RM_Bullet_InfernoLauncher.label>obus inferno</RM_Bullet_InfernoLauncher.label>
+
+  <!-- EN: inferno rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <RM_Gun_InfernoRifle.label>fusil inferno</RM_Gun_InfernoRifle.label>
+
+  <!-- EN: A portable version of the Inferno cannon, this fires smaller incendiary warheads. While it can fire more rapidly thanks to less recoil, this also means that it suffers in terms of range and accuracy compared to the original.\n\nDesigned as a support weapon for infantry mechanoids with manipulators similar to human hands, however they are quite cumbersome. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_Gun_InfernoRifle.description>Une version portable du canon inferno, qui tire des ogives incendiaires plus petites. Son recul réduit lui permet de tirer plus vite, mais elle perd en portée et en précision par rapport à l'original.\n\nConçue comme arme de soutien pour les mécanoïdes d'infanterie dont les manipulateurs ressemblent à des mains humaines, elle reste assez encombrante.</RM_Gun_InfernoRifle.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <RM_Gun_InfernoRifle.tools.stock.label>crosse</RM_Gun_InfernoRifle.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <RM_Gun_InfernoRifle.tools.barrel.label>canon</RM_Gun_InfernoRifle.tools.barrel.label>
+
+  <!-- EN: inferno rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <RM_Gun_InfernoRifle.verbs.Verb_Shoot.label>fusil inferno</RM_Gun_InfernoRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: inferno launcher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <RM_Gun_InfernoLauncher.label>lanceur inferno</RM_Gun_InfernoLauncher.label>
+
+  <!-- EN: A portable version of the Inferno cannon, this fires smaller incendiary warheads. While capable of putting out a burst of four shells, this also means that it suffers in terms of range and accuracy compared to the original. The entire front casing has been weakened to handle multiple shells, weakening the weapon as a whole.\n\nDesigned as a support weapon for infantry mechanoids with manipulators similar to human hands, however they are incredibly cumbersome. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_Gun_InfernoLauncher.description>Une version portable du canon inferno, qui tire des ogives incendiaires plus petites. Elle peut tirer une rafale de quatre obus, mais perd en portée et en précision par rapport à l'original. Tout l'avant du boîtier a été modifié pour accueillir plusieurs obus, ce qui fragilise l'arme.\n\nConçue comme arme de soutien pour les mécanoïdes d'infanterie dont les manipulateurs ressemblent à des mains humaines, elle est extrêmement encombrante.</RM_Gun_InfernoLauncher.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <RM_Gun_InfernoLauncher.tools.stock.label>crosse</RM_Gun_InfernoLauncher.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <RM_Gun_InfernoLauncher.tools.barrel.label>canon</RM_Gun_InfernoLauncher.tools.barrel.label>
+
+  <!-- EN: inferno launcher -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <RM_Gun_InfernoLauncher.verbs.Verb_Shoot.label>lanceur inferno</RM_Gun_InfernoLauncher.verbs.Verb_Shoot.label>
+
+</LanguageData>

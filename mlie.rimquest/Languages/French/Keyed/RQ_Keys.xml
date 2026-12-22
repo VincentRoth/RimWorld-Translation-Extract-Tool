@@ -1,0 +1,120 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Setting Quest Giver... -->
+  <RQ_LoadingScreen>Choix du donneur de quêtes...</RQ_LoadingScreen>
+
+  <!-- EN: {0} silver -->
+  <!-- Conserver tels quels : {0} -->
+  <RQ_SilverAmt>{0} d'argent</RQ_SilverAmt>
+
+  <!-- EN: Cannot check for quests -->
+  <RQ_CannotQuest>Impossible de demander des quêtes</RQ_CannotQuest>
+
+  <!-- EN: Check for quests with {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RQ_QuestWith>Demander des quêtes à {0}</RQ_QuestWith>
+
+  <!-- EN: Quest Opportunity -->
+  <RQ_QuestOpportunity>Quête proposée</RQ_QuestOpportunity>
+
+  <!-- EN: {0} approaches {1} and speaks for a while. While {1} has [PAWN_possessive] own business to attend to, [PAWN_pronoun] tells {0} about a few opportunities [PAWN_pronoun] has heard about while traveling through the area. [PAWN_pronoun] does not have time to attend to everything, and [PAWN_pronoun] offers to share an opportunity in exchange for some silver ({2} total).\n\nWhich one will {0} ask about? -->
+  <!-- Contexte: Texte de dialogue -->
+  <!-- Conserver tels quels : {0} {1} [PAWN_possessive] [PAWN_pronoun] {2} -->
+  <RQ_QuestDialog>{0} aborde {1} et discute un moment. Même si {1} a ses propres affaires à régler, [PAWN_pronoun] parle à {0} de quelques opportunités dont [PAWN_pronoun] a entendu parler en voyageant dans la région. [PAWN_pronoun] n'a pas le temps de s'occuper de tout et propose de partager une opportunité en échange d'un peu d'argent ({2} au total).\n\nLaquelle intéresse {0} ?</RQ_QuestDialog>
+
+  <!-- EN: {0} writes down the specifics of the quest. [PAWN_pronoun] informs {1} how to get started. -->
+  <!-- Contexte: Texte de dialogue -->
+  <!-- Conserver tels quels : {0} [PAWN_pronoun] {1} -->
+  <RQ_QuestDialogTwo>{0} note les détails de la quête. [PAWN_pronoun] explique à {1} par où commencer.</RQ_QuestDialogTwo>
+
+  <!-- EN: Not Enough Silver -->
+  <RQ_LackFunds>Pas assez d'argent</RQ_LackFunds>
+
+  <!-- EN: Your colony doesn't have enough silver. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <RQ_LackFundsMessage>Votre colonie n'a pas assez d'argent.</RQ_LackFundsMessage>
+
+  <!-- EN: Bandit camp -->
+  <RimQuest_OpportunitySite_BanditCamp>Camp de bandits</RimQuest_OpportunitySite_BanditCamp>
+
+  <!-- EN: Downed refugee -->
+  <RimQuest_OpportunitySite_DownedRefugee>Réfugié à terre</RimQuest_OpportunitySite_DownedRefugee>
+
+  <!-- EN: Item stash -->
+  <RimQuest_OpportunitySite_ItemStash>Planque</RimQuest_OpportunitySite_ItemStash>
+
+  <!-- EN: Peace talks -->
+  <RimQuest_OpportunitySite_PeaceTalks>Pourparlers de paix</RimQuest_OpportunitySite_PeaceTalks>
+
+  <!-- EN: Prisoner willing to join -->
+  <RimQuest_OpportunitySite_PrisonerWillingToJoin>Prisonnier prêt à vous rejoindre</RimQuest_OpportunitySite_PrisonerWillingToJoin>
+
+  <!-- EN: Hospitality refugee -->
+  <RimQuest_Hospitality_Refugee>Réfugié (Hospitality)</RimQuest_Hospitality_Refugee>
+
+  <!-- EN: Hospitality animals -->
+  <RimQuest_Hospitality_Animals>Animaux (Hospitality)</RimQuest_Hospitality_Animals>
+
+  <!-- EN: Hospitality joiners -->
+  <RimQuest_Hospitality_Joiners>Nouvelles recrues (Hospitality)</RimQuest_Hospitality_Joiners>
+
+  <!-- EN: Hospitality prisoners -->
+  <RimQuest_Hospitality_Prisoners>Prisonniers (Hospitality)</RimQuest_Hospitality_Prisoners>
+
+  <!-- EN: Arcane bandits -->
+  <RimQuest_TM_OpportunitySite_ArcaneBandits>Bandits arcaniques</RimQuest_TM_OpportunitySite_ArcaneBandits>
+
+  <!-- EN: Buyable quests and incidents -->
+  <RimQuest_Hospitality_ValidQuests>Quêtes et incidents à acheter</RimQuest_Hospitality_ValidQuests>
+
+  <!-- EN: Reset all settings? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <RimQuest_reset_confirm>Réinitialiser tous les paramètres ?</RimQuest_reset_confirm>
+
+  <!-- EN: Reset -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <RimQuest_reset_button>Réinitialiser</RimQuest_reset_button>
+
+  <!-- EN: Search -->
+  <RimQuest_search>Rechercher</RimQuest_search>
+
+  <!-- EN: Base quest-price: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RimQuest_price>Prix de base de la quête : {0}</RimQuest_price>
+
+  <!-- EN: Quests offered: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RimQuest_amount>Quêtes proposées : {0}</RimQuest_amount>
+
+  <!-- EN: The amount of quests offered by each trader -->
+  <!-- Contexte: Infobulle -->
+  <RimQuest_amount_tooltip>Le nombre de quêtes proposées par chaque marchand</RimQuest_amount_tooltip>
+
+  <!-- EN: Price will change based on trading-skill and reputation, just as normal trading -->
+  <!-- Contexte: Infobulle -->
+  <RimQuest_price_tooltip>Le prix varie selon la compétence de négociation et la réputation, comme pour un échange normal.</RimQuest_price_tooltip>
+
+  <!-- EN: Chance to spawn questgiver: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RimQuest_chance>Chance d'apparition d'un donneur de quêtes : {0}</RimQuest_chance>
+
+  <!-- EN: The chance of a questgiver spawning in a visiting group of pawns -->
+  <!-- Contexte: Infobulle -->
+  <RimQuest_chance_tooltip>La probabilité qu'un donneur de quêtes soit présent dans un groupe de visiteurs.</RimQuest_chance_tooltip>
+
+  <!-- EN: Pause game when quest window closes -->
+  <RimQuest_pauseOnClose>Mettre le jeu en pause lorsque la fenêtre de quête se ferme</RimQuest_pauseOnClose>
+
+  <!-- EN: When enabled, the game will be paused when you close the quest giver window. Disable if you prefer the game to continue unpaused. -->
+  <!-- Contexte: Infobulle -->
+  <RimQuest_pauseOnClose_tooltip>Si cette option est activée, le jeu est mis en pause quand vous fermez la fenêtre du donneur de quêtes. Désactivez-la si vous préférez que la partie continue.</RimQuest_pauseOnClose_tooltip>
+
+  <!-- EN: Installed mod-version: {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <RimQuest_version_label>Version installée du mod : {0}</RimQuest_version_label>
+
+</LanguageData>

@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: controlled weather -->
+  <!-- Contexte: GameConditionDef : nom de condition (bandeau en haut à droite) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <RM_WeatherController.label>météo contrôlée</RM_WeatherController.label>
+
+  <!-- EN: Your weather controller is forcing the weather into this configuration. -->
+  <!-- Contexte: GameConditionDef : texte de condition météo/événement -->
+  <RM_WeatherController.description>Votre contrôleur météo impose cette météo.</RM_WeatherController.description>
+
+  <!-- EN: Your weather-control system will force the weather around [map_definite] to be [forcedWeather_indefinite] for [gameConditionDuration_duration] -->
+  <!-- Contexte: GameConditionDef : texte de condition météo/événement -->
+  <!-- Conserver tels quels : [map_definite] [forcedWeather_indefinite] [gameConditionDuration_duration] -->
+  <RM_WeatherController.descriptionFuture>Votre système de contrôle de la météo imposera [forcedWeather_indefinite] autour de [map_definite] pendant [gameConditionDuration_duration]</RM_WeatherController.descriptionFuture>
+
+  <!-- EN: Your weather controller is no longer changing the weather. -->
+  <!-- Contexte: GameConditionDef : texte de condition météo/événement -->
+  <RM_WeatherController.endMessage>Votre contrôleur météo ne modifie plus la météo.</RM_WeatherController.endMessage>
+
+  <!-- EN: Your weather controller machine has begun affecting the weather. -->
+  <!-- Contexte: GameConditionDef : texte de condition météo/événement -->
+  <RM_WeatherController.letterText>Votre contrôleur météo a commencé à modifier la météo.</RM_WeatherController.letterText>
+
+  <!-- EN: climate adjustment -->
+  <!-- Contexte: GameConditionDef : nom de condition (bandeau en haut à droite) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (officiel) : à relire -->
+  <RM_ClimateAdjustment.label>modification climatique</RM_ClimateAdjustment.label>
+
+  <!-- EN: Your climate adjuster is shifting the temperature. -->
+  <!-- Contexte: GameConditionDef : texte de condition météo/événement -->
+  <RM_ClimateAdjustment.description>Votre terraformeur modifie la température.</RM_ClimateAdjustment.description>
+
+  <!-- EN: Your climate adjuster machine has begun shifting the temperature. -->
+  <!-- Contexte: GameConditionDef : texte de condition météo/événement -->
+  <RM_ClimateAdjustment.letterText>Votre terraformeur a commencé à modifier la température.</RM_ClimateAdjustment.letterText>
+
+  <!-- EN: sun blocked -->
+  <!-- Contexte: GameConditionDef : nom de condition (bandeau en haut à droite) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <RM_SunBlocker.label>soleil occulté</RM_SunBlocker.label>
+
+  <!-- EN: Your sun blocker machine is turning the upper atmosphere opaque, blocking the sun. -->
+  <!-- Contexte: GameConditionDef : texte de condition météo/événement -->
+  <RM_SunBlocker.description>Votre occultateur solaire rend la haute atmosphère opaque et bloque le soleil.</RM_SunBlocker.description>
+
+  <!-- EN: Your blocker machine has begun blocking the sun. -->
+  <!-- Contexte: GameConditionDef : texte de condition météo/événement -->
+  <RM_SunBlocker.letterText>Votre occultateur solaire a commencé à bloquer le soleil.</RM_SunBlocker.letterText>
+
+  <!-- EN: EMI dynamo -->
+  <!-- Contexte: GameConditionDef : nom de condition (bandeau en haut à droite) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <RM_EMIDynamo.label>dynamo IEM</RM_EMIDynamo.label>
+
+  <!-- EN: EMI dynamo -->
+  <!-- Contexte: GameConditionDef : texte de condition météo/événement -->
+  <RM_EMIDynamo.letterText>dynamo IEM</RM_EMIDynamo.letterText>
+
+  <!-- EN: EMI dynamo -->
+  <!-- Contexte: GameConditionDef : texte de condition météo/événement -->
+  <RM_EMIDynamo.description>dynamo IEM</RM_EMIDynamo.description>
+
+  <!-- EN: EMI dynamo -->
+  <!-- Contexte: GameConditionDef : texte de condition météo/événement -->
+  <RM_EMIDynamo.descriptionFuture>dynamo IEM</RM_EMIDynamo.descriptionFuture>
+
+  <!-- EN: EMI dynamo -->
+  <!-- Contexte: GameConditionDef : texte de condition météo/événement -->
+  <RM_EMIDynamo.endMessage>dynamo IEM</RM_EMIDynamo.endMessage>
+
+</LanguageData>

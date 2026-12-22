@@ -1,0 +1,147 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: extortion demand at {0} -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MFI_ExtortionDemandTitle>Racket à {0}</MFI_ExtortionDemandTitle>
+
+  <!-- EN: {0}, {1} of {2}, contacts you on the Comms Console. Based on your proximity to their {3} {4}, [PAWN_pronoun] feels you are encroaching on their terrain.\n\n[PAWN_pronoun] says [PAWN_pronoun] is willing to overlook this transgression for a modest fee of {5} silver. [PAWN_pronoun] adds that failure to pay will be met with aggression, but [PAWN_pronoun] is gracefully willing to give you a day to pay. -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} [PAWN_pronoun] {5} -->
+  <MFI_ExtortionDemand>{0}, {1} de {2}, vous contacte par la console de communication. Vu votre proximité avec {4} ({3}), [PAWN_pronoun] estime que vous empiétez sur son territoire.\n\n[PAWN_pronoun] veut bien fermer les yeux sur cet affront contre la modeste somme de {5} pièces d'argent. [PAWN_pronoun] ajoute que tout refus sera suivi d'une attaque, mais vous accorde gracieusement une journée pour payer.</MFI_ExtortionDemand>
+
+  <!-- EN: a representative -->
+  <MFI_Representative>un représentant</MFI_Representative>
+
+  <!-- EN: {0}, {1} of {2}, has sent us a message. Their nearby settlement {3} had an incident with a pyromaniac and are now desperate for {4}. They are willing to pay extra for any items of this category, but will need {5} silver to cover costs for the caravan.\n\n{0} assures us the offending pyromaniac will stay home.\n\n\nPay {5} silver for a trader willing to pay extra for {4}? -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} {5} -->
+  <MFI_ReverseTradeRequest_Pyro>{0}, {1} de {2}, nous a envoyé un message. Un pyromane a fait des ravages dans leur colonie voisine, {3}, qui a maintenant un besoin urgent de {4}. Ils sont prêts à payer plus cher tout objet de cette catégorie, mais il leur faut {5} pièces d'argent pour couvrir les frais de la caravane.\n\n{0} nous assure que le pyromane en question restera chez lui.\n\n\nPayer {5} pièces d'argent pour faire venir un marchand prêt à payer plus cher : {4} ?</MFI_ReverseTradeRequest_Pyro>
+
+  <!-- EN: A somewhat rushed and poorly written message from {0}, {1} of {2}, reached us. Their nearby settlement {3} narrowly escaped a deadly encounter with mechanoids! They've started to rebuild, but they would like our help. Specifically, they are desperate for {4}. They are willing to pay extra for any items of this category, but will need {5} silver to hire a caravan as their settlement can't spare the manpower.\n\n\nPay {5} silver for a trader willing to pay extra for {4}? -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} {5} -->
+  <MFI_ReverseTradeRequest_Mechs>Nous avons reçu un message un peu précipité et mal écrit de {0}, {1} de {2}. Leur colonie voisine, {3}, a échappé de peu à une rencontre mortelle avec des mécanoïdes ! Ils ont commencé à reconstruire, mais aimeraient notre aide. Ils ont surtout un besoin urgent de {4}. Ils sont prêts à payer plus cher tout objet de cette catégorie, mais il leur faut {5} pièces d'argent pour engager une caravane, car leur colonie ne peut se passer d'aucun bras.\n\n\nPayer {5} pièces d'argent pour faire venir un marchand prêt à payer plus cher : {4} ?</MFI_ReverseTradeRequest_Mechs>
+
+  <!-- EN: We have received a humble request from {0}, {1} of {2}. Their nearby settlement of {3} has mismanaged their time and is now desperate for {4}. They are willing to pay extra for any items of this category, but will need {5} silver to cover costs for the caravan.\n\n\nPay {5} silver for a trader willing to pay extra for {4}? -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} {5} -->
+  <MFI_ReverseTradeRequest_Caravan>Nous avons reçu une humble demande de {0}, {1} de {2}. Leur colonie voisine, {3}, a mal géré son temps et a maintenant un besoin urgent de {4}. Ils sont prêts à payer plus cher tout objet de cette catégorie, mais il leur faut {5} pièces d'argent pour couvrir les frais de la caravane.\n\n\nPayer {5} pièces d'argent pour faire venir un marchand prêt à payer plus cher : {4} ?</MFI_ReverseTradeRequest_Caravan>
+
+  <!-- EN: {0}, {1} of {2}, has sent us a message. Their nearby settlement {3} was recently ravaged by pirates and are now desperate for {4}. They are willing to pay extra for any items of this category, but will need {5} silver to cover costs for the caravan.\n\n\nPay {5} silver for a trader willing to pay extra for {4}? -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} {5} -->
+  <MFI_ReverseTradeRequest_Pirates>{0}, {1} de {2}, nous a envoyé un message. Leur colonie voisine, {3}, vient d'être ravagée par des pirates et a maintenant un besoin urgent de {4}. Ils sont prêts à payer plus cher tout objet de cette catégorie, mais il leur faut {5} pièces d'argent pour couvrir les frais de la caravane.\n\n\nPayer {5} pièces d'argent pour faire venir un marchand prêt à payer plus cher : {4} ?</MFI_ReverseTradeRequest_Pirates>
+
+  <!-- EN: An anonymous broker contacts you on the Comms Console. He has been in contact with {2} and has managed to strike a deal for {4}. He has managed to negotiate for a trader to pay extra for any items of this category, but he requests {5} silver as a brokerage fee before he'll send the caravan.\n\n\nPay {5} silver for a trader willing to pay extra for {4}? -->
+  <!-- Conserver tels quels : {2} {4} {5} -->
+  <MFI_ReverseTradeRequest_Hardship>Un courtier anonyme vous contacte par la console de communication. En relation avec {2}, il a réussi à conclure un marché portant sur : {4}. Il a obtenu qu'un marchand paie plus cher tout objet de cette catégorie, mais demande {5} pièces d'argent de courtage avant d'envoyer la caravane.\n\n\nPayer {5} pièces d'argent pour faire venir un marchand prêt à payer plus cher : {4} ?</MFI_ReverseTradeRequest_Hardship>
+
+  <!-- EN: {0} sends us a message on behalf of the nearby settlement of {3}. Their crops have been struck by blight and they might not survive the winter without extra supplies of {4}. They are willing to pay extra for any items of this category, but without immediate food or money they will starve. They ask for {5} silver before they pack their caravan and come your way.\n\n\nPay {5} silver for a trader willing to pay extra for {4}? -->
+  <!-- Conserver tels quels : {0} {3} {4} {5} -->
+  <MFI_ReverseTradeRequest_Blight>{0} nous envoie un message au nom de la colonie voisine, {3}. Ses cultures ont été frappées par le mildiou et elle pourrait ne pas passer l'hiver sans réserves supplémentaires : {4}. Elle est prête à payer plus cher tout objet de cette catégorie, mais sans nourriture ni argent dans l'immédiat, ses habitants mourront de faim. Ils demandent {5} pièces d'argent avant de charger leur caravane et de venir à vous.\n\n\nPayer {5} pièces d'argent pour faire venir un marchand prêt à payer plus cher : {4} ?</MFI_ReverseTradeRequest_Blight>
+
+  <!-- EN: trading opportunity at {0} -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <MFI_ReverseTradeRequestTitle>occasion commerciale à {0}</MFI_ReverseTradeRequestTitle>
+
+  <!-- EN: Help wanted -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MFI_LetterLabel_HarvestRequest>On demande de l'aide</MFI_LetterLabel_HarvestRequest>
+
+  <!-- EN: A nearby settlement, {0}, contacts you with a special request. Their fields have yielded far more than originally expected, and they could really use your help with the harvest.\n\nThis request expires after: {1}\n\nIf you want to help them, send a caravan with capable growers. You can review this offer by selecting {0} on the world map. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MFI_LetterHarvestRequest>Une colonie voisine, {0}, vous contacte pour une demande particulière. Ses champs ont donné bien plus que prévu et votre aide pour la récolte serait la bienvenue.\n\nCette demande expire dans : {1}\n\nSi vous voulez l'aider, envoyez une caravane avec de bons cultivateurs. Vous pouvez revoir cette offre en sélectionnant {0} sur la carte du monde.</MFI_LetterHarvestRequest>
+
+  <!-- EN: Offer your help in harvesting? {0} will temporarily be unable to move while harvesting takes place. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~131 car. (EN: 99) max=131 -->
+  <MFI_CommandFulfillBumperCropHarvestConfirm>Offrir votre aide pour la récolte ? {0} ne pourra pas se déplacer pendant ce temps.</MFI_CommandFulfillBumperCropHarvestConfirm>
+
+  <!-- EN: No conscious, capable grower. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <MFI_MessageBumperCropNoGrower>Aucun cultivateur conscient et capable.</MFI_MessageBumperCropNoGrower>
+
+  <!-- EN: Requesting help with harvesting. ({0} left) -->
+  <!-- Conserver tels quels : {0} -->
+  <MFI_HarvestRequestInfo>Demande de l'aide pour la récolte. (Temps restant : {0})</MFI_HarvestRequestInfo>
+
+  <!-- EN: Help harvest -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MFI_CommandHelpOutHarvesting>Aider à la récolte</MFI_CommandHelpOutHarvesting>
+
+  <!-- EN: The harvest was an overwhelming success. While harvesting, your colonists chatted and came closer with the {0} of {1}.\n\nRelations with {1} have improved by {2}.\n\nAs your caravan departed, {0} offered you a parting gift: {3}. -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <MFI_Harvest_Triumph>La récolte a été un immense succès. Tout en travaillant, vos colons ont bavardé et sympathisé avec les {0} de {1}.\n\nLes relations avec {1} se sont améliorées de {2}.\n\nAu départ de votre caravane, les {0} vous ont offert un cadeau d'adieu : {3}.</MFI_Harvest_Triumph>
+
+  <!-- EN: Bumper crop harvested -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MFI_LetterLabelHarvest_Triumph>Récolte exceptionnelle terminée</MFI_LetterLabelHarvest_Triumph>
+
+  <!-- EN: Your grower {0} has gained {1} growing experience. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MFI_BumperCropXPGain>{0} a gagné {1} points d'expérience en culture.</MFI_BumperCropXPGain>
+
+  <!-- EN: Word of {1}'s charm has reached {0} and they've asked you for {1}'s hand in marriage. Accepting this marriage proposal will cement relations and strengthen faction ties, but {1} will leave your faction to join {2}. -->
+  <!-- Conserver tels quels : {1} {0} {2} -->
+  <MFI_DiplomaticMarriage>Le charme de {1} est parvenu aux oreilles de {0}, qui vous demande sa main. Accepter cette demande en mariage consolidera les relations entre vos factions, mais {1} quittera la vôtre pour rejoindre {2}.</MFI_DiplomaticMarriage>
+
+  <!-- EN: Diplomatic marriage -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MFI_DiplomaticMarriageLabel>Mariage diplomatique</MFI_DiplomaticMarriageLabel>
+
+  <!-- EN: [PAWN_nameDef] sounds overjoyed. [PAWN_pronoun] is convinced they'll live happily ever after with {0}.\n\nRelations with {1} improved. -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] {0} {1} -->
+  <MFI_AcceptedProposal>[PAWN_nameDef] a l'air au comble de la joie : le bonheur éternel avec {0} ne fait aucun doute.\n\nLes relations avec {1} se sont améliorées.</MFI_AcceptedProposal>
+
+  <!-- EN: [PAWN_nameDef] tries [PAWN_possessive] best not to sound rejected.\n\nRelations with {1} have deteriorated somewhat. -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] {1} -->
+  <MFI_DejectedProposal>[PAWN_nameDef] fait de son mieux pour ne pas montrer sa déception.\n\nLes relations avec {1} se sont un peu dégradées.</MFI_DejectedProposal>
+
+  <!-- EN: Someone who claims to be a representative of {0} contacts us with a tall tale of a mystical shaman who has mastered the "healer's hand" to cure any injury or missing part. They'll tell us the location of this mysterious and normally reclusive person for a small fee of {1} silver. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MFI_MysticalShamanLetter>Quelqu'un qui prétend représenter {0} nous contacte avec une histoire à dormir debout : un chaman mystique maîtriserait la « main du guérisseur » et pourrait soigner toute blessure ou partie du corps manquante. On nous dira où trouver cette personne mystérieuse et d'ordinaire solitaire contre la modique somme de {1} pièces d'argent.</MFI_MysticalShamanLetter>
+
+  <!-- EN: Mystical Shaman -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MFI_MysticalShamanTitle>chaman mystique</MFI_MysticalShamanTitle>
+
+  <!-- EN: The Shaman emerges from his polyester teepee just before your caravan announces their presence. He judges your group silently, passing one quivering eye over your decidedly healthy group, the other eye crossed in apparent meditation. Visibly sweating, he orders you to wait a respectable distance while he retreats back in his teepee. Moments later you hear the rustling of fabric and the sound of a muffalo being spurred on.\n\nIt seems the mystical shaman packed up and left. -->
+  <MFI_MysticalShamanFoundNoSickPawn>Le chaman sort de son tipi en polyester juste avant que votre caravane s'annonce. Il jauge votre groupe en silence : un œil tremblant parcourt vos voyageurs en parfaite santé, l'autre louche, comme en pleine méditation. Visiblement en sueur, il vous ordonne d'attendre à distance respectable et retourne dans son tipi. Quelques instants plus tard, vous entendez un froissement de tissu et un muffalo partir au galop.\n\nLe chaman mystique semble avoir plié bagage.</MFI_MysticalShamanFoundNoSickPawn>
+
+  <!-- EN: The Shaman seems to have been expecting you, and with great practice regales you the tale of his "healer's hands". Once finished, he invites {0} into his teepee. There is a brief shake of the screen before {0} re-emerges, feeling much better. -->
+  <!-- Conserver tels quels : {0} -->
+  <MFI_MysticalShamanDoesHisMagic>Le chaman semblait vous attendre et vous raconte, avec un art consommé, l'histoire de ses « mains de guérisseur ». Une fois son récit terminé, il invite {0} dans son tipi. L'écran tremble brièvement, puis {0} en ressort et se sent beaucoup mieux.</MFI_MysticalShamanDoesHisMagic>
+
+  <!-- EN: A high-ranking military official from {0} sends a distress signal. Multiple of his combatants have sustained serious injuries and require immediate medical attention. They're loaded in a transport pod but the nearest medical outpost is too far away to save the lives of these men and women, so he calls upon you as their ally to help them. Will you respond to his plea for help and nurture his troops back to health? -->
+  <!-- Conserver tels quels : {0} -->
+  <MFI_WoundedCombatant>Un haut gradé de {0} envoie un signal de détresse. Plusieurs de ses combattants sont gravement blessés et ont besoin de soins immédiats. Ils ont été chargés dans une capsule de transport, mais l'avant-poste médical le plus proche est trop loin pour les sauver. Il fait donc appel à vous, ses alliés. Répondrez-vous à son appel à l'aide et remettrez-vous ses troupes sur pied ?</MFI_WoundedCombatant>
+
+  <!-- EN: It's amazing how well you can hear the commander's expletives over the sound of heavy mortar fire, as he wishes bad things upon your colony and holds you responsible for the death of his men.\n\n Relations with {0} have deteriorated by {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MFI_WoundedCombatantRejected>C'est fou comme on entend bien les jurons du commandant malgré le bruit des tirs de mortier : il voue votre colonie à tous les malheurs et vous tient pour responsables de la mort de ses hommes.\n\n Les relations avec {0} se sont dégradées de {1}.</MFI_WoundedCombatantRejected>
+
+  <!-- EN: Ally distress signal at {0} -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <MFI_WoundedCombatantTitle>Signal de détresse d'un allié à {0}</MFI_WoundedCombatantTitle>
+
+  <!-- EN: It's a trap! {0}'s enemy has somehow managed to hack your communication and abused it to get ahead in the war. {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MFI_WoundedCombatantAmbush>C'est un piège ! L'ennemi de {0} a réussi à pirater vos communications et en a profité pour prendre l'avantage dans la guerre. {1}</MFI_WoundedCombatantAmbush>
+
+  <!-- EN: The commander gives you an earnest and heartfelt salute. It loses a lot of its impact and meaning as you can't see the gesture through the radio, so you hang up. -->
+  <MFI_WoundedCombatantGratitude>Le commandant vous adresse un salut sincère et chaleureux. Il perd beaucoup de sa force, puisque vous ne pouvez pas voir le geste à la radio. Vous raccrochez.</MFI_WoundedCombatantGratitude>
+
+  <!-- EN: You hear a voice in the background yell, asking if "they've taken the bait yet". You quickly hang up, confused and somewhat relieved you escaped potential disaster. -->
+  <MFI_WoundedCombatantAmbushAvoided>Vous entendez quelqu'un crier derrière, demandant s'ils ont « déjà mordu à l'hameçon ». Vous raccrochez vite, un peu perplexes, mais soulagés d'avoir évité un possible désastre.</MFI_WoundedCombatantAmbushAvoided>
+
+</LanguageData>

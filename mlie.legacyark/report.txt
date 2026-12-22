@@ -1,0 +1,39 @@
+﻿Mod : Legacy Ark (Continued) [mlie.legacyark]  — version jeu 1.7
+Entrées defs : 1569, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Biomes! Islands
+Note : Defs du mod : 1541 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 28
+Note : Textes du XML remplacés par ceux de la traduction anglaise du mod (le jeu affiche ces derniers en anglais) : 347
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 493 clés defs + 0 Keyed. Couverture des textes extraits : 541/1569 (34 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 1028.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+  1176  PawnKindDef
+   334  ThingDef
+    55  BodyDef
+     4  BodyPartGroupDef
+
+== Traduction déjà fournie par le mod ==
+  Le mod embarque déjà une traduction (French) : 493 clés defs + 0 Keyed. Couverture des textes extraits : 541/1569 (34 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 1028.
+  Anciennes clés indexées dans la traduction du mod : 0 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
+  Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 0
+  Entrées extraites sans traduction dans le mod : 1028 defs, 0 Keyed
+     1022  PawnKindDef  ex: AngusCow.labelPlural
+        6  ThingDef  ex: CactusChitin.stuffProps.stuffAdjective
+
+== Types de def introuvables (DLL absente ?) ==
+  VanillaPlantsExpandedMorePlants.AquaticGrowZoneTerrainsDef (mod biomesteam.biomescore) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+       2  SubSoundDef.name
+
+== Avertissements ==
+  ParentName introuvable : StoneBridgeBase (def TerrainDef/VFEArch_BridgeCoral)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/VFEArch_CobblestoneFloorCoral)
+  ParentName introuvable : StoneSlabsBase (def TerrainDef/VFEArch_SlabsCoral)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/VFEArch_PolishedStoneFloorCoral)
+  ParentName introuvable : VFEC_MosaicsStoneBase (def TerrainDef/VFEC_MosaicsCoral)
+  ParentName introuvable : StoneBridgeBase (def TerrainDef/SBridgeDeepCoral)
+  ParentName introuvable : DankPyon_MineShaftBase (def RecipeDef/BMT_MakeStoneChunks_Coral)

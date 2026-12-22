@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {PAWN_nameDef} has an intense fascination with chemical sources of enjoyment. {PAWN_pronoun} will consume much more of them and, if not already addicted to any drug and satisfied, will sometimes go on hard drug binges. {PAWN_pronoun} will ignore directives to not use pleasurable drugs. If there is one upside to this it's all the inspiration one can get from drugs. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} -->
+  <!-- FR du jeu de base : [PAWN_nameDef] a une fascination intense pour les sources de réjouissance chimique. [PAWN_pronoun] en consommera beaucoup pour rester de bonne humeur, et si son addiction à une drogue n'est pas satisfaite, [PAWN_pronoun] ira jusqu'à l'overdose à coup de drogues dures. [PAWN_pronoun] ignorera toute directive lui disant de ne pas utiliser de drogues. -->
+  <DrugDesire.degreeDatas.chemical_fascination.description>{PAWN_nameDef} a une intense fascination pour les plaisirs chimiques. {PAWN_pronoun} en consommera beaucoup plus et, sauf dépendance déjà satisfaite, aura parfois des crises de consommation de drogues dures. {PAWN_pronoun} ignorera les consignes interdisant les drogues récréatives. Seul avantage : toute l'inspiration que l'on peut tirer des drogues.</DrugDesire.degreeDatas.chemical_fascination.description>
+
+  <!-- EN: {PAWN_nameDef} has an unusual interest in chemical sources of enjoyment. {PAWN_pronoun} will consume more of them and, if not already addicted to any drug and satisfied, will sometimes go on social drug binges. {PAWN_pronoun} will ignore directives to not use pleasurable drugs. If there is one upside to this it's all the inspiration one can get from drugs. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} -->
+  <!-- FR du jeu de base : [PAWN_nameDef] a une fascination inhabituelle pour les sources de réjouissance chimique. [PAWN_pronoun] va beaucoup en consommer pour rester de bonne humeur, et si son addiction à une drogue n'est pas satisfaite, [PAWN_pronoun] ira quelque fois se défoncer à coup de drogues douces, [PAWN_pronoun] ignorera toute directive lui disant de ne pas utiliser de drogues. -->
+  <DrugDesire.degreeDatas.chemical_interest.description>{PAWN_nameDef} a un intérêt inhabituel pour les plaisirs chimiques. {PAWN_pronoun} en consommera davantage et, sauf dépendance déjà satisfaite, aura parfois des crises de consommation de drogues douces. {PAWN_pronoun} ignorera les consignes interdisant les drogues récréatives. Seul avantage : toute l'inspiration que l'on peut tirer des drogues.</DrugDesire.degreeDatas.chemical_interest.description>
+
+  <!-- EN: {PAWN_nameDef} abhors the idea of gaining pleasure from chemicals, and avoids alcohol and pleasurable drugs. {PAWN_pronoun} is a hard working individual. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} -->
+  <!-- FR du jeu de base : [PAWN_nameDef] déteste l'idée de prendre du plaisir avec des produits chimiques, et évite l'alcool. -->
+  <DrugDesire.degreeDatas.teetotaler.description>{PAWN_nameDef} déteste l'idée de tirer du plaisir de produits chimiques et évite l'alcool et les drogues récréatives. {PAWN_pronoun} travaille dur.</DrugDesire.degreeDatas.teetotaler.description>
+
+  <!-- EN: {PAWN_nameDef} is perenially unhappy. {PAWN_pronoun} has trouble sustaining a good mood even when everything is fine. {PAWN_possessive} only way to deal with it is hiding in {PAWN_possessive} room or wandering around in sadness. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} {PAWN_possessive} -->
+  <!-- FR du jeu de base : [PAWN_nameDef] traîne son malheur derrière [PAWN_objective]. [PAWN_pronoun] a des problèmes quand il s'agit d'être de bonne humeur, même quand tout va bien. -->
+  <NaturalMood.degreeDatas.depressive.description>{PAWN_nameDef} est perpétuellement malheureu{PAWN_gender ? x : se}. {PAWN_pronoun} a du mal à garder le moral même quand tout va bien. Sa seule façon d'y faire face est de se cacher dans sa chambre ou d'errer tristement.</NaturalMood.degreeDatas.depressive.description>
+
+  <!-- EN: {PAWN_nameDef} is on a hair-trigger all the time. {PAWN_pronoun} is the first to break in any tough situation. If that happens {PAWN_pronoun} will find something to smash. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} -->
+  <!-- FR du jeu de base : [PAWN_nameDef] est en alerte en permanence. [PAWN_pronoun] craque en premier dans toutes les situations. -->
+  <Nerves.degreeDatas.volatile.description>{PAWN_nameDef} est toujours à fleur de peau et craque avant tout le monde dans les situations difficiles. Dans ce cas, {PAWN_pronoun} trouvera quelque chose à casser.</Nerves.degreeDatas.volatile.description>
+
+  <!-- EN: {PAWN_nameDef} likes to have things squared away. {PAWN_pronoun} will work harder than most to attain this state of affairs, but {PAWN_possessive} random mood swings can get the better of {PAWN_objective}. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} {PAWN_possessive} {PAWN_objective} -->
+  <!-- FR du jeu de base : [PAWN_nameDef] aime que les choses soient carrées. [PAWN_pronoun] travaillera plus dur afin d'atteindre cet objectif, mais ses nerfs pourraient prendre le dessus. -->
+  <Neurotic.degreeDatas.neurotic.description>{PAWN_nameDef} aime que tout soit en ordre. {PAWN_pronoun} travaillera plus dur que la plupart pour y parvenir, mais ses sautes d'humeur peuvent prendre le dessus.</Neurotic.degreeDatas.neurotic.description>
+
+  <!-- EN: {PAWN_nameDef} feels constantly nervous about everything that has to get done. {PAWN_pronoun} will work extremely hard to attain this state of affairs, but {PAWN_possessive} random mood swings can easily get the better of {PAWN_objective}. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} {PAWN_possessive} {PAWN_objective} -->
+  <!-- FR du jeu de base : [PAWN_nameDef] a les nerfs à vif à cause de tout ce qui doit être fait. [PAWN_pronoun] travaillera extrêmement dur pour accomplir ses tâches, mais ses nerfs peuvent facilement prendre le dessus. -->
+  <Neurotic.degreeDatas.very_neurotic.description>Tout ce qu'il reste à faire inquiète constamment {PAWN_nameDef}. {PAWN_pronoun} travaillera extrêmement dur pour en venir à bout, mais ses sautes d'humeur peuvent facilement prendre le dessus.</Neurotic.degreeDatas.very_neurotic.description>
+
+  <!-- EN: expert shooter -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <ShootingAccuracy.degreeDatas.expert_shooter.label>tireur d'élite</ShootingAccuracy.degreeDatas.expert_shooter.label>
+
+  <!-- EN: {PAWN_nameDef} has had proper training with ranged weapons. {PAWN_pronoun} shoots accurately and quickly. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} -->
+  <ShootingAccuracy.degreeDatas.expert_shooter.description>{PAWN_nameDef} a reçu une vraie formation aux armes à distance. {PAWN_pronoun} tire vite et avec précision.</ShootingAccuracy.degreeDatas.expert_shooter.description>
+
+  <!-- EN: expert shooter -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <ShootingAccuracy.degreeDatas.expert_shooter.labelFemale>tireur d'élite</ShootingAccuracy.degreeDatas.expert_shooter.labelFemale>
+
+  <!-- EN: {PAWN_nameDef} is somewhat ugly. This subtly repels others during social interactions. If there is an upside to this than that no one minds if {PAWN_possessive} face has a scar or two. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_possessive} -->
+  <!-- FR du jeu de base : [PAWN_nameDef] est bigrement lai{PAWN_gender ? d : de : d(e)}, ce qui a tendance à rendre ses relations sociales plus difficiles. -->
+  <Beauty.degreeDatas.ugly.description>{PAWN_nameDef} est plutôt laid{PAWN_gender ? : e}. Cela repousse subtilement les autres lors des interactions sociales. Seul avantage : personne ne fait attention à une cicatrice ou deux sur son visage.</Beauty.degreeDatas.ugly.description>
+
+  <!-- EN: {PAWN_nameDef} is staggeringly ugly. {PAWN_possessive} face looks like a cross between a drawing by an untalented child, a malformed fetus in a jar of formaldehyde, and a piece of modern art. Others must exert conscious effort to look at {PAWN_objective} while conversing. If there is an upside to this than that no one minds if {PAWN_possessive} face has a scar or two... or ten. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_possessive} {PAWN_objective} -->
+  <!-- FR du jeu de base : [PAWN_nameDef] est incroyablement lai{PAWN_gender ? d : de : d(e)}. Son visage ressemble à un dessin d'enfant croisé avec un fœtus malformé à l'intérieur d'un bocal et une pièce d'art moderne. Lors des discussions, les gens doivent faire un effort de concentration pour {PAWN_gender ? le : la : le/la} regarder. -->
+  <Beauty.degreeDatas.staggeringly_ugly.description>{PAWN_nameDef} est d'une laideur stupéfiante. Son visage tient à la fois du dessin d'un enfant sans talent, du fœtus difforme dans un bocal de formol et de l'œuvre d'art moderne. Les autres doivent faire un effort pour le regarder pendant une conversation. Seul avantage : personne ne fait attention à une cicatrice ou deux sur son visage... ou à dix.</Beauty.degreeDatas.staggeringly_ugly.description>
+
+</LanguageData>

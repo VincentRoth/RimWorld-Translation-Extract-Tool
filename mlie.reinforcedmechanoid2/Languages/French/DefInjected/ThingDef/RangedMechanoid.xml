@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: heavy charge lance -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <RM_Gun_ChargeLanceHeavy.label>lance-charges lourd</RM_Gun_ChargeLanceHeavy.label>
+
+  <!-- EN: A heavy, pulse-charged rail-assisted lance weapon used by mechanoids. It fires three high-velocity rounds in quick succession as a burst, charged with unstable energy as each shot leaves the acceleration rail. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RM_Gun_ChargeLanceHeavy.description>Un lance-charges lourd à impulsion, assisté par rail, utilisé par les mécanoïdes. Il tire une rafale rapide de trois projectiles à haute vélocité, chargés d'énergie instable à leur sortie du rail d'accélération.</RM_Gun_ChargeLanceHeavy.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <RM_Gun_ChargeLanceHeavy.tools.barrel.label>canon</RM_Gun_ChargeLanceHeavy.tools.barrel.label>
+
+  <!-- EN: rail -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <RM_Gun_ChargeLanceHeavy.tools.rail.label>rail</RM_Gun_ChargeLanceHeavy.tools.rail.label>
+
+  <!-- EN: heavy charge lance -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <RM_Gun_ChargeLanceHeavy.verbs.Verb_Shoot.label>lance-charges lourd</RM_Gun_ChargeLanceHeavy.verbs.Verb_Shoot.label>
+
+</LanguageData>

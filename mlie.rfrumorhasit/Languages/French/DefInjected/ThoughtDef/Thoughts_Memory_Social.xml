@@ -1,0 +1,195 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: shared secret -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <SharedSecret.stages.shared_secret.label>secret partagé</SharedSecret.stages.shared_secret.label>
+
+  <!-- EN: shared secret -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <SharedSecret.stages.shared_secret.labelSocial>TODO</SharedSecret.stages.shared_secret.labelSocial>
+
+  <!-- EN: received secret -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <ReceivedSecret.stages.received_secret.label>secret reçu</ReceivedSecret.stages.received_secret.label>
+
+  <!-- EN: received secret -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <ReceivedSecret.stages.received_secret.labelSocial>TODO</ReceivedSecret.stages.received_secret.labelSocial>
+
+  <!-- EN: {0} revealed my secret. -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MySecretWasRevealed.stages.revealed_my_secret.label>{0} a révélé mon secret.</MySecretWasRevealed.stages.revealed_my_secret.label>
+
+  <!-- EN: {0} revealed my secret. -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MySecretWasRevealed.stages.revealed_my_secret.labelSocial>TODO</MySecretWasRevealed.stages.revealed_my_secret.labelSocial>
+
+  <!-- EN: {0} revealed my secret! -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MySecretWasRevealedMood.stages.revealed_my_secret.label>{0} a révélé mon secret !</MySecretWasRevealedMood.stages.revealed_my_secret.label>
+
+  <!-- EN: I'm mortified! How will I face the others? -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <MySecretWasRevealedMood.stages.revealed_my_secret.description>J'ai tellement honte ! Comment vais-je affronter les autres ?</MySecretWasRevealedMood.stages.revealed_my_secret.description>
+
+  <!-- EN: i lied. -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <ILied.stages.i_lied.label>j'ai menti.</ILied.stages.i_lied.label>
+
+  <!-- EN: i lied. -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <ILied.stages.i_lied.labelSocial>TODO</ILied.stages.i_lied.labelSocial>
+
+  <!-- EN: told lies. -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <ILiedMood.stages.told_lies.label>j'ai raconté des mensonges.</ILiedMood.stages.told_lies.label>
+
+  <!-- EN: I spread gossip I couldn't verify. I'm a terrible person! -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <ILiedMood.stages.told_lies.description>J'ai répandu des ragots que je ne pouvais pas vérifier. Je suis une personne horrible !</ILiedMood.stages.told_lies.description>
+
+  <!-- EN: heard great things about {0}. -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <HeardGreatThings.stages.heard_great_things_about.label>on m'a dit beaucoup de bien de {0}.</HeardGreatThings.stages.heard_great_things_about.label>
+
+  <!-- EN: heard great things about {0}. -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <HeardGreatThings.stages.heard_great_things_about.labelSocial>on m'a dit beaucoup de bien de {0}.</HeardGreatThings.stages.heard_great_things_about.labelSocial>
+
+  <!-- EN: heard good things about {0}. -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <HeardGoodThings.stages.heard_good_things_about.label>on m'a dit du bien de {0}.</HeardGoodThings.stages.heard_good_things_about.label>
+
+  <!-- EN: heard good things about {0}. -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <HeardGoodThings.stages.heard_good_things_about.labelSocial>on m'a dit du bien de {0}.</HeardGoodThings.stages.heard_good_things_about.labelSocial>
+
+  <!-- EN: heard unpleasant things about {0}. -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <HeardBadThings.stages.heard_unpleasant_things_about.label>on m'a dit du mal de {0}.</HeardBadThings.stages.heard_unpleasant_things_about.label>
+
+  <!-- EN: heard unpleasant things about {0}. -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <HeardBadThings.stages.heard_unpleasant_things_about.labelSocial>on m'a dit du mal de {0}.</HeardBadThings.stages.heard_unpleasant_things_about.labelSocial>
+
+  <!-- EN: heard terrible things about {0}. -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <HeardAwfulThings.stages.heard_terrible_things_about.label>on m'a dit des horreurs sur {0}.</HeardAwfulThings.stages.heard_terrible_things_about.label>
+
+  <!-- EN: heard terrible things about {0}. -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <HeardAwfulThings.stages.heard_terrible_things_about.labelSocial>on m'a dit des horreurs sur {0}.</HeardAwfulThings.stages.heard_terrible_things_about.labelSocial>
+
+  <!-- EN: lied to by {0}. -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <LiedTo.stages.lied_to_by.label>{0} m'a menti.</LiedTo.stages.lied_to_by.label>
+
+  <!-- EN: lied to by {0}. -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <LiedTo.stages.lied_to_by.labelSocial>TODO</LiedTo.stages.lied_to_by.labelSocial>
+
+  <!-- EN: {0} apologized. -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <ApologizedTo.stages.apologized.label>{0} m'a présenté des excuses.</ApologizedTo.stages.apologized.label>
+
+  <!-- EN: {0} apologized. -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <ApologizedTo.stages.apologized.labelSocial>TODO</ApologizedTo.stages.apologized.labelSocial>
+
+  <!-- EN: {0} gave a heartfelt apology. -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <ApologizedToBig.stages.gave_a_heartfelt_apology.label>{0} m'a présenté des excuses sincères.</ApologizedToBig.stages.gave_a_heartfelt_apology.label>
+
+  <!-- EN: {0} gave a heartfelt apology. -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <ApologizedToBig.stages.gave_a_heartfelt_apology.labelSocial>{0} m'a présenté des excuses sincères.</ApologizedToBig.stages.gave_a_heartfelt_apology.labelSocial>
+
+  <!-- EN: {0} lied about me. -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <HadLiesToldAboutMe.stages.lied_about_me.label>{0} a menti à mon sujet.</HadLiesToldAboutMe.stages.lied_about_me.label>
+
+  <!-- EN: {0} lied about me. -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <HadLiesToldAboutMe.stages.lied_about_me.labelSocial>TODO</HadLiesToldAboutMe.stages.lied_about_me.labelSocial>
+
+  <!-- EN: {0} told lies about me! -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <LiedAboutMood.stages.told_lies_about_me.label>{0} a raconté des mensonges sur moi !</LiedAboutMood.stages.told_lies_about_me.label>
+
+  <!-- EN: I am outraged that someone would spread these awful rumors! -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <LiedAboutMood.stages.told_lies_about_me.description>Que quelqu'un répande ces horribles rumeurs me révolte !</LiedAboutMood.stages.told_lies_about_me.description>
+
+  <!-- EN: ended a dispute. -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <EnjoyMakingPeace.stages.ended_a_dispute.label>j'ai mis fin à une dispute.</EnjoyMakingPeace.stages.ended_a_dispute.label>
+
+  <!-- EN: I'm so happy that I can help the others get along! -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <EnjoyMakingPeace.stages.ended_a_dispute.description>Quel bonheur de pouvoir aider les autres à bien s'entendre !</EnjoyMakingPeace.stages.ended_a_dispute.description>
+
+  <!-- EN: holding a grudge -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FriendsQuarrel.stages.holding_a_grudge.label>rancune</FriendsQuarrel.stages.holding_a_grudge.label>
+
+  <!-- EN: holding a grudge -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FriendsQuarrel.stages.holding_a_grudge.labelSocial>TODO</FriendsQuarrel.stages.holding_a_grudge.labelSocial>
+
+</LanguageData>

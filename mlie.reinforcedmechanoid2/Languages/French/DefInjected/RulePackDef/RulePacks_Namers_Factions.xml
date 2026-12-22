@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>TyrikanFactionName->Names/TyrikanFactionName</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <RM_NamerFactionRemnants.rulePack.rulesFiles>
+    <li>TyrikanFactionName->Names/TyrikanFactionName</li>
+  </RM_NamerFactionRemnants.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>r_name->The [TyrikanFactionName] Remnants</li>
+    <li>r_name->The [TyrikanFactionName] Remains</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [TyrikanFactionName] -->
+  <RM_NamerFactionRemnants.rulePack.rulesStrings>
+    <li>r_name-&gt;Les Vestiges de [TyrikanFactionName]</li>
+    <li>r_name-&gt;Les Restes de [TyrikanFactionName]</li>
+  </RM_NamerFactionRemnants.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>TyrikanShipsNamePrefix->Names/TyrikanShipsNamePrefix</li>
+    <li>TyrikanShipsNameMiddle->Names/TyrikanShipsNameMiddle</li>
+    <li>TyrikanShipsNamePostfix->Names/TyrikanShipsNamePostfix</li>
+    <li>TyrikanShipsNameFull->Names/TyrikanShipsNameFull</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <RM_NamerSettlementRemnants.rulePack.rulesFiles>
+    <li>TyrikanShipsNamePrefix->Names/TyrikanShipsNamePrefix</li>
+    <li>TyrikanShipsNameMiddle->Names/TyrikanShipsNameMiddle</li>
+    <li>TyrikanShipsNamePostfix->Names/TyrikanShipsNamePostfix</li>
+    <li>TyrikanShipsNameFull->Names/TyrikanShipsNameFull</li>
+  </RM_NamerSettlementRemnants.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>r_name->[TyrikanShipsNamePrefix] [TyrikanShipsNameMiddle] of [TyrikanShipsNamePostfix]</li>
+    <li>r_name->[TyrikanShipsNameFull]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [TyrikanShipsNamePrefix] [TyrikanShipsNameMiddle] [TyrikanShipsNamePostfix] [TyrikanShipsNameFull] -->
+  <RM_NamerSettlementRemnants.rulePack.rulesStrings>
+    <li>r_name-&gt;[TyrikanShipsNamePrefix] [TyrikanShipsNameMiddle] [TyrikanShipsNamePostfix]</li>
+    <li>r_name-&gt;[TyrikanShipsNameFull]</li>
+  </RM_NamerSettlementRemnants.rulePack.rulesStrings>
+
+</LanguageData>

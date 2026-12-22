@@ -1,0 +1,341 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <SMYH.settings>Paramètres</SMYH.settings>
+
+  <!-- EN: Summary -->
+  <SMYH.summary>Résumé</SMYH.summary>
+
+  <!-- EN: Click on a mod-name to filter the list to only show weapons from that mod -->
+  <!-- Contexte: Infobulle -->
+  <SMYH.summary.tooltip>Cliquez sur le nom d'un mod pour filtrer la liste et n'afficher que les armes de ce mod.</SMYH.summary.tooltip>
+
+  <!-- EN: Unknown -->
+  <SMYH.unknown>Inconnu</SMYH.unknown>
+
+  <!-- EN: INFO \nUI-scale is not set to 1.0x. The settings GUI will look strange for some weapons. -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~117 car. (EN: 88) max=117 -->
+  <SMYH.uiscale.label>INFO \nL'échelle de l'interface n'est pas réglée sur 1.0x. L'écran de réglage aura un aspect étrange pour certaines armes.</SMYH.uiscale.label>
+
+  <!-- EN: Some weapons need to be rotated as their texture dose not have the default angle. The rotation-function has issues when the UI-scale is set to anything else than 1.0x. It does not need to be changed for the settings to have effect. -->
+  <!-- Contexte: Infobulle -->
+  <SMYH.uiscale.tooltip>Certaines armes doivent être tournées, car leur texture n'a pas l'angle par défaut. La rotation s'affiche mal quand l'échelle de l'interface n'est pas de 1.0x. Il n'est pas nécessaire de la changer pour que les réglages s'appliquent.</SMYH.uiscale.tooltip>
+
+  <!-- EN: Copy manual values -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <SMYH.copy.label>Copier les valeurs manuelles</SMYH.copy.label>
+
+  <!-- EN: Copies the changed values to a XML-format that can be used to create better default definitions -->
+  <!-- Contexte: Infobulle -->
+  <SMYH.copy.tooltip>Copie les valeurs modifiées dans un format XML, utilisable pour créer de meilleures définitions par défaut</SMYH.copy.tooltip>
+
+  <!-- EN: Copy all -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <SMYH.copy.button>Tout copier</SMYH.copy.button>
+
+  <!-- EN: Modified data copied to clipboard. -->
+  <SMYH.copied>Données modifiées copiées dans le presse-papiers.</SMYH.copied>
+
+  <!-- EN: Copy selected -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <SMYH.copyselected.button>Copier la sélection</SMYH.copyselected.button>
+
+  <!-- EN: Paste settings -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <SMYH.paste.button>Coller les paramètres</SMYH.paste.button>
+
+  <!-- EN: Copy settings -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <SMYH.copyone.button>Copier les paramètres</SMYH.copyone.button>
+
+  <!-- EN: Settings pasted -->
+  <SMYH.paste.info>Paramètres collés</SMYH.paste.info>
+
+  <!-- EN: Settings copied -->
+  <SMYH.copy.info>Paramètres copiés</SMYH.copy.info>
+
+  <!-- EN: Manual config reset -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <SMYH.resetall.label>Réinitialisation de la configuration</SMYH.resetall.label>
+
+  <!-- EN: Reset all defined hand-settings -->
+  <!-- Contexte: Infobulle -->
+  <SMYH.resetall.tooltip>Réinitialise tous les réglages de mains définis</SMYH.resetall.tooltip>
+
+  <!-- EN: Reset all -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <SMYH.resetall.button>Tout réinitialiser</SMYH.resetall.button>
+
+  <!-- EN: Reset selected -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <SMYH.resetselected.button>Réinitialiser la sélection</SMYH.resetselected.button>
+
+  <!-- EN: Enable verbose logging -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <SMYH.logging.label>Activer la journalisation détaillée</SMYH.logging.label>
+
+  <!-- EN: Shows verbose logging, for finding errors -->
+  <!-- Contexte: Infobulle -->
+  <SMYH.logging.tooltip>Affiche une journalisation détaillée, pour trouver les erreurs.</SMYH.logging.tooltip>
+
+  <!-- EN: Enable rotation support -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <SMYH.rotation.label>Activer la rotation des mains</SMYH.rotation.label>
+
+  <!-- EN: Allows defining custom rotation of hands, this will only have effect when using a non-standard hand-texture -->
+  <!-- Contexte: Infobulle -->
+  <SMYH.rotation.tooltip>Permet de définir une rotation personnalisée des mains ; n'a d'effet qu'avec une texture de main non standard</SMYH.rotation.tooltip>
+
+  <!-- EN: Assume replacement renderers draw weapons -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~56 car. (EN: 41) max=56 -->
+  <SMYH.replacementrenderer.label>Supposer que les rendus de remplacement dessinent les armes</SMYH.replacementrenderer.label>
+
+  <!-- EN: Enable if a mod skips the normal weapon-drawing method and weapon hands disappear. This only helps replacements that still call that method. Hands may appear on deliberately hidden weapons, or be positioned incorrectly. -->
+  <!-- Contexte: Infobulle -->
+  <SMYH.replacementrenderer.tooltip>À activer si un mod contourne la méthode normale d'affichage des armes et que les mains disparaissent. Ne sert que si le rendu de remplacement appelle encore cette méthode. Les mains peuvent apparaître sur des armes cachées volontairement, ou être mal placées.</SMYH.replacementrenderer.tooltip>
+
+  <!-- EN: Try to match replaced hands -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <SMYH.matchartificiallimb.label>Tenir compte des mains remplacées</SMYH.matchartificiallimb.label>
+
+  <!-- EN: If the pawns hands are replaced with an artificial hand, it will try to show the color of the artificial limb instead -->
+  <!-- Contexte: Infobulle -->
+  <SMYH.matchartificiallimb.tooltip>Si une main du personnage est remplacée par une main artificielle, essaie d'afficher la couleur de celle-ci</SMYH.matchartificiallimb.tooltip>
+
+  <!-- EN: Dont show missing hands -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <SMYH.matchhandamounts.label>Ne pas afficher les mains manquantes</SMYH.matchhandamounts.label>
+
+  <!-- EN: If the pawn is missing a hand, it will only show the main-hand on two-handed weapons -->
+  <!-- Contexte: Infobulle -->
+  <SMYH.matchhandamounts.tooltip>S'il manque une main au personnage, n'affiche que la main principale sur les armes à deux mains</SMYH.matchhandamounts.tooltip>
+
+  <!-- EN: Show hands when carrying things -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <SMYH.showwhencarry.label>Afficher les mains lors du transport d'objets</SMYH.showwhencarry.label>
+
+  <!-- EN: Will draw hands when pawns are carrying things -->
+  <!-- Contexte: Infobulle -->
+  <SMYH.showwhencarry.tooltip>Affiche les mains quand les personnages transportent des objets</SMYH.showwhencarry.tooltip>
+
+  <!-- EN: Show hands when crawling -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <SMYH.showcrawling.label>Afficher les mains des personnages qui rampent</SMYH.showcrawling.label>
+
+  <!-- EN: Will show hands when the pawn is knocked down and crawling -->
+  <!-- Contexte: Infobulle -->
+  <SMYH.showcrawling.tooltip>Affiche les mains quand le personnage est à terre et rampe</SMYH.showcrawling.tooltip>
+
+  <!-- EN: Always show hands -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <SMYH.showothertimes.label>Toujours afficher les mains</SMYH.showothertimes.label>
+
+  <!-- EN: Will draw static hands at the sides of the pawn when not doing something else with them, some issues have been reported and Im working on a better way of doing this -->
+  <!-- Contexte: Infobulle -->
+  <SMYH.showothertimes.tooltip>Affiche des mains immobiles de chaque côté du personnage quand elles ne servent à rien d'autre. Des problèmes ont été signalés, je cherche une meilleure solution.</SMYH.showothertimes.tooltip>
+
+  <!-- EN: Try to match armor color -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <SMYH.matcharmor.label>Tenir compte de la couleur de l'armure</SMYH.matcharmor.label>
+
+  <!-- EN: If the pawn is wearing an armor that covers the hands, the color of the hands will try to match the armors color -->
+  <!-- Contexte: Infobulle -->
+  <SMYH.matcharmor.tooltip>Si le personnage porte une armure qui couvre les mains, celles-ci prennent si possible la couleur de l'armure</SMYH.matcharmor.tooltip>
+
+  <!-- EN: Resize hands based on body-drawsize -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~48 car. (EN: 35) max=48 -->
+  <SMYH.resizehands.label>Adapter la taille des mains à celle du corps</SMYH.resizehands.label>
+
+  <!-- EN: Tries to match the size of the pawn when drawing the hands. This can look strange if the race-definition uses unexpected values. -->
+  <!-- Contexte: Infobulle -->
+  <SMYH.resizehands.tooltip>Essaie d'adapter les mains à la taille du personnage. Le résultat peut être étrange si la définition de la race utilise des valeurs inattendues.</SMYH.resizehands.tooltip>
+
+  <!-- EN: Reposition hands on oversized weapons -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~51 car. (EN: 37) max=51 -->
+  <SMYH.repositionhands.label>Replacer les mains sur les armes surdimensionnées</SMYH.repositionhands.label>
+
+  <!-- EN: Will compensate for weapons that have a larger draw-size. This option can be turned off in some cases where another mod overrides the draw-size, for example the animations in Yayo Combat 3. -->
+  <!-- Contexte: Infobulle -->
+  <SMYH.repositionhands.tooltip>Corrige la position pour les armes affichées en plus grand. Cette option peut être désactivée si un autre mod modifie déjà la taille d'affichage, par exemple les animations de Yayo Combat 3.</SMYH.repositionhands.tooltip>
+
+  <!-- EN: Installed mod-version: {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <SMYH.version.label>Version installée du mod : {0}</SMYH.version.label>
+
+  <!-- EN: Error, could not find weapon {0} in the database -->
+  <!-- Conserver tels quels : {0} -->
+  <SMYH.error.weapon>Erreur : arme {0} introuvable dans la base de données</SMYH.error.weapon>
+
+  <!-- EN: Error, could not find handinfo of {0} in the database -->
+  <!-- Conserver tels quels : {0} -->
+  <SMYH.error.hands>Erreur : informations sur les mains de {0} introuvables dans la base de données</SMYH.error.hands>
+
+  <!-- EN: Error, could not find texture info of {0} in the database -->
+  <!-- Conserver tels quels : {0} -->
+  <SMYH.error.texture>Erreur : informations sur la texture de {0} introuvables dans la base de données</SMYH.error.texture>
+
+  <!-- EN: Uses two hands -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <SMYH.twohands.label>Se tient à deux mains</SMYH.twohands.label>
+
+  <!-- EN: Uses no hands -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <SMYH.nohands.label>Se tient sans les mains</SMYH.nohands.label>
+
+  <!-- EN: Main hand horizontal -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <SMYH.mainhandhorizontal.label>Main principale, horizontale</SMYH.mainhandhorizontal.label>
+
+  <!-- EN: Main hand vertical -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <SMYH.mainhandvertical.label>Main principale, verticale</SMYH.mainhandvertical.label>
+
+  <!-- EN: Main hand rotation -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <SMYH.mainhandrotation.label>Main principale, rotation</SMYH.mainhandrotation.label>
+
+  <!-- EN: Render behind weapon -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <SMYH.renderbehind.label>Afficher derrière l'arme</SMYH.renderbehind.label>
+
+  <!-- EN: Off hand horizontal -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <SMYH.offhandhorizontal.label>Main secondaire, horizontale</SMYH.offhandhorizontal.label>
+
+  <!-- EN: Off hand vertical -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <SMYH.offhandvertical.label>Main secondaire, verticale</SMYH.offhandvertical.label>
+
+  <!-- EN: Off hand rotation -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <SMYH.offhandrotation.label>Main secondaire, rotation</SMYH.offhandrotation.label>
+
+  <!-- EN: Style: -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <SMYH.style.label>Style :</SMYH.style.label>
+
+  <!-- EN: Default -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <SMYH.styledefault.label>Par défaut</SMYH.styledefault.label>
+
+  <!-- EN: {0}° -->
+  <!-- Conserver tels quels : {0} -->
+  <SMYH.degree>{0}°</SMYH.degree>
+
+  <!-- EN: Reset -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <SMYH.reset.button>Réinitialiser</SMYH.reset.button>
+
+  <!-- EN: Undo -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <SMYH.undo.button>Annuler</SMYH.undo.button>
+
+  <!-- EN: Save -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <SMYH.save.button>Enregistrer</SMYH.save.button>
+
+  <!-- EN: This will remove any saved hand-setting for the weapon and reload the default settings -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <SMYH.resetsingle.confirm>Cela supprimera les réglages de mains enregistrés pour cette arme et rechargera les réglages par défaut</SMYH.resetsingle.confirm>
+
+  <!-- EN: This will remove ALL saved hand-setting for ALL weapons and reload the default settings -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <SMYH.resetall.confirm>Cela supprimera TOUS les réglages de mains enregistrés pour TOUTES les armes et rechargera les réglages par défaut</SMYH.resetall.confirm>
+
+  <!-- EN: This will remove all saved hand-setting for the mod {0} -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <SMYH.resetselected.confirm>Cela supprimera tous les réglages de mains enregistrés pour le mod {0}</SMYH.resetselected.confirm>
+
+  <!-- EN: Show {0} hidden weapons -->
+  <!-- Conserver tels quels : {0} -->
+  <SMYH.showhidden>Afficher {0} armes cachées</SMYH.showhidden>
+
+  <!-- EN: Uses the default settings -->
+  <SMYH.weaponrow.red>Utilise les réglages par défaut</SMYH.weaponrow.red>
+
+  <!-- EN: Has custom settings included in the mod -->
+  <SMYH.weaponrow.cyan>A des réglages personnalisés fournis par le mod</SMYH.weaponrow.cyan>
+
+  <!-- EN: Has personal settings defined by the player -->
+  <SMYH.weaponrow.green>A des réglages définis par le joueur</SMYH.weaponrow.green>
+
+  <!-- EN: Left-click drag to set the main-hand position, right-click drag to set the off-hand position. -->
+  <SMYH.draginfo>Glissez avec le clic gauche pour placer la main principale, avec le clic droit pour placer la main secondaire.</SMYH.draginfo>
+
+  <!-- EN: Use the scroll wheel to rotate the hands, hold SHIFT for faster rotation -->
+  <SMYH.rotate>Utilisez la molette pour tourner les mains, maintenez MAJ pour une rotation plus rapide</SMYH.rotate>
+
+  <!-- EN: Base handsize: {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <SMYH.basehandsize.label>Taille de base des mains : {0}</SMYH.basehandsize.label>
+
+  <!-- EN: The base handsize before any bodysize-recalculations -->
+  <!-- Contexte: Infobulle -->
+  <SMYH.basehandsize.tooltip>La taille des mains avant tout ajustement à la taille du corps</SMYH.basehandsize.tooltip>
+
+  <!-- EN: Only show on colonists -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <SMYH.showhandscolonistsonly.label>Afficher seulement pour les colons</SMYH.showhandscolonistsonly.label>
+
+  <!-- EN: Hands will only be shown on colonists, slaves, colony mechs and other player controlled pawns. -->
+  <!-- Contexte: Infobulle -->
+  <SMYH.showhandscolonistsonly.tooltip>Les mains ne sont affichées que pour les colons, les esclaves, les mécanoïdes de la colonie et les autres personnages contrôlés par le joueur.</SMYH.showhandscolonistsonly.tooltip>
+
+  <!-- EN: Enabled races -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <SMYH.showonraces.label>Races activées</SMYH.showonraces.label>
+
+  <!-- EN: Search -->
+  <SMYH.showonraces.search>Rechercher</SMYH.showonraces.search>
+
+  <!-- EN: Search by weapon name, defname or modname -->
+  <!-- Contexte: Infobulle -->
+  <SMYH.search.tooltip>Rechercher par nom d'arme, defName ou nom de mod</SMYH.search.tooltip>
+
+  <!-- EN: Reset -->
+  <SMYH.showonraces.reset>Réinitialiser</SMYH.showonraces.reset>
+
+</LanguageData>

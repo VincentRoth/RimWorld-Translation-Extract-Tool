@@ -1,0 +1,504 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Status -->
+  <QE_GrowerCraftingProgress>État</QE_GrowerCraftingProgress>
+
+  <!-- EN: Status -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <QE_GrowerStatus>État</QE_GrowerStatus>
+
+  <!-- EN: Idle -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <QE_GrowerStatus_Idle>Inactive</QE_GrowerStatus_Idle>
+
+  <!-- EN: Filling for -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <QE_GrowerStatus_Filling>Remplissage pour</QE_GrowerStatus_Filling>
+
+  <!-- EN: Growing -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <QE_GrowerStatus_Crafting>Culture</QE_GrowerStatus_Crafting>
+
+  <!-- EN: Finished -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <QE_GrowerStatus_Finished>Terminé</QE_GrowerStatus_Finished>
+
+  <!-- EN: Need -->
+  <QE_GrowerIngredientsNeeded>Nécessaire</QE_GrowerIngredientsNeeded>
+
+  <!-- EN: Filled -->
+  <QE_GrowerIngredientsFilled>Chargé</QE_GrowerIngredientsFilled>
+
+  <!-- EN: Product -->
+  <QE_VatGrowerProduct>Produit</QE_VatGrowerProduct>
+
+  <!-- EN: Maintenance: {0} Scientist, {1} Doctor -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <QE_VatGrowerMaintenance>Entretien : {0} scientifique, {1} médecin</QE_VatGrowerMaintenance>
+
+  <!-- EN: Cleanliness maint. multiplier: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <QE_VatGrowerCleanlinessMult>Multiplicateur d'entretien lié à la propreté : {0}</QE_VatGrowerCleanlinessMult>
+
+  <!-- EN: days remaining -->
+  <QE_VatGrowerDaysRemaining>jours restants</QE_VatGrowerDaysRemaining>
+
+  <!-- EN: hours remaining -->
+  <QE_VatGrowerHoursRemaining>heures restantes</QE_VatGrowerHoursRemaining>
+
+  <!-- EN: no living being -->
+  <QE_VatGrowerNoLivingBeing>aucun être vivant</QE_VatGrowerNoLivingBeing>
+
+  <!-- EN: no recipe -->
+  <QE_VatGrowerNoRecipe>aucune recette</QE_VatGrowerNoRecipe>
+
+  <!-- EN: Start growing -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <QE_VatGrowerStartCraftingGizmoLabel>Lancer la culture</QE_VatGrowerStartCraftingGizmoLabel>
+
+  <!-- EN: Select an organ to grow. Colonists will begin filling the vat with the required ingredients. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~122 car. (EN: 92) max=122 -->
+  <QE_VatGrowerStartCraftingGizmoDescription>Choisissez un organe à cultiver. Les colons commenceront à remplir la cuve avec les ingrédients nécessaires.</QE_VatGrowerStartCraftingGizmoDescription>
+
+  <!-- EN: {0} (Require research: {1}) -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <QE_VatGrowerStartCraftingFloatMenuDisabled>{0} (recherche nécessaire : {1})</QE_VatGrowerStartCraftingFloatMenuDisabled>
+
+  <!-- EN: Stop growing -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <QE_VatGrowerStopCraftingGizmoLabel>Arrêter la culture</QE_VatGrowerStopCraftingGizmoLabel>
+
+  <!-- EN: Stops the growing process. Refunds inserted ingredients if the process was not started. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~116 car. (EN: 87) max=116 -->
+  <QE_VatGrowerStopCraftingGizmoDescription>Arrête la culture. Les ingrédients déjà chargés sont rendus si elle n'avait pas commencé.</QE_VatGrowerStopCraftingGizmoDescription>
+
+  <!-- EN: Set custom name -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <QE_CustomNameCompGizmoLabel>Choisir un nom</QE_CustomNameCompGizmoLabel>
+
+  <!-- EN: Sets a custom name which can be easily identifiable. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~70 car. (EN: 52) max=70 -->
+  <QE_CustomNameCompGizmoDescription>Donne un nom personnalisé, facile à reconnaître.</QE_CustomNameCompGizmoDescription>
+
+  <!-- EN: No available genomes. Get them by making 'Genome Sequencers' in machining tables, then use them. -->
+  <QE_VatGrowerGenomesHint>Aucun génome disponible. Pour en obtenir, fabriquez des séquenceurs de génome à l'établi d'assemblage, puis utilisez-les.</QE_VatGrowerGenomesHint>
+
+  <!-- EN: DEBUG: Finish growing -->
+  <QE_VatGrowerDebugFinishGrowing>DEBUG : terminer la culture</QE_VatGrowerDebugFinishGrowing>
+
+  <!-- EN: Instantly finishes growing the pawn. -->
+  <!-- Contexte: Description / infobulle -->
+  <QE_VatGrowerDebugFinishGrowingDescription>Termine instantanément la croissance du personnage.</QE_VatGrowerDebugFinishGrowingDescription>
+
+  <!-- EN: Set custom name for {0} -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <QE_CustomNameCompDialogTitle>Choisir un nom pour {0}</QE_CustomNameCompDialogTitle>
+
+  <!-- EN: Source name -->
+  <!-- Contexte: Description / infobulle -->
+  <QE_GenomeSequencerDescription_Name>Nom de la source</QE_GenomeSequencerDescription_Name>
+
+  <!-- EN: Race -->
+  <!-- Contexte: Description / infobulle -->
+  <QE_GenomeSequencerDescription_Race>Race</QE_GenomeSequencerDescription_Race>
+
+  <!-- EN: Gender -->
+  <!-- Contexte: Description / infobulle -->
+  <QE_GenomeSequencerDescription_Gender>Genre</QE_GenomeSequencerDescription_Gender>
+
+  <!-- EN: Traits -->
+  <!-- Contexte: Description / infobulle -->
+  <QE_GenomeSequencerDescription_Traits>Traits</QE_GenomeSequencerDescription_Traits>
+
+  <!-- EN: Salvage genome from corpse ({0} chance) -->
+  <!-- Conserver tels quels : {0} -->
+  <QE_GenomeSequencerSalvage>Récupérer le génome d'un cadavre ({0} de chances)</QE_GenomeSequencerSalvage>
+
+  <!-- EN: Vat maintenance required -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <QE_AlertMaintenanceRequiredLabel>Entretien des cuves nécessaire</QE_AlertMaintenanceRequiredLabel>
+
+  <!-- EN: These growers require maintenance or they will lose what they are growing and materials will be wasted!\n\nSend a doctor or researcher to maintain at once. -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <QE_AlertMaintenanceRequiredExplanation>Ces cuves ont besoin d'entretien, sinon elles perdront ce qu'elles cultivent et les matériaux seront gaspillés !\n\nEnvoyez tout de suite un médecin ou un chercheur s'en occuper.</QE_AlertMaintenanceRequiredExplanation>
+
+  <!-- EN: Growing {0} is done. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <QE_MessageGrowingDone>Culture terminée : {0}.</QE_MessageGrowingDone>
+
+  <!-- EN: Vatgrown clone made -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <QE_LetterHumanlikeGrownLabel>Clone né en cuve</QE_LetterHumanlikeGrownLabel>
+
+  <!-- EN: Welcome vatgrown clone {PAWN_labelShort} to the colony!\n\n{PAWN_pronoun} has no natural skills, but you can apply a brain scan template on {PAWN_objective} to give {PAWN_objective} a skillset right away. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {PAWN_pronoun} {PAWN_objective} -->
+  <QE_LetterHumanlikeGrownDescription>Souhaitez la bienvenue à {PAWN_labelShort}, clone né en cuve !\n\n{PAWN_pronoun} n'a aucune compétence naturelle, mais vous pouvez lui en donner tout de suite en lui appliquant un modèle de scan cérébral.</QE_LetterHumanlikeGrownDescription>
+
+  <!-- EN: {0} is a valid target, but no available bed could be found. -->
+  <!-- Conserver tels quels : {0} -->
+  <QE_BrainScanningRejectNoValidBed>{0} est une cible valide, mais aucun lit disponible n'a été trouvé.</QE_BrainScanningRejectNoValidBed>
+
+  <!-- EN: {PAWN_labelShort} was rejected because {PAWN_pronoun} is dead and has no brain activity. -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {PAWN_pronoun} -->
+  <QE_BrainScanningRejectDead>{PAWN_labelShort} ne convient pas : {PAWN_pronoun} est mort{PAWN_gender ? : e} et n'a plus d'activité cérébrale.</QE_BrainScanningRejectDead>
+
+  <!-- EN: {PAWN_labelShort} was rejected because {PAWN_pronoun} is not a clone. -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {PAWN_pronoun} -->
+  <QE_BrainScanningRejectNotClone>{PAWN_labelShort} ne convient pas : {PAWN_pronoun} n'est pas un clone.</QE_BrainScanningRejectNotClone>
+
+  <!-- EN: {PAWN_labelShort} was rejected because {PAWN_pronoun} already has a brain template. -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {PAWN_pronoun} -->
+  <QE_BrainScanningRejectAlreadyTemplated>{PAWN_labelShort} ne convient pas : {PAWN_pronoun} a déjà un modèle cérébral.</QE_BrainScanningRejectAlreadyTemplated>
+
+  <!-- EN: {PAWN_labelShort} was rejected because {PAWN_pronoun} has a hediff that excludes {PAWN_objective} from brain scanning. -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {PAWN_pronoun} {PAWN_objective} -->
+  <QE_BrainScanningRejectExcludedHediff>{PAWN_labelShort} ne convient pas : {PAWN_pronoun} a un état de santé incompatible avec le scan cérébral.</QE_BrainScanningRejectExcludedHediff>
+
+  <!-- EN: {0} is not a valid race for brain scanning. -->
+  <!-- Conserver tels quels : {0} -->
+  <QE_BrainScanningRejectExcludedRace>{0} n'est pas une race valide pour le scan cérébral.</QE_BrainScanningRejectExcludedRace>
+
+  <!-- EN: {0} was rejected because this template can only be applied to animals. -->
+  <!-- Conserver tels quels : {0} -->
+  <QE_BrainScanningRejectNotAnimal>{0} ne convient pas : ce modèle ne peut être appliqué qu'à un animal.</QE_BrainScanningRejectNotAnimal>
+
+  <!-- EN: {0} was rejected because this template can't be applied to an animal. -->
+  <!-- Conserver tels quels : {0} -->
+  <QE_BrainScanningRejectNotHumanlike>{0} ne convient pas : ce modèle ne peut pas être appliqué à un animal.</QE_BrainScanningRejectNotHumanlike>
+
+  <!-- EN: Apply brain scan template -->
+  <QE_BrainScanningApplyTemplate>Appliquer le modèle de scan cérébral</QE_BrainScanningApplyTemplate>
+
+  <!-- EN: Apply brain scan template to {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <QE_BrainScanningFloatMenuLabel>Appliquer le modèle de scan cérébral à {0}</QE_BrainScanningFloatMenuLabel>
+
+  <!-- EN: {0} (No bed) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <QE_BrainScanningFloatMenuLabelDisabled>{0} (aucun lit)</QE_BrainScanningFloatMenuLabelDisabled>
+
+  <!-- EN: Childhood backstory -->
+  <!-- Contexte: Description / infobulle -->
+  <QE_BrainScanDescription_BackshortChild>Enfance</QE_BrainScanDescription_BackshortChild>
+
+  <!-- EN: Adulthood backstory -->
+  <!-- Contexte: Description / infobulle -->
+  <QE_BrainScanDescription_BackshortAdult>Âge adulte</QE_BrainScanDescription_BackshortAdult>
+
+  <!-- EN: Stored skills (passions denoted with asterisks) -->
+  <!-- Contexte: Description / infobulle -->
+  <QE_BrainScanDescription_Skills>Compétences enregistrées (passions marquées d'astérisques)</QE_BrainScanDescription_Skills>
+
+  <!-- EN: Stored training -->
+  <!-- Contexte: Description / infobulle -->
+  <QE_BrainScanDescription_Training>Dressage enregistré</QE_BrainScanDescription_Training>
+
+  <!-- EN: Brain template successfully applied to {PAWN_labelShort}. -->
+  <!-- Conserver tels quels : {PAWN_labelShort} -->
+  <QE_BrainTemplatingComplete>Modèle cérébral appliqué avec succès à {PAWN_labelShort}.</QE_BrainTemplatingComplete>
+
+  <!-- EN: {0} is not a valid bed -->
+  <!-- Conserver tels quels : {0} -->
+  <QE_BedInvalid>{0} n'est pas un lit valide</QE_BedInvalid>
+
+  <!-- EN: Invalid bed '{0}'. Reason - bed is not medical -->
+  <!-- Conserver tels quels : {0} -->
+  <QE_BedIsNotMedical>Lit non valide : « {0} ». Raison : ce n'est pas un lit médical</QE_BedIsNotMedical>
+
+  <!-- EN: Invalid bed '{0}'. Reason - {SURGEON_labelShort} can't reach or reserve it -->
+  <!-- Conserver tels quels : {0} {SURGEON_labelShort} -->
+  <QE_BedUnreachableBySurgeon>Lit non valide : « {0} ». Raison : {SURGEON_labelShort} ne peut pas l'atteindre ou le réserver</QE_BedUnreachableBySurgeon>
+
+  <!-- EN: Invalid bed '{0}'. Reason - too dangerous for {PATIENT_labelShort} -->
+  <!-- Conserver tels quels : {0} {PATIENT_labelShort} -->
+  <QE_BedTooDangerous>Lit non valide : « {0} ». Raison : trop dangereux pour {PATIENT_labelShort}</QE_BedTooDangerous>
+
+  <!-- EN: Invalid bed '{0}'. Reason - bed is already reserved by {SURGEON_labelShort} -->
+  <!-- Conserver tels quels : {0} {SURGEON_labelShort} -->
+  <QE_BedSurgeonAlreadyReserved>Lit non valide : « {0} ». Raison : déjà réservé par {SURGEON_labelShort}</QE_BedSurgeonAlreadyReserved>
+
+  <!-- EN: Invalid bed '{0}'. Reason - bed is already occupied -->
+  <!-- Conserver tels quels : {0} -->
+  <QE_BedOccupied>Lit non valide : « {0} ». Raison : déjà occupé</QE_BedOccupied>
+
+  <!-- EN: Invalid bed '{0}'. Reason - bed is forbidden -->
+  <!-- Conserver tels quels : {0} -->
+  <QE_BedForbidden>Lit non valide : « {0} ». Raison : interdit</QE_BedForbidden>
+
+  <!-- EN: Invalid bed '{0}'. Reason - bed is burning -->
+  <!-- Conserver tels quels : {0} -->
+  <QE_BedIsBurning>Lit non valide : « {0} ». Raison : en feu</QE_BedIsBurning>
+
+  <!-- EN: Invalid bed '{0}'. Reason - {PATIENT_labelShort} is prisoner, bed not for prisoners -->
+  <!-- Conserver tels quels : {0} {PATIENT_labelShort} -->
+  <QE_BedImproperForPrisoner>Lit non valide : « {0} ». Raison : {PATIENT_labelShort} est en captivité et ce lit n'est pas pour les prisonniers</QE_BedImproperForPrisoner>
+
+  <!-- EN: Invalid bed '{0}'. Reason - {PATIENT_labelShort} is prisoner, bed not in prison cell -->
+  <!-- Conserver tels quels : {0} {PATIENT_labelShort} -->
+  <QE_BedNotInPrisonCell>Lit non valide : « {0} ». Raison : {PATIENT_labelShort} est en captivité et ce lit n'est pas dans une cellule</QE_BedNotInPrisonCell>
+
+  <!-- EN: Invalid bed '{0}'. Reason - bed not owned by {SURGEON_labelShort}'s faction -->
+  <!-- Conserver tels quels : {0} {SURGEON_labelShort} -->
+  <QE_BedImproperFaction>Lit non valide : « {0} ». Raison : il n'appartient pas à la faction de {SURGEON_labelShort}</QE_BedImproperFaction>
+
+  <!-- EN: Invalid bed '{0}'. Reason - {PATIENT_labelShort} is not prisoner, bed is for prisoners -->
+  <!-- Conserver tels quels : {0} {PATIENT_labelShort} -->
+  <QE_PrisonerBedForNonPrisoner>Lit non valide : « {0} ». Raison : {PATIENT_labelShort} n'est pas en captivité et ce lit est réservé aux prisonniers</QE_PrisonerBedForNonPrisoner>
+
+  <!-- EN: Invalid bed '{0}'. Reason - bed is owned by another pawn -->
+  <!-- Conserver tels quels : {0} -->
+  <QE_BedHasAnotherOwner>Lit non valide : « {0} ». Raison : il appartient à quelqu'un d'autre</QE_BedHasAnotherOwner>
+
+  <!-- EN: {0} has been selected for brain templating operation -->
+  <!-- Conserver tels quels : {0} -->
+  <QE_BedSelected>Lit choisi pour l'application du modèle cérébral : {0}</QE_BedSelected>
+
+  <!-- EN: Organ growth multiplier -->
+  <QE_OrganGrowthDuration>Multiplicateur de durée de culture des organes</QE_OrganGrowthDuration>
+
+  <!-- EN: Higher values = more time required to grow organs. Default = 1.0 -->
+  <!-- Contexte: Infobulle -->
+  <QE_OrganGrowthDurationTooltip>Valeur élevée = plus de temps pour cultiver des organes. Par défaut = 1.0</QE_OrganGrowthDurationTooltip>
+
+  <!-- EN: Visualize ingredient filling -->
+  <QE_UseFillingGraphic>Montrer le remplissage des ingrédients</QE_UseFillingGraphic>
+
+  <!-- EN: Will show the vat filling up with resources instead of being shown as empty until filled -->
+  <!-- Contexte: Infobulle -->
+  <QE_UseFillingGraphicTooltip>La cuve se remplit à vue d'œil, au lieu de paraître vide jusqu'à ce qu'elle soit pleine</QE_UseFillingGraphicTooltip>
+
+  <!-- EN: Organ total ingredient multiplier -->
+  <QE_OrganIngredientMult>Multiplicateur d'ingrédients pour les organes</QE_OrganIngredientMult>
+
+  <!-- EN: Higher values = more ingredients required to grow organs. Default = 1.0 -->
+  <!-- Contexte: Infobulle -->
+  <QE_OrganIngredientMultTooltip>Valeur élevée = plus d'ingrédients pour cultiver des organes. Par défaut = 1.0</QE_OrganIngredientMultTooltip>
+
+  <!-- EN: Clone growth multiplier -->
+  <QE_CloneGrowthDuration>Multiplicateur de durée de culture des clones</QE_CloneGrowthDuration>
+
+  <!-- EN: Higher values = more time required to grow clones. Default = 1.0 -->
+  <!-- Contexte: Infobulle -->
+  <QE_CloneGrowthDurationTooltip>Valeur élevée = plus de temps pour cultiver des clones. Par défaut = 1.0</QE_CloneGrowthDurationTooltip>
+
+  <!-- EN: Clone total ingredient multiplier -->
+  <QE_CloneIngredientMult>Multiplicateur d'ingrédients pour les clones</QE_CloneIngredientMult>
+
+  <!-- EN: Higher values = more ingredients required to grow clones. Default = 1.0 -->
+  <!-- Contexte: Infobulle -->
+  <QE_CloneIngredientMultTooltip>Valeur élevée = plus d'ingrédients pour cultiver des clones. Par défaut = 1.0</QE_CloneIngredientMultTooltip>
+
+  <!-- EN: Time between vat maintenance -->
+  <QE_VatMaintTime>Temps entre deux entretiens des cuves</QE_VatMaintTime>
+
+  <!-- EN: Higher values = maintenance required less frequently. Default = 1.0 -->
+  <!-- Contexte: Infobulle -->
+  <QE_VatMaintTimeTooltip>Valeur élevée = entretien moins fréquent. Par défaut = 1.0</QE_VatMaintTimeTooltip>
+
+  <!-- EN: Debug logging -->
+  <QE_DebugLogging>Journalisation de débogage</QE_DebugLogging>
+
+  <!-- EN: Enable debug logging for the mod. Helpful if you're running into unepected behavior with the mod. Default: Disabled -->
+  <!-- Contexte: Infobulle -->
+  <QE_DebugLoggingTooltip>Active la journalisation de débogage du mod. Utile s'il se comporte de façon inattendue. Par défaut : désactivé</QE_DebugLoggingTooltip>
+
+  <!-- EN: Give vat maintenance job -->
+  <QE_MaintenanceWorkThreshold>Seuil d'entretien des cuves</QE_MaintenanceWorkThreshold>
+
+  <!-- EN: Give a pawn the 'Maintain Vat' job at this percentage of maintenance remaining. Default: 40% -->
+  <!-- Contexte: Infobulle -->
+  <QE_MaintenanceWorkThresholdTooltip>Les colons entretiennent les cuves quand leur état d'entretien descend à ce pourcentage. Par défaut : 40 %</QE_MaintenanceWorkThresholdTooltip>
+
+  <!-- EN: Pipe network nutrient conversion -->
+  <QE_VNPEConversionAmount>Conversion des nutriments du réseau de tuyaux</QE_VNPEConversionAmount>
+
+  <!-- EN: How many units of nutrient solution or protein mash one unit of nutrient paste from the pipe network provides to vats. Lower values make piped vats consume more paste. Default: 33 -->
+  <!-- Contexte: Infobulle -->
+  <QE_VNPEConversionAmountTooltip>Nombre d'unités de solution nutritive ou de purée de protéines qu'une unité de pâte nutritive du réseau de tuyaux fournit aux cuves. Plus la valeur est basse, plus les cuves raccordées consomment de pâte. Par défaut : 33</QE_VNPEConversionAmountTooltip>
+
+  <!-- EN: Give new clones 'vatgrown clone' negative thought -->
+  <QE_GiveCloneNegativeThought>Donner aux nouveaux clones la pensée négative « clone né en cuve »</QE_GiveCloneNegativeThought>
+
+  <!-- EN: When a humanlike clone is grown, give it a temporary negative thought to indicate confusion about the new environment. Default: Enabled -->
+  <!-- Contexte: Infobulle -->
+  <QE_GiveCloneNegativeThoughtTooltip>Un clone humain qui vient de naître reçoit une pensée négative temporaire, due à sa confusion face à son nouvel environnement. Par défaut : activé</QE_GiveCloneNegativeThoughtTooltip>
+
+  <!-- EN: Enables Neural Disruption on pawns who rebel while nerve stapled. -->
+  <QE_NeuralDisrupt>Active la perturbation neuronale des personnages agrafés qui se rebellent.</QE_NeuralDisrupt>
+
+  <!-- EN: Whether or not to allow nerve stapling to end violent mental breaks -->
+  <!-- Contexte: Infobulle -->
+  <QE_NeuralDisruptTooltip>Permet ou non à l'agrafe nerveuse de mettre fin aux crises mentales violentes</QE_NeuralDisruptTooltip>
+
+  <!-- EN: Lethal brain scanning (one-way consciousness transfer) -->
+  <QE_LethalBrainScanning>Scan cérébral létal (transfert de conscience à sens unique)</QE_LethalBrainScanning>
+
+  <!-- EN: When enabled, the brain scanning process destroys the scanned pawn's brain, killing them. Brain templates also become single-use and are consumed when applied to a pawn. Default: Disabled -->
+  <!-- Contexte: Infobulle -->
+  <QE_LethalBrainScanningTooltip>Si cette option est activée, le scan détruit le cerveau du personnage scanné et le tue. Les modèles cérébraux ne servent alors qu'une fois et sont consommés à l'application. Par défaut : désactivé</QE_LethalBrainScanningTooltip>
+
+  <!-- EN: The brain scanning process destroyed {PAWN_labelShort}'s brain. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {PAWN_labelShort} -->
+  <QE_BrainScanLethalMessage>Le scan cérébral a détruit le cerveau de {PAWN_labelShort}.</QE_BrainScanLethalMessage>
+
+  <!-- EN: Use legacy rendering process -->
+  <QE_OldCloningRender>Utiliser l'ancien rendu</QE_OldCloningRender>
+
+  <!-- EN: This is a deprecated mode of rendering left only as possible compatiblity. -->
+  <!-- Contexte: Infobulle -->
+  <QE_OldCloningRenderTooltip>Un mode de rendu obsolète, conservé seulement pour d'éventuels besoins de compatibilité.</QE_OldCloningRenderTooltip>
+
+  <!-- EN: Enable Ideology Features (RESTART NEEDED) -->
+  <QE_DoIdeologyFeatures>Activer les fonctions liées à Ideology (REDÉMARRAGE NÉCESSAIRE)</QE_DoIdeologyFeatures>
+
+  <!-- EN: Whether or not to use the ideology feature. Requires restart -->
+  <!-- Contexte: Infobulle -->
+  <QE_DoIdeologyFeaturesTooltip>Utiliser ou non les fonctions liées à Ideology. Nécessite un redémarrage</QE_DoIdeologyFeaturesTooltip>
+
+  <!-- EN: Installed mod-version: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <QE_CurrentModVersion>Version installée du mod : {0}</QE_CurrentModVersion>
+
+  <!-- EN: Do Not Use This -->
+  <QE_BlankGenomeTemplateName>Ne pas utiliser</QE_BlankGenomeTemplateName>
+
+  <!-- EN: This template was generated via a game event or debug commands. It is unusuable in the cloning vat. -->
+  <!-- Contexte: Description / infobulle -->
+  <QE_BlankGenomeTemplateDescription>Ce modèle a été généré par un événement du jeu ou des commandes de débogage. Il est inutilisable dans la cuve de clonage.</QE_BlankGenomeTemplateDescription>
+
+  <!-- EN: Hair -->
+  <!-- Contexte: Description / infobulle -->
+  <QE_GenomeSequencerDescription_Hair>Cheveux</QE_GenomeSequencerDescription_Hair>
+
+  <!-- EN: The clone pawn in the Cloning Vat is broken and attempts to fix it failed. Aborting clone process, refunding ingredients, and resetting vat. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <QE_CloningPawnNullMessage>Le clone de la cuve de clonage est défectueux et n'a pas pu être réparé. Clonage annulé, ingrédients rendus et cuve réinitialisée.</QE_CloningPawnNullMessage>
+
+  <!-- EN: Cloning process failed for clone of {SOURCEPAWNNAME}. Reason - Vat not maintained -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {SOURCEPAWNNAME} -->
+  <QE_CloningMaintFailMessage>Échec du clonage de {SOURCEPAWNNAME}. Raison : cuve non entretenue</QE_CloningMaintFailMessage>
+
+  <!-- EN: Cloning process failed. Reason - Vat not maintained -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <QE_CloningMaintFailFallbackMessage>Échec du clonage. Raison : cuve non entretenue</QE_CloningMaintFailFallbackMessage>
+
+  <!-- EN: {ORGANNAME} creation failed. Reason - Vat not maintained -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {ORGANNAME} -->
+  <QE_OrgaVatMaintFailMessage>Échec de la culture : {ORGANNAME}. Raison : cuve non entretenue</QE_OrgaVatMaintFailMessage>
+
+  <!-- EN: Organ creation failed. Reason - Vat not maintained -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <QE_OrgaVatMaintFailFallbackMessage>Échec de la culture d'un organe. Raison : cuve non entretenue</QE_OrgaVatMaintFailFallbackMessage>
+
+  <!-- EN: Max cloning time (days) -->
+  <QE_MaxCloningTime>Durée maximale de clonage (jours)</QE_MaxCloningTime>
+
+  <!-- EN: A clone will not grow longer than this number of days in a Cloning Vat. Default = 60 -->
+  <!-- Contexte: Infobulle -->
+  <QE_MaxCloningTimeTooltip>Un clone ne restera jamais plus de ce nombre de jours dans une cuve de clonage. Par défaut = 60</QE_MaxCloningTimeTooltip>
+
+  <!-- EN: Instantly finishes growing the organ. -->
+  <!-- Contexte: Description / infobulle -->
+  <QE_OrganVatDebugFinishGrowingDescription>Termine instantanément la croissance de l'organe.</QE_OrganVatDebugFinishGrowingDescription>
+
+  <!-- EN: No bills currently queued -->
+  <QE_JobFailReasonNoBillsQueued>Aucune tâche en attente</QE_JobFailReasonNoBillsQueued>
+
+  <!-- EN: Bill is restricted to pawn {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <QE_JobFailReasonPawnRestriction>Tâche réservée à {0}</QE_JobFailReasonPawnRestriction>
+
+  <!-- EN: Already growing a recipe -->
+  <QE_JobFailReasonGrowerBusy>Une culture est déjà en cours</QE_JobFailReasonGrowerBusy>
+
+  <!-- EN: No ingredients available. Only checked every few seconds -->
+  <QE_JobFailReasonNoIngredients>Aucun ingrédient disponible. Vérifié seulement toutes les quelques secondes</QE_JobFailReasonNoIngredients>
+
+  <!-- EN: Ingredient search recently failed for this bill -->
+  <QE_JobFailReasonRecentIngSearch>La recherche d'ingrédients vient d'échouer pour cette tâche</QE_JobFailReasonRecentIngSearch>
+
+  <!-- EN: Recipe WorkType doesn't match the type in the workgiver -->
+  <QE_JobFailReasonWorkTypeMismatch>Le WorkType de la recette ne correspond pas à celui du WorkGiver</QE_JobFailReasonWorkTypeMismatch>
+
+  <!-- EN: Bill is suspended or TargetCount is zero -->
+  <QE_JobFailReasonShouldDoFalse>La tâche est suspendue ou TargetCount vaut zéro</QE_JobFailReasonShouldDoFalse>
+
+  <!-- EN: Pawn can't do this bill -->
+  <QE_JobFailReasonGeneric>Ce personnage ne peut pas effectuer cette tâche</QE_JobFailReasonGeneric>
+
+  <!-- EN: Ingredient map scanning interval (seconds) -->
+  <QE_IngredientCheckInterval>Intervalle de recherche des ingrédients (secondes)</QE_IngredientCheckInterval>
+
+  <!-- EN: [Performance] Organ Vats will scan the map for available ingredients on this interval. They only check for ingredients when Idle or Filling. Default = 3 seconds -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : [Performance] -->
+  <QE_IngredientCheckIntervalDescription>[Performances] Intervalle auquel les cuves à organes cherchent des ingrédients disponibles sur la carte. Elles ne le font que si elles sont inactives ou en cours de remplissage. Par défaut = 3 secondes</QE_IngredientCheckIntervalDescription>
+
+  <!-- EN: {0} was rejected because this template can only be applied to race '{1}' -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <QE_BrainScanningRejectWrongKind>{0} ne convient pas : ce modèle ne peut être appliqué qu'à la race « {1} »</QE_BrainScanningRejectWrongKind>
+
+  <!-- EN: Brain Template surgery requires Clone -->
+  <QE_BrainTemplatingRequiresClone>Réserver les modèles cérébraux aux clones</QE_BrainTemplatingRequiresClone>
+
+  <!-- EN: When true, only allows Brain Templates to be applied to pawns with 'Clone' hediff. Default = true -->
+  <!-- Contexte: Infobulle -->
+  <QE_BrainTemplatingRequiresCloneTooltip>Si cette option est activée, les modèles cérébraux ne peuvent être appliqués qu'aux personnages ayant l'état de santé « clone ». Par défaut = activé</QE_BrainTemplatingRequiresCloneTooltip>
+
+  <!-- EN: Hediffs -->
+  <!-- Contexte: Description / infobulle -->
+  <QE_GenomeSequencerDescription_Hediffs>États de santé</QE_GenomeSequencerDescription_Hediffs>
+
+  <!-- EN: {0} was enslaved by {1} using a nerve staple -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <QE_MessagestapledPawnEnslaved>{1} a asservi {0} avec une agrafe nerveuse</QE_MessagestapledPawnEnslaved>
+
+  <!-- EN: Cloning failed horribly due to an abnormal genome-sequence, {0} spawned as a broken hulk of a pawn -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <QE_MessageCloningFailedAnomaly>Le clonage a horriblement échoué à cause d'un génome anormal : {0} n'est qu'une épave informe</QE_MessageCloningFailedAnomaly>
+
+  <!-- EN: hediffs excluding genome sequencing -->
+  <QE_GenomeSequencerRejectExcludedHediffShort>état de santé incompatible avec le séquençage du génome</QE_GenomeSequencerRejectExcludedHediffShort>
+
+  <!-- EN: hediffs excluding brain scanning -->
+  <QE_BrainScanningRejectExcludedHediffShort>état de santé incompatible avec le scan cérébral</QE_BrainScanningRejectExcludedHediffShort>
+
+  <!-- EN: not valid race -->
+  <QE_TemplatingRejectExcludedRaceShort>race non valide</QE_TemplatingRejectExcludedRaceShort>
+
+  <!-- EN: Stored expertises -->
+  <!-- Contexte: Description / infobulle -->
+  <QE_BrainScanDescription_Expertises>Expertises enregistrées</QE_BrainScanDescription_Expertises>
+
+  <!-- EN: DEBUG: Fill fluid -->
+  <QE_VatGrowerDebugFill>DEBUG : remplir de liquide</QE_VatGrowerDebugFill>
+
+</LanguageData>

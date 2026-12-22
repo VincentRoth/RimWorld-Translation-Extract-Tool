@@ -1,0 +1,96 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <CWPS.settings>Paramètres</CWPS.settings>
+
+  <!-- EN: Caves -->
+  <CWPS.caves>Grottes</CWPS.caves>
+
+  <!-- EN: Caves are not biomes by themselves but uses the spawnrate of plants for the biome they are in. Some plants have a defined weighting that determines how many of each plant should spawn in relation to other cave plants. For caveplants without a weighting the value is default set to 1. -->
+  <!-- Contexte: Description / infobulle -->
+  <CWPS.caves.description>Les grottes ne sont pas des biomes à part entière : elles utilisent le taux d'apparition des plantes du biome où elles se trouvent. Certaines plantes ont une pondération qui détermine leur proportion par rapport aux autres plantes des grottes. Sans pondération définie, la valeur est de 1 par défaut.</CWPS.caves.description>
+
+  <!-- EN: Biome plant overall density -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <CWPS.commonality.label>Densité générale des plantes du biome</CWPS.commonality.label>
+
+  <!-- EN: Manual config reset -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <CWPS.resetall.label>Réinitialisation de la configuration</CWPS.resetall.label>
+
+  <!-- EN: Reset all modified spawn-rates -->
+  <!-- Contexte: Infobulle -->
+  <CWPS.resetall.tooltip>Réinitialise tous les taux d'apparition modifiés.</CWPS.resetall.tooltip>
+
+  <!-- EN: Reset all -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <CWPS.resetall.button>Tout réinitialiser</CWPS.resetall.button>
+
+  <!-- EN: This will reset ALL spawn-values to vanilla values for all biomes -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <CWPS.resetall.confirm>Cela rétablira TOUTES les valeurs d'apparition du jeu de base, pour tous les biomes.</CWPS.resetall.confirm>
+
+  <!-- EN: This will reset the spawn values for {0} to vanilla values -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <CWPS.resetone.confirm>Cela rétablira les valeurs d'apparition du jeu de base pour {0}.</CWPS.resetone.confirm>
+
+  <!-- EN: Enable verbose logging -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <CWPS.logging.label>Activer la journalisation détaillée</CWPS.logging.label>
+
+  <!-- EN: Shows verbose logging, for finding errors -->
+  <!-- Contexte: Infobulle -->
+  <CWPS.logging.tooltip>Affiche une journalisation détaillée, pour trouver les erreurs.</CWPS.logging.tooltip>
+
+  <!-- EN: Installed mod-version: {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <CWPS.version.label>Version installée du mod : {0}</CWPS.version.label>
+
+  <!-- EN: Reverse settings-mode -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <CWPS.reversemode.label>Inverser le mode de réglage</CWPS.reversemode.label>
+
+  <!-- EN: When active, lets you change spawnrates per plant instead of per biome -->
+  <!-- Contexte: Infobulle -->
+  <CWPS.reversemode.tooltip>Si cette option est activée, les taux d'apparition se règlent par plante et non par biome.</CWPS.reversemode.tooltip>
+
+  <!-- EN: Reset -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <CWPS.reset.button>Réinitialiser</CWPS.reset.button>
+
+  <!-- EN: Change all -->
+  <CWPS.globalvalue>Tout modifier</CWPS.globalvalue>
+
+  <!-- EN: Undo -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <CWPS.undo.button>Annuler</CWPS.undo.button>
+
+  <!-- EN: Save -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <CWPS.save.button>Enregistrer</CWPS.save.button>
+
+  <!-- EN: Copy from... -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <CWPS.copy.button>Copier depuis...</CWPS.copy.button>
+
+  <!-- EN: Search plant -->
+  <CWPS.search>Rechercher une plante</CWPS.search>
+
+  <!-- EN: Has custom spawn-rates defined -->
+  <CWPS.customexists>A des taux d'apparition personnalisés</CWPS.customexists>
+
+</LanguageData>

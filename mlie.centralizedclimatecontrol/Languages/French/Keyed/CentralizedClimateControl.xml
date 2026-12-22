@@ -1,0 +1,150 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Airflow -->
+  <TargetAirFlow>Débit d'air</TargetAirFlow>
+
+  <!-- EN: Pressured Air Stored -->
+  <CentralizedClimateControl.PressuredAirStored>Air sous pression stocké</CentralizedClimateControl.PressuredAirStored>
+
+  <!-- EN: Air Flow: {0} cc/s -->
+  <!-- Conserver tels quels : {0} -->
+  <CentralizedClimateControl.AirFlowOutput>Débit d'air : {0} cc/s</CentralizedClimateControl.AirFlowOutput>
+
+  <!-- EN: Pressured Air Stored -->
+  <CentralizedClimateControl.Efficiency>Air sous pression stocké</CentralizedClimateControl.Efficiency>
+
+  <!-- EN: Not Connected to an Air Flow Network -->
+  <CentralizedClimateControl.AirFlowNetDisconnected>Non connecté à un réseau de circulation d'air</CentralizedClimateControl.AirFlowNetDisconnected>
+
+  <!-- EN: Connected to an Air Flow Network -->
+  <CentralizedClimateControl.AirFlowNetConnected>Connecté à un réseau de circulation d'air</CentralizedClimateControl.AirFlowNetConnected>
+
+  <!-- EN: Air Carrying: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CentralizedClimateControl.AirType>Air transporté : {0}</CentralizedClimateControl.AirType>
+
+  <!-- EN: Air Temperature: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CentralizedClimateControl.AirTemperature>Température de l'air : {0}</CentralizedClimateControl.AirTemperature>
+
+  <!-- EN: Red Pipe Air -->
+  <CentralizedClimateControl.HotAir>Air du conduit rouge</CentralizedClimateControl.HotAir>
+
+  <!-- EN: Blue Pipe Air -->
+  <CentralizedClimateControl.ColdAir>Air du conduit bleu</CentralizedClimateControl.ColdAir>
+
+  <!-- EN: Cyan Pipe Air -->
+  <CentralizedClimateControl.FrozenAir>Air du conduit cyan</CentralizedClimateControl.FrozenAir>
+
+  <!-- EN: Total Network Air Flow: {0} cc/s -->
+  <!-- Conserver tels quels : {0} -->
+  <CentralizedClimateControl.TotalNetworkAir>Débit d'air total du réseau : {0} cc/s</CentralizedClimateControl.TotalNetworkAir>
+
+  <!-- EN: Intake Temperature: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CentralizedClimateControl.Producer.IntakeTemperature>Température d'admission : {0}</CentralizedClimateControl.Producer.IntakeTemperature>
+
+  <!-- EN: Target Temperature: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CentralizedClimateControl.Producer.TargetTemperature>Température cible : {0}</CentralizedClimateControl.Producer.TargetTemperature>
+
+  <!-- EN: Converted Temperature: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CentralizedClimateControl.Producer.ConvertedTemperature>Température convertie : {0}</CentralizedClimateControl.Producer.ConvertedTemperature>
+
+  <!-- EN: Converting: {0} (Intake)  ==>  {1} (Exhaust) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <CentralizedClimateControl.Producer.TemperatureArrow>Conversion : {0} (admission) ==&gt; {1} (sortie)</CentralizedClimateControl.Producer.TemperatureArrow>
+
+  <!-- EN: Device Exhaust Blocked -->
+  <CentralizedClimateControl.Producer.ExhaustBlocked>Sortie d'air bloquée</CentralizedClimateControl.Producer.ExhaustBlocked>
+
+  <!-- EN: Device Intake Blocked -->
+  <CentralizedClimateControl.Producer.IntakeBlocked>Admission d'air bloquée</CentralizedClimateControl.Producer.IntakeBlocked>
+
+  <!-- EN: Converted Temperature: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CentralizedClimateControl.Consumer.ConvertedTemperature>Température convertie : {0}</CentralizedClimateControl.Consumer.ConvertedTemperature>
+
+  <!-- EN: Vent is Disconnected -->
+  <CentralizedClimateControl.Consumer.Disconnected>La bouche d'aération n'est pas raccordée</CentralizedClimateControl.Consumer.Disconnected>
+
+  <!-- EN: Must Place Intake Fan with Empty Cells Surrounding -->
+  <CentralizedClimateControl.Producer.IntakeFanPlaceError>Le ventilateur d'admission doit être entouré de cases vides</CentralizedClimateControl.Producer.IntakeFanPlaceError>
+
+  <!-- EN: Must Place Air Vent with Empty Cell at Front -->
+  <CentralizedClimateControl.Consumer.AirVentPlaceError>La case devant la bouche d'aération doit être vide</CentralizedClimateControl.Consumer.AirVentPlaceError>
+
+  <!-- EN: Must Place Air Vent with Empty Cells surrounding it -->
+  <CentralizedClimateControl.Consumer.SurroundAirVentPlaceError>La bouche d'aération doit être entourée de cases vides</CentralizedClimateControl.Consumer.SurroundAirVentPlaceError>
+
+  <!-- EN: Must Place Air Climate Control with Empty Cell at Back -->
+  <CentralizedClimateControl.Consumer.AirThermalPlaceError>La case derrière le climatiseur central doit être vide</CentralizedClimateControl.Consumer.AirThermalPlaceError>
+
+  <!-- EN: Flow Efficiency: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CentralizedClimateControl.Consumer.FlowEfficiencyKey>Rendement du débit : {0}</CentralizedClimateControl.Consumer.FlowEfficiencyKey>
+
+  <!-- EN: Thermal Efficiency: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CentralizedClimateControl.Consumer.ThermalEfficiencyKey>Rendement thermique : {0}</CentralizedClimateControl.Consumer.ThermalEfficiencyKey>
+
+  <!-- EN: Vent is Closed (Flicked) -->
+  <CentralizedClimateControl.Consumer.Closed>La bouche d'aération est fermée (interrupteur)</CentralizedClimateControl.Consumer.Closed>
+
+  <!-- EN: Force the Building to Connect to a Pipe of a specific Color -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~79 car. (EN: 59) max=79 -->
+  <CentralizedClimateControl.Command.SwitchPipe.Desc>Force le bâtiment à se raccorder à un conduit d'une couleur donnée</CentralizedClimateControl.Command.SwitchPipe.Desc>
+
+  <!-- EN: Auto -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <CentralizedClimateControl.Command.SwitchPipe.Auto>Auto</CentralizedClimateControl.Command.SwitchPipe.Auto>
+
+  <!-- EN: Red Pipe Only -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <CentralizedClimateControl.Command.SwitchPipe.Red>Conduit rouge uniquement</CentralizedClimateControl.Command.SwitchPipe.Red>
+
+  <!-- EN: Blue Pipe Only -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <CentralizedClimateControl.Command.SwitchPipe.Blue>Conduit bleu uniquement</CentralizedClimateControl.Command.SwitchPipe.Blue>
+
+  <!-- EN: Cyan Pipe Only -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <CentralizedClimateControl.Command.SwitchPipe.Cyan>Conduit cyan uniquement</CentralizedClimateControl.Command.SwitchPipe.Cyan>
+
+  <!-- EN: Centralized Climate Control -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <CentralizedClimateControl.Settings.ModName>Climatisation centralisée</CentralizedClimateControl.Settings.ModName>
+
+  <!-- EN: Hide pipes -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <CentralizedClimateControl.Settings.HidepipesTitle>Cacher les conduits</CentralizedClimateControl.Settings.HidepipesTitle>
+
+  <!-- EN: Should the pipes be hidden? -->
+  <!-- Contexte: Description / infobulle -->
+  <CentralizedClimateControl.Settings.HidepipesDescription>Faut-il cacher les conduits ?</CentralizedClimateControl.Settings.HidepipesDescription>
+
+  <!-- EN: Grid Id: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CentralizedClimateControl.DebugInfo.GridId>Identifiant de grille : {0}</CentralizedClimateControl.DebugInfo.GridId>
+
+  <!-- EN: Installed mod-version: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CentralizedClimateControl.CurrentModVersion>Version installée du mod : {0}</CentralizedClimateControl.CurrentModVersion>
+
+  <!-- EN: Airflow multiplier: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CentralizedClimateControl.AirFlowMultiplier>Multiplicateur du débit d'air : {0}</CentralizedClimateControl.AirFlowMultiplier>
+
+  <!-- EN: Air exhaust multiplier: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CentralizedClimateControl.AirExhaustMultiplier>Multiplicateur de la sortie d'air : {0}</CentralizedClimateControl.AirExhaustMultiplier>
+
+</LanguageData>

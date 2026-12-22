@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: harvesting request -->
+  <!-- Contexte: IncidentDef : texte d'événement -->
+  <MFI_BumperCropRequest.label>demande d'aide à la récolte</MFI_BumperCropRequest.label>
+
+  <!-- EN: a war is coming? -->
+  <!-- Contexte: IncidentDef : texte d'événement -->
+  <MFI_Quest_PeaceTalks.label>une guerre se prépare ?</MFI_Quest_PeaceTalks.label>
+
+  <!-- EN: Faction unrest -->
+  <!-- Contexte: IncidentDef : titre de la lettre (icône d'alerte à droite de l'écran) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MFI_Quest_PeaceTalks.letterLabel>Tensions entre factions</MFI_Quest_PeaceTalks.letterLabel>
+
+  <!-- EN: You've received a message from [PAWN_nameDef], {0} of {1}. Their faction recently had diplomatic troubles with another faction and call upon you to negotiate between them and {2}. They've picked a neutral nearby location and invite you to come negotiate.\n\nIt could be a great opportunity to improve relations with their faction, but beware - a poor negotiator can cause more harm than good and even anger them.\n\nThe offer will expire after {3} days, after which [PAWN_nameDef] fears the worst. -->
+  <!-- Contexte: IncidentDef : corps de la lettre (conserver {0}, [PAWN_label] etc.) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] {0} {1} {2} {3} -->
+  <MFI_Quest_PeaceTalks.letterText>Vous avez reçu un message de [PAWN_nameDef], {0} de {1}. Sa faction a récemment eu des différends diplomatiques avec une autre et vous demande de jouer les médiateurs avec {2}. Un lieu neutre a été choisi à proximité et vous êtes invités à venir y négocier.\n\nCe pourrait être une excellente occasion d'améliorer vos relations avec cette faction, mais prenez garde : un mauvais négociateur peut faire plus de mal que de bien, voire provoquer sa colère.\n\nL'offre expirera dans {3} jours. Passé ce délai, [PAWN_nameDef] craint le pire.</MFI_Quest_PeaceTalks.letterText>
+
+  <!-- EN: the annual expo -->
+  <!-- Contexte: IncidentDef : texte d'événement -->
+  <MFI_AnnualExpo.label>exposition annuelle</MFI_AnnualExpo.label>
+
+  <!-- EN: Annual expo -->
+  <!-- Contexte: IncidentDef : titre de la lettre (icône d'alerte à droite de l'écran) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MFI_AnnualExpo.letterLabel>Exposition annuelle</MFI_AnnualExpo.letterLabel>
+
+</LanguageData>

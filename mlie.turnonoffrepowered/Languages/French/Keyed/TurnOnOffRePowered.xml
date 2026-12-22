@@ -1,0 +1,121 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Powerdraw when unused in Watts -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <lowValue.label>Consommation en veille (en watts)</lowValue.label>
+
+  <!-- EN: How many Watts should be consumed when the building is idle? -->
+  <!-- Contexte: Infobulle -->
+  <lowValue.tooltip>Combien de watts le bâtiment doit-il consommer en veille ?</lowValue.tooltip>
+
+  <!-- EN: Power multiplier when in use -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <highMultiplier.label>Multiplicateur de consommation en marche</highMultiplier.label>
+
+  <!-- EN: How much should the original powerdraw be multiplied with? -->
+  <!-- Contexte: Infobulle -->
+  <highMultiplier.tooltip>Par combien multiplier la consommation d'origine ?</highMultiplier.tooltip>
+
+  <!-- EN: Power multiplier for autodoors -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <doorMultiplier.label>Multiplicateur pour les portes automatiques</doorMultiplier.label>
+
+  <!-- EN: How much should the original powerdraw be multiplied with when in use (opening/closing)? -->
+  <!-- Contexte: Infobulle -->
+  <doorMultiplier.tooltip>Par combien multiplier la consommation d'origine pendant l'ouverture et la fermeture ?</doorMultiplier.tooltip>
+
+  <!-- EN: Verbose logging -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <verboseLogging.label>Journalisation détaillée</verboseLogging.label>
+
+  <!-- EN: Will show all powerlevels in the log at startup -->
+  <!-- Contexte: Infobulle -->
+  <verboseLogging.tooltip>Affiche toutes les consommations dans le journal au démarrage.</verboseLogging.tooltip>
+
+  <!-- EN: Block use on low power -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <blockUseWhenLowPower.label>Bloquer l'utilisation si l'énergie manque</blockUseWhenLowPower.label>
+
+  <!-- EN: Will block the use of workbenches if the power generation is too low to support it and there is not enough saved electricity. -->
+  <!-- Contexte: Infobulle -->
+  <blockUseWhenLowPower.tooltip>Bloque l'utilisation des établis si la production d'électricité est insuffisante et qu'il n'y a pas assez d'électricité stockée.</blockUseWhenLowPower.tooltip>
+
+  <!-- EN: Apply built-in power-settings from the original RePower-mod -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~79 car. (EN: 59) max=79 -->
+  <applyRepowerVanilla.label>Appliquer les réglages intégrés du mod RePower d'origine</applyRepowerVanilla.label>
+
+  <!-- EN: The RePower-mod had default values for the Crematorium, Smelter and the High-Tech Research Bench, increasing the high and low value for these buildings independent of the above settings. -->
+  <!-- Contexte: Infobulle -->
+  <applyRepowerVanilla.tooltip>Le mod RePower avait des valeurs par défaut pour le four crématoire électrique, la fonderie électrique et le poste hi-tech de recherche. Elles augmentent la consommation en marche et en veille de ces bâtiments, indépendamment des réglages ci-dessus.</applyRepowerVanilla.tooltip>
+
+  <!-- EN: active -->
+  <powerNeededActive>en marche</powerNeededActive>
+
+  <!-- EN: inactive -->
+  <powerNeededInactive>en veille</powerNeededInactive>
+
+  <!-- EN: W -->
+  <unitOfPower>W</unitOfPower>
+
+  <!-- EN: There is not enough power available (needs {0}{1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <notEnoughPower.failreason>L'énergie disponible est insuffisante ({0}{1} nécessaires)</notEnoughPower.failreason>
+
+  <!-- EN: Installed mod-version: {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <currentModVersion.label>Version installée du mod : {0}</currentModVersion.label>
+
+  <!-- EN: Search on defname, label and modname -->
+  <!-- Contexte: Infobulle -->
+  <search.tooltip>Rechercher par defName, nom ou mod</search.tooltip>
+
+  <!-- EN: General -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <tabs.general.label>Général</tabs.general.label>
+
+  <!-- EN: Devices -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <tabs.devices.label>Appareils</tabs.devices.label>
+
+  <!-- EN: Device -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <devicename.label>Appareil</devicename.label>
+
+  <!-- EN: Idle (W) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <deviceidle.label>En veille (W)</deviceidle.label>
+
+  <!-- EN: Active (W) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <deviceactive.label>En marche (W)</deviceactive.label>
+
+  <!-- EN: Reset to defaults -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <resetdefaults.label>Réinitialiser les valeurs par défaut</resetdefaults.label>
+
+  <!-- EN: No device data available. Mod may not be initialized yet. -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~77 car. (EN: 57) max=77 -->
+  <nodevicesdata.label>Aucune donnée sur les appareils. Le mod n'est peut-être pas encore initialisé.</nodevicesdata.label>
+
+  <!-- EN: Reset -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <reset.label>Réinitialiser</reset.label>
+
+</LanguageData>

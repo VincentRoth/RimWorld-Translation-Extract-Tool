@@ -1,0 +1,276 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Installed mod-version: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PS_ModVersion>Version installée du mod : {0}</PS_ModVersion>
+
+  <!-- EN: Count 'reconditioned' as bad -->
+  <PS_IsBad>Compter « reconditionné » comme un état négatif</PS_IsBad>
+
+  <!-- EN: This makes it possible to remove with mods that remove bad Hediffs, such as MedPod -->
+  <PS_IsBadInfo>Permet aux mods qui retirent les états de santé négatifs, comme MedPod, de le retirer</PS_IsBadInfo>
+
+  <!-- EN: Reconditioning decay -->
+  <PS_Decays>Affaiblissement du reconditionnement</PS_Decays>
+
+  <!-- EN: This makes reconditioning decay. Disabling this makes reconditioning permanent without neural cement. -->
+  <PS_DecaysInfo>Le reconditionnement s'affaiblit avec le temps. Si cette option est désactivée, il est permanent, même sans ciment neuronal.</PS_DecaysInfo>
+
+  <!-- EN: This happened because conditioning wore off. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <PS_ReconWoreOffMessage>Cela s'est produit parce que le conditionnement a cessé de faire effet.</PS_ReconWoreOffMessage>
+
+  <!-- EN: Cancel -->
+  <PS_Cancel>Annuler</PS_Cancel>
+
+  <!-- EN: Accept -->
+  <PS_Accept>Accepter</PS_Accept>
+
+  <!-- EN: Status -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <PS_Status>État</PS_Status>
+
+  <!-- EN: Search -->
+  <PS_Search>Rechercher</PS_Search>
+
+  <!-- EN: Enter reconditioning pod -->
+  <!-- Contexte: Option / entrée de menu -->
+  <PS_PodOption_Condition>Entrer dans la capsule de reconditionnement</PS_PodOption_Condition>
+
+  <!-- EN: Refresh conditioning -->
+  <!-- Contexte: Option / entrée de menu -->
+  <PS_PodOption_RefreshConditioning>Renforcer le conditionnement</PS_PodOption_RefreshConditioning>
+
+  <!-- EN: Manage conditioning -->
+  <!-- Contexte: Option / entrée de menu -->
+  <PS_PodOption_Decondition>Gérer le conditionnement</PS_PodOption_Decondition>
+
+  <!-- EN: Dev: Use Cheat Mode(Don't do it) -->
+  <!-- Contexte: Option / entrée de menu -->
+  <PS_PodOption_CheatMode>Dev : utiliser le mode triche (à éviter)</PS_PodOption_CheatMode>
+
+  <!-- EN: Claim pod for {0} -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Conserver tels quels : {0} -->
+  <PS_PodOption_ClaimPod>Attribuer la capsule à {0}</PS_PodOption_ClaimPod>
+
+  <!-- EN: On standby -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <PS_PodState_StandBy>En veille</PS_PodState_StandBy>
+
+  <!-- EN: Reconditioning -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <PS_PodState_Reconditioning>Reconditionnement</PS_PodState_Reconditioning>
+
+  <!-- EN: Reinforcing conditioning -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <PS_PodState_ReinforceingCondtioning>Renforcement du conditionnement</PS_PodState_ReinforceingCondtioning>
+
+  <!-- EN: Deconditioning -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <PS_PodState_Deconditioning>Déconditionnement</PS_PodState_Deconditioning>
+
+  <!-- EN: Repairing botched conditioning -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <PS_PodState_RepairingBotched>Réparation du conditionnement raté</PS_PodState_RepairingBotched>
+
+  <!-- EN: PS_Reconditioning_Pod: If you are seeing this error then most likely a pawn is trying to take Conditionall but has a drug policy that does not contain it. Assign them to a new policy to clear this error. -->
+  <PS_BadDrugPolicyError>PS_Reconditioning_Pod : si vous voyez cette erreur, un personnage essaie sans doute de prendre du Conditionall alors que sa politique de drogues n'en contient pas. Attribuez-lui une nouvelle politique pour faire disparaître l'erreur.</PS_BadDrugPolicyError>
+
+  <!-- EN: Owned by:  -->
+  <!-- Espaces à conserver : une espace à la fin (texte assemblé par le code) -->
+  <PS_OwnedBy>Propriété de : </PS_OwnedBy>
+
+  <!-- EN: Not {0}'s pod -->
+  <!-- Conserver tels quels : {0} -->
+  <PS_NotOwnedBy>N'est pas la capsule de {0}</PS_NotOwnedBy>
+
+  <!-- EN: {0} can not be conditioned (nueral cementing) -->
+  <!-- Conserver tels quels : {0} -->
+  <PS_CementCantUsePod>{0} ne peut pas être conditionné(e) (cimentation neuronale)</PS_CementCantUsePod>
+
+  <!-- EN: Selected: {0} -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <PS_SelectedTraitMessage>Sélectionné : {0}</PS_SelectedTraitMessage>
+
+  <!-- EN: Select a trait to add or remove. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <PS_UIPreviewMessageInit>Sélectionnez un trait à ajouter ou à retirer.</PS_UIPreviewMessageInit>
+
+  <!-- EN: This procedure will recondition {0} to lean the trait {1} -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <PS_UIPreviewMessage_Add>Cette opération reconditionnera {0} pour lui faire acquérir le trait {1}</PS_UIPreviewMessage_Add>
+
+  <!-- EN: This procedure will recondition {0} to forget the trait {1}. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <PS_UIPreviewMessage_Remove>Cette opération reconditionnera {0} pour lui faire oublier le trait {1}.</PS_UIPreviewMessage_Remove>
+
+  <!-- EN: This procedure will recondition {0} to forget the trait {1} in favor of {2}. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <PS_UIPreviewMessage_Change>Cette opération reconditionnera {0} pour lui faire oublier le trait {1} au profit du trait {2}.</PS_UIPreviewMessage_Change>
+
+  <!-- EN: This procedure will decondition {0}. Undoing the conditioning that {1}. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <PS_UIPreviewMessage_RemoveConditioning>Cette opération déconditionnera {0} et annulera ce conditionnement : {1}.</PS_UIPreviewMessage_RemoveConditioning>
+
+  <!-- EN: This procedure will correct the problems caused by {0}'s last failed reconditioning. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <PS_UIPreviewMessage_FixBotch>Cette opération corrigera les problèmes causés par le dernier reconditionnement raté de {0}.</PS_UIPreviewMessage_FixBotch>
+
+  <!-- EN: Add -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <PS_UITraitButtonAdd>Ajouter</PS_UITraitButtonAdd>
+
+  <!-- EN: Remove -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <PS_UITraitButtonRemove>Retirer</PS_UITraitButtonRemove>
+
+  <!-- EN: Warning: The base game allows for 3 traits. Having more will still apply the traits, but may cause some to not show up in the UI. -->
+  <PS_3OrMoreWarning>Avertissement : le jeu de base prévoit 3 traits. Au-delà, les traits s'appliquent quand même, mais certains peuvent ne pas apparaître dans l'interface.</PS_3OrMoreWarning>
+
+  <!-- EN: Current Traits: -->
+  <PS_CurrentTraitsLab>Traits actuels :</PS_CurrentTraitsLab>
+
+  <!-- EN: Add Traits: -->
+  <!-- Contexte: Option / entrée de menu -->
+  <PS_OptionalTraitsLab>Ajouter des traits :</PS_OptionalTraitsLab>
+
+  <!-- EN: Current Conditioning: -->
+  <PS_CurrentConditioningLab>Conditionnement actuel :</PS_CurrentConditioningLab>
+
+  <!-- EN: Time: {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <PS_UILabels_ConditioningTime>Durée : {0}</PS_UILabels_ConditioningTime>
+
+  <!-- EN: Time required to complete procedure. Increases for each active conditioning. -->
+  <!-- Contexte: Infobulle -->
+  <PS_ToolTips_ConditioningTime>Temps nécessaire à l'opération. Augmente pour chaque conditionnement actif.</PS_ToolTips_ConditioningTime>
+
+  <!-- EN: Success: {0}% -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <PS_UILabels_SuccessChance>Succès : {0} %</PS_UILabels_SuccessChance>
+
+  <!-- EN: Probability of procedure being successful. Decreases for each active conditioning. \n\nWarning: A failed conditioning could result in damage to the patient's psyci. -->
+  <!-- Contexte: Infobulle -->
+  <PS_ToolTips_SuccessChance>Probabilité de réussite de l'opération. Diminue pour chaque conditionnement actif. \n\nAvertissement : un conditionnement raté peut endommager la psyché du patient.</PS_ToolTips_SuccessChance>
+
+  <!-- EN: Requires refresh every {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <PS_UILabels_ConditioningFallRate>Renforcement nécessaire tous les {0}</PS_UILabels_ConditioningFallRate>
+
+  <!-- EN: How frequently the patient will have to return to this pod to maintain their conditioning. DEterioration of conditioning doubles for each new conditioning. -->
+  <!-- Contexte: Infobulle -->
+  <PS_ToolTips_ConditioningFallRate>La fréquence à laquelle le patient devra revenir dans cette capsule pour entretenir son conditionnement. L'affaiblissement double pour chaque nouveau conditionnement.</PS_ToolTips_ConditioningFallRate>
+
+  <!-- EN: day -->
+  <PS_Time_Day>jour</PS_Time_Day>
+
+  <!-- EN: days -->
+  <PS_Time_Days>jours</PS_Time_Days>
+
+  <!-- EN: hour -->
+  <PS_Time_Hour>heure</PS_Time_Hour>
+
+  <!-- EN: hours -->
+  <PS_Time_Hours>heures</PS_Time_Hours>
+
+  <!-- EN: min -->
+  <PS_Time_Minute>min</PS_Time_Minute>
+
+  <!-- EN: mins -->
+  <PS_Time_Minutes>mins</PS_Time_Minutes>
+
+  <!-- EN: Fixing botched conditioning -->
+  <PS_SelectionString_FixBotched>Réparation du conditionnement raté</PS_SelectionString_FixBotched>
+
+  <!-- EN: Removing conditioning -->
+  <PS_SelectionString_RemoveingConditioning>Retrait du conditionnement</PS_SelectionString_RemoveingConditioning>
+
+  <!-- EN: fix -->
+  <PS_Fix>réparer</PS_Fix>
+
+  <!-- EN: add -->
+  <PS_Add>ajouter</PS_Add>
+
+  <!-- EN: Added -->
+  <PS_Added>Ajouté</PS_Added>
+
+  <!-- EN: remove -->
+  <PS_Remove>retirer</PS_Remove>
+
+  <!-- EN: Removed -->
+  <PS_Removed>Retiré</PS_Removed>
+
+  <!-- EN: unset -->
+  <PS_Unset>non défini</PS_Unset>
+
+  <!-- EN: change -->
+  <PS_Change>changer</PS_Change>
+
+  <!-- EN: Changed -->
+  <PS_Changed>Modifié</PS_Changed>
+
+  <!-- EN: change to  -->
+  <!-- Espaces à conserver : une espace à la fin (texte assemblé par le code) -->
+  <PS_ChangeTo>changer pour </PS_ChangeTo>
+
+  <!-- EN: {0} has completed their reconditioning. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <PS_Messages_CompletedReconditioning>{0} a terminé son reconditionnement.</PS_Messages_CompletedReconditioning>
+
+  <!-- EN: {0} has completed their deconditioning. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <PS_Messages_CompletedDeconditioning>{0} a terminé son déconditionnement.</PS_Messages_CompletedDeconditioning>
+
+  <!-- EN: {0} has had their botched reconditioning repaired. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <PS_Messages_CompletedFixingBotched>Le reconditionnement raté de {0} a été réparé.</PS_Messages_CompletedFixingBotched>
+
+  <!-- EN: {0}'s conditioning has worn off due to lack of maintenance. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <PS_Messages_ConditioningWornOff>Le conditionnement de {0} a disparu, faute d'entretien.</PS_Messages_ConditioningWornOff>
+
+  <!-- EN: {0}'s reconditioning failed. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <PS_Messages_FailConditioning>Le reconditionnement de {0} a échoué.</PS_Messages_FailConditioning>
+
+  <!-- EN: Something went wrong with {0}'s reconditioning! -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <PS_Messages_BotchedConditioning>Le reconditionnement de {0} a mal tourné !</PS_Messages_BotchedConditioning>
+
+  <!-- EN: Something went  wrong with {0}'s reconditioning! Wait, maybe not... -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <PS_Messages_LuckyConditioning>Le reconditionnement de {0} a mal tourné ! Attendez, peut-être pas...</PS_Messages_LuckyConditioning>
+
+  <!-- EN: Cheat Mode: Changes will take place instantly with no cost. This is intended for testing. Ignore the fact it's call cheat mode. -->
+  <PS_CheatModeString>Mode triche : les changements sont immédiats et gratuits. Prévu pour les tests. Ignorez le fait que ça s'appelle mode triche.</PS_CheatModeString>
+
+</LanguageData>

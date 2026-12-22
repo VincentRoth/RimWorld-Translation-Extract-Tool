@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: make nutrient solution from organics -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~49 car. (EN: 36) max=49 soft -->
+  <Make_NutrientSolutionFromOrganics.label>fabriquer une solution nutritive à partir de matières organiques</Make_NutrientSolutionFromOrganics.label>
+
+  <!-- EN: Make a batch of nutrient solution by extracting nutrients from organic feedstocks. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Make_NutrientSolutionFromOrganics.description>Fabriquer un lot de solution nutritive en extrayant les nutriments de matières premières organiques.</Make_NutrientSolutionFromOrganics.description>
+
+  <!-- EN: Refining nutrient solution from organics. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Make_NutrientSolutionFromOrganics.jobString>Raffine une solution nutritive à partir de matières organiques.</Make_NutrientSolutionFromOrganics.jobString>
+
+  <!-- EN: make protein mash from organics -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <Make_ProteinMashFromOrganics.label>fabriquer une purée de protéines à partir de matières organiques</Make_ProteinMashFromOrganics.label>
+
+  <!-- EN: Make a batch of protein mash by extracting protein from protein-rich feedstocks. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Make_ProteinMashFromOrganics.description>Fabriquer un lot de purée de protéines en extrayant les protéines de matières premières riches en protéines.</Make_ProteinMashFromOrganics.description>
+
+  <!-- EN: Refining protein mash from organics. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Make_ProteinMashFromOrganics.jobString>Raffine une purée de protéines à partir de matières organiques.</Make_ProteinMashFromOrganics.jobString>
+
+  <!-- EN: make protein mash from nutrient solution -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~54 car. (EN: 40) max=54 soft -->
+  <Make_ProteinMashFromNutrientSolution.label>fabriquer une purée de protéines à partir de solution nutritive</Make_ProteinMashFromNutrientSolution.label>
+
+  <!-- EN: Make a batch of protein mash by further refining the nutrient solution. This process is slow and nutrient-intensive because of the enzymes needed to synthesize protein. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Make_ProteinMashFromNutrientSolution.description>Fabriquer un lot de purée de protéines en raffinant davantage la solution nutritive. L'opération est lente et consomme beaucoup de nutriments, à cause des enzymes nécessaires à la synthèse des protéines.</Make_ProteinMashFromNutrientSolution.description>
+
+  <!-- EN: Synthesizing protein mash from nutrient solution. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Make_ProteinMashFromNutrientSolution.jobString>Synthétise une purée de protéines à partir de solution nutritive.</Make_ProteinMashFromNutrientSolution.jobString>
+
+  <!-- EN: make synthetic meat from protein mash -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~51 car. (EN: 37) max=51 soft -->
+  <Make_QESynthMeat.label>fabriquer de la viande synthétique à partir de purée de protéines</Make_QESynthMeat.label>
+
+  <!-- EN: Make a batch of raw synthetic meat. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Make_QESynthMeat.description>Fabriquer un lot de viande synthétique crue.</Make_QESynthMeat.description>
+
+  <!-- EN: Synthesizing synthetic meat from protein mash. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Make_QESynthMeat.jobString>Synthétise de la viande à partir de purée de protéines.</Make_QESynthMeat.jobString>
+
+  <!-- EN: make nutrient paste meal from nutrient solution -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~64 car. (EN: 47) max=64 soft -->
+  <Make_QENutrientPaste.label>fabriquer un repas de pâte nutritive à partir de solution nutritive</Make_QENutrientPaste.label>
+
+  <!-- EN: Makes a nutrient paste meal. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Make_QENutrientPaste.description>Fabriquer un repas de pâte nutritive.</Make_QENutrientPaste.description>
+
+  <!-- EN: Synthesizing nutrient paste meal from nutrient solution. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Make_QENutrientPaste.jobString>Synthétise un repas de pâte nutritive à partir de solution nutritive.</Make_QENutrientPaste.jobString>
+
+  <!-- EN: make neutroamine from nutrient solution and protein mash -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~75 car. (EN: 56) max=75 soft -->
+  <Make_QENeutroamine.label>fabriquer de la neutroamine à partir de solution nutritive et de purée de protéines</Make_QENeutroamine.label>
+
+  <!-- EN: Makes neutroamine. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Make_QENeutroamine.description>Fabriquer de la neutroamine.</Make_QENeutroamine.description>
+
+  <!-- EN: Synthesizing neutroamine from nutrient solution and protein mash. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Make_QENeutroamine.jobString>Synthétise de la neutroamine à partir de solution nutritive et de purée de protéines.</Make_QENeutroamine.jobString>
+
+</LanguageData>

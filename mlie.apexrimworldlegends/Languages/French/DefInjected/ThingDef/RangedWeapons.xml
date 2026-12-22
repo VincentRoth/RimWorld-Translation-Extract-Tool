@@ -1,0 +1,868 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: combat handgun bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <ARL_Bullet_CombatHandgun.label>balle de pistolet de combat</ARL_Bullet_CombatHandgun.label>
+
+  <!-- EN: combat handgun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <ARL_CombatHandgun.label>pistolet de combat</ARL_CombatHandgun.label>
+
+  <!-- EN: The Hammond P2020 is a semi-automatic handgun with good accuracy and damage at range. Its integrated 'match trigger' allows it to be fired very rapidly, which is useful in close quarters. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ARL_CombatHandgun.description>Le Hammond P2020 est un pistolet semi-automatique précis et puissant à distance. Sa détente de compétition permet de tirer très vite, ce qui est utile en combat rapproché.</ARL_CombatHandgun.description>
+
+  <!-- EN: grip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <ARL_CombatHandgun.tools.grip.label>poignée</ARL_CombatHandgun.tools.grip.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <ARL_CombatHandgun.tools.barrel.label>canon</ARL_CombatHandgun.tools.barrel.label>
+
+  <!-- EN: combat handgun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <ARL_CombatHandgun.verbs.Verb_Shoot.label>pistolet de combat</ARL_CombatHandgun.verbs.Verb_Shoot.label>
+
+  <!-- EN: shotgun handgun blast -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <ARL_Bullet_ShotgunHandgun.label>décharge de pistolet à plombs</ARL_Bullet_ShotgunHandgun.label>
+
+  <!-- EN: shotgun handgun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <ARL_ShotgunHandgun.label>pistolet à plombs</ARL_ShotgunHandgun.label>
+
+  <!-- EN: Controlled spread triple barrel shotgun pistol. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ARL_ShotgunHandgun.description>Un pistolet à plombs à trois canons et à dispersion contrôlée.</ARL_ShotgunHandgun.description>
+
+  <!-- EN: grip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <ARL_ShotgunHandgun.tools.grip.label>poignée</ARL_ShotgunHandgun.tools.grip.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <ARL_ShotgunHandgun.tools.barrel.label>canon</ARL_ShotgunHandgun.tools.barrel.label>
+
+  <!-- EN: shotgun handgun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <ARL_ShotgunHandgun.verbs.Verb_Shoot.label>pistolet à plombs</ARL_ShotgunHandgun.verbs.Verb_Shoot.label>
+
+  <!-- EN: charge shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <ARL_Bullet_ChargePistol.label>tir à impulsion</ARL_Bullet_ChargePistol.label>
+
+  <!-- EN: charge pistol -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <ARL_ChargePistol.label>pistolet à impulsion</ARL_ChargePistol.label>
+
+  <!-- EN: The RE-45 is a fully automatic charge pistol, sacrificing damage and accuracy at longer distances for improved effectiveness at close range. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ARL_ChargePistol.description>Le RE-45 est un pistolet à impulsion entièrement automatique, qui sacrifie dégâts et précision à longue distance pour être plus efficace de près.</ARL_ChargePistol.description>
+
+  <!-- EN: grip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <ARL_ChargePistol.tools.grip.label>poignée</ARL_ChargePistol.tools.grip.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <ARL_ChargePistol.tools.barrel.label>canon</ARL_ChargePistol.tools.barrel.label>
+
+  <!-- EN: charge pistol -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <ARL_ChargePistol.verbs.Verb_Shoot.label>pistolet à impulsion</ARL_ChargePistol.verbs.Verb_Shoot.label>
+
+  <!-- EN: hand cannon bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <ARL_Bullet_HandCannon.label>balle de gros calibre</ARL_Bullet_HandCannon.label>
+
+  <!-- EN: hand cannon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <ARL_HandCannon.label>revolver lourd</ARL_HandCannon.label>
+
+  <!-- EN: The B3 Wingman is an extremely powerful revolver with very high accuracy out to long ranges. Precision aim is required to mitigate the disadvantages of its very low rate of fire. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ARL_HandCannon.description>Le B3 Wingman est un revolver extrêmement puissant et très précis, même à longue portée. Il faut bien viser pour compenser sa cadence de tir très faible.</ARL_HandCannon.description>
+
+  <!-- EN: grip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <ARL_HandCannon.tools.grip.label>poignée</ARL_HandCannon.tools.grip.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <ARL_HandCannon.tools.barrel.label>canon</ARL_HandCannon.tools.barrel.label>
+
+  <!-- EN: hand cannon -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <ARL_HandCannon.verbs.Verb_Shoot.label>revolver lourd</ARL_HandCannon.verbs.Verb_Shoot.label>
+
+  <!-- EN: shotgun blast -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <ARL_Bullet_LeverActionShotgun.label>décharge de fusil à pompe</ARL_Bullet_LeverActionShotgun.label>
+
+  <!-- EN: lever-action shotgun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <ARL_LeverActionShotgun.label>fusil à levier</ARL_LeverActionShotgun.label>
+
+  <!-- EN: The Peacekeeper is an anti-personnel lever-action shotgun, with rail-operated barrel firing mechanism. Despite not possessing a stopping power of a pump action shotgun, Peacekeeper reload time is much faster. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ARL_LeverActionShotgun.description>Le Peacekeeper est un fusil de chasse antipersonnel à levier, dont le mécanisme de tir est guidé par rail. S'il n'a pas la puissance d'arrêt d'un fusil à pompe, il se recharge beaucoup plus vite.</ARL_LeverActionShotgun.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <ARL_LeverActionShotgun.tools.stock.label>crosse</ARL_LeverActionShotgun.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <ARL_LeverActionShotgun.tools.barrel.label>canon</ARL_LeverActionShotgun.tools.barrel.label>
+
+  <!-- EN: lever-action shotgun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <ARL_LeverActionShotgun.verbs.Verb_Shoot.label>fusil à levier</ARL_LeverActionShotgun.verbs.Verb_Shoot.label>
+
+  <!-- EN: shotgun blast -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <ARL_Bullet_SemiAutomaticShotgun.label>décharge de fusil à pompe</ARL_Bullet_SemiAutomaticShotgun.label>
+
+  <!-- EN: semi-automatic shotgun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <ARL_SemiAutomaticShotgun.label>fusil à pompe semi-automatique</ARL_SemiAutomaticShotgun.label>
+
+  <!-- EN: The EVA-8 is a semi-automatic shotgun, originally designed for extra-vehicular activity, both in conventional and in exo-atmospheric conditions. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ARL_SemiAutomaticShotgun.description>L'EVA-8 est un fusil à pompe semi-automatique, conçu à l'origine pour les sorties extravéhiculaires, en conditions ordinaires comme hors atmosphère.</ARL_SemiAutomaticShotgun.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <ARL_SemiAutomaticShotgun.tools.stock.label>crosse</ARL_SemiAutomaticShotgun.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <ARL_SemiAutomaticShotgun.tools.barrel.label>canon</ARL_SemiAutomaticShotgun.tools.barrel.label>
+
+  <!-- EN: semi-automatic shotgun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <ARL_SemiAutomaticShotgun.verbs.Verb_Shoot.label>fusil à pompe semi-automatique</ARL_SemiAutomaticShotgun.verbs.Verb_Shoot.label>
+
+  <!-- EN: charge shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <ARL_Bullet_ChargeShotgun.label>tir à impulsion</ARL_Bullet_ChargeShotgun.label>
+
+  <!-- EN: charge shotgun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <ARL_ChargeShotgun.label>fusil à pompe à impulsion</ARL_ChargeShotgun.label>
+
+  <!-- EN: Intended for low-zero gravity ship boarding and clearing operations, the Mastiff gained notoriety throughout The Rimworlds as a reliable and devastating combat shotgun. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ARL_ChargeShotgun.description>Prévu pour aborder et nettoyer des vaisseaux en gravité faible ou nulle, le Mastiff s'est fait connaître sur tous les mondes périphériques comme un fusil de combat fiable et dévastateur.</ARL_ChargeShotgun.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <ARL_ChargeShotgun.tools.stock.label>crosse</ARL_ChargeShotgun.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <ARL_ChargeShotgun.tools.barrel.label>canon</ARL_ChargeShotgun.tools.barrel.label>
+
+  <!-- EN: charge shotgun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <ARL_ChargeShotgun.verbs.Verb_Shoot.label>fusil à pompe à impulsion</ARL_ChargeShotgun.verbs.Verb_Shoot.label>
+
+  <!-- EN: light SMG bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <ARL_Bullet_LightSMG.label>balle de pistolet-mitrailleur léger</ARL_Bullet_LightSMG.label>
+
+  <!-- EN: light SMG -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <ARL_LightSMG.label>pistolet-mitrailleur léger</ARL_LightSMG.label>
+
+  <!-- EN: Twin Barrel SMG with the clip twice the size of a machine pistol. Lethal in close quarters. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ARL_LightSMG.description>Un pistolet-mitrailleur à double canon, dont le chargeur est deux fois plus grand que celui d'un pistolet-mitrailleur ordinaire. Mortel en combat rapproché.</ARL_LightSMG.description>
+
+  <!-- EN: grip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <ARL_LightSMG.tools.grip.label>poignée</ARL_LightSMG.tools.grip.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <ARL_LightSMG.tools.barrel.label>canon</ARL_LightSMG.tools.barrel.label>
+
+  <!-- EN: light SMG -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <ARL_LightSMG.verbs.Verb_Shoot.label>pistolet-mitrailleur léger</ARL_LightSMG.verbs.Verb_Shoot.label>
+
+  <!-- EN: charge shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <ARL_Bullet_ChargeSMG.label>tir à impulsion</ARL_Bullet_ChargeSMG.label>
+
+  <!-- EN: charge SMG -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <ARL_ChargeSMG.label>pistolet-mitrailleur à impulsion</ARL_ChargeSMG.label>
+
+  <!-- EN: The Prowler Burst PDW is 3 round fast burst firing anti-personnel charge personal defense weapon (PDW). Lethal in close quarters, Prowler is known for terrible accuracy long range. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ARL_ChargeSMG.description>Le Prowler Burst PDW est une arme de défense personnelle (PDW) antipersonnel à impulsion, qui tire de rapides rafales de 3 coups. Mortel en combat rapproché, le Prowler est connu pour son épouvantable précision à longue portée.</ARL_ChargeSMG.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <ARL_ChargeSMG.tools.stock.label>crosse</ARL_ChargeSMG.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <ARL_ChargeSMG.tools.barrel.label>canon</ARL_ChargeSMG.tools.barrel.label>
+
+  <!-- EN: charge SMG -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <ARL_ChargeSMG.verbs.Verb_Shoot.label>pistolet-mitrailleur à impulsion</ARL_ChargeSMG.verbs.Verb_Shoot.label>
+
+  <!-- EN: compact SMG bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <ARL_Bullet_CompactSMG.label>balle de pistolet-mitrailleur compact</ARL_Bullet_CompactSMG.label>
+
+  <!-- EN: compact SMG -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <ARL_CompactSMG.label>pistolet-mitrailleur compact</ARL_CompactSMG.label>
+
+  <!-- EN: The R-99 is a compact submachine gun that excels at close-quarters combat, due to its extremely high rate of fire and minimal recoil. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ARL_CompactSMG.description>Le R-99 est un pistolet-mitrailleur compact qui excelle en combat rapproché, grâce à sa cadence de tir extrêmement élevée et à son recul minime.</ARL_CompactSMG.description>
+
+  <!-- EN: grip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <ARL_CompactSMG.tools.grip.label>poignée</ARL_CompactSMG.tools.grip.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <ARL_CompactSMG.tools.barrel.label>canon</ARL_CompactSMG.tools.barrel.label>
+
+  <!-- EN: compact SMG -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <ARL_CompactSMG.verbs.Verb_Shoot.label>pistolet-mitrailleur compact</ARL_CompactSMG.verbs.Verb_Shoot.label>
+
+  <!-- EN: charge shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <ARL_Bullet_ChargeLMG.label>tir à impulsion</ARL_Bullet_ChargeLMG.label>
+
+  <!-- EN: charge LMG -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <ARL_ChargeLMG.label>mitrailleuse à impulsion</ARL_ChargeLMG.label>
+
+  <!-- EN: The X-55 Devotion is a charge LMG capable of firing armour piercing projectiles at insane speed with almost no need to reload. The further away the target, the more accurate Devotion gets. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ARL_ChargeLMG.description>La X-55 Devotion est une mitrailleuse légère à impulsion, qui tire des projectiles perforants à une vitesse folle sans presque jamais devoir être rechargée. Plus la cible est loin, plus la Devotion est précise.</ARL_ChargeLMG.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <ARL_ChargeLMG.tools.stock.label>crosse</ARL_ChargeLMG.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <ARL_ChargeLMG.tools.barrel.label>canon</ARL_ChargeLMG.tools.barrel.label>
+
+  <!-- EN: charge LMG -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <ARL_ChargeLMG.verbs.Verb_Shoot.label>mitrailleuse à impulsion</ARL_ChargeLMG.verbs.Verb_Shoot.label>
+
+  <!-- EN: HMG bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <ARL_Bullet_HMG.label>balle de mitrailleuse lourde</ARL_Bullet_HMG.label>
+
+  <!-- EN: HMG -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~6 car. (EN: 3) max=6 soft -->
+  <ARL_HMG.label>mitrailleuse lourde</ARL_HMG.label>
+
+  <!-- EN: The Spitfire Heavy Machine Gun recoils heavily when first fired, but quickly settles into a tight firing pattern. The manufacturer strongly recommends sustained saturating fire, instead of short controlled bursts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ARL_HMG.description>La mitrailleuse lourde Spitfire a un fort recul aux premiers tirs, mais se stabilise vite. Le fabricant recommande vivement un tir de saturation continu plutôt que de courtes rafales contrôlées.</ARL_HMG.description>
+
+  <!-- EN: barrels -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <ARL_HMG.tools.barrels.label>canons</ARL_HMG.tools.barrels.label>
+
+  <!-- EN: HMG -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <ARL_HMG.verbs.Verb_Shoot.label>mitrailleuse lourde</ARL_HMG.verbs.Verb_Shoot.label>
+
+  <!-- EN: mechanoid LMG bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <ARL_Bullet_MechanoidLMG.label>balle de mitrailleuse mécanoïde</ARL_Bullet_MechanoidLMG.label>
+
+  <!-- EN: mechanoid LMG -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <ARL_MechanoidLMG.label>mitrailleuse mécanoïde</ARL_MechanoidLMG.label>
+
+  <!-- EN: The L-STAR is a rapid fire particle accelerating charge light machine gun. It fires energy bolts at a moderate speed at the target. Perfect for area suppresion, this weapon uses salvaged mechanoid technology. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ARL_MechanoidLMG.description>La L-STAR est une mitrailleuse légère à impulsion à tir rapide, qui accélère des particules et tire des traits d'énergie à vitesse modérée. Idéale pour le tir de suppression, elle emploie une technologie récupérée sur des mécanoïdes.</ARL_MechanoidLMG.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <ARL_MechanoidLMG.tools.stock.label>crosse</ARL_MechanoidLMG.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <ARL_MechanoidLMG.tools.barrel.label>canon</ARL_MechanoidLMG.tools.barrel.label>
+
+  <!-- EN: mechanoid LMG -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <ARL_MechanoidLMG.verbs.Verb_Shoot.label>mitrailleuse mécanoïde</ARL_MechanoidLMG.verbs.Verb_Shoot.label>
+
+  <!-- EN: charge shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <ARL_Bullet_MechanoidRifle.label>tir à impulsion</ARL_Bullet_MechanoidRifle.label>
+
+  <!-- EN: mechanoid rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <ARL_MechanoidRifle.label>fusil mécanoïde</ARL_MechanoidRifle.label>
+
+  <!-- EN: The Havoc Rifle fires two energy beam bursts that inflicts massive damage. Holding the trigger charges the weapon. Timing is critical to its use: this weapon will only fire when it reaches full charge and reloading takes a little while. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ARL_MechanoidRifle.description>Le fusil Havoc tire deux salves de rayons d'énergie qui infligent d'énormes dégâts. Maintenir la détente charge l'arme. Tout est affaire de timing : elle ne tire qu'à pleine charge et son rechargement prend un certain temps.</ARL_MechanoidRifle.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <ARL_MechanoidRifle.tools.stock.label>crosse</ARL_MechanoidRifle.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <ARL_MechanoidRifle.tools.barrel.label>canon</ARL_MechanoidRifle.tools.barrel.label>
+
+  <!-- EN: mechanoid rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <ARL_MechanoidRifle.verbs.Verb_Shoot.label>fusil mécanoïde</ARL_MechanoidRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: bullpup rifle bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <ARL_Bullet_BullpupRifle.label>balle de fusil bullpup</ARL_Bullet_BullpupRifle.label>
+
+  <!-- EN: bullpup rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <ARL_BullpupRifle.label>fusil bullpup</ARL_BullpupRifle.label>
+
+  <!-- EN: The VK-47 Flatline is an anti-personnel fully automatic bullpup assault rifle. It has negligible vertical recoil, instead involving an extreme degree of horizontal recoil, similar to the Alternator light SMG. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ARL_BullpupRifle.description>Le VK-47 Flatline est un fusil d'assaut bullpup antipersonnel entièrement automatique. Son recul vertical est négligeable, mais son recul horizontal est extrême, comme celui du pistolet-mitrailleur léger Alternator.</ARL_BullpupRifle.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <ARL_BullpupRifle.tools.stock.label>crosse</ARL_BullpupRifle.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <ARL_BullpupRifle.tools.barrel.label>canon</ARL_BullpupRifle.tools.barrel.label>
+
+  <!-- EN: bullpup rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <ARL_BullpupRifle.verbs.Verb_Shoot.label>fusil bullpup</ARL_BullpupRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: assault carbine bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <ARL_Bullet_AssaultCarbine.label>balle de carabine d'assaut</ARL_Bullet_AssaultCarbine.label>
+
+  <!-- EN: assault carbine -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <ARL_AssaultCarbine.label>carabine d'assaut</ARL_AssaultCarbine.label>
+
+  <!-- EN: Full auto and high accuracy make this weapon desirable in the Rimworlds, however low damage and armor penetration makes it often unreliable against armored enemies. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ARL_AssaultCarbine.description>Entièrement automatique et très précise, cette arme est recherchée sur les mondes périphériques. Ses faibles dégâts et sa faible pénétration d'armure la rendent toutefois peu fiable contre des ennemis blindés.</ARL_AssaultCarbine.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <ARL_AssaultCarbine.tools.stock.label>crosse</ARL_AssaultCarbine.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <ARL_AssaultCarbine.tools.barrel.label>canon</ARL_AssaultCarbine.tools.barrel.label>
+
+  <!-- EN: assault carbine -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <ARL_AssaultCarbine.verbs.Verb_Shoot.label>carabine d'assaut</ARL_AssaultCarbine.verbs.Verb_Shoot.label>
+
+  <!-- EN: battle rifle bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <ARL_Bullet_BattleRifle.label>balle de fusil de combat</ARL_Bullet_BattleRifle.label>
+
+  <!-- EN: battle rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <ARL_BattleRifle.label>fusil de combat</ARL_BattleRifle.label>
+
+  <!-- EN: The factory issue Hemlok fires a two-round burst. While this can be a liability at short range, this tradeoff allowed the glitterworld engineers to deliver a weapon with a good balance of long-range accuracy, damage, and fire rate. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ARL_BattleRifle.description>Le Hemlok de série tire des rafales de deux coups. C'est un handicap à courte portée, mais ce compromis a permis aux ingénieurs des mondes avancés d'offrir un bon équilibre entre précision à longue portée, dégâts et cadence de tir.</ARL_BattleRifle.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <ARL_BattleRifle.tools.stock.label>crosse</ARL_BattleRifle.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <ARL_BattleRifle.tools.barrel.label>canon</ARL_BattleRifle.tools.barrel.label>
+
+  <!-- EN: battle rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <ARL_BattleRifle.verbs.Verb_Shoot.label>fusil de combat</ARL_BattleRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: charge shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <ARL_Bullet_ChargeSniperRifle.label>tir à impulsion</ARL_Bullet_ChargeSniperRifle.label>
+
+  <!-- EN: charge sniper rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <ARL_ChargeSniperRifle.label>fusil de précision à impulsion</ARL_ChargeSniperRifle.label>
+
+  <!-- EN: The Triple Take is a triple-barrel marksman rifle that consumes 3 bullets per shot. The shots are fired side by side, and the default sights have two chevrons, indicating where the shots will land. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ARL_ChargeSniperRifle.description>Le Triple Take est un fusil de précision à trois canons, qui consomme 3 balles par tir. Les projectiles partent côte à côte, et les deux chevrons du viseur indiquent où ils toucheront.</ARL_ChargeSniperRifle.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <ARL_ChargeSniperRifle.tools.stock.label>crosse</ARL_ChargeSniperRifle.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <ARL_ChargeSniperRifle.tools.barrel.label>canon</ARL_ChargeSniperRifle.tools.barrel.label>
+
+  <!-- EN: charge sniper rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <ARL_ChargeSniperRifle.verbs.Verb_Shoot.label>fusil de précision à impulsion</ARL_ChargeSniperRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: semi-automatic rifle bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <ARL_Bullet_SemiautomaticRifle.label>balle de fusil semi-automatique</ARL_Bullet_SemiautomaticRifle.label>
+
+  <!-- EN: semi-automatic rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <ARL_SemiautomaticRifle.label>fusil semi-automatique</ARL_SemiautomaticRifle.label>
+
+  <!-- EN: Despite recent advances in weapons technology, the older G7 Scout semi-automatic rifle remains a favorite of special forces units due to damage and extremely precise fire - a testament to its high level of craftsmanship. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ARL_SemiautomaticRifle.description>Malgré les progrès récents de l'armement, le vieux fusil semi-automatique G7 Scout reste une arme favorite des forces spéciales, pour ses dégâts et son tir extrêmement précis : la preuve de la qualité de sa fabrication.</ARL_SemiautomaticRifle.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <ARL_SemiautomaticRifle.tools.stock.label>crosse</ARL_SemiautomaticRifle.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <ARL_SemiautomaticRifle.tools.barrel.label>canon</ARL_SemiautomaticRifle.tools.barrel.label>
+
+  <!-- EN: semi-automatic rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <ARL_SemiautomaticRifle.verbs.Verb_Shoot.label>fusil semi-automatique</ARL_SemiautomaticRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: marksman rifle bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <ARL_Bullet_MarksmanRifle.label>balle de fusil de tireur d'élite</ARL_Bullet_MarksmanRifle.label>
+
+  <!-- EN: marksman rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <ARL_MarksmanRifle.label>fusil de tireur d'élite</ARL_MarksmanRifle.label>
+
+  <!-- EN: The Longbow-DMR is a semi-automatic sniper rifle. Its hyper-velocity round completely eliminates the need to lead targets, and allows the shooter to fire multiple shots quickly in succession. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ARL_MarksmanRifle.description>Le Longbow-DMR est un fusil de précision semi-automatique. Grâce à sa munition à très haute vitesse, inutile d'anticiper le mouvement des cibles, et le tireur peut enchaîner rapidement les coups.</ARL_MarksmanRifle.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <ARL_MarksmanRifle.tools.stock.label>crosse</ARL_MarksmanRifle.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <ARL_MarksmanRifle.tools.barrel.label>canon</ARL_MarksmanRifle.tools.barrel.label>
+
+  <!-- EN: marksman rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <ARL_MarksmanRifle.verbs.Verb_Shoot.label>fusil de tireur d'élite</ARL_MarksmanRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: charge shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <ARL_Bullet_MechanoidSniperRifle.label>tir à impulsion</ARL_Bullet_MechanoidSniperRifle.label>
+
+  <!-- EN: mechanoid sniper rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <ARL_MechanoidSniperRifle.label>fusil de précision mécanoïde</ARL_MechanoidSniperRifle.label>
+
+  <!-- EN: The Kraber fires a unique round that ensures 'one-shot,one-kill' results against human-scale targets. However, considerable judgement in leading is required, making this a difficult weapon to use against moving targets. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ARL_MechanoidSniperRifle.description>Le Kraber tire une munition unique qui garantit un tir, un mort sur les cibles de taille humaine. Il faut toutefois bien anticiper leur trajectoire, ce qui rend l'arme difficile à utiliser contre des cibles en mouvement.</ARL_MechanoidSniperRifle.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <ARL_MechanoidSniperRifle.tools.stock.label>crosse</ARL_MechanoidSniperRifle.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <ARL_MechanoidSniperRifle.tools.barrel.label>canon</ARL_MechanoidSniperRifle.tools.barrel.label>
+
+  <!-- EN: mechanoid sniper rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <ARL_MechanoidSniperRifle.verbs.Verb_Shoot.label>fusil de précision mécanoïde</ARL_MechanoidSniperRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: mini-inferno shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <ARL_Bullet_MechanoidRocketLauncher.label>mini-obus infernal</ARL_Bullet_MechanoidRocketLauncher.label>
+
+  <!-- EN: mechanoid inferno launcher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <ARL_MechanoidRocketLauncher.label>lance-roquettes infernal mécanoïde</ARL_MechanoidRocketLauncher.label>
+
+  <!-- EN: The Mechanoid Rocket launcher fires eight small rockets at once in its primary firing mode that are effective at temporarily denying territory to the enemy. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ARL_MechanoidRocketLauncher.description>Dans son mode de tir principal, le lance-roquettes mécanoïde tire huit petites roquettes à la fois, qui interdisent temporairement une zone à l'ennemi.</ARL_MechanoidRocketLauncher.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <ARL_MechanoidRocketLauncher.tools.stock.label>crosse</ARL_MechanoidRocketLauncher.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <ARL_MechanoidRocketLauncher.tools.barrel.label>canon</ARL_MechanoidRocketLauncher.tools.barrel.label>
+
+  <!-- EN: mechanoid inferno launcher -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <ARL_MechanoidRocketLauncher.verbs.Verb_Shoot.label>lance-roquettes infernal mécanoïde</ARL_MechanoidRocketLauncher.verbs.Verb_Shoot.label>
+
+  <!-- EN: frag grenade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <ARL_Bullet_GrenadeLauncher.label>grenade à fragmentation</ARL_Bullet_GrenadeLauncher.label>
+
+  <!-- EN: grenade launcher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <ARL_GrenadeLauncher.label>lance-grenades</ARL_GrenadeLauncher.label>
+
+  <!-- EN: The R-6P Softball Anti-Armor Grenade Launcher (AAGL) is a rotary magazine grenade launcher. It is lightweight and stowable, which allows its operator to quickly fire and maneuver. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ARL_GrenadeLauncher.description>Le lance-grenades antiblindage (AAGL) R-6P Softball a un chargeur rotatif. Léger et peu encombrant, il permet à son porteur de tirer et de manœuvrer rapidement.</ARL_GrenadeLauncher.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <ARL_GrenadeLauncher.tools.stock.label>crosse</ARL_GrenadeLauncher.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <ARL_GrenadeLauncher.tools.barrel.label>canon</ARL_GrenadeLauncher.tools.barrel.label>
+
+  <!-- EN: grenade launcher -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <ARL_GrenadeLauncher.verbs.Verb_Shoot.label>lance-grenades</ARL_GrenadeLauncher.verbs.Verb_Shoot.label>
+
+  <!-- EN: charge shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <ARL_Bullet_ChargeMinigun.label>tir à impulsion</ARL_Bullet_ChargeMinigun.label>
+
+  <!-- EN: charge minigun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <ARL_ChargeMinigun.label>minigun à impulsion</ARL_ChargeMinigun.label>
+
+  <!-- EN: The 40mm Charge Minigun (Or "40 mil") is a multi-purpose/ anti-vehicle automatic cannon. It is a popular and versatile armament often fielded by glitterworld soldiers operating in medium to long-distance engagements. The 40mm cartridge can be lethal to both enemy personnel and vehicles due to explosive shells. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ARL_ChargeMinigun.description>Le minigun à impulsion de 40 mm (ou « 40 mil ») est un canon automatique polyvalent et antivéhicule. Cette arme populaire équipe souvent les soldats des mondes avancés à moyenne et longue distance. Ses obus explosifs de 40 mm sont mortels pour le personnel comme pour les véhicules ennemis.</ARL_ChargeMinigun.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <ARL_ChargeMinigun.tools.stock.label>crosse</ARL_ChargeMinigun.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <ARL_ChargeMinigun.tools.barrel.label>canon</ARL_ChargeMinigun.tools.barrel.label>
+
+  <!-- EN: charge minigun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <ARL_ChargeMinigun.verbs.Verb_Shoot.label>minigun à impulsion</ARL_ChargeMinigun.verbs.Verb_Shoot.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <ARL_CombatHandgun.tools.muzzle.label>bouche</ARL_CombatHandgun.tools.muzzle.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <ARL_ShotgunHandgun.tools.muzzle.label>bouche</ARL_ShotgunHandgun.tools.muzzle.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <ARL_ChargePistol.tools.muzzle.label>bouche</ARL_ChargePistol.tools.muzzle.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <ARL_HandCannon.tools.muzzle.label>bouche</ARL_HandCannon.tools.muzzle.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <ARL_LeverActionShotgun.tools.muzzle.label>bouche</ARL_LeverActionShotgun.tools.muzzle.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <ARL_SemiAutomaticShotgun.tools.muzzle.label>bouche</ARL_SemiAutomaticShotgun.tools.muzzle.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <ARL_ChargeShotgun.tools.muzzle.label>bouche</ARL_ChargeShotgun.tools.muzzle.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <ARL_LightSMG.tools.muzzle.label>bouche</ARL_LightSMG.tools.muzzle.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <ARL_ChargeSMG.tools.muzzle.label>bouche</ARL_ChargeSMG.tools.muzzle.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <ARL_CompactSMG.tools.muzzle.label>bouche</ARL_CompactSMG.tools.muzzle.label>
+
+  <!-- EN: grip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <ARL_ChargeLMG.tools.grip.label>poignée</ARL_ChargeLMG.tools.grip.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <ARL_ChargeLMG.tools.muzzle.label>bouche</ARL_ChargeLMG.tools.muzzle.label>
+
+  <!-- EN: grip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <ARL_HMG.tools.grip.label>poignée</ARL_HMG.tools.grip.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <ARL_HMG.tools.barrel.label>canon</ARL_HMG.tools.barrel.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <ARL_HMG.tools.muzzle.label>bouche</ARL_HMG.tools.muzzle.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <ARL_MechanoidLMG.tools.muzzle.label>bouche</ARL_MechanoidLMG.tools.muzzle.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <ARL_MechanoidRifle.tools.muzzle.label>bouche</ARL_MechanoidRifle.tools.muzzle.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <ARL_BullpupRifle.tools.muzzle.label>bouche</ARL_BullpupRifle.tools.muzzle.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <ARL_AssaultCarbine.tools.muzzle.label>bouche</ARL_AssaultCarbine.tools.muzzle.label>
+
+  <!-- EN: grip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <ARL_BattleRifle.tools.grip.label>poignée</ARL_BattleRifle.tools.grip.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <ARL_BattleRifle.tools.muzzle.label>bouche</ARL_BattleRifle.tools.muzzle.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <ARL_ChargeSniperRifle.tools.muzzle.label>bouche</ARL_ChargeSniperRifle.tools.muzzle.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <ARL_SemiautomaticRifle.tools.muzzle.label>bouche</ARL_SemiautomaticRifle.tools.muzzle.label>
+
+  <!-- EN: Barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <ARL_MarksmanRifle.tools.Barrel.label>canon</ARL_MarksmanRifle.tools.Barrel.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <ARL_MarksmanRifle.tools.muzzle.label>bouche</ARL_MarksmanRifle.tools.muzzle.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <ARL_MechanoidSniperRifle.tools.muzzle.label>bouche</ARL_MechanoidSniperRifle.tools.muzzle.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <ARL_MechanoidRocketLauncher.tools.muzzle.label>bouche</ARL_MechanoidRocketLauncher.tools.muzzle.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <ARL_GrenadeLauncher.tools.muzzle.label>bouche</ARL_GrenadeLauncher.tools.muzzle.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <ARL_ChargeMinigun.tools.muzzle.label>bouche</ARL_ChargeMinigun.tools.muzzle.label>
+
+</LanguageData>

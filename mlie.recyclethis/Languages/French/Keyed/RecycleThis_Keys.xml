@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Destroy item -->
+  <DesignatorDestroyThing>Détruire l'objet</DesignatorDestroyThing>
+
+  <!-- EN: Burns chosen item at closest campfire, destroying it completely. Requires campfire or smelter to work. -->
+  <!-- Contexte: Description / infobulle -->
+  <DesignatorDestroyThingDesc>Brûle l'objet choisi dans le feu de camp le plus proche, ce qui le détruit complètement. Nécessite un feu de camp ou une fonderie.</DesignatorDestroyThingDesc>
+
+  <!-- EN: Item must be a weapon or an apparel. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <MessageMustDesignateWeaponOrApparel>L'objet doit être une arme ou un vêtement.</MessageMustDesignateWeaponOrApparel>
+
+  <!-- EN: Recycle item -->
+  <DesignatorRecycleThing>Recycler l'objet</DesignatorRecycleThing>
+
+  <!-- EN: Recycle chosen item to get valuables resources out of it. If item can be smelted it will require smelter to get recycled, otherwise it will be scrapped on it's location. -->
+  <!-- Contexte: Description / infobulle -->
+  <DesignatorRecycleThingDesc>Recycle l'objet choisi pour en tirer des ressources utiles. Si l'objet peut être fondu, il faut une fonderie pour le recycler ; sinon, il est mis au rebut sur place.</DesignatorRecycleThingDesc>
+
+  <!-- EN: No available workbenches -->
+  <RecycleThisNoAvailableWorkbenches>Aucun établi disponible</RecycleThisNoAvailableWorkbenches>
+
+  <!-- EN: {0} is unavailable -->
+  <!-- Conserver tels quels : {0} -->
+  <RecycleThisItemIsUnavailable>{0} n'est pas disponible</RecycleThisItemIsUnavailable>
+
+  <!-- EN: Can't refuel {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RecycleThisCannotRefuel>Impossible de ravitailler {0}</RecycleThisCannotRefuel>
+
+  <!-- EN: Recycling can return components -->
+  <RecycleThisGiveComponents>Le recyclage peut rendre des composants</RecycleThisGiveComponents>
+
+  <!-- EN: Show recycle gizmo on items -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <RecycleThisShowGizmo>Afficher le bouton de recyclage sur les objets</RecycleThisShowGizmo>
+
+  <!-- EN: Installed mod-version: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RecycleThisCurrentModVersion>Version installée du mod : {0}</RecycleThisCurrentModVersion>
+
+  <!-- EN: Amount of resources returned: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RecycleThisReturnPercent>Quantité de ressources récupérées : {0}</RecycleThisReturnPercent>
+
+</LanguageData>

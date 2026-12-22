@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Fire Warden (by Pelador) -->
+  <FWrd.Name>Fire Warden (par Pelador)</FWrd.Name>
+
+  <!-- EN: Installed mod-version: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <FWrd.CurrentModVersion>Version installée du mod : {0}</FWrd.CurrentModVersion>
+
+  <!-- EN: Fire Wardens will attempt to equip fire fighting tools if they do not have one -->
+  <FWrd.EquippingDone>Les garde-feux cherchent à s'équiper de matériel s'ils n'en ont pas</FWrd.EquippingDone>
+
+  <!-- EN: Return equipped fire fighting tools to colony stock -->
+  <FWrd.ReturnToStock>Remettre le matériel équipé dans les réserves de la colonie</FWrd.ReturnToStock>
+
+  <!-- EN: In all cases returned equipment goes to the defined return spot (Returning needs to be set) -->
+  <FWrd.ReturnToSpot>Toujours rapporter le matériel au point de retour défini (le retour doit être activé)</FWrd.ReturnToSpot>
+
+  <!-- EN: Radius of cells a Fire Warden searches for fire fighting equipment: (25 - 75) -->
+  <FWrd.SearchRange>Rayon (en cases) dans lequel un garde-feu cherche du matériel : (25 - 75)</FWrd.SearchRange>
+
+  <!-- EN: Default value is [50], note only valid if equipping is set. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : [50] -->
+  <FWrd.SearchRangeTip>La valeur par défaut est [50] ; ne s'applique que si l'équipement est activé.</FWrd.SearchRangeTip>
+
+  <!-- EN: Show warning messages for lack of relevant equipment (when not equipping) -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <FWrd.ShowEqWarnMsgs>Afficher un avertissement si le matériel manque (quand l'équipement est désactivé)</FWrd.ShowEqWarnMsgs>
+
+  <!-- EN: Percentage foam level to replace Fire Extinguisher: [Default 25]: -->
+  <!-- Conserver tels quels : [Default 25] -->
+  <FWrd.ReplacePct>Niveau de mousse (%) déclenchant le remplacement de l'extincteur : [25 par défaut] :</FWrd.ReplacePct>
+
+  <!-- EN: Show replacement messages when Fire Extinguishers run out of foam: -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <FWrd.SendReplaceMsgs>Afficher un message quand un extincteur vide est remplacé :</FWrd.SendReplaceMsgs>
+
+  <!-- EN: Fire Wardens (with an extinguisher) respond even if a fire is being handled by a FW (with an extinguisher) -->
+  <FWrd.HandleAnyway>Les garde-feux (avec extincteur) interviennent même si un autre garde-feu (avec extincteur) s'occupe déjà du feu</FWrd.HandleAnyway>
+
+  <!-- EN: Radius around a "responder" (Fire Warden with extinguisher) a fire is considered handled: (1 - 15) -->
+  <FWrd.HandledRange>Rayon autour d'un « intervenant » (garde-feu avec extincteur) dans lequel un feu est considéré comme pris en charge : (1 - 15)</FWrd.HandledRange>
+
+  <!-- EN: Default value is [5], note irrelevant if FWs respond even if considered handled. (A "responder" is recognised as having an extinguisher). -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : [5] -->
+  <FWrd.HandledRangeTip>La valeur par défaut est [5] ; sans effet si les garde-feux interviennent même sur les feux pris en charge. (Un « intervenant » est un garde-feu muni d'un extincteur.)</FWrd.HandledRangeTip>
+
+  <!-- EN: Fire Wardens neglet their safety (perform acts of bravery) -->
+  <FWrd.TooBrave>Les garde-feux négligent leur sécurité (actes de bravoure)</FWrd.TooBrave>
+
+  <!-- EN: Warning!: Fire Wardens will prioritise their alloted fire to extinguish, temporarily ignoring other potential fires en-route. -->
+  <!-- Contexte: Infobulle -->
+  <FWrd.TooBraveTip>Attention ! Les garde-feux iront en priorité vers le feu qui leur est attribué, sans s'occuper des autres feux en chemin.</FWrd.TooBraveTip>
+
+  <!-- EN: Percentage of Extinguisher range to attempt to tackle fires: (50 - 100): -->
+  <FWrd.HowClose>Distance d'intervention, en % de la portée de l'extincteur : (50 - 100) :</FWrd.HowClose>
+
+  <!-- EN: Default value is [80] -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : [80] -->
+  <FWrd.HowCloseTip>La valeur par défaut est [80]</FWrd.HowCloseTip>
+
+  <!-- EN: Exclude Brawlers from using Fire Extinguishers (Avoids use of ranged) -->
+  <FWrd.BrawlerNotOK>Interdire les extincteurs aux bagarreurs (leur évite une arme à distance)</FWrd.BrawlerNotOK>
+
+  <!-- EN: {0}'s {1} has been replaced. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FWrd.FEReplaced>L'équipement de {0} a été remplacé : {1}.</FWrd.FEReplaced>
+
+</LanguageData>

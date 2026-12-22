@@ -1,0 +1,40 @@
+﻿Mod : Some Things Float [mlie.somethingsfloat]  — version jeu 1.7
+Entrées defs : 28, Keyed : 75
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Achievements Expanded, Tabula Rasa
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 2
+Note :   touché : Vanilla Recycling Expanded [vanillaexpanded.recycling] (1 def(s), xpath : VRecyclingE_Trash)
+Note :   touché : Dubs Bad Hygiene [dubwise.dubsbadhygiene] (1 def(s), xpath : FecalSludge)
+Note : Defs du mod : 28 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 15 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
+Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 11 clés defs + 75 Keyed. Couverture des textes extraits : 86/103 (83 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 17.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    12  AchievementsExpanded.AchievementDef
+     9  HediffDef
+     4  ThingDef
+     1  TabulaRasa.UpdateDef
+     1  AchievementsExpanded.AchievementTabDef
+     1  SomeThingsFloat.Reward_SpawnRandomItem
+
+== Traduction déjà fournie par le mod ==
+  Le mod embarque déjà une traduction (French) : 11 clés defs + 75 Keyed. Couverture des textes extraits : 86/103 (83 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 17.
+  Anciennes clés indexées dans la traduction du mod : 0 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
+  Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 0
+  Entrées extraites sans traduction dans le mod : 17 defs, 0 Keyed
+       12  AchievementsExpanded.AchievementDef  ex: STF_SleepingWithTheFishes.label
+        2  HediffDef  ex: STF_Drowning.labelNoun
+        1  TabulaRasa.UpdateDef  ex: SomeThingsFloat_1_4_39.content
+        1  AchievementsExpanded.AchievementTabDef  ex: Mlie_Originals.label
+        1  SomeThingsFloat.Reward_SpawnRandomItem  ex: STF_SpawnRandomItem.label
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
+
+== Champs texte non marqués ignorés (top 40) ==
+       6  AchievementDef.bgtexPath
+       6  AchievementDef.texPath
+       1  UpdateDef.linkUrl
+       1  UpdateDef.banner
+       1  UpdateDef.date
