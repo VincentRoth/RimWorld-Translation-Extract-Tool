@@ -1,0 +1,837 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Things: -->
+  <dbh.Things>Objets :</dbh.Things>
+
+  <!-- EN: Terrain: -->
+  <dbh.Terrain>Terrain :</dbh.Terrain>
+
+  <!-- EN: Environment: -->
+  <dbh.Environment>Environnement :</dbh.Environment>
+
+  <!-- EN: Pollution -->
+  <dbh.Pollution>Pollution</dbh.Pollution>
+
+  <!-- EN: Sewage contamination -->
+  <dbh.Sewagecontamination>Contamination par eaux usées</dbh.Sewagecontamination>
+
+  <!-- EN: Remove pipes -->
+  <DesignatorRemovePlumbing>Retirer les tuyaux</DesignatorRemovePlumbing>
+
+  <!-- EN: Designate sections of a pipe type for deconstruction. -->
+  <!-- Contexte: Description / infobulle -->
+  <DesignatorRemovePlumbingDesc>Désigne les parties d'un type de tuyau à déconstruire.</DesignatorRemovePlumbingDesc>
+
+  <!-- EN: Remove sewage -->
+  <RemoveSewage>Retirer les eaux usées</RemoveSewage>
+
+  <!-- EN: Remove sewage from the ground and place it into barrels. -->
+  <!-- Contexte: Description / infobulle -->
+  <RemoveSewageDesc>Retire les eaux usées du sol et les met en tonneaux.</RemoveSewageDesc>
+
+  <!-- EN: Remove plumbing -->
+  <RemovePlumbing>Retirer la plomberie</RemovePlumbing>
+
+  <!-- EN: Remove air-con -->
+  <RemoveAirCon>Retirer la climatisation</RemoveAirCon>
+
+  <!-- EN: Room is too large to heat!\nMaximum of 50 cells per heater\nAdd more sauna heaters or shrink the room -->
+  <DBH.requiresSaunaRoom>La pièce est trop grande à chauffer !\nMaximum de 50 cases par poêle\nAjoutez des poêles de sauna ou réduisez la pièce</DBH.requiresSaunaRoom>
+
+  <!-- EN: Pool is heated -->
+  <DBH.HeatedPool>La piscine est chauffée</DBH.HeatedPool>
+
+  <!-- EN: Cannot use pool now: -->
+  <DBH.CantUsePool>Piscine inutilisable pour l'instant :</DBH.CantUsePool>
+
+  <!-- EN: Raining -->
+  <DBH.PoolRaining>Il pleut</DBH.PoolRaining>
+
+  <!-- EN: Too cold {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <DBH.PoolTooCold>Trop froide {0}</DBH.PoolTooCold>
+
+  <!-- EN: Prison needs water source -->
+  <DBHPrisonWater>La prison manque d'eau</DBHPrisonWater>
+
+  <!-- EN: A prison cell has no access to drinking water, build at least 1 drinking water source like a water tub or basin so that prisoners have free access to drinking water -->
+  <DBHPrisonWaterEx>Une cellule de prison n'a pas accès à de l'eau potable : construisez au moins une source d'eau, comme un baquet d'eau ou un lavabo, pour que les prisonniers puissent boire librement</DBHPrisonWaterEx>
+
+  <!-- EN: Missing water tower -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <Alert_MissingTower>Château d'eau manquant</Alert_MissingTower>
+
+  <!-- EN: A water tower or water butt is required to store water pumped from wells. -->
+  <!-- Contexte: Description / infobulle -->
+  <Alert_MissingTowerDesc>Un château d'eau ou un récupérateur d'eau est nécessaire pour stocker l'eau pompée des puits.</Alert_MissingTowerDesc>
+
+  <!-- EN: Missing well -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <Alert_MissingWell>Puits manquant</Alert_MissingWell>
+
+  <!-- EN: Pumps require a piped well to access ground water. -->
+  <!-- Contexte: Description / infobulle -->
+  <Alert_MissingWellDesc>Les pompes ont besoin d'un puits raccordé pour accéder à l'eau souterraine.</Alert_MissingWellDesc>
+
+  <!-- EN: Missing water pump -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <Alert_MissingPump>Pompe à eau manquante</Alert_MissingPump>
+
+  <!-- EN: A water pump is required to pump the water from a well to a water tower. -->
+  <!-- Contexte: Description / infobulle -->
+  <Alert_MissingPumpDesc>Une pompe à eau est nécessaire pour amener l'eau d'un puits à un château d'eau.</Alert_MissingPumpDesc>
+
+  <!-- EN: Fallout water contamination -->
+  <DBHFalloutWarning>Eau menacée par les retombées</DBHFalloutWarning>
+
+  <!-- EN: After 2 days of toxic fallout the buildup will contaminate any water storage tanks connected to water wells.\n\nPrepare by creating a reserve of water and then using a valve to disconnect the wells to protect the water from contamination before it is too late.\n\nYou can also use a deep well to access uncontaminated water, or install a water treatment system which will eliminate all contamination from water reserves. -->
+  <DBHFalloutWarningEx>Après 2 jours de retombées toxiques, l'accumulation contaminera tous les réservoirs reliés à des puits.\n\nPréparez-vous en constituant une réserve d'eau, puis en isolant les puits avec une vanne pour protéger l'eau avant qu'il ne soit trop tard.\n\nVous pouvez aussi utiliser un puits profond pour accéder à de l'eau non contaminée, ou installer un traitement de l'eau, qui élimine toute contamination des réserves.</DBHFalloutWarningEx>
+
+  <!-- EN: Low cooling capacity. You can increase the power of outdoor units. -->
+  <LowCoolingCap>Refroidissement insuffisant. Vous pouvez augmenter la puissance des unités extérieures.</LowCoolingCap>
+
+  <!-- EN: Access restricted -->
+  <NotOwned>Accès restreint</NotOwned>
+
+  <!-- EN: {0} only -->
+  <!-- Conserver tels quels : {0} -->
+  <GenderRestricted>Réservé : {0}</GenderRestricted>
+
+  <!-- EN: Prisoners only -->
+  <PrisonersOnly>Réservé aux prisonniers</PrisonersOnly>
+
+  <!-- EN: A sewage outlet has become blocked. -->
+  <BlockedSewage>Une évacuation d'eaux usées est bouchée.</BlockedSewage>
+
+  <!-- EN: Sewage has built up around the drain hole and is blocking the outlet.\n\nBuild more outlets or add a septic tank to create a buffer and reduce pressure on the outlets. -->
+  <!-- Contexte: Description / infobulle -->
+  <BlockedSewageDesc>Les eaux usées se sont accumulées autour du trou et bouchent l'évacuation.\n\nConstruisez d'autres évacuations, ou ajoutez une fosse septique qui servira de tampon et soulagera les évacuations.</BlockedSewageDesc>
+
+  <!-- EN: Low water temp -->
+  <LowWaterTemp>Eau pas assez chaude</LowWaterTemp>
+
+  <!-- EN: The water temperature in this tank is too low; colonists expecting to use hot water may get annoyed.\n\nTurn on boilers, increase the heating capacity, or add another hot water tank. -->
+  <!-- Contexte: Description / infobulle -->
+  <LowWaterTempDesc>L'eau de ce ballon n'est pas assez chaude ; les colons qui comptent sur l'eau chaude pourraient s'agacer.\n\nAllumez des chaudières, augmentez la puissance de chauffage ou ajoutez un ballon d'eau chaude.</LowWaterTempDesc>
+
+  <!-- EN: Must be placed over a cell with ground water. -->
+  <WellNeedsWater>Doit être placé sur une case avec de l'eau souterraine.</WellNeedsWater>
+
+  <!-- EN: The fixture must be inside a room to restrict it. -->
+  <AssigningRequiresRoom>Le sanitaire doit être dans une pièce pour être réservé.</AssigningRequiresRoom>
+
+  <!-- EN: Requires water storage tower -->
+  <NoWaterTowers>Nécessite un château d'eau</NoWaterTowers>
+
+  <!-- EN: Assigning requires bladder need, but {0} doesn't have bladder need. -->
+  <!-- Conserver tels quels : {0} -->
+  <AssigningRequiresBladderNeed>L'attribution nécessite le besoin de vessie, mais {0} ne l'a pas.</AssigningRequiresBladderNeed>
+
+  <!-- EN: No composting material -->
+  <NoCompostingMaterial>Rien à composter</NoCompostingMaterial>
+
+  <!-- EN: No water capacity -->
+  <Nowater>Pas de capacité en eau</Nowater>
+
+  <!-- EN: No sewage capacity -->
+  <Nosewage>Pas de capacité d'eaux usées</Nosewage>
+
+  <!-- EN: Requires plumbing -->
+  <RequiresPlumbing>Nécessite la plomberie</RequiresPlumbing>
+
+  <!-- EN: Access restricted -->
+  <AccessRestricted>Accès restreint</AccessRestricted>
+
+  <!-- EN: Too hot: x{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <TooHot>Trop chaud : x{0}</TooHot>
+
+  <!-- EN: In rain: x{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <InRain>Sous la pluie : x{0}</InRain>
+
+  <!-- EN: Exertion: x{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PhysicalActivity>Effort : x{0}</PhysicalActivity>
+
+  <!-- EN: Room: x{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <FilthyRoom>Pièce : x{0}</FilthyRoom>
+
+  <!-- EN: Total: x{0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <TotalHygieneStat>Total : x{0}</TotalHygieneStat>
+
+  <!-- EN: Dirty hands - Disease risk -->
+  <DirtyHands>Mains sales - Risque de maladie</DirtyHands>
+
+  <!-- EN: A drain has become blocked. -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <LetterLabelBlockedDrain>Une canalisation est bouchée.</LetterLabelBlockedDrain>
+
+  <!-- EN: A drain has become blocked. A cleaner must clean the blockage. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <LetterBlockedDrain>Une canalisation est bouchée. Une personne affectée au nettoyage doit la déboucher.</LetterBlockedDrain>
+
+  <!-- EN: Contaminated water -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <ContaminationAlert>Eau contaminée</ContaminationAlert>
+
+  <!-- EN: A well has become polluted.\n\nSources of contamination:\n{0}\n\nEither move the well, remove the sources of contamination, or if you are using piped wells add a water treatment system, which will also clean contaminated water towers over time. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <ContaminationAlertDesc>Un puits est pollué.\n\nSources de contamination :\n{0}\n\nDéplacez le puits, retirez les sources de contamination ou, si vos puits sont raccordés, ajoutez un traitement de l'eau, qui assainira aussi les châteaux d'eau avec le temps.</ContaminationAlertDesc>
+
+  <!-- EN: Contaminated water tower -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <ContaminatiedTowerAlert>Château d'eau contaminé</ContaminatiedTowerAlert>
+
+  <!-- EN: A water tower has become polluted, posing a serious health risk to your colonists. Solve the cause of the pollution and then drain the tank, or build a water treatment system. -->
+  <!-- Contexte: Description / infobulle -->
+  <ContaminatiedTowerAlertDesc>Un château d'eau est pollué, ce qui présente un grave risque pour la santé de vos colons. Réglez la cause de la pollution puis vidangez le réservoir, ou construisez un traitement de l'eau.</ContaminatiedTowerAlertDesc>
+
+  <!-- EN: {0} has contracted {1} because of bad personal hygiene -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MessageHygieneDisease>{0} a contracté une maladie par manque d'hygiène : {1}</MessageHygieneDisease>
+
+  <!-- EN: {0} has contracted {1} from drinking untreated water -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MessageWaterDisease>{0} a contracté une maladie en buvant de l'eau non traitée : {1}</MessageWaterDisease>
+
+  <!-- EN: {0} has contracted {1} from drinking contaminated water -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MessageWaterDiseaseContaminated>{0} a contracté une maladie en buvant de l'eau contaminée : {1}</MessageWaterDiseaseContaminated>
+
+  <!-- EN: Change gender restriction -->
+  <ChangeGenderRestriction>Changer la réservation par genre</ChangeGenderRestriction>
+
+  <!-- EN: Medical -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <CommandFixtureSetAsMedicalLabel>Médical</CommandFixtureSetAsMedicalLabel>
+
+  <!-- EN: Limit this fixture to patients only. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~49 car. (EN: 36) max=49 -->
+  <CommandFixtureSetAsMedicalDesc>Réserve ce sanitaire aux patients.</CommandFixtureSetAsMedicalDesc>
+
+  <!-- EN: Patients only -->
+  <PatientsOnly>Réservé aux patients</PatientsOnly>
+
+  <!-- EN: Attack helicopter -->
+  <AttackHelicopter>Hélicoptère d'attaque</AttackHelicopter>
+
+  <!-- EN: Unisex -->
+  <Unisex>Unisexe</Unisex>
+
+  <!-- EN: Link bed -->
+  <ConnectFixturesToBed>Lier un lit</ConnectFixturesToBed>
+
+  <!-- EN: Connect the fixtures to a nearby bed so they inherit the ownership. Hold shift to assign multiple beds -->
+  <!-- Contexte: Description / infobulle -->
+  <ConnectFixturesToBedDesc>Lie les sanitaires à un lit proche pour qu'ils aient le même propriétaire. Maintenez Maj pour lier plusieurs lits</ConnectFixturesToBedDesc>
+
+  <!-- EN: Clear bed link -->
+  <CancelConnectFixturesToBed>Rompre le lien</CancelConnectFixturesToBed>
+
+  <!-- EN: Clear the link to beds -->
+  <!-- Contexte: Description / infobulle -->
+  <CancelConnectFixturesToBedDesc>Rompt le lien avec les lits</CancelConnectFixturesToBedDesc>
+
+  <!-- EN: Animals only -->
+  <dbh.Animalsonly>Réservé aux animaux</dbh.Animalsonly>
+
+  <!-- EN: Occupancy Check -->
+  <ChangeOccupancyRestriction>Vérifier l'occupation</ChangeOccupancyRestriction>
+
+  <!-- EN: Should pawns check if anything in the room is reserved before trying to use the fixture, prevents pawns from walking in on each other to use basins and toilets at the same time -->
+  <!-- Contexte: Description / infobulle -->
+  <ChangeOccupancyRestrictionDesc>Les colons vérifient que rien n'est réservé dans la pièce avant d'utiliser le sanitaire, pour ne pas se déranger en utilisant lavabos et toilettes en même temps</ChangeOccupancyRestrictionDesc>
+
+  <!-- EN: Colonists -->
+  <dbh.AllowColonists>Colons</dbh.AllowColonists>
+
+  <!-- EN: Slaves -->
+  <dbh.AllowSlaves>Esclaves</dbh.AllowSlaves>
+
+  <!-- EN: Guests -->
+  <dbh.AllowGuests>Invités</dbh.AllowGuests>
+
+  <!-- EN: Colonists restricted -->
+  <dbh.NoColonists>Interdit aux colons</dbh.NoColonists>
+
+  <!-- EN: Slaves restricted -->
+  <dbh.NoSlaves>Interdit aux esclaves</dbh.NoSlaves>
+
+  <!-- EN: Guests restricted -->
+  <dbh.NoGuests>Interdit aux invités</dbh.NoGuests>
+
+  <!-- EN: Water temp: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <WaterTemp>Température de l'eau : {0}</WaterTemp>
+
+  <!-- EN: Connected demand/capacity: {0} / {1} U ({2}) -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <ConnectedHeatingCapacity>Demande/capacité raccordée : {0} / {1} U ({2})</ConnectedHeatingCapacity>
+
+  <!-- EN: Connected demand/capacity: {0} / {1} U ({2}) -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <ConnectedCoolingCapacity>Demande/capacité raccordée : {0} / {1} U ({2})</ConnectedCoolingCapacity>
+
+  <!-- EN: Heating usage: {0} U -->
+  <!-- Conserver tels quels : {0} -->
+  <HeatingUnits>Chauffage utilisé : {0} U</HeatingUnits>
+
+  <!-- EN: Cooling usage: {0} U -->
+  <!-- Conserver tels quels : {0} -->
+  <CoolingUnits>Refroidissement utilisé : {0} U</CoolingUnits>
+
+  <!-- EN: Heating units/power: {0} U / {1} W -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <HeatingMode>Chauffage/puissance : {0} U / {1} W</HeatingMode>
+
+  <!-- EN: Cooling units/power: {0} U / {1} W -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <CoolingMode>Refroidissement/puissance : {0} U / {1} W</CoolingMode>
+
+  <!-- EN: Efficiency: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CoolingEfficiencyGood>Efficacité : {0}</CoolingEfficiencyGood>
+
+  <!-- EN: Efficiency: {0} overheating -->
+  <!-- Conserver tels quels : {0} -->
+  <CoolingEfficiencyBad>Efficacité : {0}, surchauffe</CoolingEfficiencyBad>
+
+  <!-- EN: Minimum temp: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <TargetTemp>Température minimale : {0}</TargetTemp>
+
+  <!-- EN: Reduce power -->
+  <LowerPower>Réduire la puissance</LowerPower>
+
+  <!-- EN: Reduce the heating capacity. -->
+  <!-- Contexte: Description / infobulle -->
+  <LowerPowerDesc>Réduit la puissance de chauffage.</LowerPowerDesc>
+
+  <!-- EN: Increase power -->
+  <RaisePower>Augmenter la puissance</RaisePower>
+
+  <!-- EN: Increase the heating capacity. -->
+  <!-- Contexte: Description / infobulle -->
+  <RaisePowerDesc>Augmente la puissance de chauffage.</RaisePowerDesc>
+
+  <!-- EN: Hot water capacity: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <HotwaterCapacity>Capacité d'eau chaude : {0}</HotwaterCapacity>
+
+  <!-- EN: Override thermostat -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <OverrideThermostat>Ignorer le thermostat</OverrideThermostat>
+
+  <!-- EN: Force the boiler to run continuously. -->
+  <!-- Contexte: Description / infobulle -->
+  <OverrideThermostatDesc>Force la chaudière à fonctionner en continu.</OverrideThermostatDesc>
+
+  <!-- EN: Exhaust vents must be kept clear! -->
+  <MustPlaceFreezerWithFreeSpaces>Les bouches d'évacuation doivent rester dégagées !</MustPlaceFreezerWithFreeSpaces>
+
+  <!-- EN: Too cold -->
+  <SolarEfficiencyCold>Trop froid</SolarEfficiencyCold>
+
+  <!-- EN: Roofed -->
+  <SolarEfficiencyRoof>Sous un toit</SolarEfficiencyRoof>
+
+  <!-- EN: Heating units (efficiency): {0} U ({1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <SolarEfficiencyGood>Unités de chauffage (efficacité) : {0} U ({1})</SolarEfficiencyGood>
+
+  <!-- EN: Radiator temp: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RadCurrentCap>Température du radiateur : {0}</RadCurrentCap>
+
+  <!-- EN: Thermostat overridden by hot water tanks. Set all connected hot water tanks to thermostat mode. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~126 car. (EN: 95) max=126 -->
+  <ThermostatSetupWarning>Thermostat ignoré à cause des ballons d'eau chaude. Réglez tous les ballons raccordés sur le mode thermostat.</ThermostatSetupWarning>
+
+  <!-- EN: Thermostat control -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <HotWaterTankUseThermostat>Mode thermostat</HotWaterTankUseThermostat>
+
+  <!-- EN: Turn on boilers for 1 hour when the tank temperature is low. If this is disabled then boilers will run continuously and ignore room thermostats. -->
+  <!-- Contexte: Description / infobulle -->
+  <HotWaterTankUseThermostatDesc>Allume les chaudières pendant 1 heure quand le ballon est trop froid. Si désactivé, les chaudières fonctionnent en continu et ignorent les thermostats des pièces.</HotWaterTankUseThermostatDesc>
+
+  <!-- EN: Wash hands -->
+  <WashHands>Se laver les mains</WashHands>
+
+  <!-- EN: Wash -->
+  <Wash>Se laver</Wash>
+
+  <!-- EN: Use -->
+  <UseToilet>Utiliser</UseToilet>
+
+  <!-- EN: Usage = {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <SewageUsage>Utilisation = {0}</SewageUsage>
+
+  <!-- EN: Must be plumbing -->
+  <MustBePlumbing>Doit être de la plomberie</MustBePlumbing>
+
+  <!-- EN: Blocked drain -->
+  <BlockedDrain>Canalisation bouchée</BlockedDrain>
+
+  <!-- EN: Plumb or empty the latrine -->
+  <PlumbOrEmpty>Raccordez ou videz les latrines</PlumbOrEmpty>
+
+  <!-- EN: Running... -->
+  <WashingMachineSpinning>En marche...</WashingMachineSpinning>
+
+  <!-- EN: Unload now -->
+  <WashingMachineUnload>Décharger maintenant</WashingMachineUnload>
+
+  <!-- EN: Load: {0}/{1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <WashingMachineLoad>Charge : {0}/{1}</WashingMachineLoad>
+
+  <!-- EN: No dirty clothes -->
+  <NoDirtyClothes>Pas de linge sale</NoDirtyClothes>
+
+  <!-- EN: No space -->
+  <WashingNoSpace>Pas de place</WashingNoSpace>
+
+  <!-- EN: No unreserved water sources of the highest available quality. -->
+  <NoUnreservedSource>Aucune source d'eau libre de la meilleure qualité disponible.</NoUnreservedSource>
+
+  <!-- EN: Flow +50L -->
+  <RaiseFillRate>Débit +50 L</RaiseFillRate>
+
+  <!-- EN: Flow -50L -->
+  <LowerFillRate>Débit -50 L</LowerFillRate>
+
+  <!-- EN: Fill Rate: {0}L/h -->
+  <!-- Conserver tels quels : {0} -->
+  <WaterFillRate>Débit : {0} L/h</WaterFillRate>
+
+  <!-- EN: Drink -->
+  <dbhDrink>Boire</dbhDrink>
+
+  <!-- EN: Toggle valve -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <CommandDesignateOpenCloseValveLabel>Actionner la vanne</CommandDesignateOpenCloseValveLabel>
+
+  <!-- EN: Toggle the valve between open and closed. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~56 car. (EN: 41) max=56 -->
+  <CommandDesignateOpenCloseValveDesc>Ouvre ou ferme la vanne.</CommandDesignateOpenCloseValveDesc>
+
+  <!-- EN: Valve closed -->
+  <ValveClosed>Vanne fermée</ValveClosed>
+
+  <!-- EN: Pump capacity: {0} L/day -->
+  <!-- Conserver tels quels : {0} -->
+  <PumpCapacity>Capacité de la pompe : {0} L/jour</PumpCapacity>
+
+  <!-- EN: Ground capacity: {0} L/day -->
+  <!-- Conserver tels quels : {0} -->
+  <GroundCapacity>Capacité du sol : {0} L/jour</GroundCapacity>
+
+  <!-- EN: Piped pump/Ground capacity: {0}/{1} L/day ({2}) -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <PipedPumpCapacity>Capacité pompes/sol raccordés : {0}/{1} L/jour ({2})</PipedPumpCapacity>
+
+  <!-- EN: Water stored: {0} L -->
+  <!-- Conserver tels quels : {0} -->
+  <WaterStorage>Eau stockée : {0} L</WaterStorage>
+
+  <!-- EN: Piped water stored: {0} L -->
+  <!-- Conserver tels quels : {0} -->
+  <TotalWaterStorage>Eau stockée raccordée : {0} L</TotalWaterStorage>
+
+  <!-- EN: Pollution level: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PollutionLevel>Niveau de pollution : {0}</PollutionLevel>
+
+  <!-- EN: Decrease radius -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <CommandSprinkleDown>Réduire le rayon</CommandSprinkleDown>
+
+  <!-- EN: Increase radius -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <CommandSprinkleUp>Augmenter le rayon</CommandSprinkleUp>
+
+  <!-- EN: Quality: Untreated - Small disease risk -->
+  <UntreatedWater>Qualité : non traitée - Faible risque de maladie</UntreatedWater>
+
+  <!-- EN: Quality: Contaminated - High disease risk! -->
+  <ContaminatedWater>Qualité : contaminée - Fort risque de maladie !</ContaminatedWater>
+
+  <!-- EN: Quality: Treated - Safe -->
+  <TreatedWater>Qualité : traitée - Sans danger</TreatedWater>
+
+  <!-- EN: Drain tank -->
+  <DrainTank>Vidanger</DrainTank>
+
+  <!-- EN: Drain the tank and remove contamination. -->
+  <!-- Contexte: Description / infobulle -->
+  <DrainTankDesc>Vidange le réservoir et élimine la contamination.</DrainTankDesc>
+
+  <!-- EN: Water value: {0} for {1} L -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <WaterValueOffset>Valeur de l'eau : {0} pour {1} L</WaterValueOffset>
+
+  <!-- EN: Water -->
+  <HyWater>eau</HyWater>
+
+  <!-- EN: Overlaps with {0} wells -->
+  <!-- Conserver tels quels : {0} -->
+  <OverlapsWells>Chevauche {0} puits</OverlapsWells>
+
+  <!-- EN: Sewage {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <dbh.SewageReadout>Eaux usées {0}</dbh.SewageReadout>
+
+  <!-- EN: Drain -->
+  <DrainSepticTank>Vidanger</DrainSepticTank>
+
+  <!-- EN: Set the level at which fecal sludge should be emptied into barrels. Fecal sludge can be moved and knocked over, burned, or turned into biosolids or fuel. -->
+  <!-- Contexte: Description / infobulle -->
+  <DrainSepticTankDesc>Le niveau auquel les boues fécales sont vidées en tonneaux. Elles peuvent être déplacées et renversées, brûlées, ou transformées en biosolides ou en combustible.</DrainSepticTankDesc>
+
+  <!-- EN: Treating: {0} L/d. Holding: {1} L ({2}) -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <SewageProcessing>Traitement : {0} L/j. Contenu : {1} L ({2})</SewageProcessing>
+
+  <!-- EN: Do not drain -->
+  <DoNotDrainTank>Ne pas vider</DoNotDrainTank>
+
+  <!-- EN: Drain tank at {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <DrainSepticTankAt>Vider à {0}</DrainSepticTankAt>
+
+  <!-- EN: Pit: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PitCapacity>Fosse : {0}</PitCapacity>
+
+  <!-- EN: Pit is full, empty now! -->
+  <PitFull>Fosse pleine, à vider !</PitFull>
+
+  <!-- EN: Kick over -->
+  <KickOver>Renverser</KickOver>
+
+  <!-- EN: Spill this barrel of sewage on the ground. -->
+  <!-- Contexte: Description / infobulle -->
+  <KickOverDesc>Déverse ce tonneau d'eaux usées sur le sol.</KickOverDesc>
+
+  <!-- EN: Contains compost: {0}/{1} L -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <ContainsCompost>Compost : {0}/{1} L</ContainsCompost>
+
+  <!-- EN: Contains fecal sludge: {0}/{1} drums -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <ContainsFecalSludge>Boues fécales : {0}/{1} fûts</ContainsFecalSludge>
+
+  <!-- EN: Composted -->
+  <Composted>Composté</Composted>
+
+  <!-- EN: Composting progress: {0} ({1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <CompostingProgress>Compostage : {0} ({1})</CompostingProgress>
+
+  <!-- EN: Composter has non-ideal temperature -->
+  <ComposterOutOfIdealTemperature>La température du composteur n'est pas idéale</ComposterOutOfIdealTemperature>
+
+  <!-- EN: Ideal composting temperature -->
+  <IdealCompostingTemperature>Température idéale de compostage</IdealCompostingTemperature>
+
+  <!-- EN: Growing zone sowing disabled -->
+  <GrowingZoneNotAllowed>Semis désactivé dans la zone de culture</GrowingZoneNotAllowed>
+
+  <!-- EN: No fertilizer found -->
+  <NoFertilizerFound>Aucun engrais trouvé</NoFertilizerFound>
+
+  <!-- EN: Fertilizer area -->
+  <AreaPlaceFertilizer>Zone d'engrais</AreaPlaceFertilizer>
+
+  <!-- EN: Designate areas to fertilize with biosolids. -->
+  <!-- Contexte: Description / infobulle -->
+  <AreaPlaceFertilizerDesc>Désigne les zones à fertiliser avec des biosolides.</AreaPlaceFertilizerDesc>
+
+  <!-- EN: Add area -->
+  <AddFertilizerArea>Ajouter une zone</AddFertilizerArea>
+
+  <!-- EN: Remove area -->
+  <RemoveFertilizerArea>Retirer une zone</RemoveFertilizerArea>
+
+  <!-- EN: Drink packing search range: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <dbh.DrinkPackSearchRange>Distance de recherche de boissons : {0}</dbh.DrinkPackSearchRange>
+
+  <!-- EN: Drink packing: search at {0}, pack {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <dbh.DrinksToPack>Boissons : en chercher à {0}, en emporter {1}</dbh.DrinksToPack>
+
+  <!-- EN: Restart -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <dbh.restartconfirm>Redémarrer</dbh.restartconfirm>
+
+  <!-- EN: Prioritize indoor cleaning -->
+  <dbh.PriorityIndoorCleaning>Nettoyer l'intérieur en priorité</dbh.PriorityIndoorCleaning>
+
+  <!-- EN: Enables a higher priority cleaning job to clean indoors first -->
+  <!-- Contexte: Infobulle -->
+  <dbh.PriorityIndoorCleaningTip>Active une tâche de nettoyage plus prioritaire, qui commence par l'intérieur</dbh.PriorityIndoorCleaningTip>
+
+  <!-- EN: Mod removal assist -->
+  <dbh.ModRemove>Aide au retrait du mod</dbh.ModRemove>
+
+  <!-- EN: Steps:\n\n1: Save your game immediately after pressing confirm\n2: Quit to the main menu and disable the mod and restart the game\n3: Load your save game, ignore any exceptions and save it again\nLoad the save game once more and there shouldn't be any exceptions related to missing bad hygiene defs or classes! -->
+  <!-- Contexte: Description / infobulle -->
+  <dbh.ModRemoveDesc>Étapes :\n\n1 : sauvegardez votre partie juste après avoir confirmé\n2 : revenez au menu principal, désactivez le mod et redémarrez le jeu\n3 : chargez votre sauvegarde, ignorez les erreurs et sauvegardez de nouveau\nChargez encore une fois la sauvegarde : il ne devrait plus y avoir d'erreurs liées aux defs ou aux classes de Bad Hygiene !</dbh.ModRemoveDesc>
+
+  <!-- EN: Pet thirst -->
+  <PetsGetThirst>Soif des animaux de compagnie</PetsGetThirst>
+
+  <!-- EN: Pets get the thirst need -->
+  <!-- Contexte: Infobulle -->
+  <PetsGetThirstTip>Les animaux de compagnie ont soif</PetsGetThirstTip>
+
+  <!-- EN: A restart is required to add quality and art comps back in.\n\n restart now? -->
+  <fixtureQualityRequiresRestart>Un redémarrage est nécessaire pour rétablir la qualité et l'art.\n\nRedémarrer maintenant ?</fixtureQualityRequiresRestart>
+
+  <!-- EN: Fixture quality and art -->
+  <fixtureQuality>Qualité et art des sanitaires</fixtureQuality>
+
+  <!-- EN: Enable quality and art comps for fixtures like toilets -->
+  <!-- Contexte: Infobulle -->
+  <fixtureQualityTip>Active la qualité et l'art pour les sanitaires comme les toilettes</fixtureQualityTip>
+
+  <!-- EN: Quit to main menu to change. -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <QuitToMenuToChange>Revenez au menu principal pour changer ce réglage.</QuitToMenuToChange>
+
+  <!-- EN: Rimefeller link -->
+  <RimefellerLink>Lien avec Rimefeller</RimefellerLink>
+
+  <!-- EN: Enable water usage on crackers and refiners in Rimefeller. -->
+  <!-- Contexte: Infobulle -->
+  <RimefellerLinkTip>Les craqueurs et raffineries de Rimefeller utilisent de l'eau.</RimefellerLinkTip>
+
+  <!-- EN: Rimatomics link -->
+  <RimatomicsLink>Lien avec Rimatomics</RimatomicsLink>
+
+  <!-- EN: Enable water usage on cooling towers in Rimatomics. -->
+  <!-- Contexte: Infobulle -->
+  <RimatomicsLinkTip>Les tours de refroidissement de Rimatomics utilisent de l'eau.</RimatomicsLinkTip>
+
+  <!-- EN: Manually disable needs by body type, race, active hediff, gene or trait. -->
+  <!-- Contexte: Infobulle -->
+  <OverrideNeedSettingsTip>Désactive des besoins à la main selon la morphologie, la race, un état de santé actif, un gène ou un trait.</OverrideNeedSettingsTip>
+
+  <!-- EN: Needs filter -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <OverrideNeedsSettings>Filtre des besoins</OverrideNeedsSettings>
+
+  <!-- EN: Disable bladder need -->
+  <Disablebladderneed>Désactiver le besoin de vessie</Disablebladderneed>
+
+  <!-- EN: Disable hygiene need -->
+  <Disablehygieneneed>Désactiver le besoin d'hygiène</Disablehygieneneed>
+
+  <!-- EN: Needs -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <DisableNeedsLabel>Besoins</DisableNeedsLabel>
+
+  <!-- EN: Tick to enable -->
+  <!-- Contexte: Infobulle -->
+  <NeedCheckboxTip>Cochez pour activer</NeedCheckboxTip>
+
+  <!-- EN: Prisoners -->
+  <PrisonersGetNeeds>Prisonniers</PrisonersGetNeeds>
+
+  <!-- EN: Set if prisoners should have needs -->
+  <!-- Contexte: Infobulle -->
+  <PrisonersGetNeedsTip>Détermine si les prisonniers ont ces besoins</PrisonersGetNeedsTip>
+
+  <!-- EN: Guests -->
+  <HospitalityGuestsGetNeeds>Invités</HospitalityGuestsGetNeeds>
+
+  <!-- EN: Set if guests have needs -->
+  <!-- Contexte: Infobulle -->
+  <HospitalityGuestsGetNeedsTip>Détermine si les invités ont ces besoins</HospitalityGuestsGetNeedsTip>
+
+  <!-- EN: Privacy -->
+  <PrivacyChecks>Intimité</PrivacyChecks>
+
+  <!-- EN: Colonists care about privacy when bathing or using toilets. -->
+  <!-- Contexte: Infobulle -->
+  <PrivacyChecksTip>Les colons tiennent à leur intimité quand ils se lavent ou utilisent les toilettes.</PrivacyChecksTip>
+
+  <!-- EN: Cooling efficiency -->
+  <CoolingEfficiency>Efficacité du refroidissement</CoolingEfficiency>
+
+  <!-- EN: Set if high temperature should affect cooling efficiency like standard AC -->
+  <!-- Contexte: Infobulle -->
+  <CoolingEfficiencyTip>Détermine si une forte température réduit l'efficacité du refroidissement, comme pour un climatiseur ordinaire</CoolingEfficiencyTip>
+
+  <!-- EN: Rain irrigation -->
+  <RainIrrigation>Irrigation par la pluie</RainIrrigation>
+
+  <!-- EN: Rain will give the same boost as sprinklers. Might reduce game performance. -->
+  <!-- Contexte: Infobulle -->
+  <RainIrrigationTip>La pluie donne le même bonus que les arroseurs. Peut réduire les performances du jeu.</RainIrrigationTip>
+
+  <!-- EN: Toggle needs -->
+  <DisableNeeds>Activer les besoins</DisableNeeds>
+
+  <!-- EN: Disable needs entirely. Overrides all other settings. -->
+  <!-- Contexte: Infobulle -->
+  <DisableNeedsTip>Désactive complètement les besoins. Prioritaire sur tous les autres réglages.</DisableNeedsTip>
+
+  <!-- EN: Allow modded drinks -->
+  <AllowModdedDrinks>Boissons des autres mods</AllowModdedDrinks>
+
+  <!-- EN: Pawns will also be allowed to drink and pack any modded drinks. VGP and RimCuisine drinks can be used default, others will require modding an extension to the def. -->
+  <!-- Contexte: Infobulle -->
+  <AllowModdedDrinksTip>Les colons peuvent aussi boire et emporter les boissons d'autres mods. Celles de VGP et de RimCuisine marchent d'office ; les autres demandent d'ajouter une extension à leur def.</AllowModdedDrinksTip>
+
+  <!-- EN: Pack water bottles -->
+  <AllowDrinkPacking>Emporter des bouteilles d'eau</AllowDrinkPacking>
+
+  <!-- EN: Pawns will automatically pack water bottles into their inventory when they can.\n\nMay not work with some mods, for CE you will need to manually manage your loadout to include water bottles else they will keep dropping them. -->
+  <!-- Contexte: Infobulle -->
+  <AllowDrinkPackingTip>Les colons emportent automatiquement des bouteilles d'eau dans leur inventaire quand ils le peuvent.\n\nPeut ne pas marcher avec certains mods : avec CE, il faut ajouter soi-même les bouteilles d'eau à l'équipement, sinon elles seront sans cesse déposées.</AllowDrinkPackingTip>
+
+  <!-- EN: Needs filter -->
+  <NeedsFilter>Filtre des besoins</NeedsFilter>
+
+  <!-- EN: Main features -->
+  <MainFeatures>Fonctions principales</MainFeatures>
+
+  <!-- EN: Experimental features -->
+  <ExperimentalFeatures>Fonctions expérimentales</ExperimentalFeatures>
+
+  <!-- EN: Pet bladders -->
+  <PetsGetBladder>Vessie des animaux de compagnie</PetsGetBladder>
+
+  <!-- EN: Enable bladder need on pets. Also adds litter boxes for pets. -->
+  <!-- Contexte: Infobulle -->
+  <PetsGetBladderTip>Active le besoin de vessie des animaux de compagnie. Ajoute aussi des litières.</PetsGetBladderTip>
+
+  <!-- EN: Wild animal bladders -->
+  <WildAnimalsGetBladder>Vessie des animaux sauvages</WildAnimalsGetBladder>
+
+  <!-- EN: Enable bladder need on all wild animals. This could get messy. -->
+  <!-- Contexte: Infobulle -->
+  <WildAnimalsGetBladderTip>Active le besoin de vessie de tous les animaux sauvages. Cela risque d'être salissant.</WildAnimalsGetBladderTip>
+
+  <!-- EN: Thirst need -->
+  <ThirstNeed>Besoin de boire</ThirstNeed>
+
+  <!-- EN: Enable thirst need on all colonists with bladder need. Adds drinking fountains and water bottles. Requires a restart. -->
+  <!-- Contexte: Infobulle -->
+  <ThirstNeedTip>Active la soif de tous les colons qui ont le besoin de vessie. Ajoute des fontaines et des bouteilles d'eau. Nécessite un redémarrage.</ThirstNeedTip>
+
+  <!-- EN: Fertilizer visible -->
+  <FertilizerVisible>Engrais visible</FertilizerVisible>
+
+  <!-- EN: Set if the fertilizer grid should be visible -->
+  <!-- Contexte: Infobulle -->
+  <FertilizerVisibleTip>Détermine si la grille d'engrais est visible</FertilizerVisibleTip>
+
+  <!-- EN: Non-human colonists -->
+  <AllowNonHuman>Colons non humains</AllowNonHuman>
+
+  <!-- EN: Enables needs on non-human colonists. You can disable specific beings with the needs filter. -->
+  <!-- Contexte: Infobulle -->
+  <AllowNonHumanTip>Active les besoins des colons non humains. Le filtre des besoins permet d'en exclure certains.</AllowNonHumanTip>
+
+  <!-- EN: Extra features -->
+  <dbh.ExtraFeatures>Fonctions supplémentaires</dbh.ExtraFeatures>
+
+  <!-- EN: Lite Mode (Simplifies the mod) -->
+  <DBHLiteMode>Mode allégé (simplifie le mod)</DBHLiteMode>
+
+  <!-- EN: Switch the mod into a simplified mode which removes pipes, water and sewage management, and any buildings and jobs not directly related to hygiene and thirst.\n\nThis will prevent many defs from loading and requires a restart.\n\nIf you are trying to load a save with existing hygiene buildings you may need to save and reload it after activating -->
+  <!-- Contexte: Infobulle -->
+  <DBHLiteModeTip>Passe le mod en mode simplifié : sans tuyaux, ni gestion de l'eau et des eaux usées, ni bâtiments et tâches sans lien direct avec l'hygiène et la soif.\n\nBeaucoup de defs ne seront pas chargées, et un redémarrage est nécessaire.\n\nSi vous chargez une partie contenant des bâtiments d'hygiène, il faudra peut-être la sauvegarder et la recharger après l'activation</DBHLiteModeTip>
+
+  <!-- EN: You must restart the game to enable Lite mode\n\nIf you are trying to load a save with existing hygiene buildings you may need to save and reload it after activating to clear errors -->
+  <LiteRequiresRestart>Vous devez redémarrer le jeu pour activer le mode allégé\n\nSi vous chargez une partie contenant des bâtiments d'hygiène, il faudra peut-être la sauvegarder et la recharger après l'activation pour effacer les erreurs</LiteRequiresRestart>
+
+  <!-- EN: Passive coolers use water -->
+  <PassiveWaterCoolersLink>Refroidisseurs passifs à eau</PassiveWaterCoolersLink>
+
+  <!-- EN: Passive coolers have their wood fueling removed and are instead filled with water, similar to water tubs. -->
+  <!-- Contexte: Infobulle -->
+  <PassiveWaterCoolersLinkTip>Les refroidisseurs passifs ne consomment plus de bois et se remplissent d'eau, comme les baquets.</PassiveWaterCoolersLinkTip>
+
+  <!-- EN: SoS2 integration -->
+  <sos2int>Intégration de SoS2</sos2int>
+
+  <!-- EN: Adds water and sewage processing to life support, and adds pipes to ship structures. -->
+  <!-- Contexte: Infobulle -->
+  <sos2intTip>Ajoute le traitement de l'eau et des eaux usées au support de vie, et des tuyaux aux structures du vaisseau.</sos2intTip>
+
+  <!-- EN: Stockpile water x{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <StockpileWater>Stocker de l'eau x{0}</StockpileWater>
+
+  <!-- EN: Bad Hygiene Wiki -->
+  <HygieneWiki>Wiki de Bad Hygiene</HygieneWiki>
+
+  <!-- EN: Go to the Bad Hygiene Wiki -->
+  <!-- Contexte: Description / infobulle -->
+  <HygieneWikiDesc>Ouvre le wiki de Bad Hygiene</HygieneWikiDesc>
+
+  <!-- EN: Survival mode -->
+  <SurvivalMode>Mode survie</SurvivalMode>
+
+  <!-- EN: Limits the default shallow water grid generation to very small patches. Terrain features no longer generate water, and the radius around surface water is reduced.\n\nA new game is not required; works with existing saves. -->
+  <!-- Contexte: Infobulle -->
+  <SurvivalModeTip>Limite l'eau peu profonde générée à de très petites zones. Le relief ne produit plus d'eau, et le rayon autour des eaux de surface est réduit.\n\nPas besoin d'une nouvelle partie : marche avec les sauvegardes existantes.</SurvivalModeTip>
+
+  <!-- EN: Hydroponics -->
+  <HydroponicsLink>Hydroponie</HydroponicsLink>
+
+  <!-- EN: Powered growing buildings like hydroponics have water tanks that require filling from pipes. Plants die from lack of water instead of power, but water tanks only fill when the building is powered. -->
+  <!-- Contexte: Infobulle -->
+  <HydroponicsLinkTip>Les bâtiments de culture alimentés, comme l'hydroponie, ont des réservoirs d'eau à remplir par des tuyaux. Les plantes meurent du manque d'eau et non plus d'électricité, mais les réservoirs ne se remplissent que si le bâtiment est alimenté.</HydroponicsLinkTip>
+
+  <!-- EN: A restart is required to add and remove thirst-related items.\n\nRestart now? -->
+  <ThirstRequiresRestart>Un redémarrage est nécessaire pour ajouter ou retirer les objets liés à la soif.\n\nRedémarrer maintenant ?</ThirstRequiresRestart>
+
+  <!-- EN: In a vacuum -->
+  <DBHVacuum>Dans le vide</DBHVacuum>
+
+  <!-- EN: Later -->
+  <dbh.restartlater>Plus tard</dbh.restartlater>
+
+  <!-- EN: Children -->
+  <ChildrenGetNeeds>Enfants</ChildrenGetNeeds>
+
+  <!-- EN: Set if children should have needs. Babies never have a bladder need. -->
+  <!-- Contexte: Infobulle -->
+  <ChildrenGetNeedsTip>Indique si les enfants ont des besoins. Les bébés n'ont jamais de besoin de vessie.</ChildrenGetNeedsTip>
+
+  <!-- EN: Child thirst -->
+  <ChildrenGetThirst>Soif des enfants</ChildrenGetThirst>
+
+  <!-- EN: Children get the thirst need. Babies never do. -->
+  <!-- Contexte: Infobulle -->
+  <ChildrenGetThirstTip>Les enfants ont le besoin de soif. Jamais les bébés.</ChildrenGetThirstTip>
+
+</LanguageData>

@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: bed pan -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <BedPan.label>bassin de lit</BedPan.label>
+
+  <!-- EN: A receptacle used by a bedridden patient for urine and faeces. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BedPan.description>Un récipient où un patient alité fait ses besoins.</BedPan.description>
+
+  <!-- EN: biosolids -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <Biosolids.label>biosolides</Biosolids.label>
+
+  <!-- EN: When properly treated and processed, sewage sludge becomes biosolids that offer a small boost to terrain fertility. Useful for harsh environments with limited space to grow. Biosolids also produce a large boost to the fertility of sand which can make it fertile when combined with irrigation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Biosolids.description>Bien traitées, les boues d'épuration deviennent des biosolides qui améliorent un peu la fertilité du terrain. Utile dans les environnements difficiles où la place manque pour cultiver. Les biosolides améliorent aussi beaucoup la fertilité du sable, qui devient fertile avec l'irrigation.</Biosolids.description>
+
+  <!-- EN: fecal sludge -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <FecalSludge.label>boues fécales</FecalSludge.label>
+
+  <!-- EN: A barrel filled with fecal sludge. Can be dumped, burned, or composted into biosolids. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FecalSludge.description>Un tonneau rempli de boues fécales. Elles peuvent être déversées, brûlées ou compostées en biosolides.</FecalSludge.description>
+
+  <!-- EN: water -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <DBH_WaterBottle.label>eau</DBH_WaterBottle.label>
+
+  <!-- EN: A bottle of water. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DBH_WaterBottle.description>Une bouteille d'eau.</DBH_WaterBottle.description>
+
+  <!-- EN: Drink {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <DBH_WaterBottle.ingestible.ingestCommandString>Boire {0}</DBH_WaterBottle.ingestible.ingestCommandString>
+
+  <!-- EN: Drinking {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <DBH_WaterBottle.ingestible.ingestReportString>Boit {0}.</DBH_WaterBottle.ingestible.ingestReportString>
+
+</LanguageData>

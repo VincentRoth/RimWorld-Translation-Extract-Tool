@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: germaphobe -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Hygienic.degreeDatas.germaphobe.label>phobie des germes</Hygienic.degreeDatas.germaphobe.label>
+
+  <!-- EN: [PAWN_nameDef] is obsessed with germs and will wash much more frequently than normal. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <Hygienic.degreeDatas.germaphobe.description>[PAWN_nameDef] est obsédé{PAWN_gender ? : e} par les germes et se lave bien plus souvent que la normale.</Hygienic.degreeDatas.germaphobe.description>
+
+  <!-- EN: hygienic -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Hygienic.degreeDatas.hygienic.label>hygiène stricte</Hygienic.degreeDatas.hygienic.label>
+
+  <!-- EN: [PAWN_nameDef] is very hygienic and will wash more frequently. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <Hygienic.degreeDatas.hygienic.description>[PAWN_nameDef] a une hygiène très stricte et se lave plus souvent.</Hygienic.degreeDatas.hygienic.description>
+
+  <!-- EN: unhygienic -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Hygienic.degreeDatas.unhygienic.label>hygiène douteuse</Hygienic.degreeDatas.unhygienic.label>
+
+  <!-- EN: [PAWN_nameDef] is very unhygienic and will wash less frequently. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <Hygienic.degreeDatas.unhygienic.description>[PAWN_nameDef] a une hygiène très douteuse et se lave moins souvent.</Hygienic.degreeDatas.unhygienic.description>
+
+  <!-- EN: slob -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <Hygienic.degreeDatas.slob.label>négligé</Hygienic.degreeDatas.slob.label>
+
+  <!-- EN: [PAWN_nameDef] has very low standards of cleanliness and will only wash when they absolutely have to. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <Hygienic.degreeDatas.slob.description>[PAWN_nameDef] se soucie très peu de la propreté et ne se lave qu'en cas d'absolue nécessité.</Hygienic.degreeDatas.slob.description>
+
+  <!-- EN: germaphobe -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Hygienic.degreeDatas.germaphobe.labelFemale>phobie des germes</Hygienic.degreeDatas.germaphobe.labelFemale>
+
+  <!-- EN: hygienic -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Hygienic.degreeDatas.hygienic.labelFemale>hygiène stricte</Hygienic.degreeDatas.hygienic.labelFemale>
+
+  <!-- EN: unhygienic -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Hygienic.degreeDatas.unhygienic.labelFemale>hygiène douteuse</Hygienic.degreeDatas.unhygienic.labelFemale>
+
+  <!-- EN: slob -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Hygienic.degreeDatas.slob.labelFemale>négligée</Hygienic.degreeDatas.slob.labelFemale>
+
+</LanguageData>

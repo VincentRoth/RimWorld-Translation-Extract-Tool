@@ -1,0 +1,112 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: water well -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <WaterWellInlet.label>puits</WaterWellInlet.label>
+
+  <!-- EN: Accesses ground water which can be pumped by water pumps. The presence of sewage or other pollution will reduce water quality and can cause contamination. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <WaterWellInlet.description>Donne accès à l'eau souterraine, que des pompes peuvent puiser. Les eaux usées et les autres pollutions réduisent la qualité de l'eau et peuvent la contaminer.</WaterWellInlet.description>
+
+  <!-- EN: deep water well -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <DeepWaterWellInlet.label>puits profond</DeepWaterWellInlet.label>
+
+  <!-- EN: Accesses a large area of ground water which can be pumped by water pumps. Deep wells are unaffected by pollution. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DeepWaterWellInlet.description>Donne accès à une grande zone d'eau souterraine, que des pompes peuvent puiser. Les puits profonds ne sont pas affectés par la pollution.</DeepWaterWellInlet.description>
+
+  <!-- EN: Stores water for use by plumbed fixtures. If the contained water becomes contaminated, the tank must be drained. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <WaterButt.description>Stocke l'eau des équipements raccordés. Si l'eau du réservoir est contaminée, il doit être vidangé.</WaterButt.description>
+
+  <!-- EN: water butt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <WaterButt.label>récupérateur d'eau</WaterButt.label>
+
+  <!-- EN: Stores water for use by plumbed fixtures. If the contained water becomes contaminated, the tank must be drained. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <WaterTowerS.description>Stocke l'eau des équipements raccordés. Si l'eau du réservoir est contaminée, il doit être vidangé.</WaterTowerS.description>
+
+  <!-- EN: water tower -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <WaterTowerS.label>château d'eau</WaterTowerS.label>
+
+  <!-- EN: Stores water for use by plumbed fixtures. If the contained water becomes contaminated, the tank must be drained. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <WaterTowerL.description>Stocke l'eau des équipements raccordés. Si l'eau du réservoir est contaminée, il doit être vidangé.</WaterTowerL.description>
+
+  <!-- EN: huge water tower -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <WaterTowerL.label>grand château d'eau</WaterTowerL.label>
+
+  <!-- EN: wind pump -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <WindPump.label>éolienne de pompage</WindPump.label>
+
+  <!-- EN: Pumps water from wells to water towers. Pumping capacity: 3000 L/day. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <WindPump.description>Pompe l'eau des puits vers les châteaux d'eau. Capacité : 3 000 L/jour.</WindPump.description>
+
+  <!-- EN: electric pump -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <ElectricPump.label>pompe électrique</ElectricPump.label>
+
+  <!-- EN: Pumps water from wells to water towers. Pumping capacity: 1500 L/day. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ElectricPump.description>Pompe l'eau des puits vers les châteaux d'eau. Capacité : 1 500 L/jour.</ElectricPump.description>
+
+  <!-- EN: pumping station -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <PumpingStation.label>station de pompage</PumpingStation.label>
+
+  <!-- EN: Pumps water from wells to water towers. Pumping capacity: 10000 L/day. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <PumpingStation.description>Pompe l'eau des puits vers les châteaux d'eau. Capacité : 10 000 L/jour.</PumpingStation.description>
+
+  <!-- EN: sewage outlet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <SewageOutlet.label>évacuation d'eaux usées</SewageOutlet.label>
+
+  <!-- EN: Can be placed anywhere. Sewage will pool and spread on land or disperse in water. Sewage cleans up over time; the presence of trees, water, or rain will speed this up. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SewageOutlet.description>Peut être placée n'importe où. Les eaux usées s'accumulent et s'étendent sur le sol, ou se dispersent dans l'eau. Elles disparaissent avec le temps ; les arbres, l'eau et la pluie accélèrent ce processus.</SewageOutlet.description>
+
+  <!-- EN: septic tank -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <SewageSepticTank.label>fosse septique</SewageSepticTank.label>
+
+  <!-- EN: Slowly cleans sewage over time. Sewage is directed to septic tanks first. If it reaches full capacity, excess sewage is sent to sewage outlets. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SewageSepticTank.description>Épure lentement les eaux usées. Elles sont d'abord dirigées vers les fosses septiques. Une fois celles-ci pleines, l'excédent part vers les évacuations.</SewageSepticTank.description>
+
+  <!-- EN: sewage treatment -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <SewageTreatment.label>traitement des eaux usées</SewageTreatment.label>
+
+  <!-- EN: Slowly cleans sewage over time. If it reaches full capacity then excess sewage is sent directly to sewage outlets without treatment. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SewageTreatment.description>Épure lentement les eaux usées. Une fois la capacité atteinte, l'excédent part directement vers les évacuations, sans traitement.</SewageTreatment.description>
+
+  <!-- EN: water treatment -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <WaterTreatment.label>traitement de l'eau</WaterTreatment.label>
+
+  <!-- EN: Cleans 99.99% of germs! Filters existing water in storage towers, and any water used by fixtures, eliminating the risk of disease. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <WaterTreatment.description>Élimine 99,99 % des germes ! Filtre l'eau des châteaux d'eau et celle des équipements, ce qui élimine le risque de maladie.</WaterTreatment.description>
+
+</LanguageData>

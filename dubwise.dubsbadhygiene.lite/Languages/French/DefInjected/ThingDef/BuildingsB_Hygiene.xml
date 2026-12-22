@@ -1,0 +1,166 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: stall door -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <ToiletStallDoor.label>porte de cabine</ToiletStallDoor.label>
+
+  <!-- EN: Thin door which only blocks line of sight to people using bathroom fixtures. Does not create new rooms or prevent heat loss. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ToiletStallDoor.description>Une porte fine qui cache seulement la vue des personnes utilisant les sanitaires. Ne sépare pas les pièces et n'empêche pas les pertes de chaleur.</ToiletStallDoor.description>
+
+  <!-- EN: latrine -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <PitLatrine.label>latrines</PitLatrine.label>
+
+  <!-- EN: A pit latrine that collects faeces in a hole in the ground. Must be emptied manually, or can be plumbed.\n14L per use -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <PitLatrine.description>Des latrines qui recueillent les excréments dans un trou. Elles doivent être vidées à la main, ou reliées à la plomberie.\n14 L par utilisation</PitLatrine.description>
+
+  <!-- EN: primitive well -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <PrimitiveWell.label>puits primitif</PrimitiveWell.label>
+
+  <!-- EN: Accesses ground water. Water must be hauled to a water tub before it can be used for washing or drinking. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <PrimitiveWell.description>Donne accès à l'eau souterraine. L'eau doit être transportée dans un baquet avant de servir à se laver ou à boire.</PrimitiveWell.description>
+
+  <!-- EN: water tub -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <WashBucket.label>baquet d'eau</WashBucket.label>
+
+  <!-- EN: Tub of water used for personal hygiene. Must be regularly refilled with fresh water, also fills with rain water. Can also be used for drinking if thirst is enabled. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <WashBucket.description>Un baquet d'eau pour l'hygiène personnelle. Il doit être régulièrement rempli d'eau propre ; la pluie le remplit aussi. Sert également à boire si la soif est activée.</WashBucket.description>
+
+  <!-- EN: Water Trough -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <WaterTrough.label>abreuvoir</WaterTrough.label>
+
+  <!-- EN: Trough of water used by animals, a service box with a ballcock valve automatically refills the water when the level is low, also refills in rain. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <WaterTrough.description>Un abreuvoir pour les animaux. Un robinet à flotteur le remplit automatiquement quand le niveau est bas ; la pluie le remplit aussi.</WaterTrough.description>
+
+  <!-- EN: Water Bowl -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <PetWaterBowl.label>gamelle d'eau</PetWaterBowl.label>
+
+  <!-- EN: Bowl of water used by animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <PetWaterBowl.description>Une gamelle d'eau pour les animaux.</PetWaterBowl.description>
+
+  <!-- EN: litter box -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <LitterBox.label>litière</LitterBox.label>
+
+  <!-- EN: An indoor faeces and urine collection box for small animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LitterBox.description>Un bac d'intérieur où les petits animaux font leurs besoins.</LitterBox.description>
+
+  <!-- EN: burn pit -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <BurnPit.label>fosse à brûler</BurnPit.label>
+
+  <!-- EN: Eliminates fecal sludge by burning it as fuel. Can also be used for disposing of corpses or other detritus. Colonists may become sick if they spend too long near burning waste. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BurnPit.description>Élimine les boues fécales en les brûlant comme combustible. Sert aussi à se débarrasser des cadavres et autres restes. Les colons peuvent tomber malades s'ils restent trop longtemps près des déchets en feu.</BurnPit.description>
+
+  <!-- EN: Clean and simple bathroom basin for keeping your hands clean after using the toilet. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BasinStuff.description>Un lavabo propre et simple, pour se laver les mains après être allé aux toilettes.</BasinStuff.description>
+
+  <!-- EN: basin -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <BasinStuff.label>lavabo</BasinStuff.label>
+
+  <!-- EN: A water fountain used for drinking and washing. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Fountain.description>Une fontaine pour boire et se laver.</Fountain.description>
+
+  <!-- EN: fountain -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <Fountain.label>fontaine</Fountain.label>
+
+  <!-- EN: Everything but a kitchen sink. Increases room cleanliness. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <KitchenSink.description>Il ne manquait plus que l'évier. Améliore la propreté de la pièce.</KitchenSink.description>
+
+  <!-- EN: kitchen sink -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <KitchenSink.label>évier de cuisine</KitchenSink.label>
+
+  <!-- EN: Sanitation fixture used for the disposal of human urine and faeces.\n14L per use -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ToiletStuff.description>Un sanitaire qui évacue l'urine et les excréments humains.\n14 L par utilisation</ToiletStuff.description>
+
+  <!-- EN: toilet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <ToiletStuff.label>toilettes</ToiletStuff.label>
+
+  <!-- EN: Comfortable, self cleaning, unblockable, super efficient smart toilet. Provides the optimum multi-functional experience with automatic cleansing and deodorization.\n7L per use -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ToiletAdvStuff.description>Des toilettes intelligentes, confortables, autonettoyantes, impossibles à boucher et très efficaces. Une expérience multifonction optimale, avec nettoyage et désodorisation automatiques.\n7 L par utilisation</ToiletAdvStuff.description>
+
+  <!-- EN: smart toilet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <ToiletAdvStuff.label>toilettes intelligentes</ToiletAdvStuff.label>
+
+  <!-- EN: Bath Mat -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <BathMat.label>tapis de bain</BathMat.label>
+
+  <!-- EN: A small mat used next to a bathtub to absorb water. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BathMat.description>Un petit tapis placé près d'une baignoire pour absorber l'eau.</BathMat.description>
+
+  <!-- EN: Slow to use, but very comfortable. Can be heated by placing an adjacent campfire or log boiler, or via plumbed hot water tanks. Does not require a sewage outlet.\n190L per wash -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BathtubStuff.description>Lente à utiliser, mais très confortable. Chauffée par un feu de camp ou une chaudière à bois placés à côté, ou par un ballon d'eau chaude raccordé. N'a pas besoin d'évacuation.\n190 L par bain</BathtubStuff.description>
+
+  <!-- EN: bathtub -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <BathtubStuff.label>baignoire</BathtubStuff.label>
+
+  <!-- EN: Simple shower. Requires water from water towers. Can be heated via plumbed hot water tanks. Does not require a sewage outlet.\n65L per wash -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ShowerStuff.description>Une douche simple. A besoin de l'eau d'un château d'eau. Peut être chauffée par un ballon d'eau chaude raccordé. N'a pas besoin d'évacuation.\n65 L par douche</ShowerStuff.description>
+
+  <!-- EN: shower -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <ShowerStuff.label>douche</ShowerStuff.label>
+
+  <!-- EN: Simple shower. Requires water from water towers. Can be heated via plumbed hot water tanks. Does not require a sewage outlet.\n65L per wash -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ShowerSimple.description>Une douche simple. A besoin de l'eau d'un château d'eau. Peut être chauffée par un ballon d'eau chaude raccordé. N'a pas besoin d'évacuation.\n65 L par douche</ShowerSimple.description>
+
+  <!-- EN: simple shower -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <ShowerSimple.label>douche simple</ShowerSimple.label>
+
+  <!-- EN: Heats water on demand and does not need a hot water tank, cleans twice as fast\n90L per wash -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ShowerAdvStuff.description>Chauffe l'eau à la demande, sans ballon d'eau chaude, et lave deux fois plus vite\n90 L par douche</ShowerAdvStuff.description>
+
+  <!-- EN: power shower -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <ShowerAdvStuff.label>douche à jet</ShowerAdvStuff.label>
+
+</LanguageData>
