@@ -1,138 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- EN: submerged -->
-  <VFESecurity.Submerged>escamoté</VFESecurity.Submerged>
-
-  <!-- EN: World tile range -->
-  <VFESecurity.WorldTileRange>Portée sur la carte du monde</VFESecurity.WorldTileRange>
-
-  <!-- EN: Target world tile -->
-  <VFESecurity.TargetWorldTile>Viser une case du monde</VFESecurity.TargetWorldTile>
-
-  <!-- EN: Select a world tile for this {0} to fire at. -->
-  <!-- Contexte: Description / infobulle -->
-  <!-- Conserver tels quels : {0} -->
-  <VFESecurity.TargetWorldTile_Description>Choisir une case du monde sur laquelle ce {0} tirera.</VFESecurity.TargetWorldTile_Description>
-
-  <!-- EN: Select a world tile to fire at. -->
-  <!-- Contexte: Description / infobulle -->
-  <VFESecurity.TargetWorldTile_DescriptionShort>Choisir une case du monde sur laquelle tirer.</VFESecurity.TargetWorldTile_DescriptionShort>
-
-  <!-- EN: This {0} does not have any suitable artillery. -->
-  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
-  <!-- Conserver tels quels : {0} -->
-  <!-- Limite: ~62 car. (EN: 46) max=62 -->
-  <VFESecurity.CommandTargetTileFailNoArtillery>Ce {0} n'a aucune artillerie adaptée.</VFESecurity.CommandTargetTileFailNoArtillery>
-
-  <!-- EN: Tile is out of range. -->
-  <VFESecurity.TargetWorldTileOutOfRange>Case hors de portée.</VFESecurity.TargetWorldTileOutOfRange>
-
-  <!-- EN: Target map -->
-  <VFESecurity.TargetMap>Viser la carte</VFESecurity.TargetMap>
-
-  <!-- EN: Target peace talks -->
-  <VFESecurity.TargetPeaceTalks>Viser les pourparlers de paix</VFESecurity.TargetPeaceTalks>
-
-  <!-- EN: Target settlement -->
-  <VFESecurity.TargetSettlement>Viser la colonie</VFESecurity.TargetSettlement>
-
-  <!-- EN: Target outpost -->
-  <VFESecurity.TargetOutpost>Viser l'avant-poste</VFESecurity.TargetOutpost>
-
-  <!-- EN: Target site -->
-  <VFESecurity.TargetSite>Viser le site</VFESecurity.TargetSite>
-
-  <!-- EN: Target area (will have no effect) -->
-  <VFESecurity.TargetWorldTileEmpty>Viser la zone (sans effet)</VFESecurity.TargetWorldTileEmpty>
-
-  <!-- EN: Cannot target flying objects. -->
-  <VFESecurity.TargetWorldFlyingObject>Impossible de viser des objets volants.</VFESecurity.TargetWorldFlyingObject>
-
-  <!-- EN: Cannot target the same tile. -->
-  <VFESecurity.TargetWorldTileSameTile>Impossible de viser la même case.</VFESecurity.TargetWorldTileSameTile>
-
-  <!-- EN: Targeted area is invalid. -->
-  <!-- Contexte: Message affiché en haut à gauche -->
-  <VFESecurity.MessageTargetWorldTileInvalid>La zone visée est invalide.</VFESecurity.MessageTargetWorldTileInvalid>
-
-  <!-- EN: settlement -->
-  <VFESecurity.Settlement>colonie</VFESecurity.Settlement>
-
-  <!-- EN: Targeted area is out of the {0}'s range. -->
-  <!-- Contexte: Message affiché en haut à gauche -->
-  <!-- Conserver tels quels : {0} -->
-  <VFESecurity.MessageTargetWorldTileOutOfRange>La zone visée est hors de portée de : {0}.</VFESecurity.MessageTargetWorldTileOutOfRange>
-
-  <!-- EN: attacked by artillery -->
-  <VFESecurity.GoodwillChangedReason_ArtilleryStrike>attaque d'artillerie</VFESecurity.GoodwillChangedReason_ArtilleryStrike>
-
-  <!-- EN: {0} from {1} have stopped bombarding your settlements. -->
-  <!-- Contexte: Message affiché en haut à gauche -->
-  <!-- Conserver tels quels : {0} {1} -->
-  <VFESecurity.Message_ArtilleryBombardmentEnded>{0} de {1} ont cessé de bombarder vos colonies.</VFESecurity.Message_ArtilleryBombardmentEnded>
-
-  <!-- EN: Provoked {0} -->
-  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
-  <!-- Conserver tels quels : {0} -->
-  <VFESecurity.ArtilleryStrikeProvokedGeneric_Letter>{0} provoqués</VFESecurity.ArtilleryStrikeProvokedGeneric_Letter>
-
-  <!-- EN: By sending an artillery strike at their peace talks negotiation party, relations between you and {0} have soured. They may send a raiding party in retaliation. -->
-  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
-  <!-- Conserver tels quels : {0} -->
-  <VFESecurity.ArtilleryStrikePeaceTalks_LetterText>En envoyant une frappe d'artillerie sur leur délégation de pourparlers de paix, vous avez dégradé vos relations avec {0}. Ils pourraient lancer un raid en représailles.</VFESecurity.ArtilleryStrikePeaceTalks_LetterText>
-
-  <!-- EN: Artillery retaliation -->
-  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
-  <VFESecurity.ArtilleryStrikeSettlement_Letter>Riposte d'artillerie</VFESecurity.ArtilleryStrikeSettlement_Letter>
-
-  <!-- EN: Due to your provocation via artillery strike, the {0} at {1} have decided to return fire at your settlements using their own artillery!\n\nThis bombardment will go on for a few days, or until you destroy the settlement. -->
-  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
-  <!-- Conserver tels quels : {0} {1} -->
-  <VFESecurity.ArtilleryStrikeSettlement_LetterText>Provoqués par votre frappe d'artillerie, les {0} de {1} ont décidé de riposter contre vos colonies avec leur propre artillerie !\n\nCe bombardement durera quelques jours, ou jusqu'à ce que vous détruisiez la colonie.</VFESecurity.ArtilleryStrikeSettlement_LetterText>
-
-  <!-- EN: The enemy base {0} has been destroyed. -->
-  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
-  <!-- Conserver tels quels : {0} -->
-  <VFESecurity.LetterFactionBaseDefeatedStrike>La base ennemie {0} a été détruite.</VFESecurity.LetterFactionBaseDefeatedStrike>
-
-  <!-- EN: Psychic pylon exposure -->
-  <VFESecurity.PsychicPylonExposure>Exposition au pylône psychique</VFESecurity.PsychicPylonExposure>
-
-  <!-- EN: Ammo crate -->
-  <VFESecurity.AmmoCrate>Caisse de munitions</VFESecurity.AmmoCrate>
-
-  <!-- EN: Armed -->
-  <VFESecurity.Armed>Armé</VFESecurity.Armed>
-
-  <!-- EN: Needs rearming -->
-  <VFESecurity.NeedsRearming>À réarmer</VFESecurity.NeedsRearming>
-
-  <!-- EN: Rearm -->
-  <VFESecurity.DesignatorRearmTraps>Réarmer</VFESecurity.DesignatorRearmTraps>
-
-  <!-- EN: Mark unarmed rearmable traps to be rearmed by your colonists. -->
-  <!-- Contexte: Description / infobulle -->
-  <VFESecurity.DesignatorRearmTraps_Description>Marquer les pièges désarmés réarmables pour que vos colons les réarment.</VFESecurity.DesignatorRearmTraps_Description>
-
-  <!-- EN: Must designate unarmed rearmable traps. -->
-  <!-- Contexte: Message affiché en haut à gauche -->
-  <VFESecurity.MessageMustDesignateRearmables>Il faut désigner des pièges désarmés réarmables.</VFESecurity.MessageMustDesignateRearmables>
-
-  <!-- EN: Artillery shell has hit the {0} location. ({1} destruction). -->
-  <!-- Contexte: Message affiché en haut à gauche -->
-  <!-- Conserver tels quels : {0} {1} -->
-  <VFESecurity.ArtileryHitMessage>Un obus d'artillerie a touché {0}. (destruction : {1})</VFESecurity.ArtileryHitMessage>
-
-  <!-- EN: {0} destruction from artillery -->
-  <!-- Conserver tels quels : {0} -->
-  <VFESecurity.ArtileryDestruction>Destruction par l'artillerie : {0}</VFESecurity.ArtileryDestruction>
-
-  <!-- EN: Artillery shell has destroyed the {0} location. -->
-  <!-- Contexte: Message affiché en haut à gauche -->
-  <!-- Conserver tels quels : {0} -->
-  <VFESecurity.ArtileryHitDestroyedMessage>Un obus d'artillerie a détruit {0}.</VFESecurity.ArtileryHitDestroyedMessage>
-
   <!-- EN: Deploy -->
   <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
   <VFES_Deploy>Déployer</VFES_Deploy>
@@ -221,5 +89,157 @@
 
   <!-- EN: Transitioning -->
   <VFES_Transitioning>Transition</VFES_Transitioning>
+
+  <!-- EN: submerged -->
+  <!-- Contexte: Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <VFESecurity.Submerged>escamoté</VFESecurity.Submerged>
+
+  <!-- EN: World tile range -->
+  <!-- Contexte: Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <VFESecurity.WorldTileRange>Portée sur la carte du monde</VFESecurity.WorldTileRange>
+
+  <!-- EN: Target world tile -->
+  <!-- Contexte: Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <VFESecurity.TargetWorldTile>Viser une case du monde</VFESecurity.TargetWorldTile>
+
+  <!-- EN: Select a world tile for this {0} to fire at. -->
+  <!-- Contexte: Description / infobulle | Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <!-- Conserver tels quels : {0} -->
+  <VFESecurity.TargetWorldTile_Description>Choisir une case du monde sur laquelle ce {0} tirera.</VFESecurity.TargetWorldTile_Description>
+
+  <!-- EN: Select a world tile to fire at. -->
+  <!-- Contexte: Description / infobulle | Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <VFESecurity.TargetWorldTile_DescriptionShort>Choisir une case du monde sur laquelle tirer.</VFESecurity.TargetWorldTile_DescriptionShort>
+
+  <!-- EN: This {0} does not have any suitable artillery. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court | Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~62 car. (EN: 46) max=62 -->
+  <VFESecurity.CommandTargetTileFailNoArtillery>Ce {0} n'a aucune artillerie adaptée.</VFESecurity.CommandTargetTileFailNoArtillery>
+
+  <!-- EN: Tile is out of range. -->
+  <!-- Contexte: Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <VFESecurity.TargetWorldTileOutOfRange>Case hors de portée.</VFESecurity.TargetWorldTileOutOfRange>
+
+  <!-- EN: Target map -->
+  <!-- Contexte: Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <VFESecurity.TargetMap>Viser la carte</VFESecurity.TargetMap>
+
+  <!-- EN: Target peace talks -->
+  <!-- Contexte: Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <VFESecurity.TargetPeaceTalks>Viser les pourparlers de paix</VFESecurity.TargetPeaceTalks>
+
+  <!-- EN: Target settlement -->
+  <!-- Contexte: Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <VFESecurity.TargetSettlement>Viser la colonie</VFESecurity.TargetSettlement>
+
+  <!-- EN: Target outpost -->
+  <!-- Contexte: Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <VFESecurity.TargetOutpost>Viser l'avant-poste</VFESecurity.TargetOutpost>
+
+  <!-- EN: Target site -->
+  <!-- Contexte: Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <VFESecurity.TargetSite>Viser le site</VFESecurity.TargetSite>
+
+  <!-- EN: Target area (will have no effect) -->
+  <!-- Contexte: Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <VFESecurity.TargetWorldTileEmpty>Viser la zone (sans effet)</VFESecurity.TargetWorldTileEmpty>
+
+  <!-- EN: Cannot target flying objects. -->
+  <!-- Contexte: Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <VFESecurity.TargetWorldFlyingObject>Impossible de viser des objets volants.</VFESecurity.TargetWorldFlyingObject>
+
+  <!-- EN: Cannot target the same tile. -->
+  <!-- Contexte: Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <VFESecurity.TargetWorldTileSameTile>Impossible de viser la même case.</VFESecurity.TargetWorldTileSameTile>
+
+  <!-- EN: Targeted area is invalid. -->
+  <!-- Contexte: Message affiché en haut à gauche | Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <VFESecurity.MessageTargetWorldTileInvalid>La zone visée est invalide.</VFESecurity.MessageTargetWorldTileInvalid>
+
+  <!-- EN: settlement -->
+  <!-- Contexte: Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <VFESecurity.Settlement>colonie</VFESecurity.Settlement>
+
+  <!-- EN: Targeted area is out of the {0}'s range. -->
+  <!-- Contexte: Message affiché en haut à gauche | Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <!-- Conserver tels quels : {0} -->
+  <VFESecurity.MessageTargetWorldTileOutOfRange>La zone visée est hors de portée de : {0}.</VFESecurity.MessageTargetWorldTileOutOfRange>
+
+  <!-- EN: attacked by artillery -->
+  <!-- Contexte: Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <VFESecurity.GoodwillChangedReason_ArtilleryStrike>attaque d'artillerie</VFESecurity.GoodwillChangedReason_ArtilleryStrike>
+
+  <!-- EN: {0} from {1} have stopped bombarding your settlements. -->
+  <!-- Contexte: Message affiché en haut à gauche | Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <VFESecurity.Message_ArtilleryBombardmentEnded>{0} de {1} ont cessé de bombarder vos colonies.</VFESecurity.Message_ArtilleryBombardmentEnded>
+
+  <!-- EN: Provoked {0} -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) | Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <!-- Conserver tels quels : {0} -->
+  <VFESecurity.ArtilleryStrikeProvokedGeneric_Letter>{0} provoqués</VFESecurity.ArtilleryStrikeProvokedGeneric_Letter>
+
+  <!-- EN: By sending an artillery strike at their peace talks negotiation party, relations between you and {0} have soured. They may send a raiding party in retaliation. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) | Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <!-- Conserver tels quels : {0} -->
+  <VFESecurity.ArtilleryStrikePeaceTalks_LetterText>En envoyant une frappe d'artillerie sur leur délégation de pourparlers de paix, vous avez dégradé vos relations avec {0}. Ils pourraient lancer un raid en représailles.</VFESecurity.ArtilleryStrikePeaceTalks_LetterText>
+
+  <!-- EN: Artillery retaliation -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) | Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <VFESecurity.ArtilleryStrikeSettlement_Letter>Riposte d'artillerie</VFESecurity.ArtilleryStrikeSettlement_Letter>
+
+  <!-- EN: Due to your provocation via artillery strike, the {0} at {1} have decided to return fire at your settlements using their own artillery!\n\nThis bombardment will go on for a few days, or until you destroy the settlement. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) | Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <VFESecurity.ArtilleryStrikeSettlement_LetterText>Provoqués par votre frappe d'artillerie, les {0} de {1} ont décidé de riposter contre vos colonies avec leur propre artillerie !\n\nCe bombardement durera quelques jours, ou jusqu'à ce que vous détruisiez la colonie.</VFESecurity.ArtilleryStrikeSettlement_LetterText>
+
+  <!-- EN: The enemy base {0} has been destroyed. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) | Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <!-- Conserver tels quels : {0} -->
+  <VFESecurity.LetterFactionBaseDefeatedStrike>La base ennemie {0} a été détruite.</VFESecurity.LetterFactionBaseDefeatedStrike>
+
+  <!-- EN: Psychic pylon exposure -->
+  <!-- Contexte: Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <VFESecurity.PsychicPylonExposure>Exposition au pylône psychique</VFESecurity.PsychicPylonExposure>
+
+  <!-- EN: Ammo crate -->
+  <!-- Contexte: Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <VFESecurity.AmmoCrate>Caisse de munitions</VFESecurity.AmmoCrate>
+
+  <!-- EN: Armed -->
+  <!-- Contexte: Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <VFESecurity.Armed>Armé</VFESecurity.Armed>
+
+  <!-- EN: Needs rearming -->
+  <!-- Contexte: Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <VFESecurity.NeedsRearming>À réarmer</VFESecurity.NeedsRearming>
+
+  <!-- EN: Rearm -->
+  <!-- Contexte: Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <VFESecurity.DesignatorRearmTraps>Réarmer</VFESecurity.DesignatorRearmTraps>
+
+  <!-- EN: Mark unarmed rearmable traps to be rearmed by your colonists. -->
+  <!-- Contexte: Description / infobulle | Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <VFESecurity.DesignatorRearmTraps_Description>Marquer les pièges désarmés réarmables pour que vos colons les réarment.</VFESecurity.DesignatorRearmTraps_Description>
+
+  <!-- EN: Must designate unarmed rearmable traps. -->
+  <!-- Contexte: Message affiché en haut à gauche | Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <VFESecurity.MessageMustDesignateRearmables>Il faut désigner des pièges désarmés réarmables.</VFESecurity.MessageMustDesignateRearmables>
+
+  <!-- EN: Artillery shell has hit the {0} location. ({1} destruction). -->
+  <!-- Contexte: Message affiché en haut à gauche | Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <VFESecurity.ArtileryHitMessage>Un obus d'artillerie a touché {0}. (destruction : {1})</VFESecurity.ArtileryHitMessage>
+
+  <!-- EN: {0} destruction from artillery -->
+  <!-- Contexte: Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <!-- Conserver tels quels : {0} -->
+  <VFESecurity.ArtileryDestruction>Destruction par l'artillerie : {0}</VFESecurity.ArtileryDestruction>
+
+  <!-- EN: Artillery shell has destroyed the {0} location. -->
+  <!-- Contexte: Message affiché en haut à gauche | Anglais d'un fichier masqué par celui du dossier de version : le jeu ne le lit pas, la clé ne sert que si le code l'utilise encore -->
+  <!-- Conserver tels quels : {0} -->
+  <VFESecurity.ArtileryHitDestroyedMessage>Un obus d'artillerie a détruit {0}.</VFESecurity.ArtileryHitDestroyedMessage>
 
 </LanguageData>
