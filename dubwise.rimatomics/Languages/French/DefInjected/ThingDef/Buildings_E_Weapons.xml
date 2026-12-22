@@ -1,0 +1,247 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: PPC -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~6 car. (EN: 3) max=6 soft -->
+  <PPC.label>PPC</PPC.label>
+
+  <!-- EN: The RA-P3 Pulsed Power Capacitor, stores large amounts of energy in a bank of ultra capacitors, which can be discharged in a single pulse by compatible Rimatomics energy weapons -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <PPC.description>Le condensateur à impulsions RA-P3 (PPC) stocke de grandes quantités d'énergie dans une batterie d'ultracondensateurs, que les armes à énergie Rimatomics compatibles peuvent décharger en une seule impulsion.</PPC.description>
+
+  <!-- EN: SACS -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <PPCWeaponsConsole.label>SACS</PPCWeaponsConsole.label>
+
+  <!-- EN: The RA-c85 Semi Automated Command Station, is required by all Rimatomics energy weapons, may require manning for certain weapons to function fully. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <PPCWeaponsConsole.description>La station de commande semi-automatisée RA-c85 (SACS) est nécessaire à toutes les armes à énergie Rimatomics. Certaines armes ne fonctionnent pleinement que si un colon occupe la station.</PPCWeaponsConsole.description>
+
+  <!-- EN: TACS -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <RadarDish.label>TACS</RadarDish.label>
+
+  <!-- EN: The RA-92 Target Acquisition and Communication System, uses a combination of technologies to track land and air based targets and communicate with weapon systems. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RadarDish.description>Le système d'acquisition de cibles et de communication RA-92 (TACS) combine plusieurs technologies pour suivre les cibles terrestres et aériennes, et communiquer avec les systèmes d'armes.</RadarDish.description>
+
+  <!-- EN: Adds Threat Detection -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <RadarDish.comps.CompUpgradable.upgrades.0.stats.0>Ajoute la détection des menaces</RadarDish.comps.CompUpgradable.upgrades.0.stats.0>
+
+  <!-- EN: ADS -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~6 car. (EN: 3) max=6 soft -->
+  <PPCADS.label>ADS</PPCADS.label>
+
+  <!-- EN: The RA-22 Active Denial System (ADS) is a non-lethal, directed-energy weapon designed for area denial and crowd control. It heats the skin of targeted human subjects causing them to break rank and flee. Does not require line of sight. Requires a manned SACS. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <PPCADS.description>Le système de déni actif RA-22 (ADS) est une arme à énergie dirigée non létale, conçue pour interdire l'accès à une zone et contrôler les foules. Il chauffe la peau des humains visés, ce qui les pousse à rompre les rangs et à fuir. N'a pas besoin de ligne de mire. Nécessite un SACS occupé.</PPCADS.description>
+
+  <!-- EN: AOE +10 -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <PPCADS.comps.CompUpgradable.upgrades.0.stats.0>Zone d'effet +10</PPCADS.comps.CompUpgradable.upgrades.0.stats.0>
+
+  <!-- EN: ADS Dish -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <ADS_Dish.label>antenne ADS</ADS_Dish.label>
+
+  <!-- EN: ADS Dish. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ADS_Dish.description>Une antenne ADS.</ADS_Dish.description>
+
+  <!-- EN: ADS Dish -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <ADS_Dish.verbs.Verb_ADSRay.label>antenne ADS</ADS_Dish.verbs.Verb_ADSRay.label>
+
+  <!-- EN: Tesla Coil -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <PPCTeslaCoil.label>bobine Tesla</PPCTeslaCoil.label>
+
+  <!-- EN: The RA-42T Tesla Coil delivers a huge electrical arc discharge to its targets resulting in severe burns or death. 100% accurate, medium range, sets targets on fire. Automatic targeting and firing. Manned SACS required for manual targeting. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <PPCTeslaCoil.description>La bobine Tesla RA-42T envoie sur ses cibles un énorme arc électrique, qui cause de graves brûlures ou la mort. Précise à 100 %, moyenne portée, enflamme les cibles. Visée et tir automatiques. SACS occupé nécessaire pour la visée manuelle.</PPCTeslaCoil.description>
+
+  <!-- EN: Damage +15% -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <PPCTeslaCoil.comps.CompUpgradable.upgrades.0.stats.0>Dégâts +15 %</PPCTeslaCoil.comps.CompUpgradable.upgrades.0.stats.0>
+
+  <!-- EN: Range +10 -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <PPCTeslaCoil.comps.CompUpgradable.upgrades.0.stats.1>Portée +10</PPCTeslaCoil.comps.CompUpgradable.upgrades.0.stats.1>
+
+  <!-- EN: Pulse Size +15% -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <PPCTeslaCoil.comps.CompUpgradable.upgrades.0.stats.2>Taille d'impulsion +15 %</PPCTeslaCoil.comps.CompUpgradable.upgrades.0.stats.2>
+
+  <!-- EN: Tesla Coil Arc Discharger -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <Tesla_Coil_Arc_Discharger.label>éclateur de bobine Tesla</Tesla_Coil_Arc_Discharger.label>
+
+  <!-- EN: Tesla Coil Arc Discharger. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Tesla_Coil_Arc_Discharger.description>Un éclateur de bobine Tesla.</Tesla_Coil_Arc_Discharger.description>
+
+  <!-- EN: Tesla Coil Arc Discharger -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <Tesla_Coil_Arc_Discharger.verbs.Verb_ArcFlash.label>éclateur de bobine Tesla</Tesla_Coil_Arc_Discharger.verbs.Verb_ArcFlash.label>
+
+  <!-- EN: HEL -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~6 car. (EN: 3) max=6 soft -->
+  <PPCHEL.label>HEL</PPCHEL.label>
+
+  <!-- EN: The RA-702 High Energy Laser (HEL) destroys enemy airborne projectiles such as mortar shells. When a mortar is fired the system will check if the shell will pass through the range of a HEL, and attempt to track the target and fire once it is in range. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <PPCHEL.description>Le laser à haute énergie RA-702 (HEL) détruit en vol les projectiles ennemis, comme les obus de mortier. Quand un mortier tire, le système vérifie si l'obus passera à portée d'un HEL, tente de suivre la cible et tire dès qu'elle est à portée.</PPCHEL.description>
+
+  <!-- EN: Shootdown time -50% -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <PPCHEL.comps.CompUpgradable.upgrades.0.stats.0>Temps d'interception -50 %</PPCHEL.comps.CompUpgradable.upgrades.0.stats.0>
+
+  <!-- EN: Power +50% -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <PPCHEL.comps.CompUpgradable.upgrades.0.stats.1>Puissance +50 %</PPCHEL.comps.CompUpgradable.upgrades.0.stats.1>
+
+  <!-- EN: HEL Laser -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <HEL_Laser.label>laser HEL</HEL_Laser.label>
+
+  <!-- EN: HEL Laser. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <HEL_Laser.description>Un laser HEL.</HEL_Laser.description>
+
+  <!-- EN: HEL Laser -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <HEL_Laser.verbs.Verb_HELBeam.label>laser HEL</HEL_Laser.verbs.Verb_HELBeam.label>
+
+  <!-- EN: Punisher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <PPCRailgun.label>Punisher</PPCRailgun.label>
+
+  <!-- EN: The RA-1802D Punisher is a 25 round magazine fed railgun platform which uses large electromagnetic pulses to launch sabot projectiles to extreme velocities and ranges. Requires line of sight. Fire mission does not require line of sight. Manned SACS required for manual targeting. Requires a manned SACS. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <PPCRailgun.description>Le RA-1802D Punisher est un canon électrique alimenté par un chargeur de 25 obus. De puissantes impulsions électromagnétiques propulsent ses obus à sabot à des vitesses et des portées extrêmes. Nécessite une ligne de mire, sauf pour les missions de tir. SACS occupé nécessaire pour la visée manuelle. Nécessite un SACS occupé.</PPCRailgun.description>
+
+  <!-- EN: Range +10 Tiles -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <PPCRailgun.comps.CompUpgradable.upgrades.0.stats.0>Portée +10 cases</PPCRailgun.comps.CompUpgradable.upgrades.0.stats.0>
+
+  <!-- EN: Pulse Size +15% -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <PPCRailgun.comps.CompUpgradable.upgrades.0.stats.1>Taille d'impulsion +15 %</PPCRailgun.comps.CompUpgradable.upgrades.0.stats.1>
+
+  <!-- EN: Punisher Railgun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Railgun_Cannon.label>canon électrique Punisher</Railgun_Cannon.label>
+
+  <!-- EN: Railgun Railgun. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Railgun_Cannon.description>Un canon électrique Punisher.</Railgun_Cannon.description>
+
+  <!-- EN: Punisher Railgun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Railgun_Cannon.verbs.Verb_Railgun.label>canon électrique Punisher</Railgun_Cannon.verbs.Verb_Railgun.label>
+
+  <!-- EN: Obelisk -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <PPCObelisk.label>obélisque</PPCObelisk.label>
+
+  <!-- EN: The RA-2152-X Obelisk is a directed energy weapon that uses a focused solid state laser to vaporize targets. 100% accurate with long range and devastating power. Automatic targeting and firing. Manned SACS required for manual targeting -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <PPCObelisk.description>L'obélisque RA-2152-X est une arme à énergie dirigée, dont le laser à solide focalisé vaporise les cibles. Précis à 100 %, longue portée, puissance dévastatrice. Visée et tir automatiques. SACS occupé nécessaire pour la visée manuelle.</PPCObelisk.description>
+
+  <!-- EN: Damage +15% -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <PPCObelisk.comps.CompUpgradable.upgrades.0.stats.0>Dégâts +15 %</PPCObelisk.comps.CompUpgradable.upgrades.0.stats.0>
+
+  <!-- EN: Pulse Size +15% -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <PPCObelisk.comps.CompUpgradable.upgrades.0.stats.1>Taille d'impulsion +15 %</PPCObelisk.comps.CompUpgradable.upgrades.0.stats.1>
+
+  <!-- EN: Obelisk Laser -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Obelisk_Laser.label>laser d'obélisque</Obelisk_Laser.label>
+
+  <!-- EN: Obelisk Laser. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Obelisk_Laser.description>Un laser d'obélisque.</Obelisk_Laser.description>
+
+  <!-- EN: Obelisk Laser -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <Obelisk_Laser.verbs.Verb_Obelisk.label>laser d'obélisque</Obelisk_Laser.verbs.Verb_Obelisk.label>
+
+  <!-- EN: Marauder -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <PPCMarauder.label>Marauder</PPCMarauder.label>
+
+  <!-- EN: The RA-3b Marauder is a multi-barrel coaxial plasma railgun platform, large electromagnetic pulses fire a burst of accelerated plasma toroids to extreme velocities causing explosive radiation emitting impacts. Requires a manned SACS. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <PPCMarauder.description>Le RA-3b Marauder est un canon électrique à plasma, coaxial et à plusieurs tubes. De puissantes impulsions électromagnétiques tirent une rafale de tores de plasma accélérés à des vitesses extrêmes, dont les impacts explosent et émettent des radiations. Nécessite un SACS occupé.</PPCMarauder.description>
+
+  <!-- EN: Burst +10 shots -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <PPCMarauder.comps.CompUpgradable.upgrades.0.stats.0>Rafale +10 tirs</PPCMarauder.comps.CompUpgradable.upgrades.0.stats.0>
+
+  <!-- EN: Marauder Railgun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Marauder_Railgun.label>canon électrique Marauder</Marauder_Railgun.label>
+
+  <!-- EN: Marauder Railgun. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Marauder_Railgun.description>Un canon électrique Marauder.</Marauder_Railgun.description>
+
+  <!-- EN: Marauder Railgun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Marauder_Railgun.verbs.Verb_Marauder.label>canon électrique Marauder</Marauder_Railgun.verbs.Verb_Marauder.label>
+
+  <!-- EN: Plasma Toroid -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Bullet_PlasmaToroid.label>tore de plasma</Bullet_PlasmaToroid.label>
+
+  <!-- EN: Sentinel -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <RimatomicsShieldGenerator.label>Sentinel</RimatomicsShieldGenerator.label>
+
+  <!-- EN: The RA-S4 Sentinel is an energy shield that uses a combination of lasers, microwaves and arc discharges to create plasma fields which can intercept physical or energy based projectile weapons. A sensor detects a shockwave-producing event, determining a direction and distance of the shockwave relative to a defended target and calculates a firing plan, the device then attenuates the shockwave event using reflection, refraction, dispersion, absorption and momentum transfer. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RimatomicsShieldGenerator.description>Le RA-S4 Sentinel est un bouclier énergétique qui combine lasers, micro-ondes et arcs électriques pour créer des champs de plasma capables d'intercepter les projectiles physiques ou énergétiques. Un capteur détecte l'événement à l'origine d'une onde de choc, détermine sa direction et sa distance par rapport à la cible défendue, puis calcule un plan de tir. L'appareil atténue ensuite l'onde de choc par réflexion, réfraction, dispersion, absorption et transfert de quantité de mouvement.</RimatomicsShieldGenerator.description>
+
+  <!-- EN: Adjustable Radius -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <RimatomicsShieldGenerator.comps.CompUpgradable.upgrades.0.stats.0>Rayon réglable</RimatomicsShieldGenerator.comps.CompUpgradable.upgrades.0.stats.0>
+
+  <!-- EN: Shield capacity +10% -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <RimatomicsShieldGenerator.comps.CompUpgradable.upgrades.0.stats.1>Capacité du bouclier +10 %</RimatomicsShieldGenerator.comps.CompUpgradable.upgrades.0.stats.1>
+
+  <!-- EN: Charging rate +15% -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <RimatomicsShieldGenerator.comps.CompUpgradable.upgrades.0.stats.2>Vitesse de charge +15 %</RimatomicsShieldGenerator.comps.CompUpgradable.upgrades.0.stats.2>
+
+  <!-- EN: Power to charge +30% -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <RimatomicsShieldGenerator.comps.CompUpgradable.upgrades.0.stats.3>Énergie de charge +30 %</RimatomicsShieldGenerator.comps.CompUpgradable.upgrades.0.stats.3>
+
+</LanguageData>

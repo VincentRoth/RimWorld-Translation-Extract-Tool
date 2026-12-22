@@ -1,0 +1,108 @@
+﻿Mod : Dubs Rimatomics [dubwise.rimatomics]  — version jeu 1.7
+Entrées defs : 761, Keyed : 294
+Note : Defs du mod : 761 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French, French) : 765 clés defs + 297 Keyed. Couverture des textes extraits : 925/1055 (88 %) ; défs probablement couvertes par d'anciennes clés indexées : 30 ; manquantes : 100.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   226  ThingDef
+   196  Rimatomics.ResearchStepDef
+   112  Rimatomics.RimatomicResearchDef
+    56  HediffDef
+    39  WorkGiverDef
+    20  Rimatomics.RimatomicsFailureDef
+    16  Rimatomics.DubsModOptions
+    12  DamageDef
+    12  JobDef
+    12  RecipeDef
+    12  SpecialThingFilterDef
+     7  ThingCategoryDef
+     6  GameConditionDef
+     6  StatDef
+     6  IncidentDef
+     6  WorldObjectDef
+     5  WorkTypeDef
+     4  ResearchProjectDef
+     2  DesignationCategoryDef
+     2  MainButtonDef
+     2  ThoughtDef
+     1  ResearchTabDef
+     1  TraderKindDef
+
+== Traduction déjà fournie par le mod ==
+  Le mod embarque déjà une traduction (French, French) : 765 clés defs + 297 Keyed. Couverture des textes extraits : 925/1055 (88 %) ; défs probablement couvertes par d'anciennes clés indexées : 30 ; manquantes : 100.
+  Anciennes clés indexées dans la traduction du mod : 74 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
+  Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 90
+    ~ Administer_PotassiumIodide.jobString
+    ~ Administer_PotassiumIodide.label
+    ~ Architect_Rimatomics.description
+    ~ Architect_Rimatomics.label
+    ~ CHEMSCUDIncoming.label
+    ~ Make_ALC.description
+    ~ Make_ALC.jobString
+    ~ Make_ALC.label
+    ~ Make_Apparel_MoppMaskDesert.description
+    ~ Make_Apparel_MoppMaskDesert.jobString
+    ~ Make_Apparel_MoppMaskDesert.label
+    ~ Make_Apparel_MoppMaskSnow.description
+    ~ Make_Apparel_MoppMaskSnow.jobString
+    ~ Make_Apparel_MoppMaskSnow.label
+    ~ Make_Apparel_MoppMaskWoodland.description
+    ~ Make_Apparel_MoppMaskWoodland.jobString
+    ~ Make_Apparel_MoppMaskWoodland.label
+    ~ Make_Apparel_MoppSuitDesert.description
+    ~ Make_Apparel_MoppSuitDesert.jobString
+    ~ Make_Apparel_MoppSuitDesert.label
+    ~ Make_Apparel_MoppSuitSnow.description
+    ~ Make_Apparel_MoppSuitSnow.jobString
+    ~ Make_Apparel_MoppSuitSnow.label
+    ~ Make_Apparel_MoppSuitWoodland.description
+    ~ Make_Apparel_MoppSuitWoodland.jobString
+    ~ Make_Apparel_MoppSuitWoodland.label
+    ~ Make_Apparel_RadiationMask.description
+    ~ Make_Apparel_RadiationMask.jobString
+    ~ Make_Apparel_RadiationMask.label
+    ~ Make_Apparel_RadiationSuit.description
+  Entrées extraites sans traduction dans le mod : 100 defs, 0 Keyed
+       32  Rimatomics.RimatomicResearchDef  ex: RadSuits.ProjTypeLabel
+       25  ThingDef  ex: coolingPipeHidden.label
+       16  HediffDef  ex: PotassiumIodide.labelNoun
+       11  Rimatomics.DubsModOptions  ex: RimatomicsTraderCooldown.label
+        5  WorkTypeDef  ex: NuclearWork.labelShort
+        4  Rimatomics.ResearchStepDef  ex: EnergyShields1.label
+        4  SpecialThingFilterDef  ex: NuclearFuelNew.label
+        3  RecipeDef  ex: DismantleWarhead.label
+  Entrées dont la clé exacte manque mais que d'anciennes clés indexées couvrent peut-être : 30
+    ? RectalCoring.stages.extreme.label
+    ? Exsanguination.stages.extreme.label
+    ? FatalRad.stages.initial.label
+    ? FatalRad.stages.advanced.label
+    ? FatalRad.stages.near_death.label
+    ? FatalRad.stages.dead.label
+    ? RimatomicsRadiation.stages.initialhidden.label
+    ? RimatomicsRadiation.stages.initial.label
+    ? RimatomicsRadiation.stages.minor.label
+    ? RimatomicsRadiation.stages.moderate.label
+    ? RimatomicsRadiation.stages.serious.label
+    ? RimatomicsRadiation.stages.extreme.label
+    ? RadiationIncurable.stages.initialhidden.label
+    ? RadiationIncurable.stages.initial.label
+    ? RadiationIncurable.stages.minor.label
+    ? RadiationIncurable.stages.moderate.label
+    ? RadiationIncurable.stages.serious.label
+    ? RadiationIncurable.stages.extreme.label
+    ? RadiationMechanoid.stages.initialhidden.label
+    ? RadiationMechanoid.stages.initial.label
+
+== Champs texte non marqués ignorés (top 40) ==
+      90  DubsModOption.label
+      78  SubSoundDef.name
+      54  RimatomicResearchDef.previewImageURL
+      40  ResearchStepDef.GatherDataFor
+      32  RimatomicResearchDef.Screenshot
+      12  SpecialThingFilterDef.saveKey
+       8  SkyfallerProperties.shadow
+       2  RobotFilterDef.RobotBodyDefs
+       2  MainButtonDef.iconPath
+       2  BuildingProperties.storageGroupTag

@@ -1,0 +1,1078 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Allow New Fuel -->
+  <nuclearFuelAllowNew>Autoriser le combustible neuf</nuclearFuelAllowNew>
+
+  <!-- EN: Allow Used Fuel -->
+  <nuclearFuelAllowUsed>Autoriser le combustible usé</nuclearFuelAllowUsed>
+
+  <!-- EN: Weapon rank icons -->
+  <Weaponrankicons>Icônes de grade des armes</Weaponrankicons>
+
+  <!-- EN: Show veteran rank icons on energy weapons when zoomed in. -->
+  <!-- Contexte: Description / infobulle -->
+  <WeaponrankiconsDesc>Affiche une petite icône de grade sur les armes à énergie vétéranes en vue rapprochée</WeaponrankiconsDesc>
+
+  <!-- EN: Show research button -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <Showresearchbutton>Afficher le bouton de recherche</Showresearchbutton>
+
+  <!-- EN: Add a Rimatomics research button to the main tabs. If disabled, you can still open it from the research bench tab. -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~142 car. (EN: 107) max=142 -->
+  <ShowresearchbuttonDesc>Ajoute un bouton de recherche Rimatomics aux onglets principaux. Sinon, la recherche s'ouvre depuis l'onglet du poste de recherche</ShowresearchbuttonDesc>
+
+  <!-- EN: Manned reactor console -->
+  <Mannedreactorconsole>Console de réacteur occupée</Mannedreactorconsole>
+
+  <!-- EN: Require a pawn to man reactor consoles to open the control window. If disabled, the window can be opened via a button. -->
+  <!-- Contexte: Description / infobulle -->
+  <MannedreactorconsoleDesc>Un colon doit occuper la console de réacteur pour ouvrir la fenêtre de contrôle. Sinon, elle s'ouvre avec un bouton</MannedreactorconsoleDesc>
+
+  <!-- EN: Threat Detection -->
+  <ThreatDetectionToggle>Détection des menaces</ThreatDetectionToggle>
+
+  <!-- EN: Toggle threat detection mode. -->
+  <!-- Contexte: Description / infobulle -->
+  <ThreatDetectionToggleDesc>Active ou désactive la détection des menaces</ThreatDetectionToggleDesc>
+
+  <!-- EN: Multiple cores set to {0}, each core must have a unique ID for auto-throttle to engage -->
+  <!-- Conserver tels quels : {0} -->
+  <AutothrotIDCount>Plusieurs cœurs ont l'ID {0} : chaque cœur doit avoir un ID unique pour activer la régulation automatique</AutothrotIDCount>
+
+  <!-- EN: Auto-throttle engaged for {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AutothrotOn>Régulation automatique activée pour {0}</AutothrotOn>
+
+  <!-- EN: Auto-throttle disengaged for {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AutothrotOff>Régulation automatique désactivée pour {0}</AutothrotOff>
+
+  <!-- EN: Power net excess must be within 5000 W of the auto-throttle band ({0} to {1}) to engage. -->
+  <AutothrotRange>Le surplus du réseau électrique doit être à moins de 5000 W de la plage de régulation automatique ({0} à {1}) pour l'activer.</AutothrotRange>
+
+  <!-- EN: Engage auto-throttle.\n\nAutomatically adjusts flux to keep the excess between {0} and {1} on every power net this reactor feeds through its transformers. -->
+  <!-- Contexte: Infobulle -->
+  <AutothrotTip>Activer la régulation automatique.\n\nAjuste automatiquement le flux pour maintenir le surplus entre {0} et {1} sur chaque réseau électrique que ce réacteur alimente par ses transformateurs.</AutothrotTip>
+
+  <!-- EN: Reactor and console IDs do not match. Each reactor needs its own console with a unique ID for auto-throttle. -->
+  <CoreIdMismatch>Les ID du réacteur et de la console ne correspondent pas : chaque cœur a besoin de sa propre console, avec un ID unique, pour la régulation automatique</CoreIdMismatch>
+
+  <!-- EN: {0} Fuel Life -->
+  <!-- Conserver tels quels : {0} -->
+  <FuelLifeRange>Durée de vie du combustible : {0}</FuelLifeRange>
+
+  <!-- EN: Loading -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <PoolLoading>Chargement</PoolLoading>
+
+  <!-- EN: Unloading -->
+  <PoolUnloading>Déchargement</PoolUnloading>
+
+  <!-- EN: Remove all spent fuel -->
+  <Designateremoveallspent>Retirer tout le combustible usé</Designateremoveallspent>
+
+  <!-- EN: Remove all fuel -->
+  <Designateremoveall>Retirer tout le combustible</Designateremoveall>
+
+  <!-- EN: Remove all processable fuel -->
+  <Designateremoveallprocessable>Retirer tout le combustible retraitable</Designateremoveallprocessable>
+
+  <!-- EN: Install fuel into all slots -->
+  <Designateinstallall>Charger tous les emplacements</Designateinstallall>
+
+  <!-- EN: Clear all designations -->
+  <Clearalldesignations>Effacer toutes les désignations</Clearalldesignations>
+
+  <!-- EN: If Preemptive Strike is active, its Sky Object Detection research must be completed before ATOM can detect incoming drop pods. Scramblers will still operate normally. -->
+  <MissingPESUpgrades>Si Preemptive Strike est actif, sa recherche sur la détection des objets aériens doit être terminée pour que l'ATOM détecte les capsules de largage en approche. Les brouilleurs fonctionnent quand même normalement.</MissingPESUpgrades>
+
+  <!-- EN: Reactor Alert! -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <ReactorAlert>Alerte réacteur !</ReactorAlert>
+
+  <!-- EN: Tactical Launch -->
+  <ShortRangeStratLaunch>Lancement tactique</ShortRangeStratLaunch>
+
+  <!-- EN: Launch a tactical missile strike on this map. -->
+  <!-- Contexte: Description / infobulle -->
+  <ShortRangeStratLaunchDesc>Lance un missile sur cette carte</ShortRangeStratLaunchDesc>
+
+  <!-- EN: Strategic Launch -->
+  <LongRangeStratLaunch>Lancement stratégique</LongRangeStratLaunch>
+
+  <!-- EN: Launch a strategic missile strike anywhere on this planet. -->
+  <!-- Contexte: Description / infobulle -->
+  <LongRangeStratLaunchDesc>Lance un missile sur une cible, n'importe où sur la planète</LongRangeStratLaunchDesc>
+
+  <!-- EN: High Yield -->
+  <HighYieldWarhead>Forte puissance</HighYieldWarhead>
+
+  <!-- EN: Launches high-yield warheads that cause a catastrophic blast over a huge area. Expect widespread destruction—only deep mountain bunkers are likely to offer meaningful protection. -->
+  <!-- Contexte: Description / infobulle -->
+  <HighYieldWarheadDesc>Lance des ogives de forte puissance, dont l'explosion catastrophique couvre une zone immense. Attendez-vous à des destructions massives : seuls les bunkers creusés profondément dans la montagne offriront une réelle protection.</HighYieldWarheadDesc>
+
+  <!-- EN: Low Yield -->
+  <LowYieldWarhead>Faible puissance</LowYieldWarhead>
+
+  <!-- EN: Launches low-yield warheads for a smaller, tactical blast with reduced collateral damage. -->
+  <!-- Contexte: Description / infobulle -->
+  <LowYieldWarheadDesc>Lance des ogives de faible puissance, pour une petite explosion tactique</LowYieldWarheadDesc>
+
+  <!-- EN: Toggle Valve -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.rimefeller) : à relire -->
+  <RimatomicsValveLabel>Actionner la vanne</RimatomicsValveLabel>
+
+  <!-- EN: Toggle the valve open or closed -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.rimefeller) : à relire -->
+  <RimatomicsValveLabelDesc>Ouvre ou ferme la vanne</RimatomicsValveLabelDesc>
+
+  <!-- EN: Flare SCRAM -->
+  <FlareScram>SCRAM sur éruption</FlareScram>
+
+  <!-- EN: SCRAM the reactor during solar flares -->
+  <!-- Contexte: Description / infobulle -->
+  <FlareScramDesc>Déclenche l'arrêt d'urgence (SCRAM) du réacteur pendant les éruptions solaires</FlareScramDesc>
+
+  <!-- EN: Target All Shells -->
+  <TargetAllShells>Viser tous les obus</TargetAllShells>
+
+  <!-- EN: Target Enemy Shells -->
+  <TargetEnemyShells>Viser les obus ennemis</TargetEnemyShells>
+
+  <!-- EN: Threat Detection -->
+  <ThreatDetection>Détection des menaces</ThreatDetection>
+
+  <!-- EN: Next Step: -->
+  <NextResearchStep>Étape suivante :</NextResearchStep>
+
+  <!-- EN: A reactor cooling building is running at low capacity\n\nTowers need to be unroofed, water coolers need enough surface water, if you are using bad hygiene link mode make sure cooling towers are filled with water -->
+  <!-- Contexte: Description / infobulle -->
+  <Rimatomics.LowCoolingCapacityDesc>Un système de refroidissement du réacteur fonctionne à capacité réduite.\n\nLes tours ne doivent pas être sous un toit et les refroidisseurs à eau ont besoin d'assez d'eau en surface. Si vous utilisez la liaison avec Bad Hygiene, vérifiez que les tours de refroidissement sont remplies d'eau.</Rimatomics.LowCoolingCapacityDesc>
+
+  <!-- EN: Low Reactor Cooling -->
+  <Rimatomics.LowCoolingCapacity>Refroidissement du réacteur faible</Rimatomics.LowCoolingCapacity>
+
+  <!-- EN: Core needs turbine -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <AlertNeedsTurbine>Cœur sans turbine</AlertNeedsTurbine>
+
+  <!-- EN: A reactor needs to be connected to a turbine, failure to do so may result in overheating and meltdown -->
+  <!-- Contexte: Description / infobulle -->
+  <AlertNeedsTurbineDesc>Un réacteur doit être raccordé à une turbine, sinon il risque la surchauffe et la fusion</AlertNeedsTurbineDesc>
+
+  <!-- EN: Turbine needs cooling -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <AlertNeedsCooling>Turbine sans refroidissement</AlertNeedsCooling>
+
+  <!-- EN: A turbine needs to be connected to a cooling system, failure to do so may result in overheating and meltdown -->
+  <!-- Contexte: Description / infobulle -->
+  <AlertNeedsCoolingDesc>Une turbine doit être raccordée à un système de refroidissement, sinon le réacteur risque la surchauffe et la fusion</AlertNeedsCoolingDesc>
+
+  <!-- EN: Core Melt -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <AlertCoreMelt>Fusion du cœur</AlertCoreMelt>
+
+  <!-- EN: A reactor is suffering a core melt incident, evacuate immediately -->
+  <!-- Contexte: Description / infobulle -->
+  <AlertCoreMeltDesc>Le cœur d'un réacteur est en train de fondre, évacuez immédiatement</AlertCoreMeltDesc>
+
+  <!-- EN: Reactor Temp -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <AlertCoreOverheat>Surchauffe du réacteur</AlertCoreOverheat>
+
+  <!-- EN: A reactor is being damaged due to overheating -->
+  <!-- Contexte: Description / infobulle -->
+  <AlertCoreOverheatDesc>Une surchauffe est en train d'endommager un réacteur</AlertCoreOverheatDesc>
+
+  <!-- EN: Cracked Core -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <AlertCracked>Cœur fissuré</AlertCracked>
+
+  <!-- EN: Stress from running the core at high temperatures for a long period of time has caused the core to crack, it will need to be deconstructed and rebuilt or it will continue to emit lethal radiation, produce less power and damage the fuel rods. -->
+  <!-- Contexte: Description / infobulle -->
+  <AlertCrackedDesc>Un fonctionnement prolongé à haute température a fissuré le cœur. Il faut le déconstruire et le reconstruire, sinon il continuera à émettre des radiations mortelles, à produire moins d'énergie et à endommager les barres de combustible.</AlertCrackedDesc>
+
+  <!-- EN:     ::CRACKED FUEL:: -->
+  <!-- Espaces à conserver : 4 espaces au début (texte assemblé par le code) -->
+  <CRACKEDFUEL>    ::COMBUSTIBLE FISSURÉ::</CRACKEDFUEL>
+
+  <!-- EN:     ::NO COOLING:: -->
+  <!-- Espaces à conserver : 4 espaces au début (texte assemblé par le code) -->
+  <NOCOOLING>    ::AUCUN REFROIDISSEMENT::</NOCOOLING>
+
+  <!-- EN:     ::OVERHEATING:: {0} -->
+  <!-- Espaces à conserver : 4 espaces au début (texte assemblé par le code) -->
+  <!-- Conserver tels quels : {0} -->
+  <OVERHEATING>    ::SURCHAUFFE:: {0}</OVERHEATING>
+
+  <!-- EN:     ::CORE MELT IMMINENT:: -->
+  <!-- Espaces à conserver : 4 espaces au début (texte assemblé par le code) -->
+  <COREMELT>    ::FUSION DU CŒUR IMMINENTE::</COREMELT>
+
+  <!-- EN:     ::EVACUATE:: -->
+  <!-- Espaces à conserver : 4 espaces au début (texte assemblé par le code) -->
+  <EVACUATE>    ::ÉVACUEZ::</EVACUATE>
+
+  <!-- EN:     ::CONTROL RODS JAMMED:: -->
+  <!-- Espaces à conserver : 4 espaces au début (texte assemblé par le code) -->
+  <CONTROLRODJAM>    ::BARRES DE CONTRÔLE BLOQUÉES::</CONTROLRODJAM>
+
+  <!-- EN: Reactor Alerts: -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <ReactorAlerts>Alertes du réacteur :</ReactorAlerts>
+
+  <!-- EN:     ::RADIATION LEAK:: -->
+  <!-- Espaces à conserver : 4 espaces au début (texte assemblé par le code) -->
+  <RADIATIONLEAK>    ::FUITE DE RADIATIONS::</RADIATIONLEAK>
+
+  <!-- EN:     ::RADIATION IN SYSTEM:: -->
+  <!-- Espaces à conserver : 4 espaces au début (texte assemblé par le code) -->
+  <RADIATIONLEAKSYSTEM>    ::RADIATIONS DANS LE CIRCUIT::</RADIATIONLEAKSYSTEM>
+
+  <!-- EN: Enemy drop pods scrambled by TACS -->
+  <PodsScrambledOK>Capsules de largage ennemies brouillées par le TACS</PodsScrambledOK>
+
+  <!-- EN: Enemy drop pod guidance systems were scrambled by TACS using a {0} kW pulse. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <PodsScrambledDesc>Le TACS a brouillé le guidage des capsules de largage ennemies avec une impulsion de {0} kW</PodsScrambledDesc>
+
+  <!-- EN: Failed to scramble enemy drop pods -->
+  <PodsScrambledFail>Échec du brouillage des capsules de largage ennemies</PodsScrambledFail>
+
+  <!-- EN: The {0} kW pulse required to scramble this raid was not available. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <PodsScrambledFailDesc>L'impulsion de {0} kW nécessaire pour brouiller ce raid n'était pas disponible</PodsScrambledFailDesc>
+
+  <!-- EN: Scramble Drop Pods -->
+  <ScrambleDropPods>Brouiller les capsules de largage</ScrambleDropPods>
+
+  <!-- EN: Prevent raiders from landing near the center of the map by using a large energy pulse from connected PPCs to scramble incoming drop pod guidance systems. -->
+  <!-- Contexte: Description / infobulle -->
+  <ScrambleDropPodsDesc>Empêche les pillards d'atterrir au centre de la carte : une puissante impulsion des PPC raccordés brouille le guidage des capsules de largage en approche</ScrambleDropPodsDesc>
+
+  <!-- EN: Temperature\n\nHigh temperatures can damage the core and crack fuel rods. If the core reaches 0 HP at or above normal operating temperature, it will explode. -->
+  <!-- Contexte: Infobulle -->
+  <TemperatureTip>Température\n\nUne température élevée peut endommager le cœur et fissurer le combustible. Si les points de vie du cœur tombent à 0 alors qu'il est à sa température normale de fonctionnement ou au-dessus, il explose</TemperatureTip>
+
+  <!-- EN: Fuel\n\nTotal fuel loaded in the core. Adjacent fuel rods chain-react, producing more power.\nFuel output decreases over time until the rod is spent. -->
+  <!-- Contexte: Infobulle -->
+  <FuelTip>Combustible\n\nLa quantité totale de combustible dans le cœur. Les barres placées côte à côte réagissent en chaîne et produisent plus d'énergie.\nLe combustible produit de moins en moins d'énergie, jusqu'à être usé</FuelTip>
+
+  <!-- EN: Cooling\n\nCooling capacity currently in use. If the gauge turns red, add cooling or reduce power output. -->
+  <!-- Contexte: Infobulle -->
+  <CoolingTip>Refroidissement\n\nLa part utilisée de votre capacité de refroidissement. Si la jauge devient rouge, ajoutez du refroidissement ou réduisez la puissance</CoolingTip>
+
+  <!-- EN: Turbine\n\nTurbine capacity currently in use. If the gauge turns red, add turbines or reduce power output.\n\nTurbines also require transformers to distribute power to standard power nets. -->
+  <!-- Contexte: Infobulle -->
+  <TurbineTip>Turbine\n\nLa part utilisée de la capacité de vos turbines. Si la jauge devient rouge, ajoutez des turbines ou réduisez la puissance\n\nIl faut aussi assez de transformateurs pour distribuer le courant des turbines aux réseaux électriques ordinaires</TurbineTip>
+
+  <!-- EN: Power\n\nRaw reactor output. This does not include how much power is actually delivered through turbines and transformers. -->
+  <!-- Contexte: Infobulle -->
+  <PowerTip>Puissance\n\nLa puissance totale produite par le réacteur, sans tenir compte de ce que les turbines et les transformateurs fournissent réellement</PowerTip>
+
+  <!-- EN: Radiation\n\nA damaged core emits radiation. Radiation output increases as core integrity decreases. -->
+  <!-- Contexte: Infobulle -->
+  <RadiationTip>Radiations\n\nUn cœur endommagé émet des radiations, d'autant plus que les dégâts sont importants</RadiationTip>
+
+  <!-- EN: Not Built -->
+  <CoreNotBuilt>Non construit</CoreNotBuilt>
+
+  <!-- EN: Drag to increase flux level to produce more power -->
+  <Dragtoincreasefluxlevel>Faites glisser pour augmenter le flux et produire plus d'énergie</Dragtoincreasefluxlevel>
+
+  <!-- EN: MOX -->
+  <MOX>MOX</MOX>
+
+  <!-- EN: Used -->
+  <!-- FR du jeu de base : {0} utilisé -->
+  <Used>Usé</Used>
+
+  <!-- EN: ABORT -->
+  <AbortTest>ANNULER</AbortTest>
+
+  <!-- EN: SCRAM -->
+  <reactorSCRAM>SCRAM</reactorSCRAM>
+
+  <!-- EN: START -->
+  <reactorSTART>DÉMARRER</reactorSTART>
+
+  <!-- EN: Breeder Test -->
+  <BreederTest>Test de surgénération</BreederTest>
+
+  <!-- EN: Install all -->
+  <InstallAll>Tout charger</InstallAll>
+
+  <!-- EN: Shutdown and Cold -->
+  <ShutdownCold>À l'arrêt et froid</ShutdownCold>
+
+  <!-- EN: Starting up -->
+  <StartingUp>Démarrage</StartingUp>
+
+  <!-- EN: Shutting down -->
+  <ShuttingDown>Arrêt en cours</ShuttingDown>
+
+  <!-- EN: Active -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <RimatomActive>Actif</RimatomActive>
+
+  <!-- EN: ID: {0}\nStatus: {1}\nMax power: {2}W\nConversion ratio: {3}\n\n{4} -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} -->
+  <ReactorBreakdown>ID : {0}\nÉtat : {1}\nPuissance max. : {2} W\nTaux de conversion : {3}\n\n{4}</ReactorBreakdown>
+
+  <!-- EN: Estimated Life: {0}\nMax Power: {1}W\nCurrent Power: {2}W\nFuel Life: {3}\nPu Yield: {4} -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} -->
+  <SlotBreakdown>Durée de vie estimée : {0}\nPuissance max. : {1} W\nPuissance actuelle : {2} W\nVie du combustible : {3}\nPu obtenu : {4}</SlotBreakdown>
+
+  <!-- EN: Monitor all reactors on this network -->
+  <!-- Contexte: Description / infobulle -->
+  <cycleScreensDesc>Surveille tous les réacteurs de ce réseau</cycleScreensDesc>
+
+  <!-- EN: Monitor All -->
+  <cycleScreens>Tout surveiller</cycleScreens>
+
+  <!-- EN: Auto Scram -->
+  <AutoScram>SCRAM automatique</AutoScram>
+
+  <!-- EN: SCRAM the reactor core when the temperature reaches unsafe levels, or a solar flare is detected -->
+  <!-- Contexte: Description / infobulle -->
+  <AutoScramDesc>Déclenche l'arrêt d'urgence (SCRAM) du réacteur quand la température devient dangereuse ou qu'une éruption solaire est détectée</AutoScramDesc>
+
+  <!-- EN: A solar flare has triggered a reactor SCRAM -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <FlareSCRAMletterText>Une éruption solaire a déclenché l'arrêt d'urgence (SCRAM) d'un réacteur</FlareSCRAMletterText>
+
+  <!-- EN: Unsafe core temperature has triggered a reactor SCRAM -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <SCRAMletterText>Une température dangereuse du cœur a déclenché l'arrêt d'urgence (SCRAM) d'un réacteur</SCRAMletterText>
+
+  <!-- EN: Requires Intellectual 8 -->
+  <CantUseReactorConsole>Nécessite 8 en intellect</CantUseReactorConsole>
+
+  <!-- EN: Progress: {0} {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <ProcessingProgress>Progression : {0} {1}</ProcessingProgress>
+
+  <!-- EN: Contains {0}/{1} nuclear fuel. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <ContainsFuel>Contient {0} / {1} de combustible nucléaire.</ContainsFuel>
+
+  <!-- EN: Contains {0}/{1} chemfuel. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <ContainsChemfuel>Contient {0} / {1} de chemfuel.</ContainsChemfuel>
+
+  <!-- EN: Spent fuel only -->
+  <critSpentfuelonly>Combustible usé seulement</critSpentfuelonly>
+
+  <!-- EN: Any fuel -->
+  <critAnyfuel>Tout combustible</critAnyfuel>
+
+  <!-- EN: Progress: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vgeneticse) : à relire -->
+  <critProg>Progression : {0}</critProg>
+
+  <!-- EN: Processing complete, remove material -->
+  <critRemovePlutonium>Extraction terminée, retirez la matière</critRemovePlutonium>
+
+  <!-- EN: Can be reprocessed -->
+  <critEnouPU>Peut être retraité</critEnouPU>
+
+  <!-- EN: No chemfuel available -->
+  <NoChemfuel>Pas de chemfuel</NoChemfuel>
+
+  <!-- EN:   Bonus: Cooldown -{0}% -->
+  <!-- Espaces à conserver : 2 espaces au début (texte assemblé par le code) -->
+  <!-- Conserver tels quels : {0} -->
+  <VeteranBonus>  Bonus : temps de recharge -{0} %</VeteranBonus>
+
+  <!-- EN: an unknown force -->
+  <AnUnknownForce>une force inconnue</AnUnknownForce>
+
+  <!-- EN: via land -->
+  <ATOMattackGround>par voie terrestre</ATOMattackGround>
+
+  <!-- EN: via drop pods -->
+  <ATOMattackPods>en capsules de largage</ATOMattackPods>
+
+  <!-- EN: Threat Detected! -->
+  <ATOMdetection>Menace détectée !</ATOMdetection>
+
+  <!-- EN: The TACS has detected a possible threat, it is estimated that {0} will attack {1} in approximately {2} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <ATOMdetectionDesc>Le TACS a détecté une menace possible : {0} devrait attaquer {1} dans environ {2}</ATOMdetectionDesc>
+
+  <!-- EN: SCAD HP: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <ScadLivesMatter>État du SCAD : {0}</ScadLivesMatter>
+
+  <!-- EN: Detonating... -->
+  <Detonating>Détonation...</Detonating>
+
+  <!-- EN: Kills: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : zipender.shadowslavepsycasts) : à relire -->
+  <KillCounter>Tués : {0}</KillCounter>
+
+  <!-- EN: Loaded: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <energyWepLoadedShell>Chargé : {0}</energyWepLoadedShell>
+
+  <!-- EN: Cannot target your own map. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <MessageRailgunCantTargetMyMap>Impossible de viser votre propre carte.</MessageRailgunCantTargetMyMap>
+
+  <!-- EN: Needs TACS -->
+  <needsRadar>Nécessite un TACS</needsRadar>
+
+  <!-- EN: Requires a manned SACS weapon console -->
+  <ICBMNeedConsole>Nécessite une console d'armes SACS occupée</ICBMNeedConsole>
+
+  <!-- EN: A missile is required for launch -->
+  <ICBMNeedMissile>Il faut un missile pour le lancement</ICBMNeedMissile>
+
+  <!-- EN: Already Launching -->
+  <ICBMAlreadyLaunching>Lancement déjà en cours</ICBMAlreadyLaunching>
+
+  <!-- EN: Target not within range -->
+  <MissileRangeBad>Cible hors de portée</MissileRangeBad>
+
+  <!-- EN: Missile target is not valid -->
+  <MissileTargetInvalid>Cible du missile non valide</MissileTargetInvalid>
+
+  <!-- EN: Requires a manned weapons console -->
+  <EnergyWeaponNeedsMannedConsole>Nécessite une console d'armes occupée</EnergyWeaponNeedsMannedConsole>
+
+  <!-- EN: Weapons console connection required -->
+  <EnergyWeaponNeedConsole>Doit être relié à une console d'armes</EnergyWeaponNeedConsole>
+
+  <!-- EN: Missing Pulsed Power Capacitor -->
+  <MissingPPC>Condensateur à impulsions (PPC) manquant</MissingPPC>
+
+  <!-- EN: Pulse: {0} Wd / Damage: {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <PulseSize>Impulsion : {0} Wj / Dégâts : {1}</PulseSize>
+
+  <!-- EN: Fire Mission -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <critCommandFireMission>Mission de tir</critCommandFireMission>
+
+  <!-- EN: Long-range artillery shot. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <critCommandFireMissionDesc>Tir d'artillerie à longue portée</critCommandFireMissionDesc>
+
+  <!-- EN: The enemy faction {0} is preparing to launch a missile attack from a nearby base. You have {1} days before launch. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <criticbmAttack>La faction ennemie {0} se prépare à lancer un missile depuis une base proche. Il vous reste {1} jours avant le lancement.</criticbmAttack>
+
+  <!-- EN: Magazine: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <critMagazine>Magasin : {0}</critMagazine>
+
+  <!-- EN: No Sabot ammunition -->
+  <critNoSabotRounds>Pas d'obus à sabot</critNoSabotRounds>
+
+  <!-- EN: Requires part: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <SiloMissingPart>Pièce nécessaire : {0}</SiloMissingPart>
+
+  <!-- EN: The bomb has detonated -->
+  <critBombDet>La bombe a explosé</critBombDet>
+
+  <!-- EN: The bomb detonated and the {0} has been destroyed -->
+  <!-- Conserver tels quels : {0} -->
+  <critBombDetFac>La bombe a explosé. Lieu détruit : {0}</critBombDetFac>
+
+  <!-- EN: Set Camo -->
+  <SetCamoMode>Choisir le camouflage</SetCamoMode>
+
+  <!-- EN: Countdown: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <critCountdown>Compte à rebours : {0}</critCountdown>
+
+  <!-- EN: Arm -->
+  <!-- Auto (mémoire de traduction, autre mod : mortis.apexmechanoids) : à relire -->
+  <critArm>Armer</critArm>
+
+  <!-- EN: Map not generated. Send colonists to scout the area first. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <MessageRailgunNeedsMap>Carte non générée, envoyez d'abord des colons en reconnaissance</MessageRailgunNeedsMap>
+
+  <!-- EN: Target is not valid -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <MessageRailgunTargetInvalid>Cible non valide</MessageRailgunTargetInvalid>
+
+  <!-- EN: Next Part: {0}, {1} Needed -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <NextPart>Pièce suivante : {0}, il en faut {1}</NextPart>
+
+  <!-- EN: Silo Full -->
+  <SiloFull>Silo plein</SiloFull>
+
+  <!-- EN: Missiles: {0}/{1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <SiloMagazine>Missiles : {0}/{1}</SiloMagazine>
+
+  <!-- EN: Missile launch ready -->
+  <ICBMReady>Missile prêt au lancement</ICBMReady>
+
+  <!-- EN: Shoot down our own mortar shells for data gathering. -->
+  <TestFireHELSOnOwnShells>Abat nos propres obus de mortier pour recueillir des données.</TestFireHELSOnOwnShells>
+
+  <!-- EN: Open target tracking display -->
+  <OpenRadar>Ouvrir l'écran de suivi des cibles</OpenRadar>
+
+  <!-- EN: No sabot rounds to extract -->
+  <NoSabotToExtract>Aucun obus à sabot à retirer</NoSabotToExtract>
+
+  <!-- EN: Abort Launch -->
+  <CancelICBMLaunch>Annuler le lancement</CancelICBMLaunch>
+
+  <!-- EN: Abort Launch -->
+  <!-- Contexte: Description / infobulle -->
+  <CancelICBMLaunchDesc>Annule le lancement</CancelICBMLaunchDesc>
+
+  <!-- EN: Missile launch aborted -->
+  <ICBMLaunchCancelled>Lancement du missile annulé</ICBMLaunchCancelled>
+
+  <!-- EN: Uptime: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <ReactorUptime>En marche depuis : {0}</ReactorUptime>
+
+  <!-- EN: Pu: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PuCreated>Pu : {0}</PuCreated>
+
+  <!-- EN: Cracked! -->
+  <fuelCracked>Fissuré !</fuelCracked>
+
+  <!-- EN: Manage -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <Managefuel>Gérer</Managefuel>
+
+  <!-- EN: Blocked: Roofed -->
+  <RoofedTower>Tour bloquée par un toit</RoofedTower>
+
+  <!-- EN: RPM: {0} ({1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TurbineRPM>Tr/min : {0} ({1})</TurbineRPM>
+
+  <!-- EN: Rimatomics trade ship ready in {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <TradeShipWait>Vaisseau marchand Rimatomics disponible dans {0}</TradeShipWait>
+
+  <!-- EN: Set ID -->
+  <critsetid>Définir l'ID</critsetid>
+
+  <!-- EN: Cooling share: {0} across {1} turbines -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <critCoolingCapShare>Part du refroidissement : {0} pour {1} turbine(s)</critCoolingCapShare>
+
+  <!-- EN: Hot Load -->
+  <BreederHotLoading>Chargement à chaud</BreederHotLoading>
+
+  <!-- EN: Allow fuel to be changed while the core is running -->
+  <!-- Contexte: Description / infobulle -->
+  <BreederHotLoadingDesc>Permet de changer le combustible pendant que le cœur fonctionne</BreederHotLoadingDesc>
+
+  <!-- EN: Control Rods -->
+  <ControlRod>Barres de contrôle</ControlRod>
+
+  <!-- EN: \nCRACKED! Remove Now -->
+  <crackedRemoveNow>\nFISSURÉ ! À retirer d'urgence</crackedRemoveNow>
+
+  <!-- EN: Core Temp: {0}C -->
+  <!-- Conserver tels quels : {0} -->
+  <critCoreTemp>Temp. du cœur : {0} °C</critCoreTemp>
+
+  <!-- EN: Energy: {0} kW -->
+  <!-- Conserver tels quels : {0} -->
+  <critCoreEnergy>Énergie : {0} kW</critCoreEnergy>
+
+  <!-- EN: Cooling: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <critCoreCooling>Refroidissement : {0}</critCoreCooling>
+
+  <!-- EN: Neutron Flux: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <critCoreFlux>Flux de neutrons : {0}</critCoreFlux>
+
+  <!-- EN: Return temperature and neutron flux to base values. The core remains powered. -->
+  <!-- Contexte: Description / infobulle -->
+  <critscramDesc>Ramène la température et le flux de neutrons à leur niveau de base, mais laisse le cœur allumé</critscramDesc>
+
+  <!-- EN: Startup -->
+  <critStartup>Démarrer</critStartup>
+
+  <!-- EN: Shutdown -->
+  <!-- Auto (mémoire de traduction, autre mod : brrainz.cameraplus) : à relire -->
+  <critShutdown>Arrêter</critShutdown>
+
+  <!-- EN: Starts the core, allowing temperatures and flux levels to rise -->
+  <!-- Contexte: Description / infobulle -->
+  <critStartupDesc>Démarre le cœur : la température et le flux peuvent monter</critStartupDesc>
+
+  <!-- EN: Shut down the core. It remains powered but cool, allowing refueling and repairs. -->
+  <!-- Contexte: Description / infobulle -->
+  <critShutdownDesc>Arrête le cœur, qui reste alimenté mais froid, pour le rechargement et les réparations.</critShutdownDesc>
+
+  <!-- EN: Manage Reactor -->
+  <critManageReactor>Gérer le réacteur</critManageReactor>
+
+  <!-- EN: Reactor critical -->
+  <critreactorcritical>Réacteur critique</critreactorcritical>
+
+  <!-- EN: Reactor leaking -->
+  <critreactorleaking>Fuite du réacteur</critreactorleaking>
+
+  <!-- EN: Reactor stable -->
+  <critreactionstable>Réacteur stable</critreactionstable>
+
+  <!-- EN: Storage Capacity: {0} / {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <critStorageCapacity>Capacité de stockage : {0} / {1}</critStorageCapacity>
+
+  <!-- EN: Generated: {0} W -->
+  <!-- Conserver tels quels : {0} -->
+  <critGenerated>Production : {0} W</critGenerated>
+
+  <!-- EN: Consumed: {0} W -->
+  <!-- Conserver tels quels : {0} -->
+  <critConsumed>Consommation : {0} W</critConsumed>
+
+  <!-- EN: Powernet Load: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <critPnetPct>Charge du réseau : {0}</critPnetPct>
+
+  <!-- EN: Power generation: {0} W -->
+  <!-- Conserver tels quels : {0} -->
+  <critPowerGeneration>Production d'électricité : {0} W</critPowerGeneration>
+
+  <!-- EN: Valve: Open -->
+  <critValveOpen>Vanne : ouverte</critValveOpen>
+
+  <!-- EN: Valve: Closed -->
+  <critValveClosed>Vanne : fermée</critValveClosed>
+
+  <!-- EN: Open Valve -->
+  <critOpenValve>Ouvrir la vanne</critOpenValve>
+
+  <!-- EN: Close Valve -->
+  <critCloseValve>Fermer la vanne</critCloseValve>
+
+  <!-- EN: Operate the valve -->
+  <critToggleValve>Actionne la vanne</critToggleValve>
+
+  <!-- EN: Temp Boost -->
+  <critTempBoost>Hausse de température</critTempBoost>
+
+  <!-- EN: Temp -->
+  <critTemp>Temp.</critTemp>
+
+  <!-- EN: Cooling -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <critCooling>Refroidissement</critCooling>
+
+  <!-- EN: Turbine -->
+  <critTurbine>Turbine</critTurbine>
+
+  <!-- EN: Control Rods -->
+  <critControlRod>Barres de contrôle</critControlRod>
+
+  <!-- EN: Control Rods To -->
+  <critTargetRod>Barres de contrôle à</critTargetRod>
+
+  <!-- EN: Fuel Remaining: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <critFuelRemaining2>Combustible restant : {0}</critFuelRemaining2>
+
+  <!-- EN: Empty -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <RimatomEmpty>Vide</RimatomEmpty>
+
+  <!-- EN: Activated -->
+  <RimatomActivated>Activé</RimatomActivated>
+
+  <!-- EN: Cracked -->
+  <RimatomCracked>Fissuré</RimatomCracked>
+
+  <!-- EN: Spent -->
+  <RimatomSpent>Usé</RimatomSpent>
+
+  <!-- EN: New -->
+  <!-- Auto (mémoire de traduction, autre mod : uranv.betterfilter) : à relire -->
+  <RimatomNew>Neuf</RimatomNew>
+
+  <!-- EN: Remove -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.aquariums) : à relire -->
+  <RimatomRemove>Retirer</RimatomRemove>
+
+  <!-- EN: Store -->
+  <RimatomStore>Stocker</RimatomStore>
+
+  <!-- EN: Life -->
+  <RimatomLife>Vie</RimatomLife>
+
+  <!-- EN: Unsafe Facility -->
+  <UnsafeFacility>Installation dangereuse</UnsafeFacility>
+
+  <!-- EN: No Power -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <FacilityNoPower>Pas d'alimentation</FacilityNoPower>
+
+  <!-- EN: No active bench with the required project. -->
+  <NoActiveBenchWithProject>Aucun poste actif avec le projet nécessaire</NoActiveBenchWithProject>
+
+  <!-- EN: No adjacent standable cell -->
+  <NoStandableCell>Aucune case voisine accessible</NoStandableCell>
+
+  <!-- EN: Must be placed on a molten core of correct type -->
+  <critPlaceOnCore>À placer sur un cœur en fusion du même type</critPlaceOnCore>
+
+  <!-- EN: Needs to be placed next to a river, lake or ocean -->
+  <NeedsRiver>À placer au bord d'une rivière, d'un lac ou d'un océan</NeedsRiver>
+
+  <!-- EN: Requires a larger body of water -->
+  <critMoreWater>Nécessite un plan d'eau plus grand</critMoreWater>
+
+  <!-- EN: Core is still active -->
+  <critActiveCore>Le cœur est encore actif</critActiveCore>
+
+  <!-- EN: Core is cracked -->
+  <critCrackedcore>Le cœur est fissuré</critCrackedcore>
+
+  <!-- EN: No designated slots -->
+  <critNoSlotDes>Aucun emplacement désigné</critNoSlotDes>
+
+  <!-- EN: No Fuel Assembly Available -->
+  <critnoFuelRods>Aucun assemblage de combustible disponible</critnoFuelRods>
+
+  <!-- EN: No Space -->
+  <critNoSpace>Pas de place</critNoSpace>
+
+  <!-- EN: Set for spent fuel only, none available -->
+  <critSpentOnly>Réglé sur le combustible usé seulement, mais il n'y en a pas</critSpentOnly>
+
+  <!-- EN: No storage pool available. -->
+  <critNoPool>Aucune piscine de stockage disponible</critNoPool>
+
+  <!-- EN: The integrity of this core is so low that it may crack. -->
+  <!-- Contexte: Description / infobulle -->
+  <critCoreIntegrityDesc>L'intégrité de ce cœur est si faible qu'il risque de se fissurer.</critCoreIntegrityDesc>
+
+  <!-- EN: Send trade ship ({0} silver) -->
+  <!-- Conserver tels quels : {0} -->
+  <TradeShipPrice>Demander un vaisseau marchand ({0} argent)</TradeShipPrice>
+
+  <!-- EN: Need {0} silver to send trade ship -->
+  <!-- Conserver tels quels : {0} -->
+  <TradeShipPriceNeed>Il faut {0} argent pour demander un vaisseau marchand</TradeShipPriceNeed>
+
+  <!-- EN: Trade Ship Cooldown: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <TradeShipCooldown>Prochain vaisseau marchand possible dans : {0}</TradeShipCooldown>
+
+  <!-- EN: Trade Ship Arrival: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <TradeShipArrival>Arrivée du vaisseau marchand : {0}</TradeShipArrival>
+
+  <!-- EN: A Rimatomics trade ship has been dispatched to your planet.\n\nIt will take 2 days to arrive. -->
+  <TradeShipReq>Un vaisseau marchand Rimatomics est en route vers votre planète.\n\nIl arrivera dans 2 jours.</TradeShipReq>
+
+  <!-- EN: Lower Power Limit -->
+  <LowerPowerLimit>Baisser la limite de puissance</LowerPowerLimit>
+
+  <!-- EN: Raise Power Limit -->
+  <RaisePowerLimit>Augmenter la limite de puissance</RaisePowerLimit>
+
+  <!-- EN: Change the power limit for this transformer, used for changing power distribution over multiple power nets\n\nHold Shift for finer control -->
+  <!-- Contexte: Description / infobulle -->
+  <PowerLimitDesc>Modifie la limite de puissance de ce transformateur, pour répartir l'énergie entre plusieurs réseaux électriques\n\nMaintenez Maj pour un réglage plus fin</PowerLimitDesc>
+
+  <!-- EN: Power Limit: {0}kW -->
+  <!-- Conserver tels quels : {0} -->
+  <TrannyLimit>Limite de puissance : {0} kW</TrannyLimit>
+
+  <!-- EN: Turbine Power: {0}kW -->
+  <!-- Conserver tels quels : {0} -->
+  <TurbinePower>Puissance des turbines : {0} kW</TurbinePower>
+
+  <!-- EN:  -->
+  <NonBlueprintUpgrade></NonBlueprintUpgrade>
+
+  <!-- EN: This is a blueprint upgrade, new constructions will have this upgrade built in as standard, existing buildings will need to be manually upgraded using the crafted module -->
+  <!-- Contexte: Description / infobulle -->
+  <BlueprintUpgradeDesc>Cette amélioration porte sur les plans : les nouvelles constructions l'intégreront d'office, mais les bâtiments existants devront être améliorés manuellement avec le module fabriqué</BlueprintUpgradeDesc>
+
+  <!-- EN: Free -->
+  <RimatomFree>Gratuit</RimatomFree>
+
+  <!-- EN: Purchase -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.deserters) : à relire -->
+  <RimatomPurchase>Acheter</RimatomPurchase>
+
+  <!-- EN: Price -->
+  <!-- Auto (mémoire de traduction, autre mod : mrk.researchcommission) : à relire -->
+  <RimatomPrice>Prix</RimatomPrice>
+
+  <!-- EN: Unlocks -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <RimatomUnlocks>Débloque</RimatomUnlocks>
+
+  <!-- EN: Open Research Panel -->
+  <openResearchPanel>Ouvrir le panneau de recherche</openResearchPanel>
+
+  <!-- EN: {0}/{1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <ResearchProg>{0}/{1}</ResearchProg>
+
+  <!-- EN: Requires {0} Silver near a trade beacon -->
+  <!-- Conserver tels quels : {0} -->
+  <ResearchPriceNeed>Il faut {0} argent près d'une balise orbitale</ResearchPriceNeed>
+
+  <!-- EN: Probe detected. -->
+  <RimUnlocked>Sonde détectée.</RimUnlocked>
+
+  <!-- EN: Rimatomics Research -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <RimatomicsResearchAlert>Recherche Rimatomics</RimatomicsResearchAlert>
+
+  <!-- EN: Project: {0}\nStep: {1}\nTask: {2} -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <RimatomicResearchAlertMess>Projet : {0}\nÉtape : {1}\nTâche : {2}</RimatomicResearchAlertMess>
+
+  <!-- EN: Unlocked -  -->
+  <!-- Espaces à conserver : une espace à la fin (texte assemblé par le code) -->
+  <thingsUnlocked>Débloqué - </thingsUnlocked>
+
+  <!-- EN: Step Completed -->
+  <RimatomStepComplete>Étape terminée</RimatomStepComplete>
+
+  <!-- EN:  Requires:  -->
+  <!-- Espaces à conserver : une espace au début et une espace à la fin (texte assemblé par le code) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <RequiresFac> Nécessite : </RequiresFac>
+
+  <!-- EN: Step: {0} -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : {0} -->
+  <StepInspect>Étape : {0}</StepInspect>
+
+  <!-- EN: Research Complete -->
+  <ResearchComplete>Recherche terminée</ResearchComplete>
+
+  <!-- EN: Still testing prototype -->
+  <StillTestingDef>Prototype encore en test</StillTestingDef>
+
+  <!-- EN: Research -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsmintmenus) : à relire -->
+  <TabResearch>Recherche</TabResearch>
+
+  <!-- EN: Project: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CurProj>Projet : {0}</CurProj>
+
+  <!-- EN: Step: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CurStep>Étape : {0}</CurStep>
+
+  <!-- EN: Missing Facility -->
+  <Rimatomics.MissingFacility>Installation manquante</Rimatomics.MissingFacility>
+
+  <!-- EN: Deconstruct Pipes -->
+  <DesignatorRemoveRimatomicsPipes>Déconstruire les tuyaux</DesignatorRemoveRimatomicsPipes>
+
+  <!-- EN: Designate pipes for deconstruction -->
+  <!-- Contexte: Description / infobulle -->
+  <DesignatorRemoveRimatomicsPipesDesc>Désigne des tuyaux à déconstruire</DesignatorRemoveRimatomicsPipesDesc>
+
+  <!-- EN: Research Facility Missing -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <Alert_ResearchFacility>Installation de recherche manquante</Alert_ResearchFacility>
+
+  <!-- EN: {0} required for current step -->
+  <!-- Conserver tels quels : {0} -->
+  <RequiresFacility>Nécessaire pour l'étape en cours : {0}</RequiresFacility>
+
+  <!-- EN: Remove Cold Water -->
+  <DesignatorRemoveColdWater>Retirer l'eau froide</DesignatorRemoveColdWater>
+
+  <!-- EN: Remove Cold water pipes -->
+  <!-- Contexte: Description / infobulle -->
+  <DesignatorRemoveColdWaterDesc>Retire les tuyaux d'eau froide</DesignatorRemoveColdWaterDesc>
+
+  <!-- EN: Remove Cooling -->
+  <DesignatorRemoveCooling>Retirer le refroidissement</DesignatorRemoveCooling>
+
+  <!-- EN: Remove Cooling pipes -->
+  <!-- Contexte: Description / infobulle -->
+  <DesignatorRemoveCoolingDesc>Retire les tuyaux de refroidissement</DesignatorRemoveCoolingDesc>
+
+  <!-- EN: Remove High Voltage -->
+  <DesignatorRemoveHighVoltage>Retirer la haute tension</DesignatorRemoveHighVoltage>
+
+  <!-- EN: Remove High Voltage lines -->
+  <!-- Contexte: Description / infobulle -->
+  <DesignatorRemoveHighVoltageDesc>Retire les câbles haute tension</DesignatorRemoveHighVoltageDesc>
+
+  <!-- EN: Remove Loom -->
+  <DesignatorRemoveLoom>Retirer le câblage</DesignatorRemoveLoom>
+
+  <!-- EN: Remove Wiring Loom -->
+  <!-- Contexte: Description / infobulle -->
+  <DesignatorRemoveLoomDesc>Retire le câblage de console</DesignatorRemoveLoomDesc>
+
+  <!-- EN: Remove Steam -->
+  <DesignatorRemoveSteam>Retirer la vapeur</DesignatorRemoveSteam>
+
+  <!-- EN: Remove Steam pipes -->
+  <!-- Contexte: Description / infobulle -->
+  <DesignatorRemoveSteamDesc>Retire les tuyaux de vapeur</DesignatorRemoveSteamDesc>
+
+  <!-- EN: Can't upgrade while core is active -->
+  <coreUpgradeFail>Impossible d'améliorer un cœur actif</coreUpgradeFail>
+
+  <!-- EN: Building must be powered down before upgrading -->
+  <powerUpgradeFail>Le bâtiment doit être éteint avant d'être amélioré</powerUpgradeFail>
+
+  <!-- EN: {0} - complete\n\n{1} -->
+  <!-- Contexte: Texte de dialogue -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RimatomicResearchCompleteDialog>{0} : terminé\n\n{1}</RimatomicResearchCompleteDialog>
+
+  <!-- EN:  Prototype -->
+  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
+  <!-- Auto (mémoire de traduction, autre mod : petetimessix.researchreinvented) : à relire -->
+  <rimatomicsProto> (prototype)</rimatomicsProto>
+
+  <!-- EN: Start Project -->
+  <StartProject>Lancer le projet</StartProject>
+
+  <!-- EN: Project initiated -->
+  <ProjectInitiated>Projet lancé</ProjectInitiated>
+
+  <!-- EN: Stop Project -->
+  <StopProject>Arrêter le projet</StopProject>
+
+  <!-- EN: Project terminated -->
+  <ProjectTerminated>Projet arrêté</ProjectTerminated>
+
+  <!-- EN: No Rimatomics research bench available -->
+  <NoBenchAvailable>Aucun poste de recherche Rimatomics disponible</NoBenchAvailable>
+
+  <!-- EN: Research Purchased! -->
+  <ResearchPurchased>Recherche achetée !</ResearchPurchased>
+
+  <!-- EN: Choose where to strike -->
+  <ChooseWhereToStrike>Choisissez où frapper</ChooseWhereToStrike>
+
+  <!-- EN: Inoperative: Vacuum -->
+  <TowerInVacuum>Inutilisable : vide spatial</TowerInVacuum>
+
+  <!-- EN: Auto-throttle disengaged for {0}: the console lost its reactor or the reactor stopped. -->
+  <!-- Conserver tels quels : {0} -->
+  <AutothrotLost>Régulation automatique désactivée pour {0} : la console a perdu son réacteur ou le réacteur s'est arrêté.</AutothrotLost>
+
+  <!-- EN: Auto-throttle off. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AutothrotStatusOff>Régulation automatique désactivée.</AutothrotStatusOff>
+
+  <!-- EN: Auto-throttle: {0}.\nExcess {1} on {2} power net(s), holding {3} to {4}. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} -->
+  <!-- Limite: ~96 car. (EN: 72) max=96 -->
+  <AutothrotStatus>Régulation automatique : {0}.\nSurplus de {1} sur {2} réseau(x) électrique(s), maintenu entre {3} et {4}.</AutothrotStatus>
+
+  <!-- EN: off -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <!-- Auto (mémoire de traduction, autre mod : ilyvion.loadingprogress) : à relire -->
+  <AutothrotState_Off>désactivée</AutothrotState_Off>
+
+  <!-- EN: holding -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AutothrotState_Holding>flux stable</AutothrotState_Holding>
+
+  <!-- EN: raising flux -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AutothrotState_Raising>hausse du flux</AutothrotState_Raising>
+
+  <!-- EN: lowering flux -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <AutothrotState_Lowering>baisse du flux</AutothrotState_Lowering>
+
+  <!-- EN: waiting for the reactor to settle -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <AutothrotState_Settling>attente de la stabilisation du réacteur</AutothrotState_Settling>
+
+  <!-- EN: waiting for the core to warm up -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <AutothrotState_WarmingUp>attente de la montée en température du cœur</AutothrotState_WarmingUp>
+
+  <!-- EN: core overheating, lowering flux -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <AutothrotState_Overheating>surchauffe du cœur, baisse du flux</AutothrotState_Overheating>
+
+  <!-- EN: turbines at full capacity -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <AutothrotState_TurbineLimit>turbines à pleine capacité</AutothrotState_TurbineLimit>
+
+  <!-- EN: transformers at full capacity -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <AutothrotState_TransformerLimit>transformateurs à pleine capacité</AutothrotState_TransformerLimit>
+
+  <!-- EN: Batteries {0} full. -->
+  <!-- Conserver tels quels : {0} -->
+  <AutothrotBatteries>Batteries chargées à {0}.</AutothrotBatteries>
+
+  <!-- EN: Charging batteries ({0} full), holding above the band until they are full. -->
+  <!-- Conserver tels quels : {0} -->
+  <AutothrotCharging>Charge des batteries ({0}) : le surplus reste au-dessus de la plage jusqu'à la charge complète.</AutothrotCharging>
+
+  <!-- EN: Charge batteries first -->
+  <AutothrotChargeOn>Charger les batteries en priorité</AutothrotChargeOn>
+
+  <!-- EN: Stop charging batteries first -->
+  <AutothrotChargeOff>Ne plus charger les batteries en priorité</AutothrotChargeOff>
+
+  <!-- EN: {0}-{1}k -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <AutothrotBand>{0}-{1}k</AutothrotBand>
+
+  <!-- EN: Auto-throttle band: {0} to {1} excess.\n\nAuto-throttle keeps the power net excess inside this band. A higher band leaves spare power to charge batteries. Click to change. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <AutothrotBandTip>Plage de régulation automatique : surplus de {0} à {1}.\n\nLa régulation automatique maintient le surplus du réseau électrique dans cette plage. Une plage plus haute laisse de l'énergie pour charger les batteries. Cliquez pour la modifier.</AutothrotBandTip>
+
+  <!-- EN: Hold {0} to {1} excess -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <AutothrotBandOption>Maintenir un surplus de {0} à {1}</AutothrotBandOption>
+
+  <!-- EN: {0} (default) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <AutothrotBandDefault>{0} (par défaut)</AutothrotBandDefault>
+
+</LanguageData>
