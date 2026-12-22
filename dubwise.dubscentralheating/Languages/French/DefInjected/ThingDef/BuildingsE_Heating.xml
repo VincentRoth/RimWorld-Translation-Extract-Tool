@@ -1,0 +1,183 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: thermostat -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <Thermostat.label>thermostat</Thermostat.label>
+
+  <!-- EN: Used to control electric and gas boilers. More than one can be placed. Connects via standard plumbing. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <Thermostat.description>Commande les chaudières électriques et à chemfuel. On peut en placer plusieurs. Se raccorde à la plomberie ordinaire.</Thermostat.description>
+
+  <!-- EN: log boiler -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <LogBoiler.label>chaudière à bois</LogBoiler.label>
+
+  <!-- EN: Produces 2000 heating units for piped radiators and hot water tanks. Heats the room and adjacent baths. Requires wood logs for fuel. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <LogBoiler.description>Produit 2 000 unités de chauffage pour les radiateurs et ballons d'eau chaude raccordés. Chauffe la pièce et les baignoires voisines. Consomme du bois.</LogBoiler.description>
+
+  <!-- EN: Power Mode -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <LogBoiler.comps.CompBoiler.GizmoLabel>Mode puissance</LogBoiler.comps.CompBoiler.GizmoLabel>
+
+  <!-- EN: gas boiler -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <GasBoiler.label>chaudière à chemfuel</GasBoiler.label>
+
+  <!-- EN: Produces 2000 heating units for radiators and hot water tanks. Requires chemfuel for fuel. Can be controlled by thermostats. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <GasBoiler.description>Produit 2 000 unités de chauffage pour les radiateurs et ballons d'eau chaude. Consomme du chemfuel. Peut être commandée par des thermostats.</GasBoiler.description>
+
+  <!-- EN: Power Mode -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <GasBoiler.comps.CompBoiler.GizmoLabel>Mode puissance</GasBoiler.comps.CompBoiler.GizmoLabel>
+
+  <!-- EN: electric boiler -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <ElectricBoiler.label>chaudière électrique</ElectricBoiler.label>
+
+  <!-- EN: Produces a variable amount of heating units for radiators and hot water tanks. Manually controlled power setting. Can be controlled by thermostats. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <ElectricBoiler.description>Produit une quantité variable d'unités de chauffage pour les radiateurs et ballons d'eau chaude. Puissance réglée à la main. Peut être commandée par des thermostats.</ElectricBoiler.description>
+
+  <!-- EN: Power Mode -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <ElectricBoiler.comps.CompBoiler.GizmoLabel>Mode puissance</ElectricBoiler.comps.CompBoiler.GizmoLabel>
+
+  <!-- EN: solar heater -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <SolarHeater.label>chauffe-eau solaire</SolarHeater.label>
+
+  <!-- EN: Uses sunlight to heat hot water tanks and radiators. 0-2000 units of heating power depending on light level and ambient temperature. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <SolarHeater.description>Chauffe les ballons d'eau chaude et les radiateurs grâce au soleil. De 0 à 2 000 unités de chauffage selon la lumière et la température ambiante.</SolarHeater.description>
+
+  <!-- EN: Power Mode -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <SolarHeater.comps.CompBoilerSolar.GizmoLabel>Mode puissance</SolarHeater.comps.CompBoilerSolar.GizmoLabel>
+
+  <!-- EN: Geothermal heater -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <GeothermHeater.label>chauffe-eau géothermique</GeothermHeater.label>
+
+  <!-- EN: Uses geothermal heat to heat hot water tanks and radiators. 3700 units of heating. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene.lite) : à relire -->
+  <GeothermHeater.description>Chauffe les ballons d'eau chaude et les radiateurs grâce à la chaleur géothermique. 3 700 unités de chauffage.</GeothermHeater.description>
+
+  <!-- EN: Power Mode -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <GeothermHeater.comps.CompGeoBoiler.GizmoLabel>Mode puissance</GeothermHeater.comps.CompGeoBoiler.GizmoLabel>
+
+  <!-- EN: Heats rooms using hot water from boilers. Requires 100 heating units. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <RadiatorStuffed.description>Chauffe les pièces avec l'eau chaude des chaudières. Utilise 100 unités de chauffage.</RadiatorStuffed.description>
+
+  <!-- EN: radiator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <RadiatorStuffed.label>radiateur</RadiatorStuffed.label>
+
+  <!-- EN: Three times the output of a standard radiator. Useful for larger rooms. Requires 300 heating units. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <RadiatorLarge.description>Trois fois plus puissant qu'un radiateur ordinaire. Utile dans les grandes pièces. Utilise 300 unités de chauffage.</RadiatorLarge.description>
+
+  <!-- EN: large radiator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <RadiatorLarge.label>grand radiateur</RadiatorLarge.label>
+
+  <!-- EN: Impressive bathroom towel rail. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <RadiatorTowelRail.description>Un sèche-serviettes de salle de bain qui en impose.</RadiatorTowelRail.description>
+
+  <!-- EN: Towel Rail -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <RadiatorTowelRail.label>sèche-serviettes</RadiatorTowelRail.label>
+
+  <!-- EN: Cools a room by circulating air. Includes a built-in lamp. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <CeilingFan.description>Rafraîchit une pièce en brassant l'air. Comprend une lampe.</CeilingFan.description>
+
+  <!-- EN: ceiling fan 2x2 -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <CeilingFan.label>ventilateur de plafond 2x2</CeilingFan.label>
+
+  <!-- EN: Cools a room by circulating air. Includes a built-in lamp. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <CeilingFanS.description>Rafraîchit une pièce en brassant l'air. Comprend une lampe.</CeilingFanS.description>
+
+  <!-- EN: ceiling fan 1x1 -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <CeilingFanS.label>ventilateur de plafond 1x1</CeilingFanS.label>
+
+  <!-- EN: air-con outdoor unit -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <AirConOutdoorUnit.label>unité extérieure de climatisation</AirConOutdoorUnit.label>
+
+  <!-- EN: Multi-split air conditioner unit. Place outdoors and pipe to indoor units or freezer units. Supplies 500 cooling units, shared between the indoor units still calling for cooling. Power use follows the cooling actually being done. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <AirConOutdoorUnit.description>Unité de climatisation multisplit. À placer dehors et à raccorder à des unités intérieures ou de chambre froide. Fournit 500 unités de refroidissement, réparties entre les unités intérieures qui en demandent encore. La consommation d'énergie suit le refroidissement réellement fourni.</AirConOutdoorUnit.description>
+
+  <!-- EN: air-con indoor unit -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <AirconIndoorUnit.label>unité intérieure de climatisation</AirconIndoorUnit.label>
+
+  <!-- EN: Indoor air-con unit for rooms. Connect to outdoor air-con units. Requires 100 cooling units. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <AirconIndoorUnit.description>Unité intérieure de climatisation pour les pièces. À raccorder à des unités extérieures. Utilise 100 unités de refroidissement.</AirconIndoorUnit.description>
+
+  <!-- EN: walk-in freezer unit -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <FreezerUnit.label>unité de chambre froide</FreezerUnit.label>
+
+  <!-- EN: Freezer unit for creating a walk-in freezer. Connect to outdoor air-con units. Requires 300 cooling units. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <FreezerUnit.description>Une unité qui permet de créer une chambre froide. À raccorder à des unités extérieures de climatisation. Utilise 300 unités de refroidissement.</FreezerUnit.description>
+
+</LanguageData>

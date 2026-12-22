@@ -1,0 +1,95 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Salvaged Component -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <SalvagedComponent.label>composant récupéré</SalvagedComponent.label>
+
+  <!-- EN: Damaged components that can be repaired at machining and component tables. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SalvagedComponent.description>Des composants endommagés, qui peuvent être réparés à un établi d'assemblage ou à un atelier de fabrication.</SalvagedComponent.description>
+
+  <!-- EN: unfinished kit -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <UnfinishedKit.label>kit inachevé</UnfinishedKit.label>
+
+  <!-- EN: unfinished kit -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <UnfinishedKitStuff.label>kit inachevé</UnfinishedKitStuff.label>
+
+  <!-- EN: medicine -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MedicineBag.comps.CompMedkit.chargeNoun>médicament</MedicineBag.comps.CompMedkit.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <MedicineBag.comps.CompMedkit.cooldownGerund>en recharge</MedicineBag.comps.CompMedkit.cooldownGerund>
+
+  <!-- EN: Medicine Bag -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <MedicineBag.label>sac de soins</MedicineBag.label>
+
+  <!-- EN: Allows the wearer to treat their own injuries or others without the need for beds, but not perform surgery. Also increases healing speed -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MedicineBag.description>Permet au porteur de soigner ses blessures ou celles des autres sans avoir besoin d'un lit, mais pas d'opérer. Accélère aussi la guérison.</MedicineBag.description>
+
+  <!-- EN: medicine -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MedicalKit.comps.CompMedkit.chargeNoun>médicament</MedicalKit.comps.CompMedkit.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <MedicalKit.comps.CompMedkit.cooldownGerund>en recharge</MedicalKit.comps.CompMedkit.cooldownGerund>
+
+  <!-- EN: Medkit -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <MedicalKit.label>trousse de soins</MedicalKit.label>
+
+  <!-- EN: Allows the wearer to treat their own injuries or others without the need for beds, but not perform surgery. Also increases healing speed -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MedicalKit.description>Permet au porteur de soigner ses blessures ou celles des autres sans avoir besoin d'un lit, mais pas d'opérer. Accélère aussi la guérison.</MedicalKit.description>
+
+  <!-- EN: medicine -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <UltraMedKit.comps.CompMedkit.chargeNoun>médicament</UltraMedKit.comps.CompMedkit.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <UltraMedKit.comps.CompMedkit.cooldownGerund>en recharge</UltraMedKit.comps.CompMedkit.cooldownGerund>
+
+  <!-- EN: Glitterworld Medkit -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <UltraMedKit.label>trousse de soins avancée</UltraMedKit.label>
+
+  <!-- EN: Allows the wearer to treat their own injuries or others without the need for beds, but not perform surgery. Also increases healing speed -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <UltraMedKit.description>Permet au porteur de soigner ses blessures ou celles des autres sans avoir besoin d'un lit, mais pas d'opérer. Accélère aussi la guérison.</UltraMedKit.description>
+
+  <!-- EN: component -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DubsRepairKit.comps.Comp_Repairkit.chargeNoun>composant</DubsRepairKit.comps.Comp_Repairkit.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <DubsRepairKit.comps.Comp_Repairkit.cooldownGerund>en recharge</DubsRepairKit.comps.Comp_Repairkit.cooldownGerund>
+
+  <!-- EN: Repair Kit -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <DubsRepairKit.label>kit de réparation</DubsRepairKit.label>
+
+  <!-- EN: Allows the wearer to salvage parts from broken down buildings while fixing them, success rate is based on skill, the kit also contains a supply of components, and increases construction stats. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DubsRepairKit.description>Permet au porteur de récupérer des pièces sur les bâtiments en panne pendant qu'il les répare ; les chances de réussite dépendent de sa compétence. Le kit contient aussi une réserve de composants et améliore les statistiques de construction.</DubsRepairKit.description>
+
+</LanguageData>

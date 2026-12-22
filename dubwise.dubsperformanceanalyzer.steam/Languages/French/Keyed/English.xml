@@ -1,0 +1,1058 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <tab.settings>Paramètres</tab.settings>
+
+  <!-- EN: Tick -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillafactionsexpanded.core) : à relire -->
+  <tab.tick>Tick</tab.tick>
+
+  <!-- EN: Update -->
+  <!-- Auto (mémoire de traduction, autre mod : kathanon.groupedmapsearch) : à relire -->
+  <tab.update>Mise à jour</tab.update>
+
+  <!-- EN: GUI -->
+  <tab.gui>Interface</tab.gui>
+
+  <!-- EN: Modder -->
+  <tab.modder>Moddeur</tab.modder>
+
+  <!-- EN: Enable and disable optional settings which effect which information is displayed -->
+  <!-- Contexte: Description / infobulle -->
+  <tab.settings.desc>Active ou désactive les réglages facultatifs qui déterminent les informations affichées</tab.settings.desc>
+
+  <!-- EN: Methods which are tick based -->
+  <!-- Contexte: Description / infobulle -->
+  <tab.tick.desc>Méthodes exécutées à chaque tick</tab.tick.desc>
+
+  <!-- EN: Methods which are update based -->
+  <!-- Contexte: Description / infobulle -->
+  <tab.update.desc>Méthodes exécutées à chaque mise à jour</tab.update.desc>
+
+  <!-- EN: Methods which are run on gui -->
+  <!-- Contexte: Description / infobulle -->
+  <tab.gui.desc>Méthodes exécutées dans l'interface</tab.gui.desc>
+
+  <!-- EN: Methods which have been added by modders via Analyzer.xml -->
+  <!-- Contexte: Description / infobulle -->
+  <tab.modder.desc>Méthodes ajoutées par les moddeurs dans Analyzer.xml</tab.modder.desc>
+
+  <!-- EN: Overrides -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <settings.Overrides>Remplacements</settings.Overrides>
+
+  <!-- EN: Disabling -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <settings.Disabling>Désactivations</settings.Disabling>
+
+  <!-- EN: Optimizations -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <settings.Optimizations>Optimisations</settings.Optimizations>
+
+  <!-- EN: Performance Options -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <settings.performance>Options de performances</settings.performance>
+
+  <!-- EN: Developer Options -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <settings.developer>Options de développement</settings.developer>
+
+  <!-- EN: Analyzer Wiki -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <settings.wiki>Wiki d'Analyzer</settings.wiki>
+
+  <!-- EN: Dubs Discord -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <settings.discord>Discord de Dubs</settings.discord>
+
+  <!-- EN: Path to Dnspy (Including the Exe) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <settings.dnspy>Chemin de dnSpy (avec le fichier .exe)</settings.dnspy>
+
+  <!-- EN: Stat updates per second -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <settings.ups>Mises à jour des statistiques par seconde</settings.ups>
+
+  <!-- EN: Verbose Logging -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : mlie.somethingsfloat) : à relire -->
+  <settings.logging>Journal détaillé</settings.logging>
+
+  <!-- EN: Disable FPS and TPS Counter -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <settings.disable.tps.counter>Désactiver le compteur de FPS et de TPS</settings.disable.tps.counter>
+
+  <!-- EN: Disable automatic cleanup -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <settings.disable.cleanup>Désactiver le nettoyage automatique</settings.disable.cleanup>
+
+  <!-- EN: Do NOT do this if you do not know what you are doing. This will prevent analyzer from cleaning up from after itself automatically. Analyzer can be forced to manually cleanup immediately by right clicking the menu tab button and selecting 'Cleanup' -->
+  <!-- Contexte: Description / infobulle -->
+  <settings.disable.cleanup.desc>N'activez PAS cette option si vous ne savez pas ce que vous faites. Elle empêche Analyzer de nettoyer automatiquement derrière lui. Vous pouvez forcer un nettoyage immédiat par un clic droit sur le bouton du menu, puis « Cleanup »</settings.disable.cleanup.desc>
+
+  <!-- EN: Enable log without debug mode -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <settings.enable.debug.log>Activer le journal sans le mode développeur</settings.enable.debug.log>
+
+  <!-- EN: Show the main tab icon on the bottom bar -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <settings.show.icon>Afficher l'icône du mod dans la barre du bas</settings.show.icon>
+
+  <!-- EN: Show methods in analyzer using long-form names (includes params) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <settings.long.form.names>Afficher le nom long des méthodes dans Analyzer (avec les paramètres)</settings.long.form.names>
+
+  <!-- EN: Disable multi-threaded patching, may prevent issues with assembly patching. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <settings.disable.threading>Désactiver l'application des patchs sur plusieurs threads ; peut éviter des problèmes avec les patchs d'assembly.</settings.disable.threading>
+
+  <!-- EN: Profile -->
+  <!-- Contexte: Option / entrée de menu -->
+  <devoptions.heading>Profiler</devoptions.heading>
+
+  <!-- EN: Method -->
+  <!-- Contexte: Option / entrée de menu -->
+  <devoptions.input.method>Méthode</devoptions.input.method>
+
+  <!-- EN: Method Internals -->
+  <!-- Contexte: Option / entrée de menu -->
+  <devoptions.input.methodinternal>Contenu d'une méthode</devoptions.input.methodinternal>
+
+  <!-- EN: Method Harmony -->
+  <!-- Contexte: Option / entrée de menu -->
+  <devoptions.input.methodharmony>Patchs Harmony d'une méthode</devoptions.input.methodharmony>
+
+  <!-- EN: Type -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <devoptions.input.type>Type</devoptions.input.type>
+
+  <!-- EN: Subclass of Type -->
+  <!-- Contexte: Option / entrée de menu -->
+  <devoptions.input.subclasses>Sous-classes d'un type</devoptions.input.subclasses>
+
+  <!-- EN: Type Harmony -->
+  <!-- Contexte: Option / entrée de menu -->
+  <devoptions.input.typeharmony>Patchs Harmony d'un type</devoptions.input.typeharmony>
+
+  <!-- EN: Assembly -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <devoptions.input.assembly>Assembly</devoptions.input.assembly>
+
+  <!-- EN: Tick -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillafactionsexpanded.core) : à relire -->
+  <devoptions.patchtype.tick>Tick</devoptions.patchtype.tick>
+
+  <!-- EN: Update -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Auto (mémoire de traduction, autre mod : kathanon.groupedmapsearch) : à relire -->
+  <devoptions.patchtype.update>Mise à jour</devoptions.patchtype.update>
+
+  <!-- EN: Pause/Unpause profiling that the analyzer is done, this is not equivalent to unpatching -->
+  <top.pause.analyzer>Suspend ou reprend le profilage effectué par Analyzer ; cela ne retire pas les patchs</top.pause.analyzer>
+
+  <!-- EN: Refresh the list of logs -->
+  <top.refresh>Actualise la liste des mesures</top.refresh>
+
+  <!-- EN: Search by name or time to filter which entries show -->
+  <top.search>Filtre les entrées affichées par nom ou par temps</top.search>
+
+  <!-- EN: This will show a rough estimate of the memory consumed and thrown away at a given time -->
+  <!-- Contexte: Infobulle -->
+  <top.gc.tip>Donne une estimation de la mémoire consommée puis libérée à un moment donné</top.gc.tip>
+
+  <!-- EN: This will show your calculated frames per second -->
+  <!-- Contexte: Infobulle -->
+  <top.fps.tip>Affiche le nombre d'images par seconde calculé</top.fps.tip>
+
+  <!-- EN: This will show your ticks per second, ticks are the metric the game uses to quantiy time passing, multiple ticks can happen per second, the game aims to reach 60tps at 1x -->
+  <!-- Contexte: Infobulle -->
+  <top.tps.tip>Affiche le nombre de ticks par seconde. Le jeu mesure le temps qui passe en ticks ; plusieurs peuvent s'exécuter par seconde, et le jeu vise 60 TPS à la vitesse 1x</top.tps.tip>
+
+  <!-- EN: Max -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <logs.max>Max.</logs.max>
+
+  <!-- EN: Average -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.semirandompfork.continued) : à relire -->
+  <logs.av>Moyenne</logs.av>
+
+  <!-- EN: Avg -->
+  <logs.avpu>Moy.</logs.avpu>
+
+  <!-- EN: Percent -->
+  <logs.percent>Pourcentage</logs.percent>
+
+  <!-- EN: Per Call -->
+  <logs.avpc>Par appel</logs.avpc>
+
+  <!-- EN: Total Calls -->
+  <logs.calls>Total des appels</logs.calls>
+
+  <!-- EN: Name -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.aquariums) : à relire -->
+  <logs.name>Nom</logs.name>
+
+  <!-- EN: Total -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <logs.total>Total</logs.total>
+
+  <!-- EN: Calls -->
+  <logs.callspu>Appels</logs.callspu>
+
+  <!-- EN: Max -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <logs.maxpu>Max.</logs.maxpu>
+
+  <!-- EN: Frame -->
+  <dpa.frame>Image</dpa.frame>
+
+  <!-- EN: The most time the method took in a single tick or frame, in milliseconds, within the samples shown at the top. -->
+  <!-- Contexte: Description / infobulle -->
+  <logs.max.desc>Temps le plus long pris par la méthode en un seul tick ou une seule image, en millisecondes, dans les échantillons affichés en haut.</logs.max.desc>
+
+  <!-- EN: Average time per tick or frame, in milliseconds, over the samples shown at the top. Includes the profiled methods it calls. -->
+  <!-- Contexte: Description / infobulle -->
+  <logs.av.desc>Temps moyen par tick ou par image, en millisecondes, sur les échantillons affichés en haut. Comprend les méthodes profilées qu'elle appelle.</logs.av.desc>
+
+  <!-- EN: The method's share of the root shown at the top, averaged over the same samples. Includes the profiled methods it calls. The bar under each row shows its own time solid and the rest faded, in the same colour as the bar at the top. -->
+  <!-- Contexte: Description / infobulle -->
+  <logs.percent.desc>Part de la méthode dans la racine affichée en haut, en moyenne sur les mêmes échantillons. Comprend les méthodes profilées qu'elle appelle. Sous chaque ligne, la barre montre son temps propre en couleur pleine et le reste en couleur estompée, de la même couleur que la barre du haut.</logs.percent.desc>
+
+  <!-- EN: Average time of a single call, in microseconds (us). -->
+  <!-- Contexte: Description / infobulle -->
+  <logs.avpc.desc>Temps moyen d'un seul appel, en microsecondes (us).</logs.avpc.desc>
+
+  <!-- EN: Total number of calls over the samples shown at the top. -->
+  <!-- Contexte: Description / infobulle -->
+  <logs.calls.desc>Nombre total d'appels sur les échantillons affichés en haut.</logs.calls.desc>
+
+  <!-- EN: The profiled method. A small square before the name is a spike flag; hover the name to see what it means. -->
+  <!-- Contexte: Description / infobulle -->
+  <logs.name.desc>La méthode profilée. Un petit carré devant le nom signale des pics ; survolez le nom pour en savoir plus.</logs.name.desc>
+
+  <!-- EN: Total time over all the samples shown at the top, in milliseconds. -->
+  <!-- Contexte: Description / infobulle -->
+  <logs.total.desc>Temps total sur tous les échantillons affichés en haut, en millisecondes.</logs.total.desc>
+
+  <!-- EN: Average number of calls per {0}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <logs.callspu.desc>Nombre moyen d'appels par {0}.</logs.callspu.desc>
+
+  <!-- EN: Mod Name -->
+  <panel.mod.name>Nom du mod</panel.mod.name>
+
+  <!-- EN: Patch Type -->
+  <panel.patch.type>Type de patch</panel.patch.type>
+
+  <!-- EN: Open in Github -->
+  <panel.opengithub>Ouvrir dans GitHub</panel.opengithub>
+
+  <!-- EN: Open in Dnspy (requires the local path to be set) -->
+  <panel.opendnspy>Ouvrir dans dnSpy (le chemin local doit être défini)</panel.opendnspy>
+
+  <!-- EN: Colonist Bar OnGUI -->
+  <entry.gui.colonistbar>Barre des colons (OnGUI)</entry.gui.colonistbar>
+
+  <!-- EN: The colonist bar along the top of the screen -->
+  <!-- Contexte: Infobulle -->
+  <entry.gui.colonistbar.tooltip>La barre des colons, en haut de l'écran</entry.gui.colonistbar.tooltip>
+
+  <!-- EN: Do Tabs -->
+  <entry.gui.dotabs>Onglets d'inspection</entry.gui.dotabs>
+
+  <!-- EN: The inspect pane which opens up upon selecting a thing -->
+  <!-- Contexte: Infobulle -->
+  <entry.gui.dotabs.tooltip>Le panneau d'inspection qui s'ouvre quand on sélectionne un objet</entry.gui.dotabs.tooltip>
+
+  <!-- EN: Game Component OnGUI -->
+  <entry.gui.gamecomponent>GameComponent (OnGUI)</entry.gui.gamecomponent>
+
+  <!-- EN: The GUI methods for each gamecomponent -->
+  <!-- Contexte: Infobulle -->
+  <entry.gui.gamecomponent.tooltip>Les méthodes d'interface de chaque GameComponent</entry.gui.gamecomponent.tooltip>
+
+  <!-- EN: Resource Readout OnGUI -->
+  <entry.gui.resourcereadout>Liste des ressources (OnGUI)</entry.gui.resourcereadout>
+
+  <!-- EN: The UI function for the resource readout on the left of the screen -->
+  <!-- Contexte: Infobulle -->
+  <entry.gui.resourcereadout.tooltip>La méthode d'interface de la liste des ressources, à gauche de l'écran</entry.gui.resourcereadout.tooltip>
+
+  <!-- EN: UI Root OnGUI -->
+  <entry.gui.uiroot>UIRoot (OnGUI)</entry.gui.uiroot>
+
+  <!-- EN: A variety of OnGUI methods for various types, including; UIRoot_Play, WindowStack, AlertsReadout, MainButtonsRoot -->
+  <!-- Contexte: Infobulle -->
+  <entry.gui.uiroot.tooltip>Diverses méthodes OnGUI de plusieurs types, dont UIRoot_Play, WindowStack, AlertsReadout et MainButtonsRoot</entry.gui.uiroot.tooltip>
+
+  <!-- EN: Window Stack OnGUI -->
+  <entry.gui.windowstack>Pile des fenêtres (OnGUI)</entry.gui.windowstack>
+
+  <!-- EN: The OnGUI method for the window stack, should show profiling for all active windows -->
+  <!-- Contexte: Infobulle -->
+  <entry.gui.windowstack.tooltip>La méthode OnGUI de la pile des fenêtres ; montre le profilage de toutes les fenêtres actives</entry.gui.windowstack.tooltip>
+
+  <!-- EN: ThingOverlayONGUI -->
+  <entry.gui.thingoverlay.ongui>ThingOverlay (OnGUI)</entry.gui.thingoverlay.ongui>
+
+  <!-- EN: Thing overlay ONGUI  -->
+  <!-- Espaces à conserver : une espace à la fin (texte assemblé par le code) -->
+  <!-- Contexte: Infobulle -->
+  <entry.gui.thingoverlay.ongui.tooltip>Méthode OnGUI des informations affichées sur les objets</entry.gui.thingoverlay.ongui.tooltip>
+
+  <!-- EN: Job Drivers -->
+  <entry.tick.jobdriver>JobDrivers</entry.tick.jobdriver>
+
+  <!-- EN: A breakdown of what is occuring in each job as it is being executed by a pawn -->
+  <!-- Contexte: Infobulle -->
+  <entry.tick.jobdriver.tooltip>Le détail de ce qui se passe dans chaque tâche pendant qu'un personnage l'exécute</entry.tick.jobdriver.tooltip>
+
+  <!-- EN: Single Tick -->
+  <entry.tick.single>Tick unique</entry.tick.single>
+
+  <!-- EN: A variety of tick methods, including; World, History, FilthMonitor, Storyteller -->
+  <!-- Contexte: Infobulle -->
+  <entry.tick.single.tooltip>Diverses méthodes de tick, dont World, History, FilthMonitor et Storyteller</entry.tick.single.tooltip>
+
+  <!-- EN: Thing Comps -->
+  <entry.tick.thingcomp>ThingComps</entry.tick.thingcomp>
+
+  <!-- EN: Thing comps, these can be added to any ThingWithComp, this collects them all into one category -->
+  <!-- Contexte: Infobulle -->
+  <entry.tick.thingcomp.tooltip>Les ThingComps peuvent être ajoutés à n'importe quel ThingWithComps ; cette entrée les réunit dans une seule catégorie</entry.tick.thingcomp.tooltip>
+
+  <!-- EN: Pathfinding -->
+  <entry.tick.pathfinder>Recherche de chemin</entry.tick.pathfinder>
+
+  <!-- EN: Shows a variety of methods which are used in pathfinding -->
+  <!-- Contexte: Infobulle -->
+  <entry.tick.pathfinder.tooltip>Diverses méthodes utilisées pour la recherche de chemin</entry.tick.pathfinder.tooltip>
+
+  <!-- EN: Game Component Tick -->
+  <entry.tick.gamecomponent>GameComponent (tick)</entry.tick.gamecomponent>
+
+  <!-- EN: The Tick methods for each gamecomponent -->
+  <!-- Contexte: Infobulle -->
+  <entry.tick.gamecomponent.tooltip>Les méthodes de tick de chaque GameComponent</entry.tick.gamecomponent.tooltip>
+
+  <!-- EN: Lords -->
+  <entry.tick.lord>Lords</entry.tick.lord>
+
+  <!-- EN: Lords are used for group AI, like weddings, raids, traders etc -->
+  <!-- Contexte: Infobulle -->
+  <entry.tick.lord.tooltip>Les Lords gèrent l'IA des groupes : mariages, raids, marchands, etc.</entry.tick.lord.tooltip>
+
+  <!-- EN: Statistics -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <entry.tick.stats>Statistiques</entry.tick.stats>
+
+  <!-- EN: A variety of methods which are used to calculate and looking up stat-based values -->
+  <!-- Contexte: Infobulle -->
+  <entry.tick.stats.tooltip>Diverses méthodes qui calculent et consultent les valeurs tirées des statistiques</entry.tick.stats.tooltip>
+
+  <!-- EN: Map Component Tick -->
+  <entry.tick.mapcomponent>MapComponent (tick)</entry.tick.mapcomponent>
+
+  <!-- EN: The Tick method for Map Components -->
+  <!-- Contexte: Infobulle -->
+  <entry.tick.mapcomponent.tooltip>La méthode de tick des MapComponents</entry.tick.mapcomponent.tooltip>
+
+  <!-- EN: Needs -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <entry.tick.needs>Besoins</entry.tick.needs>
+
+  <!-- EN: Shows a variety of methods which are used in Needs calculations -->
+  <!-- Contexte: Infobulle -->
+  <entry.tick.needs.tooltip>Diverses méthodes utilisées pour calculer les besoins</entry.tick.needs.tooltip>
+
+  <!-- EN: Pawn Generation -->
+  <entry.tick.pawngen>Génération des personnages</entry.tick.pawngen>
+
+  <!-- EN: Shows methods around PawnGen and generation of pawns for raids  -->
+  <!-- Espaces à conserver : une espace à la fin (texte assemblé par le code) -->
+  <!-- Contexte: Infobulle -->
+  <entry.tick.pawngen.tooltip>Méthodes liées à PawnGen et à la génération des personnages des raids</entry.tick.pawngen.tooltip>
+
+  <!-- EN: Pawn Tick -->
+  <entry.tick.pawn>Personnages (tick)</entry.tick.pawn>
+
+  <!-- EN: The variety of methods which are called on Pawn:Tick, including a variety of trackers -->
+  <!-- Contexte: Infobulle -->
+  <entry.tick.pawn.tooltip>Les diverses méthodes appelées par Pawn :Tick, dont plusieurs trackers</entry.tick.pawn.tooltip>
+
+  <!-- EN: Rooms -->
+  <!-- Auto (mémoire de traduction, autre mod : petetimessix.categorizedcleaning.combo) : à relire -->
+  <entry.tick.room>Pièces</entry.tick.room>
+
+  <!-- EN: The method which is responsible for the updating of room stats -->
+  <!-- Contexte: Infobulle -->
+  <entry.tick.room.tooltip>La méthode qui met à jour les statistiques des pièces</entry.tick.room.tooltip>
+
+  <!-- EN: Storyteller and Incidents -->
+  <entry.tick.storyteller>Narrateur et incidents</entry.tick.storyteller>
+
+  <!-- EN: A variety of methods relating to both incident and quest generation -->
+  <!-- Contexte: Infobulle -->
+  <entry.tick.storyteller.tooltip>Diverses méthodes liées à la génération des incidents et des quêtes</entry.tick.storyteller.tooltip>
+
+  <!-- EN: ThinkNodes -->
+  <entry.tick.thinknodes>ThinkNodes</entry.tick.thinknodes>
+
+  <!-- EN: ThinkNodes are basically sets of general job givers filtered in an ai tree, like satisfying needs, optimizing apparel, fleeing, work is all combined in a single JobGiver_Work which can be individually profiled by looking at the Work Giver profiler tab -->
+  <!-- Contexte: Infobulle -->
+  <entry.tick.thinknodes.tooltip>Les ThinkNodes sont des groupes de JobGivers généraux, filtrés dans un arbre d'IA : satisfaire les besoins, optimiser les vêtements, fuir... Tout le travail est réuni dans un seul JobGiver_Work, que l'onglet WorkGiver permet de profiler en détail</entry.tick.thinknodes.tooltip>
+
+  <!-- EN: Tick Things -->
+  <entry.tick.things>Objets (tick)</entry.tick.things>
+
+  <!-- EN: Profiles the ticking methods of various things on the map -->
+  <!-- Contexte: Infobulle -->
+  <entry.tick.things.tooltip>Profile les méthodes de tick des divers objets de la carte</entry.tick.things.tooltip>
+
+  <!-- EN: Job Giver -->
+  <entry.tick.jobgiver>JobGiver</entry.tick.jobgiver>
+
+  <!-- EN: All jobs which are manually looked for in the pawns thinktree, this includes work like satisfying needs, fleeing from danger, improving worn apparel etc -->
+  <!-- Contexte: Infobulle -->
+  <entry.tick.jobgiver.tooltip>Toutes les tâches cherchées dans le ThinkTree des personnages : satisfaire les besoins, fuir le danger, améliorer les vêtements portés, etc.</entry.tick.jobgiver.tooltip>
+
+  <!-- EN: Work Giver -->
+  <entry.tick.workgiver>WorkGiver</entry.tick.workgiver>
+
+  <!-- EN: Work Giver is only jobs done for work, that means all the jobs listed in the Work tab, this does not include jobs run by the ai for things like satisfying needs or optimizing apparel, those can be found in the ThinkNodes profile tab -->
+  <!-- Contexte: Infobulle -->
+  <entry.tick.workgiver.tooltip>WorkGiver ne concerne que le travail, donc les tâches de l'onglet Travail. Les tâches lancées par l'IA pour satisfaire les besoins ou optimiser les vêtements n'en font pas partie ; elles se trouvent dans l'onglet ThinkNodes</entry.tick.workgiver.tooltip>
+
+  <!-- EN: World Tick -->
+  <entry.tick.world>Monde (tick)</entry.tick.world>
+
+  <!-- EN: Tick methods for various world entries, such as; WorldPawns, Factions, Caravans -->
+  <!-- Contexte: Infobulle -->
+  <entry.tick.world.tooltip>Méthodes de tick de divers éléments du monde, comme WorldPawns, les factions et les caravanes</entry.tick.world.tooltip>
+
+  <!-- EN: Alerts -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <!-- Auto (mémoire de traduction, autre mod : memegoddess.tdpack) : à relire -->
+  <entry.update.alert>Alertes</entry.update.alert>
+
+  <!-- EN: The recalculate and draw methods for Alerts -->
+  <!-- Contexte: Infobulle -->
+  <entry.update.alert.tooltip>Les méthodes qui recalculent et affichent les alertes</entry.update.alert.tooltip>
+
+  <!-- EN: Draw Dynamic Things -->
+  <entry.update.dynamicdraw>Affichage des objets dynamiques</entry.update.dynamicdraw>
+
+  <!-- EN: The draw method for things which are drawn via the DynamicDrawManager -->
+  <!-- Contexte: Infobulle -->
+  <entry.update.dynamicdraw.tooltip>La méthode d'affichage des objets dessinés par DynamicDrawManager</entry.update.dynamicdraw.tooltip>
+
+  <!-- EN: Game Component Update -->
+  <entry.update.gamecomponent>GameComponent (mise à jour)</entry.update.gamecomponent>
+
+  <!-- EN: The Update method for each gamecomponent -->
+  <!-- Contexte: Infobulle -->
+  <entry.update.gamecomponent.tooltip>La méthode Update de chaque GameComponent</entry.update.gamecomponent.tooltip>
+
+  <!-- EN: Harmony Patches -->
+  <entry.update.harmonypatches>Patchs Harmony</entry.update.harmonypatches>
+
+  <!-- EN: Harmony patches added by mods (Prefixes and Postfixes only) -->
+  <!-- Contexte: Infobulle -->
+  <entry.update.harmonypatches.tooltip>Patchs Harmony ajoutés par les mods (prefixes et postfixes seulement)</entry.update.harmonypatches.tooltip>
+
+  <!-- EN: Harmony Transpilers -->
+  <entry.update.harmonytranspilers>Transpilers Harmony</entry.update.harmonytranspilers>
+
+  <!-- EN: Shows a semi-accurate profiling of all Harmony Transpilers, there is a writeup in the Wiki going into detail about it -->
+  <!-- Contexte: Infobulle -->
+  <entry.update.harmonytranspilers.tooltip>Profilage approximatif de tous les transpilers Harmony ; le wiki l'explique en détail</entry.update.harmonytranspilers.tooltip>
+
+  <!-- EN: Info Card -->
+  <entry.update.infocard>Fiche d'information</entry.update.infocard>
+
+  <!-- EN: A variety of methods which relate to info panels, including stats, and gui methods -->
+  <!-- Contexte: Infobulle -->
+  <entry.update.infocard.tooltip>Diverses méthodes liées aux fiches d'information, dont les statistiques et l'interface</entry.update.infocard.tooltip>
+
+  <!-- EN: Map Component Update -->
+  <entry.update.mapcomponent>MapComponent (mise à jour)</entry.update.mapcomponent>
+
+  <!-- EN: The Update method for Map Components -->
+  <!-- Contexte: Infobulle -->
+  <entry.update.mapcomponent.tooltip>La méthode Update des MapComponents</entry.update.mapcomponent.tooltip>
+
+  <!-- EN: Harmony Transpiled Methods -->
+  <entry.update.transpilermethods>Méthodes modifiées par un transpiler</entry.update.transpilermethods>
+
+  <!-- EN: Profiles entire methods that have transpiler patches, doesn't show the impact of individual changes, only the whole method, a transpiler might change how often some code in a method runs, not just call extra methods, use to compare how a method runs before and after adding a mod that patches it -->
+  <!-- Contexte: Infobulle -->
+  <entry.update.transpilermethods.tooltip>Profile en entier les méthodes modifiées par un transpiler. Ne montre pas l'effet de chaque modification, seulement celui de la méthode entière : un transpiler peut changer la fréquence d'exécution d'une partie du code, et pas seulement appeler d'autres méthodes. Sert à comparer une méthode avant et après l'ajout d'un mod qui la modifie</entry.update.transpilermethods.tooltip>
+
+  <!-- EN: Draw Printed Things -->
+  <entry.update.sectionlayer.thingsdrawlayer>Affichage des objets imprimés</entry.update.sectionlayer.thingsdrawlayer>
+
+  <!-- EN: Profile how long each thing takes to print -->
+  <!-- Contexte: Infobulle -->
+  <entry.update.sectionlayer.thingsdrawlayer.tooltip>Profile le temps d'impression de chaque objet</entry.update.sectionlayer.thingsdrawlayer.tooltip>
+
+  <!-- EN: Sections -->
+  <!-- Auto (mémoire de traduction, autre mod : kaamalauppias.infocardplus) : à relire -->
+  <entry.update.sections>Sections</entry.update.sections>
+
+  <!-- EN: Shows the regenerate method for SectionLayers (sectionlayers are things like Snow, SunShadows, Zones) -->
+  <!-- Contexte: Infobulle -->
+  <entry.update.sections.tooltip>La méthode Regenerate des SectionLayers (neige, ombres du soleil, zones, etc.)</entry.update.sections.tooltip>
+
+  <!-- EN: Pawn Renderer -->
+  <entry.update.pawnrenderer>PawnRenderer</entry.update.pawnrenderer>
+
+  <!-- EN: Shows the pawnrenderer function, which is responsible for the renderering of pawns and apparel -->
+  <!-- Contexte: Infobulle -->
+  <entry.update.pawnrenderer.tooltip>La méthode PawnRenderer, chargée du rendu des personnages et de leurs vêtements</entry.update.pawnrenderer.tooltip>
+
+  <!-- EN: Root -->
+  <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
+  <entry.update.root>Racine</entry.update.root>
+
+  <!-- EN: Various root methods -->
+  <!-- Contexte: Infobulle -->
+  <entry.update.root.tooltip>Diverses méthodes racines</entry.update.root.tooltip>
+
+  <!-- EN: Section Layer Things -->
+  <entry.update.sectionlayerthings>SectionLayerThings</entry.update.sectionlayerthings>
+
+  <!-- EN: More in-depth profiling of Section layers, including mesh creation and the TakePrintFrom function -->
+  <!-- Contexte: Infobulle -->
+  <entry.update.sectionlayerthings.tooltip>Profilage plus poussé des SectionLayers, dont la création des maillages et la méthode TakePrintFrom</entry.update.sectionlayerthings.tooltip>
+
+  <!-- EN: MapDrawer -->
+  <entry.update.mapdrawer>MapDrawer</entry.update.mapdrawer>
+
+  <!-- EN: Draw method on each map section layer -->
+  <!-- Contexte: Infobulle -->
+  <entry.update.mapdrawer.tooltip>Méthode Draw de chaque SectionLayer de la carte</entry.update.mapdrawer.tooltip>
+
+  <!-- EN: Shooting and Combat -->
+  <entry.update.shooting>Tir et combat</entry.update.shooting>
+
+  <!-- EN: Shows a variety of methods related to combat and shooting, including verbs, turrets, projectiles etc -->
+  <!-- Contexte: Infobulle -->
+  <entry.update.shooting.tooltip>Diverses méthodes liées au combat et au tir : verbs, tourelles, projectiles, etc.</entry.update.shooting.tooltip>
+
+  <!-- EN: UI Root Update -->
+  <entry.update.uiroot>UIRoot (mise à jour)</entry.update.uiroot>
+
+  <!-- EN: A variety of update methods for GUI-related functionality, such as; AlertsReadout, Messages, Tutor -->
+  <!-- Contexte: Infobulle -->
+  <entry.update.uiroot.tooltip>Diverses méthodes de mise à jour de l'interface, comme AlertsReadout, Messages et Tutor</entry.update.uiroot.tooltip>
+
+  <!-- EN: Thought Workers -->
+  <entry.update.thoughtworker>ThoughtWorkers</entry.update.thoughtworker>
+
+  <!-- EN: Thought Workers, these drive the updates of pawns thoughts -->
+  <!-- Contexte: Infobulle -->
+  <entry.update.thoughtworker.tooltip>Les ThoughtWorkers mettent à jour les pensées des personnages</entry.update.thoughtworker.tooltip>
+
+  <!-- EN: Frame times -->
+  <entry.update.frametimes>Durée des images</entry.update.frametimes>
+
+  <!-- EN: Shows entries which correlate to the frame times of your game (how long does each frame take to complete) -->
+  <!-- Contexte: Infobulle -->
+  <entry.update.frametimes.tooltip>Affiche les entrées liées à la durée des images du jeu (temps nécessaire pour terminer chaque image)</entry.update.frametimes.tooltip>
+
+  <!-- EN: Custom Update -->
+  <entry.update.custom>Mise à jour personnalisée</entry.update.custom>
+
+  <!-- EN: Custom Profiled methods in the update category -->
+  <!-- Contexte: Infobulle -->
+  <entry.update.custom.tooltip>Méthodes profilées à votre demande dans la catégorie Mise à jour</entry.update.custom.tooltip>
+
+  <!-- EN: Custom Tick -->
+  <entry.tick.custom>Tick personnalisé</entry.tick.custom>
+
+  <!-- EN: Custom Profiled methods in the tick category -->
+  <!-- Contexte: Infobulle -->
+  <entry.tick.custom.tooltip>Méthodes profilées à votre demande dans la catégorie Tick</entry.tick.custom.tooltip>
+
+  <!-- EN: Fix Everything -->
+  <FixEverything>Tout corriger</FixEverything>
+
+  <!-- EN: Disable Alerts individually -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <performance.alertsoverride>Désactiver des alertes une par une</performance.alertsoverride>
+
+  <!-- EN: Choose to disable expensive alerts -->
+  <!-- Contexte: Infobulle -->
+  <performance.alertsoverride.tooltip>Permet de désactiver les alertes coûteuses</performance.alertsoverride.tooltip>
+
+  <!-- EN: Disable all Alerts -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <performance.alertsdisable>Désactiver toutes les alertes</performance.alertsdisable>
+
+  <!-- EN: Disable all alerts -->
+  <!-- Contexte: Infobulle -->
+  <performance.alertsdisable.tooltip>Désactive toutes les alertes</performance.alertsdisable.tooltip>
+
+  <!-- EN: Improve the speed of rendering for snow -->
+  <performance.sectionlayersnow>Accélérer le rendu de la neige</performance.sectionlayersnow>
+
+  <!-- EN: Replaces a Mathf.Lerp with byte multiplication in the calculation for snow colour -->
+  <!-- Contexte: Infobulle -->
+  <performance.sectionlayersnow.tooltip>Remplace un Mathf.Lerp par une multiplication d'octets dans le calcul de la couleur de la neige</performance.sectionlayersnow.tooltip>
+
+  <!-- EN: Remove some stutters for raid AI -->
+  <performance.lordnotifydamage>Supprimer certaines saccades de l'IA des raids</performance.lordnotifydamage>
+
+  <!-- EN: Removes a redundant damage-notification check from the Lord toils 'LordToil_AssaultColony' and 'LordToil_AssaultColonySappers' -->
+  <!-- Contexte: Infobulle -->
+  <performance.lordnotifydamage.tooltip>Retire une vérification de dégâts superflue des LordToils 'LordToil_AssaultColony' et 'LordToil_AssaultColonySappers'</performance.lordnotifydamage.tooltip>
+
+  <!-- EN: Disable in-game music -->
+  <performance.killaudio>Désactiver la musique du jeu</performance.killaudio>
+
+  <!-- EN: Prevent music player bugs by destructively prefixing the 'MusicManagerPlay:MusicUpdate' function -->
+  <!-- Contexte: Infobulle -->
+  <performance.killaudio.tooltip>Évite les bugs du lecteur de musique en bloquant la méthode 'MusicManagerPlay :MusicUpdate' par un prefix</performance.killaudio.tooltip>
+
+  <!-- EN: Optimize the repair job -->
+  <performance.buildingrepair>Optimiser la tâche de réparation</performance.buildingrepair>
+
+  <!-- EN: Removes objects that are not repairable or do not have hitpoints (which the Type 'ListerBuildingsRepairable' does not filter out) -->
+  <!-- Contexte: Infobulle -->
+  <performance.buildingrepair.tooltip>Retire les objets non réparables ou sans points de vie (que le type 'ListerBuildingsRepairable' ne filtre pas)</performance.buildingrepair.tooltip>
+
+  <!-- EN: Optimize roof jobgiver -->
+  <performance.roof>Optimiser le JobGiver des toits</performance.roof>
+
+  <!-- EN: Caches when roofs are removed / need replacing, and preventing the jobgiver from running when no state has changed -->
+  <!-- Contexte: Infobulle -->
+  <performance.roof.tooltip>Garde en cache les toits retirés ou à remplacer, et évite d'exécuter le JobGiver quand rien n'a changé</performance.roof.tooltip>
+
+  <!-- EN: Optimize drawing for walls and conduits -->
+  <performance.wallsnconduits>Optimiser l'affichage des murs et des câbles</performance.wallsnconduits>
+
+  <!-- EN: Set the mesh draw type for walls and conduits to 'MapMeshOnly' -->
+  <!-- Contexte: Infobulle -->
+  <performance.wallsnconduits.tooltip>Règle le type d'affichage des murs et des câbles sur 'MapMeshOnly'</performance.wallsnconduits.tooltip>
+
+  <!-- EN: Optimize deep drills -->
+  <performance.compdeepdrill>Optimiser les forages en profondeur</performance.compdeepdrill>
+
+  <!-- EN: Skips a check for the 'correct' stone under a drill, improves performance of drills when using pawns with high mining -->
+  <!-- Contexte: Infobulle -->
+  <performance.compdeepdrill.tooltip>Ignore la recherche de la « bonne » pierre sous un forage ; améliore les performances des forages utilisés par des personnages au minage élevé</performance.compdeepdrill.tooltip>
+
+  <!-- EN: Cache ComfortableTemperatureRange -->
+  <performance.tempcache>Mettre en cache ComfortableTemperatureRange</performance.tempcache>
+
+  <!-- EN: Caches safe temperature range once per tick, reducing excess cpu load from spamming it for things like pathfinding -->
+  <!-- Contexte: Infobulle -->
+  <performance.tempcache.tooltip>Met en cache la plage de températures sûres une fois par tick, ce qui évite de la recalculer sans cesse, par exemple pour la recherche de chemin</performance.tempcache.tooltip>
+
+  <!-- EN: Reduce stutters while panning -->
+  <performance.zoom>Réduire les saccades en déplaçant la vue</performance.zoom>
+
+  <!-- EN: Lowers the target tps when panning to reduce stuttering -->
+  <!-- Contexte: Infobulle -->
+  <performance.zoom.tooltip>Abaisse le nombre de TPS visé pendant le déplacement de la vue pour réduire les saccades</performance.zoom.tooltip>
+
+  <!-- EN: Optimize pawn labels -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <performance.drawlabelsfix>Optimiser les noms affichés</performance.drawlabelsfix>
+
+  <!-- EN: Optimize the drawing of pawn and animal names in-map -->
+  <!-- Contexte: Infobulle -->
+  <performance.drawlabelsfix.tooltip>Optimise l'affichage du nom des personnages et des animaux sur la carte</performance.drawlabelsfix.tooltip>
+
+  <!-- EN: Optimize Map Loading -->
+  <temp.section>Optimiser le chargement de la carte</temp.section>
+
+  <!-- EN: Caches types in the constructor for 'Section' - this should be fixed in a future rw update -->
+  <!-- Contexte: Infobulle -->
+  <temp.section.tooltip>Met en cache les types dans le constructeur de 'Section' ; une future mise à jour de RimWorld devrait corriger ce point</temp.section.tooltip>
+
+  <!-- EN: Fix mod removal, may solve grey screen issue -->
+  <fix.fixmodremoval>Corriger le retrait de mods ; peut résoudre le problème de l'écran gris</fix.fixmodremoval>
+
+  <!-- EN: This fixes the area manager trying to loop through null area classes from missing mods -->
+  <!-- Contexte: Infobulle -->
+  <fix.fixmodremoval.tooltip>Empêche le gestionnaire de zones de parcourir les classes de zones nulles laissées par des mods absents</fix.fixmodremoval.tooltip>
+
+  <!-- EN: Fix missing mod factions -->
+  <fix.faction>Corriger les factions de mods absentes</fix.faction>
+
+  <!-- EN: Removes all references to deleted factions in world objects. This will solve issues when removing factions mid-save -->
+  <!-- Contexte: Infobulle -->
+  <fix.faction.tooltip>Retire des objets du monde toutes les références aux factions supprimées. Résout les problèmes causés par le retrait de factions en cours de partie</fix.faction.tooltip>
+
+  <!-- EN: Frame Profiler -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <frameprofiler.button>Frame Profiler</frameprofiler.button>
+
+  <!-- EN: Open the Frame Profiler -->
+  <frameprofiler.open>Ouvrir le Frame Profiler</frameprofiler.open>
+
+  <!-- EN: Open the game's built-in Frame Profiler. Turn on "Mirror timings to the vanilla Frame Profiler" in Settings to see Analyzer's timings in it too. -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~190 car. (EN: 144) max=190 -->
+  <frameprofiler.button.tip>Ouvre le Frame Profiler intégré au jeu. Activez « Mirror timings to the vanilla Frame Profiler » dans les paramètres pour y voir aussi les mesures d'Analyzer.</frameprofiler.button.tip>
+
+  <!-- EN: Patches -->
+  <tab.patches>Patchs</tab.patches>
+
+  <!-- EN: Harmony patches from every mod. They can run anywhere, so each row says whether it ran in ticks, frame updates or the interface, and the percentages are of the whole frame -->
+  <!-- Contexte: Description / infobulle -->
+  <tab.patches.desc>Patchs Harmony de tous les mods. Ils peuvent s'exécuter n'importe où : chaque ligne indique donc si le patch a été exécuté dans les ticks, les mises à jour de l'image ou l'interface, et les pourcentages portent sur l'image entière</tab.patches.desc>
+
+  <!-- EN: Spikes -->
+  <logs.spikes>Pics</logs.spikes>
+
+  <!-- EN: How many runs in the samples shown at the top were spikes: over 1 ms and over 5 times the method's usual run. Hover a row's count for the details, including methods that run on a steady interval. -->
+  <!-- Contexte: Description / infobulle -->
+  <logs.spikes.desc>Nombre d'exécutions qui étaient des pics dans les échantillons affichés en haut : plus de 1 ms et plus de 5 fois la durée habituelle de la méthode. Survolez le nombre d'une ligne pour voir les détails, y compris pour les méthodes exécutées à intervalle régulier.</logs.spikes.desc>
+
+  <!-- EN: Rows shown use {0} of the root, counting each row's own time once. -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~88 car. (EN: 66) max=88 -->
+  <logs.header.percenttotal>Les lignes utilisent {0} de la racine (temps propre compté une seule fois).</logs.header.percenttotal>
+
+  <!-- EN: Rows shown add up to {0} ms. -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <logs.header.mstotal>Les lignes affichées totalisent {0} ms.</logs.header.mstotal>
+
+  <!-- EN: Rows shown add up to {0} ms at their highest. -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~61 car. (EN: 45) max=61 -->
+  <logs.header.maxtotal>Les lignes affichées totalisent {0} ms à leur maximum.</logs.header.maxtotal>
+
+  <!-- EN: Sorted by this column. Click again for the default order. -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~77 car. (EN: 57) max=77 -->
+  <logs.header.sorted>Trié selon cette colonne. Cliquez encore pour l'ordre par défaut.</logs.header.sorted>
+
+  <!-- EN: Click to sort by this column. -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <logs.header.clicktosort>Cliquez pour trier selon cette colonne.</logs.header.clicktosort>
+
+  <!-- EN: Solid: {0} ms of its own time ({1} of the root). Faded: {2} ms including the profiled methods it calls ({3}). Averages over {4} samples, on the same scale as the bar at the top. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} -->
+  <logs.rowbar.tip>Couleur pleine : {0} ms de temps propre ({1} de la racine). Couleur estompée : {2} ms avec les méthodes profilées qu'elle appelle ({3}). Moyennes sur {4} échantillons, à la même échelle que la barre du haut.</logs.rowbar.tip>
+
+  <!-- EN: tick -->
+  <phase.tick>tick</phase.tick>
+
+  <!-- EN: update -->
+  <phase.update>mise à jour</phase.update>
+
+  <!-- EN: interface -->
+  <phase.interface>interface</phase.interface>
+
+  <!-- EN: other threads -->
+  <phase.threads>autres threads</phase.threads>
+
+  <!-- EN: outside the game loop -->
+  <phase.none>hors de la boucle de jeu</phase.none>
+
+  <!-- EN: tick -->
+  <unit.tick>tick</unit.tick>
+
+  <!-- EN: ticks -->
+  <unit.ticks>ticks</unit.ticks>
+
+  <!-- EN: frame -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <unit.frame>image</unit.frame>
+
+  <!-- EN: frames -->
+  <unit.frames>images</unit.frames>
+
+  <!-- EN: Whole frame -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <root.frame.title>Image entière</root.frame.title>
+
+  <!-- EN: frame -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <root.frame.noun>image</root.frame.noun>
+
+  <!-- EN: Game tick (TickManager.DoSingleTick) -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~49 car. (EN: 36) max=49 -->
+  <root.tick.title>Tick de jeu (TickManager.DoSingleTick)</root.tick.title>
+
+  <!-- EN: game tick -->
+  <root.tick.noun>tick de jeu</root.tick.noun>
+
+  <!-- EN: Frame update (Root_Play.Update) -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <root.update.title>Mise à jour de l'image (Root_Play.Update)</root.update.title>
+
+  <!-- EN: frame update -->
+  <root.update.noun>mise à jour de l'image</root.update.noun>
+
+  <!-- EN: {0}: {1} ms per {2}, avg of last {3} {4}. Rows: {5} ms ({6}) -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} {5} {6} -->
+  <root.heading>{0} : {1} ms par {2}, moyenne sur {3} {4}. Lignes : {5} ms ({6})</root.heading>
+
+  <!-- EN: Every number in this tab is an average over the last {0} {1} (up to 2,000), measured inside the {2} only. Calls made outside it are not counted here.\n\nThe rows below use {3} ms of it, counting each row's own time once. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <root.heading.tip>Chaque valeur de cet onglet est une moyenne sur {0} {1} (2 000 au plus), mesurée uniquement dans : {2}. Les appels faits en dehors ne sont pas comptés ici.\n\nLes lignes ci-dessous en utilisent {3} ms, le temps propre de chacune n'étant compté qu'une fois.</root.heading.tip>
+
+  <!-- EN: {0}\n{1} ms per {2} of its own time, {3} of the {4} -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} -->
+  <root.segment.tip>{0}\n{1} ms de temps propre par {2}, soit {3} du total ({4})</root.segment.tip>
+
+  <!-- EN: {0} other rows -->
+  <!-- Conserver tels quels : {0} -->
+  <root.otherrows>{0} autres lignes</root.otherrows>
+
+  <!-- EN: The whole bar is the {0}. Each coloured part is one row's own time, not counting other rows inside it, so nested rows are only counted once. The bar under each row uses the same colour and scale. This dark part is time this list doesn't cover. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <root.rest.tip>La barre entière représente : {0}. Chaque partie colorée est le temps propre d'une ligne, sans les autres lignes qu'elle contient : les lignes imbriquées ne sont donc comptées qu'une fois. La barre sous chaque ligne utilise la même couleur et la même échelle. Cette partie sombre est le temps que la liste ne couvre pas.</root.rest.tip>
+
+  <!-- EN: PollEvents: the engine reading window, mouse and keyboard events. -->
+  <frame.tip.poll>PollEvents : le moteur lit les événements de la fenêtre, de la souris et du clavier.</frame.tip.poll>
+
+  <!-- EN: GameUpdate: the game's update. Root_Play.Update and every game tick run in here. -->
+  <frame.tip.update>GameUpdate : la mise à jour du jeu. Root_Play.Update et tous les ticks de jeu s'exécutent ici.</frame.tip.update>
+
+  <!-- EN: CaptureFrame: building the frame to draw, including the map, the world and the interface (OnGUI). -->
+  <frame.tip.capture>CaptureFrame : la construction de l'image à afficher, dont la carte, le monde et l'interface (OnGUI).</frame.tip.capture>
+
+  <!-- EN: Other engine work: everything else the engine does each frame, such as GPU memory and render queue work. -->
+  <frame.tip.other>Autre travail du moteur : tout ce que le moteur fait d'autre à chaque image, comme gérer la mémoire du GPU et la file de rendu.</frame.tip.other>
+
+  <!-- EN: Waiting for the next frame: the main thread is idle, held back by vsync or the frame rate cap. This is not a cost; it is the headroom left before the game would drop below that rate. -->
+  <frame.tip.waiting>Attente de l'image suivante : le thread principal est inactif, retenu par la synchronisation verticale ou la limite d'images par seconde. Ce n'est pas un coût, mais la marge qui reste avant que le jeu passe sous cette fréquence.</frame.tip.waiting>
+
+  <!-- EN: waiting for next frame -->
+  <frame.waiting>attente de l'image suivante</frame.waiting>
+
+  <!-- EN: {0}\n{1} ms per frame, {2} of the frame -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <frame.segment.tip>{0}\n{1} ms par image, {2} de l'image</frame.segment.tip>
+
+  <!-- EN: x {0} ticks per frame -->
+  <!-- Conserver tels quels : {0} -->
+  <frame.ticksperframe>x {0} ticks par image</frame.ticksperframe>
+
+  <!-- EN: Frame map: where the work in this tab happens inside one average frame of {0} ms ({1} fps, last {2} frames) -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <frame.heading>Plan de l'image : où se fait le travail de cet onglet dans une image moyenne de {0} ms ({1} FPS, {2} dernières images)</frame.heading>
+
+  <!-- EN: A flame graph of one average frame, all on the same scale. The top bar is the engine's own breakdown: PollEvents, GameUpdate, CaptureFrame, other engine work, and waiting for the next frame. Under the part where this tab's root runs is the root itself, and under that the rows of this list, each by its own time. So the widths show how much of the whole frame what you are looking at really costs. -->
+  <!-- Contexte: Infobulle -->
+  <frame.heading.tip>Un graphique en flammes d'une image moyenne, le tout à la même échelle. La barre du haut est le découpage du moteur : PollEvents, GameUpdate, CaptureFrame, autre travail du moteur et attente de l'image suivante. Sous la partie où s'exécute la racine de cet onglet se trouve la racine elle-même, puis les lignes de cette liste, chacune selon son temps propre. Les largeurs montrent donc ce que coûte vraiment, sur l'image entière, ce que vous regardez.</frame.heading.tip>
+
+  <!-- EN: Whole frame -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <frame.label.whole>Image entière</frame.label.whole>
+
+  <!-- EN: Game ticks -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <frame.label.ticks>Ticks de jeu</frame.label.ticks>
+
+  <!-- EN: Frame update -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <frame.label.update>Mise à jour</frame.label.update>
+
+  <!-- EN: This tab -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <frame.label.tab>Cet onglet</frame.label.tab>
+
+  <!-- EN: {0}: {1} ms per {2}{3} = {4} ms per frame, {5} of the frame. It runs inside GameUpdate. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} {5} -->
+  <frame.root.tip>{0} : {1} ms par {2}{3} = {4} ms par image, {5} de l'image. S'exécute dans GameUpdate.</frame.root.tip>
+
+  <!-- EN: {0}\n{1} ms per {2} of its own time{3} = {4} ms per frame.\n{5} of the {6}, {7} of the whole frame. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} {5} {6} {7} -->
+  <frame.row.tip>{0}\n{1} ms de temps propre par {2}{3} = {4} ms par image.\n{5} du total ({6}), {7} de l'image entière.</frame.row.tip>
+
+  <!-- EN: This tab: {0}, {1} ms per {2}, avg of last {3} {4}. Rows: {5} ms ({6}) -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} {5} {6} -->
+  <frame.tab.heading>Cet onglet : {0}, {1} ms par {2}, moyenne sur {3} {4}. Lignes : {5} ms ({6})</frame.tab.heading>
+
+  <!-- EN: Every number in this tab is an average over the last {0} {1} (up to 2,000), measured inside the {2} only. Calls made outside it are not counted here.\n\nThe rows below use {3} ms of it, counting each row's own time once. The bar under each row uses the same colour as its part of the flame graph above. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <frame.tab.heading.tip>Chaque valeur de cet onglet est une moyenne sur {0} {1} (2 000 au plus), mesurée uniquement dans : {2}. Les appels faits en dehors ne sont pas comptés ici.\n\nLes lignes ci-dessous en utilisent {3} ms, le temps propre de chacune n'étant compté qu'une fois. La barre sous chaque ligne a la même couleur que sa partie du graphique en flammes ci-dessus.</frame.tab.heading.tip>
+
+  <!-- EN: Runs every {0} {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <spike.every>Intervalle d'exécution : {0} {1}.</spike.every>
+
+  <!-- EN: 1 spike in the last {0} {1}: worst {2} ms, usual run {3} ms. -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <spike.one>1 pic sur {0} {1} : {2} ms au pire, {3} ms d'habitude.</spike.one>
+
+  <!-- EN: {0} spikes in the last {1} {2}: worst {3} ms, usual run {4} ms. -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} -->
+  <spike.many>{0} pics sur {1} {2} : {3} ms au pire, {4} ms d'habitude.</spike.many>
+
+  <!-- EN: These are well above its usual run, so the interval doesn't explain them. -->
+  <spike.notinterval>Ils dépassent nettement la durée habituelle : l'intervalle ne les explique donc pas.</spike.notinterval>
+
+  <!-- EN: Each run takes about {0} ms. That's normal for this method, but it causes a regular hitch. -->
+  <!-- Conserver tels quels : {0} -->
+  <spike.heavy>Chaque exécution prend environ {0} ms. C'est normal pour cette méthode, mais cela provoque un à-coup régulier.</spike.heavy>
+
+  <!-- EN: Each run takes about {0} ms, so its time comes in bursts. That's expected. -->
+  <!-- Conserver tels quels : {0} -->
+  <spike.light>Chaque exécution prend environ {0} ms, son temps arrive donc par à-coups. C'est normal.</spike.light>
+
+  <!-- EN: Trace callers -->
+  <stack.trace>Tracer les appelants</stack.trace>
+
+  <!-- EN: Record which code paths call this method, sample by sample, so you can click a point below and see who made the calls in it. Ticking it again starts a fresh recording. -->
+  <!-- Contexte: Infobulle -->
+  <stack.trace.tip>Enregistre les chemins de code qui appellent cette méthode, échantillon par échantillon, pour que vous puissiez cliquer sur un point ci-dessous et voir d'où viennent ses appels. Cocher de nouveau la case démarre un nouvel enregistrement.</stack.trace.tip>
+
+  <!-- EN: Tracing {0}: {1} stacks captured, {2} different paths. Pause the analyzer to hold the samples still. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Limite: ~132 car. (EN: 100) max=132 -->
+  <stack.status.tracing>Traçage de {0} : {1} piles capturées, {2} chemins différents. Mettez Analyzer en pause pour figer les échantillons.</stack.status.tracing>
+
+  <!-- EN: Stopped: {0} stacks captured, {1} different paths. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~67 car. (EN: 50) max=67 -->
+  <stack.status.stopped>Arrêté : {0} piles capturées, {1} chemins différents.</stack.status.stopped>
+
+  <!-- EN: Tick 'Trace callers' to start recording. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~54 car. (EN: 40) max=54 -->
+  <stack.status.idle>Cochez « Tracer les appelants » pour enregistrer.</stack.status.idle>
+
+  <!-- EN: Drag to resize the samples and the stacks below them. -->
+  <!-- Contexte: Infobulle -->
+  <stack.splitter.tip>Faites glisser pour redimensionner les échantillons et les piles en dessous.</stack.splitter.tip>
+
+  <!-- EN: Click a sample to see its stacks, scroll to zoom at the mouse, drag to pan -->
+  <stack.samples.hint>Cliquez sur un échantillon pour voir ses piles, utilisez la molette pour zoomer sur la souris, faites glisser pour déplacer la vue</stack.samples.hint>
+
+  <!-- EN: Selected: {0} ago (click it again to show all) -->
+  <!-- Conserver tels quels : {0} -->
+  <stack.samples.selected>Sélection : il y a {0} (cliquez de nouveau pour tout afficher)</stack.samples.selected>
+
+  <!-- EN: {0} {1} ago: {2} ms, {3} calls -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <stack.sample.tip>Il y a {0} {1} : {2} ms, {3} appels</stack.sample.tip>
+
+  <!-- EN: No stacks recorded for this sample. -->
+  <stack.sample.none>Aucune pile enregistrée pour cet échantillon.</stack.sample.none>
+
+  <!-- EN: Click to see who made these calls. -->
+  <stack.sample.click>Cliquez pour voir d'où viennent ces appels.</stack.sample.click>
+
+  <!-- EN: Sample {0} {1} ago: {2} calls -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <stack.title.sample>Échantillon d'il y a {0} {1} : {2} appels</stack.title.sample>
+
+  <!-- EN: on {0} -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <stack.title.ontype>sur {0}</stack.title.ontype>
+
+  <!-- EN: split by caller from sampled stacks -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~48 car. (EN: 35) max=48 -->
+  <stack.title.sampled>par appelant, d'après les piles échantillonnées</stack.title.sampled>
+
+  <!-- EN: All recorded samples -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <stack.title.all>Tous les échantillons</stack.title.all>
+
+  <!-- EN: All recorded samples, calls on {0} -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <stack.title.alltype>Tous les échantillons, appels sur {0}</stack.title.alltype>
+
+  <!-- EN: No stacks were recorded for the selected sample -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~64 car. (EN: 47) max=64 -->
+  <stack.title.none>Aucune pile enregistrée pour l'échantillon sélectionné</stack.title.none>
+
+  <!-- EN: Calls -->
+  <stack.col.calls>Appels</stack.col.calls>
+
+  <!-- EN: Patches -->
+  <stack.col.patches>Patchs</stack.col.patches>
+
+  <!-- EN: Called from -->
+  <stack.col.calledfrom>Appelée par</stack.col.calledfrom>
+
+  <!-- EN: Method -->
+  <stack.col.method>Méthode</stack.col.method>
+
+  <!-- EN: Mod -->
+  <!-- Auto (mémoire de traduction, autre mod : astryl.psycasts) : à relire -->
+  <stack.col.mod>Mod</stack.col.mod>
+
+  <!-- EN: Each row is one distinct call path into this method. Every call is counted. When a sample has many calls, stacks are captured for the first 128 and then for every 2nd, 4th, 8th... call, and each captured stack counts for the calls it stands for, so the split between callers is then an estimate that adds up to the real total. When the row you selected is one type of a shared method (such as Pawn under Tick Things), only calls on that type are recorded. Called from is the method that made the call. Patches counts the Harmony patches on every method along the path. Click a row to see its full call stack. -->
+  <!-- Contexte: Infobulle -->
+  <stack.table.tip>Chaque ligne est un chemin d'appel distinct vers cette méthode. Tous les appels sont comptés. Quand un échantillon en compte beaucoup, les piles sont capturées pour les 128 premiers, puis pour un appel sur 2, 4, 8... Chaque pile capturée compte pour les appels qu'elle représente : la répartition entre appelants est alors une estimation, dont la somme donne le vrai total. Quand la ligne sélectionnée est un seul type d'une méthode partagée (comme Pawn sous Objets (tick)), seuls les appels sur ce type sont enregistrés. « Appelée par » donne la méthode à l'origine de l'appel. « Patchs » compte les patchs Harmony de toutes les méthodes du chemin. Cliquez sur une ligne pour voir sa pile d'appels complète.</stack.table.tip>
+
+  <!-- EN: Select a row to see its full call stack -->
+  <stack.select>Sélectionnez une ligne pour voir sa pile d'appels complète</stack.select>
+
+  <!-- EN: Full call stack, nearest caller first. Click a method to profile it -->
+  <stack.full>Pile d'appels complète, de l'appelant le plus proche au plus lointain. Cliquez sur une méthode pour la profiler</stack.full>
+
+  <!-- EN: Profile {0} (Custom {1}) -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <stack.menu.profile>Profiler {0} (personnalisé, {1})</stack.menu.profile>
+
+  <!-- EN: Profile the methods {0} calls (Custom {1}) -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <stack.menu.internal>Profiler les méthodes appelées par {0} (personnalisé, {1})</stack.menu.internal>
+
+  <!-- EN: Profile the Harmony patches on {0} (Custom {1}) -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <stack.menu.patches>Profiler les patchs Harmony de {0} (personnalisé, {1})</stack.menu.patches>
+
+  <!-- EN: Copy -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <!-- Auto (mémoire de traduction, autre mod : kopp.chooseyourmedicine) : à relire -->
+  <stack.menu.copy>Copier</stack.menu.copy>
+
+  <!-- EN: Open in dnSpy -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <stack.menu.dnspy>Ouvrir dans dnSpy</stack.menu.dnspy>
+
+</LanguageData>
