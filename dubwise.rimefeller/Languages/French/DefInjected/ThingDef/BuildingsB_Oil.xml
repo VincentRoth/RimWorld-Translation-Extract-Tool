@@ -1,0 +1,134 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: oil well head -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <OilWellHead.label>tête de puits de pétrole</OilWellHead.label>
+
+  <!-- EN: Abandoned oil well. When left unused, the pressure will rise back to full over time. Place a derrick directly over the well to continue using it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <OilWellHead.description>Un puits de pétrole abandonné. S'il n'est pas utilisé, sa pression remonte au maximum avec le temps. Placez un derrick directement sur le puits pour l'exploiter à nouveau.</OilWellHead.description>
+
+  <!-- EN: deep oil well head -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <DeepOilWellHead.label>tête de puits de pétrole profond</DeepOilWellHead.label>
+
+  <!-- EN: Abandoned oil well. When left unused, the pressure will rise back to full over time. Place a derrick directly over the well to continue using it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DeepOilWellHead.description>Un puits de pétrole abandonné. S'il n'est pas utilisé, sa pression remonte au maximum avec le temps. Placez un derrick directement sur le puits pour l'exploiter à nouveau.</DeepOilWellHead.description>
+
+  <!-- EN: Steel for pipe -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <OilWell.comps.CompRefuelable.fuelLabel>Acier pour les tubes</OilWell.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Pipe stockpile -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <OilWell.comps.CompRefuelable.fuelGizmoLabel>Réserve de tubes</OilWell.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot drill: Needs more pipe -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <OilWell.comps.CompRefuelable.outOfFuelMessage>Forage impossible : il faut plus de tubes</OilWell.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: oil well -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <OilWell.label>puits de pétrole</OilWell.label>
+
+  <!-- EN: Extracts oil from underground reservoirs. Requires a resource console to view the oil fields and miners to drill the well. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <OilWell.description>Extrait le pétrole des gisements souterrains. Nécessite une console de ressources pour voir les gisements et des mineurs pour forer le puits.</OilWell.description>
+
+  <!-- EN: Steel for pipe -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DeepOilWell.comps.CompRefuelable.fuelLabel>Acier pour les tubes</DeepOilWell.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Pipe stockpile -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DeepOilWell.comps.CompRefuelable.fuelGizmoLabel>Réserve de tubes</DeepOilWell.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot drill: Needs more pipe -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DeepOilWell.comps.CompRefuelable.outOfFuelMessage>Forage impossible : il faut plus de tubes</DeepOilWell.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: deep oil well -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <DeepOilWell.label>puits de pétrole profond</DeepOilWell.label>
+
+  <!-- EN: Extracts oil from deep underground reservoirs. Requires a resource console and ground radar to view the deep oil fields and miners to drill the well. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DeepOilWell.description>Extrait le pétrole des gisements souterrains profonds. Nécessite une console de ressources et un scanner géologique pour voir les gisements profonds, et des mineurs pour forer le puits.</DeepOilWell.description>
+
+  <!-- EN: crude oil storage -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <OilStorage.label>réservoir de pétrole brut</OilStorage.label>
+
+  <!-- EN: Stores crude oil from wells. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <OilStorage.description>Stocke le pétrole brut des puits.</OilStorage.description>
+
+  <!-- EN: Tank Level -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <OilStorage.comps.CompStorageTank.GizmoLabel>Niveau du réservoir</OilStorage.comps.CompStorageTank.GizmoLabel>
+
+  <!-- EN: chemfuel storage -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <FuelStorage.label>réservoir de chemfuel</FuelStorage.label>
+
+  <!-- EN: Stores chemfuel produced by crude crackers. Chemfuel can be pumped to connected chemfuel hoppers. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FuelStorage.description>Stocke le chemfuel produit par les craqueurs de pétrole brut. Le chemfuel peut être envoyé vers les pompes à chemfuel raccordées.</FuelStorage.description>
+
+  <!-- EN: Tank Level -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <FuelStorage.comps.CompStorageTank.GizmoLabel>Niveau du réservoir</FuelStorage.comps.CompStorageTank.GizmoLabel>
+
+  <!-- EN: resource console -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <ResourceConsole.label>console de ressources</ResourceConsole.label>
+
+  <!-- EN: Manned computer console required to operate crude crackers and refineries. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ResourceConsole.description>Une console informatique qui doit être tenue par un colon pour faire fonctionner les craqueurs de pétrole brut et les raffineries.</ResourceConsole.description>
+
+  <!-- EN: crude cracker -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <CrudeCracker.label>craqueur de pétrole brut</CrudeCracker.label>
+
+  <!-- EN: Cracks crude oil into chemfuel which must be stored on connected chemfuel tanks, chemfuel can be pumped to connected chemfuel hoppers. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <CrudeCracker.description>Transforme le pétrole brut en chemfuel, qui doit être stocké dans des réservoirs de chemfuel raccordés. Le chemfuel peut être envoyé vers les pompes à chemfuel raccordées.</CrudeCracker.description>
+
+  <!-- EN: Power mode -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <CrudeCracker.comps.CompCrudeCracker.GizmoLabel>Mode puissance</CrudeCracker.comps.CompCrudeCracker.GizmoLabel>
+
+  <!-- EN: chemfuel powerplant -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <FuelPowerplant.label>centrale au chemfuel</FuelPowerplant.label>
+
+  <!-- EN: Produces power by consuming chemfuel. Must be piped into chemfuel storage tanks. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FuelPowerplant.description>Produit de l'électricité en consommant du chemfuel. Doit être raccordée à des réservoirs de chemfuel.</FuelPowerplant.description>
+
+  <!-- EN: large chemfuel powerplant -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <LargeFuelPowerplant.label>grande centrale au chemfuel</LargeFuelPowerplant.label>
+
+  <!-- EN: Produces power by consuming chemfuel. Must be piped into chemfuel storage tanks. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LargeFuelPowerplant.description>Produit de l'électricité en consommant du chemfuel. Doit être raccordée à des réservoirs de chemfuel.</LargeFuelPowerplant.description>
+
+</LanguageData>

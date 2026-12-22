@@ -1,0 +1,235 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Generate synthylene floor styles from other flooring -->
+  <!-- Contexte: Description / infobulle -->
+  <GenerateFloorsDesc>Génère des styles de sol en synthylène à partir d'autres sols</GenerateFloorsDesc>
+
+  <!-- EN: Generate floors -->
+  <GenerateFloors>Générer des sols</GenerateFloors>
+
+  <!-- EN: Toggle Valve -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <CommandDesignateOpenCloseValveLabelRimefeller>Actionner la vanne</CommandDesignateOpenCloseValveLabelRimefeller>
+
+  <!-- EN: Toggle the valve open or closed -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <CommandDesignateOpenCloseValveDescRimefeller>Ouvre ou ferme la vanne</CommandDesignateOpenCloseValveDescRimefeller>
+
+  <!-- EN: Valve Closed -->
+  <ValveClosedRimefeller>Vanne fermée</ValveClosedRimefeller>
+
+  <!-- EN: Oil:{0}/h Fuel:{1}/h -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <OilToFuelReadout>Pétrole : {0}/h Chemfuel : {1}/h</OilToFuelReadout>
+
+  <!-- EN: Not working -->
+  <CrackerNotWorking>À l'arrêt</CrackerNotWorking>
+
+  <!-- EN: No uncured plasteel -->
+  <NoUncuredPlasteel>Pas de plastacier non durci</NoUncuredPlasteel>
+
+  <!-- EN: No uncured synthamide -->
+  <NoUncuredSynthamide>Pas de synthamide non durci</NoUncuredSynthamide>
+
+  <!-- EN: Cannot change mode while curing -->
+  <CantModeAutoclave>Impossible de changer de mode pendant le durcissement</CantModeAutoclave>
+
+  <!-- EN: Curing Time: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CuringTime>Temps de durcissement : {0}</CuringTime>
+
+  <!-- EN: Production paused -->
+  <ProductionPaused>Production en pause</ProductionPaused>
+
+  <!-- EN: Cure Plasteel -->
+  <CurePlasteel>Durcir du plastacier</CurePlasteel>
+
+  <!-- EN: Cure Composite -->
+  <CureComposite>Durcir du composite</CureComposite>
+
+  <!-- EN: Toggle between curing plasteel or composite at this autoclave -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~82 car. (EN: 61) max=82 -->
+  <CommandCompositeModeDesc>Choisit si cet autoclave durcit du plastacier ou du composite</CommandCompositeModeDesc>
+
+  <!-- EN: Fuel Storage: {0} / {1}L -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FuelStorage>Chemfuel stocké : {0} / {1} L</FuelStorage>
+
+  <!-- EN: Piped Fuel Storage: {0}L -->
+  <!-- Conserver tels quels : {0} -->
+  <TotalFuelStorage>Chemfuel stocké raccordé : {0} L</TotalFuelStorage>
+
+  <!-- EN: Drilling oil well -->
+  <DrillingPhase>Forage du puits de pétrole</DrillingPhase>
+
+  <!-- EN: The oil derrick has been constructed, but the well still needs to be drilled.\n\nA colonist with the mining skill must supervise the drilling operation until it is complete.\n\nUp to 3 colonists can supervise the drilling at the same time to speed up the process\n\nProgress: {0} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <DrillingPhaseDesc>Le derrick est construit, mais il reste à forer le puits.\n\nUn colon ayant la compétence de minage doit superviser le forage jusqu'à la fin.\n\nJusqu'à 3 colons peuvent superviser le forage en même temps pour l'accélérer.\n\nProgression : {0}</DrillingPhaseDesc>
+
+  <!-- EN: Oil Storage: {0} / {1}L -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <OilStorage>Pétrole stocké : {0} / {1} L</OilStorage>
+
+  <!-- EN: Well Pressure: x{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <WellPressure>Pression du puits : x{0}</WellPressure>
+
+  <!-- EN: Well Capacity: {0} L/day -->
+  <!-- Conserver tels quels : {0} -->
+  <OilWellCapacity>Capacité du puits : {0} L/jour</OilWellCapacity>
+
+  <!-- EN: Piped Oil Storage: {0} L ({1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TotalOilStorage>Pétrole stocké raccordé : {0} L ({1})</TotalOilStorage>
+
+  <!-- EN: Piped Capacity: {0} L/day -->
+  <!-- Conserver tels quels : {0} -->
+  <PipedOilPumpCapacity>Capacité raccordée : {0} L/jour</PipedOilPumpCapacity>
+
+  <!-- EN: Drilling Progress: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <DrillingProgress>Progression du forage : {0}</DrillingProgress>
+
+  <!-- EN: Clean Spill -->
+  <CleanOilSpill>Nettoyer le pétrole</CleanOilSpill>
+
+  <!-- EN: Cleanup Oil spills or Napalm trails -->
+  <!-- Contexte: Description / infobulle -->
+  <CleanOilSpillDesc>Nettoie les nappes de pétrole et les traînées de napalm</CleanOilSpillDesc>
+
+  <!-- EN: Deconstruct Pipeline -->
+  <DesignatorRemovePipeline>Déconstruire l'oléoduc</DesignatorRemovePipeline>
+
+  <!-- EN: Deconstruct oil pipeline -->
+  <!-- Contexte: Description / infobulle -->
+  <DesignatorRemovePipelineDesc>Déconstruit des oléoducs</DesignatorRemovePipelineDesc>
+
+  <!-- EN: Too close to existing wellhead, Place directly over an unused well to access it again -->
+  <PlaceDirectlyOverWell>Trop près d'une tête de puits. Placez-le directement sur un puits inutilisé pour l'exploiter à nouveau</PlaceDirectlyOverWell>
+
+  <!-- EN: Fuel usage: {0} L/day -->
+  <!-- Conserver tels quels : {0} -->
+  <FuelPowerplantUsage>Consommation de chemfuel : {0} L/jour</FuelPowerplantUsage>
+
+  <!-- EN: Curing failed due to power loss -->
+  <CuringFailed>Durcissement raté à cause d'une coupure de courant</CuringFailed>
+
+  <!-- EN: Drain Tank -->
+  <DrainStorageTank>Vidanger le réservoir</DrainStorageTank>
+
+  <!-- EN: Drain the contents of this tank to other available tanks -->
+  <!-- Contexte: Description / infobulle -->
+  <DrainStorageTankDesc>Vide le contenu de ce réservoir dans les autres réservoirs disponibles</DrainStorageTankDesc>
+
+  <!-- EN: Increase Power -->
+  <RaiseRefinerPower>Augmenter la puissance</RaiseRefinerPower>
+
+  <!-- EN: Reduce Power -->
+  <LowerRefinerPower>Réduire la puissance</LowerRefinerPower>
+
+  <!-- EN: Reduces the power used by the refiner to reduce the output -->
+  <!-- Contexte: Description / infobulle -->
+  <LowerRefinerPowerDesc>Réduit la puissance utilisée par la raffinerie, et donc sa production</LowerRefinerPowerDesc>
+
+  <!-- EN: Increases the power used by the refiner to increase the output -->
+  <!-- Contexte: Description / infobulle -->
+  <RaiseRefinerPowerDesc>Augmente la puissance utilisée par la raffinerie, et donc sa production</RaiseRefinerPowerDesc>
+
+  <!-- EN: No connected refineries or crackers ready for work -->
+  <NoRefinerNeedsWork>Aucune raffinerie ni aucun craqueur raccordé n'est prêt à travailler</NoRefinerNeedsWork>
+
+  <!-- EN: A working Ground-penetrating scanner is needed to see deep oil reservoirs -->
+  <RequiresDeepScanner>Un scanner géologique en état de marche est nécessaire pour voir les gisements de pétrole profonds</RequiresDeepScanner>
+
+  <!-- EN: A working Resource console is needed to see oil reservoirs -->
+  <RequiresResourceConsole>Une console de ressources en état de marche est nécessaire pour voir les gisements de pétrole</RequiresResourceConsole>
+
+  <!-- EN: Allowed Crafting Skill {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AllowedCraftingSkill>Niveau d'artisanat autorisé : {0}</AllowedCraftingSkill>
+
+  <!-- EN: Fuel Production Limit {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <FuelStorageLimit>Limite de production de chemfuel : {0}</FuelStorageLimit>
+
+  <!-- EN: Oil Production Limit {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <OilStorageLimit>Limite de production de pétrole : {0}</OilStorageLimit>
+
+  <!-- EN: Crackers will stop once they reach the maximum, then work again once it falls below the minimum.\n\nTick to enable -->
+  <!-- Contexte: Infobulle -->
+  <FuelStoragelimitTip>Les craqueurs s'arrêtent quand le maximum est atteint, puis reprennent une fois passés sous le minimum.\n\nCochez pour activer</FuelStoragelimitTip>
+
+  <!-- EN: Oil wells will stop once they reach the maximum, then work again once it falls below the minimum.\n\nTick to enable -->
+  <!-- Contexte: Infobulle -->
+  <OilStoragelimitTip>Les puits de pétrole s'arrêtent quand le maximum est atteint, puis reprennent une fois passés sous le minimum.\n\nCochez pour activer</OilStoragelimitTip>
+
+  <!-- EN: Fuel Pump Limit -->
+  <FuelPumpLimit>Limite des pompes à chemfuel</FuelPumpLimit>
+
+  <!-- EN: Pump fuel until this amount is reached, Tick to enable -->
+  <!-- Contexte: Infobulle -->
+  <FuelPumpLimitTip>Pompe du chemfuel jusqu'à atteindre cette quantité. Cochez pour activer</FuelPumpLimitTip>
+
+  <!-- EN: Resource console -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <ResourceConsoleAlert>Console de ressources</ResourceConsoleAlert>
+
+  <!-- EN: Open the bills tab on the resource console to change settings for oil and fuel production and add bills for refineries -->
+  <!-- Contexte: Description / infobulle -->
+  <ResourceConsoleAlertDesc>Ouvrez l'onglet Tâches de la console de ressources pour changer les réglages de production de pétrole et de chemfuel, et pour ajouter des tâches aux raffineries</ResourceConsoleAlertDesc>
+
+  <!-- EN: Console Settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <ConsoleSettings>Réglages de la console</ConsoleSettings>
+
+  <!-- EN: Global Settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : nuanki.adaptivestorageglobalsettings) : à relire -->
+  <GlobalSettings>Réglages globaux</GlobalSettings>
+
+  <!-- EN: Pick Synthylene Colour -->
+  <PickSynthyleneColour>Couleur du synthylène</PickSynthyleneColour>
+
+  <!-- EN: Pick the colour of synthylene this refiner produces -->
+  <!-- Contexte: Description / infobulle -->
+  <PickSynthyleneColourDesc>Choisissez la couleur du synthylène produit par cette raffinerie</PickSynthyleneColourDesc>
+
+  <!-- EN: Buffer: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillafactionsexpanded.core) : à relire -->
+  <RefineryBuffer>Tampon : {0}</RefineryBuffer>
+
+  <!-- EN: Kick over -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <KickOver>Renverser</KickOver>
+
+  <!-- EN: Kick the barrel over and spill the oil onto the ground -->
+  <!-- Contexte: Description / infobulle -->
+  <KickOverDesc>Renverse le baril et répand le pétrole sur le sol</KickOverDesc>
+
+  <!-- EN: Products -->
+  <ConsoleProducts>Produits</ConsoleProducts>
+
+  <!-- EN: Wiki -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <WikiButton>Wiki</WikiButton>
+
+  <!-- EN: Discord -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <DiscordButton>Discord</DiscordButton>
+
+  <!-- EN: Rimefeller Wiki -->
+  <RimefellerWiki>Wiki de Rimefeller</RimefellerWiki>
+
+  <!-- EN: Dubs Mods Discord -->
+  <DubsModsDiscord>Discord de Dubs Mods</DubsModsDiscord>
+
+</LanguageData>

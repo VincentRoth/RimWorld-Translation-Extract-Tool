@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: oil spill -->
+  <!-- Contexte: IncidentDef : texte d'événement -->
+  <OilSpill.label>marée noire</OilSpill.label>
+
+  <!-- EN: Oil Spill -->
+  <!-- Contexte: IncidentDef : titre de la lettre (icône d'alerte à droite de l'écran) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <OilSpill.letterLabel>Marée noire</OilSpill.letterLabel>
+
+  <!-- EN: A section of pipeline has broken and Oil has spilled out, Oil can be cleaned using the clean oil designator. -->
+  <!-- Contexte: IncidentDef : corps de la lettre (conserver {0}, [PAWN_label] etc.) -->
+  <OilSpill.letterText>Une section d'oléoduc s'est rompue et du pétrole s'est déversé. Vous pouvez désigner le pétrole à nettoyer avec l'ordre « Nettoyer le pétrole ».</OilSpill.letterText>
+
+  <!-- EN: tremors -->
+  <!-- Contexte: IncidentDef : texte d'événement -->
+  <DrillQuake.label>secousses</DrillQuake.label>
+
+  <!-- EN: Tremors -->
+  <!-- Contexte: IncidentDef : titre de la lettre (icône d'alerte à droite de l'écran) - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <DrillQuake.letterLabel>Secousses</DrillQuake.letterLabel>
+
+  <!-- EN: Excessive oil drilling has caused ground instability. -->
+  <!-- Contexte: IncidentDef : corps de la lettre (conserver {0}, [PAWN_label] etc.) -->
+  <DrillQuake.letterText>Des forages pétroliers excessifs ont rendu le sol instable.</DrillQuake.letterText>
+
+</LanguageData>

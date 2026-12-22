@@ -1,0 +1,96 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: napalm shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <Shell_Napalm.label>obus au napalm</Shell_Napalm.label>
+
+  <!-- EN: A shell filled with flammable gel and a small explosive charge. Starts fires when detonated. Can be fired from mortars. Explodes when damaged. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Shell_Napalm.description>Un obus rempli de gel inflammable et d'une petite charge explosive. Provoque des incendies en détonant. Peut être tiré par un mortier. Explose s'il est endommagé.</Shell_Napalm.description>
+
+  <!-- EN: napalm shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <Bullet_Shell_Napalm.label>obus au napalm</Bullet_Shell_Napalm.label>
+
+  <!-- EN: napalm -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <Napalm.label>napalm</Napalm.label>
+
+  <!-- EN: Highly flammable sticky jelly used in incendiary bombs, consisting of chemfuel thickened with synthylene. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Napalm.description>Une gelée collante très inflammable utilisée dans les bombes incendiaires, faite de chemfuel épaissi avec du synthylène.</Napalm.description>
+
+  <!-- EN: oil barrel -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <OilBarrel.label>baril de pétrole</OilBarrel.label>
+
+  <!-- EN: A barrel filled with crude oil, can be dumped, burned, or processed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <OilBarrel.description>Un baril rempli de pétrole brut, qui peut être déversé, brûlé ou transformé.</OilBarrel.description>
+
+  <!-- EN: uncured plasteel -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <UncuredPlasteel.label>plastacier non durci</UncuredPlasteel.label>
+
+  <!-- EN: Uncured plasteel, requires curing in an autoclave. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <UncuredPlasteel.description>Du plastacier non durci, à durcir dans un autoclave.</UncuredPlasteel.description>
+
+  <!-- EN: synthamide -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <Synthamide.label>synthamide</Synthamide.label>
+
+  <!-- EN: Synthamide fibers are heat-resistant and strong synthetic fibers, they can be used for creating very durable clothing or to create high strength composite materials. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Synthamide.description>Les fibres de synthamide sont des fibres synthétiques solides et résistantes à la chaleur. Elles servent à fabriquer des vêtements très durables ou des matériaux composites très résistants.</Synthamide.description>
+
+  <!-- EN: synthamide -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Synthamide.stuffProps.stuffAdjective>synthamide</Synthamide.stuffProps.stuffAdjective>
+
+  <!-- EN: A synthetic building material. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Synthylene.description>Un matériau de construction synthétique.</Synthylene.description>
+
+  <!-- EN: synthylene -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Synthylene.stuffProps.stuffAdjective>synthylène</Synthylene.stuffProps.stuffAdjective>
+
+  <!-- EN: synthylene -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <Synthylene.label>synthylène</Synthylene.label>
+
+  <!-- EN: uncured synthamide composite -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <UncuredComposite.label>composite de synthamide non durci</UncuredComposite.label>
+
+  <!-- EN: Uncured synthamide composite, requires curing in an autoclave. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <UncuredComposite.description>Du composite de synthamide non durci, à durcir dans un autoclave.</UncuredComposite.description>
+
+  <!-- EN: composite -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <FiberComposite.label>composite</FiberComposite.label>
+
+  <!-- EN: Synthamide composite is a high strength light weight fire resistant spacer tech composite material, made of a polymer matrix reinforced with aramid fibres. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FiberComposite.description>Le composite de synthamide est un matériau de l'ère spatiale très solide, léger et résistant au feu, fait d'une matrice de polymère renforcée par des fibres d'aramide.</FiberComposite.description>
+
+  <!-- EN: Composite -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <FiberComposite.stuffProps.stuffAdjective>composite</FiberComposite.stuffProps.stuffAdjective>
+
+</LanguageData>
