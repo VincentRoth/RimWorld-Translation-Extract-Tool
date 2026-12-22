@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: psionic gravitational pressure -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <US_PsychicCrush.label>pression gravitationnelle psionique</US_PsychicCrush.label>
+
+  <!-- EN: Psychic pressure crushes body parts over time, and inflicts severe debuffs on combat abilities, movement, and manipulation. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <US_PsychicCrush.description>Une pression psychique qui écrase peu à peu des parties du corps et réduit fortement les capacités de combat, le déplacement et la manipulation.</US_PsychicCrush.description>
+
+  <!-- EN: crushing -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <US_PsychicCrush.stages.crushing.label>écrasante</US_PsychicCrush.stages.crushing.label>
+
+  <!-- EN: Crushed -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <US_PsychicCrush.injuryProps.destroyedLabel>Écrasé(e)</US_PsychicCrush.injuryProps.destroyedLabel>
+
+  <!-- EN: Burst -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <US_PsychicCrush.injuryProps.destroyedOutLabel>Éclaté(e)</US_PsychicCrush.injuryProps.destroyedOutLabel>
+
+  <!-- EN: psionic gravitational pressure -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <US_PsychicCrush.labelNoun>TODO</US_PsychicCrush.labelNoun>
+
+  <!-- EN: {0} in the {1} -->
+  <!-- Contexte: HediffDef : nom joli (journal de soins) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <US_PsychicPressure.labelNounPretty>un {0} au/à la {1}</US_PsychicPressure.labelNounPretty>
+
+  <!-- EN: psychic crush -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <US_PsychicPressure.label>écrasement psychique</US_PsychicPressure.label>
+
+  <!-- EN: a psychic crush -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <US_PsychicPressure.labelNoun>un écrasement psychique</US_PsychicPressure.labelNoun>
+
+  <!-- EN: A crush wound inflicted by psychically created pressure. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <US_PsychicPressure.description>Un écrasement infligé par une pression d'origine psychique.</US_PsychicPressure.description>
+
+  <!-- EN: bandaged -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <US_PsychicPressure.comps.HediffComp_TendDuration.labelTendedWell>bandé</US_PsychicPressure.comps.HediffComp_TendDuration.labelTendedWell>
+
+  <!-- EN: tended -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <US_PsychicPressure.comps.HediffComp_TendDuration.labelTendedWellInner>soigné</US_PsychicPressure.comps.HediffComp_TendDuration.labelTendedWellInner>
+
+  <!-- EN: tended -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <US_PsychicPressure.comps.HediffComp_TendDuration.labelSolidTendedWell>soigné</US_PsychicPressure.comps.HediffComp_TendDuration.labelSolidTendedWell>
+
+  <!-- EN: Crushed -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <US_PsychicPressure.injuryProps.destroyedLabel>Écrasé(e)</US_PsychicPressure.injuryProps.destroyedLabel>
+
+  <!-- EN: Crushed -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <US_PsychicPressure.injuryProps.destroyedOutLabel>Écrasé(e)</US_PsychicPressure.injuryProps.destroyedOutLabel>
+
+</LanguageData>

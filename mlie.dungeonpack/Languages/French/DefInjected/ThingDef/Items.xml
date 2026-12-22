@@ -1,0 +1,433 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Use {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (officiel) : à relire -->
+  <DP_GaiaFury.comps.CompUsable.useLabel>Utiliser {0_label}</DP_GaiaFury.comps.CompUsable.useLabel>
+
+  <!-- EN: Land's Wrath -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <DP_GaiaFury.label>colère de la terre</DP_GaiaFury.label>
+
+  <!-- EN: A mysterious archotech device that pulsates a primal frequency. Can be activated without limit to drive all nearby untamed animals mad. While mostly harmless to humans, the pulse may also irritate nearby humans temporairly. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DP_GaiaFury.description>Un mystérieux appareil archotech qui émet une fréquence primitive. Il peut être activé sans limite pour rendre fous tous les animaux sauvages des environs. En général sans danger pour les humains, l'impulsion peut toutefois irriter un moment ceux qui se trouvent à proximité.</DP_GaiaFury.description>
+
+  <!-- EN: zeus bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <DP_Bullet_ZeusCannon.label>projectile du canon Zeus</DP_Bullet_ZeusCannon.label>
+
+  <!-- EN: Zeus Cannon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <DP_ZeusCannon.label>canon Zeus</DP_ZeusCannon.label>
+
+  <!-- EN: An advanced ultratech weapon capable of launching a rapid volley of terrifying lightning bolts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DP_ZeusCannon.description>Une arme ultratech avancée, capable de lancer une salve rapide d'éclairs terrifiants.</DP_ZeusCannon.description>
+
+  <!-- EN: grip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <DP_ZeusCannon.tools.grip.label>poignée</DP_ZeusCannon.tools.grip.label>
+
+  <!-- EN: Zeus Cannon -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DP_ZeusCannon.verbs.Verb_Shoot.label>canon Zeus</DP_ZeusCannon.verbs.Verb_Shoot.label>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <DP_MechSignalArtifact.comps.CompApparelReloadable.chargeNoun>charge</DP_MechSignalArtifact.comps.CompApparelReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <DP_MechSignalArtifact.comps.CompApparelReloadable.cooldownGerund>en recharge</DP_MechSignalArtifact.comps.CompApparelReloadable.cooldownGerund>
+
+  <!-- EN: Mech Signaller -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <DP_MechSignalArtifact.label>balise à mécanoïdes</DP_MechSignalArtifact.label>
+
+  <!-- EN: An ancient military targeting device that signals an orbital platform to deploy a random squad of friendly mechanoids.\n		\n		The device can used indefinitely, though its age causes it to require constant maintenance. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DP_MechSignalArtifact.description>Un ancien dispositif de ciblage militaire, qui ordonne à une plateforme orbitale de larguer une escouade aléatoire de mécanoïdes alliés.\n\nIl peut être utilisé indéfiniment, mais son âge impose un entretien constant.</DP_MechSignalArtifact.description>
+
+  <!-- EN: mech signaller -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DP_MechSignalArtifact.verbs.mech_signaller.label>balise à mécanoïdes</DP_MechSignalArtifact.verbs.mech_signaller.label>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <DP_InsanityLanceUnequip.comps.CompApparelReloadable.chargeNoun>charge</DP_InsanityLanceUnequip.comps.CompApparelReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <DP_InsanityLanceUnequip.comps.CompApparelReloadable.cooldownGerund>en recharge</DP_InsanityLanceUnequip.comps.CompApparelReloadable.cooldownGerund>
+
+  <!-- EN: psychic insanity lance -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <DP_InsanityLanceUnequip.label>artefact de folie psychique</DP_InsanityLanceUnequip.label>
+
+  <!-- EN: A limited-use psychic effector. It overwhelms the target's mind with terrifying perceptual distortions, driving them into a berserk state. There is a risk of brain damage. It has a long range, but requires line of sight. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DP_InsanityLanceUnequip.description>Un effecteur psychique à usage limité. Il submerge l'esprit de la cible de distorsions perceptives terrifiantes et la plonge dans une folie furieuse. Risque de lésions cérébrales. Longue portée, mais nécessite une ligne de vue.</DP_InsanityLanceUnequip.description>
+
+  <!-- EN: psychic insanity lance -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <!-- Auto (officiel) : à relire -->
+  <DP_InsanityLanceUnequip.verbs.psychic_insanity_lance.label>artefact de folie psychique</DP_InsanityLanceUnequip.verbs.psychic_insanity_lance.label>
+
+  <!-- EN: psychic insanity immune -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (officiel) : à relire -->
+  <DP_InsanityLanceUnequip.verbs.psychic_insanity_lance.invalidTargetPawn>immunité à la folie psychique</DP_InsanityLanceUnequip.verbs.psychic_insanity_lance.invalidTargetPawn>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <DP_OrbOfMadness.comps.CompApparelReloadable.chargeNoun>charge</DP_OrbOfMadness.comps.CompApparelReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <DP_OrbOfMadness.comps.CompApparelReloadable.cooldownGerund>en recharge</DP_OrbOfMadness.comps.CompApparelReloadable.cooldownGerund>
+
+  <!-- EN: Orb of Madness -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <DP_OrbOfMadness.label>orbe de la folie</DP_OrbOfMadness.label>
+
+  <!-- EN: A cursed orb touched by the void. Peering into the orb at someone causes even the psychically immunue to go insane.\n		However, the orb has been known to sometimes inflict the same madness on its user. The orb occasionally needs to be refuelled with exotic materials. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DP_OrbOfMadness.description>Un orbe maudit, touché par le néant. Regarder quelqu'un à travers lui suffit à le rendre fou, même s'il est immunisé contre les effets psychiques.\nIl arrive cependant que l'orbe inflige la même folie à son utilisateur. Il doit parfois être rechargé avec des matériaux exotiques.</DP_OrbOfMadness.description>
+
+  <!-- EN: psychic insanity lance -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <!-- Auto (officiel) : à relire -->
+  <DP_OrbOfMadness.verbs.psychic_insanity_lance.label>artefact de folie psychique</DP_OrbOfMadness.verbs.psychic_insanity_lance.label>
+
+  <!-- EN: psychic insanity immune -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (officiel) : à relire -->
+  <DP_OrbOfMadness.verbs.psychic_insanity_lance.invalidTargetPawn>immunité à la folie psychique</DP_OrbOfMadness.verbs.psychic_insanity_lance.invalidTargetPawn>
+
+  <!-- EN: Ethereal Cloak -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <DP_EtherealCloak.label>cape éthérée</DP_EtherealCloak.label>
+
+  <!-- EN: An ancient, threadbear cloak constructed by a long forgotten civilization. The wearer of the cloak becomes invisible, but their ability to interact with this plane of reality becomes limited. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DP_EtherealCloak.description>Une ancienne cape élimée, confectionnée par une civilisation oubliée depuis longtemps. Son porteur devient invisible, mais sa capacité à interagir avec ce plan de la réalité est limitée.</DP_EtherealCloak.description>
+
+  <!-- EN: A robe worn by Ninjas. Not intended for player use. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DP_NinjaRobe.description>Une tenue portée par les ninjas. Non destinée aux joueurs.</DP_NinjaRobe.description>
+
+  <!-- EN: Ninja Garment -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <DP_NinjaRobe.label>tenue de ninja</DP_NinjaRobe.label>
+
+  <!-- EN: cannonball -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <DP_Cannonball.label>boulet de canon</DP_Cannonball.label>
+
+  <!-- EN: cannon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <DP_CannonNoEquip.label>canon</DP_CannonNoEquip.label>
+
+  <!-- EN: A weapon representing an enemy mortar. Not intended for player use. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DP_CannonNoEquip.description>Une arme représentant un mortier ennemi. Non destinée aux joueurs.</DP_CannonNoEquip.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <DP_CannonNoEquip.tools.stock.label>crosse</DP_CannonNoEquip.tools.stock.label>
+
+  <!-- EN: cannon -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DP_CannonNoEquip.verbs.Verb_Shoot.label>canon</DP_CannonNoEquip.verbs.Verb_Shoot.label>
+
+  <!-- EN: RocketLauncher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <DP_RocketNoEquip.label>lance-roquettes</DP_RocketNoEquip.label>
+
+  <!-- EN: A weapon representing a rocket complex. Not intended for player use. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DP_RocketNoEquip.description>Une arme représentant une batterie de roquettes. Non destinée aux joueurs.</DP_RocketNoEquip.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <DP_RocketNoEquip.tools.stock.label>crosse</DP_RocketNoEquip.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DP_RocketNoEquip.tools.barrel.label>canon</DP_RocketNoEquip.tools.barrel.label>
+
+  <!-- EN: RocketLauncher -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DP_RocketNoEquip.verbs.Verb_Shoot.label>lance-roquettes</DP_RocketNoEquip.verbs.Verb_Shoot.label>
+
+  <!-- EN: Chain Vulcan -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <DP_ChainVulcan.label>canon Vulcan à chaîne</DP_ChainVulcan.label>
+
+  <!-- EN: An advanced weapon originally designed as a spaceship armament. It has a long warmup phase, but can be fired continuously once charged. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DP_ChainVulcan.description>Une arme avancée, conçue à l'origine pour équiper des vaisseaux spatiaux. Sa mise en chauffe est longue, mais elle peut ensuite tirer en continu.</DP_ChainVulcan.description>
+
+  <!-- EN: barrels -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <DP_ChainVulcan.tools.barrels.label>canons</DP_ChainVulcan.tools.barrels.label>
+
+  <!-- EN: Chain Vulcan -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <DP_ChainVulcan.verbs.Verb_Shoot.label>canon Vulcan à chaîne</DP_ChainVulcan.verbs.Verb_Shoot.label>
+
+  <!-- EN: sniper rifle bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <DP_Bullet_IG.label>balle de fusil de précision</DP_Bullet_IG.label>
+
+  <!-- EN: Infinity Gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <DP_InfinityGun.label>fusil Infinity</DP_InfinityGun.label>
+
+  <!-- EN: Standard issue rifle of ultratech snipers. Even without AI combat modules, this rifle can shoot extremely far. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DP_InfinityGun.description>Le fusil réglementaire des tireurs d'élite ultratech. Même sans module de combat à IA, il tire extrêmement loin.</DP_InfinityGun.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <DP_InfinityGun.tools.stock.label>crosse</DP_InfinityGun.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DP_InfinityGun.tools.barrel.label>canon</DP_InfinityGun.tools.barrel.label>
+
+  <!-- EN: Infinity Gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <DP_InfinityGun.verbs.Verb_Shoot.label>fusil Infinity</DP_InfinityGun.verbs.Verb_Shoot.label>
+
+  <!-- EN: sunfire -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <DP_ProjSunfire.label>feu solaire</DP_ProjSunfire.label>
+
+  <!-- EN: Radiance of the Sun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <DP_SolarRadiance.label>éclat du soleil</DP_SolarRadiance.label>
+
+  <!-- EN: A massive weapon capable of blanketing entire towns with flames. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DP_SolarRadiance.description>Une arme massive, capable de recouvrir de flammes des villes entières.</DP_SolarRadiance.description>
+
+  <!-- EN: barrels -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <DP_SolarRadiance.tools.barrels.label>canons</DP_SolarRadiance.tools.barrels.label>
+
+  <!-- EN: Radiance of the Sun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <DP_SolarRadiance.verbs.Verb_Shoot.label>éclat du soleil</DP_SolarRadiance.verbs.Verb_Shoot.label>
+
+  <!-- EN: Blessing of the Sun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <DP_SolarGuidance.label>bénédiction du soleil</DP_SolarGuidance.label>
+
+  <!-- EN: This pawn has the blessing of a mysterious power. They can shoot powerful flames from their hands. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DP_SolarGuidance.description>Ce personnage a reçu la bénédiction d'une puissance mystérieuse. Il peut projeter de puissantes flammes de ses mains.</DP_SolarGuidance.description>
+
+  <!-- EN: barrels -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <DP_SolarGuidance.tools.barrels.label>canons</DP_SolarGuidance.tools.barrels.label>
+
+  <!-- EN: Blessing of the Sun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <DP_SolarGuidance.verbs.Verb_Shoot.label>bénédiction du soleil</DP_SolarGuidance.verbs.Verb_Shoot.label>
+
+  <!-- EN: lightbeam -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <DP_LightBeamBullet.label>rayon de lumière</DP_LightBeamBullet.label>
+
+  <!-- EN: lightbeam -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <DP_LightBeam.label>rayon de lumière</DP_LightBeam.label>
+
+  <!-- EN: A powerful ultratech weapon that fires an extremely rapid, concentrated stream of bullets at a target. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DP_LightBeam.description>Une puissante arme ultratech, qui tire sur sa cible un flux de balles concentré et extrêmement rapide.</DP_LightBeam.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <DP_LightBeam.tools.stock.label>crosse</DP_LightBeam.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DP_LightBeam.tools.barrel.label>canon</DP_LightBeam.tools.barrel.label>
+
+  <!-- EN: lightbeam -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <DP_LightBeam.verbs.Verb_Shoot.label>rayon de lumière</DP_LightBeam.verbs.Verb_Shoot.label>
+
+  <!-- EN: Thorhammer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <DP_ThorHammer.label>marteau de Thor</DP_ThorHammer.label>
+
+  <!-- EN: A warhammer with an embedded ultratech device that summons lightning strikes on impact. The warhammer shields the user from some of the impact of the flames. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DP_ThorHammer.description>Un marteau de guerre muni d'un appareil ultratech qui fait tomber la foudre à l'impact. Il protège en partie son porteur des flammes provoquées.</DP_ThorHammer.description>
+
+  <!-- EN: handle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DP_ThorHammer.tools.handle.label>manche</DP_ThorHammer.tools.handle.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <DP_ThorHammer.tools.head.label>tête</DP_ThorHammer.tools.head.label>
+
+  <!-- EN: Fire Cloak -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <DP_FireCultRobe.label>robe du feu</DP_FireCultRobe.label>
+
+  <!-- EN: A full-body garment worn by fire cultists. It gives immense protection of heat. Not intended for player use (unless recruited a fire cultist). -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DP_FireCultRobe.description>Un vêtement couvrant tout le corps, porté par les adeptes du culte du feu. Il protège extrêmement bien de la chaleur. Non destiné aux joueurs (sauf si vous avez recruté un adepte du feu).</DP_FireCultRobe.description>
+
+  <!-- EN: Ethereal Belt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <DP_EtherealBelt.label>ceinture éthérée</DP_EtherealBelt.label>
+
+  <!-- EN: A worn cloak of lost construction. Allows the user to phase through walls at will through some localized quantum tunneling mumble jumble. Greatly consumes the user's energy reserves to do so.\n\n[Note: requires Vanilla Expanded to work.] -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Conserver tels quels : [Note: requires Vanilla Expanded to work.] -->
+  <DP_EtherealBelt.description>Une cape usée, dont le secret de fabrication est perdu. Elle permet à son porteur de traverser les murs à volonté, grâce à un charabia d'effet tunnel quantique localisé. L'opération épuise fortement ses réserves d'énergie.\n\n[Remarque : nécessite Vanilla Expanded pour fonctionner.]</DP_EtherealBelt.description>
+
+  <!-- EN: Holy Hand Grenade of Antioch -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <DP_HolyHandGrenade.label>sainte grenade d'Antioche</DP_HolyHandGrenade.label>
+
+  <!-- EN: ...And Saint Attila raised the hand grenade up on high, saying, "O LORD, bless this Thy hand grenade, that with it Thou mayest blow Thine enemies to tiny bits, in Thy mercy." And the LORD did grin, and the people did feast upon the lambs and sloths and carp and anchovies and orangutans and breakfast cereals, and fruit bats and large chu... [At this point, the friar is urged by Brother Maynard to "skip a bit, brother"]... And the LORD spake, saying, "First shalt thou take out the Holy Pin. Then shalt thou count to three, no more, no less. Three shall be the number thou shalt count, and the number of the counting shall be three. Four shalt thou not count, neither count thou two, excepting that thou then proceed to three. Five is right out! Once the number three, being the third number, be reached, then lobbest thou thy Holy Hand Grenade of Antioch towards thy foe, who, being naughty in My sight, shall snuff it." -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Conserver tels quels : [At this point, the friar is urged by Brother Maynard to "skip a bit, brother"] -->
+  <DP_HolyHandGrenade.description>... Et saint Attila leva bien haut la grenade, disant : « Ô SEIGNEUR, bénis cette grenade, afin qu'avec elle Tu réduises Tes ennemis en petits morceaux, dans Ta miséricorde. » Et le SEIGNEUR sourit, et le peuple festoya d'agneaux, de paresseux, de carpes, d'anchois, d'orangs-outans, de céréales du petit-déjeuner, de chauves-souris frugivores et de gros chu... [Ici, frère Maynard presse le moine de « sauter un passage, mon frère »]... Et le SEIGNEUR parla, disant : « D'abord, tu ôteras la Sainte Goupille. Puis tu compteras jusqu'à trois, ni plus, ni moins. Trois sera le nombre que tu compteras, et le nombre que tu compteras sera trois. Tu ne compteras pas quatre, ni deux, à moins de poursuivre ensuite jusqu'à trois. Cinq est exclu ! Une fois atteint le nombre trois, qui est le troisième, tu lanceras ta Sainte Grenade d'Antioche sur ton ennemi, qui, ayant été vilain à Mes yeux, trépassera. »</DP_HolyHandGrenade.description>
+
+  <!-- EN: throw frag grenade -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (officiel) : à relire -->
+  <DP_HolyHandGrenade.verbs.throw_frag_grenade.label>jeter une grenade à fragmentation</DP_HolyHandGrenade.verbs.throw_frag_grenade.label>
+
+  <!-- EN: holy grenade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <DP_ProjHolyGrenade.label>sainte grenade</DP_ProjHolyGrenade.label>
+
+  <!-- EN: Glitched Belt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <DP_GlitchedRing.label>ceinture défectueuse</DP_GlitchedRing.label>
+
+  <!-- EN: A belt of Ultratech origin that allows the user to warp into locations at well. Without its original owner, the ring has glitched however, causing the user to randomly teleport from place to place. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DP_GlitchedRing.description>Une ceinture d'origine ultratech, qui permet à son porteur de se téléporter à volonté. Privée de son premier propriétaire, elle s'est déréglée et le téléporte au hasard d'un endroit à l'autre.</DP_GlitchedRing.description>
+
+  <!-- EN: Use {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (officiel) : à relire -->
+  <DP_PandoraBox.comps.CompUsable.useLabel>Utiliser {0_label}</DP_PandoraBox.comps.CompUsable.useLabel>
+
+  <!-- EN: Pandora's Box -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <DP_PandoraBox.label>boîte de Pandore</DP_PandoraBox.label>
+
+  <!-- EN: What's inside the box? -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DP_PandoraBox.description>Qu'y a-t-il dans la boîte ?</DP_PandoraBox.description>
+
+  <!-- EN: Use {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (officiel) : à relire -->
+  <DP_RealityBreaker.comps.CompUsable.useLabel>Utiliser {0_label}</DP_RealityBreaker.comps.CompUsable.useLabel>
+
+  <!-- EN: Realitybreaker -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <DP_RealityBreaker.label>briseur de réalité</DP_RealityBreaker.label>
+
+  <!-- EN: An artifact imbued with the fury of Gaia. Causes all untamed animals to go into a berserk state. Can be activated infinitely. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DP_RealityBreaker.description>Un artefact imprégné de la fureur de Gaïa. Plonge tous les animaux sauvages dans une folie furieuse. Peut être activé à l'infini.</DP_RealityBreaker.description>
+
+  <!-- EN: Madness Cloak -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <DP_ShroudOfMadness.label>cape de la folie</DP_ShroudOfMadness.label>
+
+  <!-- EN: A cloak that allows you to phase through walls through some localized quantum tunneling mumble jumble. Walking through walls however drastically increases the user's hunger. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DP_ShroudOfMadness.description>Une cape qui permet de traverser les murs grâce à un charabia d'effet tunnel quantique localisé. Traverser les murs augmente toutefois énormément la faim de son porteur.</DP_ShroudOfMadness.description>
+
+  <!-- EN: Rare Good -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <DP_RareGood.label>marchandise rare</DP_RareGood.label>
+
+  <!-- EN: A valuable but fragile item. Each can be sold for a lot of money. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DP_RareGood.description>Un objet précieux, mais fragile. Chaque exemplaire peut se vendre très cher.</DP_RareGood.description>
+
+</LanguageData>

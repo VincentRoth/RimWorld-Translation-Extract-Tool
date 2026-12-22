@@ -1,0 +1,49 @@
+﻿Mod : Dungeon Pack (Continued) [mlie.dungeonpack]  — version jeu 1.7
+Entrées defs : 279, Keyed : 3
+Note : Defs du mod : 279 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 200 clés defs + 3 Keyed. Couverture des textes extraits : 204/282 (72 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 78.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   105  ThingDef
+    54  PawnKindDef
+    27  HediffDef
+    22  QuestScriptDef
+    20  ResearchProjectDef
+    20  IncidentDef
+    14  FactionDef
+    11  QuestEditor_Library.CustomMapDataDef
+     2  DamageDef
+     2  ThoughtDef
+     1  ToolCapacityDef
+     1  ResearchTabDef
+
+== Traduction déjà fournie par le mod ==
+  Le mod embarque déjà une traduction (French) : 200 clés defs + 3 Keyed. Couverture des textes extraits : 204/282 (72 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 78.
+  Anciennes clés indexées dans la traduction du mod : 0 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
+  Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 0
+  Entrées extraites sans traduction dans le mod : 78 defs, 0 Keyed
+       45  PawnKindDef  ex: QP_AncientShaman.labelPlural
+       22  QuestScriptDef  ex: DP_Area50.questDescriptionRules.rulesStrings
+        9  HediffDef  ex: QE_WarTrance.labelNoun
+        2  FactionDef  ex: TribalHostile.leaderTitleFemale
+
+== Types de def introuvables (DLL absente ?) ==
+  QuestEditor_Library.CQFBackgroundStructureCategoryDef (mod hailuan.customquestframework) : type introuvable, repli sur les champs usuels
+  QuestEditor_Library.CQFBackgroundStructureDef (mod hailuan.customquestframework) : type introuvable, repli sur les champs usuels
+  QuestEditor_Library.ReplacementDataDef (mod hailuan.customquestframework) : type introuvable, repli sur les champs usuels
+  QuestEditor_Library.CQFMapLayoutDef (mod hailuan.customquestframework) : type introuvable, repli sur les champs usuels
+  QuestEditor_Library.CustomMapBackgroundEffectDef (mod hailuan.customquestframework) : type introuvable, repli sur les champs usuels
+  QuestEditor_Library.PawnModDef (mod hailuan.customquestframework) : type introuvable, repli sur les champs usuels
+  QuestEditor_Library.SpecialPawnGenerateDef (mod hailuan.customquestframework) : type introuvable, repli sur les champs usuels
+  QuestEditor_Library.CQFTrapProgramDef (mod hailuan.customquestframework) : type introuvable, repli sur les champs usuels
+  QuestEditor_Library.DomainSurfaceDef (mod hailuan.customquestframework) : type introuvable, repli sur les champs usuels
+  QuestEditor_Library.DomainVisualDef (mod hailuan.customquestframework) : type introuvable, repli sur les champs usuels
+  QuestEditor_Library.DomainDef (mod hailuan.customquestframework) : type introuvable, repli sur les champs usuels
+  QuestEditor_Library.CustomMapDataDef (mod mlie.dungeonpack) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+      14  HediffOnEquipComp.hediffs
+       6  BackstoryCategoryFilter.categories
+       2  ThingDef.replaceTags

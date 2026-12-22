@@ -1,0 +1,29 @@
+﻿Mod : TV is Educational [mlie.tviseducational]  — version jeu 1.7
+Entrées defs : 5, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Achievements Expanded
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 2
+Note :   touché : Vanilla Furniture Expanded [vanillaexpanded.vfecore] (2 def(s), xpath : Radio_Industrial)
+Note :   touché : Vanilla Furniture Expanded - Spacer Module [vanillaexpanded.vfespacer] (1 def(s), xpath : UltrascreenTV)
+Note : Defs du mod : 5 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 3 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 2 clés defs + 0 Keyed. Couverture des textes extraits : 2/5 (40 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 3.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+     2  ThoughtDef
+     2  AchievementsExpanded.AchievementDef
+     1  AchievementsExpanded.AchievementTabDef
+
+== Traduction déjà fournie par le mod ==
+  Le mod embarque déjà une traduction (French) : 2 clés defs + 0 Keyed. Couverture des textes extraits : 2/5 (40 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 3.
+  Anciennes clés indexées dans la traduction du mod : 0 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
+  Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 0
+  Entrées extraites sans traduction dans le mod : 3 defs, 0 Keyed
+        2  AchievementsExpanded.AchievementDef  ex: TIE_CouchPotato.label
+        1  AchievementsExpanded.AchievementTabDef  ex: Mlie_Originals.label
+
+== Champs texte non marqués ignorés (top 40) ==
+       1  AchievementDef.bgtexPath
+       1  AchievementDef.texPath

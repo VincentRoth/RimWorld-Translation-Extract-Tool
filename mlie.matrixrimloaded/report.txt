@@ -1,0 +1,36 @@
+﻿Mod : Matrix Rimloaded (Continued) [mlie.matrixrimloaded]  — version jeu 1.7
+Entrées defs : 59, Keyed : 0
+Note : Defs du mod : 59 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 52 clés defs + 0 Keyed. Couverture des textes extraits : 50/59 (85 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 9.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    27  HediffDef
+    24  VEF.Abilities.AbilityDef
+     5  ThingDef
+     3  VanillaPsycastsExpanded.PsycasterPathDef
+
+== Traduction déjà fournie par le mod ==
+  Le mod embarque déjà une traduction (French) : 52 clés defs + 0 Keyed. Couverture des textes extraits : 50/59 (85 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 9.
+  Anciennes clés indexées dans la traduction du mod : 0 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
+  Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 8
+    ~ USH_BulletTime.verbProperties.label
+    ~ USH_JumpOfFaith.verbProperties.label
+    ~ USH_NearInvulnerability.verbProperties.label
+    ~ USH_Phasing.verbProperties.label
+    ~ USH_PowerFists.verbProperties.label
+    ~ USH_PsychicFlight.verbProperties.label
+    ~ USH_SkillSetLoad.verbProperties.label
+    ~ USH_Supervision.verbProperties.label
+  Entrées extraites sans traduction dans le mod : 9 defs, 0 Keyed
+        9  HediffDef  ex: USH_Supervision.labelNoun
+
+== Champs texte non marqués ignorés (top 40) ==
+      20  SubSoundDef.name
+      16  AbilityDef.iconPath
+       2  HediffCompProperties_Targeting.targetingLineTexPath
+       2  PsycasterPathDef.background
+       2  PsycasterPathDef.altBackground
+       2  PsycasterPathDef.tab
