@@ -185,13 +185,13 @@
   <logs.avpu>Moy.</logs.avpu>
 
   <!-- EN: Percent -->
-  <logs.percent>Pourcentage</logs.percent>
+  <logs.percent>Part (%)</logs.percent>
 
   <!-- EN: Per Call -->
   <logs.avpc>Par appel</logs.avpc>
 
   <!-- EN: Total Calls -->
-  <logs.calls>Total des appels</logs.calls>
+  <logs.calls>Tot. appels</logs.calls>
 
   <!-- EN: Name -->
   <!-- Auto (mémoire de traduction, autre mod : nightmare.aquariums) : à relire -->
@@ -447,7 +447,7 @@
   <entry.update.alert.tooltip>Les méthodes qui recalculent et affichent les alertes</entry.update.alert.tooltip>
 
   <!-- EN: Draw Dynamic Things -->
-  <entry.update.dynamicdraw>Affichage des objets dynamiques</entry.update.dynamicdraw>
+  <entry.update.dynamicdraw>Rendu des objets dynamiques</entry.update.dynamicdraw>
 
   <!-- EN: The draw method for things which are drawn via the DynamicDrawManager -->
   <!-- Contexte: Infobulle -->
@@ -489,14 +489,14 @@
   <entry.update.mapcomponent.tooltip>La méthode Update des MapComponents</entry.update.mapcomponent.tooltip>
 
   <!-- EN: Harmony Transpiled Methods -->
-  <entry.update.transpilermethods>Méthodes modifiées par un transpiler</entry.update.transpilermethods>
+  <entry.update.transpilermethods>Méthodes avec transpiler</entry.update.transpilermethods>
 
   <!-- EN: Profiles entire methods that have transpiler patches, doesn't show the impact of individual changes, only the whole method, a transpiler might change how often some code in a method runs, not just call extra methods, use to compare how a method runs before and after adding a mod that patches it -->
   <!-- Contexte: Infobulle -->
   <entry.update.transpilermethods.tooltip>Profile en entier les méthodes modifiées par un transpiler. Ne montre pas l'effet de chaque modification, seulement celui de la méthode entière : un transpiler peut changer la fréquence d'exécution d'une partie du code, et pas seulement appeler d'autres méthodes. Sert à comparer une méthode avant et après l'ajout d'un mod qui la modifie</entry.update.transpilermethods.tooltip>
 
   <!-- EN: Draw Printed Things -->
-  <entry.update.sectionlayer.thingsdrawlayer>Affichage des objets imprimés</entry.update.sectionlayer.thingsdrawlayer>
+  <entry.update.sectionlayer.thingsdrawlayer>Rendu des objets imprimés</entry.update.sectionlayer.thingsdrawlayer>
 
   <!-- EN: Profile how long each thing takes to print -->
   <!-- Contexte: Infobulle -->
@@ -784,7 +784,7 @@
   <!-- EN: Whole frame -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
   <!-- Limite: ~17 car. (EN: 11) max=17 -->
-  <root.frame.title>Image entière</root.frame.title>
+  <root.frame.title>Image totale</root.frame.title>
 
   <!-- EN: frame -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
@@ -867,7 +867,7 @@
   <!-- EN: Whole frame -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~17 car. (EN: 11) max=17 -->
-  <frame.label.whole>Image entière</frame.label.whole>
+  <frame.label.whole>Image totale</frame.label.whole>
 
   <!-- EN: Game ticks -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
@@ -1029,7 +1029,7 @@
   <stack.select>Sélectionnez une ligne pour voir sa pile d'appels complète</stack.select>
 
   <!-- EN: Full call stack, nearest caller first. Click a method to profile it -->
-  <stack.full>Pile d'appels complète, de l'appelant le plus proche au plus lointain. Cliquez sur une méthode pour la profiler</stack.full>
+  <stack.full>Pile complète, du plus proche au plus lointain. Cliquez pour profiler</stack.full>
 
   <!-- EN: Profile {0} (Custom {1}) -->
   <!-- Contexte: Entrée de menu contextuel -->
