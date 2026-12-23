@@ -426,6 +426,10 @@ public sealed class LanguageWriter
     static List<string> LiValues(string s) =>
         Regex.Matches(s, @"<li>(.*?)</li>", RegexOptions.Singleline).Select(m => System.Net.WebUtility.HtmlDecode(m.Groups[1].Value).Trim()).ToList();
 
+    /// <summary>Début du commentaire EN d'une clé saisie à la main (texte que le mod n'a pas en anglais) : gardée telle quelle,
+    /// jamais passée en OBSOLETE.</summary>
+    const string ManualKeyNote = "(clé ajoutée à la main";
+
     void EmitObsolete(StringBuilder sb, Existing existing, HashSet<string> used)
     {
         foreach (var kv in existing.Map)
@@ -433,6 +437,12 @@ public sealed class LanguageWriter
             if (used.Contains(kv.Key)) continue;
             var inner = kv.Value.inner.Trim();
             if (inner == opt.Placeholder) continue;
+            if (kv.Value.en?.StartsWith(ManualKeyNote) == true)
+            {
+                sb.Append("  <!-- EN: ").Append(San(kv.Value.en)).Append(" -->\n  ").Append(LangXml.Open(kv.Key)).Append(kv.Value.inner).Append(LangXml.Close(kv.Key)).Append("\n\n");
+                Written++;
+                continue;
+            }
             sb.Append("  <!-- OBSOLETE (clé disparue de l'extraction) : ").Append(LangXml.Open(kv.Key))
               .Append(San(inner)).Append(LangXml.Close(kv.Key));
             if (!string.IsNullOrEmpty(kv.Value.en)) sb.Append(" EN: ").Append(San(kv.Value.en!));   // found again if the key is renamed
