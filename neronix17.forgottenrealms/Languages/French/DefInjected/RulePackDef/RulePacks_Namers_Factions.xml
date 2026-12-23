@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_name(p=0.35)->[PlaceOutlander]</li>
+    <li>r_name->the [political_union_medieval] of [PlaceOutlander]</li>
+    <li>r_name->[PlaceOutlander] [political_union_medieval]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [PlaceOutlander] [political_union_medieval] -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.medieval2) : à relire -->
+  <Forgotten_NamerFactionForgotten.rulePack.rulesStrings>
+    <li>r_name(p=0.35)-&gt;[PlaceOutlander]</li>
+    <li>r_name-&gt;[political_union_medieval] de [PlaceOutlander]</li>
+    <li>r_name-&gt;[political_union_medieval] [PlaceOutlander]</li>
+  </Forgotten_NamerFactionForgotten.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>political_union_medieval->ForgottenRealms/PoliticalUnions_Medieval</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <Forgotten_NamerFactionForgotten.rulePack.rulesFiles>
+    <li>political_union_medieval->ForgottenRealms/PoliticalUnions_Medieval</li>
+  </Forgotten_NamerFactionForgotten.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>r_name(p=4)->[PlaceOutlander] [medievalSettlementEnd]</li>
+    <li>r_name->[AnimalBadass]'s [medievalSettlementEnd]-on-the-[TerrainFeature]</li>
+    <li>r_name->[AnimalBadass]'s [medievalSettlementEnd]-by-the-[TerrainFeature]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [PlaceOutlander] [medievalSettlementEnd] [AnimalBadass] [TerrainFeature] -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.medieval2) : à relire -->
+  <Forgotten_NamerSettlementForgotten.rulePack.rulesStrings>
+    <li>r_name(p=4)-&gt;[medievalSettlementEnd] [PlaceOutlander]</li>
+    <li>r_name-&gt;[medievalSettlementEnd]-de-[AnimalBadass]-sur-[TerrainFeature]</li>
+    <li>r_name-&gt;[medievalSettlementEnd]-de-[AnimalBadass]-lès-[TerrainFeature]</li>
+  </Forgotten_NamerSettlementForgotten.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>medievalSettlementEnd->ForgottenRealms/PlaceEnd_Medieval</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <Forgotten_NamerSettlementForgotten.rulePack.rulesFiles>
+    <li>medievalSettlementEnd->ForgottenRealms/PlaceEnd_Medieval</li>
+  </Forgotten_NamerSettlementForgotten.rulePack.rulesFiles>
+
+</LanguageData>

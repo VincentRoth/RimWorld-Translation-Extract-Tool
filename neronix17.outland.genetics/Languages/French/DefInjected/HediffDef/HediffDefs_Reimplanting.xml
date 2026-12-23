@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: endogermination coma -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.lycanthrope) : à relire -->
+  <Outland_EndogerminationComa.label>coma d'endogermination</Outland_EndogerminationComa.label>
+
+  <!-- EN: A endogerm was implanted in this person. The endogerm needs time to integrate itself into the host and modify the genes and chemistry of various tissues throughout the body. During this time, the person cannot safely wake up, so the endogerm keeps them in a coma.\n\nThe duration of this coma can be reduced by implanting a endogerm with better medical facilities and more skilled doctors. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <Outland_EndogerminationComa.description>Un endogerme a été implanté dans cette personne. Il lui faut du temps pour s'intégrer à l'hôte et modifier les gènes et la chimie de divers tissus du corps. Pendant ce temps, la personne ne peut pas se réveiller sans danger, l'endogerme la maintient donc dans le coma.\n\nLa durée du coma peut être réduite en implantant l'endogerme dans de meilleures installations médicales et avec des médecins plus compétents.</Outland_EndogerminationComa.description>
+
+  <!-- EN: endogermination coma -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.lycanthrope) : à relire -->
+  <Outland_EndogerminationComa.labelNoun>coma d'endogermination</Outland_EndogerminationComa.labelNoun>
+
+  <!-- EN: endogene loss shock -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.lycanthrope) : à relire -->
+  <Outland_EndogermLossShock.label>choc de perte d'endogènes</Outland_EndogermLossShock.label>
+
+  <!-- EN: This person's genes were recently removed or expelled. This has destabilized the person's metabolism and hormones, leaving them temporarily weak and drowsy, with a weakened immune system. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <Outland_EndogermLossShock.description>Les gènes de cette personne ont été récemment retirés ou expulsés. Son métabolisme et ses hormones en sont déséquilibrés : elle est temporairement faible et somnolente, et son système immunitaire est affaibli.</Outland_EndogermLossShock.description>
+
+  <!-- EN: endogene loss shock -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.lycanthrope) : à relire -->
+  <Outland_EndogermLossShock.labelNoun>choc de perte d'endogènes</Outland_EndogermLossShock.labelNoun>
+
+  <!-- EN: endogenes regrowing -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <Outland_EndogermReplicating.label>endogènes en régénération</Outland_EndogermReplicating.label>
+
+  <!-- EN: This person's genetic material is regrowing. This process doesn't have any direct health effects. However, extracting their genes while they are regrowing will kill them. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <Outland_EndogermReplicating.description>Le matériel génétique de cette personne se régénère. Ce processus n'a pas d'effet direct sur la santé. En revanche, extraire ses gènes pendant ce temps la tuera.</Outland_EndogermReplicating.description>
+
+  <!-- EN: {PAWN_nameDef}'s genes have finished regrowing. -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <!-- Auto (officiel) : à relire -->
+  <Outland_EndogermReplicating.comps.HediffComp_Disappears.messageOnDisappear>Les gènes de {PAWN_nameDef} ont fini de se régénérer.</Outland_EndogermReplicating.comps.HediffComp_Disappears.messageOnDisappear>
+
+  <!-- EN: endogenes regrowing -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <Outland_EndogermReplicating.labelNoun>endogènes en régénération</Outland_EndogermReplicating.labelNoun>
+
+</LanguageData>

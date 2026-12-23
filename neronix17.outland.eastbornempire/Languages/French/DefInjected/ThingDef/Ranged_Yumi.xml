@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: yumi -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <Outland_Yumi.label>yumi</Outland_Yumi.label>
+
+  <!-- EN: A simple bow of eastborn origin. Larger than a normal bow capable of shooting further distances. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Outland_Yumi.description>Un arc simple originaire du Levant. Plus grand qu'un arc ordinaire, il tire plus loin.</Outland_Yumi.description>
+
+  <!-- EN: limb -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <Outland_Yumi.tools.limb.label>branche</Outland_Yumi.tools.limb.label>
+
+  <!-- EN: yumi -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <Outland_Yumi.verbs.Verb_Shoot.label>yumi</Outland_Yumi.verbs.Verb_Shoot.label>
+
+  <!-- EN: recurve bow arrow -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <Outland_YumiArrow.label>flèche d'arc composite</Outland_YumiArrow.label>
+
+</LanguageData>

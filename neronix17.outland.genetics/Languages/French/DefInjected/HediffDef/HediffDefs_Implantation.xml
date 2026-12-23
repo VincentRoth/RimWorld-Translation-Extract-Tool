@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: parasite -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Outland_ParasiticImplant.label>parasite</Outland_ParasiticImplant.label>
+
+  <!-- EN: parasite -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Outland_ParasiticImplant.labelNoun>parasite</Outland_ParasiticImplant.labelNoun>
+
+  <!-- EN: Offspring from another pawn has been implanted into this one for incubation, it will grow inside the host for 10 days and erupt violently from this pawn at the end, killing them instantly. The host will gradually become weaker and less capable up to the 'birth'. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <Outland_ParasiticImplant.description>La progéniture d'une autre personne a été implantée dans celle-ci. Elle grandira dans l'hôte pendant 10 jours, puis en jaillira violemment et le tuera sur le coup. L'hôte s'affaiblira et perdra peu à peu ses capacités jusqu'à la « naissance ».</Outland_ParasiticImplant.description>
+
+  <!-- EN: {0_labelShort} implanted -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Conserver tels quels : {0_labelShort} -->
+  <Outland_ParasiticImplant.comps.HediffComp_MessageAfterTicks.letterLabel>Implantation : {0_labelShort}</Outland_ParasiticImplant.comps.HediffComp_MessageAfterTicks.letterLabel>
+
+  <!-- EN: {0_labelShort} has been implanted with offspring, they should be kept safe and healthy for the 10 day incubation period if you desire the survival of the parasite. -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Conserver tels quels : {0_labelShort} -->
+  <Outland_ParasiticImplant.comps.HediffComp_MessageAfterTicks.letterText>Une progéniture a été implantée dans le corps de {0_labelShort}, qui doit rester en sécurité et en bonne santé pendant les 10 jours d'incubation si vous voulez que le parasite survive.</Outland_ParasiticImplant.comps.HediffComp_MessageAfterTicks.letterText>
+
+  <!-- EN: symbiote -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Outland_SymbioticImplant.label>symbiote</Outland_SymbioticImplant.label>
+
+  <!-- EN: symbiote -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Outland_SymbioticImplant.labelNoun>symbiote</Outland_SymbioticImplant.labelNoun>
+
+  <!-- EN: Offspring from another pawn has been implanted into this one for incubation, it will grow inside the host for 10 days and painlessly emerge at the end. The host will be comatose the entire time up until the 'birth' where they will wake up and be fine. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <Outland_SymbioticImplant.description>La progéniture d'une autre personne a été implantée dans celle-ci. Elle grandira dans l'hôte pendant 10 jours, puis en sortira sans douleur. L'hôte restera dans le coma jusqu'à la « naissance », puis se réveillera en bonne santé.</Outland_SymbioticImplant.description>
+
+  <!-- EN: {0_labelShort} implanted -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Conserver tels quels : {0_labelShort} -->
+  <Outland_SymbioticImplant.comps.HediffComp_MessageAfterTicks.letterLabel>Implantation : {0_labelShort}</Outland_SymbioticImplant.comps.HediffComp_MessageAfterTicks.letterLabel>
+
+  <!-- EN: {0_labelShort} has been implanted with offspring, they should be kept safe and healthy for the 10 day incubation period if you desire the survival of the symbiote. -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Conserver tels quels : {0_labelShort} -->
+  <Outland_SymbioticImplant.comps.HediffComp_MessageAfterTicks.letterText>Une progéniture a été implantée dans le corps de {0_labelShort}, qui doit rester en sécurité et en bonne santé pendant les 10 jours d'incubation si vous voulez que le symbiote survive.</Outland_SymbioticImplant.comps.HediffComp_MessageAfterTicks.letterText>
+
+</LanguageData>

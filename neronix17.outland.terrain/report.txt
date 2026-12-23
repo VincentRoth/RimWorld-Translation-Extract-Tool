@@ -1,0 +1,47 @@
+﻿Mod : Outland - Terrain [neronix17.outland.terrain]  — version jeu 1.7
+Entrées defs : 16, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : ReGrowth 2, Vanilla Textures Expanded
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 3
+Note :   touché : Alpha Biomes [sarg.alphabiomes] (30 def(s), xpath : AB_LiquidSlime)
+Note :   touché : Vanilla Landmarks Expanded [vanillaexpanded.vexploratione] (22 def(s), xpath : VEE_TidalFloodwater)
+Note :   touché : Outland - Toxic Forest [neronix17.outland.toxicforest] (2 def(s), xpath : ToxicForest_Soil)
+Note : Defs du mod : 16 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 14 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    16  TerrainDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Outland - Terrain/Setting_GrassyTerrain.xml: OutlandTerrain.PatchOperation_SettingActive
+  Outland - Terrain/Setting_StoneRecolours.xml: OutlandTerrain.PatchOperation_SettingActive
+  Outland - Terrain/Setting_TerrainSmears.xml: OutlandTerrain.PatchOperation_SettingActive
+  Outland - Terrain/Setting_WaterShaders.xml: OutlandTerrain.PatchOperation_SettingActive
+  Outland - Terrain/GrasslandPatches.xml: OutlandTerrain.PatchOperation_SettingActive
+  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/JoyGiverDef[defName="RG_BatheJoyGiver"]/baseChance
+  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_SmartFarming
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_PerspectiveOres
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_MakeCamp
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_WeatherStates
+  ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/Beauty
+  ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/BeautyOutdoors
+  ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_SnowOnWalls
+  ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_Puddles
+  ReGrowth 2/TundraCotton_MO.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Vanilla Textures Expanded/Special-Patches.xml: VanillaTexturesExpanded.VanillaTexturesExpandedSettings
+  Outland - Terrain/Setting_TerrariaGrassyTerrain.xml: OutlandTerrain.PatchOperation_SettingActive
+  Outland - Terrain/Setting_BloodgloomGrassyTerrain.xml: OutlandTerrain.PatchOperation_SettingActive
+
+== Types de def introuvables (DLL absente ?) ==
+  FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+
+== Avertissements ==
+  ParentName introuvable : Outland_PlayerTribeBase (def FactionDef/Outland_PlayerNausican)
+  ParentName introuvable : OutlandHatMakeableBase (def ThingDef/Outland_NausicHood)
+  ParentName introuvable : OutlandHatMakeableBase (def ThingDef/Outland_NausicToxmask)
+  ParentName introuvable : OutlandApparelMakeableBase (def ThingDef/Outland_NausicTunic)
+  ParentName introuvable : OutlandBaseMakeableGun (def ThingDef/Outland_NausicRifle)
+  ParentName introuvable : OutlandBaseBullet (def ThingDef/Outland_NausicRifleBullet)

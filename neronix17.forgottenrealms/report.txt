@@ -1,0 +1,77 @@
+﻿Mod : Forgotten Realms - Biotech Edition [neronix17.forgottenrealms]  — version jeu 1.7
+Entrées defs : 1097, Keyed : 1
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Asimov
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 4
+Note :   touché : [WG] RimPacts - Diplomacy Overhaul [wowgag.rimpacts] (7 def(s), xpath : Rpt_Puppet_Industrial)
+Note :   touché : Alpha Genes [sarg.alphagenes] (2 def(s), xpath : AG_OutlanderCivilUnion)
+Note :   touché : VRE Android Factions [rince.vreafaction.coolmodru] (2 def(s), xpath : R_OutlanderAndroid)
+Note :   touché : Vanilla Races Expanded - Saurid [vanillaracesexpanded.saurid] (1 def(s), xpath : VRESaurids_OutlanderRoughSaurid)
+Note : Defs du mod : 1097 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 132 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
+Note : Fichiers de mots (Strings) : 76 fichiers, 4382 lignes, 0 traductions reprises
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   642  PawnKindDef
+   156  XenotypeDef
+   137  RulePackDef
+    55  BackstoryDef
+    26  ThingDef
+    23  BodyDef
+    20  TabulaRasa.UpdateDef
+    14  BodyPartDef
+     9  HediffDef
+     6  ScenarioDef
+     3  RecipeDef
+     3  WorkGiverDef
+     1  JobDef
+     1  EntityCodexEntryDef
+     1  LifeStageDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Outland - Genetics/Biotech - Impid.xml: OutlandGenes.PatchOperation_SettingActive
+  Outland - Genetics/Biotech - RestoredContent.xml: OutlandGenes.PatchOperation_SettingActive
+  Outland - Genetics/Biotech - VanillaSkinColorEdits.xml: OutlandGenes.PatchOperation_SettingActive
+  Outland - Genetics/Biotech - Yttakin.xml: OutlandGenes.PatchOperation_SettingActive
+
+== Types de def introuvables (DLL absente ?) ==
+  VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+     227  Rule.keyword
+      12  DefModExt_GeneSpecifics.xenoEggTexturePath
+      12  UpdateLink.linkUrl
+      12  UpdateLink.linkTex
+       6  UpdateDef.date
+       6  UpdateDef.banner
+       2  DefModExt_ThingProducer.retrievalString
+       2  ScenPart_PlanetLayer.tag
+       1  HeadTypeDef.graphicPath
+       1  DefModExt_RegrowingPart.labelText
+       1  CompProperties_Automaton.workDisableTerm
+       1  PawnSettings.backstories
+       1  CustomGraphics.bodyPath
+       1  CustomGraphics.skull
+       1  CustomGraphics.skeleton
+       1  CustomGraphics.stump
+       1  BackstoryCategoryFilter.categories
+
+== Avertissements ==
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_MothAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_InsectoidAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BeeAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_WaspAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_FormicAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_LowerAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_YellowEyes)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_Proboscis)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_PincerMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BeetleMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BeeMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_InsectMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_CompoundEyes)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_MothWings)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BumbledroneWings)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_WaspWings)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_DrainerWings)

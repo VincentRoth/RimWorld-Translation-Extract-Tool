@@ -1,0 +1,70 @@
+﻿Mod : Outland - Core [neronix17.outland.core]  — version jeu 1.7
+Entrées defs : 367, Keyed : 2
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : LWM's Deep Storage, Outland - Furniture & Decor
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 2
+Note :   touché : Alpha Biomes [sarg.alphabiomes] (6 def(s), xpath : AB_GallatrossBones)
+Note :   touché : Uncompromising Tribal Faction [fuu.uncompromisingtribalfaction] (1 def(s), patche aussi Tribal_HeavyArcher)
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Defs du mod : 367 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note :   aucune clé modifiée sur les defs des mods touchés
+Note : Fichiers de mots (Strings) : 2 fichiers, 11 lignes, 0 traductions reprises
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   188  ThingDef
+   120  PawnKindDef
+    21  RecipeDef
+    12  TabulaRasa.UpdateDef
+     9  HediffDef
+     8  ResearchProjectDef
+     4  StatDef
+     2  DamageDef
+     1  DesignationCategoryDef
+     1  ResearchTabDef
+     1  WeaponClassDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Outland - Core/Patches_SmithyToForge.xml: Outland.PatchOperation_SettingActive
+  LWM's Deep Storage/Compatibility_a_CombatExended.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Cannibal_And_Insect_Meals.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Cosmic_Horrors.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Dubs_Bad_Hygiene.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Dubs_Rimatomics.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Equiums.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_FertileFields.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_FishIndustry.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Kaiser_Armory.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Reich_Armory.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_RimCuisine.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_RimCuisine2.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_RimOverhaul.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_RoM-Bones.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_SimpleConcrete.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_SlightlyMoreRealisticWoolProduction.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_SlightlyMoreRealisticWoolProductionRevived.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_SparklingWorlds.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_StockpileForDisaster.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_SurvivalTools.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_ToolsFramework.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_VanillaCookingExpanded.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_VGP_Garden_Fabrics.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_VGP_Vegetable_Garden.xml: LWM.DeepStorage.PatchMessage
+  LWM's Deep Storage/Compatibility_Westerado.xml: LWM.DeepStorage.PatchMessage
+
+== Types de def introuvables (DLL absente ?) ==
+  FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+     162  SubSoundDef.name
+      60  DefModExt_SubcategoryDisplay.subcategories
+      15  ExtraGraphicDetails.path
+      15  ThingDef.replaceTags
+       6  UpdateLink.linkUrl
+       3  UpdateDef.date
+       3  UpdateDef.banner
+       3  UpdateLink.linkTex
+
+== Avertissements ==
+  ParentName introuvable : FridgeBase (def ThingDef/LWM_DS_RimFridge_Refrigerator)
