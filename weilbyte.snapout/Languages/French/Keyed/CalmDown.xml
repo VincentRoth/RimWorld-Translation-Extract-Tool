@@ -5,47 +5,77 @@
   <!-- Conserver tels quels : {0} {1} -->
   <FailCalm>{0} n'a pas réussi à calmer {1}.</FailCalm>
 
-  <!-- EN: {1} has been successfully calmed down by {0}. -->
-  <!-- Conserver tels quels : {1} {0} -->
-  <SuccessCalm>{0} a réussi à calmer {1}.</SuccessCalm>
-
-  <!-- EN: {0} is being attacked after failing to calm {1} down -->
+  <!-- EN: {0} calmed {1} down. -->
   <!-- Conserver tels quels : {0} {1} -->
-  <AggroFailCalm>{0} subit une attaque après avoir échoué à calmer {1}</AggroFailCalm>
+  <SuccessCalm>{0} a calmé {1}.</SuccessCalm>
+
+  <!-- EN: {0} failed to calm {1} down and is being attacked! -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <AggroFailCalm>{0} n'a pas réussi à calmer {1} et se fait attaquer !</AggroFailCalm>
 
   <!-- EN: Snap Out! -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
   <SettingsCategoryLabel>Snap Out !</SettingsCategoryLabel>
 
-  <!-- EN: Enable character messages -->
+  <!-- EN: Show calming speech and fight messages -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
-  <!-- Limite: ~35 car. (EN: 25) max=35 -->
-  <MessagesEnabledLabel>Messages des personnages</MessagesEnabledLabel>
+  <!-- Limite: ~52 car. (EN: 38) max=52 -->
+  <SpeechAndFightMessagesLabel>Afficher les paroles apaisantes et les messages de rixe</SpeechAndFightMessagesLabel>
 
-  <!-- EN: Enable calming of aggressive pawns -->
+  <!-- EN: Show calming speech -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
-  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MessagesEnabledLabel>Afficher les paroles apaisantes</MessagesEnabledLabel>
+
+  <!-- EN: Allow calming aggressive people -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
   <AggroCalmEnabledLabel>Permettre de calmer les personnes agressives</AggroCalmEnabledLabel>
+
+  <!-- EN: {0} won't calm aggressive people because their hostility response isn't set to Ignore. -->
+  <!-- Conserver tels quels : {0} -->
+  <AggroCalmFleeWarning>{0} ne calmera pas les personnes agressives, car son attitude face aux hostilités n'est pas réglée sur Ignorer.</AggroCalmFleeWarning>
+
+  <!-- EN: Counselors set to Flee run away from aggressive people, and those set to Attack fight them instead of talking, so they are never sent to calm them on their own. Set their hostility response to Ignore, or right-click the person to order the calm directly. -->
+  <!-- Contexte: Infobulle -->
+  <AggroCalmFleeWarningTip>Les médiateurs réglés sur Fuir s'éloignent des personnes agressives, et ceux réglés sur Attaquer les combattent au lieu de leur parler : ils ne vont donc jamais les calmer d'eux-mêmes. Réglez leur attitude face aux hostilités sur Ignorer, ou faites un clic droit sur la personne pour ordonner directement de la calmer.</AggroCalmFleeWarningTip>
+
+  <!-- EN: Counselors can break up social fights that start nearby, on their own or when ordered. Both fighters stop and get the usual cooldown. One of them may take a parting swing at the counselor; a higher melee dodge chance makes this less likely. The more a fighter likes their opponent, the more likely they are to be grateful rather than resentful. This works even if calming aggressive people is disabled. -->
+  <!-- Contexte: Description / infobulle -->
+  <SocialFightInterventionDescription>Les médiateurs peuvent interrompre les rixes qui éclatent à proximité, d'eux-mêmes ou sur ordre. Les deux adversaires s'arrêtent et entament le délai habituel. L'un d'eux peut porter un dernier coup au médiateur ; une meilleure probabilité d'esquiver en mêlée réduit ce risque. Plus un combattant apprécie son adversaire, plus il a de chances d'être reconnaissant plutôt que rancunier. Cela fonctionne même si l'option pour calmer les personnes agressives est désactivée.</SocialFightInterventionDescription>
+
+  <!-- EN: {0} broke up the social fight between {1} and {2}. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <SocialFightInterventionSuccess>{0} a mis fin à la rixe entre {1} et {2}.</SocialFightInterventionSuccess>
+
+  <!-- EN: {1} took a parting swing at {0} after the fight was broken up. -->
+  <!-- Conserver tels quels : {1} {0} -->
+  <SocialFightPartingHit>{1} a porté un dernier coup à {0} après l'interruption de la rixe.</SocialFightPartingHit>
 
   <!-- EN: Only opinion matters -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~28 car. (EN: 20) max=28 -->
   <OpinionOnlyEnabledLabel>Seule l'opinion compte</OpinionOnlyEnabledLabel>
 
-  <!-- EN: Enable calming prisoners -->
+  <!-- EN: Allow calming prisoners -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
-  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
   <NonFactionEnabledLabel>Permettre de calmer les prisonniers</NonFactionEnabledLabel>
 
-  <!-- EN: Enable calming traders -->
+  <!-- EN: Allow calming visitors and traders -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
-  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <VisitorCalmEnabledLabel>Permettre de calmer les visiteurs et les marchands</VisitorCalmEnabledLabel>
+
+  <!-- EN: Allow calming traders -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
   <TraderCalmEnabledLabel>Permettre de calmer les marchands</TraderCalmEnabledLabel>
 
-  <!-- EN: Advanced options -->
+  <!-- EN: Show advanced settings -->
   <!-- Contexte: Entrée de menu contextuel -->
-  <AdvancedMenu>Options avancées</AdvancedMenu>
+  <AdvancedMenu>Afficher les réglages avancés</AdvancedMenu>
 
   <!-- EN: Negotiation multiplier -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
@@ -62,103 +92,423 @@
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
   <CapLabel>Plafond de négociation</CapLabel>
 
-  <!-- EN: Opinion only multiplier -->
+  <!-- EN: Opinion-only multiplier -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~32 car. (EN: 23) max=32 -->
   <OOMultLabel>Multiplicateur d'opinion seule</OOMultLabel>
 
-  <!-- EN: Aggressive pawn stun chance multiplier -->
+  <!-- EN: Stun chance multiplier for aggressive people -->
   <StunWeight>Multiplicateur du risque d'étourdissement par une personne agressive</StunWeight>
 
-  <!-- EN: Duration of the calm -->
+  <!-- EN: Calm duration -->
   <CalmDuration>Durée du calme</CalmDuration>
 
   <!-- EN: Debug mode -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <DebugChanceSetting>Mode débogage</DebugChanceSetting>
 
-  <!-- EN: Disable catharsis gain -->
+  <!-- EN: No catharsis after being calmed -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
-  <!-- Limite: ~31 car. (EN: 22) max=31 -->
-  <NoCathEnabledLabel>Désactiver le gain de catharsis</NoCathEnabledLabel>
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <NoCathEnabledLabel>Pas de catharsis après avoir été calmé</NoCathEnabledLabel>
 
-  <!-- EN: Cool down on failed attempt -->
+  <!-- EN: Cooldown after a failed attempt -->
   <SOCooldown>Délai après un échec</SOCooldown>
 
-  <!-- EN: Launch Counter -->
+  <!-- EN: Launch counter -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <LaunchCounterSetting>Compteur de lancements</LaunchCounterSetting>
 
-  <!-- EN: No fail (debug) -->
+  <!-- EN: Never fail (debug) -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <AlwaysSucceedSetting>Jamais d'échec (débogage)</AlwaysSucceedSetting>
 
-  <!-- EN: Revert advanced settings to default -->
+  <!-- EN: Reset advanced settings -->
   <!-- Contexte: Texte de bouton - TRÈS court -->
-  <!-- Limite: ~48 car. (EN: 35) max=48 -->
-  <DefaultButton>Rétablir les réglages avancés par défaut</DefaultButton>
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <DefaultButton>Réinitialiser les réglages avancés</DefaultButton>
 
-  <!-- EN: It will be all fine. -->
+  <!-- EN: Calming difficulty -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <CalmingDifficultyLabel>Difficulté pour calmer</CalmingDifficultyLabel>
+
+  <!-- EN: Easy -->
+  <!-- Auto (mémoire de traduction, autre mod : onofre150.me.vaccines) : à relire -->
+  <CalmingDifficultyEasy>Facile</CalmingDifficultyEasy>
+
+  <!-- EN: Medium -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
+  <CalmingDifficultyMedium>Moyenne</CalmingDifficultyMedium>
+
+  <!-- EN: Hard -->
+  <CalmingDifficultyHard>Difficile</CalmingDifficultyHard>
+
+  <!-- EN: Extreme -->
+  <!-- Auto (mémoire de traduction, autre mod : brrainz.achtung) : à relire -->
+  <CalmingDifficultyExtreme>Extrême</CalmingDifficultyExtreme>
+
+  <!-- EN: Calming chance x0.50. -->
+  <!-- Contexte: Description / infobulle -->
+  <CalmingDifficultyExtremeDescription>Chances de calmer x0,50.</CalmingDifficultyExtremeDescription>
+
+  <!-- EN: Never fail -->
+  <CalmingDifficultyNeverFail>Jamais d'échec</CalmingDifficultyNeverFail>
+
+  <!-- EN: Calming chance x1.25. -->
+  <!-- Contexte: Description / infobulle -->
+  <CalmingDifficultyEasyDescription>Chances de calmer x1,25.</CalmingDifficultyEasyDescription>
+
+  <!-- EN: Normal calming chance. -->
+  <!-- Contexte: Description / infobulle -->
+  <CalmingDifficultyMediumDescription>Chances de calmer normales.</CalmingDifficultyMediumDescription>
+
+  <!-- EN: Calming chance x0.75. -->
+  <!-- Contexte: Description / infobulle -->
+  <CalmingDifficultyHardDescription>Chances de calmer x0,75.</CalmingDifficultyHardDescription>
+
+  <!-- EN: Calming always works, even on aggressive people. Only available in development mode. -->
+  <!-- Contexte: Description / infobulle -->
+  <CalmingDifficultyNeverFailDescription>Calmer réussit toujours, même avec les personnes agressives. Disponible uniquement en mode développeur.</CalmingDifficultyNeverFailDescription>
+
+  <!-- EN: The chance starts from the counselor's Social skill and how much the other person likes them. Poor talking or hearing, low mood, and a different ideology lower it. The chance is capped at 95%. Calming an aggressive person also needs a social impact check. Each conversation takes half an hour, and every attempt starts a six-hour cooldown. -->
+  <!-- Contexte: Description / infobulle -->
+  <CalmingFormulaDescription>Les chances dépendent d'abord de la compétence Sociabilité du médiateur et de l'opinion que l'autre personne a de lui. Une parole ou une ouïe déficiente, une humeur basse et une idéologie différente les réduisent. Elles sont plafonnées à 95 %. Calmer une personne agressive exige aussi un test d'impact des discussions. Chaque conversation dure une demi-heure, et chaque tentative déclenche un délai de six heures.</CalmingFormulaDescription>
+
+  <!-- EN: Who can be calmed -->
+  <SnapOutTargetsHeading>Qui peut être calmé</SnapOutTargetsHeading>
+
+  <!-- EN: Messages and recovery -->
+  <SnapOutFeedbackHeading>Messages et récupération</SnapOutFeedbackHeading>
+
+  <!-- EN: See how likely one person is to calm another. Nobody is affected. -->
+  <CalmingSimulatorSummary>Voir quelles chances a une personne d'en calmer une autre. Personne n'est affecté.</CalmingSimulatorSummary>
+
+  <!-- EN: Simulate chances... -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <CalmingSimulatorButton>Simuler les chances...</CalmingSimulatorButton>
+
+  <!-- EN: Load a game to use the simulator. -->
+  <CalmingSimulatorLoadGame>Chargez une partie pour utiliser le simulateur.</CalmingSimulatorLoadGame>
+
+  <!-- EN: Calming simulator -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <CalmingSimulatorTitle>Simulateur d'apaisement</CalmingSimulatorTitle>
+
+  <!-- EN: Counselor -->
+  <CalmingSimulatorCounselor>médiateur</CalmingSimulatorCounselor>
+
+  <!-- EN: Pawn to calm -->
+  <CalmingSimulatorListener>Personne à calmer</CalmingSimulatorListener>
+
+  <!-- EN: Select... -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CalmingSimulatorSelectPawn>Choisir...</CalmingSimulatorSelectPawn>
+
+  <!-- EN: Nobody can counsel. -->
+  <CalmingSimulatorNoCounselors>Aucun médiateur disponible.</CalmingSimulatorNoCounselors>
+
+  <!-- EN: Nobody on this map can be calmed. -->
+  <CalmingSimulatorNoListeners>Personne ne peut être calmé sur cette carte.</CalmingSimulatorNoListeners>
+
+  <!-- EN: Choose a counselor and someone to calm. -->
+  <CalmingSimulatorChoosePair>Choisissez un médiateur et une personne à calmer.</CalmingSimulatorChoosePair>
+
+  <!-- EN: Social -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <CalmingSimulatorSocial>Sociabilité</CalmingSimulatorSocial>
+
+  <!-- EN: Talking -->
+  <CalmingSimulatorTalking>Parole</CalmingSimulatorTalking>
+
+  <!-- EN: Hearing -->
+  <CalmingSimulatorHearing>Ouïe</CalmingSimulatorHearing>
+
+  <!-- EN: Social impact -->
+  <!-- Auto (mémoire de traduction, autre mod : zipender.shadowslavepsycasts) : à relire -->
+  <CalmingSimulatorSocialImpact>Impact des discussions</CalmingSimulatorSocialImpact>
+
+  <!-- EN: Opinion -->
+  <!-- Auto (mémoire de traduction, autre mod : divinederivative.romance) : à relire -->
+  <CalmingSimulatorOpinion>Opinion</CalmingSimulatorOpinion>
+
+  <!-- EN: Mood -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <CalmingSimulatorMood>Humeur</CalmingSimulatorMood>
+
+  <!-- EN: Different ideologies: -20% chance. -->
+  <CalmingSimulatorDifferentIdeologies>Idéologies différentes : chances -20 %.</CalmingSimulatorDifferentIdeologies>
+
+  <!-- EN: No ideology penalty. -->
+  <CalmingSimulatorNoIdeologyPenalty>Aucun malus d'idéologie.</CalmingSimulatorNoIdeologyPenalty>
+
+  <!-- EN: Out of 100 attempts, about:\n{0} succeed\n{1} fail -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <CalmingSimulatorExpected>Sur 100 tentatives, environ :\n{0} réussites\n{1} échecs</CalmingSimulatorExpected>
+
+  <!-- EN: Chance to approach safely: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CalmingSimulatorApproach>Chances d'approcher sans danger : {0}</CalmingSimulatorApproach>
+
+  <!-- EN: Chance of being attacked: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CalmingSimulatorAttackRisk>Risque de se faire attaquer : {0}</CalmingSimulatorAttackRisk>
+
+  <!-- EN: Mental break: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CalmingSimulatorCurrentBreak>Crise de nerfs : {0}</CalmingSimulatorCurrentBreak>
+
+  <!-- EN: Not having a mental break right now. This assumes a non-aggressive break at their current mood. -->
+  <CalmingSimulatorHypothetical>Pas de crise de nerfs en ce moment. Le calcul suppose une crise non agressive à l'humeur actuelle.</CalmingSimulatorHypothetical>
+
+  <!-- EN: Real results will vary. -->
+  <CalmingSimulatorExpectationNote>Les résultats réels varieront.</CalmingSimulatorExpectationNote>
+
+  <!-- EN: This is the chance once the conversation finishes. Walking time, cooldowns, and interruptions aren't counted. -->
+  <CalmingSimulatorScope>Il s'agit des chances une fois la conversation terminée. Le trajet, les délais et les interruptions ne sont pas pris en compte.</CalmingSimulatorScope>
+
+  <!-- EN: Communication -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.ancientcorps) : à relire -->
+  <CalmingSimulatorCommunication>Communication</CalmingSimulatorCommunication>
+
+  <!-- EN: Ideology -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <CalmingSimulatorIdeology>Idéologie</CalmingSimulatorIdeology>
+
+  <!-- EN: A higher Social skill raises the starting chance. -->
+  <!-- Contexte: Infobulle -->
+  <CalmingSimulatorSocialTip>Une compétence Sociabilité plus élevée augmente les chances de départ.</CalmingSimulatorSocialTip>
+
+  <!-- EN: Based on the counselor's talking and both people's hearing. The lowest of these is used, up to 100%. -->
+  <!-- Contexte: Infobulle -->
+  <CalmingSimulatorCommunicationTip>Dépend de la parole du médiateur et de l'ouïe des deux personnes. La valeur la plus basse est retenue, jusqu'à 100 %.</CalmingSimulatorCommunicationTip>
+
+  <!-- EN: Makes it more likely the counselor can get close to an aggressive person without being attacked. -->
+  <!-- Contexte: Infobulle -->
+  <CalmingSimulatorSocialImpactTip>Augmente les chances que le médiateur s'approche d'une personne agressive sans se faire attaquer.</CalmingSimulatorSocialImpactTip>
+
+  <!-- EN: How much this person likes the counselor. A higher opinion raises the chance. -->
+  <!-- Contexte: Infobulle -->
+  <CalmingSimulatorOpinionTip>L'opinion que cette personne a du médiateur. Plus elle est bonne, plus les chances augmentent.</CalmingSimulatorOpinionTip>
+
+  <!-- EN: Low mood makes calming harder. Mood above 50% gives no extra bonus. -->
+  <!-- Contexte: Infobulle -->
+  <CalmingSimulatorMoodTip>Une humeur basse rend la personne plus difficile à calmer. Au-delà de 50 %, l'humeur n'apporte aucun bonus.</CalmingSimulatorMoodTip>
+
+  <!-- EN: Success chance -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <CalmingSimulatorSuccessLabel>Chance de réussite</CalmingSimulatorSuccessLabel>
+
+  <!-- EN: About {0} in 100 -->
+  <!-- Conserver tels quels : {0} -->
+  <CalmingSimulatorExpectedCompact>Environ {0} sur 100</CalmingSimulatorExpectedCompact>
+
+  <!-- EN: Allowed -->
+  <CalmingSimulatorPolicyAllowed>Autorisé</CalmingSimulatorPolicyAllowed>
+
+  <!-- EN: Not allowed -->
+  <CalmingSimulatorPolicyBlocked>Non autorisé</CalmingSimulatorPolicyBlocked>
+
+  <!-- EN: Your current settings allow this. -->
+  <!-- Contexte: Infobulle -->
+  <CalmingSimulatorPolicyAllowedTip>Vos réglages actuels le permettent.</CalmingSimulatorPolicyAllowedTip>
+
+  <!-- EN: Calming prisoners is disabled. -->
+  <CalmingSimulatorPolicyPrisoners>Calmer les prisonniers est désactivé.</CalmingSimulatorPolicyPrisoners>
+
+  <!-- EN: Calming visitors and traders is disabled. -->
+  <CalmingSimulatorPolicyTraders>Calmer les visiteurs et les marchands est désactivé.</CalmingSimulatorPolicyTraders>
+
+  <!-- EN: Calming aggressive people is disabled. -->
+  <CalmingSimulatorPolicyAggression>Calmer les personnes agressives est désactivé.</CalmingSimulatorPolicyAggression>
+
+  <!-- EN: This mental state is excluded from calming. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~58 car. (EN: 43) max=58 -->
+  <CalmingSimulatorPolicyMentalState>Cet état mental est exclu.</CalmingSimulatorPolicyMentalState>
+
+  <!-- EN: Hypothetical break -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <CalmingSimulatorHypotheticalLabel>Crise hypothétique</CalmingSimulatorHypotheticalLabel>
+
+  <!-- EN: Changing this also changes the mod setting. -->
+  <!-- Contexte: Infobulle -->
+  <CalmingSimulatorChangeDifficultyTip>Ce changement modifie aussi le réglage du mod.</CalmingSimulatorChangeDifficultyTip>
+
+  <!-- EN: Social {0}\nCommunication {1}\nOpinion {2}\nMood {3}\nIdeology {4}\nDifficulty {5}\n\nCalming chance: {6} (95% cap) -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} {5} {6} -->
+  <CalmingSimulatorFormulaTip>Sociabilité {0}\nCommunication {1}\nOpinion {2}\nHumeur {3}\nIdéologie {4}\nDifficulté {5}\n\nChances de calmer : {6} (plafond de 95 %)</CalmingSimulatorFormulaTip>
+
+  <!-- EN: Choose which mental states counselors should leave alone. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~77 car. (EN: 57) max=77 -->
+  <MentalStateExclusionsSummary>Choisissez les états mentaux dans lesquels les médiateurs ne doivent pas intervenir.</MentalStateExclusionsSummary>
+
+  <!-- EN: Clear search -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : nuanki.adaptivestorageglobalsettings) : à relire -->
+  <MentalStateExclusionsClearSearch>Effacer la recherche</MentalStateExclusionsClearSearch>
+
+  <!-- EN: Search by name, defName, or mod. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <MentalStateExclusionsSearchHint>Rechercher par nom, defName ou mod.</MentalStateExclusionsSearchHint>
+
+  <!-- EN: {0} of {1} mental states -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MentalStateExclusionsResults>{0} états mentaux sur {1}</MentalStateExclusionsResults>
+
+  <!-- EN: Always excluded ({0}). -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MentalStateExclusionsLocked>Toujours exclu ({0}).</MentalStateExclusionsLocked>
+
+  <!-- EN: Excluded mental states... -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <MentalStateExclusionsButton>États mentaux exclus...</MentalStateExclusionsButton>
+
+  <!-- EN: Excluded mental states -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MentalStateExclusionsTitle>États mentaux exclus</MentalStateExclusionsTitle>
+
+  <!-- EN: Counselors will never try to calm someone out of a checked mental state. The list includes mental states from every loaded mod. Some are always excluded, either by Snap Out! or by the mod that adds them. These can't be unchecked. -->
+  <!-- Contexte: Description / infobulle -->
+  <MentalStateExclusionsDescription>Les médiateurs n'essaieront jamais de calmer une personne dont l'état mental est coché. La liste comprend les états mentaux de tous les mods chargés. Certains sont toujours exclus, soit par Snap Out !, soit par le mod qui les ajoute. Ceux-là ne peuvent pas être décochés.</MentalStateExclusionsDescription>
+
+  <!-- EN: Search -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaprefabs) : à relire -->
+  <MentalStateExclusionsSearch>Rechercher</MentalStateExclusionsSearch>
+
+  <!-- EN: by Snap Out! -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MentalStateExclusionsBuiltIn>par Snap Out !</MentalStateExclusionsBuiltIn>
+
+  <!-- EN: by the mod that adds it -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MentalStateExclusionsByMod>par le mod qui l'ajoute</MentalStateExclusionsByMod>
+
+  <!-- EN: Unknown mod -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : scorpio.resourcedictionary) : à relire -->
+  <MentalStateExclusionsUnknownMod>Mod inconnu</MentalStateExclusionsUnknownMod>
+
+  <!-- EN: No mental states match this search. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~48 car. (EN: 35) max=48 -->
+  <MentalStateExclusionsNoMatches>Aucun état mental ne correspond à cette recherche.</MentalStateExclusionsNoMatches>
+
+  <!-- EN: Uncheck all -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MentalStateExclusionsClear>Tout décocher</MentalStateExclusionsClear>
+
+  <!-- EN: Close -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <MentalStateExclusionsClose>Fermer</MentalStateExclusionsClose>
+
+  <!-- EN: It'll all be fine. -->
   <CM1>Tout va bien se passer.</CM1>
 
   <!-- EN: Don't worry, I've got your back. -->
   <CM2>Ne t'en fais pas, tu peux compter sur moi.</CM2>
 
-  <!-- EN: Just hold on with me, I'll be with you all the way. -->
-  <CM3>Accroche-toi, je reste avec toi jusqu'au bout.</CM3>
+  <!-- EN: Hang in there. I'm with you all the way. -->
+  <CM3>Tiens bon. Je reste avec toi jusqu'au bout.</CM3>
 
-  <!-- EN: It's just a table, we will be fine. -->
-  <CM4>Ce n'est qu'une table, tout ira bien.</CM4>
+  <!-- EN: It's only a table. We'll be fine. -->
+  <CM4>Ce n'est qu'une table. Tout ira bien.</CM4>
 
-  <!-- EN: We will be with you. -->
-  <CM5>Nous serons avec toi.</CM5>
+  <!-- EN: We're all with you. -->
+  <CM5>Nous sommes tous avec toi.</CM5>
 
-  <!-- EN: I'm here for you, tell me what's bothering you - I'm listening. -->
-  <CM6>Je suis là pour toi. Dis-moi ce qui te tracasse, je t'écoute.</CM6>
+  <!-- EN: I'm here for you. Tell me what's bothering you. -->
+  <CM6>Je suis là pour toi. Dis-moi ce qui te tracasse.</CM6>
 
   <!-- EN: We can solve this together. -->
   <CM7>On peut régler ça ensemble.</CM7>
 
-  <!-- EN: Take deep breaths, you can do it. Relax... -->
-  <CM8>Respire à fond, tu peux y arriver. Détends-toi...</CM8>
+  <!-- EN: Take a deep breath. You can do this. -->
+  <CM8>Respire à fond. Tu peux y arriver.</CM8>
 
-  <!-- EN: I know what you're going through, I'd really like to help... -->
-  <CM9>Je sais ce que tu traverses, j'aimerais vraiment t'aider...</CM9>
+  <!-- EN: I know what you're going through. Let me help. -->
+  <CM9>Je sais ce que tu traverses. Laisse-moi t'aider.</CM9>
 
   <!-- EN: What are you worried about? -->
   <CM10>Qu'est-ce qui t'inquiète ?</CM10>
 
-  <!-- EN: Not this again, come on... -->
-  <CM11>Encore ça, allons...</CM11>
+  <!-- EN: Come on, not this again... -->
+  <CM11>Allons, ça ne va pas recommencer...</CM11>
 
-  <!-- EN: Tell me your concerns. -->
-  <CM12>Parle-moi de tes soucis.</CM12>
+  <!-- EN: Tell me what's wrong. -->
+  <CM12>Dis-moi ce qui ne va pas.</CM12>
 
-  <!-- EN: This too will pass. -->
+  <!-- EN: This too shall pass. -->
   <CM13>Ça aussi, ça passera.</CM13>
 
-  <!-- EN: It's like a storm, it's just temporary. -->
-  <CM14>C'est comme un orage, ça ne dure pas.</CM14>
+  <!-- EN: Storms don't last forever. -->
+  <CM14>Les orages ne durent pas éternellement.</CM14>
 
-  <!-- EN: Let's solve this together. -->
-  <CM15>Réglons ça ensemble.</CM15>
+  <!-- EN: Let's work through this together. -->
+  <CM15>Surmontons ça ensemble.</CM15>
 
-  <!-- EN: You're safe, I'm here for you. -->
-  <CM16>Tu ne risques rien, je suis là pour toi.</CM16>
+  <!-- EN: You're safe. I'm here. -->
+  <CM16>Tu ne risques rien. Je suis là.</CM16>
 
-  <!-- EN: I'm sorry you're going through that. -->
+  <!-- EN: I'm sorry you're going through this. -->
   <CM17>Je regrette que tu traverses ça.</CM17>
 
-  <!-- EN: You're not on your own, we are all here for you. -->
-  <CM18>Tu n'es pas sans soutien, nous sommes tous là pour toi.</CM18>
+  <!-- EN: You're not alone. We're all here for you. -->
+  <CM18>Tu n'es pas sans soutien. Nous sommes tous là pour toi.</CM18>
 
   <!-- EN: It's not your fault. -->
   <CM19>Ce n'est pas ta faute.</CM19>
 
-  <!-- EN: You can vent to me, I'll listen. -->
-  <CM20>Vide ton sac, je t'écoute.</CM20>
+  <!-- EN: You can vent to me. I'll listen. -->
+  <CM20>Vide ton sac. Je t'écoute.</CM20>
 
-  <!-- EN: We have a great recreation room, how about we play some chess together? -->
-  <CM21>On a une superbe salle de loisirs, et si on jouait aux échecs ensemble ?</CM21>
+  <!-- EN: How about a game of chess in the rec room? -->
+  <CM21>Et si on jouait aux échecs dans la salle de loisirs ?</CM21>
+
+  <!-- EN: Snap Out! updated -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <SnapOutUpdatedLetterLabel>Mise à jour de Snap Out !</SnapOutUpdatedLetterLabel>
+
+  <!-- EN: Snap Out! now has its own Counsel work type. Calming people and breaking up fights used to be Warden work.\n\nEveryone who had Warden work enabled now has Counsel at the same priority. You can change this in the Work tab. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <SnapOutUpdatedCounselingLetterText>Snap Out ! a désormais son propre type de travail, Médiation. Calmer les gens et interrompre les rixes relevaient auparavant du travail de geôlier.\n\nTous ceux qui avaient le travail de geôlier activé ont maintenant Médiation avec la même priorité. Vous pouvez changer cela dans l'onglet Travail.</SnapOutUpdatedCounselingLetterText>
+
+  <!-- EN: Now assigned to Counsel:\n{0} -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <SnapOutUpdatedCounselingLetterPawns>Désormais affectés à Médiation :\n{0}</SnapOutUpdatedCounselingLetterPawns>
+
+  <!-- EN: Snap Out! added -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <SnapOutAddedLetterLabel>Ajout de Snap Out !</SnapOutAddedLetterLabel>
+
+  <!-- EN: Snap Out! adds a Counsel work type for calming people and breaking up fights.\n\nEveryone who had Warden work enabled now has Counsel at the same priority. You can change this in the Work tab. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <SnapOutAddedCounselingLetterText>Snap Out ! ajoute un type de travail, Médiation, pour calmer les gens et interrompre les rixes.\n\nTous ceux qui avaient le travail de geôlier activé ont maintenant Médiation avec la même priorité. Vous pouvez changer cela dans l'onglet Travail.</SnapOutAddedCounselingLetterText>
 
 </LanguageData>

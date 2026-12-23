@@ -7,19 +7,39 @@
   <SnapOut_CalmDownInteraction.label>calmer</SnapOut_CalmDownInteraction.label>
 
   <!-- EN: 
-    <li>r_logentry->Tried to calm [RECIPIENT_nameDef] down.</li>
+    <li>r_logentry->Offered calming words to [RECIPIENT_nameDef].</li>
    -->
   <!-- Conserver tels quels : [RECIPIENT_nameDef] -->
   <SnapOut_CalmDownInteraction.logRulesInitiator.rulesStrings>
-    <li>r_logentry-&gt;A tenté de calmer [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;A adressé des paroles apaisantes à [RECIPIENT_nameDef].</li>
   </SnapOut_CalmDownInteraction.logRulesInitiator.rulesStrings>
 
   <!-- EN: 
-    <li>r_logentry->[INITIATOR_nameDef] tried to calm me down.</li>
+    <li>r_logentry->[INITIATOR_nameDef] offered me calming words.</li>
    -->
   <!-- Conserver tels quels : [INITIATOR_nameDef] -->
   <SnapOut_CalmDownInteraction.logRulesRecipient.rulesStrings>
-    <li>r_logentry-&gt;[INITIATOR_nameDef] a tenté de me calmer.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] m'a adressé des paroles apaisantes.</li>
   </SnapOut_CalmDownInteraction.logRulesRecipient.rulesStrings>
+
+  <!-- EN: break up social fight -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <SnapOut_BreakUpSocialFightInteraction.label>interrompre une rixe</SnapOut_BreakUpSocialFightInteraction.label>
+
+  <!-- EN: 
+    <li>r_logentry->Stepped in to stop a fight.</li>
+   -->
+  <SnapOut_BreakUpSocialFightInteraction.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;Est intervenu{INITIATOR_gender ? : e} pour arrêter une rixe.</li>
+  </SnapOut_BreakUpSocialFightInteraction.logRulesInitiator.rulesStrings>
+
+  <!-- EN: 
+    <li>r_logentry->[INITIATOR_nameDef] stepped in and broke up my fight.</li>
+   -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] -->
+  <SnapOut_BreakUpSocialFightInteraction.logRulesRecipient.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] est intervenu{INITIATOR_gender ? : e} et a mis fin à ma rixe.</li>
+  </SnapOut_BreakUpSocialFightInteraction.logRulesRecipient.rulesStrings>
 
 </LanguageData>

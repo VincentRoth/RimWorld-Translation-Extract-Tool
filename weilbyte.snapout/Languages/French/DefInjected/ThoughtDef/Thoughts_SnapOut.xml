@@ -1,13 +1,37 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- EN: Helped someone -->
+  <!-- EN: helped someone -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
-  <SnapOut_HelpedSomeoneThought.stages.Helped_someone.label>aide apportée</SnapOut_HelpedSomeoneThought.stages.Helped_someone.label>
+  <SnapOut_HelpedSomeoneThought.stages.helped_someone.label>aide apportée</SnapOut_HelpedSomeoneThought.stages.helped_someone.label>
 
-  <!-- EN: I've helped someone overcome their worries. -->
+  <!-- EN: I helped someone through a hard moment. That felt good. -->
   <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
-  <SnapOut_HelpedSomeoneThought.stages.Helped_someone.description>J'ai aidé quelqu'un à surmonter ses soucis.</SnapOut_HelpedSomeoneThought.stages.Helped_someone.description>
+  <SnapOut_HelpedSomeoneThought.stages.helped_someone.description>J'ai aidé quelqu'un à traverser un moment difficile. Ça m'a fait du bien.</SnapOut_HelpedSomeoneThought.stages.helped_someone.description>
+
+  <!-- EN: broke up my fight -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <SnapOut_StoppedMyFight.stages.broke_up_my_fight.label>a mis fin à ma rixe</SnapOut_StoppedMyFight.stages.broke_up_my_fight.label>
+
+  <!-- EN: broke up my fight -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <SnapOut_StoppedMyFight.stages.broke_up_my_fight.labelSocial>a mis fin à ma rixe</SnapOut_StoppedMyFight.stages.broke_up_my_fight.labelSocial>
+
+  <!-- EN: interrupted my fight -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <SnapOut_InterruptedMyFight.stages.interrupted_my_fight.label>a interrompu ma rixe</SnapOut_InterruptedMyFight.stages.interrupted_my_fight.label>
+
+  <!-- EN: interrupted my fight -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <SnapOut_InterruptedMyFight.stages.interrupted_my_fight.labelSocial>a interrompu ma rixe</SnapOut_InterruptedMyFight.stages.interrupted_my_fight.labelSocial>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <SnapOut_HelpedSomeoneThought.stages.Helped_someone.label>aide apportée</SnapOut_HelpedSomeoneThought.stages.Helped_someone.label> EN: Helped someone -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <SnapOut_HelpedSomeoneThought.stages.Helped_someone.description>J'ai aidé quelqu'un à surmonter ses soucis.</SnapOut_HelpedSomeoneThought.stages.Helped_someone.description> EN: I've helped someone overcome their worries. -->
 
 </LanguageData>
