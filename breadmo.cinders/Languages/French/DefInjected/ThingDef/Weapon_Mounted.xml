@@ -90,4 +90,23 @@
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
   <Cinder_Mounted_KPVTurret.verbs.Verb_Shoot.label>KPV HMG érodée</Cinder_Mounted_KPVTurret.verbs.Verb_Shoot.label>
 
+  <!-- EN: 40mm shotgun pod -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Cinder_Mounted_40mmShotgunPod.label>nacelle de fusil à pompe 40 mm</Cinder_Mounted_40mmShotgunPod.label>
+
+  <!-- EN: A compact 40mm shotgun pod mounted on the stilt crossbow. Fires a dense spread of pellets at close range. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Cinder_Mounted_40mmShotgunPod.description>Une nacelle compacte de fusil à pompe 40 mm montée sur l'arbalète sur échasses. Tire une gerbe dense de plombs à courte portée.</Cinder_Mounted_40mmShotgunPod.description>
+
+  <!-- EN: 40mm shotgun pod -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Cinder_Mounted_40mmShotgunPod.verbs.Verb_Shoot.label>nacelle de fusil à pompe 40 mm</Cinder_Mounted_40mmShotgunPod.verbs.Verb_Shoot.label>
+
+  <!-- EN: 40mm shotgun pellet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <CinderBullet_40mmShotgunPod.label>plomb de fusil à pompe 40 mm</CinderBullet_40mmShotgunPod.label>
+
 </LanguageData>

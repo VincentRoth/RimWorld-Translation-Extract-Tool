@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: cryptopistol -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <VFEV_CryptoPistol.label>cryptopistolet</VFEV_CryptoPistol.label>
+
+  <!-- EN: An experimental micro pistol with metal-cored projectiles wrapped in unstable crypto technology, held in place by an energy field. Targets are both pierced by the metal core, as well as frozen by crypto coating. Extremely rare and powerful. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEV_CryptoPistol.description>Un micropistolet expérimental tirant des projectiles à noyau métallique enrobés d'une cryptotechnologie instable, maintenue en place par un champ d'énergie. Les cibles sont à la fois transpercées par le noyau métallique et gelées par l'enrobage cryogénique. Extrêmement rare et puissant.</VFEV_CryptoPistol.description>
+
+  <!-- EN: grip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEV_CryptoPistol.tools.grip.label>poignée</VFEV_CryptoPistol.tools.grip.label>
+
+  <!-- EN: cryptopistol -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <VFEV_CryptoPistol.verbs.Verb_Shoot.label>cryptopistolet</VFEV_CryptoPistol.verbs.Verb_Shoot.label>
+
+  <!-- EN: crypto bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vwe) : à relire -->
+  <VFEV_CryptoPistolBullet.label>balle cryo</VFEV_CryptoPistolBullet.label>
+
+</LanguageData>

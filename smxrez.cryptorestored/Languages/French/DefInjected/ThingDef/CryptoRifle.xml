@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: cryptorifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <VFEV_CryptoRifle.label>cryptofusil</VFEV_CryptoRifle.label>
+
+  <!-- EN: An experimental rifle with metal-cored projectiles wrapped in unstable crypto technology, held in place by an energy field. Targets are both pierced by the metal core, as well as frozen by crypto coating. Extremely rare and powerful. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEV_CryptoRifle.description>Un fusil expérimental tirant des projectiles à noyau métallique enrobés d'une cryptotechnologie instable, maintenue en place par un champ d'énergie. Les cibles sont à la fois transpercées par le noyau métallique et gelées par l'enrobage cryogénique. Extrêmement rare et puissant.</VFEV_CryptoRifle.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <VFEV_CryptoRifle.tools.stock.label>crosse</VFEV_CryptoRifle.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEV_CryptoRifle.tools.barrel.label>canon</VFEV_CryptoRifle.tools.barrel.label>
+
+  <!-- EN: cryptorifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <VFEV_CryptoRifle.verbs.Verb_Shoot.label>cryptofusil</VFEV_CryptoRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: crypto bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vwe) : à relire -->
+  <VFEV_CryptoRifleBullet.label>balle cryo</VFEV_CryptoRifleBullet.label>
+
+</LanguageData>

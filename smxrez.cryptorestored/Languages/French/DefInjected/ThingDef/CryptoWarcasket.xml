@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: warcasket cryptocannon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <VFEP_WarcasketGun_CryptoCannon.label>canon cryogénique de sarcophage de guerre</VFEP_WarcasketGun_CryptoCannon.label>
+
+  <!-- EN: Combines both crypto technology with military flamethrowers for a close range defense weapon. Sacrifices direct damage potential for area denial. Applies variable cold effect to those affected by the stream of supercooled particles, reducing their manipulation and inducing hypothermia. Ideally used with a pair of fast-moving warcaskets. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VFEP_WarcasketGun_CryptoCannon.description>Associe la technologie cryogénique aux lance-flammes militaires pour une arme de défense rapprochée. Elle sacrifie les dégâts directs au profit du contrôle de zone. Le jet de particules surrefroidies inflige un froid variable aux cibles touchées, ce qui réduit leur manipulation et provoque de l'hypothermie. Idéal avec une paire de sarcophages de guerre rapides.</VFEP_WarcasketGun_CryptoCannon.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <VFEP_WarcasketGun_CryptoCannon.tools.stock.label>crosse</VFEP_WarcasketGun_CryptoCannon.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEP_WarcasketGun_CryptoCannon.tools.barrel.label>canon</VFEP_WarcasketGun_CryptoCannon.tools.barrel.label>
+
+  <!-- EN: warcasket cryptocannon -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <VFEP_WarcasketGun_CryptoCannon.verbs.Verb_Shoot.label>canon cryogénique de sarcophage de guerre</VFEP_WarcasketGun_CryptoCannon.verbs.Verb_Shoot.label>
+
+  <!-- EN: crypto cannon charge -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VFE_Bullet_CryptoCannon.label>charge de canon cryogénique</VFE_Bullet_CryptoCannon.label>
+
+</LanguageData>

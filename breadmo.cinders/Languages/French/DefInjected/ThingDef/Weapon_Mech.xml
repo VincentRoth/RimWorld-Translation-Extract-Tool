@@ -77,6 +77,25 @@
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
   <CinderBullet_Hellfire.label>missile Hellfire</CinderBullet_Hellfire.label>
 
+  <!-- EN: Twin 2A42A autocannon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <Cinder_MechGun_Twin2A42A.label>canon automatique jumelé 2A42A</Cinder_MechGun_Twin2A42A.label>
+
+  <!-- EN: A pair of 30mm autocannons mounted on the stilt crossbow. Fires armor-piercing rounds in rapid bursts to suppress and destroy armored targets. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Cinder_MechGun_Twin2A42A.description>Une paire de canons automatiques de 30 mm montés sur l'arbalète sur échasses. Tire des obus perforants en rafales rapides pour neutraliser et détruire les cibles blindées.</Cinder_MechGun_Twin2A42A.description>
+
+  <!-- EN: Twin 2A42A autocannon -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Cinder_MechGun_Twin2A42A.verbs.Verb_Shoot.label>canon automatique jumelé 2A42A</Cinder_MechGun_Twin2A42A.verbs.Verb_Shoot.label>
+
+  <!-- EN: Twin 2A42A autocannon shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <CinderBullet_Twin2A42A.label>obus de canon jumelé 2A42A</CinderBullet_Twin2A42A.label>
+
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->

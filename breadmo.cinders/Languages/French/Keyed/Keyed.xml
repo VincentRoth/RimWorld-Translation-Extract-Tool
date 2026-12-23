@@ -23,6 +23,15 @@
   <!-- Contexte: Description / infobulle -->
   <Cinder_NerfDesc>Rééquilibre complètement toutes les valeurs et mécanismes : vous pouvez profiter d'une expérience compétitive proche de l'environnement d'origine (plus de forte difficulté ni de forte récompense)</Cinder_NerfDesc>
 
+  <!-- EN: Weapon/ability damage -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Cinder_DamageScaleLabel>Dégâts des armes et capacités</Cinder_DamageScaleLabel>
+
+  <!-- EN: Adjusts the damage of all weapons and abilities from this mod between 50% and 100%. The default is 80%.\nThis option does not affect Combat Extended (CE) environments. -->
+  <!-- Contexte: Description / infobulle -->
+  <Cinder_DamageScaleDesc>Ajuste les dégâts de toutes les armes et capacités de ce mod entre 50 % et 100 %. La valeur par défaut est 80 %.\nCette option n'a pas d'effet avec Combat Extended (CE).</Cinder_DamageScaleDesc>
+
   <!-- EN: People with amorphous regeneration ability are required to use it -->
   <Cinder_NeedResurrectOrRegen>Il faut des personnes ayant la capacité de régénération amorphe pour l'utiliser</Cinder_NeedResurrectOrRegen>
 
@@ -32,5 +41,9 @@
   <!-- EN: Remaining armor -->
   <!-- Contexte: Infobulle -->
   <Embergarden_PlatingTooltip>Blindage restant</Embergarden_PlatingTooltip>
+
+  <!-- EN: Damage of {0} or more will be intercepted. -->
+  <!-- Conserver tels quels : {0} -->
+  <Cinder_ActiveDefenseSystem_ThresholdInfo>Les dégâts de {0} ou plus seront interceptés.</Cinder_ActiveDefenseSystem_ThresholdInfo>
 
 </LanguageData>

@@ -12,12 +12,32 @@
 
   <!-- EN: bomb -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Auto (officiel) : à relire -->
+  <Cinder_BombF.label>explosion</Cinder_BombF.label>
+
+  <!-- EN: {0} has died in an explosion. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <Cinder_BombF.deathMessage>{0} est mor{PAWN_gender ? t : te : t(e)} dans une explosion.</Cinder_BombF.deathMessage>
+
+  <!-- EN: bomb -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <Cinder_BombB.label>explosion</Cinder_BombB.label>
 
   <!-- EN: {0} has died in an explosion. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
   <Cinder_BombB.deathMessage>{0} est mor{PAWN_gender ? t : te : t(e)} dans une explosion.</Cinder_BombB.deathMessage>
+
+  <!-- EN: bomb -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Auto (officiel) : à relire -->
+  <Cinder_BombE.label>explosion</Cinder_BombE.label>
+
+  <!-- EN: {0} has died in an explosion. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <Cinder_BombE.deathMessage>{0} est mor{PAWN_gender ? t : te : t(e)} dans une explosion.</Cinder_BombE.deathMessage>
 
   <!-- EN: bomb -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->

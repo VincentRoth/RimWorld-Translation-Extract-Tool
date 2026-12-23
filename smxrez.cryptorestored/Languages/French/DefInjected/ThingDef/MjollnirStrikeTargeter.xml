@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEV_OrbitalTargeterMjollnir.comps.CompApparelReloadable.chargeNoun>charge</VFEV_OrbitalTargeterMjollnir.comps.CompApparelReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <VFEV_OrbitalTargeterMjollnir.comps.CompApparelReloadable.cooldownGerund>en recharge</VFEV_OrbitalTargeterMjollnir.comps.CompApparelReloadable.cooldownGerund>
+
+  <!-- EN: mjollnir strike targeter -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <VFEV_OrbitalTargeterMjollnir.label>désignateur de frappe Mjöllnir</VFEV_OrbitalTargeterMjollnir.label>
+
+  <!-- EN: An ancient targeting apparatus for long forgotten Mjollnir sattelite. This unit designates a target and transmits the coordinates to a targeting relay, which then generates localised electricity discharge around the target. This unit has been reprogrammed to accept unauthorized users, but once it is used, the network will detect the incursion and cut off the link permanently. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEV_OrbitalTargeterMjollnir.description>Un ancien appareil de visée destiné à un satellite Mjöllnir oublié depuis longtemps. Il désigne une cible et transmet ses coordonnées à un relais de ciblage, qui génère alors une décharge électrique localisée autour d'elle. Cet appareil a été reprogrammé pour accepter les utilisateurs non autorisés, mais dès qu'il aura servi, le réseau détectera l'intrusion et coupera définitivement la liaison.</VFEV_OrbitalTargeterMjollnir.description>
+
+  <!-- EN: mjollnir strike targeter -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <VFEV_OrbitalTargeterMjollnir.verbs.Verb_LightningStrike.label>désignateur de frappe Mjöllnir</VFEV_OrbitalTargeterMjollnir.verbs.Verb_LightningStrike.label>
+
+  <!-- EN: lightning strike -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <VFEV_LightningStrike.label>frappe de foudre</VFEV_LightningStrike.label>
+
+</LanguageData>

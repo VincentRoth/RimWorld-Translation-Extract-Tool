@@ -1,0 +1,103 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: <color=#FF99C7>rainbow revolver</color> -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Conserver tels quels : <color=#FF99C7> </color> -->
+  <!-- Limite souple (nom d'objet, indicative) : ~53 car. (EN: 39) max=53 soft -->
+  <TWRL_Gun_RainbowRevolver.label>&lt;color=#FF99C7&gt;revolver arc-en-ciel&lt;/color&gt;</TWRL_Gun_RainbowRevolver.label>
+
+  <!-- EN: An ancient pattern double-action revolver. It's not very powerful, but has a decent range for a pistol and is quick on the draw. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <TWRL_Gun_RainbowRevolver.description>Un ancien modèle de revolver à double action. Il n'est pas très puissant, mais il a une portée correcte pour une arme de poing et se dégaine rapidement.</TWRL_Gun_RainbowRevolver.description>
+
+  <!-- EN: grip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <TWRL_Gun_RainbowRevolver.tools.grip.label>poignée</TWRL_Gun_RainbowRevolver.tools.grip.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <TWRL_Gun_RainbowRevolver.tools.barrel.label>canon</TWRL_Gun_RainbowRevolver.tools.barrel.label>
+
+  <!-- EN: <color=#FF99C7>rainbow revolver</color> -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Conserver tels quels : <color=#FF99C7> </color> -->
+  <!-- Limite: ~53 car. (EN: 39) max=53 -->
+  <TWRL_Gun_RainbowRevolver.verbs.Verb_Shoot.label>&lt;color=#FF99C7&gt;revolver arc-en-ciel&lt;/color&gt;</TWRL_Gun_RainbowRevolver.verbs.Verb_Shoot.label>
+
+  <!-- EN: rainbow bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <TWRL_Bullet_RainbowBullet.label>balle arc-en-ciel</TWRL_Bullet_RainbowBullet.label>
+
+  <!-- EN: <color=#FF99C7>rainbow shotgun</color> -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Conserver tels quels : <color=#FF99C7> </color> -->
+  <!-- Limite souple (nom d'objet, indicative) : ~52 car. (EN: 38) max=52 soft -->
+  <TWRL_Gun_RainbowShotgun.label>&lt;color=#FF99C7&gt;fusil à pompe arc-en-ciel&lt;/color&gt;</TWRL_Gun_RainbowShotgun.label>
+
+  <!-- EN: A magazine-fed fully automatic shotgun. It is even shorter-ranged than a typical shotgun, but is extraordinarily dangerous due to burst fire. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <TWRL_Gun_RainbowShotgun.description>Un fusil à pompe entièrement automatique alimenté par chargeur. Sa portée est encore plus courte que celle d'un fusil à pompe classique, mais son tir en rafale le rend extraordinairement dangereux.</TWRL_Gun_RainbowShotgun.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <TWRL_Gun_RainbowShotgun.tools.stock.label>crosse</TWRL_Gun_RainbowShotgun.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <TWRL_Gun_RainbowShotgun.tools.barrel.label>canon</TWRL_Gun_RainbowShotgun.tools.barrel.label>
+
+  <!-- EN: <color=#FF99C7>rainbow shotgun</color> -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Conserver tels quels : <color=#FF99C7> </color> -->
+  <!-- Limite: ~52 car. (EN: 38) max=52 -->
+  <TWRL_Gun_RainbowShotgun.verbs.Verb_Shoot.label>&lt;color=#FF99C7&gt;fusil à pompe arc-en-ciel&lt;/color&gt;</TWRL_Gun_RainbowShotgun.verbs.Verb_Shoot.label>
+
+  <!-- EN: rainbow shotshell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <TWRL_Bullet_RainbowShotshell.label>cartouche arc-en-ciel</TWRL_Bullet_RainbowShotshell.label>
+
+  <!-- EN: <color=#FF99C7>rainbow minimi</color> -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Conserver tels quels : <color=#FF99C7> </color> -->
+  <!-- Limite souple (nom d'objet, indicative) : ~51 car. (EN: 37) max=51 soft -->
+  <TWRL_Gun_RainbowMinimi.label>&lt;color=#FF99C7&gt;Minimi arc-en-ciel&lt;/color&gt;</TWRL_Gun_RainbowMinimi.label>
+
+  <!-- EN: A gas-operated light machine gun. While it is somewhat unwieldy and inaccurate, its long bursts of fire are effective against groups of enemies. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <TWRL_Gun_RainbowMinimi.description>Une mitrailleuse légère à emprunt de gaz. Bien qu'elle soit assez encombrante et imprécise, ses longues rafales sont efficaces contre les groupes d'ennemis.</TWRL_Gun_RainbowMinimi.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <TWRL_Gun_RainbowMinimi.tools.stock.label>crosse</TWRL_Gun_RainbowMinimi.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <TWRL_Gun_RainbowMinimi.tools.barrel.label>canon</TWRL_Gun_RainbowMinimi.tools.barrel.label>
+
+  <!-- EN: <color=#FF99C7>rainbow minimi</color> -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Conserver tels quels : <color=#FF99C7> </color> -->
+  <!-- Limite: ~51 car. (EN: 37) max=51 -->
+  <TWRL_Gun_RainbowMinimi.verbs.Verb_Shoot.label>&lt;color=#FF99C7&gt;Minimi arc-en-ciel&lt;/color&gt;</TWRL_Gun_RainbowMinimi.verbs.Verb_Shoot.label>
+
+  <!-- EN: rainbow AP -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <TWRL_Bullet_RainbowAP.label>balle perforante arc-en-ciel</TWRL_Bullet_RainbowAP.label>
+
+</LanguageData>
