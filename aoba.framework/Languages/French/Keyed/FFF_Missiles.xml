@@ -525,6 +525,9 @@
   <!-- EN: Outside intercept altitude -->
   <FFF.BVR.World.AltitudeDenied>Hors de l'altitude d'interception</FFF.BVR.World.AltitudeDenied>
 
+  <!-- EN: Outside engagement range -->
+  <FFF.BVR.World.RangeDenied>Hors de la portée d'engagement</FFF.BVR.World.RangeDenied>
+
   <!-- EN: Intercept altitude: {0} – {1} -->
   <!-- Conserver tels quels : {0} {1} -->
   <FFF.BVR.FireControlAltitude>Altitude d'interception : {0} – {1}</FFF.BVR.FireControlAltitude>
@@ -1101,6 +1104,21 @@
   <!-- EN: Extra intercept rolls: {0} -->
   <!-- Conserver tels quels : {0} -->
   <FFF.Card.InterceptRolls>Jets d'interception supplémentaires : {0}</FFF.Card.InterceptRolls>
+
+  <!-- EN: Engagement range -->
+  <FFF.Card.EngageRange>Portée d'engagement</FFF.Card.EngageRange>
+
+  <!-- EN: {0}–{1} tiles -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FFF.Card.EngageRangeValue>{0} à {1} cases</FFF.Card.EngageRangeValue>
+
+  <!-- EN: {0}+ tiles -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.Card.EngageRangeMin>{0} cases et plus</FFF.Card.EngageRangeMin>
+
+  <!-- EN: As an interceptor, it is launched only when the predicted intercept point is within this distance of the launch site on the world map. Targets outside it are left to other interceptors or air defense sites. Does not apply to man-portable launches, aircraft launches or combat on a map. -->
+  <!-- Contexte: Description / infobulle -->
+  <FFF.Card.EngageRangeDesc>Comme intercepteur, il n'est lancé que si le point d'interception prévu se trouve à cette distance du site de lancement sur la carte du monde. Les cibles situées au-delà sont laissées aux autres intercepteurs ou sites de défense aérienne. Ne s'applique ni aux tirs portatifs, ni aux tirs depuis un aéronef, ni aux combats sur une carte.</FFF.Card.EngageRangeDesc>
 
   <!-- EN: Multiplies the detection range level of the world-map track. Above 1, the missile is detected earlier and draws air defenses that use threat assessment. Below 1, it is detected later. -->
   <!-- Contexte: Description / infobulle -->

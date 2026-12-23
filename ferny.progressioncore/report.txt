@@ -1,6 +1,6 @@
 ﻿Mod : Progression: Core [ferny.progressioncore]  — version jeu 1.7
-Entrées defs : 51, Keyed : 38
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Medieval Overhaul, Dragons Descent, Dryads & Gauranlen Trees Reworked, Vanilla Factions Expanded - Classical, Vanilla Furniture Expanded - Architect, ReBuild: Doors and Corners, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded, Adaptive Primitive Storage, Alpha Biomes, Alpha Vehicles - Neolithic, Ancient mining industry, Vanilla Factions Expanded - Tribals, More animal beds, Apothecary (Continued), Appliances Expanded, Biomes! Caverns, Biomes! Core, Biomes! Islands, Camping Tent, Chicken Nests, Dark Ages : Crypts and Tombs, Dark Ages : Medieval Tools, Doors Expanded, Dubs Bad Hygiene, Epochs - Incense, Erin's Cottage Collection, Erin's Japanese Furniture, Flooring Floors, Fortifications - Neolithic, Generally More Research, Igloo, Ivory and Jade Carving (Continued), Yaoma Storytellers - Jianghu Jin, LWM's Deep Storage, Misc. Training, Mythic Ages: Megafauna Bestiary, Progression: Agriculture, Progression: Warrants, Epochs - Pyrinth, Quarry, River's Tribal Shoes, River's Tribal Mittens, Roo's Minotaur Xenotype, Roo's Satyr and Faun Xenotypes Expanded, Standalone Hot Spring, Stuffed Floors, The Army Of Fetid Corpses, Tribal Crib, [HRK] Vanilla Expanded Extra Embrasures, Vanilla Furniture Expanded - Art, Progression: Furniture, Vanilla Furniture Expanded - Farming, Vanilla Factions Expanded - Insectoids 2, VGP Garden Fabrics, VGP Garden Gourmet, VGP Vegetable Garden, War Crimes Expanded 2 Core (Updated), Vanilla Weapons Expanded - Tribal
+Entrées defs : 51, Keyed : 44
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Medieval Overhaul, Dragons Descent, Dryads & Gauranlen Trees Reworked, Vanilla Factions Expanded - Classical, Vanilla Furniture Expanded - Architect, ReBuild: Doors and Corners, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded, Adaptive Primitive Storage, Alpha Biomes, Alpha Vehicles - Neolithic, Ancient mining industry, Vanilla Factions Expanded - Tribals, More animal beds, Apothecary (Continued), Biomes! Caverns, Biomes! Core, Biomes! Islands, Camping Tent, Chicken Nests, Dark Ages : Crypts and Tombs, Dark Ages : Medieval Tools, Doors Expanded, Dubs Bad Hygiene, Epochs - Incense, Erin's Cottage Collection, Erin's Japanese Furniture, Flooring Floors, Fortifications - Neolithic, Generally More Research, Igloo, Ivory and Jade Carving (Continued), Yaoma Storytellers - Jianghu Jin, LWM's Deep Storage, Misc. Training, Mythic Ages: Megafauna Bestiary, Progression: Agriculture, Progression: Warrants, Epochs - Pyrinth, Quarry, River's Tribal Shoes, River's Tribal Mittens, Roo's Minotaur Xenotype, Roo's Satyr and Faun Xenotypes Expanded, Some Things Float, Standalone Hot Spring, Stuffed Floors, The Army Of Fetid Corpses, Tribal Crib, [HRK] Vanilla Expanded Extra Embrasures, Vanilla Furniture Expanded - Art, Progression: Furniture, Vanilla Furniture Expanded - Farming, Vanilla Factions Expanded - Insectoids 2, VGP Garden Fabrics, VGP Garden Gourmet, VGP Vegetable Garden, War Crimes Expanded 2 Core (Updated), Vanilla Weapons Expanded - Tribal
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 10
 Note :   touché : Gerrymon's Nautian Style [gm.nautian.style] (7 def(s), xpath : OceanPavestone_Sandstone)
 Note :   touché : Slave Outfits [1.7] [usgiyi.slaveoutfits] (3 def(s), xpath : Apparel_SOU_Bandana)
@@ -89,6 +89,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   XmlExtensions.SettingsMenuDef (mod ks.flooringfloors) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementTabDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
+  TabulaRasa.UpdateDef (mod mlie.somethingsfloat) : type introuvable, repli sur les champs usuels
   FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
   SeedsPlease.SeedDef (mod mlie.apothecary) : type introuvable, repli sur les champs usuels
   MusicExpanded.ThemeDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
@@ -105,6 +106,10 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   CombatExtended.AmmoCategoryDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
 
 == Avertissements ==
+  Mods actifs touchés par les patchs : 11, seuls les 10 plus touchés sont chargés (xpath trop général ?)
+  ParentName introuvable : SimpleAnimalGear_Base (def ThingDef/SimpleAnimalGear_BaseSmithable)
+  ParentName introuvable : SimpleAnimalGear_Base (def ThingDef/SimpleAnimalGear_Glittertech)
+  ParentName introuvable : SimpleAnimalGear_BaseTailorable (def ThingDef/DD_DragonSaddle)
   ParentName introuvable : Ammo40x311mmRBase (def ThingDef/Ammo_40x311mmR_Canister)
   ParentName introuvable : Base40x311mmRBullet (def ThingDef/Bullet_40x311mmR_Canister)
   ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_40x311mmR_Canister)

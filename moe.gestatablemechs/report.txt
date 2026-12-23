@@ -1,12 +1,11 @@
 ﻿Mod : Gestatable Mechs for DMS Ancient Corps [moe.gestatablemechs]  — version jeu 1.7
-Entrées defs : 18, Keyed : 0
-Note : Defs du mod : 18 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Entrées defs : 0, Keyed : 0
+Note : Defs du mod : 0 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-    18  RecipeDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
   The Dead Man's Switch/DeployableTurret_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -22,6 +21,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   The Dead Man's Switch - AncientCorps/Guns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
 
 == Types de def introuvables (DLL absente ?) ==
+  Fortified.AerocraftTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.AirDefenseTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.AirDefenseAlertTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.InterceptDebrisProfileDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
@@ -64,3 +64,4 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_Ru125mmTCADV_Sabot)
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMSAC_Bullet_StugnaATGM)
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMSAC_Bullet_80mmS8DF_Thermobaric)
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\RecipeDef\DMS_Recipes_MechGastator_AncientCorps.xml

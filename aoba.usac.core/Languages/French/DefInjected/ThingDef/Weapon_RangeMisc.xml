@@ -1,15 +1,15 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- EN: Mote -->
-  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
-  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
-  <USAC_Mote_PluserBeamLaser.label>Particule</USAC_Mote_PluserBeamLaser.label>
+  <!-- EN: beam scorch mark -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <USAC_Mote_PluserBeamLaser.label>trace de brûlure du rayon</USAC_Mote_PluserBeamLaser.label>
 
-  <!-- EN: XM931 Pulsar II -->
+  <!-- EN: pulse laser interceptor -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
-  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <USAC_Gun_OpticInterceptor.label>XM931 Pulsar II</USAC_Gun_OpticInterceptor.label>
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <USAC_Gun_OpticInterceptor.label>intercepteur laser pulsé</USAC_Gun_OpticInterceptor.label>
 
   <!-- EN: A high-power pulse beam system able to intercept low-altitude projectiles as readily as it cuts down infantry and armor. Weapon platforms built for urban warfare carry it widely as an anti-drone and anti-missile system. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -20,14 +20,14 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <USAC_Gun_OpticInterceptor.tools.barrel.label>canon</USAC_Gun_OpticInterceptor.tools.barrel.label>
 
-  <!-- EN: XM931 Pulsar II -->
+  <!-- EN: pulse laser interceptor -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
-  <!-- Limite: ~22 car. (EN: 15) max=22 -->
-  <USAC_Gun_OpticInterceptor.verbs.Verb_ShootBeam.label>XM931 Pulsar II</USAC_Gun_OpticInterceptor.verbs.Verb_ShootBeam.label>
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <USAC_Gun_OpticInterceptor.verbs.Verb_ShootBeam.label>intercepteur laser pulsé</USAC_Gun_OpticInterceptor.verbs.Verb_ShootBeam.label>
 
-  <!-- EN: pulser beam -->
+  <!-- EN: pulse beam -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
-  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
   <USAC_Bullet_BeamPluser.label>rayon pulsé</USAC_Bullet_BeamPluser.label>
 
 </LanguageData>

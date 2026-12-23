@@ -1,12 +1,12 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- EN: A Rising Giant -->
-  <USAC_FactionName>Un géant en pleine ascension</USAC_FactionName>
+  <!-- EN: Ascension Megacorp -->
+  <USAC_FactionName>Ascension Megacorp</USAC_FactionName>
 
-  <!-- EN: A vast corporation born out of this world's enlightenment. After the colonial fleet departed, it used its hold on information and technology to monopolize the local energy industry, then expanded across the rim on the back of its cultural dominance. -->
+  <!-- EN: A megacorporation that rose from an enlightened world. After the colonial fleet departed, it used its advantages in information and technology to monopolize the local energy industry, then expanded rapidly on the back of cultural hegemony and launched frontier projects to extend its reach to new worlds. -->
   <!-- Contexte: Description / infobulle -->
-  <USAC_FactionDesc>Une immense entreprise née des Lumières de ce monde. Après le départ de la flotte coloniale, elle a usé de sa mainmise sur l'information et la technologie pour monopoliser l'industrie énergétique locale, puis s'est étendue sur toute la Bordure grâce à sa domination culturelle.</USAC_FactionDesc>
+  <USAC_FactionDesc>Une mégacorporation issue d'un monde éclairé. Après le départ de la flotte coloniale, elle a usé de son avance dans l'information et la technologie pour monopoliser l'industrie énergétique locale, puis s'est étendue rapidement grâce à son hégémonie culturelle et a lancé des projets de frontière pour étendre son emprise à de nouveaux mondes.</USAC_FactionDesc>
 
   <!-- EN: Contains: {0} -->
   <!-- Conserver tels quels : {0} -->
@@ -40,9 +40,9 @@
   <!-- EN: USAC hostility reset -->
   <USAC_HostilityReset>Fin de l'hostilité de l'USAC</USAC_HostilityReset>
 
-  <!-- EN: USAC has called off its hostility. They are neutral toward you once again. -->
+  <!-- EN: Following a compliance reassessment by the Debt Management Department, your risk rating has returned to neutral. Restricted trade nodes will reopen. -->
   <!-- Contexte: Description / infobulle -->
-  <USAC_HostilityResetDesc>L'USAC a mis fin à son hostilité : elle est de nouveau neutre envers vous.</USAC_HostilityResetDesc>
+  <USAC_HostilityResetDesc>Après une réévaluation de conformité par le département de gestion de la dette, votre niveau de risque est redevenu neutre. Les nœuds de commerce restreints vont rouvrir.</USAC_HostilityResetDesc>
 
   <!-- EN: Deep resources in range: -->
   <USAC_ResourcesInRange>Ressources profondes à portée :</USAC_ResourcesInRange>
@@ -73,8 +73,8 @@
   <!-- EN: The USAC mining raid failed. No usable deep resources were found. -->
   <USAC_MiningRaidFailed>Le raid minier de l'USAC a échoué : aucune ressource profonde exploitable n'a été trouvée.</USAC_MiningRaidFailed>
 
-  <!-- EN: Maintenance -->
-  <USAC_Readiness>Entretien</USAC_Readiness>
+  <!-- EN: Readiness -->
+  <USAC_Readiness>Disponibilité</USAC_Readiness>
 
   <!-- EN: Daily consumption: {0}% -->
   <!-- Conserver tels quels : {0} -->
@@ -127,20 +127,20 @@
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
   <USAC_Bond_Label>obligations de l'USAC</USAC_Bond_Label>
 
-  <!-- EN: A registered certificate of value, printed on high-strength fiber paper and issued by USAC corporate dealers to those who trade with their ground forces. Special inks give it an intricate anti-counterfeiting pattern, alongside the registered holder's details.\n\nOnce goods are bought and equipment sold, whatever residual value remains can be converted into these certificates, locking in fixed purchasing power for the next deal. Since each bond is registered, nobody but its holder can spend it - which makes this very durable piece of paper all but worthless to anyone else on the rim. -->
+  <!-- EN: A registered certificate of value, printed on high-strength fiber paper and issued by USAC corporate dealers to the ground factions they trade with. Special inks give it an intricate anti-counterfeiting pattern, alongside the registered holder's details.\n\nOnce goods are bought and equipment sold, whatever residual value remains can be converted into these certificates, locking in fixed purchasing power for the next deal. Since each bond is registered, nobody but its holder can spend it - which makes this very durable piece of paper all but worthless to anyone else on the rim. -->
   <!-- Contexte: Description / infobulle -->
-  <USAC_Bond_Desc>Un certificat de valeur nominatif, imprimé sur du papier de fibre très résistant et délivré par les vendeurs de l'USAC à ceux qui commercent avec leurs forces au sol. Des encres spéciales lui donnent un motif anti-contrefaçon complexe, à côté des données du titulaire.\n\nUne fois les marchandises achetées et l'équipement vendu, le reliquat peut être converti en ces certificats, qui fixent un pouvoir d'achat pour la prochaine affaire. Chaque obligation étant nominative, seul son titulaire peut la dépenser, ce qui rend ce papier très solide à peu près sans valeur pour quiconque sur la Bordure.</USAC_Bond_Desc>
+  <USAC_Bond_Desc>Un certificat de valeur nominatif, imprimé sur du papier de fibre très résistant et délivré par les vendeurs de l'USAC aux factions au sol avec lesquelles ils commercent. Des encres spéciales lui donnent un motif anti-contrefaçon complexe, à côté des données du titulaire.\n\nUne fois les marchandises achetées et l'équipement vendu, le reliquat peut être converti en ces certificats, qui fixent un pouvoir d'achat pour la prochaine affaire. Chaque obligation étant nominative, seul son titulaire peut la dépenser, ce qui rend ce papier très solide à peu près sans valeur pour quiconque sur la Bordure.</USAC_Bond_Desc>
 
   <!-- EN: USAC currency -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
   <USAC_Currency_Label>monnaie de l'USAC</USAC_Currency_Label>
 
-  <!-- EN: Body bag value: {0} (including {1} bonds) -->
+  <!-- EN: Bodies x{0}, bonds x{1} -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Conserver tels quels : {0} {1} -->
-  <!-- Limite: ~56 car. (EN: 41) max=56 -->
-  <USAC_Currency_LabelFull>Valeur des housses : {0} (dont {1} obligations)</USAC_Currency_LabelFull>
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <USAC_Currency_LabelFull>Corps x{0}, obligations x{1}</USAC_Currency_LabelFull>
 
   <!-- EN: Bonds x{0} -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
@@ -148,43 +148,15 @@
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <USAC_Currency_LabelBondOnly>Obligations x{0}</USAC_Currency_LabelBondOnly>
 
-  <!-- EN: Body bag value: {0} -->
+  <!-- EN: Bodies x{0} -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Conserver tels quels : {0} -->
-  <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <USAC_Currency_LabelCorpseBagOnly>Valeur des housses : {0}</USAC_Currency_LabelCorpseBagOnly>
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <USAC_Currency_LabelCorpseBagOnly>Corps x{0}</USAC_Currency_LabelCorpseBagOnly>
 
-  <!-- EN: USAC currency -->
-  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
-  <!-- Limite: ~19 car. (EN: 13) max=19 -->
-  <USAC_Currency_LabelEmpty>monnaie de l'USAC</USAC_Currency_LabelEmpty>
-
-  <!-- EN: The total value you can spend with USAC merchants, counting both body bags and credit bonds. USAC traders accept nothing else as payment. Bonds are spent first; body bags are only used once the bonds run out, starting with the least valuable bag. -->
-  <!-- Contexte: Description / infobulle -->
-  <USAC_Currency_Desc>La valeur totale que vous pouvez dépenser chez les marchands de l'USAC, housses mortuaires et obligations de crédit comprises. Les marchands de l'USAC n'acceptent aucun autre paiement. Les obligations partent en premier ; les housses ne sont utilisées qu'une fois les obligations épuisées, en commençant par la moins précieuse.</USAC_Currency_Desc>
-
-  <!-- EN: - - - Value details - - - -->
-  <USAC_Currency_Breakdown>- - - Détail de la valeur - - -</USAC_Currency_Breakdown>
-
-  <!-- EN: Total body bag value: {0} -->
+  <!-- EN: lowest body: ₿{0} -->
   <!-- Conserver tels quels : {0} -->
-  <USAC_Currency_CorpseBagValue>Valeur totale des housses : {0}</USAC_Currency_CorpseBagValue>
-
-  <!-- EN: Credit bonds: {0} (worth {1}) -->
-  <!-- Conserver tels quels : {0} {1} -->
-  <USAC_Currency_BondValue>Obligations de crédit : {0} (valeur {1})</USAC_Currency_BondValue>
-
-  <!-- EN: Total currency: {0} -->
-  <!-- Conserver tels quels : {0} -->
-  <USAC_Currency_TotalValue>Total de la monnaie : {0}</USAC_Currency_TotalValue>
-
-  <!-- EN: Least valuable body bag: {0} -->
-  <!-- Conserver tels quels : {0} -->
-  <USAC_Currency_SmallestBag>Housse la moins précieuse : {0}</USAC_Currency_SmallestBag>
-
-  <!-- EN: Spendable before the next bag is used: {0} -->
-  <!-- Conserver tels quels : {0} -->
-  <USAC_Currency_UntilNextBag>Dépensable avant d'entamer la housse suivante : {0}</USAC_Currency_UntilNextBag>
+  <USAC_Currency_UntilNextBag>corps le moins cher : ₿{0}</USAC_Currency_UntilNextBag>
 
   <!-- EN: The target must be a mechanoid. -->
   <!-- Contexte: Message affiché en haut à gauche -->
@@ -281,9 +253,9 @@
   <!-- EN: Cover-up successful -->
   <USAC_Coverup>Dissimulation réussie</USAC_Coverup>
 
-  <!-- EN: The emergency siren cuts through the roar of reentry. USAC has already written this loss off as acceptable risk.\n\nYou are four survivors, each from a different contract chain: inherited debt, automation layoffs, penal security work, and frontier hazard labor. Supplies are short, support is gone, and every promise ever made to you now depends on what you can build and defend on this rimworld. -->
+  <!-- EN: The reentry alarm tears through the hull. The Debt Management Department has already written this accident off as force majeure and refuses to pay out on any claim.\n\nThe four of you come from different contract chains: an heir to debt, a mechanic replaced by automated mechs, an armed hand who once worked as a prison guard. All of you signed the full waiver and joined the frontier project. Supplies are limited and support is cut off. From now on, every promise depends only on what you can build and hold on this rimworld.\n\nAnd remember to keep up your credit record for every settlement cycle. -->
   <!-- Contexte: Texte de dialogue -->
-  <USAC_FourPersonStart_GameStartDialog>La sirène d'urgence perce le rugissement de la rentrée atmosphérique. L'USAC a déjà passé cette perte en pertes et profits, au titre du risque acceptable.\n\nVous êtes quatre survivants, chacun issu d'une chaîne de contrats différente : dette héritée, licenciement dû à l'automatisation, travail de sécurité pénitentiaire et travaux dangereux à la frontière. Les vivres manquent, le soutien a disparu, et toutes les promesses qu'on vous a faites dépendent désormais de ce que vous saurez bâtir et défendre sur cette planète.</USAC_FourPersonStart_GameStartDialog>
+  <USAC_FourPersonStart_GameStartDialog>L'alarme de rentrée atmosphérique déchire la coque. Le département de gestion de la dette a déjà classé cet accident en cas de force majeure et refuse toute indemnisation.\n\nVous venez tous les quatre de chaînes de contrats différentes : l'héritier d'une dette, un mécanicien remplacé par des méchas automatisés, un homme de main qui a été gardien de prison. Tous, vous avez signé la décharge complète et rejoint le projet de frontière. Les vivres sont limités et le soutien est coupé. Désormais, toutes les promesses ne dépendent que de ce que vous saurez bâtir et défendre sur cette planète.\n\nEt n'oubliez pas de tenir à jour votre dossier de crédit à chaque cycle de règlement.</USAC_FourPersonStart_GameStartDialog>
 
   <!-- EN: USAC asset protection operation -->
   <USAC_DebtSite_CommercialRaid>opération de protection des actifs de l'USAC</USAC_DebtSite_CommercialRaid>

@@ -19,9 +19,9 @@
   <!-- EN: DEFINING THE FUTURE OF PLANETARY SECURITY -->
   <USAC.UI.Home.Slogan>NOUS DÉFINISSONS L'AVENIR DE LA SÉCURITÉ PLANÉTAIRE</USAC.UI.Home.Slogan>
 
-  <!-- EN: USAC leads the field in interstellar resource monopoly and armed trade. Through our orbital settlement network, we guarantee absolute asset liquidity. -->
+  <!-- EN: USAC leads the field in interstellar resource development and trade. Through our orbital settlement network, we guarantee absolute asset liquidity. -->
   <!-- Contexte: Description / infobulle -->
-  <USAC.UI.Home.Description>L'USAC est leader du monopole interstellaire des ressources et du commerce armé. Grâce à notre réseau de règlement orbital, nous garantissons une liquidité absolue des actifs.</USAC.UI.Home.Description>
+  <USAC.UI.Home.Description>L'USAC est leader du développement des ressources et du commerce interstellaires. Grâce à notre réseau de règlement orbital, nous garantissons une liquidité absolue des actifs.</USAC.UI.Home.Description>
 
   <!-- EN: ARMORY_CATALOG -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
@@ -70,6 +70,9 @@
   <!-- EN: Tactical weapons -->
   <USAC.UI.Products.Tab.Weapon>Armes tactiques</USAC.UI.Products.Tab.Weapon>
 
+  <!-- EN: Ammunition -->
+  <USAC.UI.Products.Tab.Ammo>Munitions</USAC.UI.Products.Tab.Ammo>
+
   <!-- EN: Tactical gear -->
   <USAC.UI.Products.Tab.Apparel>Équipement tactique</USAC.UI.Products.Tab.Apparel>
 
@@ -103,6 +106,26 @@
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
   <USAC.UI.Stat.SubType>SOUS-TYPE</USAC.UI.Stat.SubType>
+
+  <!-- EN: MARKET_VALUE -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <USAC.UI.Stat.MarketValue>VALEUR_MARCHANDE</USAC.UI.Stat.MarketValue>
+
+  <!-- EN: MAX_HIT_POINTS -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <USAC.UI.Stat.MaxHitPoints>POINTS_SANTÉ_MAX</USAC.UI.Stat.MaxHitPoints>
+
+  <!-- EN: FLAMMABILITY -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <USAC.UI.Stat.Flammability>INFLAMMABILITÉ</USAC.UI.Stat.Flammability>
+
+  <!-- EN: DETERIORATION -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <USAC.UI.Stat.DeteriorationRate>DÉGRADATION</USAC.UI.Stat.DeteriorationRate>
 
   <!-- EN: MOVE_SPEED -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
@@ -179,10 +202,10 @@
   <!-- Limite: ~44 car. (EN: 32) max=44 -->
   <USAC.UI.Assets.Title>ASSET_TERMINAL // Terminal des actifs</USAC.UI.Assets.Title>
 
-  <!-- EN: Synchronizing with the orbital settlement network... -->
+  <!-- EN: Synchronizing with the orbital settlement network database in real time... -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
-  <!-- Limite: ~70 car. (EN: 52) max=70 -->
-  <USAC.UI.Assets.SyncStatus>Synchronisation avec le réseau de règlement orbital...</USAC.UI.Assets.SyncStatus>
+  <!-- Limite: ~99 car. (EN: 74) max=99 -->
+  <USAC.UI.Assets.SyncStatus>Synchronisation en temps réel avec la base de données du réseau de règlement orbital...</USAC.UI.Assets.SyncStatus>
 
   <!-- EN: Current credit tier: [UNREGISTERED / NONE] -->
   <!-- Conserver tels quels : [UNREGISTERED / NONE] -->
@@ -232,8 +255,8 @@
   <!-- Contexte: Dialogue de confirmation -->
   <USAC.UI.Assets.Apply.Confirm>Signer le contrat</USAC.UI.Assets.Apply.Confirm>
 
-  <!-- EN: Warning: you are trading higher interest and risk fees for a larger credit line. Once signed, the USAC orbital collection system enforces this contract without exception. Any missed payment triggers asset seizure. -->
-  <USAC.UI.Assets.Apply.Warning>Attention : vous acceptez des intérêts et des frais de risque plus élevés en échange d'une ligne de crédit plus large. Une fois signé, ce contrat est appliqué sans exception par le système de recouvrement orbital de l'USAC. Tout impayé déclenche la saisie des actifs.</USAC.UI.Assets.Apply.Warning>
+  <!-- EN: Warning: you are obtaining credit by accepting a higher-interest plan. Be advised that once you sign, the Debt Management Department will assess your assets in real time. Any breach will cause the system to run its preset risk-hedging procedure automatically, and the consequences are usually irreversible and beyond intervention. -->
+  <USAC.UI.Assets.Apply.Warning>Attention : vous obtenez du crédit en acceptant une formule à intérêts plus élevés. Sachez qu'une fois le contrat signé, le département de gestion de la dette évaluera vos actifs en temps réel. Tout manquement amènera le système à exécuter automatiquement sa procédure prédéfinie de couverture du risque, dont les conséquences sont en général irréversibles et sans recours.</USAC.UI.Assets.Apply.Warning>
 
   <!-- EN: Time until settlement -->
   <USAC.UI.Assets.NextSettlement>Temps avant le règlement</USAC.UI.Assets.NextSettlement>
@@ -331,6 +354,9 @@
   <!-- Conserver tels quels : {0} -->
   <USAC.UI.Assets.Warning.Critical>⚠ Impayés : {0} ! Un de plus déclenchera immédiatement le recouvrement forcé !</USAC.UI.Assets.Warning.Critical>
 
+  <!-- EN: ⚠⚠ The next missed payment will immediately trigger forced collection! -->
+  <USAC.UI.Assets.Warning.FinalWarning>⚠⚠ Le prochain impayé déclenchera immédiatement le recouvrement forcé !</USAC.UI.Assets.Warning.FinalWarning>
+
   <!-- EN: INTEREST_SETTLEMENT // Interest settlement -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
   <!-- Limite: ~57 car. (EN: 42) max=57 -->
@@ -403,6 +429,12 @@
   <!-- EN: Authorized catalog -->
   <USAC.UI.Nav.Products>Catalogue autorisé</USAC.UI.Nav.Products>
 
+  <!-- EN: Order tracking -->
+  <USAC.UI.Nav.Orders>Suivi des commandes</USAC.UI.Nav.Orders>
+
+  <!-- EN: Contracts -->
+  <USAC.UI.Nav.Contracts>Contrats</USAC.UI.Nav.Contracts>
+
   <!-- EN: Legal compliance -->
   <USAC.UI.Nav.Legal>Conformité juridique</USAC.UI.Nav.Legal>
 
@@ -440,8 +472,8 @@
   <!-- Contexte: Description / infobulle -->
   <USAC.UI.Legal.Clause02.Desc>Le recouvrement est dirigé automatiquement par des plateformes orbitales. Aucune défense manuelle ni demande de délai ne sera acceptée.</USAC.UI.Legal.Clause02.Desc>
 
-  <!-- EN: Warning: entering this portal constitutes acknowledgement and signature of every agreement listed above. The USAC Asset Collection Division accepts no liability for incidental civilian casualties or secondary harm during collection operations. -->
-  <USAC.UI.Legal.Footer>Attention : entrer sur ce portail vaut reconnaissance et signature de tous les contrats ci-dessus. La division du recouvrement des actifs de l'USAC décline toute responsabilité pour les victimes civiles accessoires ou les dommages collatéraux lors des opérations de recouvrement.</USAC.UI.Legal.Footer>
+  <!-- EN: Warning: accessing this portal means you have accepted and signed every agreement listed above. The Debt Management Department is responsible only for the compulsory return of asset value, and accepts no liability for any environmental obstruction or collateral damage along the collection route. -->
+  <USAC.UI.Legal.Footer>Attention : accéder à ce portail signifie que vous avez accepté et signé tous les contrats ci-dessus. Le département de gestion de la dette n'est responsable que de la restitution forcée de la valeur des actifs, et décline toute responsabilité pour les obstacles environnementaux ou les dommages collatéraux sur le trajet du recouvrement.</USAC.UI.Legal.Footer>
 
   <!-- EN: [USAC] {0} written off. Your credit score has risen. -->
   <!-- Conserver tels quels : [USAC] {0} -->
@@ -656,9 +688,9 @@
   <!-- Conserver tels quels : [USAC financial node] {0} {1} {2} {3} {4} -->
   <USAC.Debt.Dialog.Repayment.Text>[Nœud financier de l'USAC] Audit de {0} terminé.\n\nIntérêts dus ce cycle : ₿{1} ({2} obligations requises)\nCapital actuel : ₿{3}\nImpayés : {4}\n\nConfirmez pour régler avec les obligations de crédit de l'USAC à portée des balises de commerce.\n</USAC.Debt.Dialog.Repayment.Text>
 
-  <!-- EN: ⚠ One more missed payment will trigger forced collection! -->
+  <!-- EN: ⚠ Another default will lead the credit assessment system to rule conventional recovery ineffective and switch to automated asset preservation. -->
   <!-- Contexte: Texte de dialogue -->
-  <USAC.Debt.Dialog.Repayment.Warning>⚠ Un impayé de plus déclenchera le recouvrement forcé !</USAC.Debt.Dialog.Repayment.Warning>
+  <USAC.Debt.Dialog.Repayment.Warning>⚠ Un nouveau défaut de paiement amènera le système d'évaluation du crédit à juger le recouvrement classique inefficace et à passer à la préservation automatisée des actifs.</USAC.Debt.Dialog.Repayment.Warning>
 
   <!-- EN: Settle now (use bonds) -->
   <!-- Contexte: Texte de dialogue -->
@@ -806,10 +838,10 @@
   <!-- Conserver tels quels : [USAC] {0} -->
   <USAC.Debt.Message.PawnDemolished>[USAC] Liquidation de dette exécutée : {0} a été entièrement démantelé.</USAC.Debt.Message.PawnDemolished>
 
-  <!-- EN: [USAC] Your credit rating has fallen to a dangerous level. The USAC trade channel will close soon. -->
+  <!-- EN: [USAC] Your credit rating has triggered a risk alert. The Debt Management Department will place a precautionary freeze on approval channels. -->
   <!-- Contexte: Message affiché en haut à gauche -->
   <!-- Conserver tels quels : [USAC] -->
-  <USAC.Debt.Message.CreditDanger>[USAC] Votre notation de crédit est tombée à un niveau dangereux. Le canal de commerce de l'USAC va bientôt fermer.</USAC.Debt.Message.CreditDanger>
+  <USAC.Debt.Message.CreditDanger>[USAC] Votre notation de crédit a déclenché une alerte de risque. Le département de gestion de la dette va geler les canaux d'approbation à titre préventif.</USAC.Debt.Message.CreditDanger>
 
   <!-- EN: [USAC] Missed credit-loan payment: credit score -25 (now {0}) -->
   <!-- Contexte: Message affiché en haut à gauche -->
@@ -820,8 +852,8 @@
   <!-- Conserver tels quels : {0} {4} {2} {3} -->
   <USAC.UI.Assets.SurchargeHint>Franchise trimestrielle ₿{0} (₿{4} restants)  ▸  Majoration ₿{2}  →  Coût total ₿{3}</USAC.UI.Assets.SurchargeHint>
 
-  <!-- EN: ACCESS_DENIED//ACCESS DENIED.\n\n Insufficient permission to access... -->
-  <USAC.UI.Assets.AccessDenied>ACCESS_DENIED//ACCÈS REFUSÉ.\n\n Droits insuffisants pour accéder...</USAC.UI.Assets.AccessDenied>
+  <!-- EN: ACCESS_DENIED//Access denied\n\nYou do not have permission to view this page. -->
+  <USAC.UI.Assets.AccessDenied>ACCESS_DENIED//Accès refusé\n\nVous n'avez pas l'autorisation de voir cette page.</USAC.UI.Assets.AccessDenied>
 
   <!-- EN: Generating settlement report... -->
   <USAC.Ending.Settled.Loading>Création du rapport de règlement...</USAC.Ending.Settled.Loading>
@@ -879,9 +911,9 @@
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
   <USAC.Ending.Transfer.NegotiationTitle>Avis de cession de créance</USAC.Ending.Transfer.NegotiationTitle>
 
-  <!-- EN: Given your unauthorized interference with the collection process, the Debt Management Department has judged the cost of writing off this bad debt to be excessive. Your debt package has been sold to a third party: {0}.\n\nBecause the nature of the debt has changed, late payment penalties have raised your arrears to {2} silver. The financial link will be formally closed within 24 hours. After that, your credit record will no longer exist - only a new creditor, with an open-ended claim on your assets. -->
+  <!-- EN: Given your unauthorized interference with the collection process, the Debt Management Department has judged the cost of writing off this bad debt to be excessive. Your debt package has been sold to a third party: {0}.\n\nBecause the nature of the debt has changed, late payment penalties have raised your arrears to {2} silver.\n\nThe financial link will be formally closed within 24 hours. After that, your credit record will no longer exist - only a new creditor, with an open-ended claim on your assets. -->
   <!-- Conserver tels quels : {0} {2} -->
-  <USAC.Ending.Transfer.NegotiationText>En raison de votre ingérence non autorisée dans le recouvrement, le département de gestion de la dette a jugé trop élevé le coût de l'extinction de cette créance douteuse. Votre dette a été cédée à un tiers : {0}.\n\nLa nature de la dette ayant changé, les pénalités de retard ont porté votre arriéré à {2} d'argent. La liaison financière sera officiellement coupée sous 24 heures. Ensuite, votre dossier de crédit n'existera plus : il ne restera qu'un nouveau créancier, avec une créance illimitée sur vos biens.</USAC.Ending.Transfer.NegotiationText>
+  <USAC.Ending.Transfer.NegotiationText>En raison de votre ingérence non autorisée dans le recouvrement, le département de gestion de la dette a jugé trop élevé le coût de l'extinction de cette créance douteuse. Votre dette a été cédée à un tiers : {0}.\n\nLa nature de la dette ayant changé, les pénalités de retard ont porté votre arriéré à {2} d'argent.\n\nLa liaison financière sera officiellement coupée sous 24 heures. Ensuite, votre dossier de crédit n'existera plus : il ne restera qu'un nouveau créancier, avec une créance illimitée sur vos biens.</USAC.Ending.Transfer.NegotiationText>
 
   <!-- EN: Pay the new creditor in silver ({0}) -->
   <!-- Contexte: Option / entrée de menu -->
@@ -948,8 +980,8 @@
   <!-- Limite: ~47 car. (EN: 34) max=47 -->
   <USAC.Ending.Transfer.Victory.Title>WAR_OF_DEBT//L'ultime guerre de la dette</USAC.Ending.Transfer.Victory.Title>
 
-  <!-- EN: You solved your financial troubles in the oldest and most thorough way there is: you killed the creditors.\n\nAfter days of bloody defense, they finally understood that collecting from a band of fanatical colonists armed to the teeth was a losing proposition. As the last commando squad pulled back, the shackles of debt broke for good. Freedom always has a price, and you paid yours in full - in your creditors' blood. -->
-  <USAC.Ending.Transfer.Victory.Body>Vous avez réglé vos soucis financiers de la façon la plus ancienne et la plus radicale qui soit : vous avez tué les créanciers.\n\nAprès des jours de défense sanglante, ils ont fini par comprendre que recouvrer une dette auprès d'une bande de colons fanatiques armés jusqu'aux dents était une affaire perdue d'avance. Quand le dernier commando s'est replié, les chaînes de la dette se sont brisées pour de bon. La liberté a toujours un prix, et vous avez payé le vôtre en totalité, avec le sang de vos créanciers.</USAC.Ending.Transfer.Victory.Body>
+  <!-- EN: You solved your financial troubles in the oldest and most thorough way there is: you killed the creditors.\n\nAfter days of bloody defense, they finally understood that collecting from a band of fanatical colonists armed to the teeth was a losing proposition. As the last commando squad pulled back, the shackles of debt broke for good.\n\nFreedom always has a price, and you paid yours in full - in your creditors' blood. -->
+  <USAC.Ending.Transfer.Victory.Body>Vous avez réglé vos soucis financiers de la façon la plus ancienne et la plus radicale qui soit : vous avez tué les créanciers.\n\nAprès des jours de défense sanglante, ils ont fini par comprendre que recouvrer une dette auprès d'une bande de colons fanatiques armés jusqu'aux dents était une affaire perdue d'avance. Quand le dernier commando s'est replié, les chaînes de la dette se sont brisées pour de bon.\n\nLa liberté a toujours un prix, et vous avez payé le vôtre en totalité, avec le sang de vos créanciers.</USAC.Ending.Transfer.Victory.Body>
 
   <!-- EN: "The debt is gone." -->
   <USAC.Ending.Transfer.Victory.Close>« La dette n'est plus. »</USAC.Ending.Transfer.Victory.Close>
@@ -1178,6 +1210,34 @@
   <!-- EN: The orbital network detected no valid assets within this area's trade beacon range. -->
   <USAC.Trade.Currency.Empty>Le réseau orbital n'a détecté aucun actif valide à portée des balises de commerce de cette zone.</USAC.Trade.Currency.Empty>
 
+  <!-- EN: Asset details: -->
+  <USAC_Currency_Breakdown>Détail des actifs :</USAC_Currency_Breakdown>
+
+  <!-- EN: Total body value: ₿{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USAC_Currency_CorpseBagValue>Valeur totale des corps : ₿{0}</USAC_Currency_CorpseBagValue>
+
+  <!-- EN: Credit bonds ({0}): ₿{1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <USAC_Currency_BondValue>Obligations de crédit ({0}) : ₿{1}</USAC_Currency_BondValue>
+
+  <!-- EN: Available to spend: ₿{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USAC_Currency_TotalValue>Montant disponible : ₿{0}</USAC_Currency_TotalValue>
+
+  <!-- EN: Least valuable body: ₿{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USAC_Currency_SmallestBag>Corps le moins précieux : ₿{0}</USAC_Currency_SmallestBag>
+
+  <!-- EN: USAC accepts only body bags, stored bodies and credit bonds within range of your trade beacons.\n\nBonds (₿1000 each) are spent first by default. If they run out, bodies are taken starting with the least valuable. Turn off "Prioritize payment using bonds" to spend bodies first.\n\nPayment is made in whole bonds and whole bodies. USAC gives no change, so any excess value is lost.\n\nSurplus from goods you sell is not kept. Use it to buy bonds before closing the deal. -->
+  <!-- Contexte: Description / infobulle -->
+  <USAC_Currency_Desc>L'USAC n'accepte que les housses mortuaires, les corps stockés et les obligations de crédit à portée de vos balises de commerce.\n\nPar défaut, les obligations (₿1000 chacune) sont dépensées en premier. Si elles viennent à manquer, les corps sont pris en commençant par le moins précieux. Désactivez « Payer d'abord avec les obligations » pour dépenser d'abord les corps.\n\nLe paiement se fait en obligations entières et en corps entiers. L'USAC ne rend pas la monnaie : tout excédent est perdu.\n\nLe reliquat des marchandises que vous vendez n'est pas conservé. Utilisez-le pour acheter des obligations avant de conclure l'affaire.</USAC_Currency_Desc>
+
+  <!-- EN: USAC currency -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <USAC_Currency_LabelEmpty>monnaie de l'USAC</USAC_Currency_LabelEmpty>
+
   <!-- EN: Capacity: {0}/{1} -->
   <!-- Conserver tels quels : {0} {1} -->
   <USAC.UI.Storage.Capacity>Capacité : {0}/{1}</USAC.UI.Storage.Capacity>
@@ -1208,8 +1268,8 @@
   <!-- Conserver tels quels : {0} -->
   <USAC.Trade.SelectPlacement>Choisissez où déployer {0} (Q/E pour pivoter).</USAC.Trade.SelectPlacement>
 
-  <!-- EN: All buildings have been delivered by transport clamp. -->
-  <USAC.Trade.DeliveriesDispatched>Tous les bâtiments ont été livrés par pince de transport.</USAC.Trade.DeliveriesDispatched>
+  <!-- EN: All buildings have been dispatched by transport clamp. -->
+  <USAC.Trade.DeliveriesDispatched>Tous les bâtiments ont été expédiés par pince de transport.</USAC.Trade.DeliveriesDispatched>
 
   <!-- EN: Cannot overlap with a planned drop zone -->
   <USAC.Trade.CannotOverlapWithPending>Ne peut pas chevaucher une zone de largage prévue</USAC.Trade.CannotOverlapWithPending>
@@ -1219,5 +1279,376 @@
 
   <!-- EN: Payment failed: there is not enough currency (body bags or bonds) within trade beacon range to settle this bill. -->
   <USAC.Trade.NotEnoughCurrency>Paiement refusé : pas assez de monnaie (housses mortuaires ou obligations) à portée des balises de commerce pour régler cette facture.</USAC.Trade.NotEnoughCurrency>
+
+  <!-- EN: [USAC] The rig cannot land there. No bonds were charged. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : [USAC] -->
+  <USAC.Message.LeaseInvalidSpot>[USAC] La plateforme ne peut pas atterrir là. Aucune obligation n'a été prélevée.</USAC.Message.LeaseInvalidSpot>
+
+  <!-- EN: USAC reinforcements called -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <USAC.MiningRaid.ReinforcementsCalled.Label>Renforts de l'USAC demandés</USAC.MiningRaid.ReinforcementsCalled.Label>
+
+  <!-- EN: The mining rig has signalled {0} for reinforcements. The first wave will land in {1}.\n\nDestroy the rig before then and the reinforcements will be called off. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <USAC.MiningRaid.ReinforcementsCalled.Text>La plateforme minière a demandé des renforts à {0}. La première vague atterrira dans {1}.\n\nDétruisez la plateforme d'ici là et les renforts seront annulés.</USAC.MiningRaid.ReinforcementsCalled.Text>
+
+  <!-- EN: USAC reinforcements have arrived -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <USAC.MiningRaid.ReinforcementsArrived.Label>Les renforts de l'USAC sont arrivés</USAC.MiningRaid.ReinforcementsArrived.Label>
+
+  <!-- EN: {0} reinforcements are landing to defend the mining rig.\n\nDestroying the rig will call off any further wave, but mechs already on the ground will keep fighting. -->
+  <!-- Conserver tels quels : {0} -->
+  <USAC.MiningRaid.ReinforcementsArrived.Text>Des renforts atterrissent pour défendre la plateforme minière ({0}).\n\nDétruire la plateforme annulera les vagues suivantes, mais les méchas déjà au sol continueront le combat.</USAC.MiningRaid.ReinforcementsArrived.Text>
+
+  <!-- EN: USAC reinforcements have been called off. -->
+  <USAC.MiningRaid.ReinforcementsCancelled>Les renforts de l'USAC ont été annulés.</USAC.MiningRaid.ReinforcementsCancelled>
+
+  <!-- EN: Supply crates on board: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USAC.MiningRaid.Cargo>Caisses de fournitures à bord : {0}</USAC.MiningRaid.Cargo>
+
+  <!-- EN: Reinforcements arrive in: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USAC.MiningRaid.ReinforcementsIn>Arrivée des renforts dans : {0}</USAC.MiningRaid.ReinforcementsIn>
+
+  <!-- EN: USAC reinforcements: {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <USAC.Alert.Reinforcements.Label>Renforts de l'USAC : {0}</USAC.Alert.Reinforcements.Label>
+
+  <!-- EN: The USAC mining rig under attack has called for reinforcements, arriving in {0}.\n\nDestroy the rig before then to call them off. -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <USAC.Alert.Reinforcements.Explanation>La plateforme minière de l'USAC attaquée a demandé des renforts, qui arrivent dans {0}.\n\nDétruisez la plateforme d'ici là pour les annuler.</USAC.Alert.Reinforcements.Explanation>
+
+  <!-- EN: ORDER_TRACKING//Order tracking -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <USAC.UI.Orders.Title>ORDER_TRACKING//Suivi des commandes</USAC.UI.Orders.Title>
+
+  <!-- EN: No orders placed. Orders can be placed from the product pages in the authorized catalog. -->
+  <USAC.UI.Orders.Empty>Aucune commande passée. Les commandes se font depuis les fiches produit du catalogue autorisé.</USAC.UI.Orders.Empty>
+
+  <!-- EN: Arrives in: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USAC.UI.Orders.ETA>Arrivée dans : {0}</USAC.UI.Orders.ETA>
+
+  <!-- EN: Awaiting drop -->
+  <USAC.UI.Orders.Arriving>En attente de largage</USAC.UI.Orders.Arriving>
+
+  <!-- EN: On hold: you are hostile to USAC. Ships once relations return to neutral -->
+  <USAC.UI.Orders.Held>En attente : vous êtes hostile à l'USAC. Expédition au retour à des relations neutres</USAC.UI.Orders.Held>
+
+  <!-- EN: Paid: {0} bonds | Destination: {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <USAC.UI.Orders.Info>Payé : {0} obligations | Destination : {1}</USAC.UI.Orders.Info>
+
+  <!-- EN: Cancel order -->
+  <USAC.UI.Orders.Cancel>Annuler la commande</USAC.UI.Orders.Cancel>
+
+  <!-- EN: Orders cannot be canceled with less than 12 hours left, or while you are hostile to USAC. -->
+  <USAC.UI.Orders.CannotCancel>Une commande ne peut pas être annulée à moins de 12 heures de l'arrivée, ni tant que vous êtes hostile à l'USAC.</USAC.UI.Orders.CannotCancel>
+
+  <!-- EN: Cancel {0}?\n\n{1} of the {2} bonds paid will be refunded. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <USAC.UI.Orders.CancelConfirm>Annuler {0} ?\n\n{1} des {2} obligations payées seront remboursées.</USAC.UI.Orders.CancelConfirm>
+
+  <!-- EN: Standard specification -->
+  <USAC.UI.Order.Standard>Version standard</USAC.UI.Order.Standard>
+
+  <!-- EN: Choose the material -->
+  <USAC.UI.Order.Material>Choisir le matériau</USAC.UI.Order.Material>
+
+  <!-- EN: Max {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USAC.UI.Order.Limit>Max. {0}</USAC.UI.Order.Limit>
+
+  <!-- EN: Unit ₿{0}  |  Total ₿{1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <USAC.UI.Order.Price>Unité ₿{0}  |  Total ₿{1}</USAC.UI.Order.Price>
+
+  <!-- EN: Cost: {0} bonds ({1} in beacon range)  |  Lead time: {2} -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <USAC.UI.Order.Bonds>Coût : {0} obligations ({1} à portée des balises)  |  Délai : {2}</USAC.UI.Order.Bonds>
+
+  <!-- EN: Rush -->
+  <USAC.UI.Order.Rush>Express</USAC.UI.Order.Rush>
+
+  <!-- EN: Pay 25% more to halve the lead time. -->
+  <!-- Contexte: Infobulle -->
+  <USAC.UI.Order.RushTip>Payez 25 % de plus pour réduire le délai de moitié.</USAC.UI.Order.RushTip>
+
+  <!-- EN: Place order -->
+  <!-- Contexte: Texte de bouton - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <USAC.UI.Order.Btn>Commander</USAC.UI.Order.Btn>
+
+  <!-- EN: Order {0}?\n\nCost: {1} bonds, paid now, no change given\nLead time: {2}\n\nCanceling before delivery refunds only 80% of the bonds. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <USAC.UI.Order.Confirm>Commander {0} ?\n\nCoût : {1} obligations, payées maintenant, sans rendu de monnaie\nDélai : {2}\n\nAnnuler avant la livraison ne rembourse que 80 % des obligations.</USAC.UI.Order.Confirm>
+
+  <!-- EN: USAC does not take orders from hostile parties. -->
+  <USAC.Order.Reject.Hostile>L'USAC n'accepte pas de commandes de parties hostiles.</USAC.Order.Reject.Hostile>
+
+  <!-- EN: Orders can only be placed from a colony map. -->
+  <USAC.Order.Reject.NotHome>Les commandes ne peuvent être passées que depuis la carte d'une colonie.</USAC.Order.Reject.NotHome>
+
+  <!-- EN: Requires {0} goodwill with USAC. -->
+  <!-- Conserver tels quels : {0} -->
+  <USAC.Order.Reject.Goodwill>Exige des relations de {0} avec l'USAC.</USAC.Order.Reject.Goodwill>
+
+  <!-- EN: [USAC] Order accepted: {0}. Arrives in {1}. -->
+  <!-- Conserver tels quels : [USAC] {0} {1} -->
+  <USAC.Order.Placed>[USAC] Commande acceptée : {0}. Arrivée dans {1}.</USAC.Order.Placed>
+
+  <!-- EN: [USAC] Order canceled: {0}. Bonds refunded: {1}. -->
+  <!-- Conserver tels quels : [USAC] {0} {1} -->
+  <USAC.Order.Cancelled>[USAC] Commande annulée : {0}. Obligations remboursées : {1}.</USAC.Order.Cancelled>
+
+  <!-- EN: [USAC] Delivery on hold due to hostilities: {0}. It will ship once relations return to neutral. -->
+  <!-- Conserver tels quels : [USAC] {0} -->
+  <USAC.Order.Held>[USAC] Livraison suspendue pour cause d'hostilités : {0}. Elle partira au retour à des relations neutres.</USAC.Order.Held>
+
+  <!-- EN: USAC order delivered -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <USAC.Order.Delivered.Label>Commande USAC livrée</USAC.Order.Delivered.Label>
+
+  <!-- EN: Your USAC order is arriving by drop pod:\n\n{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USAC.Order.Delivered.Text>Votre commande USAC arrive par capsule de largage :\n\n{0}</USAC.Order.Delivered.Text>
+
+  <!-- EN: USAC order refunded -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <USAC.Order.Unavailable.Label>Commande USAC remboursée</USAC.Order.Unavailable.Label>
+
+  <!-- EN: USAC no longer produces the goods you ordered:\n\n{0}\n\nBonds refunded in full: {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <USAC.Order.Unavailable.Text>L'USAC ne produit plus les marchandises commandées :\n\n{0}\n\nObligations remboursées en totalité : {1}.</USAC.Order.Unavailable.Text>
+
+  <!-- EN: CONTRACT_BOARD//Contracts -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <USAC.UI.Contracts.Title>CONTRACT_BOARD//Contrats</USAC.UI.Contracts.Title>
+
+  <!-- EN: Available contracts -->
+  <USAC.UI.Contracts.Available>Contrats disponibles</USAC.UI.Contracts.Available>
+
+  <!-- EN: Active USAC assignments -->
+  <USAC.UI.Contracts.Active>Missions USAC en cours</USAC.UI.Contracts.Active>
+
+  <!-- EN: No contracts right now. Check back after the next refresh. -->
+  <USAC.UI.Contracts.NoOffers>Aucun contrat pour l'instant. Revenez après la prochaine actualisation.</USAC.UI.Contracts.NoOffers>
+
+  <!-- EN: No active assignments. -->
+  <USAC.UI.Contracts.NoActive>Aucune mission en cours.</USAC.UI.Contracts.NoActive>
+
+  <!-- EN: You are hostile to USAC. Only a reconciliation contract is available. -->
+  <USAC.UI.Contracts.HostileNote>Vous êtes hostile à l'USAC. Seul un contrat de réconciliation est disponible.</USAC.UI.Contracts.HostileNote>
+
+  <!-- EN: Next refresh: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USAC.UI.Contracts.NextRefresh>Prochaine actualisation : {0}</USAC.UI.Contracts.NextRefresh>
+
+  <!-- EN: Refresh now (bonds: {0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <USAC.UI.Contracts.Refresh>Actualiser maintenant (obligations : {0})</USAC.UI.Contracts.Refresh>
+
+  <!-- EN: Requirement: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USAC.UI.Contracts.Requirement>Exigence : {0}</USAC.UI.Contracts.Requirement>
+
+  <!-- EN: Payment: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USAC.UI.Contracts.Reward>Paiement : {0}</USAC.UI.Contracts.Reward>
+
+  <!-- EN: Goodwill {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USAC.UI.Contracts.Goodwill>Relations {0}</USAC.UI.Contracts.Goodwill>
+
+  <!-- EN: Accept -->
+  <USAC.UI.Contracts.Accept>Accepter</USAC.UI.Contracts.Accept>
+
+  <!-- EN: Request -->
+  <USAC.UI.Contracts.Request>Demander</USAC.UI.Contracts.Request>
+
+  <!-- EN: Details -->
+  <USAC.UI.Contracts.Details>Détails</USAC.UI.Contracts.Details>
+
+  <!-- EN: Deliver -->
+  <USAC.UI.Contracts.Deliver>Livrer</USAC.UI.Contracts.Deliver>
+
+  <!-- EN: Waiting for you to accept it in the quest tab -->
+  <USAC.UI.Contracts.AwaitingAcceptance>À accepter dans l'onglet des quêtes</USAC.UI.Contracts.AwaitingAcceptance>
+
+  <!-- EN: In progress -->
+  <USAC.UI.Contracts.Ongoing>En cours</USAC.UI.Contracts.Ongoing>
+
+  <!-- EN: {0}: {1} / {2} in trade beacon range -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <USAC.UI.Contracts.Progress>{0} : {1} / {2} à portée des balises de commerce</USAC.UI.Contracts.Progress>
+
+  <!-- EN: [USAC] Contract accepted: {0} -->
+  <!-- Conserver tels quels : [USAC] {0} -->
+  <USAC.Contract.Accepted>[USAC] Contrat accepté : {0}</USAC.Contract.Accepted>
+
+  <!-- EN: [USAC] This contract cannot be started right now. -->
+  <!-- Conserver tels quels : [USAC] -->
+  <USAC.Contract.Unavailable>[USAC] Ce contrat ne peut pas être lancé pour l'instant.</USAC.Contract.Unavailable>
+
+  <!-- EN: Time left: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USAC.Contract.TimeLeft>Temps restant : {0}</USAC.Contract.TimeLeft>
+
+  <!-- EN: Fresh human remains -->
+  <USAC.Contract.FreshCorpses>Dépouilles humaines fraîches</USAC.Contract.FreshCorpses>
+
+  <!-- EN: Completing this assignment also gives {0} goodwill with {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <USAC.Contract.GoodwillBonus>Terminer cette mission modifie aussi vos relations avec {1} de {0}.</USAC.Contract.GoodwillBonus>
+
+  <!-- EN: shown in the quest tab -->
+  <USAC.Contract.Requirement.SeeQuest>indiquée dans l'onglet des quêtes</USAC.Contract.Requirement.SeeQuest>
+
+  <!-- EN: deliver {0} within {1} days -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <USAC.Contract.Requirement.Deliver>livrer {0} en {1} jours</USAC.Contract.Requirement.Deliver>
+
+  <!-- EN: deliver {0} fresh human remains within {1} days -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <USAC.Contract.Requirement.Corpses>livrer {0} dépouilles humaines fraîches en {1} jours</USAC.Contract.Requirement.Corpses>
+
+  <!-- EN: protect the mining rig for {0} days -->
+  <!-- Conserver tels quels : {0} -->
+  <USAC.Contract.Requirement.Mining>protéger la plateforme minière pendant {0} jours</USAC.Contract.Requirement.Mining>
+
+  <!-- EN: shown in the quest tab -->
+  <USAC.Contract.Reward.SeeQuest>indiquée dans l'onglet des quêtes</USAC.Contract.Reward.SeeQuest>
+
+  <!-- EN: bonds x{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USAC.Contract.Reward.Bonds>obligations x{0}</USAC.Contract.Reward.Bonds>
+
+  <!-- EN: hostilities end -->
+  <USAC.Contract.Reward.Reconcile>fin des hostilités</USAC.Contract.Reward.Reconcile>
+
+  <!-- EN: {0} of the minerals mined -->
+  <!-- Conserver tels quels : {0} -->
+  <USAC.Contract.Reward.Mining>{0} des minerais extraits</USAC.Contract.Reward.Mining>
+
+  <!-- EN: Place everything within range of a powered orbital trade beacon, then press Deliver on the contracts page of the USAC portal. -->
+  <USAC.Contract.Supply.HowTo>Placez le tout à portée d'une balise de commerce orbitale alimentée, puis cliquez sur « Livrer » dans la page des contrats du portail de l'USAC.</USAC.Contract.Supply.HowTo>
+
+  <!-- EN: Store the remains in body bags or a corpse storage unit within range of a powered orbital trade beacon, then press Deliver on the contracts page of the USAC portal. Rotten remains do not count. -->
+  <USAC.Contract.Supply.HowToCorpses>Placez les dépouilles dans des housses mortuaires ou une unité de stockage de cadavres, à portée d'une balise de commerce orbitale alimentée, puis cliquez sur « Livrer » dans la page des contrats du portail de l'USAC. Les dépouilles putréfiées ne comptent pas.</USAC.Contract.Supply.HowToCorpses>
+
+  <!-- EN: [USAC] Not enough goods within trade beacon range. -->
+  <!-- Conserver tels quels : [USAC] -->
+  <USAC.Contract.Supply.Insufficient>[USAC] Pas assez de marchandises à portée des balises de commerce.</USAC.Contract.Supply.Insufficient>
+
+  <!-- EN: [USAC] The licensed mining rig is landing. -->
+  <!-- Conserver tels quels : [USAC] -->
+  <USAC.Contract.Mining.Arriving>[USAC] La plateforme minière sous permis atterrit.</USAC.Contract.Mining.Arriving>
+
+  <!-- EN: [USAC] {0} is heading for the mining rig. -->
+  <!-- Conserver tels quels : [USAC] {0} -->
+  <USAC.Contract.Mining.Attacked>[USAC] {0} se dirige vers la plateforme minière.</USAC.Contract.Mining.Attacked>
+
+  <!-- EN: [USAC] Contract void, relations have turned hostile: {0} -->
+  <!-- Conserver tels quels : [USAC] {0} -->
+  <USAC.Contract.Failed.Hostile>[USAC] Contrat annulé, les relations sont devenues hostiles : {0}</USAC.Contract.Failed.Hostile>
+
+  <!-- EN: [USAC] Delivery deadline missed: {0} -->
+  <!-- Conserver tels quels : [USAC] {0} -->
+  <USAC.Contract.Failed.Deadline>[USAC] Date limite de livraison dépassée : {0}</USAC.Contract.Failed.Deadline>
+
+  <!-- EN: [USAC] The requested goods no longer exist: {0} -->
+  <!-- Conserver tels quels : [USAC] {0} -->
+  <USAC.Contract.Failed.Unavailable>[USAC] Les marchandises demandées n'existent plus : {0}</USAC.Contract.Failed.Unavailable>
+
+  <!-- EN: [USAC] The licensed mining rig was lost: {0} -->
+  <!-- Conserver tels quels : [USAC] {0} -->
+  <USAC.Contract.Failed.RigLost>[USAC] La plateforme minière sous permis a été perdue : {0}</USAC.Contract.Failed.RigLost>
+
+  <!-- EN: Standing with USAC -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <USAC.UI.Reputation.Title>Relations avec l'USAC</USAC.UI.Reputation.Title>
+
+  <!-- EN: Next threshold: {0} ({1} more) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <USAC.UI.Reputation.Next>Prochain seuil : {0} (encore {1})</USAC.UI.Reputation.Next>
+
+  <!-- EN: All perks unlocked -->
+  <USAC.UI.Reputation.Max>Tous les avantages sont débloqués</USAC.UI.Reputation.Max>
+
+  <!-- EN: {0} (locked) -->
+  <!-- Conserver tels quels : {0} -->
+  <USAC.UI.Reputation.Locked>{0} (verrouillé)</USAC.UI.Reputation.Locked>
+
+  <!-- EN: Trade, orders of good and excellent quality -->
+  <USAC.UI.Reputation.Perk.Neutral>Commerce, commandes de bonne et d'excellente qualité</USAC.UI.Reputation.Perk.Neutral>
+
+  <!-- EN: Orders arrive 25% sooner, one more contract on offer -->
+  <USAC.UI.Reputation.Perk.Priority>Commandes livrées 25 % plus tôt, un contrat proposé de plus</USAC.UI.Reputation.Perk.Priority>
+
+  <!-- EN: Masterwork orders, half price for calling a trade ship -->
+  <USAC.UI.Reputation.Perk.Partner>Commandes de merveilles, appel d'un vaisseau marchand à moitié prix</USAC.UI.Reputation.Perk.Partner>
+
+  <!-- EN: Bond price: ₿{0} each, lower at higher goodwill -->
+  <!-- Conserver tels quels : {0} -->
+  <USAC.UI.Reputation.BondPrice>Prix d'une obligation : ₿{0}, plus bas quand les relations sont meilleures</USAC.UI.Reputation.BondPrice>
+
+  <!-- EN: How to raise goodwill -->
+  <USAC.UI.Reputation.HowTo>Comment améliorer les relations</USAC.UI.Reputation.HowTo>
+
+  <!-- EN: - Complete USAC contracts and quests. -->
+  <USAC.UI.Reputation.HowTo.Contracts>- Terminer des contrats et des quêtes de l'USAC.</USAC.UI.Reputation.HowTo.Contracts>
+
+  <!-- EN: - Spend with USAC: +1 per ₿{0}, up to +{1} per season. Progress ₿{2}, earned this season: {3}. -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <USAC.UI.Reputation.HowTo.Business>- Dépenser auprès de l'USAC : +1 par tranche de ₿{0}, jusqu'à +{1} par saison. Progression ₿{2}, gagné cette saison : {3}.</USAC.UI.Reputation.HowTo.Business>
+
+  <!-- EN: Gifts, released prisoners and other favors have no effect. The company only recognizes contracts and revenue. -->
+  <USAC.UI.Reputation.HowTo.Ineffective>Les cadeaux, les prisonniers libérés et les autres faveurs n'ont aucun effet. L'entreprise ne reconnaît que les contrats et le chiffre d'affaires.</USAC.UI.Reputation.HowTo.Ineffective>
+
+  <!-- EN: Goodwill above 50 slowly fades over time. -->
+  <USAC.UI.Reputation.HowTo.Decay>Au-dessus de 50, les relations baissent lentement avec le temps.</USAC.UI.Reputation.HowTo.Decay>
+
+  <!-- EN: Recent changes -->
+  <USAC.UI.Reputation.Recent>Changements récents</USAC.UI.Reputation.Recent>
+
+  <!-- EN: No changes recorded yet. -->
+  <USAC.UI.Reputation.NoRecent>Aucun changement enregistré.</USAC.UI.Reputation.NoRecent>
+
+  <!-- EN: {0} ago -->
+  <!-- Conserver tels quels : {0} -->
+  <USAC.UI.Reputation.Ago>il y a {0}</USAC.UI.Reputation.Ago>
+
+  <!-- EN: Unspecified -->
+  <USAC.UI.Reputation.UnknownReason>Non précisé</USAC.UI.Reputation.UnknownReason>
+
+  <!-- EN: USAC site operation warning -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <USAC.Alert.SiteBatch.Label>Avertissement : opération de l'USAC</USAC.Alert.SiteBatch.Label>
+
+  <!-- EN: Planned operation: in {0} days -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <USAC.Alert.SiteBatch.LabelWithTime>Opération prévue : dans {0} jours</USAC.Alert.SiteBatch.LabelWithTime>
+
+  <!-- EN: Intelligence indicates that USAC will deploy 1-2 armed sites near your settlement within the next {0} to carry out forced asset liquidation. -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <USAC.Alert.SiteBatch.Explanation>Selon nos renseignements, l'USAC déploiera un ou deux sites armés près de votre colonie d'ici {0} pour procéder à une liquidation forcée des actifs.</USAC.Alert.SiteBatch.Explanation>
 
 </LanguageData>

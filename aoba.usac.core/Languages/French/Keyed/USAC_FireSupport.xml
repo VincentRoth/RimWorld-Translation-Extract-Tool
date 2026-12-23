@@ -1,0 +1,109 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: FIRE_SUPPORT_CONTRACT // Fire support contract -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~62 car. (EN: 46) max=62 -->
+  <USAC.FireSupport.Title>FIRE_SUPPORT_CONTRACT // Contrat d'appui-feu</USAC.FireSupport.Title>
+
+  <!-- EN: Pay in credit bonds for 30 days of access to USAC air strikes and artillery. An active contract restores fire support points every day, and each strike below spends them. -->
+  <!-- Contexte: Description / infobulle -->
+  <USAC.FireSupport.Desc>Payez en obligations de crédit pour 30 jours d'accès aux frappes aériennes et à l'artillerie de l'USAC. Un contrat actif rend des points d'appui-feu chaque jour, et chaque frappe ci-dessous en dépense.</USAC.FireSupport.Desc>
+
+  <!-- EN: Bonds near beacons: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USAC.FireSupport.Bonds>Obligations près des balises : {0}</USAC.FireSupport.Bonds>
+
+  <!-- EN: No active contract. Points held: {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~49 car. (EN: 36) max=49 -->
+  <USAC.FireSupport.Status.None>Aucun contrat actif. Points détenus : {0}</USAC.FireSupport.Status.None>
+
+  <!-- EN: {0}: {1} left. Points: {2} / {3} (+{4} per day) -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} -->
+  <!-- Limite: ~64 car. (EN: 47) max=64 -->
+  <USAC.FireSupport.Status.Active>{0} : reste {1}. Points : {2} / {3} (+{4} par jour)</USAC.FireSupport.Status.Active>
+
+  <!-- EN: When the contract ends, renew the same tier with bonds near a trade beacon in one of your settlements. If there are not enough bonds, the contract ends without adding debt. -->
+  <!-- Contexte: Infobulle -->
+  <USAC.FireSupport.AutoRenewTip>À la fin du contrat, renouvelle la même formule avec les obligations proches d'une balise de commerce d'une de vos colonies. S'il n'y a pas assez d'obligations, le contrat prend fin sans ajouter de dette.</USAC.FireSupport.AutoRenewTip>
+
+  <!-- EN: Basic -->
+  <USAC.FireSupport.Tier.Basic>Basique</USAC.FireSupport.Tier.Basic>
+
+  <!-- EN: Tactical -->
+  <USAC.FireSupport.Tier.Tactical>Tactique</USAC.FireSupport.Tier.Tactical>
+
+  <!-- EN: Priority -->
+  <USAC.FireSupport.Tier.Priority>Prioritaire</USAC.FireSupport.Tier.Priority>
+
+  <!-- EN: Executive -->
+  <USAC.FireSupport.Tier.Executive>Direction</USAC.FireSupport.Tier.Executive>
+
+  <!-- EN: {0}\nBonds: {1}\n+{2} per day, max {3} -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <!-- Limite: ~52 car. (EN: 38) max=52 -->
+  <USAC.FireSupport.TierButton>{0}\nObligations : {1}\n+{2} par jour, max. {3}</USAC.FireSupport.TierButton>
+
+  <!-- EN: Sign the {0} fire support contract? Bonds to pay: {1}.\n\nThe contract will then have {2} left. Time remaining on the current contract is carried over at its value. Payment is not refundable. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <USAC.FireSupport.Confirm>Signer le contrat d'appui-feu « {0} » ? Obligations à payer : {1}.\n\nIl restera ensuite {2} au contrat. Le temps restant du contrat actuel est reporté à sa valeur. Le paiement n'est pas remboursable.</USAC.FireSupport.Confirm>
+
+  <!-- EN: Cost: {0} points -->
+  <!-- Conserver tels quels : {0} -->
+  <USAC.FireSupport.Cost>Coût : {0} points</USAC.FireSupport.Cost>
+
+  <!-- EN: [USAC] Fire support contract active: {0}, {1} left. -->
+  <!-- Conserver tels quels : [USAC] {0} {1} -->
+  <USAC.FireSupport.Subscribed>[USAC] Contrat d'appui-feu actif : {0}, reste {1}.</USAC.FireSupport.Subscribed>
+
+  <!-- EN: [USAC] Fire support contract renewed: {0}. Bonds paid: {1}. -->
+  <!-- Conserver tels quels : [USAC] {0} {1} -->
+  <USAC.FireSupport.AutoRenewed>[USAC] Contrat d'appui-feu renouvelé : {0}. Obligations payées : {1}.</USAC.FireSupport.AutoRenewed>
+
+  <!-- EN: [USAC] The {0} fire support contract could not be renewed and has ended. -->
+  <!-- Conserver tels quels : [USAC] {0} -->
+  <USAC.FireSupport.AutoRenewFailed>[USAC] Le contrat d'appui-feu « {0} » n'a pas pu être renouvelé et a pris fin.</USAC.FireSupport.AutoRenewFailed>
+
+  <!-- EN: [USAC] The {0} fire support contract has ended. -->
+  <!-- Conserver tels quels : [USAC] {0} -->
+  <USAC.FireSupport.Expired>[USAC] Le contrat d'appui-feu « {0} » a pris fin.</USAC.FireSupport.Expired>
+
+  <!-- EN: [USAC] Request confirmed: {0} inbound. -->
+  <!-- Conserver tels quels : [USAC] {0} -->
+  <USAC.FireSupport.Called>[USAC] Demande confirmée, en approche : {0}.</USAC.FireSupport.Called>
+
+  <!-- EN: USAC is hostile to you. -->
+  <USAC.FireSupport.Reject.Hostile>L'USAC vous est hostile.</USAC.FireSupport.Reject.Hostile>
+
+  <!-- EN: Your USAC account is locked over unpaid debt. -->
+  <USAC.FireSupport.Reject.Locked>Votre compte USAC est bloqué pour dette impayée.</USAC.FireSupport.Reject.Locked>
+
+  <!-- EN: Needs {0} bonds near trade beacons. You have {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <USAC.FireSupport.Reject.Bonds>Exige {0} obligations près des balises de commerce. Vous en avez {1}.</USAC.FireSupport.Reject.Bonds>
+
+  <!-- EN: Requires an active fire support contract. -->
+  <USAC.FireSupport.Reject.NoContract>Exige un contrat d'appui-feu actif.</USAC.FireSupport.Reject.NoContract>
+
+  <!-- EN: Needs {0} fire support points. You have {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <USAC.FireSupport.Reject.Points>Exige {0} points d'appui-feu. Vous en avez {1}.</USAC.FireSupport.Reject.Points>
+
+  <!-- EN: No map to target. -->
+  <USAC.FireSupport.Reject.NoMap>Aucune carte à viser.</USAC.FireSupport.Reject.NoMap>
+
+  <!-- EN: Fire support cannot reach underground. -->
+  <USAC.FireSupport.Reject.Underground>L'appui-feu ne peut pas atteindre le sous-sol.</USAC.FireSupport.Reject.Underground>
+
+  <!-- EN: Requires one of your people or buildings on this map. -->
+  <USAC.FireSupport.Reject.NoCaller>Exige un de vos colons ou bâtiments sur cette carte.</USAC.FireSupport.Reject.NoCaller>
+
+  <!-- EN: Fire support cannot hit that spot. -->
+  <USAC.FireSupport.Reject.Target>L'appui-feu ne peut pas frapper cet endroit.</USAC.FireSupport.Reject.Target>
+
+</LanguageData>

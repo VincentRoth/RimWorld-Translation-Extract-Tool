@@ -565,8 +565,16 @@
   <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <APM_Ravager_Inspect_AutoArtilleryCannotHit>Artillerie auto : la cible actuelle ne peut pas être touchée depuis cette position.</APM_Ravager_Inspect_AutoArtilleryCannotHit>
 
-  <!-- EN: Toxicity recovey per day -->
-  <APM_ToxicPurifier_RecoveryPerDay>Baisse de toxicité par jour</APM_ToxicPurifier_RecoveryPerDay>
+  <!-- EN: Atmospheric toxicity: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <APM_ToxicPurifier_AtmosphericToxicity>Toxicité atmosphérique : {0}</APM_ToxicPurifier_AtmosphericToxicity>
+
+  <!-- EN: Toxicity per operation: +{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <APM_ToxicPurifier_PerOperation>Toxicité par opération : +{0}</APM_ToxicPurifier_PerOperation>
+
+  <!-- EN: Daily recovery -->
+  <APM_ToxicPurifier_RecoveryPerDay>Récupération quotidienne</APM_ToxicPurifier_RecoveryPerDay>
 
   <!-- EN: Toxicity in the atmosphere in local area has reach the critical point of {0} that would affect the globe, relations with other faction will deteriorate. -->
   <!-- Conserver tels quels : {0} -->
@@ -579,6 +587,17 @@
   <!-- EN: Toxicity in the atmosphere in local area has reach the critical point of {0} which would affect nearby tiles and critical point of {1} which would affect faction relations. -->
   <!-- Conserver tels quels : {0} {1} -->
   <APM_ToxicPurifier_LevelToAffectRelationAndStartSpreading>La toxicité de l'atmosphère locale a atteint le seuil critique de {0}, qui touche les cases voisines, et celui de {1}, qui touche les relations entre factions.</APM_ToxicPurifier_LevelToAffectRelationAndStartSpreading>
+
+  <!-- EN: Safe mode -->
+  <APM_ToxicPurifier_SafeMode>Mode sécurisé</APM_ToxicPurifier_SafeMode>
+
+  <!-- EN: Pause before the next wastepack or polluted tile would bring atmospheric toxicity to {0} or higher. The station resumes automatically when toxicity falls enough.\n\nAll purifier stations on this map share the same atmosphere. Stations with safe mode off can still raise toxicity above the limit.\n\nThis station draws {1} W while idle or paused. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <APM_ToxicPurifier_SafeModeDesc>S'arrête avant que le prochain bloc de déchets ou la prochaine case polluée ne porte la toxicité atmosphérique à {0} ou plus. La station reprend automatiquement quand la toxicité a assez baissé.\n\nToutes les stations de purification de cette carte partagent la même atmosphère. Celles dont le mode sécurisé est désactivé peuvent encore faire dépasser la limite.\n\nCette station consomme {1} W au repos ou en pause.</APM_ToxicPurifier_SafeModeDesc>
+
+  <!-- EN: Safe mode is waiting for toxicity to drop. -->
+  <APM_ToxicPurifier_SafeModePaused>Le mode sécurisé attend que la toxicité baisse.</APM_ToxicPurifier_SafeModePaused>
 
   <!-- EN: Mode -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
@@ -724,5 +743,21 @@
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~40 car. (EN: 29) max=40 -->
   <APM.Shockwave.Stat.EmpDamage>Dégâts IEM aux mécanoïdes : {0}</APM.Shockwave.Stat.EmpDamage>
+
+  <!-- EN: Can gestate -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <APM_CanGestate>Peut produire</APM_CanGestate>
+
+  <!-- EN: Mechanoids this gestator can produce. -->
+  <!-- Contexte: Description / infobulle -->
+  <APM_CanGestateDesc>Les mécanoïdes que ce gestator peut produire.</APM_CanGestateDesc>
+
+  <!-- EN: Can recharge -->
+  <APM_CanRecharge>Peut recharger</APM_CanRecharge>
+
+  <!-- EN: Mechanoids that can use this recharger. -->
+  <!-- Contexte: Description / infobulle -->
+  <APM_CanRechargeDesc>Les mécanoïdes qui peuvent utiliser ce chargeur.</APM_CanRechargeDesc>
 
 </LanguageData>

@@ -286,24 +286,35 @@
   <!-- EN: Add only -->
   <PT_Update_AddOnly>Ajout seul</PT_Update_AddOnly>
 
-  <!-- EN: Overwrite -->
-  <PT_Update_Overwrite>Écraser</PT_Update_Overwrite>
+  <!-- EN: Remove only -->
+  <PT_Update_RemoveOnly>Retrait seul</PT_Update_RemoveOnly>
+
+  <!-- EN: Both -->
+  <PT_Update_Both>Les deux</PT_Update_Both>
 
   <!-- EN: <b>Add only</b>\nEnables the {0} missing mod(s), subscribing to any you don't have yet. Then it adds them to the bottom of your mod list, auto-sorts, and restarts the game. \n<color=#ffe047>This could lead to your modlist accumulating redundancy or conflicting mods.</color> -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : <b> </b> {0} <color=#ffe047> </color> -->
   <PT_Update_AddOnlyDesc>&lt;b&gt;Ajout seul&lt;/b&gt;\nActive le ou les {0} mods manquants, en vous abonnant à ceux que vous n'avez pas encore. Les ajoute ensuite en bas de votre liste de mods, trie automatiquement, puis redémarre le jeu. \n&lt;color=#ffe047&gt;Votre liste de mods pourrait accumuler des mods redondants ou incompatibles.&lt;/color&gt;</PT_Update_AddOnlyDesc>
 
-  <!-- EN: <b>Overwrite</b>\nBrings you to the current modpack standard. Does everything above, and also disables the {0} active mod(s) that are not part of the modpack, including redundant or harmful ones. <color=#ff8a8a>This has the uncommon potential to break saves.</color> Make sure you have a backup of your saves before doing this. -->
+  <!-- EN: <b>Remove only</b>\nDisables the {0} active mod(s) that are not part of the modpack, including redundant or harmful ones, auto-sorts, and restarts the game. <color=#ff8a8a>This has the uncommon potential to break saves.</color> Make sure you have a backup of your saves before doing this. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : <b> </b> {0} <color=#ff8a8a> </color> -->
-  <PT_Update_OverwriteDesc>&lt;b&gt;Écraser&lt;/b&gt;\nVous aligne sur la version actuelle du modpack. Fait tout ce qui précède, et désactive aussi le ou les {0} mods actifs qui ne font pas partie du modpack, y compris ceux qui sont redondants ou nuisibles. &lt;color=#ff8a8a&gt;Cela peut, rarement, casser des sauvegardes.&lt;/color&gt; Faites une copie de vos sauvegardes avant de lancer cette opération.</PT_Update_OverwriteDesc>
+  <PT_Update_RemoveOnlyDesc>&lt;b&gt;Retrait seul&lt;/b&gt;\nDésactive le ou les {0} mods actifs qui ne font pas partie du modpack, y compris les mods redondants ou nuisibles, trie automatiquement, puis redémarre le jeu. &lt;color=#ff8a8a&gt;Il arrive, rarement, que cela casse des sauvegardes.&lt;/color&gt; Pensez à copier vos sauvegardes avant de le faire.</PT_Update_RemoveOnlyDesc>
+
+  <!-- EN: <b>Both</b>\nBrings you to the current modpack standard by adding and removing. <color=#ff8a8a>This has the uncommon potential to break saves.</color> Make sure you have a backup of your saves before doing this. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : <b> </b> <color=#ff8a8a> </color> -->
+  <PT_Update_BothDesc>&lt;b&gt;Les deux&lt;/b&gt;\nVous aligne sur la version actuelle du modpack, par ajouts et retraits. &lt;color=#ff8a8a&gt;Il arrive, rarement, que cela casse des sauvegardes.&lt;/color&gt; Pensez à copier vos sauvegardes avant de le faire.</PT_Update_BothDesc>
 
   <!-- EN: Updating (add only) -->
   <PT_Update_ProgressAddOnly>Mise à jour (ajout seul)</PT_Update_ProgressAddOnly>
 
-  <!-- EN: Updating (overwrite) -->
-  <PT_Update_ProgressOverwrite>Mise à jour (écrasement)</PT_Update_ProgressOverwrite>
+  <!-- EN: Updating (remove only) -->
+  <PT_Update_ProgressRemoveOnly>Mise à jour (retrait seul)</PT_Update_ProgressRemoveOnly>
+
+  <!-- EN: Updating (add and remove) -->
+  <PT_Update_ProgressBoth>Mise à jour (ajout et retrait)</PT_Update_ProgressBoth>
 
   <!-- EN: Steam isn't running, so new mods can't be downloaded. Start Steam and try again. -->
   <PT_Update_SteamNotRunning>Steam n'est pas lancé : impossible de télécharger les nouveaux mods. Lancez Steam et réessayez.</PT_Update_SteamNotRunning>
@@ -318,5 +329,11 @@
 
   <!-- EN: Applying mod list and restarting... -->
   <PT_Update_Applying>Application de la liste de mods et redémarrage...</PT_Update_Applying>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <PT_Update_Overwrite>Écraser</PT_Update_Overwrite> EN: Overwrite -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <PT_Update_OverwriteDesc>&lt;b&gt;Écraser&lt;/b&gt;\nVous aligne sur la version actuelle du modpack. Fait tout ce qui précède, et désactive aussi le ou les {0} mods actifs qui ne font pas partie du modpack, y compris ceux qui sont redondants ou nuisibles. &lt;color=#ff8a8a&gt;Cela peut, rarement, casser des sauvegardes.&lt;/color&gt; Faites une copie de vos sauvegardes avant de lancer cette opération.</PT_Update_OverwriteDesc> EN: <b>Overwrite</b>\nBrings you to the current modpack standard. Does everything above, and also disables the {0} active mod(s) that are not part of the modpack, including redundant or harmful ones. <color=#ff8a8a>This has the uncommon potential to break saves.</color> Make sure you have a backup of your saves before doing this. -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <PT_Update_ProgressOverwrite>Mise à jour (écrasement)</PT_Update_ProgressOverwrite> EN: Updating (overwrite) -->
 
 </LanguageData>

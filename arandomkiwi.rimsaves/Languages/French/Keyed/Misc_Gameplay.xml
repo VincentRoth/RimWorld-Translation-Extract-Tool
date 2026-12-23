@@ -17,6 +17,14 @@
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <ARS_SettingsQSSection>Raccourci de sauvegarde rapide</ARS_SettingsQSSection>
 
+  <!-- EN: Saves previews -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <ARS_SettingsPreviews>Aperçus des sauvegardes</ARS_SettingsPreviews>
+
+  <!-- EN: Trash -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <ARS_SettingsTrashSection>Corbeille</ARS_SettingsTrashSection>
+
   <!-- EN: Quicksave : CTRL+HOME, Quickload : CTRL+END -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <ARS_SettingsBindingHomeEnd>Sauvegarde rapide : CTRL+DÉBUT, chargement rapide : CTRL+FIN</ARS_SettingsBindingHomeEnd>
@@ -265,5 +273,154 @@
   <!-- Conserver tels quels : {0} {1} -->
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
   <ARS_StatusTextP2>{0} sélectionnées {1}</ARS_StatusTextP2>
+
+  <!-- EN: Resolution of previews -->
+  <ARS_PreviewResolution>Résolution des aperçus</ARS_PreviewResolution>
+
+  <!-- EN: Preview JPEG quality : {0}% -->
+  <!-- Conserver tels quels : {0} -->
+  <ARS_PreviewJpgQuality>Qualité JPEG des aperçus : {0} %</ARS_PreviewJpgQuality>
+
+  <!-- EN: Edit the save file note -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <ARS_EditNoteTitle>Modifier la note de la sauvegarde</ARS_EditNoteTitle>
+
+  <!-- EN: Edit the note -->
+  <!-- Contexte: Option / entrée de menu -->
+  <ARS_EditNoteMenuOption>Modifier la note</ARS_EditNoteMenuOption>
+
+  <!-- EN: Create a note -->
+  <!-- Contexte: Option / entrée de menu -->
+  <ARS_CreateNoteMenuOption>Créer une note</ARS_CreateNoteMenuOption>
+
+  <!-- EN: Show empty note box -->
+  <!-- Contexte: Infobulle -->
+  <ARS_ShowEmptyNoteBoxTooltip>Afficher le cadre de note même s'il est vide</ARS_ShowEmptyNoteBoxTooltip>
+
+  <!-- EN: Always show note box -->
+  <ARS_ShowEmptyNoteBox>Toujours afficher le cadre de note</ARS_ShowEmptyNoteBox>
+
+  <!-- EN: Include notes in search -->
+  <ARS_SearchInNotes>Rechercher aussi dans les notes</ARS_SearchInNotes>
+
+  <!-- EN: Allows the search bar to also filter savegames based on the text inside their custom notes. -->
+  <!-- Contexte: Infobulle -->
+  <ARS_SearchInNotesTooltip>La barre de recherche filtre aussi les sauvegardes d'après le texte de leurs notes.</ARS_SearchInNotesTooltip>
+
+  <!-- EN: Trash -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.themingformodpack) : à relire -->
+  <ARS_TrashFolderName>Déchets</ARS_TrashFolderName>
+
+  <!-- EN: Open trash -->
+  <!-- Contexte: Infobulle -->
+  <ARS_ToolTipOpenTrash>Ouvrir la corbeille</ARS_ToolTipOpenTrash>
+
+  <!-- EN: Exit trash -->
+  <!-- Contexte: Infobulle -->
+  <ARS_ToolTipExitTrash>Quitter la corbeille</ARS_ToolTipExitTrash>
+
+  <!-- EN: Restore -->
+  <!-- Contexte: Texte de bouton - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <ARS_RestoreSaveBtn>Restaurer</ARS_RestoreSaveBtn>
+
+  <!-- EN: Empty trash permanently -->
+  <!-- Contexte: Infobulle -->
+  <ARS_ToolTipEmptyTrash>Vider définitivement la corbeille</ARS_ToolTipEmptyTrash>
+
+  <!-- EN: Empty trash -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <ARS_ConfirmEmptyTrashTitle>Vider la corbeille</ARS_ConfirmEmptyTrashTitle>
+
+  <!-- EN: Do you want to permanently delete all savegames in the trash? This action cannot be undone. -->
+  <!-- Contexte: Description / infobulle -->
+  <ARS_ConfirmEmptyTrashDesc>Voulez-vous supprimer définitivement toutes les sauvegardes de la corbeille ? Cette action est irréversible.</ARS_ConfirmEmptyTrashDesc>
+
+  <!-- EN: Ask confirmation before moving to trash -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <ARS_ConfirmTrashMove>Demander confirmation avant la mise à la corbeille</ARS_ConfirmTrashMove>
+
+  <!-- EN: Displays a confirmation dialog before moving savegames to the trash. Permanent deletion always asks for confirmation. -->
+  <!-- Contexte: Infobulle -->
+  <ARS_ConfirmTrashMoveTooltip>Affiche une confirmation avant de mettre des sauvegardes à la corbeille. La suppression définitive demande toujours une confirmation.</ARS_ConfirmTrashMoveTooltip>
+
+  <!-- EN: Move savegame "{0}" to the trash? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <ARS_ConfirmTrashSave>Mettre la sauvegarde « {0} » à la corbeille ?</ARS_ConfirmTrashSave>
+
+  <!-- EN: Move to trash -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <ARS_ConfirmTrashSelectedTitle>Mettre à la corbeille</ARS_ConfirmTrashSelectedTitle>
+
+  <!-- EN: Do you want to move the {0} selected savegame(s) to the trash? -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <ARS_ConfirmTrashSelectedDesc>Voulez-vous mettre à la corbeille les sauvegardes sélectionnées ({0}) ?</ARS_ConfirmTrashSelectedDesc>
+
+  <!-- EN: Restore selected savegames to their original folder -->
+  <ARS_MassRestoreSelectedSaves>Restaurer les sauvegardes sélectionnées dans leur dossier d'origine</ARS_MassRestoreSelectedSaves>
+
+  <!-- EN: Restore savegames -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <ARS_ConfirmMassRestoreTitle>Restaurer les sauvegardes</ARS_ConfirmMassRestoreTitle>
+
+  <!-- EN: Do you want to restore the {0} selected savegame(s) to their original folder? -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <ARS_ConfirmMassRestoreDesc>Voulez-vous restaurer les sauvegardes sélectionnées ({0}) dans leur dossier d'origine ?</ARS_ConfirmMassRestoreDesc>
+
+  <!-- EN: {0} savegame(s) successfully restored. -->
+  <!-- Conserver tels quels : {0} -->
+  <ARS_MassRestoreSuccess>Sauvegardes restaurées : {0}.</ARS_MassRestoreSuccess>
+
+  <!-- EN: Savegame "{0}" has been restored. -->
+  <!-- Conserver tels quels : {0} -->
+  <ARS_SingleRestoreSuccess>La sauvegarde « {0} » a été restaurée.</ARS_SingleRestoreSuccess>
+
+  <!-- EN: Original folder: {0}\nAuto-deletion in: {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <ARS_TrashBannerInfo>Dossier d'origine : {0}\nSuppression automatique dans : {1}</ARS_TrashBannerInfo>
+
+  <!-- EN: Original folder: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <ARS_TrashBannerOriginOnly>Dossier d'origine : {0}</ARS_TrashBannerOriginOnly>
+
+  <!-- EN: Move folder to trash -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <ARS_ConfirmTrashFolderTitle>Mettre le dossier à la corbeille</ARS_ConfirmTrashFolderTitle>
+
+  <!-- EN: Do you want to delete the folder "{0}" and move all its savegames to the trash? -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <ARS_ConfirmTrashFolderDesc>Voulez-vous supprimer le dossier « {0} » et mettre toutes ses sauvegardes à la corbeille ?</ARS_ConfirmTrashFolderDesc>
+
+  <!-- EN: Delete folder and move its savegames to trash -->
+  <!-- Contexte: Infobulle -->
+  <ARS_ToolTipTrashFolder>Supprimer le dossier et mettre ses sauvegardes à la corbeille</ARS_ToolTipTrashFolder>
+
+  <!-- EN: Move selected savegames to trash -->
+  <!-- Contexte: Infobulle -->
+  <ARS_ToolTipTrashSelSaves>Mettre les sauvegardes sélectionnées à la corbeille</ARS_ToolTipTrashSelSaves>
+
+  <!-- EN: Move this savegame to trash -->
+  <!-- Contexte: Infobulle -->
+  <ARS_ToolTipTrashSingleSave>Mettre cette sauvegarde à la corbeille</ARS_ToolTipTrashSingleSave>
+
+  <!-- EN: Enable trash -->
+  <ARS_EnableTrash>Activer la corbeille</ARS_EnableTrash>
+
+  <!-- EN: Moves deleted savegames to a trash folder instead of permanently deleting them immediately. -->
+  <!-- Contexte: Infobulle -->
+  <ARS_EnableTrashTooltip>Déplace les sauvegardes supprimées dans un dossier corbeille au lieu de les effacer aussitôt.</ARS_EnableTrashTooltip>
+
+  <!-- EN: Retention period before permanent deletion: {0} day(s) -->
+  <!-- Conserver tels quels : {0} -->
+  <ARS_TrashRetentionDays>Durée de conservation avant suppression définitive : {0} jour(s)</ARS_TrashRetentionDays>
 
 </LanguageData>

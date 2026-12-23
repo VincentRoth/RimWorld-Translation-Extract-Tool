@@ -1,24 +1,24 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- EN: Four USAC-bound survivors - debt, layoffs, hard war experience and frontier contracts - thrown together into one desperate start. -->
-  <USAC_ScenarioDebtStart.scenario.summary>Quatre survivants liés à l'USAC (dette, licenciements, dure expérience de la guerre et contrats de frontière) réunis pour un départ désespéré.</USAC_ScenarioDebtStart.scenario.summary>
+  <!-- EN: Four survivors bound to USAC. Debt, layoffs, war experience and organ donation contracts gave them a desperate start. -->
+  <USAC_ScenarioDebtStart.scenario.summary>Quatre survivants liés à l'USAC. Dette, licenciements, expérience de la guerre et contrats de don d'organes leur ont valu un départ désespéré.</USAC_ScenarioDebtStart.scenario.summary>
 
   <!-- EN: The Debt Squad -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
   <USAC_ScenarioDebtStart.label>L'Escouade endettée</USAC_ScenarioDebtStart.label>
 
-  <!-- EN: Four people bound by USAC contracts hit atmosphere in a failing line of drop pods: a debt inheritor, a laid-off mech technician, a former security hand, and a frontier laborer who signed every waiver put in front of them. None of them were meant to lead a colony. All of them were built to survive hard terms. On this rimworld, a contract means nothing unless you can defend it. -->
+  <!-- EN: Four colonists under contract to USAC hit atmosphere in failing drop pods: a debt inheritor, a laid-off mech technician, a former security guard, and a plain frontier laborer. They signed every waiver put in front of them and joined the frontier project in debt. Their lives on their homeworld proved they were born to survive harsh terms. They left home for freedom... and more debt. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
-  <USAC_ScenarioDebtStart.description>Quatre personnes liées par des contrats de l'USAC entrent dans l'atmosphère à bord d'une file de capsules de largage défaillantes : l'héritier d'une dette, un technicien en mécanoïdes licencié, un ancien agent de sécurité et un manœuvre de la frontière qui a signé toutes les décharges qu'on lui a tendues. Aucun n'était fait pour diriger une colonie. Tous sont faits pour survivre aux conditions les plus dures. Sur cette planète, un contrat ne vaut rien si on ne peut pas le défendre.</USAC_ScenarioDebtStart.description>
+  <USAC_ScenarioDebtStart.description>Quatre colons sous contrat avec l'USAC entrent dans l'atmosphère à bord de capsules de largage défaillantes : l'héritier d'une dette, un technicien en mécanoïdes licencié, un ancien agent de sécurité et un simple manœuvre de la frontière. Ils ont signé toutes les décharges qu'on leur a tendues et rejoint le projet de frontière endettés. Leur vie sur leur monde natal a prouvé qu'ils étaient nés pour survivre aux conditions les plus dures. Ils sont partis de chez eux pour la liberté... et davantage de dettes.</USAC_ScenarioDebtStart.description>
 
   <!-- EN: The Debt Squad -->
-  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label si scenario.name est vide, avant l'injection) -->
   <USAC_ScenarioDebtStart.scenario.name>L'Escouade endettée</USAC_ScenarioDebtStart.scenario.name>
 
-  <!-- EN: Four people bound by USAC contracts hit atmosphere in a failing line of drop pods: a debt inheritor, a laid-off mech technician, a former security hand, and a frontier laborer who signed every waiver put in front of them. None of them were meant to lead a colony. All of them were built to survive hard terms. On this rimworld, a contract means nothing unless you can defend it. -->
-  <!-- Contexte: Description d'un sous-élément de la def (infobulle) | Texte absent du XML : description affichée dans la liste des scénarios (ScenarioDef.PostLoad copie description avant l'injection) -->
-  <USAC_ScenarioDebtStart.scenario.description>Quatre personnes liées par des contrats de l'USAC entrent dans l'atmosphère à bord d'une file de capsules de largage défaillantes : l'héritier d'une dette, un technicien en mécanoïdes licencié, un ancien agent de sécurité et un manœuvre de la frontière qui a signé toutes les décharges qu'on lui a tendues. Aucun n'était fait pour diriger une colonie. Tous sont faits pour survivre aux conditions les plus dures. Sur cette planète, un contrat ne vaut rien si on ne peut pas le défendre.</USAC_ScenarioDebtStart.scenario.description>
+  <!-- EN: Four colonists under contract to USAC hit atmosphere in failing drop pods: a debt inheritor, a laid-off mech technician, a former security guard, and a plain frontier laborer. They signed every waiver put in front of them and joined the frontier project in debt. Their lives on their homeworld proved they were born to survive harsh terms. They left home for freedom...\n\nand more debt. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <USAC_ScenarioDebtStart.scenario.description>Quatre colons sous contrat avec l'USAC entrent dans l'atmosphère à bord de capsules de largage défaillantes : l'héritier d'une dette, un technicien en mécanoïdes licencié, un ancien agent de sécurité et un simple manœuvre de la frontière. Ils ont signé toutes les décharges qu'on leur a tendues et rejoint le projet de frontière endettés. Leur vie sur leur monde natal a prouvé qu'ils étaient nés pour survivre aux conditions les plus dures. Ils sont partis de chez eux pour la liberté...\n\net davantage de dettes.</USAC_ScenarioDebtStart.scenario.description>
 
 </LanguageData>

@@ -38,10 +38,10 @@
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <USAC_OfficerChild01.titleShortFemale>cadet</USAC_OfficerChild01.titleShortFemale>
 
-  <!-- EN: [PAWN_nameDef] performed well enough at the colonial military academy to be trained as an officer cadet while still a child, and made warrant officer on reaching adulthood. -->
+  <!-- EN: [PAWN_nameDef] was trained as an officer cadet while still a child. Unable to repay the military academy's student loans, [PAWN_nameDef] was assigned to a frontier project. -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Conserver tels quels : [PAWN_nameDef] -->
-  <USAC_OfficerChild01.description>[PAWN_nameDef] a si bien réussi à l'académie militaire coloniale qu'on l'a formé{PAWN_gender ? : e} comme élève officier dès l'enfance, avant de devenir adjudant à l'âge adulte.</USAC_OfficerChild01.description>
+  <USAC_OfficerChild01.description>[PAWN_nameDef] a été formé{PAWN_gender ? : e} comme élève officier dès l'enfance. Incapable de rembourser les prêts étudiants de l'académie militaire, [PAWN_nameDef] a été affecté{PAWN_gender ? : e} à un projet de frontière.</USAC_OfficerChild01.description>
 
   <!-- EN: child orderly -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
@@ -76,10 +76,10 @@
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <USAC_OfficerChild03.titleShort>enfant de martyrs</USAC_OfficerChild03.titleShort>
 
-  <!-- EN: Both of [PAWN_nameDef]'s parents were declared missing in action on deployment while [PAWN_pronoun] was very young. Under the colonial fleet's military martyrdom clause, [PAWN_pronoun] received a scholarship that carried [PAWN_objective] through the officer academy course. -->
+  <!-- EN: [PAWN_nameDef]'s parents went missing on a mission while [PAWN_pronoun] was very young. With no way to prove their deaths, [PAWN_pronoun] was left to pay off the rental fees on their military equipment. -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] [PAWN_objective] -->
-  <USAC_OfficerChild03.description>Les deux parents de [PAWN_nameDef] ont été portés disparus au combat quand [PAWN_pronoun] était très jeune. Grâce à la clause des martyrs militaires de la flotte coloniale, [PAWN_pronoun] a reçu une bourse qui l'a mené{PAWN_gender ? : e} jusqu'au bout de l'académie des officiers.</USAC_OfficerChild03.description>
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] -->
+  <USAC_OfficerChild03.description>Les parents de [PAWN_nameDef] ont disparu en mission quand [PAWN_pronoun] était très jeune. Faute de pouvoir prouver leur mort, [PAWN_pronoun] a dû payer les frais de location de leur équipement militaire.</USAC_OfficerChild03.description>
 
   <!-- EN: martyrs' child -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
@@ -89,22 +89,22 @@
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <USAC_MilitaryChild01.title>bâtard du camp</USAC_MilitaryChild01.title>
 
-  <!-- EN: bastard -->
+  <!-- EN: camp child -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <USAC_MilitaryChild01.titleShort>bâtard</USAC_MilitaryChild01.titleShort>
+  <USAC_MilitaryChild01.titleShort>enfant de camp</USAC_MilitaryChild01.titleShort>
 
-  <!-- EN: [PAWN_nameDef] was born out of wedlock in a colonial fleet camp on the planet's surface, and [PAWN_possessive] biological father was never named. The soldiers stationed there raised [PAWN_objective] as one of their own, which gave [PAWN_objective] something close to a whole childhood. -->
+  <!-- EN: Nobody knows who [PAWN_nameDef]'s biological father was. The soldiers at the garrison treated [PAWN_objective] as one of their own children, which gave [PAWN_objective] something close to a whole childhood. -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] [PAWN_objective] -->
-  <USAC_MilitaryChild01.description>[PAWN_nameDef] est né{PAWN_gender ? : e} hors mariage dans un camp de la flotte coloniale à la surface de la planète, et son père biologique n'a jamais été nommé. Les soldats du camp l'ont élevé{PAWN_gender ? : e} comme l'un des leurs, offrant presque une vraie enfance.</USAC_MilitaryChild01.description>
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_objective] -->
+  <USAC_MilitaryChild01.description>Personne ne sait qui était le père biologique de [PAWN_nameDef]. Les soldats de la garnison ont traité [PAWN_nameDef] comme l'un de leurs enfants, lui offrant presque une vraie enfance.</USAC_MilitaryChild01.description>
 
   <!-- EN: camp bastard -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
   <USAC_MilitaryChild01.titleFemale>bâtard du camp</USAC_MilitaryChild01.titleFemale>
 
-  <!-- EN: bastard -->
+  <!-- EN: camp child -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
-  <USAC_MilitaryChild01.titleShortFemale>bâtard</USAC_MilitaryChild01.titleShortFemale>
+  <USAC_MilitaryChild01.titleShortFemale>enfant de camp</USAC_MilitaryChild01.titleShortFemale>
 
   <!-- EN: debt inheritor -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
@@ -114,10 +114,10 @@
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <USAC_CivilianChild05.titleShort>enfant endetté</USAC_CivilianChild05.titleShort>
 
-  <!-- EN: [PAWN_nameDef]'s family could not repay their loans, and were shipped out to the rimworld along with [PAWN_possessive] parents. The rimworld killed them both without ceremony, and [PAWN_nameDef] somehow inherited the family debt along with everything else. -->
+  <!-- EN: [PAWN_nameDef]'s family could not repay their loans and were shipped out to the rimworld to work. The rimworld killed [PAWN_nameDef]'s parents without ceremony, and [PAWN_nameDef] found [PAWN_objective]self the heir to a family debt that could hardly ever be paid off. -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] -->
-  <USAC_CivilianChild05.description>La famille de [PAWN_nameDef] ne pouvait pas rembourser ses prêts et a été expédiée sur le monde de la Bordure. Celui-ci a tué ses deux parents sans cérémonie, et [PAWN_nameDef] a hérité de la dette familiale avec tout le reste.</USAC_CivilianChild05.description>
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_objective] -->
+  <USAC_CivilianChild05.description>La famille de [PAWN_nameDef] ne pouvait pas rembourser ses prêts et a été envoyée travailler sur le monde de la Bordure. Celui-ci a tué les parents de [PAWN_nameDef] sans cérémonie, et [PAWN_nameDef] s'est {PAWN_gender ? retrouvé héritier : retrouvée héritière} d'une dette familiale presque impossible à rembourser.</USAC_CivilianChild05.description>
 
   <!-- EN: debt inheritor -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
@@ -219,10 +219,10 @@
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <USAC_MilitaryChild05.titleShort>enfant de guerre</USAC_MilitaryChild05.titleShort>
 
-  <!-- EN: [PAWN_nameDef] was born in a conflict zone in the middle of a nationalist surge. The talent for combat [PAWN_pronoun] showed there made the outcome obvious, and [PAWN_pronoun] ended up a mercenary. [PAWN_pronoun] rarely thinks about much beyond the fight in front of [PAWN_objective]. -->
+  <!-- EN: [PAWN_nameDef] was born in a conflict zone in the middle of a nationalist surge. An outstanding talent for fighting made [PAWN_objective] a mercenary, and one who lived to see the end of the war in one piece. The battlefield was cruel enough that [PAWN_pronoun] rarely thinks about anything beyond combat. -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] [PAWN_objective] -->
-  <USAC_MilitaryChild05.description>[PAWN_nameDef] est né{PAWN_gender ? : e} dans une zone de conflit en pleine poussée nationaliste. Son talent pour le combat rendait l'issue évidente : [PAWN_pronoun] est devenu{PAWN_gender ? : e} mercenaire. [PAWN_pronoun] pense rarement à autre chose qu'au combat qui l'attend.</USAC_MilitaryChild05.description>
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_objective] [PAWN_pronoun] -->
+  <USAC_MilitaryChild05.description>[PAWN_nameDef] est né{PAWN_gender ? : e} dans une zone de conflit en pleine poussée nationaliste. Un talent exceptionnel pour le combat en a fait {PAWN_gender ? un : une} mercenaire, {PAWN_gender ? et un : et une} de ceux qui ont vu la fin de la guerre en un seul morceau. Le champ de bataille a été si cruel que [PAWN_pronoun] pense rarement à autre chose qu'au combat.</USAC_MilitaryChild05.description>
 
   <!-- EN: child of war -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
@@ -261,10 +261,10 @@
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <USAC_OfficerChild06.titleShort>passionné de technique</USAC_OfficerChild06.titleShort>
 
-  <!-- EN: [PAWN_nameDef] thought automatroids were the coolest thing in existence, and studied everything about them that could be scraped together under difficult circumstances. That work eventually earned [PAWN_objective] an invitation from the academic faction. -->
+  <!-- EN: [PAWN_nameDef] thought automatroids were the coolest thing in existence, and studied everything about them that could be scraped together under difficult circumstances. That work eventually earned [PAWN_objective] an internship offer from the academic faction. -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_objective] -->
-  <USAC_OfficerChild06.description>[PAWN_nameDef] trouvait les automatroïdes plus géniaux que tout et a étudié tout ce qu'on pouvait glaner sur eux malgré des conditions difficiles. Ce travail lui a finalement valu une invitation de la faction universitaire.</USAC_OfficerChild06.description>
+  <USAC_OfficerChild06.description>[PAWN_nameDef] trouvait les automatroïdes plus géniaux que tout et a étudié tout ce qu'on pouvait glaner sur eux malgré des conditions difficiles. Ce travail lui a finalement valu une offre de stage de la faction universitaire.</USAC_OfficerChild06.description>
 
   <!-- EN: automatroid enthusiast -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->

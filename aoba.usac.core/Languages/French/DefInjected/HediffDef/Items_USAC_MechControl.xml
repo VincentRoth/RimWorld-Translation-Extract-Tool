@@ -1,28 +1,28 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- EN: temporary mechlink -->
+  <!-- EN: neural mechlink -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
-  <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <USAC_TempMechlinkTrigger.label>mécalien temporaire</USAC_TempMechlinkTrigger.label>
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <USAC_TempMechlinkTrigger.label>mécalien neuronal</USAC_TempMechlinkTrigger.label>
 
   <!-- EN: A subscription bandwidth service running over the USAC satellite network. Provides 6 bandwidth, and is lost on brain death or when the subscription expires. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
   <USAC_TempMechlinkTrigger.description>Un service de bande passante sur abonnement, qui passe par le réseau satellite de l'USAC. Il fournit 6 de bande passante et disparaît à la mort cérébrale ou à la fin de l'abonnement.</USAC_TempMechlinkTrigger.description>
 
-  <!-- EN: temporary mechlink -->
+  <!-- EN: neural mechlink -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
-  <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <USAC_TempMechlinkTrigger.labelNoun>mécalien temporaire</USAC_TempMechlinkTrigger.labelNoun>
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <USAC_TempMechlinkTrigger.labelNoun>mécalien neuronal</USAC_TempMechlinkTrigger.labelNoun>
 
   <!-- EN: mechlink kill switch -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~28 car. (EN: 20) max=28 -->
   <USAC_TempMechlinkKillSwitch.label>coupe-circuit de mécalien</USAC_TempMechlinkKillSwitch.label>
 
-  <!-- EN: Overloads the interface on the user's death, destroying the mechlink. -->
+  <!-- EN: A self-destruct protocol that overloads the interface on the user's death, destroying the physical link. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <USAC_TempMechlinkKillSwitch.description>Surcharge l'interface à la mort de l'utilisateur, ce qui détruit le mécalien.</USAC_TempMechlinkKillSwitch.description>
+  <USAC_TempMechlinkKillSwitch.description>Un protocole d'autodestruction qui surcharge l'interface à la mort de l'utilisateur et détruit le lien physique.</USAC_TempMechlinkKillSwitch.description>
 
   <!-- EN: mechlink kill switch -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->

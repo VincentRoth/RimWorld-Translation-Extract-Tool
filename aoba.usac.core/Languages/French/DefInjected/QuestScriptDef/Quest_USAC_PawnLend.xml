@@ -1,6 +1,14 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: labor dispatch -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <USAC_PawnLend.label>prêt de main-d'œuvre</USAC_PawnLend.label>
+
+  <!-- EN: Lend colonists to the company for a fixed period. Request the assignment to see how many people are needed and for how long. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <USAC_PawnLend.description>Prêtez des colons à l'entreprise pour une durée fixe. Demandez la mission pour savoir combien de personnes il faut et pour combien de temps.</USAC_PawnLend.description>
+
   <!-- EN: 
     <li>questName->[worker] Outsourcing</li>
     <li>questName->Contract [worker]s</li>
@@ -31,16 +39,16 @@
   </USAC_PawnLend.questNameRules.rulesStrings>
 
   <!-- EN: 
-    <li>questDescription->[asker_faction_leaderTitle] [asker_nameFull] of [asker_faction_name] needs extra hands to help [dutyDescription].\n\n[asker_pronoun] is asking you to lend [colonistCountToLend] for [lendForDays] days.\n\n[willSendShuttle]</li>
+    <li>questDescription->[asker_faction_leaderTitle] [asker_nameFull] of [asker_faction_name] needs some temporary labor to [dutyDescription] for a corporate branch office.\n\n[asker_pronoun] is asking whether you have [colonistCountToLend] willing to work off-site for [lendForDays] days.\n\n[willSendShuttle]</li>
     <li>disease->flu</li>
-    <li>disease->plague</li>
-    <li>disease->malaria</li>
-    <li>disease->infection</li>
-    <li>colonistCountToLend(colonistsToLendCount==1)->1 colonist[minAgeOrOlder]</li>
-    <li>colonistCountToLend(colonistsToLendCount>1)->[colonistsToLendCount] colonists[minAgeOrOlder]</li>
-    <li>willSendShuttle->[asker_pronoun] will send a shuttle to pick up the [colonists].</li>
-    <li>colonists(colonistsToLendCount==1)->colonist</li>
-    <li>colonists(colonistsToLendCount>1)->colonists</li>
+    <li>disease->smallpox</li>
+    <li>disease->pulmonary fibrosis</li>
+    <li>disease->acute metal poisoning</li>
+    <li>colonistCountToLend(colonistsToLendCount==1)->1 laborer[minAgeOrOlder]</li>
+    <li>colonistCountToLend(colonistsToLendCount>1)->[colonistsToLendCount] laborers[minAgeOrOlder]</li>
+    <li>willSendShuttle->[asker_pronoun] will send a shuttle to pick up the [colonists]. You pay no commuting or shuttle maintenance costs.</li>
+    <li>colonists(colonistsToLendCount==1)->laborer</li>
+    <li>colonists(colonistsToLendCount>1)->laborers</li>
     <li>minAgeOrOlder(minAge==0)-></li>
     <li>minAgeOrOlder(minAge>0)-> [minAge] years old or older</li>
     <li>pawnListHaveConjugation(colonistsToLendCount==1)->has</li>
@@ -49,16 +57,16 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [asker_faction_leaderTitle] [asker_nameFull] [asker_faction_name] [dutyDescription] [asker_pronoun] [colonistCountToLend] [lendForDays] [willSendShuttle] [minAgeOrOlder] [colonistsToLendCount] [colonists] [minAge] -->
   <USAC_PawnLend.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;[asker_faction_leaderTitle] [asker_nameFull] de [asker_faction_name] a besoin de bras supplémentaires pour [dutyDescription].\n\n{asker_gender ? Il : Elle} vous demande de prêter [colonistCountToLend] pendant [lendForDays] jours.\n\n[willSendShuttle]</li>
-    <li>disease-&gt;la grippe</li>
-    <li>disease-&gt;la peste</li>
-    <li>disease-&gt;le paludisme</li>
-    <li>disease-&gt;une infection</li>
-    <li>colonistCountToLend(colonistsToLendCount==1)-&gt;1 colon[minAgeOrOlder]</li>
-    <li>colonistCountToLend(colonistsToLendCount&gt;1)-&gt;[colonistsToLendCount] colons[minAgeOrOlder]</li>
-    <li>willSendShuttle-&gt;{asker_gender ? Il : Elle} enverra une navette chercher les [colonists].</li>
-    <li>colonists(colonistsToLendCount==1)-&gt;colon</li>
-    <li>colonists(colonistsToLendCount&gt;1)-&gt;colons</li>
+    <li>questDescription-&gt;[asker_faction_leaderTitle] [asker_nameFull] de [asker_faction_name] a besoin de main-d'œuvre temporaire pour [dutyDescription] pour le compte d'une filiale de l'entreprise.\n\n{asker_gender ? Il : Elle} vous demande si vous avez [colonistCountToLend] prêts à travailler hors site pendant [lendForDays] jours.\n\n[willSendShuttle]</li>
+    <li>disease-&gt;de la grippe</li>
+    <li>disease-&gt;de la variole</li>
+    <li>disease-&gt;d'une fibrose pulmonaire</li>
+    <li>disease-&gt;d'une intoxication aiguë aux métaux</li>
+    <li>colonistCountToLend(colonistsToLendCount==1)-&gt;1 travailleur[minAgeOrOlder]</li>
+    <li>colonistCountToLend(colonistsToLendCount&gt;1)-&gt;[colonistsToLendCount] travailleurs[minAgeOrOlder]</li>
+    <li>willSendShuttle-&gt;{asker_gender ? Il : Elle} enverra une navette chercher les [colonists]. Vous n'avez à payer ni le trajet ni l'entretien de la navette.</li>
+    <li>colonists(colonistsToLendCount==1)-&gt;travailleur</li>
+    <li>colonists(colonistsToLendCount&gt;1)-&gt;travailleurs</li>
     <li>minAgeOrOlder(minAge==0)-&gt;</li>
     <li>minAgeOrOlder(minAge&gt;0)-&gt; de [minAge] ans ou plus</li>
     <li>pawnListHaveConjugation(colonistsToLendCount==1)-&gt;est</li>
@@ -74,10 +82,10 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <USAC_PawnLend.root.nodes.ShuttleDelay.node.nodes.Letter.label.slateRef>Navette arrivée</USAC_PawnLend.root.nodes.ShuttleDelay.node.nodes.Letter.label.slateRef>
 
-  <!-- EN: The shuttle has arrived to collect [colonistsToLendCount] of your colonists. -->
+  <!-- EN: The shuttle has arrived and is waiting for your [colonistsToLendCount] laborers. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [colonistsToLendCount] -->
-  <USAC_PawnLend.root.nodes.ShuttleDelay.node.nodes.Letter.text.slateRef>La navette est arrivée pour prendre [colonistsToLendCount] de vos colons.</USAC_PawnLend.root.nodes.ShuttleDelay.node.nodes.Letter.text.slateRef>
+  <USAC_PawnLend.root.nodes.ShuttleDelay.node.nodes.Letter.text.slateRef>La navette est arrivée et attend vos [colonistsToLendCount] travailleurs.</USAC_PawnLend.root.nodes.ShuttleDelay.node.nodes.Letter.text.slateRef>
 
   <!-- EN: Shuttle destroyed -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
@@ -99,13 +107,17 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <USAC_PawnLend.root.nodes.ColonistsReturned.node.nodes.Letter.label.slateRef>Retour des colons</USAC_PawnLend.root.nodes.ColonistsReturned.node.nodes.Letter.label.slateRef>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <USAC_PawnLend.root.nodes.ResolveTextNow.rules.slateRef><rulesStrings>
-      <li>dutyDescription-&gt;rentrer la récolte</li>
-      <li>dutyDescription-&gt;fortifier une colonie</li>
-      <li>dutyDescription-&gt;fonder une colonie</li>
-      <li>dutyDescription-&gt;surveiller les pillards</li>
-      <li>dutyDescription-&gt;installer un hôpital</li>
-      <li>dutyDescription-&gt;contenir une épidémie de [disease]</li>
-    </rulesStrings></USAC_PawnLend.root.nodes.ResolveTextNow.rules.slateRef> EN: <rulesStrings><li>dutyDescription-&gt;gather the harvest</li><li>dutyDescription-&gt;fortify a settlement</li><li>dutyDescription-&gt;set up a settlement</li><li>dutyDescription-&gt;watch for raiders</li><li>dutyDescription-&gt;set up a hospital</li><li>dutyDescription-&gt;contain an outbreak of [disease]</li></rulesStrings> -->
+
+  <!-- EN: (clé ajoutée à la main : tâches du prêt de main-d'œuvre, règles que l'extracteur n'écrit pas ; EN : bring in the cotton harvest / collect cargo / set up a ground outpost / handle financial paperwork / deal with striking workers / treat [disease] patients) -->
+  <USAC_PawnLend.root.nodes.ResolveTextNow.rules.slateRef>
+    <rulesStrings>
+      <li>dutyDescription-&gt;rentrer la récolte de coton</li>
+      <li>dutyDescription-&gt;récupérer des marchandises</li>
+      <li>dutyDescription-&gt;installer un avant-poste au sol</li>
+      <li>dutyDescription-&gt;s'occuper de paperasse financière</li>
+      <li>dutyDescription-&gt;gérer des ouvriers en grève</li>
+      <li>dutyDescription-&gt;soigner des patients atteints [disease]</li>
+    </rulesStrings>
+  </USAC_PawnLend.root.nodes.ResolveTextNow.rules.slateRef>
 
 </LanguageData>
