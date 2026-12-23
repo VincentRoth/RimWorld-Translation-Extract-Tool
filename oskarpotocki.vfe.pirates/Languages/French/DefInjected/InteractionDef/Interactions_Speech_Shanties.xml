@@ -38,33 +38,33 @@
    -->
   <!-- Conserver tels quels : [INITIATOR_nameDef] [spokeof] [speechtopic] [Vegetable] [AdjectiveFriendly] [AnimalBadass] [Game] [Weapon] [TerrainFeature] [PersonFamily] [PersonJob] [PersonBadass] [Enemy] [Gore] [AdjectiveBadass] [AdjectiveNatural] [AdjectiveLarge] [PersonalCharacteristic] -->
   <VFEP_Speech_Shanties.logRulesInitiator.rulesStrings>
-    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
-    <li>speechtopic-&gt;la recherche de [Vegetable] pour éviter le scorbut</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] {replace: [spokeof] [speechtopic]; "de le "-"du "}.</li>
+    <li>speechtopic-&gt;la recherche de [Vegetable_AnyPlural] pour éviter le scorbut</li>
     <li>speechtopic-&gt;comment rester [AdjectiveFriendly] en pillant ses ennemis</li>
-    <li>speechtopic-&gt;les [AnimalBadass] comme source de protéines</li>
-    <li>speechtopic-&gt;comment [Game] apprend à agir en équipage</li>
-    <li>speechtopic-&gt;l'usage de [Weapon] lors d'un raid</li>
-    <li>speechtopic-&gt;le pillage à travers [TerrainFeature] et [TerrainFeature]</li>
+    <li>speechtopic-&gt;les [AnimalBadass_AnyPlural] comme source de protéines</li>
+    <li>speechtopic-&gt;comment [GameAnyDef] apprend à agir en équipage</li>
+    <li>speechtopic-&gt;l'usage des [Weapon_AnyPlural] lors d'un raid</li>
+    <li>speechtopic-&gt;le pillage à travers [TerrainFeature_AnyPlural] et [TerrainFeature_AnyPlural]</li>
     <li>speechtopic-&gt;comment, dans un équipage, chacun est [PersonFamily] et [PersonFamily]</li>
-    <li>speechtopic-&gt;le besoin de [PersonJob] dans un équipage</li>
-    <li>speechtopic-&gt;l'affrontement avec [PersonBadass]</li>
-    <li>speechtopic-&gt;la victoire sur [Enemy] en restant unis</li>
+    <li>speechtopic-&gt;le besoin de [PersonJob_AnyPlural] dans un équipage</li>
+    <li>speechtopic-&gt;l'affrontement avec les [PersonBadass_AnyPlural]</li>
+    <li>speechtopic-&gt;la victoire sur les [Enemy_AnyPlural] en restant unis</li>
     <li>speechtopic-&gt;le goût de [Gore] au combat</li>
     <li>speechtopic-&gt;le sens de la camaraderie</li>
     <li>speechtopic-&gt;la fraternité de l'équipage</li>
     <li>speechtopic-&gt;comment être [AdjectiveBadass] sans être [AdjectiveBadass]</li>
     <li>speechtopic-&gt;à quel point l'équipage est [AdjectiveBadass]</li>
-    <li>speechtopic-&gt;[TerrainFeature] [AdjectiveNatural]</li>
+    <li>speechtopic-&gt;le [TerrainFeature] [AdjectiveNatural]</li>
     <li>speechtopic-&gt;le potentiel [AdjectiveLarge] de l'équipage</li>
-    <li>speechtopic-&gt;[PersonalCharacteristic] de chaque membre d'équipage</li>
-    <li>speechtopic-&gt;la terrible [PersonalCharacteristic] des ennemis de l'équipage</li>
+    <li>speechtopic-&gt;la [PersonalCharacteristic_Feminine] de chaque membre d'équipage</li>
+    <li>speechtopic-&gt;la terrible [PersonalCharacteristic_Feminine] des ennemis de l'équipage</li>
     <li>speechtopic(p=0.25)-&gt;rester unis en groupe</li>
     <li>speechtopic(p=0.25)-&gt;le chemin à travers la tragédie, unis en équipage</li>
     <li>speechtopic(p=0.25)-&gt;l'équipage et son importance</li>
     <li>speechtopic(p=0.25)-&gt;la survie du plus fort</li>
     <li>speechtopic(p=0.25)-&gt;le triomphe par l'épreuve partagée</li>
     <li>speechtopic(p=0.25)-&gt;la mort de ses ennemis comme motivation</li>
-    <li>speechtopic(p=0.25)-&gt;des mains et des cœurs forts, travaillant ensemble</li>
+    <li>speechtopic(p=0.25)-&gt;les mains et les cœurs forts, travaillant ensemble</li>
     <li>speechtopic(p=0.25)-&gt;le droit de survivre et de vaincre les plus faibles</li>
   </VFEP_Speech_Shanties.logRulesInitiator.rulesStrings>
 

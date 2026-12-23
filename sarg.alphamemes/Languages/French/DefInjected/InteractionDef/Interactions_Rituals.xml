@@ -34,20 +34,20 @@
    -->
   <!-- Conserver tels quels : [INITIATOR_nameDef] [spokeof] [speechtopic] [AdjectiveWater] [WaterSource] [WaterSymbol] [IDEO_name] -->
   <AM_Speech_Baptism.logRulesInitiator.rulesStrings>
-    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
-    <li>speechtopic-&gt;du pouvoir [AdjectiveWater] d'une [WaterSource]</li>
-    <li>speechtopic-&gt;de la façon dont une [WaterSource] représente un renouveau [AdjectiveWater]</li>
-    <li>speechtopic-&gt;d'une [WaterSymbol] comme symbole de pureté et de vie</li>
-    <li>speechtopic-&gt;de la façon dont une [WaterSymbol] nous unit par des rituels partagés</li>
-    <li>speechtopic-&gt;de la façon dont une [WaterSource] [AdjectiveWater] apporte l'équilibre à tous</li>
-    <li>speechtopic-&gt;de la paix qu'apporte le cours [AdjectiveWater] d'une [WaterSource]</li>
-    <li>speechtopic-&gt;du pouvoir purificateur d'une [WaterSource] [AdjectiveWater]</li>
-    <li>speechtopic-&gt;d'une [WaterSymbol], rappel du cycle éternel de la vie</li>
-    <li>speechtopic(p=0.25)-&gt;de l'engagement envers les idéaux de [IDEO_name]</li>
-    <li>speechtopic(p=0.25)-&gt;du renforcement de l'esprit par la tradition partagée</li>
-    <li>speechtopic(p=0.25)-&gt;de la célébration de l'unité de notre communauté</li>
-    <li>speechtopic(p=0.25)-&gt;de l'harmonie trouvée dans les dons de la nature</li>
-    <li>speechtopic(p=0.25)-&gt;de la bénédiction paisible d'une [WaterSource] [AdjectiveWater]</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] {replace: [spokeof] [speechtopic]; "de le "-"du "}.</li>
+    <li>speechtopic-&gt;le pouvoir [AdjectiveWater] d'une [WaterSource]</li>
+    <li>speechtopic-&gt;la façon dont une [WaterSource] représente un renouveau [AdjectiveWater]</li>
+    <li>speechtopic-&gt;une [WaterSymbol] comme symbole de pureté et de vie</li>
+    <li>speechtopic-&gt;la façon dont une [WaterSymbol] nous unit par des rituels partagés</li>
+    <li>speechtopic-&gt;la façon dont une [WaterSource] [AdjectiveWater] apporte l'équilibre à tous</li>
+    <li>speechtopic-&gt;la paix qu'apporte le cours [AdjectiveWater] d'une [WaterSource]</li>
+    <li>speechtopic-&gt;le pouvoir purificateur d'une [WaterSource] [AdjectiveWater]</li>
+    <li>speechtopic-&gt;une [WaterSymbol], rappel du cycle éternel de la vie</li>
+    <li>speechtopic(p=0.25)-&gt;l'engagement envers les idéaux de [IDEO_name]</li>
+    <li>speechtopic(p=0.25)-&gt;le renforcement de l'esprit par la tradition partagée</li>
+    <li>speechtopic(p=0.25)-&gt;la célébration de l'unité de notre communauté</li>
+    <li>speechtopic(p=0.25)-&gt;l'harmonie trouvée dans les dons de la nature</li>
+    <li>speechtopic(p=0.25)-&gt;la bénédiction paisible d'une [WaterSource] [AdjectiveWater]</li>
     <li>AdjectiveWater-&gt;pure</li>
     <li>AdjectiveWater-&gt;sereine</li>
     <li>AdjectiveWater-&gt;régénératrice</li>
@@ -91,20 +91,20 @@
    -->
   <!-- Conserver tels quels : [INITIATOR_nameDef] [spokeof] [speechtopic] [AdjectivePain] [PainSymbol] [IDEO_name] -->
   <AM_Speech_Flagellation.logRulesInitiator.rulesStrings>
-    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
-    <li>speechtopic-&gt;du pouvoir [AdjectivePain] de la souffrance</li>
-    <li>speechtopic-&gt;de la façon dont la douleur arrache la faiblesse de la chair</li>
-    <li>speechtopic-&gt;de la [PainSymbol], symbole de force et de dévotion</li>
-    <li>speechtopic-&gt;de la façon dont la souffrance révèle la vérité cachée sous le confort</li>
-    <li>speechtopic-&gt;de la façon dont la douleur [AdjectivePain] fortifie le corps et l'esprit</li>
-    <li>speechtopic-&gt;du pouvoir purificateur de la souffrance [AdjectivePain]</li>
-    <li>speechtopic-&gt;de la façon dont endurer la douleur prouve la force des convictions</li>
-    <li>speechtopic-&gt;du but sacré de la souffrance acceptée de plein gré</li>
-    <li>speechtopic(p=0.25)-&gt;de l'engagement envers les idéaux de [IDEO_name]</li>
-    <li>speechtopic(p=0.25)-&gt;du renforcement de l'esprit par la souffrance partagée</li>
-    <li>speechtopic(p=0.25)-&gt;de la dévotion prouvée par l'endurance</li>
-    <li>speechtopic(p=0.25)-&gt;du rejet de la faiblesse du confort</li>
-    <li>speechtopic(p=0.25)-&gt;de la leçon divine cachée dans la douleur [AdjectivePain]</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] {replace: [spokeof] [speechtopic]; "de le "-"du "}.</li>
+    <li>speechtopic-&gt;le pouvoir [AdjectivePain] de la souffrance</li>
+    <li>speechtopic-&gt;la façon dont la douleur arrache la faiblesse de la chair</li>
+    <li>speechtopic-&gt;la [PainSymbol], symbole de force et de dévotion</li>
+    <li>speechtopic-&gt;la façon dont la souffrance révèle la vérité cachée sous le confort</li>
+    <li>speechtopic-&gt;la façon dont la douleur [AdjectivePain] fortifie le corps et l'esprit</li>
+    <li>speechtopic-&gt;le pouvoir purificateur de la souffrance [AdjectivePain]</li>
+    <li>speechtopic-&gt;la façon dont endurer la douleur prouve la force des convictions</li>
+    <li>speechtopic-&gt;le but sacré de la souffrance acceptée de plein gré</li>
+    <li>speechtopic(p=0.25)-&gt;l'engagement envers les idéaux de [IDEO_name]</li>
+    <li>speechtopic(p=0.25)-&gt;le renforcement de l'esprit par la souffrance partagée</li>
+    <li>speechtopic(p=0.25)-&gt;la dévotion prouvée par l'endurance</li>
+    <li>speechtopic(p=0.25)-&gt;le rejet de la faiblesse du confort</li>
+    <li>speechtopic(p=0.25)-&gt;la leçon divine cachée dans la douleur [AdjectivePain]</li>
     <li>AdjectivePain-&gt;sacrée</li>
     <li>AdjectivePain-&gt;brûlante</li>
     <li>AdjectivePain-&gt;perçante</li>
@@ -148,14 +148,14 @@
    -->
   <!-- Conserver tels quels : [INITIATOR_nameDef] [spokeof] [speechtopic] [argh] [AdjectivePain] [IDEO_name] -->
   <AM_Speech_Flagellation_Flagellant.logRulesInitiator.rulesStrings>
-    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic]. [argh]</li>
-    <li>speechtopic-&gt;de la douleur [AdjectivePain] endurée</li>
-    <li>speechtopic-&gt;de la façon dont la douleur rend plus fort</li>
-    <li>speechtopic-&gt;de la façon dont la souffrance prouve la dévotion</li>
-    <li>speechtopic-&gt;des cicatrices à porter après le rituel</li>
-    <li>speechtopic-&gt;de l'accueil de la douleur</li>
-    <li>speechtopic-&gt;de l'absence de place pour le confort dans une vie de foi</li>
-    <li>speechtopic-&gt;de la force trouvée dans la souffrance</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] {replace: [spokeof] [speechtopic]; "de le "-"du "}. [argh]</li>
+    <li>speechtopic-&gt;la douleur [AdjectivePain] endurée</li>
+    <li>speechtopic-&gt;la façon dont la douleur rend plus fort</li>
+    <li>speechtopic-&gt;la façon dont la souffrance prouve la dévotion</li>
+    <li>speechtopic-&gt;les cicatrices à porter après le rituel</li>
+    <li>speechtopic-&gt;l'accueil de la douleur</li>
+    <li>speechtopic-&gt;l'absence de place pour le confort dans une vie de foi</li>
+    <li>speechtopic-&gt;la force trouvée dans la souffrance</li>
     <li>argh-&gt;« Argh ! »</li>
     <li>argh-&gt;« Gnh ! »</li>
     <li>argh-&gt;« Nngh ! »</li>
@@ -163,10 +163,10 @@
     <li>argh-&gt;« Aaargh ! »</li>
     <li>argh-&gt;« Ça fait mal ! »</li>
     <li>argh-&gt;« Encore ! »</li>
-    <li>speechtopic(p=0.25)-&gt;de la dévotion aux idéaux de [IDEO_name]</li>
-    <li>speechtopic(p=0.25)-&gt;de la fierté de porter ces cicatrices</li>
-    <li>speechtopic(p=0.25)-&gt;du refus de craindre la douleur</li>
-    <li>speechtopic(p=0.25)-&gt;de la gratitude pour cette souffrance</li>
+    <li>speechtopic(p=0.25)-&gt;la dévotion aux idéaux de [IDEO_name]</li>
+    <li>speechtopic(p=0.25)-&gt;la fierté de porter ces cicatrices</li>
+    <li>speechtopic(p=0.25)-&gt;le refus de craindre la douleur</li>
+    <li>speechtopic(p=0.25)-&gt;la gratitude pour cette souffrance</li>
     <li>AdjectivePain-&gt;sacrée</li>
     <li>AdjectivePain-&gt;brûlante</li>
     <li>AdjectivePain-&gt;perçante</li>
@@ -204,20 +204,20 @@
    -->
   <!-- Conserver tels quels : [INITIATOR_nameDef] [spokeof] [speechtopic] [crazy] -->
   <AM_Speech_HeartExtraction.logRulesInitiator.rulesStrings>
-    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] {replace: [spokeof] [speechtopic]; "de le "-"du "}.</li>
     <li>r_logentry(p=0.2)-&gt;[INITIATOR_nameDef] [crazy].</li>
-    <li>speechtopic-&gt;du cœur sacré et de son offrande aux cieux</li>
-    <li>speechtopic-&gt;du pouvoir vivifiant du sang</li>
-    <li>speechtopic-&gt;du voyage du cœur vers les cieux</li>
-    <li>speechtopic-&gt;de la faim du soleil</li>
-    <li>speechtopic-&gt;du lien sacré entre le sang et la vie</li>
-    <li>speechtopic-&gt;du cœur, siège de la vie</li>
-    <li>speechtopic-&gt;du prix à payer pour garder le soleil en vie</li>
-    <li>speechtopic-&gt;du cycle éternel de la mort et du renouveau</li>
-    <li>speechtopic-&gt;de l'offrande du cœur</li>
-    <li>speechtopic-&gt;du chemin sacré de la chair vers le ciel</li>
-    <li>speechtopic-&gt;du fleuve rouge qui nourrit le monde</li>
-    <li>speechtopic-&gt;du cœur qui bat sous les côtes</li>
+    <li>speechtopic-&gt;le cœur sacré et son offrande aux cieux</li>
+    <li>speechtopic-&gt;le pouvoir vivifiant du sang</li>
+    <li>speechtopic-&gt;le voyage du cœur vers les cieux</li>
+    <li>speechtopic-&gt;la faim du soleil</li>
+    <li>speechtopic-&gt;le lien sacré entre le sang et la vie</li>
+    <li>speechtopic-&gt;le cœur, siège de la vie</li>
+    <li>speechtopic-&gt;le prix à payer pour garder le soleil en vie</li>
+    <li>speechtopic-&gt;le cycle éternel de la mort et du renouveau</li>
+    <li>speechtopic-&gt;l'offrande du cœur</li>
+    <li>speechtopic-&gt;le chemin sacré de la chair vers le ciel</li>
+    <li>speechtopic-&gt;le fleuve rouge qui nourrit le monde</li>
+    <li>speechtopic-&gt;le cœur qui bat sous les côtes</li>
     <li>crazy-&gt;a hurlé une prière vers les cieux</li>
     <li>crazy-&gt;s'est lancé dans un chant fiévreux</li>
     <li>crazy-&gt;a chanté avec frénésie vers le soleil</li>

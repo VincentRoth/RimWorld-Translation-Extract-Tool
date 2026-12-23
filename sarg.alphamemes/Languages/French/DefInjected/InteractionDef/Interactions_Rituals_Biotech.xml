@@ -24,20 +24,20 @@
    -->
   <!-- Conserver tels quels : [INITIATOR_nameDef] [spokeof] [speechtopic] -->
   <AM_Speech_DirtmoleConversion.logRulesInitiator.rulesStrings>
-    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
-    <li>speechtopic-&gt;du corps remodelé pour vivre sous la terre</li>
-    <li>speechtopic-&gt;de la pousse de puissantes griffes faites pour creuser</li>
-    <li>speechtopic-&gt;du renforcement du corps pour endurer les profondeurs de la terre</li>
-    <li>speechtopic-&gt;de l'épaississement de la peau pour résister à la dureté du monde souterrain</li>
-    <li>speechtopic-&gt;de l'affûtage des sens pour se repérer dans l'obscurité</li>
-    <li>speechtopic-&gt;de la transformation des membres pour fouir la terre ferme</li>
-    <li>speechtopic-&gt;du remodelage du corps en homme-taupe</li>
-    <li>speechtopic-&gt;de la perte des fragiles traits du corps des habitants de la surface</li>
-    <li>speechtopic-&gt;du corps de l'initié qui s'adapte à la vie dans les profondeurs</li>
-    <li>speechtopic(p=0.25)-&gt;de l'acceptation de la transformation physique en homme-taupe</li>
-    <li>speechtopic(p=0.25)-&gt;de l'abandon de la faiblesse de la surface</li>
-    <li>speechtopic(p=0.25)-&gt;de l'union avec la terre d'en bas</li>
-    <li>speechtopic(p=0.25)-&gt;de l'acceptation du corps qui appartient au monde souterrain</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] {replace: [spokeof] [speechtopic]; "de le "-"du "}.</li>
+    <li>speechtopic-&gt;le corps remodelé pour vivre sous la terre</li>
+    <li>speechtopic-&gt;la pousse de puissantes griffes faites pour creuser</li>
+    <li>speechtopic-&gt;le renforcement du corps pour endurer les profondeurs de la terre</li>
+    <li>speechtopic-&gt;l'épaississement de la peau pour résister à la dureté du monde souterrain</li>
+    <li>speechtopic-&gt;l'affûtage des sens pour se repérer dans l'obscurité</li>
+    <li>speechtopic-&gt;la transformation des membres pour fouir la terre ferme</li>
+    <li>speechtopic-&gt;le remodelage du corps en homme-taupe</li>
+    <li>speechtopic-&gt;la perte des fragiles traits du corps des habitants de la surface</li>
+    <li>speechtopic-&gt;le corps de l'initié qui s'adapte à la vie dans les profondeurs</li>
+    <li>speechtopic(p=0.25)-&gt;l'acceptation de la transformation physique en homme-taupe</li>
+    <li>speechtopic(p=0.25)-&gt;l'abandon de la faiblesse de la surface</li>
+    <li>speechtopic(p=0.25)-&gt;l'union avec la terre d'en bas</li>
+    <li>speechtopic(p=0.25)-&gt;l'acceptation du corps qui appartient au monde souterrain</li>
   </AM_Speech_DirtmoleConversion.logRulesInitiator.rulesStrings>
 
 </LanguageData>

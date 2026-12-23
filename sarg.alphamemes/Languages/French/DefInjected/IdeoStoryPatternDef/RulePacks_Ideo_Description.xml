@@ -116,19 +116,19 @@
   <AM_JewishDescription.rules.rulesStrings>
     <li>lesson(priority=-1)-&gt;stuff happens</li>
     <li>r_pattern-&gt;« [r_jewishlessonIntro] [r_lesson]. [r_lessonReinforcement] [r_jewlessonReinforcement] »\n\n  - [lessonAttribution]</li>
-    <li>lessonAttribution-&gt;[revision] du [book] par [founder_nameFull]</li>
-    <li>lessonAttribution-&gt;[revision] du [book] par [founder_nameFull], [edition]</li>
+    <li>lessonAttribution-&gt;[revision] {replace: de [book]; "de le "-"du "} par [founder_nameFull]</li>
+    <li>lessonAttribution-&gt;[revision] {replace: de [book]; "de le "-"du "} par [founder_nameFull], [edition]</li>
     <li>revision-&gt;Révision</li>
     <li>revision-&gt;Amendement</li>
     <li>revision-&gt;Édition</li>
     <li>revision-&gt;Correction</li>
     <li>revision-&gt;Remaniement</li>
-    <li>book-&gt;Tanakh</li>
-    <li>book-&gt;Torah</li>
-    <li>book-&gt;Pentateuque</li>
-    <li>book-&gt;Nevi'im</li>
-    <li>book-&gt;Ketouvim</li>
-    <li>book-&gt;Talmud</li>
+    <li>book-&gt;le Tanakh</li>
+    <li>book-&gt;la Torah</li>
+    <li>book-&gt;le Pentateuque</li>
+    <li>book-&gt;les Nevi'im</li>
+    <li>book-&gt;les Ketouvim</li>
+    <li>book-&gt;le Talmud</li>
     <li>edition-&gt;25e édition</li>
     <li>edition-&gt;3e édition</li>
     <li>edition-&gt;12e édition</li>
@@ -272,17 +272,17 @@
   <AM_SikhDescription.rules.rulesStrings>
     <li>lesson(priority=-1)-&gt;stuff happens</li>
     <li>r_pattern-&gt;« [r_sikhlessonIntro] [r_lesson]. [r_lessonReinforcement] [r_sikhlessonReinforcement] »\n\n  - [lessonAttribution]</li>
-    <li>lessonAttribution-&gt;[revision] du [book] par [founder_nameFull]</li>
-    <li>lessonAttribution-&gt;[revision] du [book] par [founder_nameFull], [edition]</li>
+    <li>lessonAttribution-&gt;[revision] {replace: de [book]; "de le "-"du "} par [founder_nameFull]</li>
+    <li>lessonAttribution-&gt;[revision] {replace: de [book]; "de le "-"du "} par [founder_nameFull], [edition]</li>
     <li>revision-&gt;Écrits</li>
     <li>revision-&gt;Contemplations</li>
     <li>revision-&gt;Débats théologiques</li>
     <li>revision-&gt;Réflexions</li>
     <li>revision-&gt;Méditation</li>
-    <li>book-&gt;Guru Granth Sahib</li>
-    <li>book-&gt;Sarbloh Granth</li>
-    <li>book-&gt;Adi Sri Granth Sahib</li>
-    <li>book-&gt;Dasam Granth</li>
+    <li>book-&gt;le Guru Granth Sahib</li>
+    <li>book-&gt;le Sarbloh Granth</li>
+    <li>book-&gt;le Adi Sri Granth Sahib</li>
+    <li>book-&gt;le Dasam Granth</li>
     <li>edition-&gt;2e édition</li>
     <li>edition-&gt;13e édition</li>
     <li>edition-&gt;38e édition</li>

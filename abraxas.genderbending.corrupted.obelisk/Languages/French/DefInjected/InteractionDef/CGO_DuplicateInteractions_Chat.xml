@@ -87,7 +87,7 @@
   <!-- Conserver tels quels : [INITIATOR_nameDef] [RECIPIENT_nameDef] [INITIATOR_objective] [INITIATOR_pronoun] -->
   <GCO_DuplicateChatLover.logRulesInitiator.rulesStrings>
     <li>r_logentry-&gt;[INITIATOR_nameDef] a dit à [RECIPIENT_nameDef] qu'aimer son clone est la forme la plus pure d'amour de soi.</li>
-    <li>r_logentry-&gt;[INITIATOR_nameDef] a murmuré à [RECIPIENT_nameDef] que personne d'autre ne pourrait jamais [INITIATOR_objective] connaître aussi parfaitement.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a murmuré à [RECIPIENT_nameDef] que personne d'autre ne pourrait jamais {INITIATOR_gender ? le : la} connaître aussi parfaitement.</li>
     <li>r_logentry-&gt;[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont plaisanté sur le fait de ne jamais avoir à se justifier l'un auprès de l'autre.</li>
     <li>r_logentry-&gt;[INITIATOR_nameDef] s'est demandé{INITIATOR_gender ? : e} avec [RECIPIENT_nameDef] si être amoureux de son clone relevait de la vanité.</li>
     <li>r_logentry-&gt;[INITIATOR_nameDef] a dit à [RECIPIENT_nameDef] avoir enfin compris ce que signifie trouver sa moitié.</li>

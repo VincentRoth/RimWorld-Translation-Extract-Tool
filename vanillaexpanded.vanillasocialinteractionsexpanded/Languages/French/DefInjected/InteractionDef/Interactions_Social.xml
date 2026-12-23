@@ -25,9 +25,9 @@
    -->
   <!-- Conserver tels quels : [INITIATOR_nameDef] [RECIPIENT_nameDef] [talkedabout] [TalkTopicLight] [commentedabout] -->
   <VSIE_Vent.logRulesInitiator.rulesStrings>
-    <li>r_logentry-&gt;[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont [talkedabout] (sujet : [TalkTopicLight]).</li>
-    <li>r_logentry-&gt;[INITIATOR_nameDef] a [talkedabout] avec [RECIPIENT_nameDef] (sujet : [TalkTopicLight]).</li>
-    <li>r_logentry(p=0.8)-&gt;[INITIATOR_nameDef] a [commentedabout] à [RECIPIENT_nameDef] (sujet : [TalkTopicLight]).</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont [talkedabout] à propos [TalkTopicLight].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a [talkedabout] avec [RECIPIENT_nameDef] à propos [TalkTopicLight].</li>
+    <li>r_logentry(p=0.8)-&gt;[INITIATOR_nameDef] a [commentedabout] à [RECIPIENT_nameDef] à propos [TalkTopicLight].</li>
     <li>talkedabout(p=4)-&gt;bavardé</li>
     <li>talkedabout-&gt;échangé quelques mots</li>
     <li>talkedabout-&gt;discuté</li>

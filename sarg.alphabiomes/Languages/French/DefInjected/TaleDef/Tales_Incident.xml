@@ -28,8 +28,8 @@
    -->
   <!-- Conserver tels quels : [PAWN_nameDef] [Community] [circumstance_group] [Quantity_adjphrase] [PAWN_possessive] [TerrainFeature] [AdjectiveAngsty] [Animal] -->
   <AB_AcidRainTale.rulePack.rulesStrings>
-    <li>tale_noun-&gt;une pluie acide tombant sur [Community] de [PAWN_nameDef]</li>
-    <li>tale_noun-&gt;des nuages âcres déversant une eau acide près de [Community] de [PAWN_nameDef]</li>
+    <li>tale_noun-&gt;une pluie acide tombant sur [CommunityAny_def] de [PAWN_nameDef]</li>
+    <li>tale_noun-&gt;des nuages âcres déversant une eau acide sur [CommunityAny_def] de [PAWN_nameDef]</li>
     <li>image-&gt;un ciel menaçant, [circumstance_group]</li>
     <li>image-&gt;l'air sentant l'âcre et [circumstance_group]</li>
     <li>image-&gt;le sol grésillant doucement et [circumstance_group]</li>
@@ -40,7 +40,7 @@
     <li>circumstance_phrase-&gt;disposé selon un motif évoquant des os rongés</li>
     <li>circumstance_phrase-&gt;attendant la fin de la pluie acide</li>
     <li>desc_sentence-&gt;[PAWN_nameDef] gît au sol, son corps à moitié fondu tordu selon un angle étrange.</li>
-    <li>desc_sentence-&gt;[PAWN_nameDef] se cache près de [TerrainFeature], le regard [AdjectiveAngsty].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] se cache près de [TerrainFeatureAny_indef], le regard [AdjectiveAngsty].</li>
     <li>desc_sentence-&gt;[PAWN_nameDef] regarde, sous le choc, avec des yeux à moitié fondus.</li>
     <li>desc_sentence-&gt;[PAWN_nameDef] se repose tranquillement, le visage couvert de sueur.</li>
     <li>desc_sentence-&gt;[Quantity_adjphrase] [Animal] morts gisent au sol, la chair brûlée par l'acide.</li>

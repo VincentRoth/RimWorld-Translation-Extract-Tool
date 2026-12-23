@@ -167,8 +167,8 @@
     <li>lessonAttribution-&gt;[founder_nameFull], lettre à [believer_nameFull]</li>
     <li>lessonAttribution-&gt;[founder_nameFull], sur son lit de mort</li>
     <li>lessonAttribution-&gt;[founder_nameFull], juste avant son exécution</li>
-    <li>lessonAttribution-&gt;[founder_nameFull], [speech] sur [TerrainFeature]</li>
-    <li>lessonAttribution-&gt;[founder_nameFull], [speech] dans [Community]</li>
+    <li>lessonAttribution-&gt;[founder_nameFull], [speech] sur [TerrainFeatureAny_indef]</li>
+    <li>lessonAttribution-&gt;[founder_nameFull], [speech] dans [CommunityAny_indef]</li>
     <li>attributionSource-&gt;[memeConcept]</li>
     <li>attributionSource-&gt;[memeConcept] [memeAdjective]</li>
     <li>attributionSource-&gt;Une vie [memeAdjective]</li>
@@ -274,8 +274,8 @@
   <VME_AuthoritarianDescription.rules.rulesStrings>
     <li>lesson(priority=-1)-&gt;il se passe des choses</li>
     <li>r_pattern-&gt;« [r_lessonIntro] [r_lessonMain]. [r_lessonReinforcement] »\n\n  - [lessonAttribution]</li>
-    <li>lessonAttribution-&gt;[founder_nameFull], lors d'un [speech] [speechadjective] sur [TerrainFeature]</li>
-    <li>lessonAttribution-&gt;[founder_nameFull], [speech] [speechadjective] dans [Community]</li>
+    <li>lessonAttribution-&gt;[founder_nameFull], lors d'un [speech] [speechadjective] sur [TerrainFeatureAny_indef]</li>
+    <li>lessonAttribution-&gt;[founder_nameFull], [speech] [speechadjective] dans [CommunityAny_indef]</li>
     <li>speechadjective-&gt;enflammé</li>
     <li>speechadjective-&gt;public</li>
     <li>speechadjective-&gt;devant les foules</li>
@@ -451,9 +451,9 @@
     <li>setup-&gt;Frappé par la nature non spirituelle du monde, [founderName] étudia l'histoire et la philosophie, et découvrit la vérité nouvelle qui nous guide.</li>
     <li>setup-&gt;Pendant un rituel ancien, [founderName] commença à douter de ses anciennes croyances. Pourquoi consacrer toute sa vie à un dieu inconnaissable ?</li>
     <li>setup-&gt;Sa vie difficile avait poussé [founderName] à rejeter sa foi. Les dieux sont inconnaissables et ne devraient avoir aucune influence sur le quotidien.</li>
-    <li>story(uses=1,priority=-10)-&gt;Sans les enseignements de [founderName], les [memberNamePlural] vénéreraient encore d'anciens esprits ; notre peuple se souviendra donc toujours de [founderName] sous le nom de [honorific].</li>
-    <li>story(uses=1,priority=-10)-&gt;Le discours de [founderName] lors d'un [ritualName] inspira beaucoup de gens à mener une vie [memeAdjective], libérée des chaînes de la pensée magique. Notre peuple s'en souviendra donc toujours sous le nom de [honorific].</li>
-    <li>story(uses=1,priority=-10)-&gt;Notre peuple se souviendra toujours de [founderName] sous le nom de [honorific] : celui qui bannit à jamais la pensée magique de nos esprits.</li>
+    <li>story(uses=1,priority=-10)-&gt;Sans les enseignements de [founderName], les [memberNamePlural] vénéreraient encore d'anciens esprits ; notre peuple se souviendra donc toujours de [founderName], [honorific].</li>
+    <li>story(uses=1,priority=-10)-&gt;Le discours de [founderName] lors d'un [ritualName] inspira beaucoup de gens à mener une vie [memeAdjective], libérée des chaînes de la pensée magique. Notre peuple se souviendra donc toujours de [founderName], [honorific].</li>
+    <li>story(uses=1,priority=-10)-&gt;Notre peuple se souviendra toujours de [founderName], [honorific] : celui qui bannit à jamais la pensée magique de nos esprits.</li>
     <li>honorific-&gt;Tueur de dieux</li>
     <li>honorific-&gt;l'Athée</li>
     <li>honorific-&gt;l'Agnostique</li>
@@ -497,8 +497,8 @@
     <li>lessonAttribution-&gt;[founder_nameFull]</li>
     <li>lessonAttribution-&gt;[founder_nameFull], lettre à [believer_nameFull]</li>
     <li>lessonAttribution-&gt;[founder_nameFull], dans sa thèse sur la pleine conscience</li>
-    <li>lessonAttribution-&gt;[founder_nameFull], [speech] sur [TerrainFeature]</li>
-    <li>lessonAttribution-&gt;[founder_nameFull], [speech] dans [Community]</li>
+    <li>lessonAttribution-&gt;[founder_nameFull], [speech] sur [TerrainFeatureAny_indef]</li>
+    <li>lessonAttribution-&gt;[founder_nameFull], [speech] dans [CommunityAny_indef]</li>
     <li>speech-&gt;discours de méditation</li>
     <li>speech-&gt;allocution « Connais-toi toi-même »</li>
     <li>lessonIntro-&gt;Je le répète sans cesse : « lâcher prise est la plus difficile des postures » :</li>

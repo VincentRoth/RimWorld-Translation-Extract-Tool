@@ -35,15 +35,15 @@
    -->
   <!-- Conserver tels quels : [PAWN_nameDef] [Community] [Animal] [circumstance_phrase] [Quantity_adjphrase] [AdjectiveLarge] [TerrainFeature] [PersonJob] [Gore] [Weapon] [PAWN_possessive] [AdjectiveBadass] [AdjectiveAngsty] -->
   <FleshbeastsAttackWalkin.rulePack.rulesStrings>
-    <li>tale_noun-&gt;des créatures de chair menaçant [Community] de [PAWN_nameDef]</li>
-    <li>tale_noun-&gt;l'attaque de [Community] de [PAWN_nameDef] par des créatures de chair</li>
+    <li>tale_noun-&gt;des créatures de chair menaçant [CommunityAny_def] de [PAWN_nameDef]</li>
+    <li>tale_noun-&gt;des créatures de chair attaquant [CommunityAny_def] de [PAWN_nameDef]</li>
     <li>image-&gt;une horde de [Animal] [circumstance_phrase]</li>
     <li>image-&gt;[Quantity_adjphrase] [Animal] [circumstance_phrase]</li>
     <li>image-&gt;un [Animal] [AdjectiveLarge] [circumstance_phrase]</li>
     <li>image-&gt;[Quantity_adjphrase] silhouettes obscures [circumstance_phrase]</li>
     <li>image-&gt;[Quantity_adjphrase] quadrupèdes obscurs [circumstance_phrase]</li>
-    <li>circumstance_phrase-&gt;avançant sur [TerrainFeature]</li>
-    <li>circumstance_phrase-&gt;encerclant complètement [Community]</li>
+    <li>circumstance_phrase-&gt;avançant sur [TerrainFeatureAny_indef]</li>
+    <li>circumstance_phrase-&gt;encerclant complètement [CommunityAny_def]</li>
     <li>circumstance_phrase-&gt;attaquant [Quantity_adjphrase] [PersonJob]</li>
     <li>circumstance_phrase-&gt;massacrant [Quantity_adjphrase] [Animal]</li>
     <li>circumstance_phrase-&gt;couverts de [Gore]</li>
@@ -51,9 +51,9 @@
     <li>hate_emotion-&gt;colère</li>
     <li>hate_emotion-&gt;fureur</li>
     <li>desc_sentence-&gt;[PAWN_nameDef] organise la résistance.</li>
-    <li>desc_sentence-&gt;[PAWN_nameDef] brandit [Weapon] pour se défendre.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] brandit [WeaponAny_indef] pour se défendre.</li>
     <li>desc_sentence-&gt;[PAWN_nameDef] gît au sol, blessé{PAWN_gender ? : e}.</li>
-    <li>desc_sentence-&gt;[PAWN_nameDef] riposte avec [Weapon].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] riposte avec [WeaponAny_indef].</li>
     <li>desc_sentence-&gt;[PAWN_nameDef] affiche une expression [AdjectiveBadass].</li>
     <li>desc_sentence-&gt;[PAWN_nameDef] affiche une expression [AdjectiveAngsty].</li>
     <li>desc_sentence-&gt;Le sol est couvert de [Gore].</li>

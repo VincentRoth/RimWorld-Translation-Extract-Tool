@@ -26,7 +26,7 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [faction_leader_nameFull] [faction_leaderTitle] [faction_name] [timeoutTicks_duration] -->
   <LGE_ResearchRequest.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;[faction_leader_nameFull], [faction_leaderTitle] de [faction_name], nous a envoyé un message. Ses chercheurs étudient un artefact, mais se heurtent à une impasse. Il demande l'aide de notre meilleur chercheur et partagera une partie des découvertes si les recherches se passent bien.\n\nCe peut aussi être l'occasion d'améliorer nos relations avec sa faction, mais attention : un mauvais chercheur peut faire plus de mal que de bien. Faire reculer leurs recherches pourrait mettre sa faction en colère.\n\nL'offre expirera dans [timeoutTicks_duration].</li>
+    <li>questDescription-&gt;[faction_leader_nameFull], [faction_leaderTitle] de [faction_name], nous a envoyé un message. Ses chercheurs étudient un artefact, mais se heurtent à une impasse. Il demande l'aide de notre meilleur chercheur et partagera une partie des découvertes si les recherches se passent bien.\n\nCe peut aussi être l'occasion d'améliorer nos relations avec sa faction, mais attention : un mauvais chercheur peut faire plus de mal que de bien. Faire reculer leurs recherches pourrait mettre sa faction en colère.\n\nL'offre expirera dans [timeoutTicks_duration].</li>
   </LGE_ResearchRequest.questDescriptionRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->
@@ -285,7 +285,7 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [asker_nameFull] [asker_faction_leaderTitle] [asker_faction_name] [prisoners_count] [siteFaction_name] [prisoners] [enemiesCount] [enemiesLabel] [asker_nameDef] [goodwillReward] [prisonersRelationInfo] -->
   <LGE_PrisonCamp.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] de [asker_faction_name], nous a envoyé un message. [prisoners_count] des siens sont détenus dans un camp de prisonniers proche, contrôlé par [siteFaction_name] :\n\n[prisoners]\n\nLe camp est gardé par [enemiesCount] [enemiesLabel]. [asker_nameDef] nous demande de les libérer. Forcez leur cellule pour les libérer, ou battez tous les gardes et ils seront relâchés. Les libérer améliorera aussi nos relations avec [asker_faction_name] de [goodwillReward].[prisonersRelationInfo]</li>
+    <li>questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] de [asker_faction_name], nous a envoyé un message. [prisoners_count] des siens sont détenus dans un camp de prisonniers proche, contrôlé par [siteFaction_name] :\n\n[prisoners]\n\nLe camp est gardé par [enemiesCount] [enemiesLabel]. [asker_nameDef] nous demande de les libérer. Forcez leur cellule pour les libérer, ou battez tous les gardes et ils seront relâchés. Les libérer améliorera aussi nos relations avec [asker_faction_name] de [goodwillReward].[prisonersRelationInfo]</li>
   </LGE_PrisonCamp.questDescriptionRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->

@@ -48,7 +48,7 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [AdjPrefix] [BrigadeNum0] [BrigadeNum1] [BrigadeNum2] [BrigadeType] [Scale] -->
   <DMS_LegacyFaction.rulePack.rulesStrings>
-    <li>r_name-&gt;[AdjPrefix] de la [BrigadeNum0][BrigadeNum1][BrigadeNum2] [BrigadeType] [Scale]</li>
+    <li>r_name-&gt;[AdjPrefix] de la [BrigadeNum0][BrigadeNum1][BrigadeNum2] [Scale] [BrigadeType]</li>
     <li>AdjPrefix-&gt;Héritages</li>
     <li>AdjPrefix-&gt;Vestiges</li>
     <li>AdjPrefix-&gt;Dernières volontés</li>
@@ -59,8 +59,8 @@
     <li>BrigadeType-&gt;logistique</li>
     <li>Scale-&gt;équipe</li>
     <li>Scale-&gt;escouade</li>
-    <li>Scale-&gt;peloton</li>
-    <li>Scale-&gt;groupe</li>
+    <li>Scale-&gt;section</li>
+    <li>Scale-&gt;unité</li>
     <li>BrigadeNum0-&gt;1</li>
     <li>BrigadeNum0-&gt;2</li>
     <li>BrigadeNum0-&gt;3</li>
@@ -81,7 +81,7 @@
     <li>BrigadeNum1-&gt;8</li>
     <li>BrigadeNum1-&gt;9</li>
     <li>BrigadeNum2-&gt;0e</li>
-    <li>BrigadeNum2-&gt;1re</li>
+    <li>BrigadeNum2-&gt;1e</li>
     <li>BrigadeNum2-&gt;2e</li>
     <li>BrigadeNum2-&gt;3e</li>
     <li>BrigadeNum2-&gt;4e</li>
@@ -158,7 +158,7 @@
     <li>BrigadeNum1-&gt;8</li>
     <li>BrigadeNum1-&gt;9</li>
     <li>BrigadeNum2-&gt;0e</li>
-    <li>BrigadeNum2-&gt;1re</li>
+    <li>BrigadeNum2-&gt;1e</li>
     <li>BrigadeNum2-&gt;2e</li>
     <li>BrigadeNum2-&gt;3e</li>
     <li>BrigadeNum2-&gt;4e</li>

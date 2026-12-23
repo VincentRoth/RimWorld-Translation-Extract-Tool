@@ -353,7 +353,7 @@
    -->
   <!-- Conserver tels quels : [INITIATOR_nameDef] [RECIPIENT_nameDef] [TalkTopicAny] [gesture_desc] [topic_and_reaction] [INITIATOR_possessive] [INITIATOR_objective] [RECIPIENT_possessive] [topic_question] [question_reaction] [INITIATOR_pronoun] [RECIPIENT_pronoun] [topic_confession] [subtopic_confession_admiration] [confession_admiration] [confession_admiration_reaction] [RECIPIENT_objective] [subtopic_confession_fear] [confession_fear] [confession_fear_reaction] [subtopic_confession_mistake] [confession_mistake_lesson] [confession_mistake_lesson_reaction] [confession_mistake_reflection] [confession_mistake_reflection_reaction] [topic_sharing] [sharing_reaction] [topic_children] [subtopic_children_concern] [subtopic_children_dreaming] [children_concern] [children_concern_reaction] [children_dreaming] [children_dreaming_reaction] -->
   <RomanceOnTheRim_Interaction_PillowTalk.logRulesInitiator.rulesStrings>
-    <li>r_interaction(p=0.5)-&gt;[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont discuté sur l'oreiller de [TalkTopicAny].</li>
+    <li>r_interaction(p=0.5)-&gt;[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont discuté sur l'oreiller [TalkTopicAny].</li>
     <li>r_interaction(p=1.5)-&gt;[gesture_desc]. [topic_and_reaction].</li>
     <li>gesture_desc-&gt;[INITIATOR_nameDef] a passé un bras autour de [RECIPIENT_nameDef]</li>
     <li>gesture_desc-&gt;[INITIATOR_nameDef] a posé la tête contre [RECIPIENT_nameDef]</li>
@@ -701,7 +701,7 @@
     <li>night_object-&gt;les braises rougeoyantes de leur feu de camp</li>
     <li>night_object-&gt;les ombres mystérieuses projetées par la lune</li>
     <li>night_object-&gt;des chouettes en vol</li>
-    <li>day_desc(p=1.5)-&gt;en bavardant de [TalkTopicAny]</li>
+    <li>day_desc(p=1.5)-&gt;en bavardant [TalkTopicAny]</li>
     <li>day_desc-&gt;tandis qu'une brise fraîche leur caressait les cheveux</li>
     <li>day_desc-&gt;tandis que le soleil les réchauffait doucement</li>
     <li>day_desc-&gt;tandis que le soleil teintait les nuages de rose</li>
@@ -716,7 +716,7 @@
     <li>day_desc-&gt;tandis que la lumière se diffractait dans la rosée du matin</li>
     <li>day_desc-&gt;leurs rires résonnant sous l'immensité bleue</li>
     <li>day_desc-&gt;en cherchant des formes dans les nuages, joueurs comme des enfants</li>
-    <li>night_desc(p=1.5)-&gt;en bavardant de [TalkTopicLight]</li>
+    <li>night_desc(p=1.5)-&gt;en bavardant [TalkTopicLight]</li>
     <li>night_desc-&gt;en commérant sur les amours des autres colons</li>
     <li>night_desc-&gt;en se racontant les légendes des constellations</li>
     <li>night_desc-&gt;en évoquant les possibilités infinies de leur avenir commun</li>

@@ -99,7 +99,7 @@
     <li>OpeningSubject(HasAdjective==false)-&gt;[MonsterName]</li>
     <li>r_opening(SentenceForm==AttributeScientific)-&gt;Les chercheurs qui étudient [OpeningSubject] s'accordent à dire que [AttributeScientific]</li>
     <li>r_opening(SentenceForm==AttributeScientific)-&gt;Les études sur [OpeningSubject] suggèrent que [AttributeScientific]</li>
-    <li>r_opening(SentenceForm==AttributeScientific)-&gt;Un examen attentif de [OpeningSubject] montre que [AttributeScientific]</li>
+    <li>r_opening(SentenceForm==AttributeScientific)-&gt;Un examen attentif {replace: de [OpeningSubject]; "de le "-"du "} montre que [AttributeScientific]</li>
     <li>r_opening(SentenceForm==AttributeWitness)-&gt;Selon ceux qui ont croisé [OpeningSubject], [AttributeWitness]</li>
     <li>r_opening(SentenceForm==AttributeWitness)-&gt;Selon les survivants d'une rencontre avec [OpeningSubject], [AttributeWitness]</li>
     <li>r_opening(SentenceForm==AttributeWitness)-&gt;Selon les témoins qui ont vu [OpeningSubject], [AttributeWitness]</li>

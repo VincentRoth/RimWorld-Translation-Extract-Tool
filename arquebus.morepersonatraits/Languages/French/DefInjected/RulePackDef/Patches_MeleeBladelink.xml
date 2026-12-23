@@ -217,17 +217,18 @@
     <li>noun-&gt;la guerre</li>
     <li>noun-&gt;silence</li>
     <li>noun-&gt;dette</li>
-    <li>verber-&gt;gardien</li>
-    <li>verber-&gt;porteur</li>
-    <li>verber-&gt;expéditeur</li>
-    <li>verber-&gt;donneur</li>
-    <li>verber-&gt;faiseur</li>
-    <li>verber-&gt;broyeur</li>
-    <li>verber-&gt;briseur</li>
-    <li>verber-&gt;démolisseur</li>
-    <li>verber-&gt;coup</li>
-    <li>verber-&gt;connaisseur</li>
-    <li>verber-&gt;chargé</li>
+    <li>verberM-&gt;gardien</li>
+    <li>verberM-&gt;porteur</li>
+    <li>verberM-&gt;expéditeur</li>
+    <li>verberM-&gt;donneur</li>
+    <li>verberM-&gt;faiseur</li>
+    <li>verberM-&gt;broyeur</li>
+    <li>verberM-&gt;briseur</li>
+    <li>verberM-&gt;démolisseur</li>
+    <li>verberM-&gt;coup</li>
+    <li>verberM-&gt;connaisseur</li>
+    <li>verberM-&gt;chargé</li>
+    <li>verber(p=36)-&gt;[verberM]</li>
     <li>beginSyl-&gt;Vi</li>
     <li>beginSyl-&gt;Na</li>
     <li>beginSyl-&gt;Lo</li>
@@ -252,7 +253,7 @@
     <li>r_weapon_name(p=3)-&gt;[noun] et [noun]</li>
     <li>r_weapon_name(p=2)-&gt;[noun] de [noun]</li>
     <li>r_weapon_name(p=2)-&gt;[verber] de [noun]</li>
-    <li>r_weapon_name(p=2)-&gt;[noun] du [verber]</li>
+    <li>r_weapon_name(p=2)-&gt;[noun] {replace: de le [verberM]; "de le a"-"de l'a"; "de le e"-"de l'e"; "de le o"-"de l'o"; "de le "-"du "}</li>
     <li>r_weapon_name(p=1)-&gt;[noun] de [NamePerson]</li>
     <li>noun-&gt;nuit</li>
     <li>noun-&gt;ombre</li>
@@ -347,33 +348,33 @@
     <li>noun-&gt;caprice</li>
     <li>noun-&gt;vertu</li>
     <li>noun-&gt;muse</li>
-    <li>verber-&gt;père</li>
-    <li>verber-&gt;mangeur</li>
-    <li>verber-&gt;déchireur</li>
-    <li>verber-&gt;fléau</li>
+    <li>verberM-&gt;père</li>
+    <li>verberM-&gt;mangeur</li>
+    <li>verberM-&gt;déchireur</li>
+    <li>verberM-&gt;fléau</li>
     <li>verber-&gt;griffe</li>
-    <li>verber-&gt;rugissement</li>
-    <li>verber-&gt;assaillant</li>
-    <li>verber-&gt;orateur</li>
-    <li>verber-&gt;déferleur</li>
+    <li>verberM-&gt;rugissement</li>
+    <li>verberM-&gt;assaillant</li>
+    <li>verberM-&gt;orateur</li>
+    <li>verberM-&gt;déferleur</li>
     <li>verber-&gt;lueur</li>
-    <li>verber-&gt;propagateur</li>
-    <li>verber-&gt;saisisseur</li>
-    <li>verber-&gt;défi</li>
-    <li>verber-&gt;leurre</li>
-    <li>verber-&gt;vengeur</li>
-    <li>verber-&gt;fractureur</li>
-    <li>verber-&gt;chercheur</li>
-    <li>verber-&gt;dévoreur</li>
-    <li>verber-&gt;guetteur</li>
-    <li>verber-&gt;fendeur</li>
-    <li>verber-&gt;façonneur</li>
-    <li>verber-&gt;surchargeur</li>
-    <li>verber-&gt;traître</li>
-    <li>verber-&gt;marteau</li>
-    <li>verber-&gt;lancier</li>
-    <li>verber-&gt;empaleur</li>
-    <li>verber-&gt;sauteur</li>
+    <li>verberM-&gt;propagateur</li>
+    <li>verberM-&gt;saisisseur</li>
+    <li>verberM-&gt;défi</li>
+    <li>verberM-&gt;leurre</li>
+    <li>verberM-&gt;vengeur</li>
+    <li>verberM-&gt;fractureur</li>
+    <li>verberM-&gt;chercheur</li>
+    <li>verberM-&gt;dévoreur</li>
+    <li>verberM-&gt;guetteur</li>
+    <li>verberM-&gt;fendeur</li>
+    <li>verberM-&gt;façonneur</li>
+    <li>verberM-&gt;surchargeur</li>
+    <li>verberM-&gt;traître</li>
+    <li>verberM-&gt;marteau</li>
+    <li>verberM-&gt;lancier</li>
+    <li>verberM-&gt;empaleur</li>
+    <li>verberM-&gt;sauteur</li>
     <li>beginSyl-&gt;Syl</li>
     <li>beginSyl-&gt;Ex</li>
     <li>middleSyl-&gt;ca</li>

@@ -19,19 +19,19 @@
   <!-- Conserver tels quels : [INITIATOR_nameDef] [spokeof] [speechtopic] -->
   <!-- FR du jeu de base : r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic]. | speechtopic->des arbres et des gens | speechtopic->des arbres et de leurs pouvoirs psychiques | speechtopic->des dryades | speechtopic->du cycle de vie des Gauranlen | speechtopic->de la présence spirituelle des arbres Gauranlen | speechtopic->de la dendropathie psychique | speechtopic->de combien les dryades sont mignonnes | speechtopic->de la noblesse des dryades | speechtopic->de l'âge des arbres | speechtopic->du rôle de l'humanité sous les arbres | speechtopic->de la vie végétale et de l'éternité | speechtopic->de la connexion avec la nature -->
   <Speech_TreeConnection.logRulesInitiator.rulesStrings>
-    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
-    <li>speechtopic-&gt;des arbres et des hommes</li>
-    <li>speechtopic-&gt;des arbres et des pouvoirs psychiques</li>
-    <li>speechtopic-&gt;des dryades</li>
-    <li>speechtopic-&gt;du cycle de vie du nexus anima</li>
-    <li>speechtopic-&gt;de la présence spirituelle des arbres nexus anima</li>
-    <li>speechtopic-&gt;de la dendropathie psychique</li>
-    <li>speechtopic-&gt;de la mignonnerie des dryades</li>
-    <li>speechtopic-&gt;de la noblesse des dryades</li>
-    <li>speechtopic-&gt;de l'âge des arbres</li>
-    <li>speechtopic-&gt;du rôle de l'humanité sous les arbres</li>
-    <li>speechtopic-&gt;de la vie végétale et de l'éternité</li>
-    <li>speechtopic-&gt;de la communion avec la nature</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] {replace: [spokeof] [speechtopic]; "de le "-"du "}.</li>
+    <li>speechtopic-&gt;les liens entre les arbres et les hommes</li>
+    <li>speechtopic-&gt;les pouvoirs psychiques des arbres</li>
+    <li>speechtopic-&gt;les dryades</li>
+    <li>speechtopic-&gt;le cycle de vie du nexus anima</li>
+    <li>speechtopic-&gt;la présence spirituelle des arbres nexus anima</li>
+    <li>speechtopic-&gt;la dendropathie psychique</li>
+    <li>speechtopic-&gt;la mignonnerie des dryades</li>
+    <li>speechtopic-&gt;la noblesse des dryades</li>
+    <li>speechtopic-&gt;l'âge des arbres</li>
+    <li>speechtopic-&gt;le rôle de l'humanité sous les arbres</li>
+    <li>speechtopic-&gt;la vie végétale et l'éternité</li>
+    <li>speechtopic-&gt;la communion avec la nature</li>
   </Speech_TreeConnection.logRulesInitiator.rulesStrings>
 
 </LanguageData>

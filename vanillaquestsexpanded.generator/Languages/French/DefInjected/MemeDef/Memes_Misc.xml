@@ -118,7 +118,7 @@
     <li>intro(tag=meme_Technophobic)-&gt;Les [memberNamePlural] se rassemblèrent dans l'ombre de [place_name], un lieu épargné par les machines, et se vouèrent à la voie de la simplicité et de l'équilibre.</li>
     <li>conflict(tag=meme_Technophobic)-&gt;Un cruel [foeLeader] voulut répandre les machines sur les terres sacrées des [memberNamePlural], déclenchant une lutte désespérée pour la survie.</li>
     <li>founderJoin(tag=meme_Technophobic)-&gt;Un [place_job] du nom de [founderName] mena la charge contre les [foeSoldiers], armé seulement d'outils de la terre et de la force de ses fidèles.</li>
-    <li>victory(tag=meme_Technophobic)-&gt;[founderName] rallia les [memberNamePlural] pour détruire les usines du [foeLeader], purifiant la terre des machines et rétablissant l'harmonie.</li>
+    <li>victory(tag=meme_Technophobic)-&gt;[founderName] rallia les [memberNamePlural] pour détruire les usines {replace: de le [foeLeader]; "de le a"-"de l'a"; "de le hy"-"de l'hy"; "de le "-"du "}, purifiant la terre des machines et rétablissant l'harmonie.</li>
     <li>setup(tag=meme_Technophobic)-&gt;[founderName] vit s'effondrer une société bâtie sur les machines et jura d'empêcher l'humanité de répéter ses erreurs.</li>
     <li>story(uses=1,tag=meme_Technophobic)-&gt;[founderName] réunit des esprits semblables et leur apprit à rejeter la technologie pour embrasser une vie autonome en harmonie avec la nature.</li>
     <li>lessonIntro(tag=meme_Technophobic)-&gt;Les anciens m'ont enseigné une vérité qui a traversé les âges :</li>

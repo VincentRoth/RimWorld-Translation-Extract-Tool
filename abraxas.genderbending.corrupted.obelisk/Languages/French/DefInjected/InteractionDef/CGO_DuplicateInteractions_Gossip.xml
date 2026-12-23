@@ -31,10 +31,10 @@
    -->
   <!-- Conserver tels quels : [INITIATOR_nameDef] [RECIPIENT_nameDef] [INITIATOR_possessive] [INITIATOR_objective] -->
   <GCO_DuplicateLoverGossip.logRulesInitiator.rulesStrings>
-    <li>r_logentry-&gt;[INITIATOR_nameDef] a confié avec enthousiasme à [RECIPIENT_nameDef] être amoureux{INITIATOR_gender ? : se} de son propre clone.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a confié avec enthousiasme à [RECIPIENT_nameDef] être {INITIATOR_gender ? amoureux : amoureuse} de son propre clone.</li>
     <li>r_logentry-&gt;[INITIATOR_nameDef] a plaisanté avec [RECIPIENT_nameDef] sur le fait d'être son propre genre.</li>
     <li>r_logentry-&gt;[INITIATOR_nameDef] a défendu sa relation avec son clone devant [RECIPIENT_nameDef].</li>
-    <li>r_logentry-&gt;[INITIATOR_nameDef] a dit à [RECIPIENT_nameDef] que personne ne [INITIATOR_objective] comprend comme son partenaire.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a dit à [RECIPIENT_nameDef] que personne ne {INITIATOR_gender ? le : la} comprend comme son partenaire.</li>
   </GCO_DuplicateLoverGossip.logRulesInitiator.rulesStrings>
 
 </LanguageData>
