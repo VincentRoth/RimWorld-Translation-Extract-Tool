@@ -2,131 +2,131 @@
 <LanguageData>
 
   <!-- EN: Parry! -->
-  <TM_GolemParryText>TODO</TM_GolemParryText>
+  <TM_GolemParryText>Parade !</TM_GolemParryText>
 
   <!-- EN: Counter! -->
-  <TM_GolemCounterText>TODO</TM_GolemCounterText>
+  <TM_GolemCounterText>Contre !</TM_GolemCounterText>
 
   <!-- EN: Golem energy -->
   <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
-  <TM_GolemEnergyBar>TODO</TM_GolemEnergyBar>
+  <TM_GolemEnergyBar>Énergie du golem</TM_GolemEnergyBar>
 
   <!-- EN: Current golem energy. The white line is its rest threshold ({0}): below it the golem goes back to its workstation to recharge. -->
   <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
   <!-- Conserver tels quels : {0} -->
-  <TM_GolemEnergyBarDesc>TODO</TM_GolemEnergyBarDesc>
+  <TM_GolemEnergyBarDesc>Énergie actuelle du golem. La ligne blanche marque son seuil de repos ({0}) : en dessous, il retourne se recharger à sa station.</TM_GolemEnergyBarDesc>
 
   <!-- EN: Rest when idle -->
   <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
-  <TM_GolemRestIdle>TODO</TM_GolemRestIdle>
+  <TM_GolemRestIdle>Repos si inactif</TM_GolemRestIdle>
 
   <!-- EN: The golem sleeps in its workstation and recharges whenever nothing needs it, and never stays up to work.\n\nIt wakes when:\n- its golemancer is drafted (needs "follows master" and "only when drafted"),\n- its golemancer forms a caravan on this map (it then joins that caravan),\n- an enemy comes inside its threat range.\n\nIt goes back to sleep after 10 seconds with none of these. Turning this on also turns off "wake when charged". -->
   <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
-  <TM_GolemRestIdleDesc>TODO</TM_GolemRestIdleDesc>
+  <TM_GolemRestIdleDesc>Le golem dort dans sa station et se recharge dès que rien ne le réclame ; il ne reste jamais éveillé pour travailler.\n\nIl s'éveille quand :\n- son golémancien est mobilisé (nécessite « suivre le maître » et « si mobilisé »),\n- son golémancien forme une caravane sur cette carte (il la rejoint alors),\n- un ennemi entre dans sa portée de menace.\n\nSans cela, il se rendort après 10 secondes. Activer cette option désactive aussi « éveil une fois chargé ».</TM_GolemRestIdleDesc>
 
   <!-- EN: {0} is resting here. A sleeping golem is left behind when a caravan leaves: draft its golemancer to wake it before reforming the caravan. -->
   <!-- Conserver tels quels : {0} -->
-  <TM_GolemRestAway>TODO</TM_GolemRestAway>
+  <TM_GolemRestAway>{0} se repose ici. Un golem endormi reste sur place au départ d'une caravane : mobilisez son golémancien pour l'éveiller avant de reformer la caravane.</TM_GolemRestAway>
 
   <!-- EN: {0} sleeping golem(s) woke up to join the caravan. Those you don't take go back to sleep. -->
   <!-- Conserver tels quels : {0} -->
-  <TM_GolemCaravanWoke>TODO</TM_GolemCaravanWoke>
+  <TM_GolemCaravanWoke>Golems endormis éveillés pour rejoindre la caravane : {0}. Ceux que vous n'emmenez pas se rendorment.</TM_GolemCaravanWoke>
 
   <!-- EN: The forming caravan is waiting for {0}, which is dormant in its workstation (low energy). Wake it or remove it from the caravan. -->
   <!-- Conserver tels quels : {0} -->
-  <TM_GolemCaravanWaitingDormant>TODO</TM_GolemCaravanWaitingDormant>
+  <TM_GolemCaravanWaitingDormant>La caravane en formation attend {0}, dormant dans sa station (énergie faible). Éveillez ce golem ou retirez-le de la caravane.</TM_GolemCaravanWaitingDormant>
 
   <!-- EN: Energy core installed: regeneration x{0}, capacity x{1} -->
   <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} {1} -->
-  <TM_EnergyCoreInstalled>TODO</TM_EnergyCoreInstalled>
+  <TM_EnergyCoreInstalled>Noyau d'énergie installé : régénération x{0}, capacité x{1}</TM_EnergyCoreInstalled>
 
   <!-- EN: Energy core installed in {0}. -->
   <!-- Contexte: Message affiché en haut à gauche -->
   <!-- Conserver tels quels : {0} -->
-  <TM_EnergyCoreInstalledMsg>TODO</TM_EnergyCoreInstalledMsg>
+  <TM_EnergyCoreInstalledMsg>Noyau d'énergie installé : {0}.</TM_EnergyCoreInstalledMsg>
 
   <!-- EN: A {0} was carved on {1}'s {2}. -->
   <!-- Conserver tels quels : {0} {1} {2} -->
-  <TM_GolemRuneCarved>TODO</TM_GolemRuneCarved>
+  <TM_GolemRuneCarved>Rune gravée ({0}) sur {1}, partie : {2}.</TM_GolemRuneCarved>
 
   <!-- EN: {0} failed to carve a rune on {1}'s {2}: {3} -->
   <!-- Conserver tels quels : {0} {1} {2} {3} -->
-  <TM_GolemRuneFailed>TODO</TM_GolemRuneFailed>
+  <TM_GolemRuneFailed>{0} n'a pas réussi à graver une rune sur {1}, partie : {2}. {3}</TM_GolemRuneFailed>
 
   <!-- EN: Needs a golemancer who knows Rune Carving -->
-  <TM_GolemRuneNeedsCarver>TODO</TM_GolemRuneNeedsCarver>
+  <TM_GolemRuneNeedsCarver>Nécessite un golémancien connaissant la gravure de runes</TM_GolemRuneNeedsCarver>
 
   <!-- EN: no golem is resting in the workstation -->
-  <TM_GolemRuneNoGolem>TODO</TM_GolemRuneNoGolem>
+  <TM_GolemRuneNoGolem>aucun golem ne se repose dans la station</TM_GolemRuneNoGolem>
 
   <!-- EN: {0} has no free part of that kind (or no rune there to scour) -->
   <!-- Conserver tels quels : {0} -->
-  <TM_GolemRuneNoPart>TODO</TM_GolemRuneNoPart>
+  <TM_GolemRuneNoPart>{0} n'a pas de partie libre de ce type (ou aucune rune à effacer)</TM_GolemRuneNoPart>
 
   <!-- EN: Golem rune bill skipped: {0}. Ingredients returned. -->
   <!-- Conserver tels quels : {0} -->
-  <TM_GolemRuneRefund>TODO</TM_GolemRuneRefund>
+  <TM_GolemRuneRefund>Commande de rune ignorée : {0}. Ingrédients rendus.</TM_GolemRuneRefund>
 
   <!-- EN: The rune on {0}'s {1} was scoured away. -->
   <!-- Conserver tels quels : {0} {1} -->
-  <TM_GolemRuneScoured>TODO</TM_GolemRuneScoured>
+  <TM_GolemRuneScoured>La rune de {0} a été effacée, partie : {1}.</TM_GolemRuneScoured>
 
   <!-- EN: {0} stored -->
   <!-- Conserver tels quels : {0} -->
-  <TM_GolemVesselStored>TODO</TM_GolemVesselStored>
+  <TM_GolemVesselStored>En réserve : {0}</TM_GolemVesselStored>
 
   <!-- EN: Gives back {0}% of the energy the golem spends while awake. -->
   <!-- Contexte: Infobulle | utilisé dans : infobulle -->
   <!-- Conserver tels quels : {0} -->
-  <TM_GolemDrawingTip>TODO</TM_GolemDrawingTip>
+  <TM_GolemDrawingTip>Rend {0} % de l'énergie dépensée par le golem à l'état d'éveil.</TM_GolemDrawingTip>
 
   <!-- EN: Runes: {0} -->
   <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} -->
-  <TM_GolemInspectRunes>TODO</TM_GolemInspectRunes>
+  <TM_GolemInspectRunes>Runes : {0}</TM_GolemInspectRunes>
 
   <!-- EN: Tattoos: {0} -->
   <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} -->
-  <TM_GolemInspectTattoos>TODO</TM_GolemInspectTattoos>
+  <TM_GolemInspectTattoos>Tatouages : {0}</TM_GolemInspectTattoos>
 
   <!-- EN: Golem recharge on this map: +{0}% -->
   <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} -->
-  <TM_ConcentratorActive>TODO</TM_ConcentratorActive>
+  <TM_ConcentratorActive>Recharge des golems sur cette carte : +{0} %</TM_ConcentratorActive>
 
   <!-- EN: Inactive: only {0} concentrators work on one map. -->
   <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} -->
-  <TM_ConcentratorInactive>TODO</TM_ConcentratorInactive>
+  <TM_ConcentratorInactive>Inactif : seuls {0} concentrateurs fonctionnent sur une même carte.</TM_ConcentratorInactive>
 
   <!-- EN: The magic sphere is now attuned to {0}. -->
   <!-- Conserver tels quels : {0} -->
-  <TM_SphereAttuned>TODO</TM_SphereAttuned>
+  <TM_SphereAttuned>La sphère magique est désormais harmonisée : {0}.</TM_SphereAttuned>
 
   <!-- EN: Element: {0} -->
   <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} -->
-  <TM_SphereElementInspect>TODO</TM_SphereElementInspect>
+  <TM_SphereElementInspect>Élément : {0}</TM_SphereElementInspect>
 
   <!-- EN: arcane -->
-  <TM_SphereElement_Arcane>TODO</TM_SphereElement_Arcane>
+  <TM_SphereElement_Arcane>arcanique</TM_SphereElement_Arcane>
 
   <!-- EN: death -->
-  <TM_SphereElement_Death>TODO</TM_SphereElement_Death>
+  <TM_SphereElement_Death>mort</TM_SphereElement_Death>
 
   <!-- EN: earth -->
-  <TM_SphereElement_Earth>TODO</TM_SphereElement_Earth>
+  <TM_SphereElement_Earth>terre</TM_SphereElement_Earth>
 
   <!-- EN: fire -->
-  <TM_SphereElement_Fire>TODO</TM_SphereElement_Fire>
+  <TM_SphereElement_Fire>feu</TM_SphereElement_Fire>
 
   <!-- EN: ice -->
-  <TM_SphereElement_Ice>TODO</TM_SphereElement_Ice>
+  <TM_SphereElement_Ice>glace</TM_SphereElement_Ice>
 
   <!-- EN: lightning -->
-  <TM_SphereElement_Lightning>TODO</TM_SphereElement_Lightning>
+  <TM_SphereElement_Lightning>foudre</TM_SphereElement_Lightning>
 
   <!-- EN: Hold fire -->
   <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
@@ -135,44 +135,44 @@
 
   <!-- EN: Stop the magic sphere from casting bolts on its own. An ice sphere still puts out fires. -->
   <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
-  <TM_SphereHoldFireDesc>TODO</TM_SphereHoldFireDesc>
+  <TM_SphereHoldFireDesc>Empêche la sphère magique de lancer des traits d'elle-même. Une sphère de glace éteint toujours les feux.</TM_SphereHoldFireDesc>
 
   <!-- EN: holding fire -->
   <!-- Contexte: utilisé dans : texte d'inspection -->
-  <TM_SphereHoldingFire>TODO</TM_SphereHoldingFire>
+  <TM_SphereHoldingFire>tir suspendu</TM_SphereHoldingFire>
 
   <!-- EN: Pylon: charging golems within {0} cells (gave {1} energy last pulse) -->
   <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} {1} -->
-  <TM_CrabPylonInspect>TODO</TM_CrabPylonInspect>
+  <TM_CrabPylonInspect>Pylône : recharge les golems à moins de {0} cases (dernière impulsion : {1} d'énergie)</TM_CrabPylonInspect>
 
   <!-- EN: Ward: {0} per shot, strikes every {1} s, {2} cells -->
   <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} {1} {2} -->
-  <TM_WardInspect>TODO</TM_WardInspect>
+  <TM_WardInspect>Protection : {0} par tir, frappe toutes les {1} s, {2} cases</TM_WardInspect>
 
   <!-- EN: Shots stopped: {0} -->
   <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} -->
-  <TM_WardCount>TODO</TM_WardCount>
+  <TM_WardCount>Tirs arrêtés : {0}</TM_WardCount>
 
   <!-- EN: Mana: {0}% per {1} s to each mage within {2} cells, {3} energy per 1%. Given so far: {4}% -->
   <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} {1} {2} {3} {4} -->
-  <TM_ManaSphereInspect>TODO</TM_ManaSphereInspect>
+  <TM_ManaSphereInspect>Mana : {0} % toutes les {1} s à chaque mage à moins de {2} cases, {3} d'énergie par 1 %. Donné jusqu'ici : {4} %</TM_ManaSphereInspect>
 
   <!-- EN: Enchant {0} with {1} -->
   <!-- Contexte: utilisé dans : menu contextuel -->
   <!-- Conserver tels quels : {0} {1} -->
-  <TM_GolemEnchantGolem>TODO</TM_GolemEnchantGolem>
+  <TM_GolemEnchantGolem>Enchanter {0} avec {1}</TM_GolemEnchantGolem>
 
   <!-- EN: golem is awake or not built yet -->
   <!-- Contexte: utilisé dans : menu contextuel -->
-  <TM_GolemEnchantNoGolem>TODO</TM_GolemEnchantNoGolem>
+  <TM_GolemEnchantNoGolem>le golem est éveillé ou pas encore construit</TM_GolemEnchantNoGolem>
 
   <!-- EN: needs at least 50% mana -->
   <!-- Contexte: utilisé dans : menu contextuel -->
-  <TM_GolemEnchantNeedMana>TODO</TM_GolemEnchantNeedMana>
+  <TM_GolemEnchantNeedMana>nécessite au moins 50 % de mana</TM_GolemEnchantNeedMana>
 
   <!-- EN: replaces {0} -->
   <!-- Contexte: utilisé dans : menu contextuel -->
@@ -182,148 +182,148 @@
 
   <!-- EN: {0} is enchanted: {1} ({2}). -->
   <!-- Conserver tels quels : {0} {1} {2} -->
-  <TM_GolemEnchantDone>TODO</TM_GolemEnchantDone>
+  <TM_GolemEnchantDone>{0} est sous enchantement : {1} ({2}).</TM_GolemEnchantDone>
 
   <!-- EN: Enchanted: {0} ({1}) -->
   <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} {1} -->
-  <TM_GolemEnchantInspect>TODO</TM_GolemEnchantInspect>
+  <TM_GolemEnchantInspect>Enchantement : {0} ({1})</TM_GolemEnchantInspect>
 
   <!-- EN: minor -->
-  <TM_GolemEnchantTier1>TODO</TM_GolemEnchantTier1>
+  <TM_GolemEnchantTier1>mineur</TM_GolemEnchantTier1>
 
   <!-- EN: normal -->
-  <TM_GolemEnchantTier2>TODO</TM_GolemEnchantTier2>
+  <TM_GolemEnchantTier2>normal</TM_GolemEnchantTier2>
 
   <!-- EN: major -->
-  <TM_GolemEnchantTier3>TODO</TM_GolemEnchantTier3>
+  <TM_GolemEnchantTier3>majeur</TM_GolemEnchantTier3>
 
   <!-- EN: holding (+energy capacity) -->
-  <TM_GolemEnchantEffect_maxMP>TODO</TM_GolemEnchantEffect_maxMP>
+  <TM_GolemEnchantEffect_maxMP>rétention (+capacité d'énergie)</TM_GolemEnchantEffect_maxMP>
 
   <!-- EN: regeneration (+recharge) -->
-  <TM_GolemEnchantEffect_mpRegenRate>TODO</TM_GolemEnchantEffect_mpRegenRate>
+  <TM_GolemEnchantEffect_mpRegenRate>régénération (+recharge)</TM_GolemEnchantEffect_mpRegenRate>
 
   <!-- EN: conservation (-energy use) -->
-  <TM_GolemEnchantEffect_mpCost>TODO</TM_GolemEnchantEffect_mpCost>
+  <TM_GolemEnchantEffect_mpCost>conservation (-énergie consommée)</TM_GolemEnchantEffect_mpCost>
 
   <!-- EN: acceleration (+speed) -->
-  <TM_GolemEnchantEffect_coolDown>TODO</TM_GolemEnchantEffect_coolDown>
+  <TM_GolemEnchantEffect_coolDown>accélération (+vitesse)</TM_GolemEnchantEffect_coolDown>
 
   <!-- EN: arcane damage (+damage) -->
-  <TM_GolemEnchantEffect_arcaneDmg>TODO</TM_GolemEnchantEffect_arcaneDmg>
+  <TM_GolemEnchantEffect_arcaneDmg>dégâts arcaniques (+dégâts)</TM_GolemEnchantEffect_arcaneDmg>
 
   <!-- EN: arcane resistance (-damage taken) -->
-  <TM_GolemEnchantEffect_arcaneRes>TODO</TM_GolemEnchantEffect_arcaneRes>
+  <TM_GolemEnchantEffect_arcaneRes>résistance arcanique (-dégâts subis)</TM_GolemEnchantEffect_arcaneRes>
 
   <!-- EN: wisdom (+ability duration) -->
-  <TM_GolemEnchantEffect_xpGain>TODO</TM_GolemEnchantEffect_xpGain>
+  <TM_GolemEnchantEffect_xpGain>sagesse (+durée des capacités)</TM_GolemEnchantEffect_xpGain>
 
   <!-- EN: +{0} magic -->
   <!-- Conserver tels quels : {0} -->
-  <TM_ArcaneBrandBonus>TODO</TM_ArcaneBrandBonus>
+  <TM_ArcaneBrandBonus>+{0} de magie</TM_ArcaneBrandBonus>
 
   <!-- EN: The crab has no carrier carapace. -->
-  <TM_CarrierNoUpgrade>TODO</TM_CarrierNoUpgrade>
+  <TM_CarrierNoUpgrade>Le crabe n'a pas de carapace de transport.</TM_CarrierNoUpgrade>
 
   <!-- EN: Only your own living sphere golems can join the wing. -->
-  <TM_CarrierNotSphere>TODO</TM_CarrierNotSphere>
+  <TM_CarrierNotSphere>Seules vos propres sphères en vie peuvent rejoindre l'escadrille.</TM_CarrierNotSphere>
 
   <!-- EN: Already in this crab's wing. -->
-  <TM_CarrierAlready>TODO</TM_CarrierAlready>
+  <TM_CarrierAlready>Déjà dans l'escadrille de ce crabe.</TM_CarrierAlready>
 
   <!-- EN: Already in another crab's wing. -->
-  <TM_CarrierOther>TODO</TM_CarrierOther>
+  <TM_CarrierOther>Déjà dans l'escadrille d'un autre crabe.</TM_CarrierOther>
 
   <!-- EN: The wing is full ({0} spheres). -->
   <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <!-- Conserver tels quels : {0} -->
-  <TM_CarrierFull>TODO</TM_CarrierFull>
+  <TM_CarrierFull>L'escadrille est complète ({0} sphères).</TM_CarrierFull>
 
   <!-- EN: Assign sphere -->
   <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
-  <TM_CarrierAssign>TODO</TM_CarrierAssign>
+  <TM_CarrierAssign>Affecter une sphère</TM_CarrierAssign>
 
   <!-- EN: Pick a sphere golem (magic, ward or mana) to join this crab's wing. Up to {0} spheres. -->
   <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
   <!-- Conserver tels quels : {0} -->
-  <TM_CarrierAssignDesc>TODO</TM_CarrierAssignDesc>
+  <TM_CarrierAssignDesc>Choisissez une sphère (magique, de protection ou de mana) pour l'escadrille de ce crabe. Jusqu'à {0} sphères.</TM_CarrierAssignDesc>
 
   <!-- EN: Wing: auto -->
-  <TM_CarrierMode_Auto>TODO</TM_CarrierMode_Auto>
+  <TM_CarrierMode_Auto>Escadrille : auto</TM_CarrierMode_Auto>
 
   <!-- EN: Wing: stay docked -->
-  <TM_CarrierMode_Docked>TODO</TM_CarrierMode_Docked>
+  <TM_CarrierMode_Docked>Escadrille : à bord</TM_CarrierMode_Docked>
 
   <!-- EN: Wing: stay out -->
-  <TM_CarrierMode_Launched>TODO</TM_CarrierMode_Launched>
+  <TM_CarrierMode_Launched>Escadrille : dehors</TM_CarrierMode_Launched>
 
   <!-- EN: Click to cycle. Auto: launch when hostiles are within 28 cells or the crab is hurt, dock after 10 calm seconds. Stay docked: never launch (unless the crab is downed). Stay out: launch now and keep them out. -->
   <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
-  <TM_CarrierModeDesc>TODO</TM_CarrierModeDesc>
+  <TM_CarrierModeDesc>Cliquez pour changer. Auto : décolle si des ennemis sont à moins de 28 cases ou si le crabe est blessé, revient après 10 secondes de calme. À bord : ne décolle jamais (sauf si le crabe est à terre). Dehors : décolle maintenant et ne revient pas.</TM_CarrierModeDesc>
 
   <!-- EN: Release wing -->
   <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
-  <TM_CarrierRelease>TODO</TM_CarrierRelease>
+  <TM_CarrierRelease>Libérer l'escadrille</TM_CarrierRelease>
 
   <!-- EN: Launch all docked spheres and return the whole wing to the golemancer. -->
   <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
-  <TM_CarrierReleaseDesc>TODO</TM_CarrierReleaseDesc>
+  <TM_CarrierReleaseDesc>Fait décoller toutes les sphères à bord et rend l'escadrille entière au golémancien.</TM_CarrierReleaseDesc>
 
   <!-- EN: Carrier: {0} docked, wing {1}/{2} ({3}) -->
   <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} {1} {2} {3} -->
-  <TM_CarrierInspect>TODO</TM_CarrierInspect>
+  <TM_CarrierInspect>Transporteur : {0} à bord, escadrille {1}/{2} ({3})</TM_CarrierInspect>
 
   <!-- EN: Wrecked spheres: {0} (rebuild: {1} stone blocks + {2} silver each) -->
   <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} {1} {2} -->
-  <TM_CarrierWrecks>TODO</TM_CarrierWrecks>
+  <TM_CarrierWrecks>Sphères détruites : {0} (reconstruction : {1} blocs de pierre + {2} d'argent chacune)</TM_CarrierWrecks>
 
   <!-- EN: Wing runes: +{0} sphere damage and attack speed -->
   <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} -->
-  <TM_CarrierRunes>TODO</TM_CarrierRunes>
+  <TM_CarrierRunes>Runes d'ailes : +{0} aux dégâts et à la vitesse d'attaque des sphères</TM_CarrierRunes>
 
   <!-- EN: The crab rebuilt {0}. -->
   <!-- Conserver tels quels : {0} -->
-  <TM_CarrierRebuilt>TODO</TM_CarrierRebuilt>
+  <TM_CarrierRebuilt>Le crabe a reconstruit : {0}.</TM_CarrierRebuilt>
 
   <!-- EN: Assemble sphere -->
   <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
-  <TM_CarrierBuild>TODO</TM_CarrierBuild>
+  <TM_CarrierBuild>Assembler une sphère</TM_CarrierBuild>
 
   <!-- EN: Choose a sphere for the crab to assemble. It gathers the same materials as the art bench into its inventory; the work only advances while its golemancer stands within {0} cells and has the bench's Crafting skill. The dormant sphere appears next to the crab and joins the wing once activated. -->
   <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
   <!-- Conserver tels quels : {0} -->
-  <TM_CarrierBuildDesc>TODO</TM_CarrierBuildDesc>
+  <TM_CarrierBuildDesc>Choisissez une sphère que le crabe assemblera. Il réunit dans son inventaire les mêmes matériaux que la table d'art ; le travail n'avance que si son golémancien est à moins de {0} cases et a le niveau d'artisanat de la table. La sphère dormante apparaît près du crabe et rejoint l'escadrille une fois activée.</TM_CarrierBuildDesc>
 
   <!-- EN: The crab is already assembling a sphere. -->
-  <TM_CarrierBuildBusy>TODO</TM_CarrierBuildBusy>
+  <TM_CarrierBuildBusy>Le crabe assemble déjà une sphère.</TM_CarrierBuildBusy>
 
   <!-- EN: Research not finished. -->
-  <TM_CarrierBuildResearch>TODO</TM_CarrierBuildResearch>
+  <TM_CarrierBuildResearch>Recherche non terminée.</TM_CarrierBuildResearch>
 
   <!-- EN: Cancel assembly -->
   <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
-  <TM_CarrierBuildCancel>TODO</TM_CarrierBuildCancel>
+  <TM_CarrierBuildCancel>Annuler l'assemblage</TM_CarrierBuildCancel>
 
   <!-- EN: Stop assembling the {0}. Gathered materials stay in the crab's inventory. -->
   <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
   <!-- Conserver tels quels : {0} -->
-  <TM_CarrierBuildCancelDesc>TODO</TM_CarrierBuildCancelDesc>
+  <TM_CarrierBuildCancelDesc>Arrête l'assemblage : {0}. Les matériaux réunis restent dans l'inventaire du crabe.</TM_CarrierBuildCancelDesc>
 
   <!-- EN: Sphere assembly cancelled; materials stay in the crab's inventory. -->
-  <TM_CarrierBuildCancelled>TODO</TM_CarrierBuildCancelled>
+  <TM_CarrierBuildCancelled>Assemblage de la sphère annulé ; les matériaux restent dans l'inventaire du crabe.</TM_CarrierBuildCancelled>
 
   <!-- EN: The crab assembled a {0} with {1}'s help. -->
   <!-- Conserver tels quels : {0} {1} -->
-  <TM_CarrierBuilt>TODO</TM_CarrierBuilt>
+  <TM_CarrierBuilt>Le crabe a assemblé : {0}, avec l'aide de {1}.</TM_CarrierBuilt>
 
   <!-- EN: Assembling {0}: {1} ({2}) -->
   <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} {1} {2} -->
-  <TM_CarrierBuildInspect>TODO</TM_CarrierBuildInspect>
+  <TM_CarrierBuildInspect>Assemblage ({0}) : {1} ({2})</TM_CarrierBuildInspect>
 
   <!-- EN: needs {0} -->
   <!-- Contexte: utilisé dans : texte d'inspection -->
@@ -334,28 +334,28 @@
   <!-- EN: golemancer must be within {0} cells -->
   <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} -->
-  <TM_CarrierBuildNeedMaster>TODO</TM_CarrierBuildNeedMaster>
+  <TM_CarrierBuildNeedMaster>le golémancien doit être à moins de {0} cases</TM_CarrierBuildNeedMaster>
 
   <!-- EN: golemancer lacks the Crafting skill -->
   <!-- Contexte: utilisé dans : texte d'inspection -->
-  <TM_CarrierBuildNeedSkill>TODO</TM_CarrierBuildNeedSkill>
+  <TM_CarrierBuildNeedSkill>le golémancien manque de compétence en artisanat</TM_CarrierBuildNeedSkill>
 
   <!-- EN: working -->
   <!-- Contexte: utilisé dans : texte d'inspection -->
-  <TM_CarrierBuildWorking>TODO</TM_CarrierBuildWorking>
+  <TM_CarrierBuildWorking>en cours</TM_CarrierBuildWorking>
 
   <!-- EN: Dormant spheres awaiting activation: {0} -->
   <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} -->
-  <TM_CarrierPending>TODO</TM_CarrierPending>
+  <TM_CarrierPending>Sphères dormantes à activer : {0}</TM_CarrierPending>
 
   <!-- EN: Mana well: {0}% / {1}% stored, {2} cells -->
   <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} {1} {2} -->
-  <TM_ManaWellInspect>TODO</TM_ManaWellInspect>
+  <TM_ManaWellInspect>Puits de mana : {0} % / {1} % stockés, {2} cases</TM_ManaWellInspect>
 
   <!-- EN: {0} sleeping golem(s) woke up to enter the portal. Those you don't take go back to sleep. -->
   <!-- Conserver tels quels : {0} -->
-  <TM_GolemPortalWoke>TODO</TM_GolemPortalWoke>
+  <TM_GolemPortalWoke>Golems endormis éveillés pour entrer dans le portail : {0}. Ceux que vous n'emmenez pas se rendorment.</TM_GolemPortalWoke>
 
 </LanguageData>
