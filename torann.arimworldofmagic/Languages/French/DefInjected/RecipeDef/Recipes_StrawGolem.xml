@@ -4,107 +4,107 @@
   <!-- EN: Part restoration -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <TM_StrawGolem_RepairBlock.label>TODO</TM_StrawGolem_RepairBlock.label>
+  <TM_StrawGolem_RepairBlock.label>remise en état</TM_StrawGolem_RepairBlock.label>
 
   <!-- EN: Replaces missing golem parts that do not require an upgrade. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <TM_StrawGolem_RepairBlock.description>TODO</TM_StrawGolem_RepairBlock.description>
+  <TM_StrawGolem_RepairBlock.description>Remplace les parties manquantes du golem qui ne demandent pas d'amélioration.</TM_StrawGolem_RepairBlock.description>
 
   <!-- EN: crafting golem part -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <TM_StrawGolem_RepairBlock.jobString>TODO</TM_StrawGolem_RepairBlock.jobString>
+  <TM_StrawGolem_RepairBlock.jobString>Fabrique une partie de golem.</TM_StrawGolem_RepairBlock.jobString>
 
   <!-- EN: energy cell -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
-  <TM_StrawGolem_EnergyMax.label>TODO</TM_StrawGolem_EnergyMax.label>
+  <TM_StrawGolem_EnergyMax.label>cellule d'énergie</TM_StrawGolem_EnergyMax.label>
 
   <!-- EN: Creates an energy cell that increases maximum energy by 100 per cell. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <TM_StrawGolem_EnergyMax.description>TODO</TM_StrawGolem_EnergyMax.description>
+  <TM_StrawGolem_EnergyMax.description>Crée une cellule d'énergie qui augmente l'énergie maximale de 100 par cellule.</TM_StrawGolem_EnergyMax.description>
 
   <!-- EN: creating energy cell -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <TM_StrawGolem_EnergyMax.jobString>TODO</TM_StrawGolem_EnergyMax.jobString>
+  <TM_StrawGolem_EnergyMax.jobString>Crée une cellule d'énergie.</TM_StrawGolem_EnergyMax.jobString>
 
   <!-- EN: energy converter -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <TM_StrawGolem_EnergyConverter.label>TODO</TM_StrawGolem_EnergyConverter.label>
+  <TM_StrawGolem_EnergyConverter.label>convertisseur d'énergie</TM_StrawGolem_EnergyConverter.label>
 
   <!-- EN: Increases the efficiency of energy absorbed and used by the golem by 6%. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <TM_StrawGolem_EnergyConverter.description>TODO</TM_StrawGolem_EnergyConverter.description>
+  <TM_StrawGolem_EnergyConverter.description>Augmente de 6 % l'efficacité de l'énergie absorbée et utilisée par le golem.</TM_StrawGolem_EnergyConverter.description>
 
   <!-- EN: constructing energy converter -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <TM_StrawGolem_EnergyConverter.jobString>TODO</TM_StrawGolem_EnergyConverter.jobString>
+  <TM_StrawGolem_EnergyConverter.jobString>Construit un convertisseur d'énergie.</TM_StrawGolem_EnergyConverter.jobString>
 
   <!-- EN: energy generator -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <TM_StrawGolem_EnergyRegen.label>TODO</TM_StrawGolem_EnergyRegen.label>
+  <TM_StrawGolem_EnergyRegen.label>générateur d'énergie</TM_StrawGolem_EnergyRegen.label>
 
   <!-- EN: Increases the energy regeneration rate of the golem by 20%. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <TM_StrawGolem_EnergyRegen.description>TODO</TM_StrawGolem_EnergyRegen.description>
+  <TM_StrawGolem_EnergyRegen.description>Augmente la régénération d'énergie du golem de 20 %.</TM_StrawGolem_EnergyRegen.description>
 
   <!-- EN: constructing energy generator -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <TM_StrawGolem_EnergyRegen.jobString>TODO</TM_StrawGolem_EnergyRegen.jobString>
+  <TM_StrawGolem_EnergyRegen.jobString>Construit un générateur d'énergie.</TM_StrawGolem_EnergyRegen.jobString>
 
   <!-- EN: Armor -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
-  <TM_StrawGolem_Armor.label>TODO</TM_StrawGolem_Armor.label>
+  <TM_StrawGolem_Armor.label>armure</TM_StrawGolem_Armor.label>
 
   <!-- EN: Each upgrade increases the armor of the golem per level [1,2,3]:\nBlunt:	+[6,11,15]%\nSharp:	+[5,9,13]%\nHeat:	+[4,7,10]% -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
   <!-- Conserver tels quels : [1,2,3] [6,11,15] [5,9,13] [4,7,10] -->
-  <TM_StrawGolem_Armor.description>TODO</TM_StrawGolem_Armor.description>
+  <TM_StrawGolem_Armor.description>Chaque amélioration augmente l'armure du golem par niveau [1/2/3] :\nContondant : +[6/11/15] %\nTranchant : +[5/9/13] %\nChaleur : +[4/7/10] %</TM_StrawGolem_Armor.description>
 
   <!-- EN: crafting golem part -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <TM_StrawGolem_Armor.jobString>TODO</TM_StrawGolem_Armor.jobString>
+  <TM_StrawGolem_Armor.jobString>Fabrique une partie de golem.</TM_StrawGolem_Armor.jobString>
 
   <!-- EN: frame tier -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
-  <TM_StrawGolem_LifeStage.label>TODO</TM_StrawGolem_LifeStage.label>
+  <TM_StrawGolem_LifeStage.label>niveau de carcasse</TM_StrawGolem_LifeStage.label>
 
   <!-- EN: Improves and refines the golem's frame each level [1,2,3]:\nMovement:	+[20/30/40]%\nHealth:		+[20/40/50]% -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
   <!-- Conserver tels quels : [1,2,3] [20/30/40] [20/40/50] -->
-  <TM_StrawGolem_LifeStage.description>TODO</TM_StrawGolem_LifeStage.description>
+  <TM_StrawGolem_LifeStage.description>Améliore et affine la carcasse du golem à chaque niveau [1/2/3] :\nMouvement : +[20/30/40] %\nSanté : +[20/40/50] %</TM_StrawGolem_LifeStage.description>
 
   <!-- EN: improving golem frame -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <TM_StrawGolem_LifeStage.jobString>TODO</TM_StrawGolem_LifeStage.jobString>
+  <TM_StrawGolem_LifeStage.jobString>Améliore la carcasse d'un golem.</TM_StrawGolem_LifeStage.jobString>
 
   <!-- EN: Scarecrow -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
-  <TM_StrawGolem_Scarecrow.label>TODO</TM_StrawGolem_Scarecrow.label>
+  <TM_StrawGolem_Scarecrow.label>épouvantail</TM_StrawGolem_Scarecrow.label>
 
   <!-- EN: The straw golem wards off unwanted pests to increase the growing speed of nearby plants. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <TM_StrawGolem_Scarecrow.description>TODO</TM_StrawGolem_Scarecrow.description>
+  <TM_StrawGolem_Scarecrow.description>Le golem de paille éloigne les nuisibles et accélère la croissance des plantes proches.</TM_StrawGolem_Scarecrow.description>
 
   <!-- EN: crafting golem upgrade -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <TM_StrawGolem_Scarecrow.jobString>TODO</TM_StrawGolem_Scarecrow.jobString>
+  <TM_StrawGolem_Scarecrow.jobString>Fabrique une amélioration de golem.</TM_StrawGolem_Scarecrow.jobString>
 
   <!-- EN: Farming -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
-  <TM_StrawGolem_Seed.label>TODO</TM_StrawGolem_Seed.label>
+  <TM_StrawGolem_Seed.label>agriculture</TM_StrawGolem_Seed.label>
 
   <!-- EN: Enhances the farming (plants) skill of the golem by 2. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <TM_StrawGolem_Seed.description>TODO</TM_StrawGolem_Seed.description>
+  <TM_StrawGolem_Seed.description>Améliore de 2 la compétence de culture du golem.</TM_StrawGolem_Seed.description>
 
   <!-- EN: crafting golem upgrade -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <TM_StrawGolem_Seed.jobString>TODO</TM_StrawGolem_Seed.jobString>
+  <TM_StrawGolem_Seed.jobString>Fabrique une amélioration de golem.</TM_StrawGolem_Seed.jobString>
 
 </LanguageData>
