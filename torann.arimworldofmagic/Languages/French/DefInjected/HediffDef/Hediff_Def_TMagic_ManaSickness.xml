@@ -4,11 +4,11 @@
   <!-- EN: mana sickness -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
-  <TM_ManaSickness.label>TODO</TM_ManaSickness.label>
+  <TM_ManaSickness.label>mal du mana</TM_ManaSickness.label>
 
   <!-- EN: Mana sickness affects mages when they have 0 mana and their regeneration is negative. Mana sickness will eventually kill a mage if it is not reversed. Players may evaluate a mage's mana regeneration in the Magic Tab while hovering over the Mana regeneration value to display a tooltip showing contributors affecting mana regeneration. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <TM_ManaSickness.description>TODO</TM_ManaSickness.description>
+  <TM_ManaSickness.description>Le mal du mana touche les mages qui ont 0 de mana et une régénération négative. Il finit par tuer le mage s'il n'est pas inversé. Pour évaluer la régénération de mana d'un mage, survolez sa valeur dans l'onglet Magie : l'infobulle détaille ce qui l'influence.</TM_ManaSickness.description>
 
   <!-- EN: weakened -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
@@ -19,7 +19,7 @@
   <!-- EN: ailing -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <TM_ManaSickness.stages.ailing.label>TODO</TM_ManaSickness.stages.ailing.label>
+  <TM_ManaSickness.stages.ailing.label>souffrant</TM_ManaSickness.stages.ailing.label>
 
   <!-- EN: near death -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
@@ -30,16 +30,16 @@
   <!-- EN: mana sickness -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
-  <TM_ManaSickness.labelNoun>TODO</TM_ManaSickness.labelNoun>
+  <TM_ManaSickness.labelNoun>mal du mana</TM_ManaSickness.labelNoun>
 
   <!-- EN: arcane sickness -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
-  <TM_ArcaneSickness.label>TODO</TM_ArcaneSickness.label>
+  <TM_ArcaneSickness.label>mal arcanique</TM_ArcaneSickness.label>
 
   <!-- EN: A sickness caused by tainted magic. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <TM_ArcaneSickness.description>TODO</TM_ArcaneSickness.description>
+  <TM_ArcaneSickness.description>Une maladie causée par une magie corrompue.</TM_ArcaneSickness.description>
 
   <!-- EN: minor -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
@@ -80,6 +80,6 @@
   <!-- EN: arcane sickness -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
-  <TM_ArcaneSickness.labelNoun>TODO</TM_ArcaneSickness.labelNoun>
+  <TM_ArcaneSickness.labelNoun>mal arcanique</TM_ArcaneSickness.labelNoun>
 
 </LanguageData>
