@@ -517,9 +517,17 @@ public sealed class Extraction
         }
     }
 
+    readonly HashSet<string> unloadable = new();
+
+    /// <summary>False too for a class whose base type is in a missing assembly (A RimWorld of Magic without JecsTools): the game cannot load it either.</summary>
     bool CanRecurse(Type t)
     {
-        if (t.IsPrimitive || t.IsEnum || t.IsPointer) return false;
+        try { if (t.IsPrimitive || t.IsEnum || t.IsPointer) return false; }
+        catch (FileNotFoundException ex)
+        {
+            if (unloadable.Add(t.FullName ?? t.Name)) rep.Warn($"Type ignoré, DLL absente : {t.FullName} ({ex.FileName ?? ex.Message})");
+            return false;
+        }
         if (IsString(t)) return false;
         var ns = t.Namespace ?? "";
         if (ns.StartsWith("System") || ns.StartsWith("UnityEngine")) return false;
