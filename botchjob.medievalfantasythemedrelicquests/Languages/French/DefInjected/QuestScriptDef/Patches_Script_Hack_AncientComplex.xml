@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName(p=6)->The [complexAdj] [complex]</li>
+    <li>questName->The [dig]</li>
+    <li>complexAdj->ancient</li>
+    <li>complexAdj->abandoned</li>
+    <li>complexAdj->decrepit</li>
+    <li>complexAdj->forgotten</li>
+    <li>complex->outpost</li>
+    <li>complex->encampment</li>
+    <li>complex->settlement</li>
+    <li>complex->redoubt</li>
+    <li>dig->dig</li>
+    <li>dig->excavation</li>
+    <li>dig->retrieval</li>
+    <li>dig->recovery</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [complexAdj] [complex] [dig] -->
+  <!-- FR du jeu de base : questName(p=6)->Le [complex] [complexAdj] | questName->L'[dig] | complexAdj->ancien | complexAdj->oublié | complexAdj->poussiéreux | complexAdj->secret | complex->complexe | complex->bâtiment | complex->hangar | dig->antre | dig->excavation -->
+  <AncientComplex_Standard.questNameRules.rulesStrings>
+    <li>questName(p=6)-&gt;[complex] [complexAdj]</li>
+    <li>questName-&gt;[dig]</li>
+    <li>complexAdj-&gt;en ruine</li>
+    <li>complexAdj-&gt;à l'abandon</li>
+    <li>complexAdj-&gt;d'un autre âge</li>
+    <li>complexAdj-&gt;sans nom</li>
+    <li>complex-&gt;l'avant-poste</li>
+    <li>complex-&gt;le campement</li>
+    <li>complex-&gt;la colonie</li>
+    <li>complex-&gt;la redoute</li>
+    <li>dig-&gt;les fouilles</li>
+    <li>dig-&gt;l'excavation</li>
+    <li>dig-&gt;l'exhumation</li>
+    <li>dig-&gt;la récupération</li>
+  </AncientComplex_Standard.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->You've recieved word of an ancient outpost nearby. It is believed to contain ancient texts that may have information about [relic_name].\n\nIf you can break in and decipher the ancient texts inside, you can collect the information.\n\nWatch out - there may be all manner of dangers inside, and other enemies may also be attracted by activity at the location.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [relic_name] -->
+  <!-- FR du jeu de base : questDescription->Vous avez entendu parler d'un ancien complexe à proximité. On dit qu'il contient des informations sur [relic_name].\n\nSi vous pouvez pénétrer dans la structure et pirater les ordinateurs à l'intérieur, vous pourrez collecter des informations.\n\nAttention : il peut y avoir toutes sortes de dangers à l'intérieur, et des ennemis peuvent également être attirés par l'activité au niveau de la structure. -->
+  <AncientComplex_Standard.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Vous avez eu vent d'un ancien avant-poste dans les environs. Il contiendrait des textes anciens où se trouvent peut-être des informations sur cette relique : [relic_name].\n\nSi vous parvenez à y entrer et à déchiffrer les textes, vous pourrez recueillir ces informations.\n\nAttention : toutes sortes de dangers peuvent vous y attendre, et l'activité sur les lieux risque d'attirer d'autres ennemis.</li>
+  </AncientComplex_Standard.questDescriptionRules.rulesStrings>
+
+  <!-- EN: 
+    <li>terminalHackedMessage->Ancient text deciphered. {COUNT} / [terminalCount] complete.</li>
+    <li>allTerminalsHackedMessage->You've deciphered all ancient texts and discovered secret information about [relic_name]! You can now leave.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {COUNT} [terminalCount] [relic_name] -->
+  <!-- FR du jeu de base : terminalHackedMessage->Terminal piraté. {COUNT} / [terminalCount] terminé. | allTerminalsHackedMessage->Vous avez piraté tous les terminaux et découvert des informations secrètes sur [relic_name] ! Vous pouvez maintenant partir. -->
+  <AncientComplex_Standard.questContentRules.rulesStrings>
+    <li>terminalHackedMessage-&gt;Texte ancien déchiffré. {COUNT} / [terminalCount] terminé(s).</li>
+    <li>allTerminalsHackedMessage-&gt;Vous avez déchiffré tous les textes anciens et découvert des informations secrètes sur cette relique : [relic_name] ! Vous pouvez partir.</li>
+  </AncientComplex_Standard.questContentRules.rulesStrings>
+
+</LanguageData>

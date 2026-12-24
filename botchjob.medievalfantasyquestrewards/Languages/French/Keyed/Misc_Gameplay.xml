@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: skill tome ({0}) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- FR du jeu de base : neuro-entraîneur ({0}) -->
+  <SkillNeurotrainerLabel>tome de compétence ({0})</SkillNeurotrainerLabel>
+
+  <!-- EN: Read skill tome to improve knowledge of {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~58 car. (EN: 43) max=58 -->
+  <!-- FR du jeu de base : Utilise un neuro-entraîneur pour apprendre {0} -->
+  <SkillNeurotrainerUseLabel>Lire le tome de compétence pour améliorer ses connaissances en {0}</SkillNeurotrainerUseLabel>
+
+  <!-- EN: An ancient tome written by a master of their craft, it can be read to improve a specific skill. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- FR du jeu de base : Une super-dose à usage unique de mécanites qui forme à une compétence spécifique.\n\nLa dose est administrée par l'orbite de l'œil. Une fois libérées dans le cerveau, les mécanites améliorent rapidement les compétences du sujet dans un domaine spécifique, se transmutant en tissu neuronal selon les besoins. -->
+  <SkillNeurotrainerDescription>Un ancien tome écrit par un maître dans son art. Le lire améliore une compétence précise.</SkillNeurotrainerDescription>
+
+  <!-- EN: {USER_labelShort} used {1} skill tome to go from level {2} to level {3}. -->
+  <!-- Conserver tels quels : {USER_labelShort} {1} {2} {3} -->
+  <!-- FR du jeu de base : {USER_labelShort} a utilisé {1} neuro-entraîneur pour passer du niveau {2} au niveau {3}. -->
+  <SkillNeurotrainerUsed>{USER_labelShort} a utilisé un tome de compétence ({1}) et passe du niveau {2} au niveau {3}.</SkillNeurotrainerUsed>
+
+  <!-- EN: spell tome ({0}) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- FR du jeu de base : entraîneur psychique ({0}) -->
+  <PsycastNeurotrainerLabel>tome de sort ({0})</PsycastNeurotrainerLabel>
+
+  <!-- EN: Read spell tome to learn {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <!-- FR du jeu de base : Utilisez un entraîneur psychique pour apprendre le pouvoir {0} -->
+  <PsycastNeurotrainerUseLabel>Lire le tome de sort pour apprendre : {0}</PsycastNeurotrainerUseLabel>
+
+  <!-- EN: An ancient tome written by a master psycaster, it can be read to learn a specific psycast.\n\nThe tome bears an enchantment to prevent the ancient knowledge from spreading, once read it will crumble to ash.\n\n{PSYCAST_label}\n\n{PSYCASTDESCRIPTION} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {PSYCAST_label} {PSYCASTDESCRIPTION} -->
+  <!-- FR du jeu de base : Une super-dose à usage unique de mécanites qui procure un pouvoir psychique spécifique.\n\nLa dose est administrée à travers l'orbite de l'œil. Une fois libérées dans le cerveau, les mécanites transmettent la connaissance d'une capacité spécifique, se transmutant en tissu neuronal au besoin.\n\n{PSYCAST_label}\n\n{PSYCASTDESCRIPTION} -->
+  <PsycastNeurotrainerDescription>Un ancien tome écrit par un maître psychiste. Le lire permet d'apprendre un pouvoir psychique précis.\n\nIl porte un enchantement qui empêche ce savoir ancien de se répandre : une fois lu, il tombe en cendres.\n\n{PSYCAST_label}\n\n{PSYCASTDESCRIPTION}</PsycastNeurotrainerDescription>
+
+  <!-- EN: {USER_labelShort} used spell tome to learn {1}. -->
+  <!-- Conserver tels quels : {USER_labelShort} {1} -->
+  <!-- FR du jeu de base : {USER_labelShort} a utilisé un neuro-entraîneur pour apprendre le pouvoir {1}. -->
+  <AbilityNeurotrainerUsed>{USER_labelShort} a appris ceci grâce à un tome de sort : {1}.</AbilityNeurotrainerUsed>
+
+  <!-- EN: A person can only bond with one possessed weapon at a time.\n\nTo equip and bond with {WEAPON_labelShort}, {PAWN_nameDef}'s currently bonded weapon {BONDEDWEAPON_labelShort} must first be destroyed. -->
+  <!-- Contexte: Texte de dialogue -->
+  <!-- Conserver tels quels : {WEAPON_labelShort} {PAWN_nameDef} {BONDEDWEAPON_labelShort} -->
+  <!-- FR du jeu de base : Une personne ne peut se lier qu'à une seule arme intelligente à la fois.\n\nPour s'équiper et se lier avec {WEAPON_labelShort}, l'arme actuellement liée a {PAWN_nameDef} {BONDEDWEAPON_labelShort} doit d'abord être détruite. -->
+  <BladelinkAlreadyBondedDialog>Une personne ne peut se lier qu'à une seule arme possédée à la fois.\n\nPour équiper {WEAPON_labelShort} et former un lien, l'arme actuellement liée à {PAWN_nameDef} ({BONDEDWEAPON_labelShort}) doit d'abord être détruite.</BladelinkAlreadyBondedDialog>
+
+  <!-- EN: A shield bubble that will deflect any incoming projectiles. It prevents the wearer from firing out, and can be nullified by lightning damage. -->
+  <!-- Contexte: Infobulle -->
+  <!-- FR du jeu de base : Un bouclier individuel qui tentera d'arrêter les projectiles ou les éclats d'obus entrants. Il empêche le porteur de tirer et s'éteint instantanément s'il est touché par une IEM. -->
+  <ShieldPersonalTip>Une bulle de bouclier qui dévie tous les projectiles. Elle empêche son porteur de tirer vers l'extérieur et peut être annulée par des dégâts de foudre.</ShieldPersonalTip>
+
+  <!-- EN: Deflects {0} every {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- FR du jeu de base : Intercepte {0} tous les {1}. -->
+  <InterceptsProjectilesEvery>Dévie {0} tous les {1}</InterceptsProjectilesEvery>
+
+  <!-- EN: Deflects {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- FR du jeu de base : Intercepte {0}. -->
+  <InterceptsProjectiles>Dévie {0}</InterceptsProjectiles>
+
+</LanguageData>

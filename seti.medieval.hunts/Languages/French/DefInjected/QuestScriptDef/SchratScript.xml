@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Location cleared -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <seti_schratquest.root.nodes.TestDestroyed.node.nodes.Letter.label.slateRef>Lieu nettoyé</seti_schratquest.root.nodes.TestDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The hunt is done. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <seti_schratquest.root.nodes.TestDestroyed.node.nodes.Letter.text.slateRef>La chasse est terminée.</seti_schratquest.root.nodes.TestDestroyed.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: 
+    <li>questDescription -> We have found some angered Schrats, good hunting.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <seti_schratquest.questDescriptionRules.rulesStrings>
+    <li>questDescription -> Nous avons trouvé des schrats en colère. Bonne chasse.</li>
+  </seti_schratquest.questDescriptionRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questName(p=3)->[complexAdj] [complex]</li>
+    <li>questName->[complex]</li>
+    <li>complexAdj->green</li>
+    <li>complexAdj->angry</li>
+    <li>complexAdj->misty</li>
+    <li>complexAdj->dangerous</li>
+    <li>complexAdj->hidden</li>
+    <li>complex->Schrats</li>
+    <li>complex->Schrat's battlefield</li>
+    <li>complex->Schrat's forest</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [complexAdj] [complex] -->
+  <seti_schratquest.questNameRules.rulesStrings>
+    <li>questName(p=3)->[complex] [complexAdj]</li>
+    <li>questName->[complex]</li>
+    <li>complexAdj->verdoyant</li>
+    <li>complexAdj->en colère</li>
+    <li>complexAdj->brumeux</li>
+    <li>complexAdj->dangereux</li>
+    <li>complexAdj->caché</li>
+    <li>complex->repaire de schrats</li>
+    <li>complex->champ de bataille des schrats</li>
+    <li>complex->bois des schrats</li>
+  </seti_schratquest.questNameRules.rulesStrings>
+
+</LanguageData>

@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: You've discovered ancient texts with information about the {0}! -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- FR du jeu de base : Vous avez découvert un ancien terminal avec des informations sur le {0} ! -->
+  <MessageAncientTerminalDiscovered>Vous avez découvert des textes anciens avec des informations sur cette relique : {0} !</MessageAncientTerminalDiscovered>
+
+  <!-- EN: You've discovered secret information about {0}! Get back on the airship to escape. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- FR du jeu de base : Vous avez découvert des informations secrètes sur {0} ! Remontez sur la navette pour la lancer. -->
+  <MessageAncientComplexBackToShuttle>Vous avez découvert des informations secrètes sur cette relique : {0} ! Remontez dans le dirigeable pour vous échapper.</MessageAncientComplexBackToShuttle>
+
+  <!-- EN: An ancient beacon has been activated. Supplies will drop nearby. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- FR du jeu de base : Un ancien satellite de ravitaillement a été activé. Les fournitures tomberont à proximité. -->
+  <MessageAncientSignalActivated>Une ancienne balise a été activée. Des provisions vont être larguées près d'ici.</MessageAncientSignalActivated>
+
+  <!-- EN: {0} from the {1} have detected the beacon and are attacking. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- FR du jeu de base : {0} de {1} ont détecté le signal d'alimentation et attaquent. -->
+  <MessageAncientSignalHostileDetected>Des ennemis ({0}) de cette faction : {1}, ont détecté la balise et attaquent.</MessageAncientSignalHostileDetected>
+
+  <!-- EN: {0} will explode in {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- FR du jeu de base : {0} s'autodétruira dans {1}. -->
+  <SelfDestructCountdown>Explosion ({0}) dans {1}.</SelfDestructCountdown>
+
+  <!-- EN: All guardians are awakening! -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- FR du jeu de base : Tous les systèmes de sécurité s'activent ! -->
+  <MessageAncientAltarThreatsWokenUp>Tous les gardiens se réveillent !</MessageAncientAltarThreatsWokenUp>
+
+  <!-- EN: All guardians are alerted to your presence. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- FR du jeu de base : Tous les systèmes de sécurité sont alertés de votre présence. -->
+  <MessageAncientAltarThreatsAlerted>Tous les gardiens ont détecté votre présence.</MessageAncientAltarThreatsAlerted>
+
+  <!-- EN: Some transport balloons are unreachable. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- FR du jeu de base : Certaines capsules de transport sont inaccessibles. -->
+  <MessageTransporterUnreachable>Certains ballons de transport sont inaccessibles.</MessageTransporterUnreachable>
+
+  <!-- EN: All balloon platforms connected to the selected transport balloons must be adjacent. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- FR du jeu de base : Tous les lanceurs connectés aux capsules de transport sélectionnés doivent être adjacents. -->
+  <MessageTransportersNotAdjacent>Toutes les plateformes reliées aux ballons de transport sélectionnés doivent être adjacentes.</MessageTransportersNotAdjacent>
+
+  <!-- EN: The loading process has been canceled because one of the transport baloons has been destroyed. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- FR du jeu de base : Le processus de chargement a été annulé parce qu'une des capsules de transport a été détruite. -->
+  <MessageTransportersLoadCanceled_TransporterDestroyed>Le chargement a été annulé, car un des ballons de transport a été détruit.</MessageTransportersLoadCanceled_TransporterDestroyed>
+
+  <!-- EN: The loading process has been canceled because the airship has been destroyed. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- FR du jeu de base : Le processus de chargement a été annulé car la navette a été détruite. -->
+  <MessageTransporterSingleLoadCanceled_TransporterDestroyed>Le chargement a été annulé, car le dirigeable a été détruit.</MessageTransporterSingleLoadCanceled_TransporterDestroyed>
+
+  <!-- EN: The loading process has been canceled because one of the  balloon platforms has been destroyed. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- FR du jeu de base : Le processus de chargement a été annulé parce qu'un des lanceurs a été détruit. -->
+  <MessageTransportersLoadCanceled_FuelingPortGiverDeSpawned>Le chargement a été annulé, car une des plateformes de ballon a été détruite.</MessageTransportersLoadCanceled_FuelingPortGiverDeSpawned>
+
+  <!-- EN: Assigned items and people will now be loaded into the transport balloons. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- FR du jeu de base : Vos colons vont maintenant charger les objets désignés dans les capsules de transport. -->
+  <MessageTransportersLoadingProcessStarted>Les objets et personnes assignés vont être chargés dans les ballons de transport.</MessageTransportersLoadingProcessStarted>
+
+  <!-- EN: Assigned items and people will now be loaded into the airship. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- FR du jeu de base : Les objets et les personnes désignés seront désormais chargés dans la capsule de transport. -->
+  <MessageTransporterSingleLoadingProcessStarted>Les objets et personnes assignés vont être chargés dans le dirigeable.</MessageTransporterSingleLoadingProcessStarted>
+
+  <!-- EN: Your transport balloons have arrived. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- FR du jeu de base : Vos capsules de transport sont arrivées. -->
+  <MessageTransportPodsArrived>Vos ballons de transport sont arrivés.</MessageTransportPodsArrived>
+
+  <!-- EN: Your transport balloons have arrived, but since there were no colonists inside, the contents are lost. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- FR du jeu de base : Vos capsules de transport sont arrivées, mais comme il n'y avait pas de colons à l'intérieur, leurs contenus sont perdus. -->
+  <MessageTransportPodsArrivedAndLost>Vos ballons de transport sont arrivés, mais comme il n'y avait aucun colon à bord, leur contenu est perdu.</MessageTransportPodsArrivedAndLost>
+
+  <!-- EN: Your transport balloons have arrived. The contents have been added to {0}. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- FR du jeu de base : Vos capsules de transport sont arrivées. Leurs contenus ont été ajoutés à {0}. -->
+  <MessageTransportPodsArrivedAndAddedToCaravan>Vos ballons de transport sont arrivés. Leur contenu a été ajouté ici : {0}.</MessageTransportPodsArrivedAndAddedToCaravan>
+
+  <!-- EN: Transport balloon loading complete. Launch when ready. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- FR du jeu de base : Vos colons ont fini le chargement des capsules de transport. Lancez-les quand vous le voudrez. -->
+  <MessageFinishedLoadingTransporters>Chargement des ballons de transport terminé. Lancement possible à tout moment.</MessageFinishedLoadingTransporters>
+
+  <!-- EN: Airship is loaded with required cargo and can launch when ready. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <MessageFinishedLoadingTransporterSingle>Le dirigeable a reçu la cargaison requise et peut décoller à tout moment.</MessageFinishedLoadingTransporterSingle>
+
+  <!-- EN: Your {1} can't finish loading the transport balloons because some items or people became unavailable ({2_labelShort}). -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {1} {2_labelShort} -->
+  <!-- FR du jeu de base : Vos {1} ne peuvent pas finir le chargement des capsules de transport car un objet ou un personnage est indisponible ({2_labelShort}). -->
+  <MessageCantLoadMoreIntoTransporters>Le chargement des ballons de transport ne peut pas être terminé ({1}), car des objets ou des personnes ne sont plus disponibles ({2_labelShort}).</MessageCantLoadMoreIntoTransporters>
+
+  <!-- EN: Airship could not land on pad: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- FR du jeu de base : La navette n'a pas pu atterrir sur la plate-forme : {0}. -->
+  <ShuttleBlocked>Le dirigeable n'a pas pu se poser sur la plateforme : {0}</ShuttleBlocked>
+
+  <!-- EN: The airship has arrived. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- FR du jeu de base : La navette est arrivée. -->
+  <MessageShuttleArrived>Le dirigeable est arrivé.</MessageShuttleArrived>
+
+  <!-- EN: The airship arrived, but since there were no colonists inside, the contents were lost. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- FR du jeu de base : La navette est arrivée, mais comme il n'y avait pas de colon à l'intérieur, le contenu a été perdu. -->
+  <MessageShuttleArrivedContentsLost>Le dirigeable est arrivé, mais comme il n'y avait aucun colon à bord, son contenu est perdu.</MessageShuttleArrivedContentsLost>
+
+  <!-- EN: Cannot call airship -->
+  <CannotCallShuttle>Impossible d'appeler un dirigeable</CannotCallShuttle>
+
+</LanguageData>

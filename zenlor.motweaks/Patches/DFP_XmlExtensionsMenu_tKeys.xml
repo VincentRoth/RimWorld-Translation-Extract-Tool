@@ -1,0 +1,364 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (DottedDefs) : clés Keyed des menus XML Extensions dont le defName contient un point. -->
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;MO Tweaks&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_f056f72983</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Generic Medieval mod patches&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_ff6e697e69</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Royalty&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_3d683b83b5</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;Move Piano technology to Medieval&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_673cfb_3dc1ca8e49</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Medieval Overhaul&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_b7cc8a4076</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(text)=&quot;recipe fixes&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_b76a210cad</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Workbench Recipes&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_9c836650ec</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;Include all missing recipes from crafting spot in the workbench&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_673cfb_d418aa54a8</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Smelter/Machining table Recipes&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_5aa0a80778</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;Include all missing recipes from electric smelter and Machining table to the Anvil&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_673cfb_95bbd8cd61</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(text)=&quot;mineshaft&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_00a1bba996</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Add gems to the mineshaft recipes&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_378c38b167</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;The original ancient inhabitants of the dark forest remain asleep&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_673cfb_c0dc3500af</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Work needed to mine gems: {mot-mineshaft-gems-work} (default 1600)&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_d01a8cc8ee</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(text)=&quot;Dark forest&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_2aa874bbcf</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Peaceful Dark forest&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_53973d3ce0</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Harder Dark forest&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_a20e8eb542</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;Increase the spawn rate of Dark forest ancient inhabitants&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_673cfb_1348708607</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(text)=&quot;generic patches&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_69be8d98de</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Dangerous patches&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_40f2145309</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;Run a dangerous destructive patch to replace industrial and spacer components in recipes. Use with care!&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_673cfb_e2fa7cbae5</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Fix wood in all scenarios&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_daa53b5f7a</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;Try to fix all custom and modded scenarios replacing wood planks with raw wood&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_673cfb_e58821457e</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Lag-free lamps and torches&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_ad30408fbd</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;NOTE: please use the new Medieval Overhaul&apos;s settings&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_673cfb_48a4b24c9f</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Mighty Rox produces Milk&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_2d37284ea5</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;The ancient mighty Rox now produces milk at slow rate.&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_673cfb_4e5c5f73c9</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Medieval Overhaul Integrations&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_03eb0eaa81</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Adobe Abode&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_4cd7dae0f6</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Cash Register&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_3065208617</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;Change Components requirement into Basic medieval Components&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_673cfb_bfa0bcc918</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Fortifications - Medieval - Material&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_48acfe8ec8</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;Masonry costs Iron Ingots instead of Steel&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_673cfb_c51dae3380</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Mend And Recycle&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_0f9ff66eee</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;Research is moved to the medieval ages and requires Complex Clothing and Smithing. Mending table requires Basic Medieval Components.&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_673cfb_866ccae88b</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;More Linkables&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_c7b100c637</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;Medieval production facilities are affected by linkables added by More Linkables&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_673cfb_7093b63c3c</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Packed Sand and Dirt&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_70b4a1b9d4</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;Packed sand and dirt for terrains added by Alpha Biomes and Medieval Overhaul&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_673cfb_eff28ede19</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;[SYR] Trait Values&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_3c3ec81965</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;Add points to traits added by Medieval Overhaul&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_673cfb_b6548de99d</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Simple Landfill&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_7d2b0d6a23</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;Move research for simple landfill to Neolithic and Medieval instead of Industrial&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_673cfb_8cca1ad92f</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Windows&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_26d9c28d78</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;Move Windows research to Medieval, changed recipes to using Iron Ingots and Steel Ingots&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_673cfb_cd90801bcc</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Adaptive Primitive Storage&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_99989e1db9</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;Enable recipe changes for some Adaptive Primitive Storage storage solutions. Storage Pit, Log Piles.&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_673cfb_20fb3bfcd6</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Vanilla Expanded&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_7de01dafd0</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Vanilla Expanded: Classical&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_7dbd777bcd</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;Vanilla Expanded: Classical integration Patches. Wood log, Iron ingots replacements and Bronze recipe using Iron Ore.&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_673cfb_420b5afd7e</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(text)=&quot;Vanilla Expanded: Tribals&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_96f8e076ee</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;basics&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_f5ad4938e6</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;research tree&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_bc30a05d5c</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;Add some research prerequisites to storage solutions.&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_673cfb_be7336bea3</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Add Vanilla Psycast Expanded - Biotech Integration to baseline pawns.&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_cfe6686ddf</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Add Psycast aptitude genes to baseliners. (deaf, dull, enhanced and extreme)&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_837ab98316</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Add body type genes for Baseliners (fat, thin, hulk, standard)&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_f409bff34e</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Skin color genes for Baseliners (all melanine hues and other, less common, colors)&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_9aaf0f5fa0</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Ear type genes for Baseliners (just human ears and other questionable choices)&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_d78e7d854d</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;The Profaned psycast integrations&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_b61ad8eea4</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Dubs Bad Hygiene&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_14b7b78bee</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Medieval Irrigation&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_e6a7be04a3</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Medieval Central Heating&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_dd6459aaff</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Medieval Recipes&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_05ab83a859</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;Change Steel to Iron Ingots, Components to Basic medieval Components&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_673cfb_9d28c97149</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;GarlicSauce&apos;s Advanced Deep Drill (continued)&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_560c118af6</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Coal and Gems&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_1553d77517</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;GarlicSauce&apos;s Advanced Deep Drill (Continued) integration with new recipes for Gems and Coal.&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_673cfb_2d758aa130</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Silver, Gold and Iron ore&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_60323c4bc9</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;GarlicSauce&apos;s Advanced Deep Drill (Continued) integration with new recipes for Silver Ore, Gold Ore and Iron Ore instead of finished ingots.&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_673cfb_4fdba32abb</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Restart Game&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_673cfb_cbd0990e30</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;zenlorMOTweaks&quot;]/descendant-or-self::*[normalize-space(message)=&quot;Are you sure you want to restart the game?&quot;][not(tKeyMessage)]</xpath>
+    <value><tKeyMessage>DFP_XE_673cfb_af817a6c9d</tKeyMessage></value>
+  </Operation>
+</Patch>

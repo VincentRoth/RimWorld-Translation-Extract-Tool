@@ -1,0 +1,109 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Chymerimancy -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 12) max=26 -->
+  <VR_BasicGenetics.label>chymérimancie</VR_BasicGenetics.label>
+
+  <!-- EN: Create xenogerms which can be implanted in a person to genetically modify them. Extract genepacks from living people using a gene extractor so you can reimplant their genes into someone else. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VR_BasicGenetics.description>Vous permet de créer des xénogermes, que l'on implante dans une personne pour la modifier génétiquement. Extrayez des packs de gènes de personnes vivantes avec un extracteur de gènes pour réimplanter leurs gènes dans quelqu'un d'autre.</VR_BasicGenetics.description>
+
+  <!-- EN: 
+    <li>subject->chymerimancy</li>
+    <li>subject->genetic implantation</li>
+    <li>subject_story->was uplifted by a scientist that focused on the genetically disadvantaged</li>
+    <li>subject_story->had [ANYPAWN_possessive] flesh stolen by a rogue biologist</li>
+    <li>subject_story->ran a genetic transfer clinic for the nobility</li>
+    <li>subject_gerund->crafting xenogerms</li>
+   -->
+  <!-- Conserver tels quels : [ANYPAWN_possessive] -->
+  <VR_BasicGenetics.generalRules.rulesStrings>
+    <li>subject->la chymérimancie</li>
+    <li>subject->l'implantation génétique</li>
+    <li>subject_story->a été élevé au-dessus de sa condition par un savant attaché aux défavorisés de la génétique</li>
+    <li>subject_story->s'est fait voler sa chair par un biologiste sans scrupules</li>
+    <li>subject_story->a tenu une clinique de transfert génétique pour la noblesse</li>
+    <li>subject_gerund->fabriquer des xénogermes</li>
+  </VR_BasicGenetics.generalRules.rulesStrings>
+
+  <!-- EN: Advanced Chymerimancy -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 21) max=26 -->
+  <VR_AdvancedGenetics.label>chymérimancie avancée</VR_AdvancedGenetics.label>
+
+  <!-- EN: Build mutagenic furnaces, which allow a graft forge to create xenogerms of higher genetic complexity. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VR_AdvancedGenetics.description>Vous permet de construire des fourneaux mutagènes, grâce auxquels une forge à greffons crée des xénogermes d'une plus grande complexité génétique.</VR_AdvancedGenetics.description>
+
+  <!-- EN: 
+    <li>subject->advanced chymerimancy</li>
+    <li>subject_story->extracted genes from a wandering rogue</li>
+    <li>subject_story->processed an entire village to create one set of higher genes</li>
+    <li>subject_story->began the slow process of uplift by implanting xenogerms into a primitive tribe</li>
+    <li>subject_gerund->constructing mutagenic furnaces</li>
+    <li>subject_gerund->processing genes</li>
+   -->
+  <VR_AdvancedGenetics.generalRules.rulesStrings>
+    <li>subject->la chymérimancie avancée</li>
+    <li>subject_story->a extrait les gènes d'un vagabond sans attaches</li>
+    <li>subject_story->a traité un village entier pour créer un seul ensemble de gènes supérieurs</li>
+    <li>subject_story->a entamé la lente élévation d'une tribu primitive en lui implantant des xénogermes</li>
+    <li>subject_gerund->construire des fourneaux mutagènes</li>
+    <li>subject_gerund->traiter des gènes</li>
+  </VR_AdvancedGenetics.generalRules.rulesStrings>
+
+  <!-- EN: Archite Chymerimancy -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 20) max=26 -->
+  <VR_ArchiteGenetics.label>chymérimancie archite</VR_ArchiteGenetics.label>
+
+  <!-- EN: Allows a graft forge to use up to two archite capsules to create seemingly impossible genes. Archite genes and archite capsules can be obtained from traders. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VR_ArchiteGenetics.description>Vous permet d'utiliser jusqu'à deux capsules d'archites dans une forge à greffons, pour créer des gènes en apparence impossibles. Les gènes archites et les capsules d'archites s'obtiennent auprès des marchands.</VR_ArchiteGenetics.description>
+
+  <!-- EN: 
+    <li>subject->archite chymerimancy</li>
+    <li>subject_story->excavated archite genes from the ancient ruin</li>
+    <li>subject_story->made a good living as an archite gene trader</li>
+    <li>subject_story->led a research expedition to an ancient monolith and returned changed</li>
+    <li>subject_gerund->assembling archite genes</li>
+    <li>subject_gerund->creating seemingly impossible genes</li>
+   -->
+  <VR_ArchiteGenetics.generalRules.rulesStrings>
+    <li>subject->la chymérimancie archite</li>
+    <li>subject_story->a exhumé des gènes archites d'une ancienne ruine</li>
+    <li>subject_story->a bien gagné sa vie dans le commerce de gènes archites</li>
+    <li>subject_story->a mené une expédition vers un ancien monolithe et n'en est pas revenu indemne</li>
+    <li>subject_gerund->assembler des gènes archites</li>
+    <li>subject_gerund->créer des gènes en apparence impossibles</li>
+  </VR_ArchiteGenetics.generalRules.rulesStrings>
+
+  <!-- EN: Master Chymerimancy -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 19) max=26 -->
+  <VR_MasterArchiteGenetics.label>maîtrise de la chymérimancie</VR_MasterArchiteGenetics.label>
+
+  <!-- EN: Allows a graft forge to use unlimited amount of archite capsules to create seemingly impossible genes. Archite genes and archite capsules can be obtained from traders. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VR_MasterArchiteGenetics.description>Vous permet d'utiliser un nombre illimité de capsules d'archites dans une forge à greffons, pour créer des gènes en apparence impossibles. Les gènes archites et les capsules d'archites s'obtiennent auprès des marchands.</VR_MasterArchiteGenetics.description>
+
+  <!-- EN: 
+    <li>subject->master chymerimancy</li>
+    <li>subject_story->excavated archite genes from the ancient ruin</li>
+    <li>subject_story->made a good living as an archite gene trader</li>
+    <li>subject_story->led a research expedition to an ancient monolith and returned changed</li>
+    <li>subject_gerund->assembling archite genes</li>
+    <li>subject_gerund->creating seemingly impossible genes</li>
+   -->
+  <VR_MasterArchiteGenetics.generalRules.rulesStrings>
+    <li>subject->la maîtrise de la chymérimancie</li>
+    <li>subject_story->a exhumé des gènes archites d'une ancienne ruine</li>
+    <li>subject_story->a bien gagné sa vie dans le commerce de gènes archites</li>
+    <li>subject_story->a mené une expédition vers un ancien monolithe et n'en est pas revenu indemne</li>
+    <li>subject_gerund->assembler des gènes archites</li>
+    <li>subject_gerund->créer des gènes en apparence impossibles</li>
+  </VR_MasterArchiteGenetics.generalRules.rulesStrings>
+
+</LanguageData>

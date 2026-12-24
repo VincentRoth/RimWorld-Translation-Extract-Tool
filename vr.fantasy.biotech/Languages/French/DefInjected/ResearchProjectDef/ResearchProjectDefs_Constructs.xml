@@ -1,0 +1,96 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: basic construct tech -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 20) max=26 -->
+  <VR_BasicConstructTech.label>technologie d'automates de base</VR_BasicConstructTech.label>
+
+  <!-- EN: The technology needed for your artificer to create and control basic-tier constructs. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VR_BasicConstructTech.description>La technologie nécessaire à votre artificier pour créer et contrôler des automates de base.</VR_BasicConstructTech.description>
+
+  <!-- EN: 
+    <li>subject->constructs</li>
+    <li>subject_story->authored a children's book covering the basic types of constructs</li>
+    <li>subject_story->was implanted with a prototype artificelink</li>
+    <li>subject_story->replicated basic tonal harmonic techniques independently</li>
+    <li>subject_gerund->creating basic constructs</li>
+   -->
+  <VR_BasicConstructTech.generalRules.rulesStrings>
+    <li>subject->les automates</li>
+    <li>subject_story->a écrit un livre pour enfants sur les types d'automates de base</li>
+    <li>subject_story->a reçu un prototype de lien d'artificier</li>
+    <li>subject_story->a reproduit sans aide des techniques d'harmonique tonale de base</li>
+    <li>subject_gerund->créer des automates de base</li>
+  </VR_BasicConstructTech.generalRules.rulesStrings>
+
+  <!-- EN: standard construct tech -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 23) max=26 -->
+  <VR_StandardConstructTech.label>technologie d'automates standard</VR_StandardConstructTech.label>
+
+  <!-- EN: The technology needed for your artificer to create and control standard-tier constructs.\n\nYou can get signal chips by using a artificer to summon a collosus threat. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VR_StandardConstructTech.description>La technologie nécessaire à votre artificier pour créer et contrôler des automates standard.\n\nVous pouvez obtenir des puces de signal en faisant appeler par un artificier la menace d'un colosse.</VR_StandardConstructTech.description>
+
+  <!-- EN: 
+    <li>subject->constructs</li>
+    <li>subject_story->survived an automata foundry assault</li>
+    <li>subject_story->collated reports of construct attacks, looking for commonalities</li>
+    <li>subject_gerund->creating standard constructs</li>
+   -->
+  <VR_StandardConstructTech.generalRules.rulesStrings>
+    <li>subject->les automates</li>
+    <li>subject_story->a survécu à l'assaut d'une fonderie d'automates</li>
+    <li>subject_story->a rassemblé des rapports d'attaques d'automates pour y chercher des points communs</li>
+    <li>subject_gerund->créer des automates standard</li>
+  </VR_StandardConstructTech.generalRules.rulesStrings>
+
+  <!-- EN: high construct tech -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 19) max=26 -->
+  <VR_HighConstructTech.label>technologie d'automates avancée</VR_HighConstructTech.label>
+
+  <!-- EN: The technology needed for your artificer to create and control high-tier constructs.\n\nYou can get powerfocus chips by using a artificer to summon a scarab queen threat. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VR_HighConstructTech.description>La technologie nécessaire à votre artificier pour créer et contrôler des automates avancés.\n\nVous pouvez obtenir des puces de focalisation en faisant appeler par un artificier la menace d'une reine scarabée.</VR_HighConstructTech.description>
+
+  <!-- EN: 
+    <li>subject->high tier constructs</li>
+    <li>subject_story->survived a Scarab Queen assault in a ancient cavern</li>
+    <li>subject_story->interrogated artificers captured in raids</li>
+    <li>subject_gerund->creating high-tier constructs</li>
+   -->
+  <VR_HighConstructTech.generalRules.rulesStrings>
+    <li>subject->les automates avancés</li>
+    <li>subject_story->a survécu à l'assaut d'une reine scarabée dans une ancienne caverne</li>
+    <li>subject_story->a interrogé des artificiers capturés lors de raids</li>
+    <li>subject_gerund->créer des automates avancés</li>
+  </VR_HighConstructTech.generalRules.rulesStrings>
+
+  <!-- EN: ultra construct tech -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 20) max=26 -->
+  <VR_UltraConstructTech.label>technologie d'automates de pointe</VR_UltraConstructTech.label>
+
+  <!-- EN: The advanced technology needed for your artificer to create and control ultra-tier constructs, including large mechs and ultra-tier artificer gear.\n\nYou can get nano structuring chips by using a artificer to summon an apocriton threat. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VR_UltraConstructTech.description>La technologie avancée nécessaire à votre artificier pour créer et contrôler des automates de pointe, dont de grands automates, et l'équipement d'artificier de pointe.\n\nVous pouvez obtenir des nanopuces structurantes en faisant appeler par un artificier la menace d'un apocrite.</VR_UltraConstructTech.description>
+
+  <!-- EN: 
+    <li>subject->ultra-tier constructs</li>
+    <li>subject_story->found a powered-down apocriton in a dormant manufactoria</li>
+    <li>subject_story->observed an apocriton resurrecting automatons from a safe distance</li>
+    <li>subject_story->tapped into the deep psychic hatred that the apocritons feel towards humanity</li>
+    <li>subject_gerund->creating ultra-tier constructs</li>
+   -->
+  <VR_UltraConstructTech.generalRules.rulesStrings>
+    <li>subject->les automates de pointe</li>
+    <li>subject_story->a trouvé un apocrite éteint dans une manufacture en sommeil</li>
+    <li>subject_story->a observé à distance un apocrite ressusciter des automates</li>
+    <li>subject_story->a sondé la profonde haine psychique que les apocrites vouent à l'humanité</li>
+    <li>subject_gerund->créer des automates de pointe</li>
+  </VR_UltraConstructTech.generalRules.rulesStrings>
+
+</LanguageData>

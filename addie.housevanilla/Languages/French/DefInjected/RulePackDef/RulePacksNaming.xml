@@ -1,0 +1,155 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>Illan_FemaleFirst->Names/ILLAN_F</li>
+    <li>Illan_MaleFirst->Names/ILLAN_M</li>
+    <li>Illan_Last->Names/ILLAN_Last</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <Addie_IllanNaming_Util.rulePack.rulesFiles>
+    <li>Illan_FemaleFirst->Names/ILLAN_F</li>
+    <li>Illan_MaleFirst->Names/ILLAN_M</li>
+    <li>Illan_Last->Names/ILLAN_Last</li>
+  </Addie_IllanNaming_Util.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>r_name->[Illan_MaleFirst] [Illan_Last]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [Illan_MaleFirst] [Illan_Last] -->
+  <Addie_Illan_PawnNamerM.rulePack.rulesStrings>
+    <li>r_name->[Illan_MaleFirst] [Illan_Last]</li>
+  </Addie_Illan_PawnNamerM.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_name->[Illan_FemaleFirst] [Illan_Last]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [Illan_FemaleFirst] [Illan_Last] -->
+  <Addie_Illan_PawnNamerF.rulePack.rulesStrings>
+    <li>r_name->[Illan_FemaleFirst] [Illan_Last]</li>
+  </Addie_Illan_PawnNamerF.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_name->[namePattern1]</li>
+    <li>r_name->[namePattern2]</li>
+    <li>namePattern1->[prefix] [suffix]</li>
+    <li>namePattern2->[singleName]</li>
+    <li>prefix->Frost</li>
+    <li>prefix->Snow</li>
+    <li>prefix->Ice</li>
+    <li>prefix->Glacier</li>
+    <li>prefix->Winter</li>
+    <li>prefix->Rime</li>
+    <li>prefix->Crystal</li>
+    <li>prefix->Aurora</li>
+    <li>prefix->Chill</li>
+    <li>prefix->Frozen</li>
+    <li>prefix->Cold</li>
+    <li>prefix->Lunar</li>
+    <li>prefix->Zephyrine</li>
+    <li>prefix->Borean</li>
+    <li>prefix->Boreal</li>
+    <li>prefix->Icy</li>
+    <li>prefix->Glacial</li>
+    <li>prefix->Moonlit</li>
+    <li>suffix->Hollow</li>
+    <li>suffix->Vale</li>
+    <li>suffix->Spire</li>
+    <li>suffix->Throne</li>
+    <li>suffix->Temple</li>
+    <li>suffix->Glen</li>
+    <li>suffix->Haven</li>
+    <li>suffix->Crown</li>
+    <li>suffix->Hold</li>
+    <li>suffix->Village</li>
+    <li>suffix->Hamlet</li>
+    <li>suffix->Watch</li>
+    <li>suffix->Reach</li>
+    <li>suffix->Rest</li>
+    <li>suffix->Grounds</li>
+    <li>singleName->Wintermere</li>
+    <li>singleName->Coldrest</li>
+    <li>singleName->Iceshade</li>
+    <li>singleName->Glaciara</li>
+    <li>singleName->Aurorath</li>
+    <li>singleName->Snowveil</li>
+    <li>singleName->The White Hearth</li>
+    <li>singleName->Frostlight</li>
+    <li>singleName->Mistgrove</li>
+    <li>singleName->Illariel</li>
+    <li>singleName->Hyperborea</li>
+    <li>singleName->Zenyth</li>
+    <li>singleName->Grounds of Sacred Snow</li>
+    <li>singleName->Grounds of Ancient Sacrifice</li>
+    <li>singleName->Illavene</li>
+    <li>singleName->Nuilla</li>
+    <li>singleName->Winterhome</li>
+    <li>singleName->Frostlight</li>
+    <li>singleName->Cygnus' Rest</li>
+    <li>singleName->Deneb's Light</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [namePattern1] [namePattern2] [prefix] [suffix] [singleName] -->
+  <Addie_FrostFeySettlementNames.rulePack.rulesStrings>
+    <li>r_name->[namePattern1]</li>
+    <li>r_name->[namePattern2]</li>
+    <li>namePattern1->[suffix] [prefix]</li>
+    <li>namePattern2->[singleName]</li>
+    <li>prefix->du Givre</li>
+    <li>prefix->des Neiges</li>
+    <li>prefix->de Glace</li>
+    <li>prefix->du Glacier</li>
+    <li>prefix->de l'Hiver</li>
+    <li>prefix->de la Rosée</li>
+    <li>prefix->de Cristal</li>
+    <li>prefix->de l'Aurore</li>
+    <li>prefix->des Frimas</li>
+    <li>prefix->du Gel</li>
+    <li>prefix->du Froid</li>
+    <li>prefix->de la Lune</li>
+    <li>prefix->du Zéphyr</li>
+    <li>prefix->de Borée</li>
+    <li>prefix->du Nord</li>
+    <li>prefix->du Grésil</li>
+    <li>prefix->des Glaces</li>
+    <li>prefix->du Clair-de-Lune</li>
+    <li>suffix->Creux</li>
+    <li>suffix->Val</li>
+    <li>suffix->Flèche</li>
+    <li>suffix->Trône</li>
+    <li>suffix->Temple</li>
+    <li>suffix->Vallon</li>
+    <li>suffix->Havre</li>
+    <li>suffix->Couronne</li>
+    <li>suffix->Fort</li>
+    <li>suffix->Village</li>
+    <li>suffix->Hameau</li>
+    <li>suffix->Guet</li>
+    <li>suffix->Confins</li>
+    <li>suffix->Repos</li>
+    <li>suffix->Terres</li>
+    <li>singleName->Lac-d'Hiver</li>
+    <li>singleName->Froid-Repos</li>
+    <li>singleName->Ombreglace</li>
+    <li>singleName->Glaciara</li>
+    <li>singleName->Aurorath</li>
+    <li>singleName->Voile-de-Neige</li>
+    <li>singleName->L'Âtre blanc</li>
+    <li>singleName->Lueur-de-Givre</li>
+    <li>singleName->Bois-des-Brumes</li>
+    <li>singleName->Illariel</li>
+    <li>singleName->Hyperborée</li>
+    <li>singleName->Zenyth</li>
+    <li>singleName->Terres de la Neige sacrée</li>
+    <li>singleName->Terres du Sacrifice ancien</li>
+    <li>singleName->Illavene</li>
+    <li>singleName->Nuilla</li>
+    <li>singleName->Foyer-d'Hiver</li>
+    <li>singleName->Lueur-de-Givre</li>
+    <li>singleName->Repos du Cygnus</li>
+    <li>singleName->Lumière de Deneb</li>
+  </Addie_FrostFeySettlementNames.rulePack.rulesStrings>
+
+</LanguageData>

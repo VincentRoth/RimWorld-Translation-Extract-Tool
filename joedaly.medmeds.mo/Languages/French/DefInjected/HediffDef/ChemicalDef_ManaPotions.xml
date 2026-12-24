@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: mana potion addiction -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <ManaPotionAddiction.label>dépendance aux potions de mana</ManaPotionAddiction.label>
+
+  <!-- EN: A chemical addiction to mana potion. Long-term presence of mana potion has caused neurological adaptations at the cellular level, so the brain can no longer function properly without the drug.\n		\nWithout regular doses of mana potion, withdrawal symptoms will begin. However, extended abstinence will force the brain to adapt back to its normal state, resolving the addiction. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <ManaPotionAddiction.description>Une dépendance chimique aux potions de mana. Leur présence prolongée dans l'organisme a provoqué des adaptations neurologiques au niveau cellulaire, si bien que le cerveau ne peut plus fonctionner correctement sans elles.\n		\nSans doses régulières de potion de mana, les symptômes de manque apparaîtront. Une abstinence prolongée forcera toutefois le cerveau à retrouver son état normal et mettra fin à la dépendance.</ManaPotionAddiction.description>
+
+  <!-- EN: withdrawal -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <ManaPotionAddiction.stages.withdrawal.label>sevrage</ManaPotionAddiction.stages.withdrawal.label>
+
+  <!-- EN: mana potion addiction -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <ManaPotionAddiction.labelNoun>dépendance aux potions de mana</ManaPotionAddiction.labelNoun>
+
+  <!-- EN: small -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <ManaPotionTolerance.stages.small.label>faible</ManaPotionTolerance.stages.small.label>
+
+  <!-- EN: large -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <ManaPotionTolerance.stages.large.label>importante</ManaPotionTolerance.stages.large.label>
+
+  <!-- EN: massive -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <ManaPotionTolerance.stages.massive.label>très forte</ManaPotionTolerance.stages.massive.label>
+
+  <!-- EN: mana potion tolerance -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <ManaPotionTolerance.label>accoutumance aux potions de mana</ManaPotionTolerance.label>
+
+  <!-- EN: A built-up tolerance to mana potion. The more severe this tolerance is, the more mana potion it takes to get the same effect. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <ManaPotionTolerance.description>Une accoutumance acquise aux potions de mana. Plus elle est forte, plus il faut de potion pour obtenir le même effet.</ManaPotionTolerance.description>
+
+  <!-- EN: mana potion tolerance -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <ManaPotionTolerance.labelNoun>accoutumance aux potions de mana</ManaPotionTolerance.labelNoun>
+
+</LanguageData>

@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Fyrthrower -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <Ignivar_Turret_Fyrthrower.label>pyrolanceur</Ignivar_Turret_Fyrthrower.label>
+
+  <!-- EN: A mounted variant of the Fyrlance, it's larger tank and muzzle allow for increased range and firepower, but at the cost of using more fuel and requiring a stand. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Ignivar_Turret_Fyrthrower.description>Une version fixe de la pyrolance. Son réservoir et sa bouche plus grands augmentent la portée et la puissance de feu, mais il consomme plus de combustible et exige un support.</Ignivar_Turret_Fyrthrower.description>
+
+  <!-- EN: Tar -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <Ignivar_Turret_Fyrthrower.comps.CompRefuelable.fuelLabel>Goudron</Ignivar_Turret_Fyrthrower.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Tar -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <Ignivar_Turret_Fyrthrower.comps.CompRefuelable.fuelGizmoLabel>Goudron</Ignivar_Turret_Fyrthrower.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot shoot: Needs Tar -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Ignivar_Turret_Fyrthrower.comps.CompRefuelable.outOfFuelMessage>Tir impossible : goudron requis</Ignivar_Turret_Fyrthrower.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: Fyrthrower -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <Ignivar_Gun_Fyrthrower.label>pyrolanceur</Ignivar_Gun_Fyrthrower.label>
+
+  <!-- EN: A mounted variant of the Fyrlance, it's larger tank and muzzle allow for increased range and firepower, but at the cost of using more fuel and requiring a stand. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Ignivar_Gun_Fyrthrower.description>Une version fixe de la pyrolance. Son réservoir et sa bouche plus grands augmentent la portée et la puissance de feu, mais il consomme plus de combustible et exige un support.</Ignivar_Gun_Fyrthrower.description>
+
+  <!-- EN: Fyrthrower -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Ignivar_Gun_Fyrthrower.verbs.Verb_Shoot.label>pyrolanceur</Ignivar_Gun_Fyrthrower.verbs.Verb_Shoot.label>
+
+</LanguageData>

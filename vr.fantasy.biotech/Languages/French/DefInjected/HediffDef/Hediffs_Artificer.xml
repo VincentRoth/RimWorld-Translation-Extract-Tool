@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: artificer link -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <VR_ArtificerImplant.label>lien d'artificier</VR_ArtificerImplant.label>
+
+  <!-- EN: A bionic implant that allows direct control of mechanoids. Mechlinks are used by soldiers to control war mechs, and by workers to control labor mechs. A person with a mechlink is known as a mechanitor.\n\nMechlinks are self-installable. Pressed into the back of the throat, the unit injects itself through the flesh to clamp inside the base of the skull where it meets the spinal cord. There, it threads a web of ultrafine wires throughout nearby neuronal tissue to make the direct mental link between the user and the mechanoid control band.\n\nMechlinks are not simply devices for sending radio signals to mechanoids, because mechanoids are not merely robots. In addition to traditional computers, mechanoids have a dim psychic presence, so fluently controlling them requires a psychic connection. By linking mechanitor and mechanoid both psychically and electromagnetically, the mechlink permits deeper control than screen-and-button interfaces.\n\nSince the mechlink interlaces deep within the brain tissue, it can only be removed after death.\n\nNote: A mechanitor must be capable of smithing work to gestate mechanoids. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <VR_ArtificerImplant.description>Un implant bionique qui permet le contrôle direct des automates. Les soldats s'en servent pour contrôler des automates de guerre, et les ouvriers des automates de travail. Le porteur de ce lien est appelé artificier.\n\nLe lien d'artificier s'installe soi-même. Pressé contre le fond de la gorge, l'appareil s'injecte à travers la chair pour se fixer à la base du crâne, là où commence la moelle épinière. De là, il tisse une toile de fils ultrafins dans le tissu neuronal voisin, qui établit le lien mental direct entre l'utilisateur et la bande de contrôle des automates.\n\nCe lien n'est pas un simple émetteur de signaux radio, car les automates ne sont pas de simples robots. En plus de leurs mécanismes, ils ont une faible présence psychique, et les contrôler avec aisance exige donc une connexion psychique. En reliant l'artificier et l'automate à la fois psychiquement et électromagnétiquement, le lien permet un contrôle plus profond que n'importe quelle commande.\n\nComme il s'entrelace profondément dans le tissu cérébral, le lien ne peut être retiré qu'après la mort.\n\nRemarque : un artificier doit être capable de forger pour produire des automates.</VR_ArtificerImplant.description>
+
+  <!-- EN: A bionic implant that allows direct control of mechanoids. Can only be removed after death. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <VR_ArtificerImplant.descriptionShort>Un implant bionique qui permet le contrôle direct des automates. Ne peut être retiré qu'après la mort.</VR_ArtificerImplant.descriptionShort>
+
+  <!-- EN: Reusable {HEDIFF_label} available -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Conserver tels quels : {HEDIFF_label} -->
+  <!-- Auto (officiel) : à relire -->
+  <VR_ArtificerImplant.comps.HediffComp_LetterOnDeath.letterLabel>{HEDIFF_label} réutilisable disponible.</VR_ArtificerImplant.comps.HediffComp_LetterOnDeath.letterLabel>
+
+  <!-- EN: {PAWN} has died with a {HEDIFF_label} installed. This can be removed and installed by someone else. -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Conserver tels quels : {PAWN} {HEDIFF_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <VR_ArtificerImplant.comps.HediffComp_LetterOnDeath.letterText>{PAWN} est mor{PAWN_gender ? t : te : t(e)} avec un {HEDIFF_label} installé. Il peut être retiré et installé par quelqu'un d'autre.</VR_ArtificerImplant.comps.HediffComp_LetterOnDeath.letterText>
+
+  <!-- EN: artificer link -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <VR_ArtificerImplant.labelNoun>lien d'artificier</VR_ArtificerImplant.labelNoun>
+
+</LanguageData>

@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <VR_ConstructGun_TonalIncinerator.tools.barrel.label>canon</VR_ConstructGun_TonalIncinerator.tools.barrel.label>
+
+  <!-- EN: tonal incinerator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <VR_ConstructGun_TonalIncinerator.label>incinérateur tonal</VR_ConstructGun_TonalIncinerator.label>
+
+  <!-- EN: A ancient device that emits a sweeping ray that destructively detonates ambient magika. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VR_ConstructGun_TonalIncinerator.description>Un ancien appareil qui balaie une zone d'un rayon faisant détoner la magika ambiante.</VR_ConstructGun_TonalIncinerator.description>
+
+  <!-- EN: tonal incinerator -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <VR_ConstructGun_TonalIncinerator.verbs.Verb_ColossusRay.label>incinérateur tonal</VR_ConstructGun_TonalIncinerator.verbs.Verb_ColossusRay.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <VR_ConstructGun_HeavyBowGun.tools.barrel.label>canon</VR_ConstructGun_HeavyBowGun.tools.barrel.label>
+
+  <!-- EN: heavy bow gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <VR_ConstructGun_HeavyBowGun.label>lourde arbalète de siège</VR_ConstructGun_HeavyBowGun.label>
+
+  <!-- EN: A steam-charged amalgmation of crossbow and siege device. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VR_ConstructGun_HeavyBowGun.description>Un amalgame à vapeur d'arbalète et d'engin de siège.</VR_ConstructGun_HeavyBowGun.description>
+
+  <!-- EN: heavy bow gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VR_ConstructGun_HeavyBowGun.verbs.Verb_Shoot.label>lourde arbalète de siège</VR_ConstructGun_HeavyBowGun.verbs.Verb_Shoot.label>
+
+</LanguageData>

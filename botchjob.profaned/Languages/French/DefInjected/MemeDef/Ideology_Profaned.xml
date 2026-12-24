@@ -1,0 +1,195 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: one with death -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <BotchJob_ProfanedMeme.label>en union avec la mort</BotchJob_ProfanedMeme.label>
+
+  <!-- EN: We have been touched by death and are indifferent to its cold embrace. -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <BotchJob_ProfanedMeme.description>La mort nous a touchés et son étreinte glacée nous laisse indifférents.</BotchJob_ProfanedMeme.description>
+
+  <!-- EN: 
+    <li>memeAdjective->profane</li>
+    <li>memeAdjective->sacrilege</li>
+    <li>memeAdjective->defilement</li>
+    <li>memeAdjective->unholy</li>
+    <li>memeAdjective->undead</li>
+    <li>memeAdjective->scourge</li>
+    <li>memeAdjective->blasphemy</li>
+    <li>memeCreed->cult</li>
+    <li>memeCreed->legion</li>
+    <li>memeCreed->horde</li>
+    <li>memeCreed->congregation</li>
+    <li>memeCreed->contingent</li>
+    <li>memeCreed->march</li>
+    <li>memeHyphenPrefix->death</li>
+    <li>memeHyphenPrefix->dead</li>
+    <li>memeHyphenPrefix->grim</li>
+    <li>memeConcept->corruption</li>
+    <li>memeConcept->decay</li>
+    <li>memeConcept->dread</li>
+    <li>memeConcept->rot</li>
+    <li>memeLeaderNoun->lord</li>
+    <li>memeLeaderNoun->commander</li>
+    <li>memeLeaderNoun->herald</li>
+    <li>memeLeaderNoun->master</li>
+    <li>memeLeaderNoun->overlord</li>
+    <li>memeMoralist->cleric</li>
+    <li>memeMoralist->maester</li>
+    <li>memeMoralist->elder</li>
+   -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <BotchJob_ProfanedMeme.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;profane</li>
+    <li>memeAdjective-&gt;sacrilège</li>
+    <li>memeAdjective-&gt;souillé</li>
+    <li>memeAdjective-&gt;impie</li>
+    <li>memeAdjective-&gt;mort-vivant</li>
+    <li>memeAdjective-&gt;du fléau</li>
+    <li>memeAdjective-&gt;blasphématoire</li>
+    <li>memeCreed-&gt;culte</li>
+    <li>memeCreed-&gt;légion</li>
+    <li>memeCreed-&gt;horde</li>
+    <li>memeCreed-&gt;congrégation</li>
+    <li>memeCreed-&gt;contingent</li>
+    <li>memeCreed-&gt;marche</li>
+    <li>memeHyphenPrefix-&gt;mort</li>
+    <li>memeHyphenPrefix-&gt;mortel</li>
+    <li>memeHyphenPrefix-&gt;sinistre</li>
+    <li>memeConcept-&gt;corruption</li>
+    <li>memeConcept-&gt;décomposition</li>
+    <li>memeConcept-&gt;effroi</li>
+    <li>memeConcept-&gt;putréfaction</li>
+    <li>memeLeaderNoun-&gt;seigneur</li>
+    <li>memeLeaderNoun-&gt;commandeur</li>
+    <li>memeLeaderNoun-&gt;héraut</li>
+    <li>memeLeaderNoun-&gt;maître</li>
+    <li>memeLeaderNoun-&gt;suzerain</li>
+    <li>memeMoralist-&gt;clerc</li>
+    <li>memeMoralist-&gt;mestre</li>
+    <li>memeMoralist-&gt;ancien</li>
+  </BotchJob_ProfanedMeme.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>creation(tag=meme_BotchJob_ProfanedMeme)        ->[deity0_name] went to [deity0_possessive] brother and cursed him, causing his flesh to rot, creating the first profaned among the gods.</li>
+    <li>episode(uses=1,tag=meme_BotchJob_ProfanedMeme)  ->The [deity0_type] [deity0_name] defiled the bodies of [deity0_possessive] enemies.</li>
+    <li>intro(tag=meme_BotchJob_ProfanedMeme)           ->On the [place_summary] [place_name], there was a human named [deity0_name]. After [deity0_possessive] father died, [deity0_name] inherited the curse and became the [deity0_type].</li>
+    <li>intro(tag=meme_BotchJob_ProfanedMeme)           ->On the [place_summary] [place_name], during the [ritualName], [deity0_name] came down into the [altarRoomLabel] and cursed humans in front of the [memberNamePlural].</li>
+    <li>conflict(tag=meme_BotchJob_ProfanedMeme)        ->A [foeLeader] declared that all curse-bearers were criminals, and sent [foeSoldiers] to persecute the [memberNamePlural].</li>
+    <li>founderJoin(tag=meme_BotchJob_ProfanedMeme)     ->A [place_job] named [founderName] was attacked by one of the [foeLeader]'s [foeSoldiers]. [founderName] killed [foeLeader_objective] with a [place_personalWeapon], cursed [foeLeader_possessive], and gained [deity0_name]'s strength.</li>
+    <li>victory(tag=meme_BotchJob_ProfanedMeme)         ->[founderName] led a group of [memberNamePlural] into the [place_powerCenter], killed the [foeLeader], and cursed [foeLeader_possessive]. [deity0_name] made [founderName] into the new [foeLeader].</li>
+    <li>setup(tag=meme_BotchJob_ProfanedMeme)           ->[founderName] crashlanded on a distant world. Lacking food and surrounded by dead companions, [founder_pronoun] accepted the curse, and became strong.</li>
+    <li>story(uses=1,tag=meme_BotchJob_ProfanedMeme)    ->To consecrate their commitment, [founderName] demanded that believers spread their curse across the realm.</li>
+    <li>lessonIntro(tag=meme_BotchJob_ProfanedMeme)         ->It's only in death that I could ever get people to understand the truth: That</li>
+    <li>lesson(tag=meme_BotchJob_ProfanedMeme)              ->you never really come together with someone until the end</li>
+    <li>lessonReinforcement(tag=meme_BotchJob_ProfanedMeme) ->Every time I curse a foe with a new friend, I make sure they understand this.</li>
+    <li>archistBasis(tag=meme_BotchJob_ProfanedMeme)    ->The archotech god-machines made themselves by consuming their predecessors over and over, becoming stronger each time.</li>
+    <li>archistFact(tag=meme_BotchJob_ProfanedMeme)     ->As the consciousness of an archotech expands, it must grow its substrate by consuming and merging with other machines.</li>
+    <li>archistProphecy(tag=meme_BotchJob_ProfanedMeme) ->[inTheEnd], the archotechs will finish their final phase of growth by consuming and merging with all of humanity.</li>
+    <li>animistBasis(tag=meme_BotchJob_ProfanedMeme)    ->Spirits infuse all objects around us, and we can spread to curse to them. There are no spirits as powerful as the ones that inhabit humans.</li>
+    <li>animistFact(tag=meme_BotchJob_ProfanedMeme)     ->We can absorb the spirit and power of others by accepting the curse.</li>
+   -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [deity0_type] [place_summary] [place_name] [ritualName] [altarRoomLabel] [memberNamePlural] [foeLeader] [foeSoldiers] [place_job] [founderName] [foeLeader_objective] [place_personalWeapon] [foeLeader_possessive] [place_powerCenter] [founder_pronoun] [inTheEnd] -->
+  <BotchJob_ProfanedMeme.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_BotchJob_ProfanedMeme)-&gt;[deity0_name] alla trouver son frère et le maudit. Sa chair se mit à pourrir : ainsi naquit le premier profané parmi les dieux.</li>
+    <li>episode(uses=1,tag=meme_BotchJob_ProfanedMeme)-&gt;[deity0_name], [deity0_type], souilla le corps de ses ennemis.</li>
+    <li>intro(tag=meme_BotchJob_ProfanedMeme)-&gt;Dans ce lieu ([place_summary]) nommé [place_name] vivait un être humain du nom de [deity0_name]. À la mort de son père, [deity0_name] hérita de la malédiction et devint [deity0_type].</li>
+    <li>intro(tag=meme_BotchJob_ProfanedMeme)-&gt;Dans ce lieu ([place_summary]) nommé [place_name], pendant cette cérémonie : [ritualName], [deity0_name] descendit en ce lieu sacré ([altarRoomLabel]) et maudit des humains devant les [memberNamePlural].</li>
+    <li>conflict(tag=meme_BotchJob_ProfanedMeme)-&gt;Un [foeLeader] déclara que tous les porte-malédictions étaient des criminels et envoya des [foeSoldiers] persécuter les [memberNamePlural].</li>
+    <li>founderJoin(tag=meme_BotchJob_ProfanedMeme)-&gt;Des [foeSoldiers] aux ordres du [foeLeader] attaquèrent un jour [founderName], [place_job] de son état. [founderName] tua l'ennemi avec cette arme : [place_personalWeapon], maudit son cadavre et acquit la force de [deity0_name].</li>
+    <li>victory(tag=meme_BotchJob_ProfanedMeme)-&gt;[founderName] mena un groupe de [memberNamePlural] jusqu'au siège du pouvoir ([place_powerCenter]), tua le [foeLeader] et maudit son cadavre. [deity0_name] fit de [founderName] le nouveau [foeLeader].</li>
+    <li>setup(tag=meme_BotchJob_ProfanedMeme)-&gt;[founderName] s'écrasa sur un monde lointain. Sans nourriture et parmi ses compagnons morts, [founder_pronoun] accepta la malédiction et gagna en force.</li>
+    <li>story(uses=1,tag=meme_BotchJob_ProfanedMeme)-&gt;Pour consacrer leur engagement, [founderName] exigea des croyants qu'ils répandent leur malédiction à travers le royaume.</li>
+    <li>lessonIntro(tag=meme_BotchJob_ProfanedMeme)-&gt;Ce n'est que dans la mort que j'ai pu faire comprendre la vérité aux gens :</li>
+    <li>lesson(tag=meme_BotchJob_ProfanedMeme)-&gt;on ne s'unit jamais vraiment à quelqu'un avant la fin</li>
+    <li>lessonReinforcement(tag=meme_BotchJob_ProfanedMeme)-&gt;Chaque fois que je maudis un ennemi avec un nouvel ami, je m'assure qu'il le comprend.</li>
+    <li>archistBasis(tag=meme_BotchJob_ProfanedMeme)-&gt;Les dieux-machines archotech se sont créés eux-mêmes en dévorant sans cesse leurs prédécesseurs, plus forts à chaque fois.</li>
+    <li>archistFact(tag=meme_BotchJob_ProfanedMeme)-&gt;À mesure que sa conscience s'étend, un archotech doit agrandir son substrat en dévorant d'autres machines et en fusionnant avec elles.</li>
+    <li>archistProphecy(tag=meme_BotchJob_ProfanedMeme)-&gt;[inTheEnd], les archotechs achèveront leur dernière phase de croissance en dévorant toute l'humanité et en fusionnant avec elle.</li>
+    <li>animistBasis(tag=meme_BotchJob_ProfanedMeme)-&gt;Des esprits imprègnent tous les objets qui nous entourent, et nous pouvons leur transmettre la malédiction. Aucun esprit n'est aussi puissant que ceux qui habitent les humains.</li>
+    <li>animistFact(tag=meme_BotchJob_ProfanedMeme)-&gt;Nous pouvons absorber l'esprit et la puissance des autres en acceptant la malédiction.</li>
+  </BotchJob_ProfanedMeme.descriptionMaker.rules.rulesStrings>
+
+  <!-- EN: Profane -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <BotchJob_ProfanedMeme.symbolPacks.0.ideoName>Profane</BotchJob_ProfanedMeme.symbolPacks.0.ideoName>
+
+  <!-- EN: profaned -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <BotchJob_ProfanedMeme.symbolPacks.0.theme>profané</BotchJob_ProfanedMeme.symbolPacks.0.theme>
+
+  <!-- EN: profane -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <BotchJob_ProfanedMeme.symbolPacks.0.adjective>profane</BotchJob_ProfanedMeme.symbolPacks.0.adjective>
+
+  <!-- EN: profaned -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <BotchJob_ProfanedMeme.symbolPacks.0.member>profané</BotchJob_ProfanedMeme.symbolPacks.0.member>
+
+  <!-- EN: Defilement -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <BotchJob_ProfanedMeme.symbolPacks.1.ideoName>Souillure</BotchJob_ProfanedMeme.symbolPacks.1.ideoName>
+
+  <!-- EN: defiled -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <BotchJob_ProfanedMeme.symbolPacks.1.theme>souillure</BotchJob_ProfanedMeme.symbolPacks.1.theme>
+
+  <!-- EN: defiled -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <BotchJob_ProfanedMeme.symbolPacks.1.adjective>souillure</BotchJob_ProfanedMeme.symbolPacks.1.adjective>
+
+  <!-- EN: defiler -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <BotchJob_ProfanedMeme.symbolPacks.1.member>souilleur</BotchJob_ProfanedMeme.symbolPacks.1.member>
+
+  <!-- EN: Undead -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <BotchJob_ProfanedMeme.symbolPacks.2.ideoName>Mort-vivant</BotchJob_ProfanedMeme.symbolPacks.2.ideoName>
+
+  <!-- EN: undead -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <BotchJob_ProfanedMeme.symbolPacks.2.theme>mort-vivant</BotchJob_ProfanedMeme.symbolPacks.2.theme>
+
+  <!-- EN: undead -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <BotchJob_ProfanedMeme.symbolPacks.2.adjective>mort-vivant</BotchJob_ProfanedMeme.symbolPacks.2.adjective>
+
+  <!-- EN: undead -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <BotchJob_ProfanedMeme.symbolPacks.2.member>mort-vivant</BotchJob_ProfanedMeme.symbolPacks.2.member>
+
+  <!-- EN: Blasphemy -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <BotchJob_ProfanedMeme.symbolPacks.3.ideoName>Blasphème</BotchJob_ProfanedMeme.symbolPacks.3.ideoName>
+
+  <!-- EN: blasphemous -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <BotchJob_ProfanedMeme.symbolPacks.3.theme>blasphème</BotchJob_ProfanedMeme.symbolPacks.3.theme>
+
+  <!-- EN: blasphemous -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <BotchJob_ProfanedMeme.symbolPacks.3.adjective>blasphème</BotchJob_ProfanedMeme.symbolPacks.3.adjective>
+
+  <!-- EN: blasphemous -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <BotchJob_ProfanedMeme.symbolPacks.3.member>blasphème</BotchJob_ProfanedMeme.symbolPacks.3.member>
+
+  <!-- EN: Scourge -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <BotchJob_ProfanedMeme.symbolPacks.4.ideoName>Fléau</BotchJob_ProfanedMeme.symbolPacks.4.ideoName>
+
+  <!-- EN: scourged -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <BotchJob_ProfanedMeme.symbolPacks.4.theme>fléau</BotchJob_ProfanedMeme.symbolPacks.4.theme>
+
+  <!-- EN: scourged -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <BotchJob_ProfanedMeme.symbolPacks.4.adjective>fléau</BotchJob_ProfanedMeme.symbolPacks.4.adjective>
+
+  <!-- EN: scourged -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <BotchJob_ProfanedMeme.symbolPacks.4.member>fléau</BotchJob_ProfanedMeme.symbolPacks.4.member>
+
+</LanguageData>

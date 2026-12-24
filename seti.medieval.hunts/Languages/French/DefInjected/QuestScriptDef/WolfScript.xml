@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Location cleared -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <seti_wolfquest.root.nodes.TestDestroyed.node.nodes.Letter.label.slateRef>Lieu nettoyé</seti_wolfquest.root.nodes.TestDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The hunt is done. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <seti_wolfquest.root.nodes.TestDestroyed.node.nodes.Letter.text.slateRef>La chasse est terminée.</seti_wolfquest.root.nodes.TestDestroyed.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: 
+    <li>questDescription -> We have found a lair of some Direwolves, good hunting.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <seti_wolfquest.questDescriptionRules.rulesStrings>
+    <li>questDescription -> Nous avons trouvé un antre de loups sinistres. Bonne chasse.</li>
+  </seti_wolfquest.questDescriptionRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questName(p=3)->[complexAdj] [complex]</li>
+    <li>questName->[complex]</li>
+    <li>complexAdj->bloody</li>
+    <li>complexAdj->stinky</li>
+    <li>complexAdj->paranoid</li>
+    <li>complexAdj->dangerous</li>
+    <li>complexAdj->hidden</li>
+    <li>complex->direwolves</li>
+    <li>complex->direvolves lair</li>
+    <li>complex->direwolves dwelling</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [complexAdj] [complex] -->
+  <seti_wolfquest.questNameRules.rulesStrings>
+    <li>questName(p=3)->[complex] [complexAdj]</li>
+    <li>questName->[complex]</li>
+    <li>complexAdj->sanglant</li>
+    <li>complexAdj->puant</li>
+    <li>complexAdj->farouche</li>
+    <li>complexAdj->dangereux</li>
+    <li>complexAdj->caché</li>
+    <li>complex->repaire de loups sinistres</li>
+    <li>complex->antre de loups sinistres</li>
+    <li>complex->territoire de loups sinistres</li>
+  </seti_wolfquest.questNameRules.rulesStrings>
+
+</LanguageData>

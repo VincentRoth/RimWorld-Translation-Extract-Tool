@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->bossgroup</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.ancientcorps) : à relire -->
+  <VR_Bossgroup.questNameRules.rulesStrings>
+    <li>questName-&gt;bossgroup</li>
+  </VR_Bossgroup.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->bossgroup</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.ancientcorps) : à relire -->
+  <VR_Bossgroup.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;bossgroup</li>
+  </VR_Bossgroup.questDescriptionRules.rulesStrings>
+
+  <!-- EN: 
+    <li>bossDefeatedLetterLabel->[escortees0_label] defeated: [reward_label]</li>
+    <li>bossDefeatedStudyChipLetterText->[defeated][study][manufacture]</li>
+    <li>bossDefeatedLetterText->[defeated][manufacture]</li>
+    <li>defeated->The hostile [escortees0_label] has been defeated and has dropped a [reward_label]!</li>
+    <li>manufacture->\n\nThe chip can also be used to create more advanced mechanoids.</li>
+    <li>study->\n\nYou can study the [reward_label] by selecting a mechanitor and right-clicking the chip. Studying a [reward_label] helps unlock higher tiers of mechtech research.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [escortees0_label] [reward_label] [defeated] [study] [manufacture] -->
+  <VR_Bossgroup.questContentRules.rulesStrings>
+    <li>bossDefeatedLetterLabel-&gt;[escortees0_label] : vaincu, [reward_label]</li>
+    <li>bossDefeatedStudyChipLetterText-&gt;[defeated][study][manufacture]</li>
+    <li>bossDefeatedLetterText-&gt;[defeated][manufacture]</li>
+    <li>defeated-&gt;Le chef ennemi ([escortees0_label]) a été vaincu et a lâché ceci : [reward_label] !</li>
+    <li>manufacture-&gt;\n\nLa puce peut aussi servir à créer des automates plus évolués.</li>
+    <li>study-&gt;\n\nVous pouvez l'étudier en sélectionnant un artificier et en faisant un clic droit sur la puce. L'étude d'une puce aide à débloquer des niveaux supérieurs de recherche sur les automates.</li>
+  </VR_Bossgroup.questContentRules.rulesStrings>
+
+</LanguageData>

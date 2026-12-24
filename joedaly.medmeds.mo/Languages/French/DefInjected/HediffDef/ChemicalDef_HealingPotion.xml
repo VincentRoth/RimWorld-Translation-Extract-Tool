@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: healing potion addiction -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <HealingPotionAddiction.label>dépendance aux potions de soin</HealingPotionAddiction.label>
+
+  <!-- EN: A chemical addiction to healing potion. Long-term presence of healing potion has caused neurological adaptations at the cellular level, so the brain can no longer function properly without the drug.\n		\nWithout regular doses of healing potion, withdrawal symptoms will begin. However, extended abstinence will force the brain to adapt back to its normal state, resolving the addiction. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <HealingPotionAddiction.description>Une dépendance chimique aux potions de soin. Leur présence prolongée dans l'organisme a provoqué des adaptations neurologiques au niveau cellulaire, si bien que le cerveau ne peut plus fonctionner correctement sans elles.\n		\nSans doses régulières de potion de soin, les symptômes de manque apparaîtront. Une abstinence prolongée forcera toutefois le cerveau à retrouver son état normal et mettra fin à la dépendance.</HealingPotionAddiction.description>
+
+  <!-- EN: withdrawal -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <HealingPotionAddiction.stages.withdrawal.label>sevrage</HealingPotionAddiction.stages.withdrawal.label>
+
+  <!-- EN: healing potion addiction -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <HealingPotionAddiction.labelNoun>dépendance aux potions de soin</HealingPotionAddiction.labelNoun>
+
+  <!-- EN: small -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <HealingPotionTolerance.stages.small.label>faible</HealingPotionTolerance.stages.small.label>
+
+  <!-- EN: large -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <HealingPotionTolerance.stages.large.label>importante</HealingPotionTolerance.stages.large.label>
+
+  <!-- EN: massive -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <HealingPotionTolerance.stages.massive.label>très forte</HealingPotionTolerance.stages.massive.label>
+
+  <!-- EN: healing potion tolerance -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <HealingPotionTolerance.label>accoutumance aux potions de soin</HealingPotionTolerance.label>
+
+  <!-- EN: A built-up tolerance to healing potion. The more severe this tolerance is, the more healing potion it takes to get the same effect. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <HealingPotionTolerance.description>Une accoutumance acquise aux potions de soin. Plus elle est forte, plus il faut de potion pour obtenir le même effet.</HealingPotionTolerance.description>
+
+  <!-- EN: healing potion tolerance -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <HealingPotionTolerance.labelNoun>accoutumance aux potions de soin</HealingPotionTolerance.labelNoun>
+
+</LanguageData>

@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: greatbow (Doyle) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <RF_RangedWeapon_Greatbow_Doyle.label>grand arc (Doyle)</RF_RangedWeapon_Greatbow_Doyle.label>
+
+  <!-- EN: A powerful greatbow. Fires a heavy arrow long distances. \n\nThis weapon is created using a technique known only to a select few and carries the colours of house Doyle. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RF_RangedWeapon_Greatbow_Doyle.description>Un puissant grand arc. Tire une lourde flèche sur de longues distances. \n\nCette arme est fabriquée selon une technique connue de quelques élus seulement et porte les couleurs de la Maison Doyle.</RF_RangedWeapon_Greatbow_Doyle.description>
+
+  <!-- EN: limb -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <RF_RangedWeapon_Greatbow_Doyle.tools.limb.label>branche</RF_RangedWeapon_Greatbow_Doyle.tools.limb.label>
+
+  <!-- EN: greatbow (Doyle) -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <RF_RangedWeapon_Greatbow_Doyle.verbs.Verb_Shoot.label>grand arc (Doyle)</RF_RangedWeapon_Greatbow_Doyle.verbs.Verb_Shoot.label>
+
+  <!-- EN: war bow (Doyle) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <RF_RangedWeapon_WarBow_Doyle.label>arc de guerre (Doyle)</RF_RangedWeapon_WarBow_Doyle.label>
+
+  <!-- EN: A long bow carved from beautiful yew with tips steamed to provide slight bend and painted to keep the bow from shattering under stress—and the bow indeed experiences stress as the long body allows the hemp strand to pull further and with more tension. This helps arrows fly further and better penetrate surfaces, making the war bow a deadly weapon for combat. \n\nThis weapon is created using a technique known only to a select few and carries the colours of house Doyle. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RF_RangedWeapon_WarBow_Doyle.description>Un arc long taillé dans un bel if, aux extrémités cintrées à la vapeur et peintes pour qu'il ne se brise pas sous l'effort. Et l'effort est grand : son long corps permet de tirer la corde de chanvre plus loin et avec plus de tension. Les flèches volent plus loin et pénètrent mieux, ce qui fait de l'arc de guerre une arme mortelle au combat.\n\nCette arme est fabriquée selon une technique connue de quelques élus seulement et porte les couleurs de la Maison Doyle.</RF_RangedWeapon_WarBow_Doyle.description>
+
+  <!-- EN: limb -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <RF_RangedWeapon_WarBow_Doyle.tools.limb.label>branche</RF_RangedWeapon_WarBow_Doyle.tools.limb.label>
+
+  <!-- EN: war bow (Doyle) -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <RF_RangedWeapon_WarBow_Doyle.verbs.Verb_Shoot.label>arc de guerre (Doyle)</RF_RangedWeapon_WarBow_Doyle.verbs.Verb_Shoot.label>
+
+</LanguageData>

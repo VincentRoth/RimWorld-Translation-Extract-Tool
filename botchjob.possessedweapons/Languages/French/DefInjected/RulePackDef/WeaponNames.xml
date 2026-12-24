@@ -1,0 +1,1678 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_weapon_name(p=2)->[B] [D]</li>
+    <li>r_weapon_name(p=2)->[A] of [B]</li>
+    <li>r_weapon_name(p=1)->[B]</li>
+    <li>r_weapon_name(p=2)->[C][D]</li>
+    <li>A->bringer</li>
+    <li>A->avatar</li>
+    <li>A->harbinger</li>
+    <li>A->symbol</li>
+    <li>A->bearer</li>
+    <li>A->savior</li>
+    <li>A->augury</li>
+    <li>A->herald</li>
+    <li>A->auspice</li>
+    <li>A->manifestation</li>
+    <li>A->embodiment</li>
+    <li>A->incarnation</li>
+    <li>A->visage</li>
+    <li>A->fragment</li>
+    <li>A->aspect</li>
+    <li>A->facet</li>
+    <li>A->remnant</li>
+    <li>A->shard</li>
+    <li>A->servant</li>
+    <li>A->scion</li>
+    <li>A->heir</li>
+    <li>B->blight</li>
+    <li>B->death</li>
+    <li>B->pestilence</li>
+    <li>B->corruption</li>
+    <li>B->decay</li>
+    <li>B->misery</li>
+    <li>B->putrescence</li>
+    <li>B->ruin</li>
+    <li>B->rot</li>
+    <li>B->atrophy</li>
+    <li>B->desolation</li>
+    <li>B->dread</li>
+    <li>B->woe</li>
+    <li>B->anguish</li>
+    <li>B->misfortune</li>
+    <li>B->despair</li>
+    <li>B->malaise</li>
+    <li>B->malice</li>
+    <li>C->curse</li>
+    <li>C->plague</li>
+    <li>C->bane</li>
+    <li>C->curse</li>
+    <li>C->omen</li>
+    <li>C->affliction</li>
+    <li>D->keeper</li>
+    <li>D->bringer</li>
+    <li>D->sender</li>
+    <li>D->giver</li>
+    <li>D->maker</li>
+    <li>D->bearer</li>
+    <li>D->weaver</li>
+    <li>D->speaker</li>
+    <li>D->whisperer</li>
+    <li>D->singer</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [B] [D] [A] [C] -->
+  <BotchJob_WeaponNamerScourgeBlade.rulePack.rulesStrings>
+    <li>r_weapon_name(p=2)->[D] [BG]</li>
+    <li>r_weapon_name(p=2)->[A] [BG]</li>
+    <li>r_weapon_name(p=1)->[B]</li>
+    <li>r_weapon_name(p=2)->[D] [C]</li>
+    <li>A->porteur</li>
+    <li>A->avatar</li>
+    <li>A->présage</li>
+    <li>A->symbole</li>
+    <li>A->messager</li>
+    <li>A->sauveur</li>
+    <li>A->augure</li>
+    <li>A->héraut</li>
+    <li>A->auspice</li>
+    <li>A->reflet</li>
+    <li>A->incarnation</li>
+    <li>A->visage</li>
+    <li>A->fragment</li>
+    <li>A->aspect</li>
+    <li>A->vestige</li>
+    <li>A->éclat</li>
+    <li>A->serviteur</li>
+    <li>A->rejeton</li>
+    <li>A->héritier</li>
+    <li>B->fléau</li>
+    <li>B->mort</li>
+    <li>B->pestilence</li>
+    <li>B->corruption</li>
+    <li>B->décomposition</li>
+    <li>B->misère</li>
+    <li>B->putrescence</li>
+    <li>B->ruine</li>
+    <li>B->pourriture</li>
+    <li>B->atrophie</li>
+    <li>B->désolation</li>
+    <li>B->effroi</li>
+    <li>B->malheur</li>
+    <li>B->angoisse</li>
+    <li>B->infortune</li>
+    <li>B->désespoir</li>
+    <li>B->malaise</li>
+    <li>B->malveillance</li>
+    <li>BG->du fléau</li>
+    <li>BG->de la mort</li>
+    <li>BG->de la pestilence</li>
+    <li>BG->de la corruption</li>
+    <li>BG->de la décomposition</li>
+    <li>BG->de la misère</li>
+    <li>BG->de la putrescence</li>
+    <li>BG->de la ruine</li>
+    <li>BG->de la pourriture</li>
+    <li>BG->de l'atrophie</li>
+    <li>BG->de la désolation</li>
+    <li>BG->de l'effroi</li>
+    <li>BG->du malheur</li>
+    <li>BG->de l'angoisse</li>
+    <li>BG->de l'infortune</li>
+    <li>BG->du désespoir</li>
+    <li>BG->du malaise</li>
+    <li>BG->de la malveillance</li>
+    <li>C->des malédictions</li>
+    <li>C->de la peste</li>
+    <li>C->du poison</li>
+    <li>C->des mauvais sorts</li>
+    <li>C->des sombres présages</li>
+    <li>C->des tourments</li>
+    <li>D->gardien</li>
+    <li>D->porteur</li>
+    <li>D->messager</li>
+    <li>D->semeur</li>
+    <li>D->artisan</li>
+    <li>D->détenteur</li>
+    <li>D->tisseur</li>
+    <li>D->orateur</li>
+    <li>D->murmureur</li>
+    <li>D->chantre</li>
+  </BotchJob_WeaponNamerScourgeBlade.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_weapon_name(p=2)->[A] of [B]</li>
+    <li>r_weapon_name(p=1)->[B]</li>
+    <li>r_weapon_name(p=2)->[C] [D]</li>
+    <li>A->bringer</li>
+    <li>A->avatar</li>
+    <li>A->harbinger</li>
+    <li>A->bearer</li>
+    <li>A->symbol</li>
+    <li>A->savior</li>
+    <li>A->augury</li>
+    <li>A->herald</li>
+    <li>A->auspice</li>
+    <li>A->manifestation</li>
+    <li>A->embodiment</li>
+    <li>A->incarnation</li>
+    <li>A->visage</li>
+    <li>A->fragment</li>
+    <li>A->aspect</li>
+    <li>A->facet</li>
+    <li>A->remnant</li>
+    <li>A->shard</li>
+    <li>A->servant</li>
+    <li>A->scion</li>
+    <li>A->heir</li>
+    <li>B->winter</li>
+    <li>B->frost</li>
+    <li>B->cold</li>
+    <li>B->ice</li>
+    <li>B->hoarfrost</li>
+    <li>B->rime</li>
+    <li>B->mist</li>
+    <li>C->icy</li>
+    <li>C->cold</li>
+    <li>C->chilling</li>
+    <li>C->frigid</li>
+    <li>C->wintry</li>
+    <li>C->frozen</li>
+    <li>C->bitter</li>
+    <li>C->freezing</li>
+    <li>C->numbing</li>
+    <li>C->boreal</li>
+    <li>D->bite</li>
+    <li>D->embrace</li>
+    <li>D->hold</li>
+    <li>D->touch</li>
+    <li>D->sting</li>
+    <li>D->grasp</li>
+    <li>D->clasp</li>
+    <li>D->charge</li>
+    <li>D->onslaught</li>
+    <li>D->end</li>
+    <li>D->reaver</li>
+    <li>D->slayer</li>
+    <li>D->render</li>
+    <li>D->divider</li>
+    <li>D->lacerator</li>
+    <li>D->carver</li>
+    <li>D->sunderer</li>
+    <li>D->eviscerator</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [A] [B] [C] [D] -->
+  <BotchJob_WeaponNamerGlacialCleaver.rulePack.rulesStrings>
+    <li>r_weapon_name(p=2)->[A] [BG]</li>
+    <li>r_weapon_name(p=1)->[B]</li>
+    <li>r_weapon_name(p=2)->[D] [C]</li>
+    <li>A->porteur</li>
+    <li>A->avatar</li>
+    <li>A->présage</li>
+    <li>A->symbole</li>
+    <li>A->messager</li>
+    <li>A->sauveur</li>
+    <li>A->augure</li>
+    <li>A->héraut</li>
+    <li>A->auspice</li>
+    <li>A->reflet</li>
+    <li>A->incarnation</li>
+    <li>A->visage</li>
+    <li>A->fragment</li>
+    <li>A->aspect</li>
+    <li>A->vestige</li>
+    <li>A->éclat</li>
+    <li>A->serviteur</li>
+    <li>A->rejeton</li>
+    <li>A->héritier</li>
+    <li>B->hiver</li>
+    <li>B->givre</li>
+    <li>B->froid</li>
+    <li>B->glace</li>
+    <li>B->gelée blanche</li>
+    <li>B->frimas</li>
+    <li>B->brume</li>
+    <li>BG->de l'hiver</li>
+    <li>BG->du givre</li>
+    <li>BG->du froid</li>
+    <li>BG->de la glace</li>
+    <li>BG->de la gelée blanche</li>
+    <li>BG->des frimas</li>
+    <li>BG->de la brume</li>
+    <li>C->de glace</li>
+    <li>C->du froid</li>
+    <li>C->des frissons</li>
+    <li>C->glacial</li>
+    <li>C->hivernal</li>
+    <li>C->gelé</li>
+    <li>C->amer</li>
+    <li>C->du gel</li>
+    <li>C->de l'engourdissement</li>
+    <li>C->boréal</li>
+    <li>D->mordant</li>
+    <li>D->baiser</li>
+    <li>D->étau</li>
+    <li>D->toucher</li>
+    <li>D->dard</li>
+    <li>D->assaut</li>
+    <li>D->fermoir</li>
+    <li>D->élan</li>
+    <li>D->déferlement</li>
+    <li>D->trépas</li>
+    <li>D->ravageur</li>
+    <li>D->tueur</li>
+    <li>D->pourfendeur</li>
+    <li>D->diviseur</li>
+    <li>D->écorcheur</li>
+    <li>D->trancheur</li>
+    <li>D->briseur</li>
+    <li>D->éventreur</li>
+  </BotchJob_WeaponNamerGlacialCleaver.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_weapon_name(p=2)->[A] [B]</li>
+    <li>r_weapon_name(p=1)->[B]</li>
+    <li>r_weapon_name(p=2)->[A] [C]</li>
+    <li>A->dragon's</li>
+    <li>A->red dragon's</li>
+    <li>A->black dragon's</li>
+    <li>A->blue dragon's</li>
+    <li>A->green dragon's</li>
+    <li>A->white dragon's</li>
+    <li>A->bronze dragon's</li>
+    <li>A->wyrm's</li>
+    <li>A->drake's</li>
+    <li>A->broodmother's</li>
+    <li>A->serpent's</li>
+    <li>A->scion's</li>
+    <li>A->wyvern's</li>
+    <li>A->draconic</li>
+    <li>A->dragon kin's</li>
+    <li>A->matriarch's</li>
+    <li>A->dragon lord's</li>
+    <li>A->wyrm king's</li>
+    <li>B->pride</li>
+    <li>B->fury</li>
+    <li>B->rage</li>
+    <li>B->ire</li>
+    <li>B->ferocity</li>
+    <li>B->honor</li>
+    <li>B->ardor</li>
+    <li>B->resolve</li>
+    <li>B->purpose</li>
+    <li>B->virtue</li>
+    <li>B->rampage</li>
+    <li>B->fervor</li>
+    <li>B->zeal</li>
+    <li>B->valor</li>
+    <li>B->triumph</li>
+    <li>B->oath</li>
+    <li>B->might</li>
+    <li>B->vengeance</li>
+    <li>B->glory</li>
+    <li>B->reverence</li>
+    <li>C->claw</li>
+    <li>C->roar</li>
+    <li>C->tail</li>
+    <li>C->fang</li>
+    <li>C->flame</li>
+    <li>C->breath</li>
+    <li>C->maw</li>
+    <li>C->tooth</li>
+    <li>C->gaze</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [A] [B] [C] -->
+  <BotchJob_WeaponNamerDragonfireGreatbow.rulePack.rulesStrings>
+    <li>r_weapon_name(p=2)->[B] [A]</li>
+    <li>r_weapon_name(p=1)->[B]</li>
+    <li>r_weapon_name(p=2)->[C] [A]</li>
+    <li>A->du dragon</li>
+    <li>A->du dragon rouge</li>
+    <li>A->du dragon noir</li>
+    <li>A->du dragon bleu</li>
+    <li>A->du dragon vert</li>
+    <li>A->du dragon blanc</li>
+    <li>A->du dragon de bronze</li>
+    <li>A->du grand ver</li>
+    <li>A->du drake</li>
+    <li>A->de la mère des couvées</li>
+    <li>A->du serpent</li>
+    <li>A->du rejeton</li>
+    <li>A->de la vouivre</li>
+    <li>A->draconique</li>
+    <li>A->des sang-dragon</li>
+    <li>A->de la matriarche</li>
+    <li>A->du seigneur dragon</li>
+    <li>A->du roi des vers</li>
+    <li>B->orgueil</li>
+    <li>B->fureur</li>
+    <li>B->rage</li>
+    <li>B->ire</li>
+    <li>B->férocité</li>
+    <li>B->honneur</li>
+    <li>B->ardeur</li>
+    <li>B->volonté</li>
+    <li>B->dessein</li>
+    <li>B->vertu</li>
+    <li>B->déchaînement</li>
+    <li>B->ferveur</li>
+    <li>B->zèle</li>
+    <li>B->vaillance</li>
+    <li>B->triomphe</li>
+    <li>B->serment</li>
+    <li>B->puissance</li>
+    <li>B->vengeance</li>
+    <li>B->gloire</li>
+    <li>B->révérence</li>
+    <li>C->griffe</li>
+    <li>C->rugissement</li>
+    <li>C->queue</li>
+    <li>C->croc</li>
+    <li>C->flamme</li>
+    <li>C->souffle</li>
+    <li>C->gueule</li>
+    <li>C->dent</li>
+    <li>C->regard</li>
+  </BotchJob_WeaponNamerDragonfireGreatbow.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_weapon_name(p=2)->[A] [B]</li>
+    <li>r_weapon_name(p=1)->[B]</li>
+    <li>r_weapon_name(p=2)->[B] [D]</li>
+    <li>r_weapon_name(p=2)->[C][D]</li>
+    <li>A->forceful</li>
+    <li>A->ancient</li>
+    <li>A->enduring</li>
+    <li>A->ceaseless</li>
+    <li>A->mighty</li>
+    <li>A->stellar</li>
+    <li>A->shining</li>
+    <li>A->ferocious</li>
+    <li>A->unforgiving</li>
+    <li>A->surging</li>
+    <li>A->tenacious</li>
+    <li>A->shining</li>
+    <li>A->indomitable</li>
+    <li>A->boundless</li>
+    <li>A->everlasting</li>
+    <li>A->eternal</li>
+    <li>A->unending</li>
+    <li>A->undying</li>
+    <li>A->blinding</li>
+    <li>A->relentless</li>
+    <li>A->unyielding</li>
+    <li>A->ruthless</li>
+    <li>A->infallible</li>
+    <li>B->storm</li>
+    <li>B->tempest</li>
+    <li>B->cyclone</li>
+    <li>B->gale</li>
+    <li>B->whirlwind</li>
+    <li>B->squall</li>
+    <li>B->maelstrom</li>
+    <li>B->hurricane</li>
+    <li>B->typhoon</li>
+    <li>B->tornado</li>
+    <li>B->thunder</li>
+    <li>B->invocation</li>
+    <li>B->echo</li>
+    <li>C->shock</li>
+    <li>C->bolt</li>
+    <li>C->jolt</li>
+    <li>C->surge</li>
+    <li>C->static</li>
+    <li>C->arc</li>
+    <li>D->keeper</li>
+    <li>D->bringer</li>
+    <li>D->giver</li>
+    <li>D->maker</li>
+    <li>D->bearer</li>
+    <li>D->revealer</li>
+    <li>D->weaver</li>
+    <li>D->shaper</li>
+    <li>D->binder</li>
+    <li>D->speaker</li>
+    <li>D->whisperer</li>
+    <li>D->singer</li>
+    <li>D->caller</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [A] [B] [D] [C] -->
+  <BotchJob_WeaponNamerLightningJavelin.rulePack.rulesStrings>
+    <li>r_weapon_name(p=2)->[B] [A]</li>
+    <li>r_weapon_name(p=1)->[B]</li>
+    <li>r_weapon_name(p=2)->[D] [BG]</li>
+    <li>r_weapon_name(p=2)->[D] [C]</li>
+    <li>A->véhément</li>
+    <li>A->ancien</li>
+    <li>A->durable</li>
+    <li>A->incessant</li>
+    <li>A->puissant</li>
+    <li>A->stellaire</li>
+    <li>A->étincelant</li>
+    <li>A->féroce</li>
+    <li>A->implacable</li>
+    <li>A->déferlant</li>
+    <li>A->tenace</li>
+    <li>A->rayonnant</li>
+    <li>A->indomptable</li>
+    <li>A->infini</li>
+    <li>A->perpétuel</li>
+    <li>A->éternel</li>
+    <li>A->sans fin</li>
+    <li>A->immortel</li>
+    <li>A->aveuglant</li>
+    <li>A->acharné</li>
+    <li>A->inflexible</li>
+    <li>A->impitoyable</li>
+    <li>A->infaillible</li>
+    <li>B->orage</li>
+    <li>B->ouragan</li>
+    <li>B->cyclone</li>
+    <li>B->vent</li>
+    <li>B->tourbillon</li>
+    <li>B->grain</li>
+    <li>B->maelström</li>
+    <li>B->déluge</li>
+    <li>B->typhon</li>
+    <li>B->tonnerre</li>
+    <li>B->grondement</li>
+    <li>B->appel</li>
+    <li>B->écho</li>
+    <li>BG->de l'orage</li>
+    <li>BG->de l'ouragan</li>
+    <li>BG->du cyclone</li>
+    <li>BG->du vent</li>
+    <li>BG->du tourbillon</li>
+    <li>BG->du grain</li>
+    <li>BG->du maelström</li>
+    <li>BG->du déluge</li>
+    <li>BG->du typhon</li>
+    <li>BG->du tonnerre</li>
+    <li>BG->du grondement</li>
+    <li>BG->de l'appel</li>
+    <li>BG->de l'écho</li>
+    <li>C->des chocs</li>
+    <li>C->des éclairs</li>
+    <li>C->des secousses</li>
+    <li>C->des surtensions</li>
+    <li>C->de l'électricité</li>
+    <li>C->des arcs électriques</li>
+    <li>D->gardien</li>
+    <li>D->porteur</li>
+    <li>D->donneur</li>
+    <li>D->artisan</li>
+    <li>D->détenteur</li>
+    <li>D->révélateur</li>
+    <li>D->tisseur</li>
+    <li>D->façonneur</li>
+    <li>D->lieur</li>
+    <li>D->orateur</li>
+    <li>D->murmureur</li>
+    <li>D->chantre</li>
+    <li>D->invocateur</li>
+  </BotchJob_WeaponNamerLightningJavelin.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_weapon_name(p=2)->[A] [B]</li>
+    <li>r_weapon_name(p=1)->[B]</li>
+    <li>r_weapon_name(p=2)->[B] [C]</li>
+    <li>A->ancient</li>
+    <li>A->glyphic</li>
+    <li>A->magnificent</li>
+    <li>A->exalted</li>
+    <li>A->silent</li>
+    <li>A->stellar</li>
+    <li>A->shining</li>
+    <li>A->obscure</li>
+    <li>A->arcane</li>
+    <li>A->lost</li>
+    <li>A->grand</li>
+    <li>A->opulent</li>
+    <li>A->glorious</li>
+    <li>A->shining</li>
+    <li>A->brilliant</li>
+    <li>A->boundless</li>
+    <li>A->everlasting</li>
+    <li>A->mysterious</li>
+    <li>A->eternal</li>
+    <li>A->unending</li>
+    <li>A->illustrious</li>
+    <li>A->sublime</li>
+    <li>A->majestic</li>
+    <li>A->venerable</li>
+    <li>A->peculiar</li>
+    <li>A->obscure</li>
+    <li>A->occult</li>
+    <li>A->esoteric</li>
+    <li>B->soul</li>
+    <li>B->resplendence</li>
+    <li>B->enigma</li>
+    <li>B->wisdom</li>
+    <li>B->essence</li>
+    <li>B->vision</li>
+    <li>B->prophecy</li>
+    <li>B->revelation</li>
+    <li>B->perception</li>
+    <li>B->brilliance</li>
+    <li>B->reflection</li>
+    <li>B->divination</li>
+    <li>B->augury</li>
+    <li>B->auspice</li>
+    <li>B->premonition</li>
+    <li>B->acumen</li>
+    <li>B->echo</li>
+    <li>B->phenomenon</li>
+    <li>B->marvel</li>
+    <li>B->foresight</li>
+    <li>B->splendor</li>
+    <li>B->knowledge</li>
+    <li>B->insight</li>
+    <li>B->effulgence</li>
+    <li>B->reverence</li>
+    <li>B->anomaly</li>
+    <li>C->keeper</li>
+    <li>C->bringer</li>
+    <li>C->maker</li>
+    <li>C->bearer</li>
+    <li>C->revealer</li>
+    <li>C->weaver</li>
+    <li>C->shaper</li>
+    <li>C->speaker</li>
+    <li>C->whisperer</li>
+    <li>C->singer</li>
+    <li>C->caller</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [A] [B] [C] -->
+  <BotchJob_WeaponNamerArchmageStaff.rulePack.rulesStrings>
+    <li>r_weapon_name(p=2)->[B] [A]</li>
+    <li>r_weapon_name(p=1)->[B]</li>
+    <li>r_weapon_name(p=2)->[C] [BG]</li>
+    <li>A->ancien</li>
+    <li>A->glyphique</li>
+    <li>A->magnifique</li>
+    <li>A->exalté</li>
+    <li>A->silencieux</li>
+    <li>A->stellaire</li>
+    <li>A->étincelant</li>
+    <li>A->obscur</li>
+    <li>A->arcanique</li>
+    <li>A->perdu</li>
+    <li>A->grandiose</li>
+    <li>A->opulent</li>
+    <li>A->glorieux</li>
+    <li>A->rayonnant</li>
+    <li>A->brillant</li>
+    <li>A->infini</li>
+    <li>A->perpétuel</li>
+    <li>A->mystérieux</li>
+    <li>A->éternel</li>
+    <li>A->sans fin</li>
+    <li>A->illustre</li>
+    <li>A->sublime</li>
+    <li>A->majestueux</li>
+    <li>A->vénérable</li>
+    <li>A->singulier</li>
+    <li>A->voilé</li>
+    <li>A->occulte</li>
+    <li>A->ésotérique</li>
+    <li>B->esprit</li>
+    <li>B->éclat</li>
+    <li>B->mystère</li>
+    <li>B->savoir</li>
+    <li>B->principe</li>
+    <li>B->regard</li>
+    <li>B->oracle</li>
+    <li>B->secret</li>
+    <li>B->songe</li>
+    <li>B->génie</li>
+    <li>B->reflet</li>
+    <li>B->présage</li>
+    <li>B->augure</li>
+    <li>B->auspice</li>
+    <li>B->pressentiment</li>
+    <li>B->discernement</li>
+    <li>B->écho</li>
+    <li>B->phénomène</li>
+    <li>B->prodige</li>
+    <li>B->instinct</li>
+    <li>B->faste</li>
+    <li>B->entendement</li>
+    <li>B->éveil</li>
+    <li>B->rayonnement</li>
+    <li>B->respect</li>
+    <li>B->paradoxe</li>
+    <li>BG->de l'esprit</li>
+    <li>BG->de l'éclat</li>
+    <li>BG->du mystère</li>
+    <li>BG->du savoir</li>
+    <li>BG->du principe</li>
+    <li>BG->du regard</li>
+    <li>BG->de l'oracle</li>
+    <li>BG->du secret</li>
+    <li>BG->du songe</li>
+    <li>BG->du génie</li>
+    <li>BG->du reflet</li>
+    <li>BG->du présage</li>
+    <li>BG->de l'augure</li>
+    <li>BG->de l'auspice</li>
+    <li>BG->du pressentiment</li>
+    <li>BG->du discernement</li>
+    <li>BG->de l'écho</li>
+    <li>BG->du phénomène</li>
+    <li>BG->du prodige</li>
+    <li>BG->de l'instinct</li>
+    <li>BG->du faste</li>
+    <li>BG->de l'entendement</li>
+    <li>BG->de l'éveil</li>
+    <li>BG->du rayonnement</li>
+    <li>BG->du respect</li>
+    <li>BG->du paradoxe</li>
+    <li>C->gardien</li>
+    <li>C->porteur</li>
+    <li>C->artisan</li>
+    <li>C->détenteur</li>
+    <li>C->révélateur</li>
+    <li>C->tisseur</li>
+    <li>C->façonneur</li>
+    <li>C->orateur</li>
+    <li>C->murmureur</li>
+    <li>C->chantre</li>
+    <li>C->invocateur</li>
+  </BotchJob_WeaponNamerArchmageStaff.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_weapon_name(p=2)->[A] [B]</li>
+    <li>r_weapon_name(p=1)->[B]</li>
+    <li>r_weapon_name(p=2)->[A] [C]</li>
+    <li>r_weapon_name(p=2)->[C] of [B]</li>
+    <li>A->divine</li>
+    <li>A->sacred</li>
+    <li>A->heavenly</li>
+    <li>A->holy</li>
+    <li>A->exalted</li>
+    <li>A->heroic</li>
+    <li>A->angelic</li>
+    <li>A->hallowed</li>
+    <li>A->blessed</li>
+    <li>A->deific</li>
+    <li>A->gallant</li>
+    <li>A->reverent</li>
+    <li>A->immaculate</li>
+    <li>A->glorious</li>
+    <li>A->shining</li>
+    <li>A->noble</li>
+    <li>A->golden</li>
+    <li>A->boundless</li>
+    <li>A->everlasting</li>
+    <li>A->eternal</li>
+    <li>A->unending</li>
+    <li>A->illustrious</li>
+    <li>A->transcendant</li>
+    <li>A->consecrated</li>
+    <li>A->venerable</li>
+    <li>A->righteous</li>
+    <li>A->devout</li>
+    <li>A->dutiful</li>
+    <li>B->incandescence</li>
+    <li>B->zeal</li>
+    <li>B->truth</li>
+    <li>B->light</li>
+    <li>B->valor</li>
+    <li>B->resolution</li>
+    <li>B->heroism</li>
+    <li>B->duty</li>
+    <li>B->retribution</li>
+    <li>B->redemption</li>
+    <li>B->fortitude</li>
+    <li>B->resolve</li>
+    <li>B->purpose</li>
+    <li>B->resolve</li>
+    <li>B->virtue</li>
+    <li>B->honor</li>
+    <li>B->devotion</li>
+    <li>B->radiance</li>
+    <li>B->valiance</li>
+    <li>B->deliverence</li>
+    <li>B->clemency</li>
+    <li>B->faith</li>
+    <li>B->favor</li>
+    <li>B->grace</li>
+    <li>B->reverence</li>
+    <li>B->absolution</li>
+    <li>B->mercy</li>
+    <li>C->guardian</li>
+    <li>C->protector</li>
+    <li>C->warden</li>
+    <li>C->herald</li>
+    <li>C->champion</li>
+    <li>C->defender</li>
+    <li>C->custodian</li>
+    <li>C->sentinel</li>
+    <li>C->spirit</li>
+    <li>C->blade</li>
+    <li>C->edge</li>
+    <li>C->brand</li>
+    <li>C->vow</li>
+    <li>C->oath</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [A] [B] [C] -->
+  <BotchJob_WeaponNamerSanctifiedSword.rulePack.rulesStrings>
+    <li>r_weapon_name(p=2)->[B] [A]</li>
+    <li>r_weapon_name(p=1)->[B]</li>
+    <li>r_weapon_name(p=2)->[C] [A]</li>
+    <li>r_weapon_name(p=2)->[C] [BG]</li>
+    <li>A->divin</li>
+    <li>A->sacré</li>
+    <li>A->céleste</li>
+    <li>A->saint</li>
+    <li>A->exalté</li>
+    <li>A->héroïque</li>
+    <li>A->angélique</li>
+    <li>A->sanctifié</li>
+    <li>A->béni</li>
+    <li>A->déifique</li>
+    <li>A->galant</li>
+    <li>A->révérencieux</li>
+    <li>A->immaculé</li>
+    <li>A->glorieux</li>
+    <li>A->étincelant</li>
+    <li>A->noble</li>
+    <li>A->doré</li>
+    <li>A->infini</li>
+    <li>A->perpétuel</li>
+    <li>A->éternel</li>
+    <li>A->sans fin</li>
+    <li>A->illustre</li>
+    <li>A->transcendant</li>
+    <li>A->consacré</li>
+    <li>A->vénérable</li>
+    <li>A->vertueux</li>
+    <li>A->dévot</li>
+    <li>A->dévoué</li>
+    <li>B->embrasement</li>
+    <li>B->zèle</li>
+    <li>B->serment</li>
+    <li>B->rayon</li>
+    <li>B->courage</li>
+    <li>B->dessein</li>
+    <li>B->héroïsme</li>
+    <li>B->devoir</li>
+    <li>B->châtiment</li>
+    <li>B->rachat</li>
+    <li>B->aplomb</li>
+    <li>B->engagement</li>
+    <li>B->but</li>
+    <li>B->sacrifice</li>
+    <li>B->honneur</li>
+    <li>B->dévouement</li>
+    <li>B->éclat</li>
+    <li>B->salut</li>
+    <li>B->pardon</li>
+    <li>B->credo</li>
+    <li>B->secours</li>
+    <li>B->respect</li>
+    <li>BG->de l'embrasement</li>
+    <li>BG->du zèle</li>
+    <li>BG->de la vérité</li>
+    <li>BG->de la lumière</li>
+    <li>BG->de la vaillance</li>
+    <li>BG->de la résolution</li>
+    <li>BG->de l'héroïsme</li>
+    <li>BG->du devoir</li>
+    <li>BG->du châtiment</li>
+    <li>BG->de la rédemption</li>
+    <li>BG->de la force d'âme</li>
+    <li>BG->de la volonté</li>
+    <li>BG->de la vertu</li>
+    <li>BG->de l'honneur</li>
+    <li>BG->de la dévotion</li>
+    <li>BG->du rayonnement</li>
+    <li>BG->de la bravoure</li>
+    <li>BG->de la délivrance</li>
+    <li>BG->de la clémence</li>
+    <li>BG->de la foi</li>
+    <li>BG->de la faveur</li>
+    <li>BG->de la grâce</li>
+    <li>BG->de la révérence</li>
+    <li>BG->de l'absolution</li>
+    <li>BG->de la miséricorde</li>
+    <li>C->gardien</li>
+    <li>C->protecteur</li>
+    <li>C->garde</li>
+    <li>C->héraut</li>
+    <li>C->champion</li>
+    <li>C->défenseur</li>
+    <li>C->conservateur</li>
+    <li>C->veilleur</li>
+    <li>C->esprit</li>
+    <li>C->fer</li>
+    <li>C->tranchant</li>
+    <li>C->brandon</li>
+    <li>C->vœu</li>
+    <li>C->serment</li>
+  </BotchJob_WeaponNamerSanctifiedSword.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_weapon_name(p=2)->[A] [B]</li>
+    <li>r_weapon_name(p=1)->[C]</li>
+    <li>r_weapon_name(p=2)->[A] [C]</li>
+    <li>A->bronze</li>
+    <li>A->brass</li>
+    <li>A->clockwork</li>
+    <li>A->burnished</li>
+    <li>A->refined</li>
+    <li>A->ceremonial</li>
+    <li>A->mechanical</li>
+    <li>A->forged</li>
+    <li>A->machined</li>
+    <li>A->automatic</li>
+    <li>A->machina</li>
+    <li>A->plated</li>
+    <li>A->reclaimed</li>
+    <li>A->recovered</li>
+    <li>A->repurposed</li>
+    <li>A->sovereign</li>
+    <li>A->autonomous</li>
+    <li>A->relentless</li>
+    <li>A->gilded</li>
+    <li>A->kinetic</li>
+    <li>A->steamforged</li>
+    <li>A->antique</li>
+    <li>A->botched</li>
+    <li>A->unsound</li>
+    <li>A->unstable</li>
+    <li>A->volatile</li>
+    <li>A->erratic</li>
+    <li>A->eccentric</li>
+    <li>A->anomalous</li>
+    <li>B->artifact</li>
+    <li>B->heirloom</li>
+    <li>B->armament</li>
+    <li>B->repeater</li>
+    <li>B->ballista</li>
+    <li>B->instrument</li>
+    <li>B->prototype</li>
+    <li>B->striker</li>
+    <li>B->bolter</li>
+    <li>B->assaulter</li>
+    <li>B->ordnance</li>
+    <li>B->stinger</li>
+    <li>B->bastion</li>
+    <li>B->blaster</li>
+    <li>B->arbalest</li>
+    <li>B->gyro</li>
+    <li>B->slinger</li>
+    <li>B->dispatcher</li>
+    <li>B->suppressor</li>
+    <li>B->boltcaster</li>
+    <li>C->equalizer</li>
+    <li>C->executioner</li>
+    <li>C->barrager</li>
+    <li>C->bombarder</li>
+    <li>C->broadsider</li>
+    <li>C->harpooner</li>
+    <li>C->skewerer</li>
+    <li>C->onslaught</li>
+    <li>C->blitzer</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [A] [B] [C] -->
+  <BotchJob_WeaponNamerAutomatonCrossbow.rulePack.rulesStrings>
+    <li>r_weapon_name(p=2)->[B] [A]</li>
+    <li>r_weapon_name(p=1)->[C]</li>
+    <li>r_weapon_name(p=2)->[C] [A]</li>
+    <li>A->de bronze</li>
+    <li>A->de laiton</li>
+    <li>A->à rouages</li>
+    <li>A->bruni</li>
+    <li>A->raffiné</li>
+    <li>A->cérémoniel</li>
+    <li>A->mécanique</li>
+    <li>A->forgé</li>
+    <li>A->usiné</li>
+    <li>A->automatique</li>
+    <li>A->d'outre-machine</li>
+    <li>A->plaqué</li>
+    <li>A->récupéré</li>
+    <li>A->retrouvé</li>
+    <li>A->détourné</li>
+    <li>A->souverain</li>
+    <li>A->autonome</li>
+    <li>A->acharné</li>
+    <li>A->doré</li>
+    <li>A->cinétique</li>
+    <li>A->forgé à la vapeur</li>
+    <li>A->antique</li>
+    <li>A->raté</li>
+    <li>A->bancal</li>
+    <li>A->instable</li>
+    <li>A->volatil</li>
+    <li>A->erratique</li>
+    <li>A->excentrique</li>
+    <li>A->anormal</li>
+    <li>B->artefact</li>
+    <li>B->héritage</li>
+    <li>B->armement</li>
+    <li>B->répétiteur</li>
+    <li>B->scorpion</li>
+    <li>B->instrument</li>
+    <li>B->prototype</li>
+    <li>B->percuteur</li>
+    <li>B->lance-carreaux</li>
+    <li>B->assaillant</li>
+    <li>B->canon</li>
+    <li>B->dard</li>
+    <li>B->bastion</li>
+    <li>B->foudroyeur</li>
+    <li>B->arc d'acier</li>
+    <li>B->gyroscope</li>
+    <li>B->lanceur</li>
+    <li>B->expéditeur</li>
+    <li>B->silencieux</li>
+    <li>B->jette-carreaux</li>
+    <li>C->égalisateur</li>
+    <li>C->bourreau</li>
+    <li>C->pilonneur</li>
+    <li>C->bombardier</li>
+    <li>C->canonneur</li>
+    <li>C->harponneur</li>
+    <li>C->embrocheur</li>
+    <li>C->déferlement</li>
+    <li>C->foudroyeur</li>
+  </BotchJob_WeaponNamerAutomatonCrossbow.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_weapon_name(p=2)->[A] [B]</li>
+    <li>r_weapon_name(p=1)->[B]</li>
+    <li>r_weapon_name(p=2)->[A] [C]</li>
+    <li>A->fiery</li>
+    <li>A->magma</li>
+    <li>A->blazing</li>
+    <li>A->obsidian</li>
+    <li>A->searing</li>
+    <li>A->scorching</li>
+    <li>A->burning</li>
+    <li>A->flameforged</li>
+    <li>A->flaming</li>
+    <li>A->incinerating</li>
+    <li>A->incendiary</li>
+    <li>A->burning</li>
+    <li>A->smoldering</li>
+    <li>A->lava</li>
+    <li>A->pyroclastic</li>
+    <li>A->scalding</li>
+    <li>A->blistering</li>
+    <li>A->broiling</li>
+    <li>A->ashen</li>
+    <li>A->molten</li>
+    <li>A->engulfing</li>
+    <li>B->inferno</li>
+    <li>B->conflagration</li>
+    <li>B->firestorm</li>
+    <li>B->ember</li>
+    <li>B->cinder</li>
+    <li>B->fissure</li>
+    <li>B->brimstone</li>
+    <li>B->combustion</li>
+    <li>B->meteor</li>
+    <li>B->eruption</li>
+    <li>B->cataclysm</li>
+    <li>B->calamity</li>
+    <li>B->immolation</li>
+    <li>C->smasher</li>
+    <li>C->destroyer</li>
+    <li>C->breaker</li>
+    <li>C->shatterer</li>
+    <li>C->crusher</li>
+    <li>C->annihilator</li>
+    <li>C->demolisher</li>
+    <li>C->onslaught</li>
+    <li>C->fracturer</li>
+    <li>C->ruiner</li>
+    <li>C->devastator</li>
+    <li>C->decimator</li>
+    <li>C->obliterator</li>
+    <li>C->pulveriser</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [A] [B] [C] -->
+  <BotchJob_WeaponNamerVolcanicMaul.rulePack.rulesStrings>
+    <li>r_weapon_name(p=2)->[B] [A]</li>
+    <li>r_weapon_name(p=1)->[B]</li>
+    <li>r_weapon_name(p=2)->[C] [A]</li>
+    <li>A->ardent</li>
+    <li>A->de magma</li>
+    <li>A->flamboyant</li>
+    <li>A->d'obsidienne</li>
+    <li>A->cuisant</li>
+    <li>A->brûlant</li>
+    <li>A->incandescent</li>
+    <li>A->forgé par les flammes</li>
+    <li>A->enflammé</li>
+    <li>A->dévorant</li>
+    <li>A->incendiaire</li>
+    <li>A->embrasé</li>
+    <li>A->fumant</li>
+    <li>A->de lave</li>
+    <li>A->pyroclastique</li>
+    <li>A->bouillant</li>
+    <li>A->torride</li>
+    <li>A->rougeoyant</li>
+    <li>A->cendré</li>
+    <li>A->en fusion</li>
+    <li>A->vorace</li>
+    <li>B->enfer</li>
+    <li>B->incendie</li>
+    <li>B->brasier</li>
+    <li>B->tison</li>
+    <li>B->charbon</li>
+    <li>B->cratère</li>
+    <li>B->soufre</li>
+    <li>B->bûcher</li>
+    <li>B->météore</li>
+    <li>B->volcan</li>
+    <li>B->cataclysme</li>
+    <li>B->désastre</li>
+    <li>B->sacrifice</li>
+    <li>C->cogneur</li>
+    <li>C->destructeur</li>
+    <li>C->briseur</li>
+    <li>C->fracasseur</li>
+    <li>C->broyeur</li>
+    <li>C->annihilateur</li>
+    <li>C->démolisseur</li>
+    <li>C->assaut</li>
+    <li>C->casseur</li>
+    <li>C->ruineur</li>
+    <li>C->dévastateur</li>
+    <li>C->décimateur</li>
+    <li>C->oblitérateur</li>
+    <li>C->pulvérisateur</li>
+  </BotchJob_WeaponNamerVolcanicMaul.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_weapon_name(p=2)->[A] [B]</li>
+    <li>r_weapon_name(p=1)->[B]</li>
+    <li>r_weapon_name(p=2)->[A] [C]</li>
+    <li>A->stone</li>
+    <li>A->boulder</li>
+    <li>A->mountain</li>
+    <li>A->monolith</li>
+    <li>A->tectonic</li>
+    <li>A->shale</li>
+    <li>A->rock</li>
+    <li>A->crystal</li>
+    <li>A->diamond</li>
+    <li>A->granite</li>
+    <li>A->slate</li>
+    <li>A->gravel</li>
+    <li>A->cliff</li>
+    <li>A->ridge</li>
+    <li>A->earth</li>
+    <li>A->formation</li>
+    <li>A->terra</li>
+    <li>A->dreg</li>
+    <li>A->node</li>
+    <li>A->precipice</li>
+    <li>A->mineral</li>
+    <li>A->ore</li>
+    <li>A->iron</li>
+    <li>A->rubble</li>
+    <li>A->cave</li>
+    <li>A->core</li>
+    <li>A->seismic</li>
+    <li>A->basalt</li>
+    <li>A->formation</li>
+    <li>A->ebon</li>
+    <li>A->crater</li>
+    <li>A->cavern</li>
+    <li>A->quartz</li>
+    <li>A->onyx</li>
+    <li>A->obsidian</li>
+    <li>B->shard</li>
+    <li>B->fragment</li>
+    <li>B->remnant</li>
+    <li>B->tremor</li>
+    <li>B->quake</li>
+    <li>B->tumult</li>
+    <li>B->fissure</li>
+    <li>B->shockwave</li>
+    <li>B->landslide</li>
+    <li>B->aftershock</li>
+    <li>B->cataclysm</li>
+    <li>B->calamity</li>
+    <li>B->upheaval</li>
+    <li>B->temblor</li>
+    <li>C->shaper</li>
+    <li>C->dredger</li>
+    <li>C->excavator</li>
+    <li>C->speaker</li>
+    <li>C->destroyer</li>
+    <li>C->breaker</li>
+    <li>C->shatterer</li>
+    <li>C->whisperer</li>
+    <li>C->delver</li>
+    <li>C->buster</li>
+    <li>C->seeker</li>
+    <li>C->fracturer</li>
+    <li>C->ruiner</li>
+    <li>C->demolisher</li>
+    <li>C->caller</li>
+    <li>C->splitter</li>
+    <li>C->divider</li>
+    <li>C->breacher</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [A] [B] [C] -->
+  <BotchJob_WeaponNamerCraghammer.rulePack.rulesStrings>
+    <li>r_weapon_name(p=2)->[B] [A]</li>
+    <li>r_weapon_name(p=1)->[B]</li>
+    <li>r_weapon_name(p=2)->[C] [A]</li>
+    <li>A->de pierre</li>
+    <li>A->des rochers</li>
+    <li>A->de la montagne</li>
+    <li>A->du monolithe</li>
+    <li>A->tectonique</li>
+    <li>A->de schiste</li>
+    <li>A->du roc</li>
+    <li>A->de cristal</li>
+    <li>A->de diamant</li>
+    <li>A->de granite</li>
+    <li>A->d'ardoise</li>
+    <li>A->de gravier</li>
+    <li>A->de la falaise</li>
+    <li>A->de la crête</li>
+    <li>A->de la terre</li>
+    <li>A->des strates</li>
+    <li>A->du limon</li>
+    <li>A->des scories</li>
+    <li>A->du filon</li>
+    <li>A->du précipice</li>
+    <li>A->minéral</li>
+    <li>A->du minerai</li>
+    <li>A->de fer</li>
+    <li>A->des décombres</li>
+    <li>A->de la grotte</li>
+    <li>A->du noyau</li>
+    <li>A->sismique</li>
+    <li>A->de basalte</li>
+    <li>A->des profondeurs</li>
+    <li>A->d'ébène</li>
+    <li>A->du cratère</li>
+    <li>A->de la caverne</li>
+    <li>A->de quartz</li>
+    <li>A->d'onyx</li>
+    <li>A->d'obsidienne</li>
+    <li>B->éclat</li>
+    <li>B->fragment</li>
+    <li>B->vestige</li>
+    <li>B->tremblement</li>
+    <li>B->séisme</li>
+    <li>B->tumulte</li>
+    <li>B->crevasse</li>
+    <li>B->onde de choc</li>
+    <li>B->glissement</li>
+    <li>B->réplique</li>
+    <li>B->cataclysme</li>
+    <li>B->désastre</li>
+    <li>B->bouleversement</li>
+    <li>B->secousse</li>
+    <li>C->façonneur</li>
+    <li>C->dragueur</li>
+    <li>C->excavateur</li>
+    <li>C->orateur</li>
+    <li>C->destructeur</li>
+    <li>C->briseur</li>
+    <li>C->fracasseur</li>
+    <li>C->murmureur</li>
+    <li>C->fouilleur</li>
+    <li>C->casseur</li>
+    <li>C->chercheur</li>
+    <li>C->broyeur</li>
+    <li>C->ruineur</li>
+    <li>C->démolisseur</li>
+    <li>C->invocateur</li>
+    <li>C->fendeur</li>
+    <li>C->diviseur</li>
+    <li>C->perceur</li>
+  </BotchJob_WeaponNamerCraghammer.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_weapon_name(p=2)->[A]'s [B]</li>
+    <li>r_weapon_name(p=1)->[B]</li>
+    <li>r_weapon_name(p=2)->[C] [B]</li>
+    <li>A->nature</li>
+    <li>A->forest</li>
+    <li>A->thicket</li>
+    <li>A->woodland</li>
+    <li>A->wildwood</li>
+    <li>A->meadow</li>
+    <li>A->prairie</li>
+    <li>A->steppe</li>
+    <li>A->grassland</li>
+    <li>A->wind</li>
+    <li>A->sun</li>
+    <li>A->willow</li>
+    <li>A->earth</li>
+    <li>A->wild</li>
+    <li>A->primal</li>
+    <li>A->tree</li>
+    <li>A->summer</li>
+    <li>A->spring</li>
+    <li>A->hunter</li>
+    <li>A->druid</li>
+    <li>A->soothsayer</li>
+    <li>A->briar</li>
+    <li>A->thorn</li>
+    <li>A->bramble</li>
+    <li>A->season</li>
+    <li>A->glade</li>
+    <li>A->vale</li>
+    <li>B->bounty</li>
+    <li>B->grace</li>
+    <li>B->devotion</li>
+    <li>B->warmth</li>
+    <li>B->ardor</li>
+    <li>B->refuge</li>
+    <li>B->sanctuary</li>
+    <li>B->benevolence</li>
+    <li>B->comfort</li>
+    <li>B->heart</li>
+    <li>B->spirit</li>
+    <li>B->stride</li>
+    <li>B->harmony</li>
+    <li>B->allure</li>
+    <li>B->dream</li>
+    <li>B->serenity</li>
+    <li>B->tranquility</li>
+    <li>B->blessing</li>
+    <li>B->essence</li>
+    <li>B->vision</li>
+    <li>B->kinship</li>
+    <li>B->melody</li>
+    <li>B->expanse</li>
+    <li>B->affinity</li>
+    <li>B->repose</li>
+    <li>B->harvest</li>
+    <li>B->tribute</li>
+    <li>B->favor</li>
+    <li>B->melody</li>
+    <li>B->boon</li>
+    <li>B->empathy</li>
+    <li>B->echo</li>
+    <li>B->instinct</li>
+    <li>B->accord</li>
+    <li>B->unity</li>
+    <li>B->succor</li>
+    <li>B->chorus</li>
+    <li>B->murmur</li>
+    <li>B->clarity</li>
+    <li>B->cunning</li>
+    <li>B->renewal</li>
+    <li>C->druidic</li>
+    <li>C->natural</li>
+    <li>C->viridian</li>
+    <li>C->sunblessed</li>
+    <li>C->earthbound</li>
+    <li>C->leafy</li>
+    <li>C->emerald</li>
+    <li>C->flourishing</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [A] [B] [C] -->
+  <BotchJob_WeaponNamerVerdantBow.rulePack.rulesStrings>
+    <li>r_weapon_name(p=2)->[B] [A]</li>
+    <li>r_weapon_name(p=1)->[B]</li>
+    <li>r_weapon_name(p=2)->[B] [C]</li>
+    <li>A->de la nature</li>
+    <li>A->de la forêt</li>
+    <li>A->du fourré</li>
+    <li>A->des bois</li>
+    <li>A->du bois sauvage</li>
+    <li>A->du pré</li>
+    <li>A->de la prairie</li>
+    <li>A->de la steppe</li>
+    <li>A->des herbages</li>
+    <li>A->du vent</li>
+    <li>A->du soleil</li>
+    <li>A->du saule</li>
+    <li>A->de la terre</li>
+    <li>A->des terres sauvages</li>
+    <li>A->des origines</li>
+    <li>A->de l'arbre</li>
+    <li>A->de l'été</li>
+    <li>A->du printemps</li>
+    <li>A->du chasseur</li>
+    <li>A->du druide</li>
+    <li>A->du devin</li>
+    <li>A->de la bruyère</li>
+    <li>A->de l'épine</li>
+    <li>A->des ronces</li>
+    <li>A->des saisons</li>
+    <li>A->de la clairière</li>
+    <li>A->du vallon</li>
+    <li>B->don</li>
+    <li>B->charme</li>
+    <li>B->dévouement</li>
+    <li>B->réconfort</li>
+    <li>B->élan</li>
+    <li>B->refuge</li>
+    <li>B->sanctuaire</li>
+    <li>B->bienfait</li>
+    <li>B->repos</li>
+    <li>B->cœur</li>
+    <li>B->esprit</li>
+    <li>B->pas</li>
+    <li>B->accord</li>
+    <li>B->attrait</li>
+    <li>B->songe</li>
+    <li>B->calme</li>
+    <li>B->silence</li>
+    <li>B->vœu</li>
+    <li>B->souffle</li>
+    <li>B->regard</li>
+    <li>B->lien</li>
+    <li>B->chant</li>
+    <li>B->horizon</li>
+    <li>B->penchant</li>
+    <li>B->sommeil</li>
+    <li>B->fruit</li>
+    <li>B->tribut</li>
+    <li>B->soutien</li>
+    <li>B->hymne</li>
+    <li>B->présent</li>
+    <li>B->partage</li>
+    <li>B->écho</li>
+    <li>B->instinct</li>
+    <li>B->pacte</li>
+    <li>B->concert</li>
+    <li>B->secours</li>
+    <li>B->chœur</li>
+    <li>B->murmure</li>
+    <li>B->éveil</li>
+    <li>B->flair</li>
+    <li>B->renouveau</li>
+    <li>C->druidique</li>
+    <li>C->naturel</li>
+    <li>C->verdoyant</li>
+    <li>C->béni du soleil</li>
+    <li>C->enraciné</li>
+    <li>C->feuillu</li>
+    <li>C->émeraude</li>
+    <li>C->florissant</li>
+  </BotchJob_WeaponNamerVerdantBow.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_weapon_name(p=2)->[A] [B]</li>
+    <li>r_weapon_name(p=1)->[C]</li>
+    <li>r_weapon_name(p=2)->[A] [C]</li>
+    <li>A->golden</li>
+    <li>A->distinguished</li>
+    <li>A->burnished</li>
+    <li>A->refined</li>
+    <li>A->ceremonial</li>
+    <li>A->black powder</li>
+    <li>A->regal</li>
+    <li>A->esteemed</li>
+    <li>A->aristocratic</li>
+    <li>A->cultured</li>
+    <li>A->dignified</li>
+    <li>A->courtly</li>
+    <li>A->venerable</li>
+    <li>A->noble</li>
+    <li>A->sovereign</li>
+    <li>A->acclaimed</li>
+    <li>A->stately</li>
+    <li>A->ornate</li>
+    <li>A->eminent</li>
+    <li>A->baroque</li>
+    <li>A->antique</li>
+    <li>A->extravagant</li>
+    <li>A->ornamental</li>
+    <li>A->opulent</li>
+    <li>A->elegant</li>
+    <li>A->exquisite</li>
+    <li>A->illustrious</li>
+    <li>A->renowned</li>
+    <li>B->longshot</li>
+    <li>B->heirloom</li>
+    <li>B->armament</li>
+    <li>B->hunter</li>
+    <li>B->shooter</li>
+    <li>B->oneshot</li>
+    <li>B->instrument</li>
+    <li>B->smoothbore</li>
+    <li>B->striker</li>
+    <li>B->bolter</li>
+    <li>B->assaulter</li>
+    <li>B->matchlock</li>
+    <li>B->fusil</li>
+    <li>B->bastion</li>
+    <li>B->blaster</li>
+    <li>B->sniper</li>
+    <li>B->slayer</li>
+    <li>B->perforator</li>
+    <li>B->dispatcher</li>
+    <li>B->suppressor</li>
+    <li>B->piercer</li>
+    <li>C->equalizer</li>
+    <li>C->executioner</li>
+    <li>C->longshot</li>
+    <li>C->judicator</li>
+    <li>C->knight slayer</li>
+    <li>C->sharpshooter</li>
+    <li>C->deadeye</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [A] [B] [C] -->
+  <BotchJob_WeaponNamerGildedArquebus.rulePack.rulesStrings>
+    <li>r_weapon_name(p=2)->[B] [A]</li>
+    <li>r_weapon_name(p=1)->[C]</li>
+    <li>r_weapon_name(p=2)->[C] [A]</li>
+    <li>A->doré</li>
+    <li>A->distingué</li>
+    <li>A->bruni</li>
+    <li>A->raffiné</li>
+    <li>A->cérémoniel</li>
+    <li>A->à poudre noire</li>
+    <li>A->royal</li>
+    <li>A->estimé</li>
+    <li>A->aristocratique</li>
+    <li>A->cultivé</li>
+    <li>A->digne</li>
+    <li>A->courtois</li>
+    <li>A->vénérable</li>
+    <li>A->noble</li>
+    <li>A->souverain</li>
+    <li>A->acclamé</li>
+    <li>A->imposant</li>
+    <li>A->orné</li>
+    <li>A->éminent</li>
+    <li>A->baroque</li>
+    <li>A->antique</li>
+    <li>A->extravagant</li>
+    <li>A->ornemental</li>
+    <li>A->opulent</li>
+    <li>A->élégant</li>
+    <li>A->exquis</li>
+    <li>A->illustre</li>
+    <li>A->renommé</li>
+    <li>B->tireur</li>
+    <li>B->héritage</li>
+    <li>B->armement</li>
+    <li>B->chasseur</li>
+    <li>B->faiseur de feu</li>
+    <li>B->coup unique</li>
+    <li>B->instrument</li>
+    <li>B->canon lisse</li>
+    <li>B->percuteur</li>
+    <li>B->cracheur de plomb</li>
+    <li>B->assaillant</li>
+    <li>B->serpentin</li>
+    <li>B->fusil</li>
+    <li>B->bastion</li>
+    <li>B->foudroyeur</li>
+    <li>B->franc-tireur</li>
+    <li>B->tueur</li>
+    <li>B->perforateur</li>
+    <li>B->expéditeur</li>
+    <li>B->silencieux</li>
+    <li>B->perceur</li>
+    <li>C->égalisateur</li>
+    <li>C->bourreau</li>
+    <li>C->long tir</li>
+    <li>C->juge</li>
+    <li>C->tueur de chevaliers</li>
+    <li>C->tireur d'élite</li>
+    <li>C->œil de lynx</li>
+  </BotchJob_WeaponNamerGildedArquebus.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_weapon_name(p=2)->[A] [B]</li>
+    <li>r_weapon_name(p=1)->[C]</li>
+    <li>r_weapon_name(p=2)->[A] [C]</li>
+    <li>A->rougish</li>
+    <li>A->shadowy</li>
+    <li>A->hidden</li>
+    <li>A->assassin's</li>
+    <li>A->scoundrel's</li>
+    <li>A->blackguard's</li>
+    <li>A->sneakthief's</li>
+    <li>A->miscreant's</li>
+    <li>A->knave's</li>
+    <li>A->vagabond's</li>
+    <li>A->cloaked</li>
+    <li>A->malicious</li>
+    <li>A->silent</li>
+    <li>A->lethal</li>
+    <li>A->reticent</li>
+    <li>A->shaded</li>
+    <li>A->veiled</li>
+    <li>A->enshrouded</li>
+    <li>A->rascal's</li>
+    <li>A->phantom's</li>
+    <li>A->obscuring</li>
+    <li>A->furtive</li>
+    <li>A->evasive</li>
+    <li>A->shady</li>
+    <li>A->shrewd</li>
+    <li>A->subtle</li>
+    <li>A->infiltrator's</li>
+    <li>A->twisted</li>
+    <li>A->blinding</li>
+    <li>B->edge</li>
+    <li>B->shiv</li>
+    <li>B->dirk</li>
+    <li>B->backstabber</li>
+    <li>B->razor</li>
+    <li>B->shank</li>
+    <li>B->claw</li>
+    <li>B->sting</li>
+    <li>B->fang</li>
+    <li>B->stiletto</li>
+    <li>B->crescent</li>
+    <li>B->slicer</li>
+    <li>B->scalpel</li>
+    <li>B->kris</li>
+    <li>B->cinquedea</li>
+    <li>B->blade</li>
+    <li>B->shard</li>
+    <li>B->carver</li>
+    <li>B->puncturer</li>
+    <li>B->finesse</li>
+    <li>B->gouger</li>
+    <li>B->executioner</li>
+    <li>B->quickblade</li>
+    <li>C->backstabber</li>
+    <li>C->bloodletter</li>
+    <li>C->throatcutter</li>
+    <li>C->deciever</li>
+    <li>C->finesse</li>
+    <li>C->beguiler</li>
+    <li>C->double crosser</li>
+    <li>C->requiem</li>
+    <li>C->heartseeker</li>
+    <li>C->dirge</li>
+    <li>C->lament</li>
+    <li>C->mercy</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [A] [B] [C] -->
+  <BotchJob_WeaponNamerShroudedDagger.rulePack.rulesStrings>
+    <li>r_weapon_name(p=2)->[B] [A]</li>
+    <li>r_weapon_name(p=1)->[C]</li>
+    <li>r_weapon_name(p=2)->[C] [A]</li>
+    <li>A->filou</li>
+    <li>A->ténébreux</li>
+    <li>A->caché</li>
+    <li>A->de l'assassin</li>
+    <li>A->de la canaille</li>
+    <li>A->du scélérat</li>
+    <li>A->du voleur</li>
+    <li>A->du mécréant</li>
+    <li>A->du fripon</li>
+    <li>A->du vagabond</li>
+    <li>A->dissimulé</li>
+    <li>A->malveillant</li>
+    <li>A->silencieux</li>
+    <li>A->mortel</li>
+    <li>A->réticent</li>
+    <li>A->ombragé</li>
+    <li>A->voilé</li>
+    <li>A->enveloppé d'ombre</li>
+    <li>A->du coquin</li>
+    <li>A->du fantôme</li>
+    <li>A->obscurcissant</li>
+    <li>A->furtif</li>
+    <li>A->évasif</li>
+    <li>A->louche</li>
+    <li>A->rusé</li>
+    <li>A->subtil</li>
+    <li>A->de l'espion</li>
+    <li>A->tordu</li>
+    <li>A->aveuglant</li>
+    <li>B->tranchant</li>
+    <li>B->surin</li>
+    <li>B->dirk</li>
+    <li>B->frappeur dans le dos</li>
+    <li>B->rasoir</li>
+    <li>B->poinçon</li>
+    <li>B->ongle</li>
+    <li>B->dard</li>
+    <li>B->croc</li>
+    <li>B->stylet</li>
+    <li>B->croissant</li>
+    <li>B->trancheur</li>
+    <li>B->scalpel</li>
+    <li>B->kriss</li>
+    <li>B->coutelas</li>
+    <li>B->fer</li>
+    <li>B->éclat</li>
+    <li>B->ciseleur</li>
+    <li>B->perceur</li>
+    <li>B->doigté</li>
+    <li>B->écorcheur</li>
+    <li>B->bourreau</li>
+    <li>B->fer vif</li>
+    <li>C->frappeur dans le dos</li>
+    <li>C->saigneur</li>
+    <li>C->trancheur de gorges</li>
+    <li>C->trompeur</li>
+    <li>C->doigté</li>
+    <li>C->enjôleur</li>
+    <li>C->traître</li>
+    <li>C->requiem</li>
+    <li>C->chasseur de cœurs</li>
+    <li>C->chant funèbre</li>
+    <li>C->sanglot</li>
+    <li>C->coup de grâce</li>
+  </BotchJob_WeaponNamerShroudedDagger.rulePack.rulesStrings>
+
+</LanguageData>

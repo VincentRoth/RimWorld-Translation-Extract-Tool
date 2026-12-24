@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->Protect the Artificer</li>
+    <li>adjAny->hunted</li>
+    <li>adjAny->fleeing</li>
+    <li>adjAny->solitary</li>
+    <li>adjAny->ambushed</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <VR_ArtificerProtect.questNameRules.rulesStrings>
+    <li>questName-&gt;Protéger l'artificier</li>
+    <li>adjAny-&gt;traqué</li>
+    <li>adjAny-&gt;en fuite</li>
+    <li>adjAny-&gt;solitaire</li>
+    <li>adjAny-&gt;pris en embuscade</li>
+  </VR_ArtificerProtect.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->[asker_nameFull], an explorer has sent a missive. [asker_pronoun] has acquired a rare artificer implant during a ruins dig and their guards were killed in an ambush. They escaped, but is now being followed by (*Threat)a reclamation squad(/Threat).\n\n[asker_nameDef] wants to join your colony.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_nameFull] [asker_pronoun] [asker_nameDef] -->
+  <VR_ArtificerProtect.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[asker_nameFull], de la profession d'explorateur, vous envoie une missive. [asker_pronoun] a mis la main sur un rare implant d'artificier en fouillant des ruines, mais ses gardes ont été tués dans une embuscade. [asker_nameDef] a pu s'échapper, mais (*Threat)une escouade de récupération(/Threat) est à ses trousses.\n\n[asker_nameDef] veut rejoindre votre colonie.</li>
+  </VR_ArtificerProtect.questDescriptionRules.rulesStrings>
+
+  <!-- EN: {BASELABEL}: Construct reclamation squad -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {BASELABEL} -->
+  <VR_ArtificerProtect.root.nodes.Delay.node.parms.6.value.slateRef>{BASELABEL} : escouade de récupération d'automates</VR_ArtificerProtect.root.nodes.Delay.node.parms.6.value.slateRef>
+
+  <!-- EN: {BASETEXT}\n\nThis is the construct reclamation squad that was hunting [../asker_nameFull]. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {BASETEXT} [../asker_nameFull] -->
+  <VR_ArtificerProtect.root.nodes.Delay.node.parms.7.value.slateRef>{BASETEXT}\n\nC'est l'escouade de récupération d'automates qui traquait [../asker_nameFull].</VR_ArtificerProtect.root.nodes.Delay.node.parms.7.value.slateRef>
+
+</LanguageData>

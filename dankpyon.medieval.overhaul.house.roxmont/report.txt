@@ -1,0 +1,66 @@
+﻿Mod : Medieval Overhaul: House Roxmont [dankpyon.medieval.overhaul.house.roxmont]  — version jeu 1.7
+Entrées defs : 198, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Medieval Overhaul
+Note : Defs du mod : 198 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    66  PawnKindDef
+    53  ThingDef
+    32  ThoughtDef
+    15  FactionDef
+    15  RecipeDef
+     9  HediffDef
+     6  ScenarioDef
+     2  TraderKindDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Medieval Overhaul/Chemfuel_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Component_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ChemfuelMilkable.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ClothChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_LeatherChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MealRetexture.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MetalChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_NoFuelForTorches.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveExostrider.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveHornets.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveJunk.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_SlopDispenser.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_VanillaMineables.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_WoodChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/SetName_Ideology_Buildings.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Schematics.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+
+== Champs texte non marqués ignorés (top 40) ==
+      60  SpecificApparelRequirement.requiredTag
+      18  SymbolDef.thing
+      14  BackstoryCategoryFilter.categories
+      14  BuildingLootableExtension.enemysToSpawn
+      14  BuildingLootableExtension.randomItems
+      12  SymbolDef.stuff
+      12  SymbolDef.pawnKindDef
+       6  StockGenerator_BuyTradeTag.tag
+       4  ScenPart_PlanetLayer.tag
+       2  StructureLayoutDef.roofGrid
+       2  StructureLayoutDef.terrainGrid
+       2  StructureLayoutDef.modRequirements
+       2  ProcessDef.filledGraphicSuffix
+       2  CompProperties_Shield.shieldTags
+
+== Avertissements ==
+  ParentName introuvable : DBHMosaicBase (def TerrainDef/DankPyon_DBHMosaicClay)
+  ParentName introuvable : BasedWaterTower (def ThingDef/EEG_WaterTowerS)
+  ParentName introuvable : BasedWaterWell (def ThingDef/EGG_AdvancedWell)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_LogBoiler)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_HotWaterTank)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_BurnPit)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_SewageSepticTank)
+  ParentName introuvable : VFEArch_WoodenParquetBase (def TerrainDef/DankPyon_VFEArch_WoodenParquetDarkWood)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/VFEArch_CobblestoneFloorMarble)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/DankPyon_VFEArch_PolishedStoneFloorClay)
+  ParentName introuvable : StoneSlabsBase (def TerrainDef/DankPyon_VFEArch_SlabsClay)
+  ParentName introuvable : FineMetalTileBase (def TerrainDef/DankPyon_VFEArch_FineIronTile)

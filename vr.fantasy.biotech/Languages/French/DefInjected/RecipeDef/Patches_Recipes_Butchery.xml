@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: shred constructs -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- FR du jeu de base : déchiqueter le corps d'un mécanoïde ou d'un drone -->
+  <ButcherCorpseMechanoid.label>broyer des automates</ButcherCorpseMechanoid.label>
+
+  <!-- EN: Shred a dead construct to try to salvage usable material. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <!-- FR du jeu de base : Déchiqueter un mécanoïde ou un drone pour en récupérer les matériaux utilisables. -->
+  <ButcherCorpseMechanoid.description>Broyer un automate mort pour tenter d'en récupérer des matériaux utilisables.</ButcherCorpseMechanoid.description>
+
+  <!-- EN: Shredding construct. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- FR du jeu de base : Déchiquette un mécanoïde. -->
+  <ButcherCorpseMechanoid.jobString>Broie un automate.</ButcherCorpseMechanoid.jobString>
+
+  <!-- EN: smash constructs -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- FR du jeu de base : fracasser un mécanoïde ou un drone -->
+  <SmashCorpseMechanoid.label>démolir des automates</SmashCorpseMechanoid.label>
+
+  <!-- EN: Smash a dead construct with simple hand tools to salvage usable material. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <!-- FR du jeu de base : Fracasser un mécanoïde ou un drone hors service avec de simples outils à main pour récupérer le matériel utilisable. -->
+  <SmashCorpseMechanoid.description>Démolir un automate mort avec de simples outils à main pour en récupérer des matériaux utilisables.</SmashCorpseMechanoid.description>
+
+  <!-- EN: Smashing construct. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- FR du jeu de base : Fracasse un mécanoïde. -->
+  <SmashCorpseMechanoid.jobString>Démolit un automate.</SmashCorpseMechanoid.jobString>
+
+</LanguageData>

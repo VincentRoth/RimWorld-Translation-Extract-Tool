@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Implant sublink -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <VR_Artificer_ControlSublink.comps.CompUsableImplant.useLabel>Implanter un sous-lien</VR_Artificer_ControlSublink.comps.CompUsableImplant.useLabel>
+
+  <!-- EN: control sublink (standard) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VR_Artificer_ControlSublink.label>sous-lien (standard)</VR_Artificer_ControlSublink.label>
+
+  <!-- EN: A neural implant which gives a mechanitor an additional control group. Additionally, the sublink slightly increases the work speed of any mechanoids controlled by the mechanitor.\n\nThis standard-tier sublink can only increase the control group count up to 3. To go higher, a higher-tier sublink implant must be used.\n\nIt can be self-installed without surgery.\n\nThis implant can be installed up to 3 times to increase its effect. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VR_Artificer_ControlSublink.description>Un implant neural qui donne à un artificier un groupe de contrôle supplémentaire. Le sous-lien augmente aussi légèrement la vitesse de travail de tous ses automates.\n\nCe sous-lien standard ne peut porter le nombre de groupes de contrôle qu'à 3. Pour aller plus loin, il faut un sous-lien de niveau supérieur.\n\nIl peut s'installer soi-même, sans chirurgie.\n\nCet implant peut être installé jusqu'à 3 fois pour augmenter son effet.</VR_Artificer_ControlSublink.description>
+
+  <!-- EN: Implant high sublink -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <VR_Artificer_ControlSublinkHigh.comps.CompUsableImplant.useLabel>Implanter un sous-lien supérieur</VR_Artificer_ControlSublinkHigh.comps.CompUsableImplant.useLabel>
+
+  <!-- EN: control sublink (high) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VR_Artificer_ControlSublinkHigh.label>sous-lien (élevé)</VR_Artificer_ControlSublinkHigh.label>
+
+  <!-- EN: A neural implant which gives a mechanitor an additional control group. Additionally, the sublink slightly increases the work speed of any mechanoids controlled by the mechanitor.\n\nThis high-tier implant can increase the control group count up to 6.\n\nIt can be self-installed without surgery.\n\nThis implant can be installed up to 3 times to increase its effect. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VR_Artificer_ControlSublinkHigh.description>Un implant neural qui donne à un artificier un groupe de contrôle supplémentaire. Le sous-lien augmente aussi légèrement la vitesse de travail de tous ses automates.\n\nCet implant avancé peut porter le nombre de groupes de contrôle à 6.\n\nIl peut s'installer soi-même, sans chirurgie.\n\nCet implant peut être installé jusqu'à 3 fois pour augmenter son effet.</VR_Artificer_ControlSublinkHigh.description>
+
+  <!-- EN: Implant {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (officiel) : à relire -->
+  <VR_Artificer_MechFormfeeder.comps.CompUsableImplant.useLabel>Implanter {0_label}</VR_Artificer_MechFormfeeder.comps.CompUsableImplant.useLabel>
+
+  <!-- EN: mech gestation processor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VR_Artificer_MechFormfeeder.label>processeur de gestation mech</VR_Artificer_MechFormfeeder.label>
+
+  <!-- EN: An implant which increases the speed at which a mechanitor can produce mechs in a mech gestator. The processor optimizes the behavior of the mechanites in the mech forming tank.\n\nThis implant can be self-installed in the same way as the mechlink.\n\nThis implant can be installed up to 6 times to increase its effect. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VR_Artificer_MechFormfeeder.description>Un implant qui augmente la vitesse à laquelle un artificier produit des automates dans un gestator. Le processeur optimise le comportement des mécanites dans la cuve de formation.\n\nCet implant s'installe soi-même, comme le lien d'artificier.\n\nCet implant peut être installé jusqu'à 6 fois pour augmenter son effet.</VR_Artificer_MechFormfeeder.description>
+
+</LanguageData>

@@ -1,0 +1,70 @@
+﻿Mod : Medieval Overhaul Tweaks [zenlor.motweaks]  — version jeu 1.7
+Entrées defs : 32, Keyed : 72
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Medieval Overhaul, Vanilla Factions Expanded - Tribals, Adaptive Primitive Storage, Alpha Biomes, Dubs Bad Hygiene, Cash Register (Continued), Det's Xenotypes - Stoneborn, Fortifications - Medieval - Material, MendAndRecycle, More Linkables, Vanilla Psycast Expanded - Biotech Integration, [BT] SpawnThoseGenes!, The Profaned, Vanilla Factions Expanded - Classical
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 1
+Note :   touché : [JPT] Open The Windows [jpt.openthewindows] (6 def(s), xpath : Glassworks)
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Defs du mod : 107 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 32 entrées en plus du mod seul
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note :   aucune clé modifiée sur les defs des mods touchés
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Menus XML Extensions (clés Keyed, sans index de liste) : 75 textes en 72 clés Keyed (DFP_XmlExtensionsMenu.xml), dont 0 sous la clé tKey déjà posée par le mod, et 72 opérations de patch (Patches\DFP_XmlExtensionsMenu_tKeys.xml)
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    30  RecipeDef
+     2  ResearchProjectDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
+  Medieval Overhaul/Chemfuel_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Component_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ChemfuelMilkable.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ClothChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_LeatherChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MealRetexture.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MetalChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_NoFuelForTorches.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveExostrider.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveHornets.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveJunk.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_SlopDispenser.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_VanillaMineables.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_WoodChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/SetName_Ideology_Buildings.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Schematics.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul Tweaks/AdaptivePrimitiveStorage_Patches.xml: XmlExtensions.PatchOperationAddOrReplace  xpath=Defs/ThingDef[
+              defName="ASF_WovenBasket" or
+              defName="ASF_WovenBasketDouble" or
+              defName="ASF_WovenBasketTriple"
+            ]/researchPrerequisites
+  Medieval Overhaul Tweaks/AdaptivePrimitiveStorage_Patches.xml: XmlExtensions.PatchOperationAddOrReplace  xpath=Defs/ThingDef[defName="ASF_Granary"]/researchPrerequisites
+  Medieval Overhaul Tweaks/AdaptivePrimitiveStorage_Patches.xml: XmlExtensions.PatchOperationAddOrReplace  xpath=Defs/ThingDef[
+              defName="ASF_WeaponRack" or
+              defName="ASF_ClayPotCovered" or
+              defName="ASF_ClayPotUncovered" or
+              defName="ASF_CellarStone"
+            ]/researchPrerequisites
+  Medieval Overhaul Tweaks/AdvancedDeepDrill_Patches.xml: XmlExtensions.DefDatabaseOperationAddDef
+
+== Types de def introuvables (DLL absente ?) ==
+  FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+     111  SettingContainer.key
+     111  KeyedSettingContainer.defaultValue
+       3  SettingsMenuDef.modId
+       3  SettingContainer.label
+
+== Avertissements ==
+  ParentName introuvable : VFEArch_WoodenParquetBase (def TerrainDef/DankPyon_VFEArch_WoodenParquetDarkWood)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/VFEArch_CobblestoneFloorMarble)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/DankPyon_VFEArch_PolishedStoneFloorClay)
+  ParentName introuvable : StoneSlabsBase (def TerrainDef/DankPyon_VFEArch_SlabsClay)
+  ParentName introuvable : FineMetalTileBase (def TerrainDef/DankPyon_VFEArch_FineIronTile)
+  ParentName introuvable : LTS_Buildings (def ThingDef/BotchJob_ProfanedGate)

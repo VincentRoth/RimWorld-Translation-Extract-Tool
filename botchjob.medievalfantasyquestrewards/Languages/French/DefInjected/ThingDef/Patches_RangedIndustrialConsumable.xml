@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: fireball staff -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- FR du jeu de base : lance-roquettes triple -->
+  <Gun_TripleRocket.label>bâton de boule de feu</Gun_TripleRocket.label>
+
+  <!-- EN: An unstable fire staff.\n\nIt fires out three explosive fireballs at a target location but will destroy itself in the process. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- FR du jeu de base : Un lance-roquettes à usage unique qui tire un groupe de trois roquettes explosives de gros calibre. Efficace contre de petits groupes de cibles difficiles.\n\nÀ cause de sa lourdeur, de son usage unique, et de la destruction massive qu'il provoque, on dit qu'il faut être un peu fou pour utiliser cette arme. -->
+  <Gun_TripleRocket.description>Un bâton de feu instable.\n\nIl lance trois boules de feu explosives sur l'endroit visé, mais se détruit au passage.</Gun_TripleRocket.description>
+
+  <!-- EN: fireball staff -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- FR du jeu de base : lance-roquettes triple -->
+  <Gun_TripleRocket.verbs.Verb_ShootOneUse.label>bâton de boule de feu</Gun_TripleRocket.verbs.Verb_ShootOneUse.label>
+
+  <!-- EN: great fireball staff -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <!-- FR du jeu de base : lance-roquettes apocalyptique -->
+  <Gun_DoomsdayRocket.label>bâton de grande boule de feu</Gun_DoomsdayRocket.label>
+
+  <!-- EN: An unstable fire staff.\n\nIt fires out a single, highly destructive fireball at a target location but will destroy itself in the process. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- FR du jeu de base : Un lance-roquettes à usage unique qui tire un énorme projectile explosif. Efficace contre de grands groupes de cibles faciles. Démarre des incendies.\n\nÀ cause de sa lourdeur, de son usage unique, et de la destruction massive qu'il provoque, on dit qu'il faut être un peu fou pour utiliser cette arme. -->
+  <Gun_DoomsdayRocket.description>Un bâton de feu instable.\n\nIl lance une seule boule de feu, extrêmement destructrice, sur l'endroit visé, mais se détruit au passage.</Gun_DoomsdayRocket.description>
+
+  <!-- EN: great fireball staff -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <!-- FR du jeu de base : lance-roquettes apocalyptique -->
+  <Gun_DoomsdayRocket.verbs.Verb_ShootOneUse.label>bâton de grande boule de feu</Gun_DoomsdayRocket.verbs.Verb_ShootOneUse.label>
+
+</LanguageData>

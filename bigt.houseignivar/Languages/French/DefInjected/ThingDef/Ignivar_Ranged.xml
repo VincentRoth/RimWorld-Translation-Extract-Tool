@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Stavegonne -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <Ignivar_Stavegonne.label>canon à hampe</Ignivar_Stavegonne.label>
+
+  <!-- EN: A hand cannon of House Ignivar, forged by the flamesmiths, delivering fire and force with deliberate, unrelenting precision. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Ignivar_Stavegonne.description>Un canon à main de la Maison Ignivar, forgé par les forgeflammes, qui délivre feu et puissance avec une précision calculée et implacable.</Ignivar_Stavegonne.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <Ignivar_Stavegonne.tools.stock.label>crosse</Ignivar_Stavegonne.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <Ignivar_Stavegonne.tools.barrel.label>canon</Ignivar_Stavegonne.tools.barrel.label>
+
+  <!-- EN: Stavegonne -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Ignivar_Stavegonne.verbs.Verb_Shoot.label>canon à hampe</Ignivar_Stavegonne.verbs.Verb_Shoot.label>
+
+  <!-- EN: handgonne shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <Ignivar_Bullet_Handgonne.label>tir de canon à main</Ignivar_Bullet_Handgonne.label>
+
+  <!-- EN: Fyrlance -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <Ignivar_Fyrlance.label>pyrolance</Ignivar_Fyrlance.label>
+
+  <!-- EN: The pinnacle of the Flamesmiths designs, an engine of destruction that hurls burning tar in gouts of flame. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Ignivar_Fyrlance.description>Le sommet de l'art des forgeflammes, un engin de destruction qui crache des jets de goudron enflammé.</Ignivar_Fyrlance.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <Ignivar_Fyrlance.tools.stock.label>crosse</Ignivar_Fyrlance.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <Ignivar_Fyrlance.tools.barrel.label>canon</Ignivar_Fyrlance.tools.barrel.label>
+
+  <!-- EN: Fyrlance -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Ignivar_Fyrlance.verbs.Verb_Shoot.label>pyrolance</Ignivar_Fyrlance.verbs.Verb_Shoot.label>
+
+  <!-- EN: incendiary bolt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <Bullet_Firelance.label>carreau incendiaire</Bullet_Firelance.label>
+
+  <!-- EN: Ignivar Fyrpot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <Ignivar_Fyrpot.label>pyropot d'Ignivar</Ignivar_Fyrpot.label>
+
+  <!-- EN: Forged in Ignivar forges, the Fyrpot bursts into life on impact, sending gouts of flame to consume all in its path. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Ignivar_Fyrpot.description>Façonné dans les forges d'Ignivar, le pyropot s'embrase à l'impact et projette des gerbes de flammes qui consument tout sur leur passage.</Ignivar_Fyrpot.description>
+
+  <!-- EN: throw fyrpot -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <Ignivar_Fyrpot.verbs.throw_fyrpot.label>lancer un pyropot</Ignivar_Fyrpot.verbs.throw_fyrpot.label>
+
+  <!-- EN: fyrpot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <Proj_GrenadeFyrpot.label>pyropot</Proj_GrenadeFyrpot.label>
+
+</LanguageData>

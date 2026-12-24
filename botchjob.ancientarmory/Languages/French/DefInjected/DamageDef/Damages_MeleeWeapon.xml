@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: cut -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Auto (officiel) : à relire -->
+  <BotchJob_ToxicCut.label>taillade</BotchJob_ToxicCut.label>
+
+  <!-- EN: {0} has been cut to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (officiel) : à relire -->
+  <BotchJob_ToxicCut.deathMessage>{0} a été taillad{PAWN_gender ? é : ée : é(e)} à mort.</BotchJob_ToxicCut.deathMessage>
+
+  <!-- EN: stab -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <BotchJob_ToxicStab.label>estoc</BotchJob_ToxicStab.label>
+
+  <!-- EN: {0} has been stabbed to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <BotchJob_ToxicStab.deathMessage>{0} a été {PAWN_gender ? poignardé : poignardée : poignardé(e)} à mort.</BotchJob_ToxicStab.deathMessage>
+
+</LanguageData>

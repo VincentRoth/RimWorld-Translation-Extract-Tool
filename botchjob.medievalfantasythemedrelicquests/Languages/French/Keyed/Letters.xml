@@ -1,0 +1,106 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Stolen airship incoming -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <!-- FR du jeu de base : Drone spatial en approche -->
+  <LetterLabelSpacedroneIncoming>Arrivée d'un dirigeable volé</LetterLabelSpacedroneIncoming>
+
+  <!-- EN: A stolen airship is landing nearby. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- FR du jeu de base : Un drone spatial atterrit à proximité. -->
+  <LetterTextSpacedroneIncoming>Un dirigeable volé se pose près d'ici.</LetterTextSpacedroneIncoming>
+
+  <!-- EN: Airship crashed -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- FR du jeu de base : Navette écrasée -->
+  <LetterLabelShuttleCrashed>Dirigeable écrasé</LetterLabelShuttleCrashed>
+
+  <!-- EN: An airship has crashed nearby -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- FR du jeu de base : Une navette s'est écrasée à proximité -->
+  <LetterTextShuttleCrashed>Un dirigeable s'est écrasé près d'ici.</LetterTextShuttleCrashed>
+
+  <!-- EN: A raid from {0} has arrived to loot the {1} that landed nearby. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- FR du jeu de base : Un raid de {0} est arrivé pour détruire le {1} qui a été forcé d'atterrir à proximité. -->
+  <LetterTextRaidSpacedrone>Un raid de cette faction : {0}, est venu piller ce qui s'est posé près d'ici : {1}.</LetterTextRaidSpacedrone>
+
+  <!-- EN: Last capable colonist lost -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <!-- FR du jeu de base : Dernier hacker perdu -->
+  <LetterLabelLastHackerLost>Dernier colon capable perdu</LetterLabelLastHackerLost>
+
+  <!-- EN: The last colonist capable of unlocking the secrets of the ancient complex has been lost. Call reinforcements capable of deciphering, or abandon the quest. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- FR du jeu de base : Le dernier hacker capable de percer les secrets de l'ancien complexe a été perdu. Appelez des renforts capables de pirater, ou abandonnez la quête. -->
+  <LetterTextLastHackerLost>Vous avez perdu le dernier colon capable de percer les secrets de l'ancien complexe. Appelez des renforts capables de déchiffrer, ou abandonnez la quête.</LetterTextLastHackerLost>
+
+  <!-- EN: Rewards have arrived to your colony via transport pods. -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~74 car. (EN: 55) max=74 -->
+  <!-- FR du jeu de base : Les récompenses sont arrivées à votre colonie par capsules de transport. -->
+  <!-- Auto (officiel) : à relire -->
+  <LetterRewardsForNewTitleDeliveryBase>Les récompenses sont arrivées à votre colonie par capsules de transport.</LetterRewardsForNewTitleDeliveryBase>
+
+  <!-- EN: {PAWN_pronoun} will receive the following items via supply balloon:{1} -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {PAWN_pronoun} {1} -->
+  <!-- Limite: ~93 car. (EN: 70) max=93 -->
+  <!-- FR du jeu de base : {PAWN_pronoun} recevra les articles suivants via une capsule de transport : {1} -->
+  <LetterRoyalTitleRewardGranted>{PAWN_pronoun} recevra les objets suivants par ballon de ravitaillement :{1}</LetterRoyalTitleRewardGranted>
+
+  <!-- EN: Transport balloon crash: {0_nameDef} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0_nameDef} -->
+  <!-- Limite: ~49 car. (EN: 36) max=49 -->
+  <!-- FR du jeu de base : Capsule de transport écrasée : {0_nameDef} -->
+  <LetterLabelWandererJoinsAbasia>Ballon de transport écrasé : {0_nameDef}</LetterLabelWandererJoinsAbasia>
+
+  <!-- EN: A {0_title} named {0_nameDef} is crashing in a transport balloon nearby.\n\n{0_nameDef} is suffering from {1_label} and will be unable to walk.\n\n{0_pronoun} will recover naturally after many days. There is also a chance of a lucky quick recovery. {1_label} can also be cured by a special operation which requires a large amount of glitterworld medicine.\n\n{0_pronoun} is willing to contribute once {0_pronoun} has recovered, but will not leave voluntarily. If you don't want {0_nameDef}, you can banish {0_objective}, sell {0_objective} into slavery or leave {0_objective} to die. However, your other colonists may find this disturbing. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0_title} {0_nameDef} {1_label} {0_pronoun} {0_objective} -->
+  <!-- FR du jeu de base : {0_gender ? Un : Une : Un(e)} {0_title} nomm{0_gender ? é : ée : é(e)} {0_nameDef} s'est écras{0_gender ? é : ée : é(e)} dans une capsule de transport à proximité.\n\n{0_nameDef} souffre de {1_label} et sera incapable de marcher.\n\n{0_pronoun} se rétablira naturellement après plusieurs jours. Il y a aussi une chance qu'{0_pronoun} récupère rapidement. La maladie peut également être guéri par une opération spéciale qui nécessite une grande quantité de médicaments avancés.\n\n{0_pronoun} est prê{0_gender ? t : te : t(e)} à contribuer une fois qu'{0_pronoun} aura récupéré, et ne partira pas volontairement. Si vous ne voulez pas de {0_nameDef}, vous pouvez {0_gender ? le : la : le/la} bannir, {0_gender ? le : la : le/la} réduire en esclavage ou {0_gender ? le : la : le/la} laisser mourir. Cependant, vos autres colons peuvent trouver cela dérangeant. -->
+  <LetterTextWandererJoinsAbasia>Une personne ({0_title}) du nom de {0_nameDef} s'écrase près d'ici dans un ballon de transport.\n\n{0_nameDef} souffre de ceci : {1_label}, et ne pourra pas marcher.\n\n{0_pronoun} se rétablira naturellement après de nombreux jours, ou plus vite avec un peu de chance. Une opération spéciale peut aussi y mettre fin ({1_label}), mais elle exige une grande quantité de médicaments de Glitterworld.\n\n{0_pronoun} est prêt{0_gender ? : e : (e)} à se rendre utile une fois sur pied, mais ne partira pas de son plein gré. Si vous ne voulez pas de {0_nameDef}, vous pouvez {0_gender ? le bannir, le vendre comme esclave ou le : la bannir, la vendre comme esclave ou la : bannir cette personne, la vendre comme esclave ou la} laisser mourir. Vos autres colons risquent toutefois d'en être troublés.</LetterTextWandererJoinsAbasia>
+
+  <!-- EN: You've finished investigating the {0} and learned more about the ancient {1} relic. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- FR du jeu de base : Vous avez fini de pirater le {0} et en savez plus sur l'ancienne relique {1}. -->
+  <LetterTextSpacedroneHacked>Vous avez terminé cet examen : {0}, et en savez plus sur cette ancienne relique : {1}.</LetterTextSpacedroneHacked>
+
+  <!-- EN: The relic is housed in an ancient structure. It is protected by unknown guardians. You may choose to defeat the guardians before taking the relic, or try to grab it and flee before they can harm you.\n\nAfter {0}, all guardians will awaken. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- FR du jeu de base : La relique est logée dans une ancienne structure. Elle est protégée par un système de sécurité avec plusieurs unités indépendantes. Vous pouvez choisir de vaincre les forces de sécurité une unité à la fois avant de prendre la relique, ou d'essayer de l'attraper et de fuir avant qu'elles ne puissent vous faire du mal. \n\nAprès {0}, tous les systèmes de sécurité seront alertés. -->
+  <LetterTextRelicFoundSecurityThreats>La relique se trouve dans une ancienne structure, protégée par des gardiens inconnus. Vous pouvez vaincre les gardiens avant de la prendre, ou tenter de vous en emparer et de fuir avant qu'ils ne vous blessent.\n\nAprès {0}, tous les gardiens se réveilleront.</LetterTextRelicFoundSecurityThreats>
+
+  <!-- EN: They will conduct periodic raids on your colony and caravans, and refuse to trade with you. If you want to improve relations, you can still offer them gifts using caravans or supply balloons.\n\nThis happened because goodwill ({0}) has fallen below {1}. In order to restore neutral relations, goodwill must reach {2} again. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- FR du jeu de base : Ils effectueront des raids périodiques contre votre colonie et vos caravanes, et refuseront de commercer avec vous. Si vous voulez améliorer ces relations, vous pouvez toujours leur offrir des cadeaux en utilisant des caravanes ou des capsules de transport.\n\nCela s’est produit parce que le niveau des relations ({0}) est tombé en dessous de {1}. Pour rétablir des relations neutres, ce niveau doit atteindre {2} de nouveau. -->
+  <LetterRelationsChange_HostileGoodwillDescription>Ils mèneront des raids réguliers contre votre colonie et vos caravanes, et refuseront de commercer avec vous. Pour améliorer les relations, vous pouvez encore leur envoyer des cadeaux par caravane ou par ballon de ravitaillement.\n\nCela s'est produit parce que la bienveillance ({0}) est tombée sous {1}. Pour rétablir des relations neutres, elle doit de nouveau atteindre {2}.</LetterRelationsChange_HostileGoodwillDescription>
+
+  <!-- EN: Your transport balloons have arrived at {0}. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- FR du jeu de base : Vos capsules de transport sont arrivées à {0}. -->
+  <LetterTransportPodsLandedInEnemyBase>Vos ballons de transport sont arrivés ici : {0}.</LetterTransportPodsLandedInEnemyBase>
+
+  <!-- EN: Balloons arrived -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- FR du jeu de base : Les capsules sont arrivés -->
+  <LetterLabelQuestDropPodsArrived>Ballons arrivés</LetterLabelQuestDropPodsArrived>
+
+  <!-- EN: Transport balloons with the following contents have arrived:\n\n{0} -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- FR du jeu de base : Les capsules de transport avec le contenu suivant sont arrivés :\n\n{0} -->
+  <LetterQuestDropPodsArrived>Des ballons de transport sont arrivés avec le contenu suivant :\n\n{0}</LetterQuestDropPodsArrived>
+
+</LanguageData>

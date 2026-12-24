@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Location cleared -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <seti_griffonquest.root.nodes.TestDestroyed.node.nodes.Letter.label.slateRef>Lieu nettoyé</seti_griffonquest.root.nodes.TestDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The hunt is done. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <seti_griffonquest.root.nodes.TestDestroyed.node.nodes.Letter.text.slateRef>La chasse est terminée.</seti_griffonquest.root.nodes.TestDestroyed.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: 
+    <li>questDescription -> We have found a nest with griffons and their eggs.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <seti_griffonquest.questDescriptionRules.rulesStrings>
+    <li>questDescription -> Nous avons trouvé un nid de griffons, avec leurs œufs.</li>
+  </seti_griffonquest.questDescriptionRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questName(p=3)->[complexAdj] [complex]</li>
+    <li>questName->[complex]</li>
+    <li>complexAdj->bloody</li>
+    <li>complexAdj->old</li>
+    <li>complexAdj->hidden</li>
+    <li>complexAdj->dangerous</li>
+    <li>complexAdj->hidden</li>
+    <li>complex->griffon nest</li>
+    <li>complex->griffon mount</li>
+    <li>complex->griffon ground</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [complexAdj] [complex] -->
+  <seti_griffonquest.questNameRules.rulesStrings>
+    <li>questName(p=3)->[complex] [complexAdj]</li>
+    <li>questName->[complex]</li>
+    <li>complexAdj->sanglant</li>
+    <li>complexAdj->ancien</li>
+    <li>complexAdj->caché</li>
+    <li>complexAdj->dangereux</li>
+    <li>complexAdj->secret</li>
+    <li>complex->nid de griffons</li>
+    <li>complex->mont des griffons</li>
+    <li>complex->territoire de griffons</li>
+  </seti_griffonquest.questNameRules.rulesStrings>
+
+</LanguageData>

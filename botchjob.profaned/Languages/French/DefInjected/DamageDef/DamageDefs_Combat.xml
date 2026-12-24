@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: rot stab -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <BotchJob_RotStabDamage.label>estoc putride</BotchJob_RotStabDamage.label>
+
+  <!-- EN: {0} has been stabbed to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <BotchJob_RotStabDamage.deathMessage>{0} a été {PAWN_gender ? poignardé : poignardée : poignardé(e)} à mort.</BotchJob_RotStabDamage.deathMessage>
+
+  <!-- EN: rot cut -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <BotchJob_RotCutDamage.label>entaille putride</BotchJob_RotCutDamage.label>
+
+  <!-- EN: {0} has been cut to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (officiel) : à relire -->
+  <BotchJob_RotCutDamage.deathMessage>{0} a été taillad{PAWN_gender ? é : ée : é(e)} à mort.</BotchJob_RotCutDamage.deathMessage>
+
+  <!-- EN: rot arrow -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <BotchJob_RotArrow.label>flèche putride</BotchJob_RotArrow.label>
+
+  <!-- EN: {0} has been punctured to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <BotchJob_RotArrow.deathMessage>{0} est mort{PAWN_gender ? : e : (e)} transpercé{PAWN_gender ? : e : (e)}.</BotchJob_RotArrow.deathMessage>
+
+  <!-- EN: grasping dead -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <BotchJob_GraspingDeadDamage.label>morts agrippeurs</BotchJob_GraspingDeadDamage.label>
+
+  <!-- EN: {0} has been killed by grasping dead. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <BotchJob_GraspingDeadDamage.deathMessage>{0} a été tué{PAWN_gender ? : e : (e)} par des morts agrippeurs.</BotchJob_GraspingDeadDamage.deathMessage>
+
+  <!-- EN: ice shard -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <BotchJob_IceShardsDamage.label>éclat de glace</BotchJob_IceShardsDamage.label>
+
+  <!-- EN: {0} has been killed by ice spikes. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <BotchJob_IceShardsDamage.deathMessage>{0} a été tué{PAWN_gender ? : e : (e)} par des pics de glace.</BotchJob_IceShardsDamage.deathMessage>
+
+  <!-- EN: abyssal trauma -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <BotchJob_AbyssalDamage.label>traumatisme abyssal</BotchJob_AbyssalDamage.label>
+
+  <!-- EN: {0} has been killed by an abyssal blast. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <BotchJob_AbyssalDamage.deathMessage>{0} a été tué{PAWN_gender ? : e : (e)} par une déflagration abyssale.</BotchJob_AbyssalDamage.deathMessage>
+
+  <!-- EN: rot stink blast -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <BotchJob_RotstinkBlast.label>déflagration de puanteur putride</BotchJob_RotstinkBlast.label>
+
+  <!-- EN: {0} has been killed by a rot blast. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <BotchJob_RotstinkBlast.deathMessage>{0} a été tué{PAWN_gender ? : e : (e)} par une déflagration putride.</BotchJob_RotstinkBlast.deathMessage>
+
+  <!-- EN: bloodflame rot blast -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <BotchJob_BloodflameRotstinkBlast.label>déflagration putride de sang-flamme</BotchJob_BloodflameRotstinkBlast.label>
+
+  <!-- EN: {0} has been killed by a bloodflame rot blast. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <BotchJob_BloodflameRotstinkBlast.deathMessage>{0} a été tué{PAWN_gender ? : e : (e)} par une déflagration putride de sang-flamme.</BotchJob_BloodflameRotstinkBlast.deathMessage>
+
+  <!-- EN: bloodflame -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <BotchJob_BloodflameImpact.label>sang-flamme</BotchJob_BloodflameImpact.label>
+
+  <!-- EN: {0} has been incinerated by bloodflame. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <BotchJob_BloodflameImpact.deathMessage>{0} a été réduit{PAWN_gender ? : e : (e)} en cendres par la sang-flamme.</BotchJob_BloodflameImpact.deathMessage>
+
+</LanguageData>

@@ -1,0 +1,103 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Beautiful as it is deadly, this wand is charged with magical energy and is a choice weapon for its remarkable effectiveness in duels.\n\nShields cannot be used along with this weapon as they interfere with the flow of magical energies around the caster. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RF_AmethystWand.description>Aussi belle que mortelle, cette baguette est chargée d'énergie magique ; sa remarquable efficacité en duel en fait une arme de choix.\n\nLes boucliers ne peuvent pas être utilisés avec cette arme, car ils perturbent le flux des énergies magiques autour du lanceur.</RF_AmethystWand.description>
+
+  <!-- EN: limb -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <RF_AmethystWand.tools.limb.label>branche</RF_AmethystWand.tools.limb.label>
+
+  <!-- EN: amethyst wand -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <RF_AmethystWand.label>baguette d'améthyste</RF_AmethystWand.label>
+
+  <!-- EN: amethyst wand -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <RF_AmethystWand.verbs.Verb_Shoot.label>baguette d'améthyste</RF_AmethystWand.verbs.Verb_Shoot.label>
+
+  <!-- EN: amethyst wand effect -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <RF_MagicBolt_Wand_Amethyst.label>effet de baguette d'améthyste</RF_MagicBolt_Wand_Amethyst.label>
+
+  <!-- EN: Beautiful as it is deadly, this staff is charged with magical energy and can be used to launch a barrage of magic bolts upon enemies.\n\nShields cannot be used along with this weapon as they interfere with the flow of magical energies around the caster. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RF_AmethystStaff.description>Aussi beau que mortel, ce bâton est chargé d'énergie magique et peut lancer un barrage de traits magiques sur les ennemis.\n\nLes boucliers ne peuvent pas être utilisés avec cette arme, car ils perturbent le flux des énergies magiques autour du lanceur.</RF_AmethystStaff.description>
+
+  <!-- EN: limb -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <RF_AmethystStaff.tools.limb.label>branche</RF_AmethystStaff.tools.limb.label>
+
+  <!-- EN: amethyst staff -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <RF_AmethystStaff.label>bâton d'améthyste</RF_AmethystStaff.label>
+
+  <!-- EN: amethyst staff -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <RF_AmethystStaff.verbs.Verb_Shoot.label>bâton d'améthyste</RF_AmethystStaff.verbs.Verb_Shoot.label>
+
+  <!-- EN: amethyst staff effect -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <RF_MagicBolt_Staff_Amethyst.label>effet de bâton d'améthyste</RF_MagicBolt_Staff_Amethyst.label>
+
+  <!-- EN: An alluring glow gives away the fact that this is a magical ring. This ring allow its wearer to release destructive bolts of energy around their target.\n\nShields cannot be used along with this weapon as they interfere with the flow of magical energies around the caster.\n\nDoes not drop on down or death. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RF_AmethystRing.description>Une lueur envoûtante trahit la nature magique de cette bague. Elle permet à son porteur de libérer des traits d'énergie destructeurs autour de sa cible.\n\nLes boucliers ne peuvent pas être utilisés avec cette arme, car ils perturbent le flux des énergies magiques autour du lanceur.\n\nN'est pas lâchée quand le porteur est à terre ou meurt.</RF_AmethystRing.description>
+
+  <!-- EN: band -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <RF_AmethystRing.tools.band.label>anneau</RF_AmethystRing.tools.band.label>
+
+  <!-- EN: enchanted amethyst ring -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <RF_AmethystRing.label>bague enchantée d'améthyste</RF_AmethystRing.label>
+
+  <!-- EN: enchanted amethyst ring -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <RF_AmethystRing.verbs.Verb_LaunchProjectile.label>bague enchantée d'améthyste</RF_AmethystRing.verbs.Verb_LaunchProjectile.label>
+
+  <!-- EN: enchanted amethyst ring effect -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <RF_MagicBolt_Ring_Amethyst.label>effet de bague enchantée d'améthyste</RF_MagicBolt_Ring_Amethyst.label>
+
+  <!-- EN: Lovingly carved to perfection, this bow and its arrows are imbued with magical energies and can allow the user to take down enemies from a great distance. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RF_AmethystBow.description>Sculptés avec amour jusqu'à la perfection, cet arc et ses flèches sont imprégnés d'énergies magiques et permettent d'abattre des ennemis de très loin.</RF_AmethystBow.description>
+
+  <!-- EN: limb -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <RF_AmethystBow.tools.limb.label>branche</RF_AmethystBow.tools.limb.label>
+
+  <!-- EN: amethyst bow -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <RF_AmethystBow.label>arc d'améthyste</RF_AmethystBow.label>
+
+  <!-- EN: amethyst bow -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <RF_AmethystBow.verbs.Verb_Shoot.label>arc d'améthyste</RF_AmethystBow.verbs.Verb_Shoot.label>
+
+  <!-- EN: amethyst arcane arrow -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <RF_MagicArrow_Amethyst.label>flèche des arcanes d'améthyste</RF_MagicArrow_Amethyst.label>
+
+</LanguageData>

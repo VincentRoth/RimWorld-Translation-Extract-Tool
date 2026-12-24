@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->[droneAdj] airship investigation</li>
+    <li>questName->airship [data] recovery</li>
+    <li>droneAdj->stolen</li>
+    <li>droneAdj->hijacked</li>
+    <li>droneAdj->fugitive</li>
+    <li>droneAdj->runaway</li>
+    <li>data->records</li>
+    <li>data->infomation</li>
+    <li>data->archives</li>
+    <li>data->dossier</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [droneAdj] [data] -->
+  <!-- FR du jeu de base : questName->Piratage d'un [drone] [droneAdj] | questName->Piratage [data] d'un [drone] | droneAdj->orbital | droneAdj->de données | droneAdj->ancien | drone->drone | drone->vaisseau spatial | drone->drone spatial | drone->cryptodrone | data->des données | data->des secrets | data->des informations -->
+  <Hack_Spacedrone.questNameRules.rulesStrings>
+    <li>questName-&gt;enquête sur un dirigeable [droneAdj]</li>
+    <li>questName-&gt;récupération [data] d'un dirigeable</li>
+    <li>droneAdj-&gt;volé</li>
+    <li>droneAdj-&gt;détourné</li>
+    <li>droneAdj-&gt;fugitif</li>
+    <li>droneAdj-&gt;en fuite</li>
+    <li>data-&gt;des registres</li>
+    <li>data-&gt;des informations</li>
+    <li>data-&gt;des archives</li>
+    <li>data-&gt;du dossier</li>
+  </Hack_Spacedrone.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->You've received word of a stolen airship on the run from the empire. it may contain records with information about [relic_name]. You can signal the fugitive pilot to land at [map_definite].\n\nTo get the records, you'll have to search the airship. Searching takes time, but colonists strong in intellectual skill can find the correct records faster.[raidsDescription]\n\nThe airship has sustained heavy damage is likely to explode in [destroyDelayTicks_duration].</li>
+    <li>raidsDescription(allowViolence==true)->\n\n[enemyFaction_pawnsPlural] from [enemyFaction_name] will spot the airship during its decent. As long as it's present, they'll send attackers approximately every [raidIntervalAvg_duration] to destroy it and steal the treasure they think it contains. You will have some time to prepare defenses around it before they arrive.</li>
+    <li>raidsDescription(allowViolence==false)-></li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [relic_name] [map_definite] [raidsDescription] [destroyDelayTicks_duration] [enemyFaction_pawnsPlural] [enemyFaction_name] [raidIntervalAvg_duration] -->
+  <!-- FR du jeu de base : questDescription->Vous avez détecté un drone spatial en orbite qui pourrait contenir des informations sur [relic_name]. Vous avez le code qui va le forcer à atterrir à [map_definite].\n\nPour obtenir ces informations, piratez l'ordinateur du drone. Le piratage prendra du temps, mais ceux qui sont forts en compétences intellectuelles pourront accélérer le processus. [raidsDescription]\n\nAprès l'atterrissage, le drone spatial s'autodétruira dans [destroyDelayTicks_duration]. | raidsDescription(allowViolence==true)->\n\nLes [enemyFaction_pawnsPlural] de [enemyFaction_name] vont [droneDetectionMethod]. Tant qu'il sera présent, ils enverront des attaquants toutes les [raidIntervalAvg_duration] environ pour le détruire et voler les richesses qu'ils pensent qu'il contient. Vous aurez un peu de temps pour préparer des défenses autour de lui avant leur arrivée. | raidsDescription(allowViolence==false)-> | droneDetectionMethod(enemyFactionNeolithic==true)->repérer le drone pendant sa descente | droneDetectionMethod(enemyFactionNeolithic==false)->détecter la signature énergétique du drone -->
+  <Hack_Spacedrone.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Vous avez eu vent d'un dirigeable volé qui fuit l'Empire. Il contient peut-être des registres sur cette relique : [relic_name]. Vous pouvez faire signe au pilote fugitif de se poser ici : [map_definite].\n\nPour obtenir les registres, vous devrez fouiller le dirigeable. Cela prend du temps, mais les colons doués en intellect trouvent plus vite les bons registres.[raidsDescription]\n\nTrès endommagé, le dirigeable va probablement exploser dans [destroyDelayTicks_duration].</li>
+    <li>raidsDescription(allowViolence==true)-&gt;\n\nDes ennemis ([enemyFaction_pawnsPlural]) de cette faction : [enemyFaction_name], repéreront le dirigeable pendant sa descente. Tant qu'il sera là, ils enverront des assaillants environ tous les [raidIntervalAvg_duration] pour le détruire et voler le trésor qu'ils croient y trouver. Vous aurez un peu de temps pour préparer des défenses avant leur arrivée.</li>
+    <li>raidsDescription(allowViolence==false)-&gt;</li>
+  </Hack_Spacedrone.questDescriptionRules.rulesStrings>
+
+</LanguageData>

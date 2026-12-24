@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: mech gestator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VR_MechGestator_Steam.label>gestator</VR_MechGestator_Steam.label>
+
+  <!-- EN: A tank of mechanite-rich fluid with support tubes for feeding in materials and nutrients. Mechanitors can use it to produce new mechanoids or to resurrect dead mechanoids. This basic type of mech gestator is only capable of generating light-weight mechs.\n\nThe process uses harsh chemicals which are stored in toxic wastepacks. Haulers must remove the wastepacks from time to time. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VR_MechGestator_Steam.description>Une cuve de fluide riche en mécanites, dotée de tubes qui l'alimentent en matériaux et en nutriments. Les artificiers s'en servent pour produire de nouveaux automates ou ressusciter ceux qui sont morts. Ce gestator de base ne peut produire que des automates légers.\n\nLe procédé utilise des produits chimiques agressifs, stockés dans des déchets toxiques. Les transporteurs doivent retirer ces déchets de temps en temps.</VR_MechGestator_Steam.description>
+
+  <!-- EN: large construct gestator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <VR_LargeMechGestator_Steam.label>grand gestator d'automates</VR_LargeMechGestator_Steam.label>
+
+  <!-- EN: A tank of mechanite-rich fluid with support tubes for feeding in materials and nutrients. Mechanitors can use it to produce new mechanoids or to resurrect dead mechanoids. This tier of mech gestator is capable of generating medium, heavy, and ultraheavy mechs.\n\nThe process uses harsh chemicals which are stored in toxic wastepacks. Haulers must remove the wastepacks from time to time. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VR_LargeMechGestator_Steam.description>Une cuve de fluide riche en mécanites, dotée de tubes qui l'alimentent en matériaux et en nutriments. Les artificiers s'en servent pour produire de nouveaux automates ou ressusciter ceux qui sont morts. Ce gestator peut produire des automates moyens, lourds et ultra-lourds.\n\nLe procédé utilise des produits chimiques agressifs, stockés dans des déchets toxiques. Les transporteurs doivent retirer ces déchets de temps en temps.</VR_LargeMechGestator_Steam.description>
+
+  <!-- EN: soulcore encoder -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <VR_SubcoreEncoder_Steam.label>encodeur de noyaux d'âme</VR_SubcoreEncoder_Steam.label>
+
+  <!-- EN: A work station where an artificer can produce basic-tier soulcores and implants. Soulcores are the essence of life for constructs, and one is required to produce any construct. Basic soulcores can only be used in simple basic-tier mechs.\n\nHigher tier soulcores can be created by building a harmonic sampler or a tonal transcriber. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VR_SubcoreEncoder_Steam.description>Un poste de travail où un artificier produit des noyaux d'âme et des implants de base. Les noyaux d'âme sont l'essence vitale des automates, et chaque automate en exige un. Les noyaux d'âme de base ne conviennent qu'aux automates simples de niveau de base.\n\nPour créer des noyaux d'âme de niveau supérieur, construisez un échantillonneur harmonique ou un transcripteur tonal.</VR_SubcoreEncoder_Steam.description>
+
+  <!-- EN: harmonic sampler -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <VR_SubcoreSoftscanner_Steam.label>échantillonneur harmonique</VR_SubcoreSoftscanner_Steam.label>
+
+  <!-- EN: A pod with thousands of tiny tissue probes and a high-energy brain scanner. Once a person is inserted, the system uses the probes and scanner to sense a neuro-psychic pattern that it can analog-transfer to a new standard-tier mechanoid subcore. The person will be left temporarily sick, but unharmed.\n\nSubcores are mechanoid brains and producing any mechanoid requires one. Standard-tier subcores produced by this softscanner can only power standard-tier mechanoids.\n\nHigher tier subcores can be created by building a subcore ripscanner. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VR_SubcoreSoftscanner_Steam.description>Un caisson doté de milliers de minuscules sondes et d'un scanner cérébral à haute énergie. Une fois qu'une personne y est installée, il détecte un schéma neuro-psychique qu'il peut transférer dans un nouveau noyau d'automate standard. La personne en sort temporairement malade, mais indemne.\n\nLes noyaux sont le cerveau des automates, et chaque automate en exige un. Les noyaux standard produits ici ne peuvent animer que des automates standard.\n\nPour créer des noyaux de niveau supérieur, construisez un transcripteur tonal.</VR_SubcoreSoftscanner_Steam.description>
+
+  <!-- EN: tonal transcriber -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <VR_SubcoreRipscanner_Steam.label>transcripteur tonal</VR_SubcoreRipscanner_Steam.label>
+
+  <!-- EN: A pod with thousands of tissue probe injectors and an ultra-high-power vaporizing brain scanner. Once a person is inserted, the device will insert the probes into their body through the skin while the ripscanner chews through the brain, reading the reflected radiation and destroying the brain in the process. Ripscanning the mind generates a neuro-psychic pattern that the scanner can analog-transfer to a new high-tier mechanoid subcore.\n\nSubcores are mechanoid brains and producing any mechanoid requires one. High-tier subcores produced by this ripscanner can only power high-tier mechanoids. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VR_SubcoreRipscanner_Steam.description>Un caisson doté de milliers d'injecteurs de sondes et d'un scanner cérébral ultra-puissant à vaporisation. Une fois qu'une personne y est installée, l'appareil lui enfonce les sondes à travers la peau, tandis que le scanner ronge le cerveau, lit le rayonnement réfléchi et détruit l'organe au passage. Il en tire un schéma neuro-psychique, qu'il peut transférer dans un nouveau noyau d'automate avancé.\n\nLes noyaux sont le cerveau des automates, et chaque automate en exige un. Les noyaux avancés produits ici ne peuvent animer que des automates avancés.</VR_SubcoreRipscanner_Steam.description>
+
+  <!-- EN: construct band node -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <VR_ConstructBandNode.label>nœud de bande d'automates</VR_ConstructBandNode.label>
+
+  <!-- EN: A mechanoid-band signal amplifier. Band nodes must be tuned to a specific mechanitor. This will add 1 bandwidth to that mechanitor's total bandwidth, allowing them to control more mechanoids.\n\nOnce a band node is constructed, it can be quickly tuned to a mechanitor. However, retuning a band node to a different mechanitor takes significantly longer. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VR_ConstructBandNode.description>Un amplificateur de signal sur la bande des automates. Chaque nœud de bande doit être affecté à un artificier précis. Il ajoute 1 à sa bande passante totale, ce qui lui permet de contrôler plus d'automates.\n\nUne fois construit, un nœud de bande s'affecte rapidement à un artificier. Le réaffecter à un autre prend en revanche beaucoup plus de temps.</VR_ConstructBandNode.description>
+
+  <!-- EN: construct booster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <VR_MechBooster_Steam.label>booster d'automates</VR_MechBooster_Steam.label>
+
+  <!-- EN: A remote energy and enhancement device. Any friendly constructs in its effect radius will move and work faster. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VR_MechBooster_Steam.description>Un dispositif d'énergie et d'amélioration à distance. Tous les automates alliés dans son rayon d'action se déplacent et travaillent plus vite.</VR_MechBooster_Steam.description>
+
+</LanguageData>

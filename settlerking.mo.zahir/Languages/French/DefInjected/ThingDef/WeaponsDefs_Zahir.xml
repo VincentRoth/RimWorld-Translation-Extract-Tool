@@ -1,0 +1,196 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: jezzail -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <SK_Gun_Jezzail_Zahir.label>jezzail</SK_Gun_Jezzail_Zahir.label>
+
+  <!-- EN: An ancient pattern musket. A popular choice among the warriors of House Zahir, it has long range and somewhat decent accuracy yet suffers from low fire rate. It's strong armour penetration and range let it's user safely pick off the heavily armoured knights of the other houses while they stumble disoriented through the desert. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SK_Gun_Jezzail_Zahir.description>Un mousquet d'un ancien modèle, prisé des guerriers de la Maison Zahir. Il a une longue portée et une précision assez correcte, mais une faible cadence de tir. Sa forte pénétration d'armure et sa portée permettent d'abattre sans risque les chevaliers lourdement protégés des autres maisons, tandis qu'ils titubent, désorientés, dans le désert.</SK_Gun_Jezzail_Zahir.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <SK_Gun_Jezzail_Zahir.tools.stock.label>crosse</SK_Gun_Jezzail_Zahir.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <SK_Gun_Jezzail_Zahir.tools.barrel.label>canon</SK_Gun_Jezzail_Zahir.tools.barrel.label>
+
+  <!-- EN: jezzail -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <SK_Gun_Jezzail_Zahir.verbs.Verb_Shoot.label>jezzail</SK_Gun_Jezzail_Zahir.verbs.Verb_Shoot.label>
+
+  <!-- EN: lead ball -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <SK_Bullet_MusketShot.label>balle de plomb</SK_Bullet_MusketShot.label>
+
+  <!-- EN: explosive ammunition -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <SK_Gun_Abus_Zahir.comps.Comp_VerbProps.verbProps.0.label>munition explosive</SK_Gun_Abus_Zahir.comps.Comp_VerbProps.verbProps.0.label>
+
+  <!-- EN: abus gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <SK_Gun_Abus_Zahir.label>obusier à main</SK_Gun_Abus_Zahir.label>
+
+  <!-- EN: A short-barreled, portable artillery piece that fires explosive iron balls. The Zahir value mobility and ambush tactics above static defense so they developed this alternative. The abus gun is light enough to be carried by soldiers on the move rather than sit in guarded defensive emplacements but it still carries enough of a punch to be useful against less fortified targets. It's heavy solid metal barrel also makes a decent battering ram in a pinch!\n\nThe kit has enough space to carry about 3 rounds of explosive ammunition, after that it needs to be reloaded with more bomba pots. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SK_Gun_Abus_Zahir.description>Une pièce d'artillerie portable à canon court, qui tire des boulets de fer explosifs. Les Zahirs préfèrent la mobilité et l'embuscade à la défense statique et ont donc conçu cette alternative. L'obusier à main est assez léger pour être porté par des soldats en mouvement plutôt que de rester sur un emplacement défensif, mais frappe assez fort pour être utile contre des cibles peu fortifiées. Son lourd canon de métal plein fait aussi un bélier correct au besoin !\n\nL'équipement contient environ 3 munitions explosives ; il faut ensuite le recharger avec d'autres pots explosifs.</SK_Gun_Abus_Zahir.description>
+
+  <!-- EN: explosive ammunition -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <SK_Gun_Abus_Zahir.verbs.explosive_ammunition.label>munition explosive</SK_Gun_Abus_Zahir.verbs.explosive_ammunition.label>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <SK_Gun_Abus_Zahir.tools.stock.label>crosse</SK_Gun_Abus_Zahir.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <SK_Gun_Abus_Zahir.tools.barrel.label>canon</SK_Gun_Abus_Zahir.tools.barrel.label>
+
+  <!-- EN: explosive cannon ball -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <SK_Bullet_Shell_Abus.label>boulet de canon explosif</SK_Bullet_Shell_Abus.label>
+
+  <!-- EN: pike (Zahir) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <SK_MeleeWeapon_Pike_Zahir.label>pique (Zahir)</SK_MeleeWeapon_Pike_Zahir.label>
+
+  <!-- EN: Unlike the spear, pikes must be wielded with both hands to be effective. This allows pike-users to impale enemies at a distance, making pikemen feared warriors even from the backline. \n\n This pike carries the colors of house Zahir. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SK_MeleeWeapon_Pike_Zahir.description>Contrairement à la lance, la pique doit être maniée à deux mains pour être efficace. Elle permet d'embrocher les ennemis à distance, ce qui fait des piquiers des guerriers redoutés, même depuis l'arrière.\n\nCette pique porte les couleurs de la Maison Zahir.</SK_MeleeWeapon_Pike_Zahir.description>
+
+  <!-- EN: shaft -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <SK_MeleeWeapon_Pike_Zahir.tools.shaft.label>hampe</SK_MeleeWeapon_Pike_Zahir.tools.shaft.label>
+
+  <!-- EN: Point -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : dankpyon.medieval.overhaul) : à relire -->
+  <SK_MeleeWeapon_Pike_Zahir.tools.Point.label>pointe</SK_MeleeWeapon_Pike_Zahir.tools.Point.label>
+
+  <!-- EN: pike (Barbary) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <SK_MeleeWeapon_Pike_Barbary.label>pique (Barbarie)</SK_MeleeWeapon_Pike_Barbary.label>
+
+  <!-- EN: Unlike the spear, pikes must be wielded with both hands to be effective. This allows pike-users to impale enemies at a distance, making pikemen feared warriors even from the backline. \n\n This pike carries the colors of house Barbary. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SK_MeleeWeapon_Pike_Barbary.description>Contrairement à la lance, la pique doit être maniée à deux mains pour être efficace. Elle permet d'embrocher les ennemis à distance, ce qui fait des piquiers des guerriers redoutés, même depuis l'arrière.\n\nCette pique porte les couleurs de la Maison Barbary.</SK_MeleeWeapon_Pike_Barbary.description>
+
+  <!-- EN: shaft -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <SK_MeleeWeapon_Pike_Barbary.tools.shaft.label>hampe</SK_MeleeWeapon_Pike_Barbary.tools.shaft.label>
+
+  <!-- EN: Point -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : dankpyon.medieval.overhaul) : à relire -->
+  <SK_MeleeWeapon_Pike_Barbary.tools.Point.label>pointe</SK_MeleeWeapon_Pike_Barbary.tools.Point.label>
+
+  <!-- EN: kopesh (Zahir) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <SK_MeleeWeapon_Falchion_Zahir.label>khépesh (Zahir)</SK_MeleeWeapon_Falchion_Zahir.label>
+
+  <!-- EN: An ancient design, The Kopesh is a stout, broad-bladed weapon, often found in the hands of Zahir militiamen and peasantry as it's a common family or clan heirloom to own among the Zahir. Best used for slashing, but can still thrust in a pinch. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SK_MeleeWeapon_Falchion_Zahir.description>D'une forme ancienne, le khépesh est une arme trapue à lame large, souvent aux mains des miliciens et des paysans zahirs, car c'est un héritage courant de famille ou de clan. Idéal pour taillader, il peut aussi frapper d'estoc au besoin.</SK_MeleeWeapon_Falchion_Zahir.description>
+
+  <!-- EN: handle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <SK_MeleeWeapon_Falchion_Zahir.tools.handle.label>poignée</SK_MeleeWeapon_Falchion_Zahir.tools.handle.label>
+
+  <!-- EN: edge -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <SK_MeleeWeapon_Falchion_Zahir.tools.edge.label>tranchant</SK_MeleeWeapon_Falchion_Zahir.tools.edge.label>
+
+  <!-- EN: scimitar (Zahir) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <SK_MeleeWeapon_ArmingSword_Zahir.label>cimeterre (Zahir)</SK_MeleeWeapon_ArmingSword_Zahir.label>
+
+  <!-- EN: Many warriors see their weapons as tools, and so the most common swords are those most practical. House Zahir's arming swords, praised for their light weight, curved blades and efficient craftsmanship. They have proven useful for both novices and veterans alike. Swords can bring warriors wealth, so when choosing the tool for warfare, one would be lucky to wield a scimitar. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SK_MeleeWeapon_ArmingSword_Zahir.description>Beaucoup de guerriers voient leurs armes comme des outils : les épées les plus répandues sont donc les plus pratiques. Les épées de la Maison Zahir sont louées pour leur légèreté, leur lame courbe et leur fabrication efficace, et ont fait leurs preuves entre les mains des novices comme des vétérans. L'épée peut apporter la richesse au guerrier : au moment de choisir son outil de guerre, heureux celui qui manie un cimeterre.</SK_MeleeWeapon_ArmingSword_Zahir.description>
+
+  <!-- EN: handle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <SK_MeleeWeapon_ArmingSword_Zahir.tools.handle.label>poignée</SK_MeleeWeapon_ArmingSword_Zahir.tools.handle.label>
+
+  <!-- EN: edge -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <SK_MeleeWeapon_ArmingSword_Zahir.tools.edge.label>tranchant</SK_MeleeWeapon_ArmingSword_Zahir.tools.edge.label>
+
+  <!-- EN: longsword (Zahir) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <SK_MeleeWeapon_Longsword_Zahir.label>épée longue (Zahir)</SK_MeleeWeapon_Longsword_Zahir.label>
+
+  <!-- EN: Where shorter and lighter blades are most useful in shield walls, the longsword shines in skirmishes and duels. By increasing the length of a common scimitar, and consequently ditching a shield, a warrior can increase reach to inflict high damage through swings and even thrusts. Do not assume that the increased size brings increased weight, as a swift strike from a longsword has caught many enemies off-guard. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SK_MeleeWeapon_Longsword_Zahir.description>Si les lames plus courtes et plus légères sont les plus utiles dans un mur de boucliers, l'épée longue brille dans les escarmouches et les duels. En allongeant un cimeterre ordinaire, et donc en renonçant au bouclier, le guerrier gagne en allonge et inflige de lourds dégâts de taille et même d'estoc. Ne croyez pas que sa grande taille la rende plus lourde : un coup rapide d'épée longue a surpris bien des ennemis.</SK_MeleeWeapon_Longsword_Zahir.description>
+
+  <!-- EN: handle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <SK_MeleeWeapon_Longsword_Zahir.tools.handle.label>poignée</SK_MeleeWeapon_Longsword_Zahir.tools.handle.label>
+
+  <!-- EN: edge -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <SK_MeleeWeapon_Longsword_Zahir.tools.edge.label>tranchant</SK_MeleeWeapon_Longsword_Zahir.tools.edge.label>
+
+  <!-- EN: Greatsword (Zahir) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <SK_MeleeWeapon_Greatsword_Zahir.label>espadon (Zahir)</SK_MeleeWeapon_Greatsword_Zahir.label>
+
+  <!-- EN: A humongous, two-handed sword with a long curved blade, capable of cleaving enemies with fierce swings and chops. Decent at long thrusts as well.\nThe reach of the greatsword allows it to strike enemies much further away. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SK_MeleeWeapon_Greatsword_Zahir.description>Une énorme épée à deux mains à longue lame courbe, capable de fendre les ennemis par de féroces coups de taille. Correcte aussi pour les longs coups d'estoc.\nSon allonge permet de frapper des ennemis bien plus éloignés.</SK_MeleeWeapon_Greatsword_Zahir.description>
+
+  <!-- EN: handle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <SK_MeleeWeapon_Greatsword_Zahir.tools.handle.label>poignée</SK_MeleeWeapon_Greatsword_Zahir.tools.handle.label>
+
+  <!-- EN: edge -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <SK_MeleeWeapon_Greatsword_Zahir.tools.edge.label>tranchant</SK_MeleeWeapon_Greatsword_Zahir.tools.edge.label>
+
+</LanguageData>

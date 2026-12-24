@@ -1,0 +1,189 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>allLodgerInfo->[healthInfo][minMoodInfo][workInfo][includesChildren]</li>
+    <li>lodgersLabelSingOrPlural(lodgersCount==1)->[lodgers0_nameDef]</li>
+    <li>lodgersLabelSingOrPlural(lodgersCount>=2)->[lodgersLabelPlural]</li>
+    <li>lodgersLabelSingOrPluralDef(lodgersCount==1)->[lodgers0_nameDef]</li>
+    <li>lodgersLabelSingOrPluralDef(lodgersCount>=2)->the [lodgersLabelPlural]</li>
+    <li>includesChildren(priority=-999)-></li>
+    <li>includesChildren(childCount==1)->\n\nOne of [lodgersLabelSingOrPluralDef] is a child.</li>
+    <li>includesChildren(childCount>=2)->\n\nSome of [lodgersLabelSingOrPluralDef] are children.</li>
+    <li>healthInfo-></li>
+    <li>healthInfo(lodgersHaveBloodRotAndParalysis==true,priority=1)->\n\n[paralyzedInfo]\n\n[bloodRotInfo]</li>
+    <li>healthInfo(lodgersAreParalyzed==true,priority=1)->\n\n[paralyzedInfo]</li>
+    <li>healthInfo(lodgersHaveBloodRot==true,priority=1)->\n\n[bloodRotInfo]</li>
+    <li>paralyzedInfo->[lodgersLabelSingOrPluralDef] [areIs] suffering from paralytic abasia and must be kept in bed.</li>
+    <li>bloodRotInfo->[lodgersLabelSingOrPluralDef] [areIs] sick with blood rot and will require daily treatment. The disease can be slowed with high-quality care and medicine, but generally cannot be cured outright. If the disease becomes severe, [lodgersLabelSingOrPluralDef] will die, so ensure you have the necessary medical supplies.</li>
+    <li>minMoodInfo-></li>
+    <li>minMoodInfo(lodgersCountWithMoodThreshold>0,priority=1)->\n\nyou must keep the mood of [lodgersLabelSingOrPluralDef] above [lodgersMoodThreshold_percent].</li>
+    <li>workInfo-></li>
+    <li>workInfo(lodgersWillNotWork==true,priority=1)->\n\n[lodgersLabelSingOrPluralDef] will not do any work.</li>
+    <li>commonDescEnding->[helpersParagraph]</li>
+    <li>enemyGroupsParagraph->[threatDescriptionParagraph]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount==1,threatSize==1)->there will be (*Threat)a raid(/Threat) of roughly this size:\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount==1,threatSize>1)->there will be (*Threat)a raid(/Threat) of strength [threatSize]x and roughly this size:\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount>1,threatSize==1)->there will be (*Threat)[threatCount] raids(/Threat) of roughly this size:\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount>1,threatSize>1)->there will be (*Threat)[threatCount] raids(/Threat) of strength [threatSize]x and roughly this size:\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==1,threatSize==1)->(*Threat)a mech cluster(/Threat) will deploy nearby.</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==2,threatSize==1)->(*Threat)two mech clusters(/Threat) will deploy nearby.</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==1,threatSize>1)->(*Threat)a mech cluster(/Threat) of [threatSize]x size will deploy nearby.</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==2,threatSize>1)->(*Threat)two mech clusters(/Threat) of [threatSize]x size will deploy nearby.</li>
+    <li>threatsInfoMechClustersSingleHuman->[lodgers0_nameDef] recently [mechViolation], and has been targeted by an orbiting mechanoid swarm.</li>
+    <li>threatsInfoMechClustersMultiPrisoners->The prisoners recently [mechViolation], and have been targeted by an orbiting mechanoid swarm.</li>
+    <li>threatsInfoMechRaidsSingleHuman->[lodgers0_nameDef] recently [mechViolation], and has been targeted by a mechanoid hive.</li>
+    <li>threatsInfoMechRaidsMultiHuman->They recently [mechViolation], and have been targeted by a mechanoid hive.</li>
+    <li>mechViolation->angered a machine persona somehow</li>
+    <li>mechViolation->violated an ancient supercomputer terminal</li>
+    <li>mechViolation->murdered a human child favored by an archotech</li>
+    <li>mechViolation->attempted to hack a mechanoid control node</li>
+    <li>mechViolation->attempted to steal from an ancient storage site</li>
+    <li>letterSubject->{SUBJECT_definite}</li>
+    <li>lodgersHasHave(lodgersCount==1)->has</li>
+    <li>lodgersHasHave(lodgersCount>=2)->have</li>
+    <li>lodgersObjective(lodgersCount==1)->[lodgers0_objective]</li>
+    <li>lodgersObjective(lodgersCount>=2)->them</li>
+    <li>areIs(lodgersCount==1)->is</li>
+    <li>areIs(lodgersCount>=2)->are</li>
+    <li>remainingWillNowLeave(lodgersCount==1)-></li>
+    <li>remainingWillNowLeave(lodgersCount>=2)->Any remaining [lodgersLabelPlural] will now leave.</li>
+    <li>failLetterEndingQuest->You have failed the quest '[resolvedQuestName]'.</li>
+    <li>failLetterEndingCommon(askerIsNull==true,priority=1)->[failLetterEndingQuest]</li>
+    <li>failLetterEndingCommon->[failLetterEndingQuest]\n\nYour relations with [asker_faction_name] have decreased by [goodwillPenalty].</li>
+    <li>threatDescriptionParagraph(threatType==VR_ConstructCluster,threatCount==1,threatSize==1)->(*Threat)a construct cluster(/Threat) will deploy nearby.</li>
+    <li>threatDescriptionParagraph(threatType==VR_ConstructCluster,threatCount==2,threatSize==1)->(*Threat)two construct clusters(/Threat) will deploy nearby.</li>
+    <li>threatDescriptionParagraph(threatType==VR_ConstructCluster,threatCount==1,threatSize>1)->(*Threat)a construct cluster(/Threat) of [threatSize]x size will deploy nearby.</li>
+    <li>threatDescriptionParagraph(threatType==VR_ConstructCluster,threatCount==2,threatSize>1)->(*Threat)two construct clusters(/Threat) of [threatSize]x size will deploy nearby.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [healthInfo] [minMoodInfo] [workInfo] [includesChildren] [lodgers0_nameDef] [lodgersLabelPlural] [lodgersLabelSingOrPluralDef] [paralyzedInfo] [bloodRotInfo] [areIs] [lodgersMoodThreshold_percent] [helpersParagraph] [threatDescriptionParagraph] [threatExample] [threatSize] [threatCount] [mechViolation] {SUBJECT_definite} [lodgers0_objective] [resolvedQuestName] [failLetterEndingQuest] [asker_faction_name] [goodwillPenalty] -->
+  <!-- FR du jeu de base : allLodgerInfo->[healthInfo][minMoodInfo][workInfo][includesChildren] | lodgersLabelSingOrPlural(lodgersCount==1)->[lodgers0_nameDef] | lodgersLabelSingOrPlural(lodgersCount>=2)->[lodgersLabelPlural] | lodgersLabelSingOrPluralDef(lodgersCount==1)->[lodgers0_nameDef] | lodgersLabelSingOrPluralDef(lodgersCount>=2)->les [lodgersLabelPlural] | includesChildren(priority=-999)-> | includesChildren(lodgersCount==1,childCount==1)->\n\n[lodgersLabelSingOrPluralDef] est un enfant. | includesChildren(lodgersCount>=2,childCount==1)->\n\nUn des [lodgersLabelPlural] est un enfant. | includesChildren(childCount>=2)->\n\nCertains des [lodgersLabelPlural] sont des enfants. | healthInfo-> | healthInfo(lodgersHaveBloodRotAndParalysis==true,priority=1)->\n\n[paralyzedInfo]\n\n[bloodRotInfo] | healthInfo(lodgersAreParalyzed==true,priority=1)->\n\n[paralyzedInfo] | healthInfo(lodgersHaveBloodRot==true,priority=1)->\n\n[bloodRotInfo] | paralyzedInfo->[lodgersLabelSingOrPluralDef] [areIs] [sick] d'abasie paralytique et [must] être [kept] au lit. | bloodRotInfo->[lodgersLabelSingOrPluralDef] [areIs] [sick] de gangrène et un traitement quotidien sera nécessaire. La maladie peut être ralentie par des soins et des médicaments de haute qualité, mais ne peut généralement pas être guérie complètement. Si la maladie devient grave, [lodgersLabelSingOrPluralDef] [can] en mourir, alors assurez-vous d'avoir les fournitures médicales nécessaires. | minMoodInfo-> | minMoodInfo(lodgersCountWithMoodThreshold>0,priority=1)->\n\nvous devez garder l'humeur de [lodgersLabelSingOrPluralDef] au-dessus de [lodgersMoodThreshold_percent]. | workInfo-> | workInfo(lodgersWillNotWork==true,priority=1)->\n\n[lodgersLabelSingOrPluralDef] [will_not_do]. | commonDescEnding->[helpersParagraph] | enemyGroupsParagraph->[threatDescriptionParagraph] | threatDescriptionParagraph(threatType==Raids,threatCount==1,threatSize==1)->Il y aura (*Threat)un raid(/Threat) d'une taille similaire à :\n\n[threatExample] | threatDescriptionParagraph(threatType==Raids,threatCount==1,threatSize>1)->Il y aura (*Threat)un raid(/Threat) de force x[threatSize] et d'une taille similaire à :\n\n[threatExample] | threatDescriptionParagraph(threatType==Raids,threatCount>1,threatSize==1)->Il y aura (*Threat)[threatCount] raids(/Threat) d'une taille similaire à :\n\n[threatExample] | threatDescriptionParagraph(threatType==Raids,threatCount>1,threatSize>1)->Il y aura (*Threat)[threatCount] raids(/Threat) de force x[threatSize] et d'une taille similaire à :\n\n[threatExample] | threatDescriptionParagraph(threatType==MechClusters,threatCount==1,threatSize==1)->(*Threat)une escouade mécanoïde(/Threat) se déploiera à proximité. | threatDescriptionParagraph(threatType==MechClusters,threatCount==2,threatSize==1)->(*Threat)deux escouades mécanoïdes(/Threat) se déploieront à proximité. | threatDescriptionParagraph(threatType==MechClusters,threatCount==1,threatSize>1)->(*Threat)une escouade mécanoïde(/Threat) d'une taille x[threatSize] se déploiera à proximité. | threatDescriptionParagraph(threatType==MechClusters,threatCount==2,threatSize>1)->(*Threat)deux escouades mécanoïdes(/Threat) d'une taille x[threatSize] se déploieront à proximité. | threatsInfoMechClustersSingleHuman->[lodgers0_nameDef] a récemment [mechViolation], et a été [lodgers0_targeted] par un essaim de mécanoïdes en orbite. | threatsInfoMechClustersMultiPrisoners->Les prisonniers ont [mechViolation], et ont été ciblés par un essaim de mécanoïdes en orbite. | threatsInfoMechRaidsSingleHuman->[lodgers0_nameDef] a récemment [mechViolation], et a été [lodgers0_targeted] par une ruche mécanoïde. | threatsInfoMechRaidsMultiHuman->Ils ont récemment [mechViolation], et ont été ciblés par une ruche mécanoïde. | mechViolation->contrarié une intelligence artificielle | mechViolation->piraté un ancien terminal de supercalculateur | mechViolation->assassiné un enfant humain favori d'un archotech | mechViolation->tenté de pirater un nœud de contrôle mécanoïde | mechViolation->tenté de voler dans un ancien site de stockage | letterSubject->{SUBJECT_definite} | lodgers0_targeted(lodgers0_gender==Male)->ciblé | lodgers0_targeted(lodgers0_gender==Female)->ciblée | lodgers0_targeted(lodgers0_gender==None)->ciblé | lodgersHasHave(lodgersCount==1)->a | lodgersHasHave(lodgersCount>=2)->ont | lodgersIsAre(lodgersCount==1)->est | lodgersIsAre(lodgersCount>=2)->sont | lodgersArrived(lodgersCount==1,lodgers0_gender==Male)->arrivé | lodgersArrived(lodgersCount==1,lodgers0_gender==Female)->arrivée | lodgersArrived(lodgersCount==1,lodgers0_gender==None)->arrivé | lodgersArrived(lodgersCount>=2,lodgersPawnKind==Cow)->arrivées | lodgersArrived(lodgersCount>=2,lodgersPawnKind==Goat)->arrivées | lodgersArrived(lodgersCount>=2,lodgersPawnKind==Goose)->arrivées | lodgersArrived(lodgersCount>=2,lodgersPawnKind==Turkey)->arrivées | lodgersArrived(lodgersCount>=2,lodgersPawnKind==Gazelle)->arrivées | lodgersArrived(lodgersCount>=2,lodgersPawnKind==Boomalope)->arrivées | lodgersArrived(lodgersCount>=2,lodgersPawnKind==Megaspider)->arrivées | lodgersArrived(lodgersCount>=2,lodgersPawnKind==Ostrich)->arrivées | lodgersArrived(lodgersCount>=2,lodgersPawnKind==Tortoise)->arrivées | lodgersArrived(lodgersCount>=2,lodgersPawnKind!=Cow,lodgersPawnKind!=Goat,lodgersPawnKind!=Goose,lodgersPawnKind!=Turkey,lodgersPawnKind!=Gazelle,lodgersPawnKind!=Boomalope,lodgersPawnKind!=Megaspider,lodgersPawnKind!=Ostrich,lodgersPawnKind!=Tortoise)->arrivés | lodgersAccusative(lodgersCount==1,lodgers0_gender==Male)->le | lodgersAccusative(lodgersCount==1,lodgers0_gender==Female)->la | lodgersAccusative(lodgersCount==1,lodgers0_gender==None)->le | lodgersAccusative(lodgersCount>=2)->les | lodgersObjective(lodgersCount==1)->[lodgers0_objective] | lodgersObjective(lodgersCount>=2)->eux | lodgersObjectiveIndirect(lodgersCount==1)->lui | lodgersObjectiveIndirect(lodgersCount>=2)->leur | lodgersPossessive(lodgersCount==1,lodgers0_gender!=Female)->son | lodgersPossessive(lodgersCount==1,lodgers0_gender==Female)->sa | lodgersPossessive(lodgersCount>=2)->ses | lodgersWillingTo(lodgersCount==1,lodgers0_gender!=Female)->disposé | lodgersWillingTo(lodgersCount==1,lodgers0_gender==Female)->disposée | lodgersWillingTo(lodgersCount>=2,lodgersPawnKind==Cow)->disposées | lodgersWillingTo(lodgersCount>=2,lodgersPawnKind==Goat)->disposées | lodgersWillingTo(lodgersCount>=2,lodgersPawnKind==Goose)->disposées | lodgersWillingTo(lodgersCount>=2,lodgersPawnKind==Turkey)->disposées | lodgersWillingTo(lodgersCount>=2,lodgersPawnKind==Gazelle)->disposées | lodgersWillingTo(lodgersCount>=2,lodgersPawnKind==Boomalope)->disposées | lodgersWillingTo(lodgersCount>=2,lodgersPawnKind==Megaspider)->disposées | lodgersWillingTo(lodgersCount>=2,lodgersPawnKind==Ostrich)->disposées | lodgersWillingTo(lodgersCount>=2,lodgersPawnKind==Tortoise)->disposées | lodgersWillingTo(lodgersCount>=2,lodgersPawnKind!=Cow,lodgersPawnKind!=Goat,lodgersPawnKind!=Goose,lodgersPawnKind!=Turkey,lodgersPawnKind!=Gazelle,lodgersPawnKind!=Boomalope,lodgersPawnKind!=Megaspider,lodgersPawnKind!=Ostrich,lodgersPawnKind!=Tortoise)->disposés | areIs(lodgersCount==1)->est | areIs(lodgersCount>=2)->sont | sick(lodgersCount==1,lodgers0_gender==Female)->atteinte | sick(lodgersCount==1,lodgers0_gender!=Female)->atteint | sick(lodgersCount>=2,lodgersPawnKind==Cow)->atteintes | sick(lodgersCount>=2,lodgersPawnKind==Goat)->atteintes | sick(lodgersCount>=2,lodgersPawnKind==Goose)->atteintes | sick(lodgersCount>=2,lodgersPawnKind==Turkey)->atteintes | sick(lodgersCount>=2,lodgersPawnKind==Gazelle)->atteintes | sick(lodgersCount>=2,lodgersPawnKind==Boomalope)->atteintes | sick(lodgersCount>=2,lodgersPawnKind==Megaspider)->atteintes | sick(lodgersCount>=2,lodgersPawnKind==Ostrich)->atteintes | sick(lodgersCount>=2,lodgersPawnKind==Tortoise)->atteintes | sick(lodgersCount>=2,lodgersPawnKind!=Cow,lodgersPawnKind!=Goat,lodgersPawnKind!=Goose,lodgersPawnKind!=Turkey,lodgersPawnKind!=Gazelle,lodgersPawnKind!=Boomalope,lodgersPawnKind!=Megaspider,lodgersPawnKind!=Ostrich,lodgersPawnKind!=Tortoise)->atteints | kept(lodgersCount==1,lodgers0_gender==Female)->maintenue | kept(lodgersCount==1,lodgers0_gender!=Female)->maintenu | kept(lodgersCount>=2)->maintenus | kept(lodgersCount>=2,lodgersPawnKind==Cow)->maintenues | kept(lodgersCount>=2,lodgersPawnKind==Goat)->maintenues | kept(lodgersCount>=2,lodgersPawnKind==Goose)->maintenues | kept(lodgersCount>=2,lodgersPawnKind==Turkey)->maintenues | kept(lodgersCount>=2,lodgersPawnKind==Gazelle)->maintenues | kept(lodgersCount>=2,lodgersPawnKind==Boomalope)->maintenues | kept(lodgersCount>=2,lodgersPawnKind==Megaspider)->maintenues | kept(lodgersCount>=2,lodgersPawnKind==Ostrich)->maintenues | kept(lodgersCount>=2,lodgersPawnKind==Tortoise)->maintenues | kept(lodgersCount>=2,lodgersPawnKind!=Cow,lodgersPawnKind!=Goat,lodgersPawnKind!=Goose,lodgersPawnKind!=Turkey,lodgersPawnKind!=Gazelle,lodgersPawnKind!=Boomalope,lodgersPawnKind!=Megaspider,lodgersPawnKind!=Ostrich,lodgersPawnKind!=Tortoise)->maintenus | must(lodgersCount==1)->doit | must(lodgersCount>=2)->doivent | can(lodgersCount==1)->peut | can(lodgersCount>=2)->peuvent | will_not_do(lodgersCount==1)->ne travaillera pas | will_not_do(lodgersCount>=2)->ne travailleront pas | remainingWillNowLeave(lodgersCount==1)-> | remainingWillNowLeave(lodgersCount>=2)->Tous les [lodgersLabelPlural] restants vont maintenant partir.  | failLetterEndingQuest->Vous avez raté la quête "[resolvedQuestName]". | failLetterEndingCommon(askerIsNull==true,priority=1)->[failLetterEndingQuest] | failLetterEndingCommon->[failLetterEndingQuest]\n\nVotre relation avec [asker_faction_name] a diminué de [goodwillPenalty]. -->
+  <QuestHospitalityCommon.rulePack.rulesStrings>
+    <li>allLodgerInfo-&gt;[healthInfo][minMoodInfo][workInfo][includesChildren]</li>
+    <li>lodgersLabelSingOrPlural(lodgersCount==1)-&gt;[lodgers0_nameDef]</li>
+    <li>lodgersLabelSingOrPlural(lodgersCount&gt;=2)-&gt;[lodgersLabelPlural]</li>
+    <li>lodgersLabelSingOrPluralDef(lodgersCount==1)-&gt;[lodgers0_nameDef]</li>
+    <li>lodgersLabelSingOrPluralDef(lodgersCount&gt;=2)-&gt;les [lodgersLabelPlural]</li>
+    <li>includesChildren(priority=-999)-&gt;</li>
+    <li>includesChildren(lodgersCount==1,childCount==1)-&gt;\n\n[lodgersLabelSingOrPluralDef] est un enfant.</li>
+    <li>includesChildren(lodgersCount&gt;=2,childCount==1)-&gt;\n\nUn des [lodgersLabelPlural] est un enfant.</li>
+    <li>includesChildren(childCount&gt;=2)-&gt;\n\nCertains des [lodgersLabelPlural] sont des enfants.</li>
+    <li>healthInfo-&gt;</li>
+    <li>healthInfo(lodgersHaveBloodRotAndParalysis==true,priority=1)-&gt;\n\n[paralyzedInfo]\n\n[bloodRotInfo]</li>
+    <li>healthInfo(lodgersAreParalyzed==true,priority=1)-&gt;\n\n[paralyzedInfo]</li>
+    <li>healthInfo(lodgersHaveBloodRot==true,priority=1)-&gt;\n\n[bloodRotInfo]</li>
+    <li>paralyzedInfo-&gt;[lodgersLabelSingOrPluralDef] [areIs] [sick] d'abasie paralytique et [must] être [kept] au lit.</li>
+    <li>bloodRotInfo-&gt;[lodgersLabelSingOrPluralDef] [areIs] [sick] de gangrène et un traitement quotidien sera nécessaire. La maladie peut être ralentie par des soins et des médicaments de haute qualité, mais ne peut généralement pas être guérie complètement. Si la maladie devient grave, [lodgersLabelSingOrPluralDef] [can] en mourir, alors assurez-vous d'avoir les fournitures médicales nécessaires.</li>
+    <li>minMoodInfo-&gt;</li>
+    <li>minMoodInfo(lodgersCountWithMoodThreshold&gt;0,priority=1)-&gt;\n\nvous devez garder l'humeur de [lodgersLabelSingOrPluralDef] au-dessus de [lodgersMoodThreshold_percent].</li>
+    <li>workInfo-&gt;</li>
+    <li>workInfo(lodgersWillNotWork==true,priority=1)-&gt;\n\n[lodgersLabelSingOrPluralDef] [will_not_do].</li>
+    <li>commonDescEnding-&gt;[helpersParagraph]</li>
+    <li>enemyGroupsParagraph-&gt;[threatDescriptionParagraph]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount==1,threatSize==1)-&gt;Il y aura (*Threat)un raid(/Threat) d'une taille similaire à :\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount==1,threatSize&gt;1)-&gt;Il y aura (*Threat)un raid(/Threat) de force x[threatSize] et d'une taille similaire à :\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount&gt;1,threatSize==1)-&gt;Il y aura (*Threat)[threatCount] raids(/Threat) d'une taille similaire à :\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==Raids,threatCount&gt;1,threatSize&gt;1)-&gt;Il y aura (*Threat)[threatCount] raids(/Threat) de force x[threatSize] et d'une taille similaire à :\n\n[threatExample]</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==1,threatSize==1)-&gt;(*Threat)une escouade mécanoïde(/Threat) se déploiera à proximité.</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==2,threatSize==1)-&gt;(*Threat)deux escouades mécanoïdes(/Threat) se déploieront à proximité.</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==1,threatSize&gt;1)-&gt;(*Threat)une escouade mécanoïde(/Threat) d'une taille x[threatSize] se déploiera à proximité.</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==2,threatSize&gt;1)-&gt;(*Threat)deux escouades mécanoïdes(/Threat) d'une taille x[threatSize] se déploieront à proximité.</li>
+    <li>threatsInfoMechClustersSingleHuman-&gt;[lodgers0_nameDef] a récemment [mechViolation], et a été [lodgers0_targeted] par un essaim de mécanoïdes en orbite.</li>
+    <li>threatsInfoMechClustersMultiPrisoners-&gt;Les prisonniers ont [mechViolation], et ont été ciblés par un essaim de mécanoïdes en orbite.</li>
+    <li>threatsInfoMechRaidsSingleHuman-&gt;[lodgers0_nameDef] a récemment [mechViolation], et a été [lodgers0_targeted] par une ruche mécanoïde.</li>
+    <li>threatsInfoMechRaidsMultiHuman-&gt;Ils ont récemment [mechViolation], et ont été ciblés par une ruche mécanoïde.</li>
+    <li>mechViolation-&gt;contrarié une intelligence artificielle</li>
+    <li>mechViolation-&gt;piraté un ancien terminal de supercalculateur</li>
+    <li>mechViolation-&gt;assassiné un enfant humain favori d'un archotech</li>
+    <li>mechViolation-&gt;tenté de pirater un nœud de contrôle mécanoïde</li>
+    <li>mechViolation-&gt;tenté de voler dans un ancien site de stockage</li>
+    <li>letterSubject-&gt;{SUBJECT_definite}</li>
+    <li>lodgers0_targeted(lodgers0_gender==Male)-&gt;ciblé</li>
+    <li>lodgers0_targeted(lodgers0_gender==Female)-&gt;ciblée</li>
+    <li>lodgers0_targeted(lodgers0_gender==None)-&gt;ciblé</li>
+    <li>lodgersHasHave(lodgersCount==1)-&gt;a</li>
+    <li>lodgersHasHave(lodgersCount&gt;=2)-&gt;ont</li>
+    <li>lodgersIsAre(lodgersCount==1)-&gt;est</li>
+    <li>lodgersIsAre(lodgersCount&gt;=2)-&gt;sont</li>
+    <li>lodgersArrived(lodgersCount==1,lodgers0_gender==Male)-&gt;arrivé</li>
+    <li>lodgersArrived(lodgersCount==1,lodgers0_gender==Female)-&gt;arrivée</li>
+    <li>lodgersArrived(lodgersCount==1,lodgers0_gender==None)-&gt;arrivé</li>
+    <li>lodgersArrived(lodgersCount&gt;=2,lodgersPawnKind==Cow)-&gt;arrivées</li>
+    <li>lodgersArrived(lodgersCount&gt;=2,lodgersPawnKind==Goat)-&gt;arrivées</li>
+    <li>lodgersArrived(lodgersCount&gt;=2,lodgersPawnKind==Goose)-&gt;arrivées</li>
+    <li>lodgersArrived(lodgersCount&gt;=2,lodgersPawnKind==Turkey)-&gt;arrivées</li>
+    <li>lodgersArrived(lodgersCount&gt;=2,lodgersPawnKind==Gazelle)-&gt;arrivées</li>
+    <li>lodgersArrived(lodgersCount&gt;=2,lodgersPawnKind==Boomalope)-&gt;arrivées</li>
+    <li>lodgersArrived(lodgersCount&gt;=2,lodgersPawnKind==Megaspider)-&gt;arrivées</li>
+    <li>lodgersArrived(lodgersCount&gt;=2,lodgersPawnKind==Ostrich)-&gt;arrivées</li>
+    <li>lodgersArrived(lodgersCount&gt;=2,lodgersPawnKind==Tortoise)-&gt;arrivées</li>
+    <li>lodgersArrived(lodgersCount&gt;=2,lodgersPawnKind!=Cow,lodgersPawnKind!=Goat,lodgersPawnKind!=Goose,lodgersPawnKind!=Turkey,lodgersPawnKind!=Gazelle,lodgersPawnKind!=Boomalope,lodgersPawnKind!=Megaspider,lodgersPawnKind!=Ostrich,lodgersPawnKind!=Tortoise)-&gt;arrivés</li>
+    <li>lodgersAccusative(lodgersCount==1,lodgers0_gender==Male)-&gt;le</li>
+    <li>lodgersAccusative(lodgersCount==1,lodgers0_gender==Female)-&gt;la</li>
+    <li>lodgersAccusative(lodgersCount==1,lodgers0_gender==None)-&gt;le</li>
+    <li>lodgersAccusative(lodgersCount&gt;=2)-&gt;les</li>
+    <li>lodgersObjective(lodgersCount==1)-&gt;[lodgers0_objective]</li>
+    <li>lodgersObjective(lodgersCount&gt;=2)-&gt;eux</li>
+    <li>lodgersObjectiveIndirect(lodgersCount==1)-&gt;lui</li>
+    <li>lodgersObjectiveIndirect(lodgersCount&gt;=2)-&gt;leur</li>
+    <li>lodgersPossessive(lodgersCount==1,lodgers0_gender!=Female)-&gt;son</li>
+    <li>lodgersPossessive(lodgersCount==1,lodgers0_gender==Female)-&gt;sa</li>
+    <li>lodgersPossessive(lodgersCount&gt;=2)-&gt;ses</li>
+    <li>lodgersWillingTo(lodgersCount==1,lodgers0_gender!=Female)-&gt;disposé</li>
+    <li>lodgersWillingTo(lodgersCount==1,lodgers0_gender==Female)-&gt;disposée</li>
+    <li>lodgersWillingTo(lodgersCount&gt;=2,lodgersPawnKind==Cow)-&gt;disposées</li>
+    <li>lodgersWillingTo(lodgersCount&gt;=2,lodgersPawnKind==Goat)-&gt;disposées</li>
+    <li>lodgersWillingTo(lodgersCount&gt;=2,lodgersPawnKind==Goose)-&gt;disposées</li>
+    <li>lodgersWillingTo(lodgersCount&gt;=2,lodgersPawnKind==Turkey)-&gt;disposées</li>
+    <li>lodgersWillingTo(lodgersCount&gt;=2,lodgersPawnKind==Gazelle)-&gt;disposées</li>
+    <li>lodgersWillingTo(lodgersCount&gt;=2,lodgersPawnKind==Boomalope)-&gt;disposées</li>
+    <li>lodgersWillingTo(lodgersCount&gt;=2,lodgersPawnKind==Megaspider)-&gt;disposées</li>
+    <li>lodgersWillingTo(lodgersCount&gt;=2,lodgersPawnKind==Ostrich)-&gt;disposées</li>
+    <li>lodgersWillingTo(lodgersCount&gt;=2,lodgersPawnKind==Tortoise)-&gt;disposées</li>
+    <li>lodgersWillingTo(lodgersCount&gt;=2,lodgersPawnKind!=Cow,lodgersPawnKind!=Goat,lodgersPawnKind!=Goose,lodgersPawnKind!=Turkey,lodgersPawnKind!=Gazelle,lodgersPawnKind!=Boomalope,lodgersPawnKind!=Megaspider,lodgersPawnKind!=Ostrich,lodgersPawnKind!=Tortoise)-&gt;disposés</li>
+    <li>areIs(lodgersCount==1)-&gt;est</li>
+    <li>areIs(lodgersCount&gt;=2)-&gt;sont</li>
+    <li>sick(lodgersCount==1,lodgers0_gender==Female)-&gt;atteinte</li>
+    <li>sick(lodgersCount==1,lodgers0_gender!=Female)-&gt;atteint</li>
+    <li>sick(lodgersCount&gt;=2,lodgersPawnKind==Cow)-&gt;atteintes</li>
+    <li>sick(lodgersCount&gt;=2,lodgersPawnKind==Goat)-&gt;atteintes</li>
+    <li>sick(lodgersCount&gt;=2,lodgersPawnKind==Goose)-&gt;atteintes</li>
+    <li>sick(lodgersCount&gt;=2,lodgersPawnKind==Turkey)-&gt;atteintes</li>
+    <li>sick(lodgersCount&gt;=2,lodgersPawnKind==Gazelle)-&gt;atteintes</li>
+    <li>sick(lodgersCount&gt;=2,lodgersPawnKind==Boomalope)-&gt;atteintes</li>
+    <li>sick(lodgersCount&gt;=2,lodgersPawnKind==Megaspider)-&gt;atteintes</li>
+    <li>sick(lodgersCount&gt;=2,lodgersPawnKind==Ostrich)-&gt;atteintes</li>
+    <li>sick(lodgersCount&gt;=2,lodgersPawnKind==Tortoise)-&gt;atteintes</li>
+    <li>sick(lodgersCount&gt;=2,lodgersPawnKind!=Cow,lodgersPawnKind!=Goat,lodgersPawnKind!=Goose,lodgersPawnKind!=Turkey,lodgersPawnKind!=Gazelle,lodgersPawnKind!=Boomalope,lodgersPawnKind!=Megaspider,lodgersPawnKind!=Ostrich,lodgersPawnKind!=Tortoise)-&gt;atteints</li>
+    <li>kept(lodgersCount==1,lodgers0_gender==Female)-&gt;maintenue</li>
+    <li>kept(lodgersCount==1,lodgers0_gender!=Female)-&gt;maintenu</li>
+    <li>kept(lodgersCount&gt;=2)-&gt;maintenus</li>
+    <li>kept(lodgersCount&gt;=2,lodgersPawnKind==Cow)-&gt;maintenues</li>
+    <li>kept(lodgersCount&gt;=2,lodgersPawnKind==Goat)-&gt;maintenues</li>
+    <li>kept(lodgersCount&gt;=2,lodgersPawnKind==Goose)-&gt;maintenues</li>
+    <li>kept(lodgersCount&gt;=2,lodgersPawnKind==Turkey)-&gt;maintenues</li>
+    <li>kept(lodgersCount&gt;=2,lodgersPawnKind==Gazelle)-&gt;maintenues</li>
+    <li>kept(lodgersCount&gt;=2,lodgersPawnKind==Boomalope)-&gt;maintenues</li>
+    <li>kept(lodgersCount&gt;=2,lodgersPawnKind==Megaspider)-&gt;maintenues</li>
+    <li>kept(lodgersCount&gt;=2,lodgersPawnKind==Ostrich)-&gt;maintenues</li>
+    <li>kept(lodgersCount&gt;=2,lodgersPawnKind==Tortoise)-&gt;maintenues</li>
+    <li>kept(lodgersCount&gt;=2,lodgersPawnKind!=Cow,lodgersPawnKind!=Goat,lodgersPawnKind!=Goose,lodgersPawnKind!=Turkey,lodgersPawnKind!=Gazelle,lodgersPawnKind!=Boomalope,lodgersPawnKind!=Megaspider,lodgersPawnKind!=Ostrich,lodgersPawnKind!=Tortoise)-&gt;maintenus</li>
+    <li>must(lodgersCount==1)-&gt;doit</li>
+    <li>must(lodgersCount&gt;=2)-&gt;doivent</li>
+    <li>can(lodgersCount==1)-&gt;peut</li>
+    <li>can(lodgersCount&gt;=2)-&gt;peuvent</li>
+    <li>will_not_do(lodgersCount==1)-&gt;ne travaillera pas</li>
+    <li>will_not_do(lodgersCount&gt;=2)-&gt;ne travailleront pas</li>
+    <li>remainingWillNowLeave(lodgersCount==1)-&gt;</li>
+    <li>remainingWillNowLeave(lodgersCount&gt;=2)-&gt;Tous les [lodgersLabelPlural] restants vont maintenant partir.</li>
+    <li>failLetterEndingQuest-&gt;Vous avez raté la quête « [resolvedQuestName] ».</li>
+    <li>failLetterEndingCommon(askerIsNull==true,priority=1)-&gt;[failLetterEndingQuest]</li>
+    <li>failLetterEndingCommon-&gt;[failLetterEndingQuest]\n\nVotre relation avec [asker_faction_name] a diminué de [goodwillPenalty].</li>
+    <li>threatDescriptionParagraph(threatType==VR_ConstructCluster,threatCount==1,threatSize==1)-&gt;(*Threat)un groupe d'automates(/Threat) se déploiera à proximité.</li>
+    <li>threatDescriptionParagraph(threatType==VR_ConstructCluster,threatCount==2,threatSize==1)-&gt;(*Threat)deux groupes d'automates(/Threat) se déploieront à proximité.</li>
+    <li>threatDescriptionParagraph(threatType==VR_ConstructCluster,threatCount==1,threatSize&gt;1)-&gt;(*Threat)un groupe d'automates(/Threat) d'une taille x[threatSize] se déploiera à proximité.</li>
+    <li>threatDescriptionParagraph(threatType==VR_ConstructCluster,threatCount==2,threatSize&gt;1)-&gt;(*Threat)deux groupes d'automates(/Threat) d'une taille x[threatSize] se déploieront à proximité.</li>
+  </QuestHospitalityCommon.rulePack.rulesStrings>
+
+</LanguageData>

@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: bloodstone turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <BotchJob_BloodStoneTurret.label>tourelle à pierre de sang</BotchJob_BloodStoneTurret.label>
+
+  <!-- EN: A volatile bloodstone utilized as a defensive emplacement. Although protected by its heavy stone mounting, care should be taken as the bloodstone is likely to explode if it takes too much damage.\n\nThe bloodstone is tuned to seek enemies and after briefly charging, it will launch a deadly lance of bloodflame towards its target, piercing and incinerating them. The bloodstone will eventually expend all of its charge and need replacing. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BotchJob_BloodStoneTurret.description>Une pierre de sang instable qui sert d'emplacement défensif. Elle est protégée par son lourd socle de pierre, mais la prudence s'impose, car elle risque d'exploser si elle subit trop de dégâts.\n\nElle est réglée pour chercher les ennemis : après une brève charge, elle projette sur sa cible une lance mortelle de sang-flamme, qui la transperce et l'incinère. La pierre finit par épuiser sa charge et doit être remplacée.</BotchJob_BloodStoneTurret.description>
+
+  <!-- EN: weaponized bloodstone -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <BotchJob_BloodStoneTurretWeapon.label>pierre de sang militarisée</BotchJob_BloodStoneTurretWeapon.label>
+
+  <!-- EN: A weaponized bloodstone capable of expending its heat energy in the form of deadly bloodflame lances. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BotchJob_BloodStoneTurretWeapon.description>Une pierre de sang militarisée, capable de libérer son énergie thermique sous forme de lances mortelles de sang-flamme.</BotchJob_BloodStoneTurretWeapon.description>
+
+  <!-- EN: weaponized bloodstone -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <BotchJob_BloodStoneTurretWeapon.verbs.Verb_Shoot.label>pierre de sang militarisée</BotchJob_BloodStoneTurretWeapon.verbs.Verb_Shoot.label>
+
+  <!-- EN: bloodflame lance -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <BotchJob_BloodstoneProj.label>lance de sang-flamme</BotchJob_BloodstoneProj.label>
+
+</LanguageData>

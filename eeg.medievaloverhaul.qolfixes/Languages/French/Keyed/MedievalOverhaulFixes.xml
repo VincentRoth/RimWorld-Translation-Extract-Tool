@@ -1,0 +1,155 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Copy settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : mlie.bioreactor) : à relire -->
+  <MOF_CopySettings>Copier les paramètres</MOF_CopySettings>
+
+  <!-- EN: Copy this building's settings to the clipboard so you can paste them onto another building. Processes, allowed fuels and the fuel level are copied, whichever of them this building has. -->
+  <!-- Contexte: Description / infobulle -->
+  <MOF_CopySettingsDesc>Copie les réglages de ce bâtiment dans le presse-papiers pour les coller sur un autre. Les processus, les combustibles autorisés et le niveau de combustible sont copiés, selon ce que possède ce bâtiment.</MOF_CopySettingsDesc>
+
+  <!-- EN: Paste settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : mlie.bioreactor) : à relire -->
+  <MOF_PasteSettings>Coller les paramètres</MOF_PasteSettings>
+
+  <!-- EN: Overwrite the settings of every selected building with those previously copied to the clipboard. Anything a building does not have is left alone. -->
+  <!-- Contexte: Description / infobulle -->
+  <MOF_PasteSettingsDesc>Remplace les réglages de tous les bâtiments sélectionnés par ceux copiés dans le presse-papiers. Ce qu'un bâtiment ne possède pas est laissé tel quel.</MOF_PasteSettingsDesc>
+
+  <!-- EN: Nothing copied yet. -->
+  <MOF_NothingCopied>Rien n'a encore été copié.</MOF_NothingCopied>
+
+  <!-- EN: Where the great trees are drawn -->
+  <MOF_TreeLayer>Position d'affichage des grands arbres</MOF_TreeLayer>
+
+  <!-- EN: Behind pawns and items -->
+  <MOF_TreeLayerLow>Derrière les personnages et les objets</MOF_TreeLayerLow>
+
+  <!-- EN: The great trees still cover ordinary trees, but your colonists and anything lying on the ground stay visible in front of them. -->
+  <!-- Contexte: Description / infobulle -->
+  <MOF_TreeLayerLowDesc>Les grands arbres couvrent toujours les arbres ordinaires, mais les colons et tout ce qui se trouve au sol restent visibles devant eux.</MOF_TreeLayerLowDesc>
+
+  <!-- EN: Over pawns and items -->
+  <MOF_TreeLayerAbovePawns>Devant les personnages et les objets</MOF_TreeLayerAbovePawns>
+
+  <!-- EN: The canopy covers everything on the ground, colonists included. Move the cursor near a tree to see through it. -->
+  <!-- Contexte: Description / infobulle -->
+  <MOF_TreeLayerAbovePawnsDesc>Le feuillage couvre tout ce qui est au sol, colons compris. Approchez le curseur d'un arbre pour voir à travers.</MOF_TreeLayerAbovePawnsDesc>
+
+  <!-- EN: Over everything -->
+  <MOF_TreeLayerTop>Devant tout</MOF_TreeLayerTop>
+
+  <!-- EN: Drawn above weather and overlays as well. This is what Medieval Overhaul does for the great oak on its own. -->
+  <!-- Contexte: Description / infobulle -->
+  <MOF_TreeLayerTopDesc>S'affiche même par-dessus la météo et les calques. C'est ce que Medieval Overhaul fait de lui-même pour le grand chêne.</MOF_TreeLayerTopDesc>
+
+  <!-- EN: Drying racks work under a roof -->
+  <MOF_IndoorDrying>Les séchoirs fonctionnent sous un toit</MOF_IndoorDrying>
+
+  <!-- EN: Medieval Overhaul keeps the drying racks outdoors twice over: it refuses the placement under a roof, and it also stops the process from running there. This lifts both, so they can be built indoors and actually work. Off by default. -->
+  <!-- Contexte: Description / infobulle -->
+  <MOF_IndoorDryingDesc>Medieval Overhaul réserve doublement les séchoirs à l'extérieur : il refuse leur placement sous un toit et empêche aussi le processus de s'y dérouler. Cette option lève les deux restrictions : ils peuvent être construits à l'intérieur et y fonctionnent vraiment. Désactivé par défaut.</MOF_IndoorDryingDesc>
+
+  <!-- EN: Tanning liquor per hide: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MOF_TanningLiquor>Liqueur tannante par peau : {0}</MOF_TanningLiquor>
+
+  <!-- EN: Tiny, small, medium and large hide: {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <MOF_TanningLiquorCounts>Peau minuscule, petite, moyenne et grande : {0}.</MOF_TanningLiquorCounts>
+
+  <!-- EN: One batch of {0} covers {1} large hides. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MOF_TanningLiquorBatch>Un lot de {0} suffit pour {1} grandes peaux.</MOF_TanningLiquorBatch>
+
+  <!-- EN: Tanning needs no liquor. -->
+  <MOF_TanningLiquorNone>Le tannage n'exige aucune liqueur.</MOF_TanningLiquorNone>
+
+  <!-- EN: Rawhide rack dries by warmth instead of sunlight -->
+  <MOF_RawhideWarmth>Le séchoir à peaux sèche à la chaleur, et non au soleil</MOF_RawhideWarmth>
+
+  <!-- EN: By default the rawhide rack runs at half speed without sunlight and stops entirely in rain or snow. This trades that for a dependency on temperature, which you control by building and heating. The framework reads the temperature at the building, so a heated room stays ideal even in a blizzard. Nothing is ever ruined by cold. Off by default. -->
+  <!-- Contexte: Description / infobulle -->
+  <MOF_RawhideWarmthDesc>Par défaut, le séchoir à peaux fonctionne à mi-vitesse sans soleil et s'arrête sous la pluie ou la neige. Cette option le fait dépendre de la température, que vous maîtrisez en construisant et en chauffant. Le framework lit la température au niveau du bâtiment : une pièce chauffée reste donc idéale même en plein blizzard. Le froid n'abîme jamais rien. Désactivé par défaut.</MOF_RawhideWarmthDesc>
+
+  <!-- EN: Full speed from {0}, dropping to {2} at {1} and staying there below. -->
+  <!-- Conserver tels quels : {0} {2} {1} -->
+  <MOF_RawhideWarmthCurve>Pleine vitesse à partir de {0}, puis baisse jusqu'à {2} à {1} et reste à ce niveau en dessous.</MOF_RawhideWarmthCurve>
+
+  <!-- EN: Long weapons reach one tile further -->
+  <MOF_SpearReach>Les armes longues touchent une case plus loin</MOF_SpearReach>
+
+  <!-- EN: Spears, pikes, halberds, the pitchfork, longaxe, polehammer and greatswords can strike a target two tiles away, so a pawn can attack over an ally standing in front. The target must be in line of sight. Medieval Overhaul gives these weapons a reach value from Vanilla Expanded Framework, which never worked and breaks every attack with them on RimWorld 1.7. While this is enabled, that value is removed from the selected weapons and the reach is handled here instead. While disabled, the value from Medieval Overhaul stays untouched. Both sides get it, raiders included. Once enabled, the list below sets which weapons have the reach. Off by default. -->
+  <!-- Contexte: Description / infobulle -->
+  <MOF_SpearReachDesc>Les lances, piques, hallebardes, espadons, la fourche, la hache longue et le marteau d'armes peuvent frapper une cible à deux cases de distance : un personnage peut donc attaquer par-dessus un allié placé devant lui. La cible doit être en ligne de vue. Medieval Overhaul donne à ces armes une valeur d'allonge venue de Vanilla Expanded Framework, qui n'a jamais fonctionné et qui bloque toutes leurs attaques sur RimWorld 1.7. Quand cette option est activée, cette valeur est retirée des armes sélectionnées et l'allonge est gérée ici. Quand elle est désactivée, la valeur de Medieval Overhaul reste inchangée. Les deux camps en profitent, pillards compris. Une fois l'option activée, la liste ci-dessous définit les armes concernées. Désactivé par défaut.</MOF_SpearReachDesc>
+
+  <!-- EN: Select all -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <MOF_ReachAll>Tout sélectionner</MOF_ReachAll>
+
+  <!-- EN: Select none -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <MOF_ReachNone>Ne rien sélectionner</MOF_ReachNone>
+
+  <!-- EN: Melee reach -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MOF_ReachStat>Allonge en mêlée</MOF_ReachStat>
+
+  <!-- EN: {0} tiles -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <MOF_ReachStatValue>{0} cases</MOF_ReachStatValue>
+
+  <!-- EN: This weapon can strike a target up to {0} tiles away, for example over an ally standing in front. The target must be in line of sight. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <MOF_ReachStatDesc>Cette arme peut frapper une cible jusqu'à {0} cases de distance, par exemple par-dessus un allié placé devant. La cible doit être en ligne de vue.</MOF_ReachStatDesc>
+
+  <!-- EN: Loading cart works as a trade beacon -->
+  <MOF_LoadingCart>La charrette de chargement sert de balise de commerce</MOF_LoadingCart>
+
+  <!-- EN: Adds a loading cart. Traders only take goods stored near a beacon, and the vanilla beacon needs power, which no medieval colony has. Some events from other mods, such as the extortion demand from More Faction Interaction, cannot be paid without one. Medieval Overhaul had a cart for this once and removed it, because a beacon without power is silently ignored by the game. On by default. -->
+  <!-- Contexte: Description / infobulle -->
+  <MOF_LoadingCartDesc>Ajoute une charrette de chargement. Les marchands ne prennent que les marchandises entreposées près d'une balise, et celle du jeu de base exige de l'électricité, ce qu'aucune colonie médiévale ne possède. Certains événements d'autres mods, comme la demande d'extorsion de More Faction Interaction, ne peuvent pas être payés sans balise. Medieval Overhaul avait autrefois une charrette pour cela, mais l'a retirée, car le jeu ignore sans le dire une balise sans électricité. Activé par défaut.</MOF_LoadingCartDesc>
+
+  <!-- EN: Next wagon -->
+  <MOF_CartNextLook>Chariot suivant</MOF_CartNextLook>
+
+  <!-- EN: Show the next wagon. Rotating the cart does the same. -->
+  <!-- Contexte: Description / infobulle -->
+  <MOF_CartNextLookDesc>Affiche le chariot suivant. Faire pivoter la charrette a le même effet.</MOF_CartNextLookDesc>
+
+  <!-- EN: Filled and emptied by colonists assigned to Hauling. -->
+  <MOF_ProcessorHauling>Rempli et vidé par les colons affectés au transport.</MOF_ProcessorHauling>
+
+  <!-- EN: Set limits -->
+  <MOF_Limits>Fixer des limites</MOF_Limits>
+
+  <!-- EN: Stop hauling ingredients here once you have enough of the product, or hold off until enough raw material is in store. Both are off when set to zero. Copy settings carries them to other buildings. -->
+  <!-- Contexte: Description / infobulle -->
+  <MOF_LimitsDesc>Arrête d'apporter des ingrédients ici quand vous avez assez du produit, ou attend qu'il y ait assez de matière première en stock. À zéro, chaque limite est désactivée. « Copier les réglages » les transmet à d'autres bâtiments.</MOF_LimitsDesc>
+
+  <!-- EN: Stop filling once the colony has this much of the product. Zero means no limit. -->
+  <MOF_LimitProduct>Arrête le remplissage quand la colonie possède cette quantité du produit. Zéro : aucune limite.</MOF_LimitProduct>
+
+  <!-- EN: Only start filling once the colony has this much raw material. Zero means no minimum. -->
+  <MOF_LimitInput>Ne commence le remplissage que quand la colonie possède cette quantité de matière première. Zéro : aucun minimum.</MOF_LimitInput>
+
+  <!-- EN: Only what lies in stockpiles is counted, the same as a bill. Anything already inside keeps processing, and emptying is never blocked. -->
+  <MOF_LimitHint>Seul ce qui se trouve dans les zones de stockage est compté, comme pour un ordre de fabrication. Ce qui est déjà à l'intérieur continue d'être traité, et le vidage n'est jamais bloqué.</MOF_LimitHint>
+
+  <!-- EN: Not filling: {0} of {1} in store -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MOF_LimitProductReached>Pas de remplissage : {0} sur {1} en stock</MOF_LimitProductReached>
+
+  <!-- EN: Not filling: only {0} of {1} raw material in store -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MOF_LimitInputMissing>Pas de remplissage : seulement {0} sur {1} de matière première en stock</MOF_LimitInputMissing>
+
+</LanguageData>

@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: deep vein mineshaft -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- FR du jeu de base : forage en profondeur -->
+  <DeepDrill.label>puits de mine profonde</DeepDrill.label>
+
+  <!-- EN: A mining pit for extracting minerals from deep under the surface. Use a prospecting desk to find the resources. This mine will yield stone chunks if no resources are present. Needs a bird post to house a mining companion to test for dangerous underground gasses. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- FR du jeu de base : Une plate-forme de forage pour extraire des minerais loin sous la surface. Utilisez un scanner géologique capable de pénétrer le sol pour détecter les ressources. Si aucune ressource n'est présente cela donnera des morceaux de pierre. Peut être repositionné librement. -->
+  <DeepDrill.description>Un puits de mine pour extraire les minéraux enfouis très profondément. Utilisez un bureau de prospection pour trouver les ressources. Ce puits donne des débris de pierre s'il n'y a aucune ressource. Exige un perchoir abritant un oiseau pour détecter les gaz souterrains dangereux.</DeepDrill.description>
+
+  <!-- EN: prospecting desk -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- FR du jeu de base : scanner géologique -->
+  <GroundPenetratingScanner.label>bureau de prospection</GroundPenetratingScanner.label>
+
+  <!-- EN: A desk to help record and collate data on the local environment to search for buried resources. The chance to find a resource depends on the prospector's research ability. It requires a bird post to take messages to and from the field. If you find a buried resource, you'll need to use deep vein mineshafts to extract it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- FR du jeu de base : Une unité de capteurs utilisée pour rechercher des ressources enfouies dans le sol. Les chances de succès dépendent de la compétence en recherche de l'opérateur. Les plate-formes de forage en profondeur vous permettent d'extraire les minéraux ainsi trouvés. Cet appareil requiert énormément d'électricité et ne fonctionne pas sous un toit. -->
+  <GroundPenetratingScanner.description>Un bureau pour consigner et recouper les données sur les environs, afin de trouver des ressources enfouies. Les chances d'en trouver dépendent de la capacité de recherche du prospecteur. Exige un perchoir à oiseaux pour échanger des messages avec le terrain. Quand une ressource enfouie est découverte, il faut un puits de mine profonde pour l'extraire.</GroundPenetratingScanner.description>
+
+</LanguageData>

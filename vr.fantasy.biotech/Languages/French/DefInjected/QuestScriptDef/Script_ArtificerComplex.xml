@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName(p=3)->[complexAdj] artificer [complex]</li>
+    <li>questName->artificer [complex]</li>
+    <li>complexAdj->secret</li>
+    <li>complexAdj->ancient</li>
+    <li>complexAdj->old</li>
+    <li>complexAdj->hidden</li>
+    <li>complexAdj->dusty</li>
+    <li>complexAdj->dangerous</li>
+    <li>complexAdj->hidden</li>
+    <li>complex->complex</li>
+    <li>complex->lair</li>
+    <li>complex->base</li>
+    <li>complex->compound</li>
+    <li>complex->crypt</li>
+    <li>complex->forge</li>
+    <li>complex->crucible</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [complexAdj] [complex] -->
+  <VR_OpportunitySite_AncientComplex_Artificer.questNameRules.rulesStrings>
+    <li>questName(p=3)-&gt;[complex] d'artificier [complexAdj]</li>
+    <li>questName-&gt;[complex] d'artificier</li>
+    <li>complexAdj-&gt;secret</li>
+    <li>complexAdj-&gt;ancien</li>
+    <li>complexAdj-&gt;oublié</li>
+    <li>complexAdj-&gt;caché</li>
+    <li>complexAdj-&gt;poussiéreux</li>
+    <li>complexAdj-&gt;dangereux</li>
+    <li>complexAdj-&gt;dissimulé</li>
+    <li>complex-&gt;complexe</li>
+    <li>complex-&gt;repaire</li>
+    <li>complex-&gt;bastion</li>
+    <li>complex-&gt;domaine</li>
+    <li>complex-&gt;caveau</li>
+    <li>complex-&gt;atelier</li>
+    <li>complex-&gt;creuset</li>
+  </VR_OpportunitySite_AncientComplex_Artificer.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->You've [discoveryDesc] of an ancient complex nearby that contains the remains of a long-dead artificer.\n\nArtificers can create, control, and manipulate constructs for work and combat. If you can break into the complex and collect the artificer's corpse, you can extract their implant and turn one of your own colonists into a artificer.\n\nBe warned - these kinds of structures can contain a variety of threats, and your activity at the complex might draw unwanted attention.</li>
+    <li>discoveryDesc(discovered==false)->learned</li>
+    <li>discoveryDesc(discovered==true)->determined the location</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [discoveryDesc] -->
+  <VR_OpportunitySite_AncientComplex_Artificer.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Vous avez [discoveryDesc] d'un ancien complexe dans les environs, qui abrite les restes d'un artificier mort depuis longtemps.\n\nLes artificiers peuvent créer, contrôler et manipuler des automates pour le travail et le combat. Si vous parvenez à entrer dans le complexe et à récupérer le cadavre de l'artificier, vous pourrez extraire son implant et faire d'un de vos colons un artificier.\n\nAttention : ce genre de structure peut abriter toutes sortes de menaces, et votre activité sur les lieux risque d'attirer une attention indésirable.</li>
+    <li>discoveryDesc(discovered==false)-&gt;appris l'existence</li>
+    <li>discoveryDesc(discovered==true)-&gt;déterminé l'emplacement</li>
+  </VR_OpportunitySite_AncientComplex_Artificer.questDescriptionRules.rulesStrings>
+
+</LanguageData>

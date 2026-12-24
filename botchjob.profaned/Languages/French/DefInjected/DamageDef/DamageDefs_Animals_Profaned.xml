@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: colossus smash -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <BotchJob_ColossusSmash.label>coup de colosse</BotchJob_ColossusSmash.label>
+
+  <!-- EN: {0} has been killed by a colossus smash. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <BotchJob_ColossusSmash.deathMessage>{0} a été écrasé{PAWN_gender ? : e : (e)} par un colosse.</BotchJob_ColossusSmash.deathMessage>
+
+  <!-- EN: flame -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Auto (officiel) : à relire -->
+  <BotchJob_DragonToxicBreathDamage.label>immolation</BotchJob_DragonToxicBreathDamage.label>
+
+  <!-- EN: {0} has burned to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <BotchJob_DragonToxicBreathDamage.deathMessage>{0} est {PAWN_gender ? mort brûlé : morte brûlée : mort(e) brûlé(e)}.</BotchJob_DragonToxicBreathDamage.deathMessage>
+
+  <!-- EN: bone -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <BotchJob_BoneImpact.label>os</BotchJob_BoneImpact.label>
+
+  <!-- EN: {0} has been bonked to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <BotchJob_BoneImpact.deathMessage>{0} est mort{PAWN_gender ? : e : (e)} d'un coup sur le crâne.</BotchJob_BoneImpact.deathMessage>
+
+  <!-- EN: wraith claw blast -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <BotchJob_WraithClawBlast.label>décharge de griffe de spectre</BotchJob_WraithClawBlast.label>
+
+  <!-- EN: {0} has been killed by a wraith claw. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <BotchJob_WraithClawBlast.deathMessage>{0} a été tué{PAWN_gender ? : e : (e)} par une griffe de spectre.</BotchJob_WraithClawBlast.deathMessage>
+
+</LanguageData>

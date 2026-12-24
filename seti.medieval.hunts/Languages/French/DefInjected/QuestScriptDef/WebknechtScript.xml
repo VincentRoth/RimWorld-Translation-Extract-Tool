@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Location cleared -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <seti_webknechtquest.root.nodes.TestDestroyed.node.nodes.Letter.label.slateRef>Lieu nettoyé</seti_webknechtquest.root.nodes.TestDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The hunt is done. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <seti_webknechtquest.root.nodes.TestDestroyed.node.nodes.Letter.text.slateRef>La chasse est terminée.</seti_webknechtquest.root.nodes.TestDestroyed.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: 
+    <li>questDescription -> We have found a hive of Webknechts, dangerous, be careful.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <seti_webknechtquest.questDescriptionRules.rulesStrings>
+    <li>questDescription -> Nous avons trouvé un nid de webknechts. C'est dangereux, soyez prudents.</li>
+  </seti_webknechtquest.questDescriptionRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questName(p=3)->[complexAdj] [complex]</li>
+    <li>questName->[complex]</li>
+    <li>complexAdj->bloody</li>
+    <li>complexAdj->sticky</li>
+    <li>complexAdj->hidden</li>
+    <li>complexAdj->dangerous</li>
+    <li>complexAdj->poisonous</li>
+    <li>complex->webknecht nest</li>
+    <li>complex->webknecht hive</li>
+    <li>complex->webknecht community</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [complexAdj] [complex] -->
+  <seti_webknechtquest.questNameRules.rulesStrings>
+    <li>questName(p=3)->[complex] [complexAdj]</li>
+    <li>questName->[complex]</li>
+    <li>complexAdj->sanglant</li>
+    <li>complexAdj->gluant</li>
+    <li>complexAdj->caché</li>
+    <li>complexAdj->dangereux</li>
+    <li>complexAdj->empoisonné</li>
+    <li>complex->nid de webknechts</li>
+    <li>complex->repaire de webknechts</li>
+    <li>complex->groupe de webknechts</li>
+  </seti_webknechtquest.questNameRules.rulesStrings>
+
+</LanguageData>

@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Ashberry Must -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Ignivar_AshberryMust.label>moût de baies de cendre</Ignivar_AshberryMust.label>
+
+  <!-- EN: Crushed Ashberries. Needs to undergo fermentation in a rustic fermenting barrel in order to become wine. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Ignivar_AshberryMust.description>Des baies de cendre écrasées. Doit fermenter dans un tonneau de fermentation rustique pour devenir du vin.</Ignivar_AshberryMust.description>
+
+  <!-- EN: Drink {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <Ignivar_AshberryWine.ingestible.ingestCommandString>Boire {0}</Ignivar_AshberryWine.ingestible.ingestCommandString>
+
+  <!-- EN: Drinking {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <Ignivar_AshberryWine.ingestible.ingestReportString>Boit {0}.</Ignivar_AshberryWine.ingestible.ingestReportString>
+
+  <!-- EN: Ashberry Wine -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Ignivar_AshberryWine.label>vin de baies de cendre</Ignivar_AshberryWine.label>
+
+  <!-- EN: Favoured by House Ignivar, Ashberry Wine is a dark, bitter vintage brewed from the hardy ashberries found in the magma wastes, valued for its rich flavour and warming strength. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Ignivar_AshberryWine.description>Prisé de la Maison Ignivar, le vin de baies de cendre est un cru sombre et amer, tiré des baies résistantes des Terres de magma et apprécié pour sa saveur riche et sa force réchauffante.</Ignivar_AshberryWine.description>
+
+  <!-- EN: bottle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <Ignivar_AshberryWine.tools.bottle.label>bouteille</Ignivar_AshberryWine.tools.bottle.label>
+
+  <!-- EN: neck -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Ignivar_AshberryWine.tools.neck.label>goulot</Ignivar_AshberryWine.tools.neck.label>
+
+</LanguageData>

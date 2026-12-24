@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Hemogen -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (officiel) : à relire -->
+  <VR_GeneRack.comps.CompRefuelable.fuelLabel>Hémogène</VR_GeneRack.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: gene rack -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <VR_GeneRack.label>râtelier à gènes</VR_GeneRack.label>
+
+  <!-- EN: This building can store genepacks and make them usable to create new xenogerms, when placed near a graft forge. Large gene libraries require many gene banks.\n\nWhen fueled, gene banks prevent genepacks from deteriorating and will slowly repair deterioration. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VR_GeneRack.description>Ce bâtiment peut stocker des packs de gènes et les rendre utilisables pour créer de nouveaux xénogermes, une fois placé près d'une forge à greffons. Les grandes bibliothèques de gènes demandent beaucoup de râteliers.\n\nAlimentés, les râteliers à gènes empêchent les packs de gènes de se détériorer et réparent lentement les dégâts.</VR_GeneRack.description>
+
+  <!-- EN: Hemogen -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (officiel) : à relire -->
+  <VR_GraftForge.comps.CompRefuelable.fuelLabel>Hémogène</VR_GraftForge.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: graft forge -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <VR_GraftForge.label>forge à greffons</VR_GraftForge.label>
+
+  <!-- EN: A workbench for creating implantable xenogerms from genepacks stored in nearby gene racks. Genepacks are not consumed in this process and can be reused. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VR_GraftForge.description>Un établi pour créer des xénogermes implantables à partir des packs de gènes stockés dans les râteliers proches. Les packs ne sont pas consommés et peuvent resservir.</VR_GraftForge.description>
+
+  <!-- EN: gene remover -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <VR_GeneRemover.label>effaceur de gènes</VR_GeneRemover.label>
+
+  <!-- EN: An surgery table that allows a doctor to extract a person's genes and create a genepack from them. The extracted genes will be randomly selected from the person's xenogenes and germline genes. You can force someone into the machine, but they won't like it.\n\nDue to the invasive nature of this extraction, there will be blood loss based on the doctor's skill.\n\nExtracting a person's genes while their genes are currently regrowing will kill them.\n\nGenes that require archite capsules are too complex to be extracted. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VR_GeneRemover.description>Une table de chirurgie qui permet à un médecin d'extraire les gènes d'une personne et d'en faire un pack de gènes. Les gènes extraits sont choisis au hasard parmi ses xénogènes et ses gènes germinaux. Vous pouvez forcer quelqu'un à s'y allonger, mais cela ne lui plaira pas.\n\nL'extraction est invasive et provoque une perte de sang qui dépend de la compétence du médecin.\n\nExtraire les gènes d'une personne pendant qu'ils se régénèrent la tuera.\n\nLes gènes qui exigent des capsules d'archites sont trop complexes pour être extraits.</VR_GeneRemover.description>
+
+  <!-- EN: mutagenic furnace -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <VR_GeneProcessor.label>fourneau mutagène</VR_GeneProcessor.label>
+
+  <!-- EN: Placed near a graft forge, it increases the maximum genetic complexity of the xenogerms you can assemble. Building multiple mutagenic furnace will increase the genetic complexity limit further. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VR_GeneProcessor.description>Placé près d'une forge à greffons, il augmente la complexité génétique maximale des xénogermes que vous pouvez assembler. Plusieurs fourneaux mutagènes repoussent encore cette limite.</VR_GeneProcessor.description>
+
+  <!-- EN: Gene complexity increase -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <VR_GeneProcessor.comps.CompInspectStringGeneProcessor.inspectString>Augmentation de la complexité génétique</VR_GeneProcessor.comps.CompInspectStringGeneProcessor.inspectString>
+
+</LanguageData>

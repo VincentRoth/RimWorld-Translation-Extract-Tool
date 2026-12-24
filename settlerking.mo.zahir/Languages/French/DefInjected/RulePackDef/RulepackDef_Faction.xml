@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_name(p=4)->[TurkishTownName] Tepe</li>
+    <li>r_name->[ZahirSettlementName] [ZahirSettlementType]</li>
+    <li>r_name->[TurkishTownName] [ZahirSettlementType]</li>
+    <li>r_name->[ZahirSettlementType] Al-[ZahirSettlementName]</li>
+    <li>r_name->[ArabicTownPrefix]-[ArabicTownName]</li>
+    <li>r_name->[ArabicTownPrefix]-[ArabicTownName] [ZahirSettlementType]</li>
+    <li>r_name->Al-[ArabicTownName] Wal-[ArabicTownName]</li>
+    <li>r_name->[SaharanTownPrefix] [SaharanTownName]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [TurkishTownName] [ZahirSettlementName] [ZahirSettlementType] [ArabicTownPrefix] [ArabicTownName] [SaharanTownPrefix] [SaharanTownName] -->
+  <SK_NamerZahirSettlement.rulePack.rulesStrings>
+    <li>r_name(p=4)->[TurkishTownName] Tepe</li>
+    <li>r_name->[ZahirSettlementType] de [ZahirSettlementName]</li>
+    <li>r_name->[ZahirSettlementType] de [TurkishTownName]</li>
+    <li>r_name->[ZahirSettlementType] Al-[ZahirSettlementName]</li>
+    <li>r_name->[ArabicTownPrefix]-[ArabicTownName]</li>
+    <li>r_name->[ZahirSettlementType] [ArabicTownPrefix]-[ArabicTownName]</li>
+    <li>r_name->Al-[ArabicTownName] Wal-[ArabicTownName]</li>
+    <li>r_name->[SaharanTownPrefix] [SaharanTownName]</li>
+  </SK_NamerZahirSettlement.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_leaderTitle->sultan</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <SK_LeaderTitleMaker_Zahir.rulePack.rulesStrings>
+    <li>r_leaderTitle->sultan</li>
+  </SK_LeaderTitleMaker_Zahir.rulePack.rulesStrings>
+
+</LanguageData>

@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: overseer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <VR_Construct_Apocriton.label>superviseur</VR_Construct_Apocriton.label>
+
+  <!-- EN: A large construct commander designed to coordinate and motivate other automatons during long extermination campaigns. combat mech designed as a shock trooper. Its most obvious power is its ability to resurrect recently-damaged constructs by restructuring their tonal signature. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VR_Construct_Apocriton.description>Un grand commandant d'automates, conçu pour coordonner et motiver ses semblables lors de longues campagnes d'extermination. Son pouvoir le plus évident est de ressusciter les automates récemment endommagés en restructurant leur signature tonale.</VR_Construct_Apocriton.description>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <VR_Construct_Apocriton.tools.head.label>tête</VR_Construct_Apocriton.tools.head.label>
+
+  <!-- EN: colossus (ranged) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <VR_Construct_Colossus.label>colosse (distance)</VR_Construct_Colossus.label>
+
+  <!-- EN: An ultra-heavy construct equipped with a tonal incinerator. Made for breaking lines of enemies, it can cause widespread panic as the ray emitted will detonate raw magika in the near vicinity. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VR_Construct_Colossus.description>Un automate ultra-lourd équipé d'un incinérateur tonal. Fait pour briser les lignes ennemies, il sème la panique, car son rayon fait détoner la magika brute des environs.</VR_Construct_Colossus.description>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <VR_Construct_Colossus.tools.head.label>tête</VR_Construct_Colossus.tools.head.label>
+
+  <!-- EN: colossus smash -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VR_Construct_Colossus_Melee.comps.Comp_VerbProps.verbProps.0.label>coup de colosse</VR_Construct_Colossus_Melee.comps.Comp_VerbProps.verbProps.0.label>
+
+  <!-- EN: Deliver a devastating ground smash that heavily damages walls and structures. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VR_Construct_Colossus_Melee.comps.Comp_VerbProps.verbProps.0.description>Frapper le sol d'un coup dévastateur, qui abîme gravement murs et structures.</VR_Construct_Colossus_Melee.comps.Comp_VerbProps.verbProps.0.description>
+
+  <!-- EN: colossus (melee) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <VR_Construct_Colossus_Melee.label>colosse (mêlée)</VR_Construct_Colossus_Melee.label>
+
+  <!-- EN: An ultra-heavy construct equipped with a colossal axe. Made for breaking lines of enemies, it can cause widespread panic as it can level a building in a single swipe. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VR_Construct_Colossus_Melee.description>Un automate ultra-lourd équipé d'une hache colossale. Fait pour briser les lignes ennemies, il sème la panique, car il peut raser un bâtiment d'un seul coup.</VR_Construct_Colossus_Melee.description>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <VR_Construct_Colossus_Melee.tools.head.label>tête</VR_Construct_Colossus_Melee.tools.head.label>
+
+  <!-- EN: colossus smash -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <VR_Construct_Colossus_Melee.verbs.colossus_smash.label>coup de colosse</VR_Construct_Colossus_Melee.verbs.colossus_smash.label>
+
+  <!-- EN: tesla charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VR_Construct_ScarabQueen.comps.Comp_VerbProps.verbProps.0.label>charge tesla</VR_Construct_ScarabQueen.comps.Comp_VerbProps.verbProps.0.label>
+
+  <!-- EN: Unleashes a surge electrical energy from its chest. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VR_Construct_ScarabQueen.comps.Comp_VerbProps.verbProps.0.description>Libère de sa poitrine une déferlante d'énergie électrique.</VR_Construct_ScarabQueen.comps.Comp_VerbProps.verbProps.0.description>
+
+  <!-- EN: scarab queen -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <VR_Construct_ScarabQueen.label>reine scarabée</VR_Construct_ScarabQueen.label>
+
+  <!-- EN: An ultra-heavy construct with a built-in manufactoria. Fed with appropriate resources, the scarab queen can form small scarab combat mechs within its massive carapace and deploy them into combat. While relying mostly swarming enemies with it's scarabs, it can emit a charge of electrical energy from its chest. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VR_Construct_ScarabQueen.description>Un automate ultra-lourd doté d'une manufacture intégrée. Nourrie des ressources appropriées, la reine scarabée forme de petits scarabées de combat dans son immense carapace et les déploie au combat. Elle compte surtout sur ses scarabées pour submerger ses ennemis, mais peut aussi libérer de sa poitrine une charge électrique.</VR_Construct_ScarabQueen.description>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <VR_Construct_ScarabQueen.tools.head.label>tête</VR_Construct_ScarabQueen.tools.head.label>
+
+  <!-- EN: tesla charge -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <VR_Construct_ScarabQueen.verbs.tesla_charge.label>charge tesla</VR_Construct_ScarabQueen.verbs.tesla_charge.label>
+
+  <!-- EN: right hand -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <VR_Construct_Colossus.tools.right_hand.label>main droite</VR_Construct_Colossus.tools.right_hand.label>
+
+  <!-- EN: left hand -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <VR_Construct_Colossus.tools.left_hand.label>main gauche</VR_Construct_Colossus.tools.left_hand.label>
+
+  <!-- EN: right hand -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <VR_Construct_Colossus_Melee.tools.right_hand.label>main droite</VR_Construct_Colossus_Melee.tools.right_hand.label>
+
+  <!-- EN: left hand -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <VR_Construct_Colossus_Melee.tools.left_hand.label>main gauche</VR_Construct_Colossus_Melee.tools.left_hand.label>
+
+</LanguageData>

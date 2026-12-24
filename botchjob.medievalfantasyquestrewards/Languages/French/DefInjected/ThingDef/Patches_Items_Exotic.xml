@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: healing potion -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- FR du jeu de base : mech-sérum guérisseur -->
+  <MechSerumHealer.label>potion de soin</MechSerumHealer.label>
+
+  <!-- EN: A highly potent healing potion.\n\nConsuming the potion will heal the single worst health condition affecting someone at any given time.\n\nWorks even on health conditions that would otherwise be incurable. The healing effect can even regenerate missing limbs or organs. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- FR du jeu de base : Une super-dose de mécanites à usage unique pour soigner les problèmes de santé. Les mécanites cibleront et soigneront le problème de santé le plus grave qui affecte le sujet à un moment donné. Fonctionne même avec des conditions de santé qui seraient autrement incurables. Les mécanites peuvent aussi se transformer en matière organique, recréant de nouveaux membres ou organes si besoins. -->
+  <MechSerumHealer.description>Une potion de soin extrêmement puissante.\n\nLa boire guérit le problème de santé le plus grave dont souffre la personne à cet instant.\n\nElle agit même sur les affections autrement incurables. Son effet peut aller jusqu'à régénérer des membres ou des organes manquants.</MechSerumHealer.description>
+
+  <!-- EN: rebirth potion -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- FR du jeu de base : mech-sérum de résurrection -->
+  <MechSerumResurrector.label>potion de renaissance</MechSerumResurrector.label>
+
+  <!-- EN: A highly potent resurrection potion capable of bringing the dead back to life.\n\nUnfortunately, those brought back may suffer from brain damage, blindness, or progressive madness. They will also experience mild amnesia, forgetting some recent memories and social interactions.\n\nOutcomes are better when used on a fresher body. If a body is preserved, it can even be resurrected long after death. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- FR du jeu de base : Une super-dose de mécanites à usage unique pour ressusciter les morts. Administré à un cadavre, les mécanites réparent les tissus endommagés et ramènent le corps à la vie. Malheureusement, les ressuscités reviennent parfois avec des lésions cérébrales, la cécité ou une psychose progressive. Les résultats sont meilleurs lorsque les mécanites sont administrées à un corps frais. Si un corps est préservé, il peut même être ressuscité longtemps après la mort.\n\nLes ressuscités connaissent également une amnésie rétrograde limitée, oubliant certains souvenirs récents et interactions sociales. -->
+  <MechSerumResurrector.description>Une potion de résurrection extrêmement puissante, capable de ramener les morts à la vie.\n\nMalheureusement, ceux qui reviennent peuvent souffrir de lésions cérébrales, de cécité ou d'une folie progressive. Ils souffrent aussi d'une légère amnésie et oublient certains souvenirs et échanges récents.\n\nLes résultats sont meilleurs sur un corps frais. Un corps bien conservé peut même être ressuscité longtemps après la mort.</MechSerumResurrector.description>
+
+  <!-- EN: scroll of knowledge -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- FR du jeu de base : noyau IA pédagogique -->
+  <TechprofSubpersonaCore.label>parchemin de savoir</TechprofSubpersonaCore.label>
+
+  <!-- EN: An ancient scroll containing details of long-forgotten secrets and scholarly pursuits.\n\nThe scroll can be used to instantly complete an ongoing research project but will crumble to dust upon use. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- FR du jeu de base : Un petit noyau abritant une intelligence artificielle simplifiée spécialisée dans les techniques pédagogiques. Une fois activée, celle-ci vous apprendra une technologie que vous ne connaissez pas, instantanément et gratuitement. Peut être utilisé une fois seulement. -->
+  <TechprofSubpersonaCore.description>Un ancien parchemin qui renferme des secrets et des travaux savants oubliés depuis longtemps.\n\nIl permet d'achever aussitôt un projet de recherche en cours, mais tombe en poussière une fois utilisé.</TechprofSubpersonaCore.description>
+
+</LanguageData>

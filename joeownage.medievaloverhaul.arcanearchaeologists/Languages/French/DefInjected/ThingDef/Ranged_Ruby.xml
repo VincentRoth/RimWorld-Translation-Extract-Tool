@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Beautiful as it is deadly, this wand is charged with magical energy and is a choice weapon for its remarkable effectiveness in duels.\n\nShields cannot be used along with this weapon as they interfere with the flow of magical energies around the caster. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Ogam_RuneMortar.description>Aussi belle que mortelle, cette baguette est chargée d'énergie magique ; sa remarquable efficacité en duel en fait une arme de choix.\n\nLes boucliers ne peuvent pas être utilisés avec cette arme, car ils perturbent le flux des énergies magiques autour du lanceur.</Ogam_RuneMortar.description>
+
+  <!-- EN: limb -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <Ogam_RuneMortar.tools.limb.label>branche</Ogam_RuneMortar.tools.limb.label>
+
+  <!-- EN: rune hand mortar -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Ogam_RuneMortar.label>obusier à main runique</Ogam_RuneMortar.label>
+
+  <!-- EN: rune hand mortar -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Ogam_RuneMortar.verbs.Verb_Shoot.label>obusier à main runique</Ogam_RuneMortar.verbs.Verb_Shoot.label>
+
+</LanguageData>

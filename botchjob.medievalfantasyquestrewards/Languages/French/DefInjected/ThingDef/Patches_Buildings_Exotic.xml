@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: barrier -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- FR du jeu de base : bouclier frontale -->
+  <BroadshieldProjector.label>barrière</BroadshieldProjector.label>
+
+  <!-- EN: A magic barrier that will deflect incoming ranged attacks but not outgoing attacks, allowing anyone within to continue attacking.\n\nThe barrier will remain for a short while before dissipating. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- FR du jeu de base : Un projecteur de bouclier frontal portatif. Les balles peuvent sortir, mais pas entrer. Sa source d'alimentation compacte s'éteint après quelques secondes d'utilisation. -->
+  <BroadshieldProjector.description>Une barrière magique qui dévie les attaques à distance venues de l'extérieur, mais laisse passer celles de l'intérieur : ceux qui s'y trouvent peuvent continuer d'attaquer.\n\nElle se maintient un court moment avant de se dissiper.</BroadshieldProjector.description>
+
+  <!-- EN: Dissipates in -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- FR du jeu de base : Épuisé dans -->
+  <BroadshieldProjector.comps.CompDestroyAfterDelay.countdownLabel>Se dissipe dans</BroadshieldProjector.comps.CompDestroyAfterDelay.countdownLabel>
+
+</LanguageData>

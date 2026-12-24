@@ -1,0 +1,82 @@
+﻿Mod : ↁ House Sanguin 1.6 [finch.blood]  — version jeu 1.7
+Entrées defs : 168, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Animal Gear, Vanilla Factions Expanded - Medieval, [SYR] Processor Framework - Legacy Edition, Medieval Overhaul, RimFantasy - Medieval Overhaul Edition
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 2
+Note :   touché : Protocol Anomaly: Syndicate [ghastly.protocolanomaly] (9 def(s), xpath : Gha_Operative)
+Note :   touché : Vanilla Factions Expanded - Empire [oskarpotocki.vfe.empire] (6 def(s), xpath : VFEE_Archcount)
+Note : Defs du mod : 167 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 1
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 86 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   100  ThingDef
+    23  ThoughtDef
+    18  PawnKindDef
+     9  ScenarioDef
+     8  FactionDef
+     3  RecipeDef
+     3  PipeSystem.ProcessDef
+     2  ResearchProjectDef
+     1  ApparelLayerDef
+     1  StyleCategoryDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Medieval Overhaul/Chemfuel_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Component_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ChemfuelMilkable.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ClothChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_LeatherChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MealRetexture.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MetalChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_NoFuelForTorches.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveExostrider.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveHornets.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveJunk.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_SlopDispenser.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_VanillaMineables.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_WoodChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/SetName_Ideology_Buildings.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Schematics.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+
+== Types de def introuvables (DLL absente ?) ==
+  ItemProcessor.CombinationDef (mod oskarpotocki.vanillafactionsexpanded.medievalmodule) : type introuvable, repli sur les champs usuels
+  ItemProcessor.ItemAcceptedDef (mod oskarpotocki.vanillafactionsexpanded.medievalmodule) : type introuvable, repli sur les champs usuels
+  REB_Code.BackstoryDef (mod oskarpotocki.vanillafactionsexpanded.medievalmodule) : type introuvable, repli sur les champs usuels
+  VFECore.SiegeParameterSetDef (mod oskarpotocki.vanillafactionsexpanded.medievalmodule) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+       4  RimFantasyExtension.stuffKey
+       2  SubSoundDef.name
+       2  CompProperties_Shield.shieldTags
+       2  ScenPart_PlanetLayer.tag
+       1  CompProperties_FireOverlayRotatable.texPath
+       1  ProcessDef.noProperTempDestroyed
+       1  ProcessDef.noPowerDestroysMessage
+       1  ProcessDef.noPowerDestroysInitialWarning
+       1  ProcessDef.messageIfOutsideLightRangesWarning
+       1  ProcessDef.messageIfOutsideLightRanges
+       1  ProcessDef.messageIfRainingWarning
+       1  ProcessDef.messageIfRaining
+       1  BackstoryCategoryFilter.categories
+       1  StructureLayoutDef.roofGrid
+       1  StructureLayoutDef.terrainGrid
+       1  StructureLayoutDef.tags
+       1  StructureLayoutDef.modRequirements
+
+== Avertissements ==
+  ParentName introuvable : DBHMosaicBase (def TerrainDef/DankPyon_DBHMosaicClay)
+  ParentName introuvable : BasedWaterTower (def ThingDef/EEG_WaterTowerS)
+  ParentName introuvable : BasedWaterWell (def ThingDef/EGG_AdvancedWell)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_LogBoiler)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_HotWaterTank)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_BurnPit)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_SewageSepticTank)
+  ParentName introuvable : VFEArch_WoodenParquetBase (def TerrainDef/DankPyon_VFEArch_WoodenParquetDarkWood)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/VFEArch_CobblestoneFloorMarble)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/DankPyon_VFEArch_PolishedStoneFloorClay)
+  ParentName introuvable : StoneSlabsBase (def TerrainDef/DankPyon_VFEArch_SlabsClay)
+  ParentName introuvable : VCEF_RawFishBase (def ThingDef/VFEM_SmokedFish)
+  ParentName introuvable : FineMetalTileBase (def TerrainDef/DankPyon_VFEArch_FineIronTile)

@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Location cleared -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <seti_trollquest.root.nodes.TestDestroyed.node.nodes.Letter.label.slateRef>Lieu nettoyé</seti_trollquest.root.nodes.TestDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The hunt is done. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <seti_trollquest.root.nodes.TestDestroyed.node.nodes.Letter.text.slateRef>La chasse est terminée.</seti_trollquest.root.nodes.TestDestroyed.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: 
+    <li>questDescription -> We heard signs of fighting, a Troll is on the loose, hopefully it won't see us.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <seti_trollquest.questDescriptionRules.rulesStrings>
+    <li>questDescription -> Nous avons entendu des bruits de combat. Un troll est en liberté, espérons qu'il ne nous verra pas.</li>
+  </seti_trollquest.questDescriptionRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questName(p=3)->[complexAdj] [complex]</li>
+    <li>questName->[complex]</li>
+    <li>complexAdj->bloody</li>
+    <li>complexAdj->ancient</li>
+    <li>complexAdj->destructive</li>
+    <li>complexAdj->god-like</li>
+    <li>complexAdj->unbeatable</li>
+    <li>complex->troll</li>
+    <li>complex->troll's fight</li>
+    <li>complex->troll's land</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [complexAdj] [complex] -->
+  <seti_trollquest.questNameRules.rulesStrings>
+    <li>questName(p=3)->[complex] [complexAdj]</li>
+    <li>questName->[complex]</li>
+    <li>complexAdj->sanglant</li>
+    <li>complexAdj->ancien</li>
+    <li>complexAdj->destructeur</li>
+    <li>complexAdj->divin</li>
+    <li>complexAdj->invincible</li>
+    <li>complex->troll</li>
+    <li>complex->combat du troll</li>
+    <li>complex->territoire du troll</li>
+  </seti_trollquest.questNameRules.rulesStrings>
+
+</LanguageData>

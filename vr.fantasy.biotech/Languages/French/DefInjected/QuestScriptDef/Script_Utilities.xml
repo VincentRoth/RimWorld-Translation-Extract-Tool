@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>threatDescription->[enemyFaction_pawnsPlural] from [enemyFaction_name] will attack you. Their group is composed of:\n\n[raidPawnKinds]\n\n[raidArrivalModeInfo]</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [enemyFaction_pawnsPlural] [enemyFaction_name] [raidPawnKinds] [raidArrivalModeInfo] -->
+  <VR_Util_Raid.questDescriptionRules.rulesStrings>
+    <li>threatDescription-&gt;des ennemis ([enemyFaction_pawnsPlural]) de cette faction : [enemyFaction_name], vous attaqueront. Leur groupe se compose de :\n\n[raidPawnKinds]\n\n[raidArrivalModeInfo]</li>
+  </VR_Util_Raid.questDescriptionRules.rulesStrings>
+
+  <!-- EN: 
+    <li>threatDescription->a construct cluster will land at [map_definite] containing:\n\n[allThreats]</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [map_definite] [allThreats] -->
+  <VR_Util_ConstructCluster.questDescriptionRules.rulesStrings>
+    <li>threatDescription-&gt;un groupe d'automates se posera ici : [map_definite]. Il contient :\n\n[allThreats]</li>
+  </VR_Util_ConstructCluster.questDescriptionRules.rulesStrings>
+
+</LanguageData>

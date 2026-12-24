@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->The [adj] tablet</li>
+    <li>adj->worshipped</li>
+    <li>adj->venerated</li>
+    <li>adj->ancient</li>
+    <li>adj->exalted</li>
+    <li>adj->celebrated</li>
+    <li>adj->tribal</li>
+    <li>adj->secret</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [adj] -->
+  <!-- FR du jeu de base : questName->[terminalName] [adj] | questName->[terminalName_Fem] [adj_Fem] | adj_Any->des villageois | adj_Any->du village | adj->adoré | adj->vénéré | adj->ancien | adj->tribal | adj->secret | adj->[adj_Any] | adj_Fem->[adj]e | adj_Fem->[adj_Any] | terminalName(p=4)->terminal | terminalName->appareil | terminalName->écran | terminalName->ordinateur | terminalName->silicon | terminalName_Fem->machine | terminalName_Fem->banque de données | terminalName_Fem->base de données -->
+  <Hack_WorshippedTerminal.questNameRules.rulesStrings>
+    <li>questName-&gt;la tablette [adj]</li>
+    <li>adj-&gt;adorée</li>
+    <li>adj-&gt;vénérée</li>
+    <li>adj-&gt;ancienne</li>
+    <li>adj-&gt;exaltée</li>
+    <li>adj-&gt;célèbre</li>
+    <li>adj-&gt;tribale</li>
+    <li>adj-&gt;secrète</li>
+  </Hack_WorshippedTerminal.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->You've recieved word of an ancient tablet that may provide insight about the [relic_name]. However, the tablet is surrounded by a tribal village, and the locals venerate it. They aren't part of any major faction.\n\n[visitInfo]</li>
+    <li>visitInfo(allowViolentQuests==true)->They are willing to let you visit on the pretense of worshipping it, but they will attack if you touch it.\n\nYou can attack the village from the outside, or enter peacefully and try to quickly escape with the information.\n\nBeware - If you spend over [timer_duration] in the village or build anything near it, the locals will attack, and call reinforcements.</li>
+    <li>visitInfo(allowViolentQuests==false)->They are willing to let you visit.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [relic_name] [visitInfo] [timer_duration] -->
+  <!-- FR du jeu de base : questDescription->Vous avez entendu parler d'un ancien terminal contenant des informations sur [relic_name]. Cependant, le terminal est entouré d'un village tribal et les habitants le vénèrent. Ils ne font partie d'aucune faction majeure.\n\n[visitInfo] | visitInfo(allowViolentQuests==true)->Ils sont prêts à vous laisser visiter sous prétexte de l'adorer, mais ils attaqueront lorsque vous le toucherez.\n\nVous pouvez attaquer le village de l'extérieur, ou entrer pacifiquement et essayer de vous échapper rapidement avec les données du terminal. \n\nAttention - Si vous passez plus de [timer_duration] dans le village ou construisez quoi que ce soit à proximité, les habitants attaqueront et appelleront des renforts. | visitInfo(allowViolentQuests==false)->Ils sont prêts à vous laisser visiter. -->
+  <Hack_WorshippedTerminal.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Vous avez eu vent d'une ancienne tablette qui pourrait vous éclairer sur cette relique : [relic_name]. Mais elle est entourée d'un village tribal, dont les habitants la vénèrent. Ils n'appartiennent à aucune grande faction.\n\n[visitInfo]</li>
+    <li>visitInfo(allowViolentQuests==true)-&gt;Ils acceptent de vous laisser venir sous prétexte de la vénérer, mais attaqueront si vous y touchez.\n\nVous pouvez attaquer le village de l'extérieur, ou entrer pacifiquement et tenter de fuir vite avec les informations.\n\nAttention : si vous restez plus de [timer_duration] dans le village ou construisez quoi que ce soit à proximité, les habitants attaqueront et appelleront des renforts.</li>
+    <li>visitInfo(allowViolentQuests==false)-&gt;Ils acceptent de vous laisser venir.</li>
+  </Hack_WorshippedTerminal.questDescriptionRules.rulesStrings>
+
+  <!-- EN: 
+    <li>terminalHackedMessage->Tablet investigated. You've gathered information and can now leave.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- FR du jeu de base : Le terminal a été piraté. Vous avez récupéré les informations et pouvez repartir. -->
+  <Hack_WorshippedTerminal.questContentRules.rulesStrings>
+    <li>terminalHackedMessage-&gt;Tablette examinée. Vous avez recueilli des informations et pouvez partir.</li>
+  </Hack_WorshippedTerminal.questContentRules.rulesStrings>
+
+</LanguageData>

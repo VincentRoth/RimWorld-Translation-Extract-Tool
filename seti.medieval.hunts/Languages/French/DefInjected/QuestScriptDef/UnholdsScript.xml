@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Location cleared -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <seti_unholdquest.root.nodes.TestDestroyed.node.nodes.Letter.label.slateRef>Lieu nettoyé</seti_unholdquest.root.nodes.TestDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The hunt is done. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <seti_unholdquest.root.nodes.TestDestroyed.node.nodes.Letter.text.slateRef>La chasse est terminée.</seti_unholdquest.root.nodes.TestDestroyed.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: 
+    <li>questDescription -> We have found a community of unholds, better be careful.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <seti_unholdquest.questDescriptionRules.rulesStrings>
+    <li>questDescription -> Nous avons trouvé une communauté d'unholds. Mieux vaut rester prudent.</li>
+  </seti_unholdquest.questDescriptionRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questName(p=3)->[complexAdj] [complex]</li>
+    <li>questName->[complex]</li>
+    <li>complexAdj->isolated</li>
+    <li>complexAdj->defensive</li>
+    <li>complexAdj->agressive</li>
+    <li>complexAdj->primitive</li>
+    <li>complexAdj->strong</li>
+    <li>complex->unhold community</li>
+    <li>complex->unhold grounds</li>
+    <li>complex->unholds</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [complexAdj] [complex] -->
+  <seti_unholdquest.questNameRules.rulesStrings>
+    <li>questName(p=3)->[complex] [complexAdj]</li>
+    <li>questName->[complex]</li>
+    <li>complexAdj->isolé</li>
+    <li>complexAdj->défensif</li>
+    <li>complexAdj->agressif</li>
+    <li>complexAdj->primitif</li>
+    <li>complexAdj->puissant</li>
+    <li>complex->clan d'unholds</li>
+    <li>complex->territoire d'unholds</li>
+    <li>complex->camp d'unholds</li>
+  </seti_unholdquest.questNameRules.rulesStrings>
+
+</LanguageData>

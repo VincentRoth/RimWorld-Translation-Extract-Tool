@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>arrivalLetterLabel->[mech_label] attached: [mechanitor_nameDef]</li>
+    <li>arrivalLetterText->A [mech_label] has dropped from orbit and is placing itself under the control of [mechanitor_nameDef].\n\nIt seems to have been attached to [mechanitor_possessive] implant and is eager to serve its purpose once again.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [mech_label] [mechanitor_nameDef] [mechanitor_possessive] -->
+  <VR_ArtificerStartingConstruct.questContentRules.rulesStrings>
+    <li>arrivalLetterLabel->[mech_label], sous les ordres de [mechanitor_nameDef]</li>
+    <li>arrivalLetterText->Un automate ([mech_label]) est tombé de l'orbite et se place sous le contrôle de [mechanitor_nameDef].\n\nIl semble avoir été rattaché à son implant et brûle de servir à nouveau.</li>
+  </VR_ArtificerStartingConstruct.questContentRules.rulesStrings>
+
+</LanguageData>

@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: colossus smash -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <VR_ColossusSmash.label>coup de colosse</VR_ColossusSmash.label>
+
+  <!-- EN: {0} has been killed by a colossus smash. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <VR_ColossusSmash.deathMessage>{0} a été écrasé{PAWN_gender ? : e : (e)} par un colosse.</VR_ColossusSmash.deathMessage>
+
+  <!-- EN: lightning -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <VR_Lightning.label>foudre</VR_Lightning.label>
+
+  <!-- EN: {0} has been shocked to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (officiel) : à relire -->
+  <VR_Lightning.deathMessage>{0} a été {PAWN_gender ? électrocuté : électrocutée : électrocuté(e)} à mort.</VR_Lightning.deathMessage>
+
+</LanguageData>

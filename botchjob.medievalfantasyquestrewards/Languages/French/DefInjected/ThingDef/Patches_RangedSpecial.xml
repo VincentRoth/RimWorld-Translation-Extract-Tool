@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: magic missiles spell scroll -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <!-- FR du jeu de base : système de barrage orbital -->
+  <OrbitalTargeterBombardment.label>parchemin de sort : projectiles magiques</OrbitalTargeterBombardment.label>
+
+  <!-- EN: A scroll that can be used to cast a magic spell, it can be used by anyone but will be consumed when the spell is cast.\n\nThis particular scroll can be used to call down magic missiles from the sky to bombard a targeted area. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- FR du jeu de base : Un ancien dispositif de visée d'un système de bombardement orbital. Cet appareil désigne une cible et en transmets ensuite les coordonnées à un réseau de satellites qui bombardent alors la zone ciblée avec des impacteurs cinétiques. Ce dispositif-ci a été reprogrammé pour tolérer des utilisateurs non autorisés, mais une fois utilisé, le réseau détectera l'intrusion et coupera définitivement la connexion. -->
+  <OrbitalTargeterBombardment.description>Un parchemin qui permet de lancer un sort. N'importe qui peut l'utiliser, mais il est consumé quand le sort est lancé.\n\nCe parchemin fait pleuvoir du ciel des projectiles magiques qui bombardent la zone visée.</OrbitalTargeterBombardment.description>
+
+  <!-- EN: magic missiles spell scroll -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <!-- FR du jeu de base : système de barrage orbital -->
+  <OrbitalTargeterBombardment.verbs.Verb_Bombardment.label>parchemin de sort : projectiles magiques</OrbitalTargeterBombardment.verbs.Verb_Bombardment.label>
+
+  <!-- EN: sunbeam spell scroll -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <!-- FR du jeu de base : focalisateur d'énergie orbital -->
+  <OrbitalTargeterPowerBeam.label>parchemin de sort : rayon de soleil</OrbitalTargeterPowerBeam.label>
+
+  <!-- EN: A scroll that can be used to cast a magic spell, it can be used by anyone but will be consumed when the spell is cast.\n\nThis particular scroll can be used to call a destructive beam of light from the sky to scorch a targeted area. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- FR du jeu de base : Un ancien dispositif de visée d'un réseau de satellites collecteurs d'énergie. Une fois la cible désignée, il contrôle ces anciens satellites pour qu'ils déchargent l'énergie accumulée dans une colossale colonne d'énergie électromagnétique. Cette puissance peut être récupérée sans risque au moyen d'une antenne d'absorption géante. Vu que vous n'en avez pas, vous pouvez à la place viser vos ennemis, l'énergie libérée dans le processus transformant la zone visée en un enfer d'un bon millier de degrés. Cela durera jusqu'à ce que les satellites détectent l'absence de récepteur au point d’arrivée, se coupent et désactivent le viseur de manière permanente. -->
+  <OrbitalTargeterPowerBeam.description>Un parchemin qui permet de lancer un sort. N'importe qui peut l'utiliser, mais il est consumé quand le sort est lancé.\n\nCe parchemin fait descendre du ciel un rayon de lumière destructeur qui brûle la zone visée.</OrbitalTargeterPowerBeam.description>
+
+  <!-- EN: sunbeam spell scroll -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <!-- FR du jeu de base : focalisateur d'énergie orbital -->
+  <OrbitalTargeterPowerBeam.verbs.Verb_PowerBeam.label>parchemin de sort : rayon de soleil</OrbitalTargeterPowerBeam.verbs.Verb_PowerBeam.label>
+
+  <!-- EN: tornado spell scroll -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <!-- FR du jeu de base : générateur de tornade -->
+  <TornadoGenerator.label>parchemin de sort : tornade</TornadoGenerator.label>
+
+  <!-- EN: A scroll that can be used to cast a magic spell, it can be used by anyone but will be consumed when the spell is cast.\n\nThis particular scroll can be used to call forth a destructive tornado to devastate an area. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- FR du jeu de base : Un ancien système satellitaire de contrôle météorologique. Cet appareil a été piraté; il est capable de provoquer une perturbation massive de courants d'air, ce qui va générer une tornade à un endroit choisi. Le réseau météo détectera cette intrusion non autorisée et verrouillera l'appareil après utilisation, mais la tornade sera de toute façon lancée. -->
+  <TornadoGenerator.description>Un parchemin qui permet de lancer un sort. N'importe qui peut l'utiliser, mais il est consumé quand le sort est lancé.\n\nCe parchemin fait apparaître une tornade destructrice qui dévaste une zone.</TornadoGenerator.description>
+
+  <!-- EN: tornado spell scroll -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <!-- FR du jeu de base : générateur de tornade -->
+  <TornadoGenerator.verbs.Verb_Spawn.label>parchemin de sort : tornade</TornadoGenerator.verbs.Verb_Spawn.label>
+
+</LanguageData>

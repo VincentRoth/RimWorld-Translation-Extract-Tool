@@ -1,0 +1,85 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: steam -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <VR_Steam.label>vapeur</VR_Steam.label>
+
+  <!-- EN: steam -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VR_Steam.description>vapeur</VR_Steam.description>
+
+  <!-- EN: steam pipe -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <VR_SteamPipe.label>tuyau de vapeur</VR_SteamPipe.label>
+
+  <!-- EN: A pipe that’s used to transport steam between generators, storage tanks, and steam-fueled structures. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VR_SteamPipe.description>Un tuyau qui transporte la vapeur entre les générateurs, les réservoirs et les structures à vapeur.</VR_SteamPipe.description>
+
+  <!-- EN: hidden steam pipe -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <VR_UndergroundSteamPipe.label>tuyau de vapeur caché</VR_UndergroundSteamPipe.label>
+
+  <!-- EN: Hidden pipe that’s used to transport steam between generators, storage tanks, and steam-fueled structures. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VR_UndergroundSteamPipe.description>Un tuyau caché qui transporte la vapeur entre les générateurs, les réservoirs et les structures à vapeur.</VR_UndergroundSteamPipe.description>
+
+  <!-- EN: steam valve -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <VR_SteamValve.label>vanne de vapeur</VR_SteamValve.label>
+
+  <!-- EN: Switches steam flow on/off. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VR_SteamValve.description>Ouvre ou ferme le débit de vapeur.</VR_SteamValve.description>
+
+  <!-- EN: steam tank -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <VR_SteamTank.label>réservoir de vapeur</VR_SteamTank.label>
+
+  <!-- EN: A storage tank meant for storing pressurized steam delivered via a pipe network. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VR_SteamTank.description>Un réservoir qui stocke la vapeur sous pression amenée par un réseau de tuyaux.</VR_SteamTank.description>
+
+  <!-- EN: large steam tank -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <VR_SteamTank_Large.label>grand réservoir de vapeur</VR_SteamTank_Large.label>
+
+  <!-- EN: A large storage tank meant for storing pressurized steam delivered via a pipe network. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VR_SteamTank_Large.description>Un grand réservoir qui stocke la vapeur sous pression amenée par un réseau de tuyaux.</VR_SteamTank_Large.description>
+
+  <!-- EN: steam generator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <VR_SteamGenerator.label>générateur à vapeur</VR_SteamGenerator.label>
+
+  <!-- EN: Produces steam by consuming wood. Must be periodically loaded with wood fuel by hand. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VR_SteamGenerator.description>Produit de la vapeur en consommant du bois. Doit être régulièrement rechargé en bois à la main.</VR_SteamGenerator.description>
+
+  <!-- EN: large steam generator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <VR_SteamGenerator_Large.label>grand générateur à vapeur</VR_SteamGenerator_Large.label>
+
+  <!-- EN: Produces steam by consuming wood. Must be periodically loaded with wood fuel by hand. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VR_SteamGenerator_Large.description>Produit de la vapeur en consommant du bois. Doit être régulièrement rechargé en bois à la main.</VR_SteamGenerator_Large.description>
+
+  <!-- EN: geothermal plant -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <VR_GeyserHarvester.label>centrale géothermique</VR_GeyserHarvester.label>
+
+  <!-- EN: Collects steam from geothermal steam geysers. Must be placed on a steam geyser -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VR_GeyserHarvester.description>Recueille la vapeur des geysers géothermiques. Doit être placée sur un geyser.</VR_GeyserHarvester.description>
+
+</LanguageData>

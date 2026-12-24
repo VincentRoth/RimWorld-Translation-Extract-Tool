@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Location cleared -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <seti_alpquest.root.nodes.TestDestroyed.node.nodes.Letter.label.slateRef>Lieu nettoyé</seti_alpquest.root.nodes.TestDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The hunt is done. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <seti_alpquest.root.nodes.TestDestroyed.node.nodes.Letter.text.slateRef>La chasse est terminée.</seti_alpquest.root.nodes.TestDestroyed.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: 
+    <li>questDescription -> We have found a hideout of alps.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <seti_alpquest.questDescriptionRules.rulesStrings>
+    <li>questDescription -> Nous avons trouvé un repaire d'alps.</li>
+  </seti_alpquest.questDescriptionRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questName(p=3)->[complexAdj] [complex]</li>
+    <li>questName->[complex]</li>
+    <li>complexAdj->bloody</li>
+    <li>complexAdj->screaming</li>
+    <li>complexAdj->hidden</li>
+    <li>complexAdj->haunted</li>
+    <li>complexAdj->sleepy</li>
+    <li>complex->alp's ruin</li>
+    <li>complex->alp's community</li>
+    <li>complex->alps</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [complexAdj] [complex] -->
+  <seti_alpquest.questNameRules.rulesStrings>
+    <li>questName(p=3)->[complex] [complexAdj]</li>
+    <li>questName->[complex]</li>
+    <li>complexAdj->sanglant</li>
+    <li>complexAdj->hurlant</li>
+    <li>complexAdj->caché</li>
+    <li>complexAdj->hanté</li>
+    <li>complexAdj->endormi</li>
+    <li>complex->repaire d'alps</li>
+    <li>complex->clan d'alps</li>
+    <li>complex->refuge d'alps</li>
+  </seti_alpquest.questNameRules.rulesStrings>
+
+</LanguageData>

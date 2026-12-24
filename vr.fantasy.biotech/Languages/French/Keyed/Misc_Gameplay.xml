@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Construct(s) gone feral -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <FantasyBiotech_LetterLabelConstructsFeral>Automate(s) devenu(s) sauvage(s)</FantasyBiotech_LetterLabelConstructsFeral>
+
+  <!-- EN: Some constructs(s) which were wandering without an overseer have linked with ancient planet-wide mech control signals. They have joined {0} and become hostile, and appear to be trying to fight their way off the map.\n\nFeral constructs cannot be resurrected at a gestator when killed.\n\nThese constructs are involved:\n\n{1} -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FantasyBiotech_LetterConstructsFeral>Certains automates qui erraient sans superviseur se sont liés à d'anciens signaux de contrôle planétaires. Ils ont rejoint {0}, sont devenus hostiles et semblent vouloir se frayer un chemin hors de la carte.\n\nUne fois tués, les automates sauvages ne peuvent pas être ressuscités dans un gestator.\n\nAutomates concernés :\n\n{1}</FantasyBiotech_LetterConstructsFeral>
+
+  <!-- EN: Artificer implant installed -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <LetterLabelConstructlinkInstalled>Implant d'artificier installé</LetterLabelConstructlinkInstalled>
+
+  <!-- EN: {PAWN_labelShort} has installed an artificer implant! {PAWN_pronoun} is now a artificer and can create and control constructs.\n\nResearch basic construct tech to get started.\n\n(*SectionTitle)Creating constructs:(/SectionTitle) Your artificer can create constructs at a production building called a gestator.\n\n(*SectionTitle)About bandwidth:(/SectionTitle) Artificers can control as many constructs as their total bandwidth allows. Select {PAWN_labelShort} and look at {PAWN_possessive} 'Bandwidth' readout to see how much bandwidth {PAWN_pronoun} is currently using and how much {PAWN_pronoun} has available. Bandwidth can be increased with certain apparel and by building band node buildings.\n\n(*SectionTitle)About control groups:(/SectionTitle) Artificers control constructs in groups. Each control group can be set to one of these modes:\n\n- Work\n- Escort\n- Recharge\n- Dormant self-charge\n\nTo learn more about what each mode does, select the work mode icon on one of {PAWN_labelShort}'s control groups and hover over the different work orders. The maximum number of control groups can be increased with apparel and implants.\n\n(*SectionTitle)About threat calling:(/SectionTitle) Artificers can signal ancient leader constructs to attack in order to obtain rare items from them. You must do this to improve your artificer past certain limits, but beware the danger. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {PAWN_pronoun} {PAWN_possessive} -->
+  <LetterConstructlinkInstalled>{PAWN_labelShort} a installé un implant d'artificier ! {PAWN_pronoun} peut maintenant créer et contrôler des automates.\n\nPour commencer, recherchez la technologie d'automates de base.\n\n(*SectionTitle)Créer des automates :(/SectionTitle) Votre artificier peut créer des automates dans un bâtiment de production appelé gestator.\n\n(*SectionTitle)À propos de la bande passante :(/SectionTitle) Les artificiers contrôlent autant d'automates que leur bande passante totale le permet. Sélectionnez {PAWN_labelShort} et regardez sa « Bande passante » pour voir combien {PAWN_pronoun} en utilise et combien il lui en reste. Certains vêtements et les nœuds de bande permettent de l'augmenter.\n\n(*SectionTitle)À propos des groupes de contrôle :(/SectionTitle) Les artificiers contrôlent les automates par groupes. Chaque groupe peut être réglé sur l'un de ces modes :\n\n- Travail\n- Escorte\n- Recharge\n- Auto-recharge\n\nPour en savoir plus sur chaque mode, sélectionnez l'icône du mode de travail d'un des groupes de {PAWN_labelShort} et survolez les différents ordres. Des vêtements et des implants permettent d'augmenter le nombre maximal de groupes.\n\n(*SectionTitle)À propos de l'appel de menaces :(/SectionTitle) Les artificiers peuvent provoquer d'anciens automates chefs pour obtenir d'eux des objets rares. C'est indispensable pour faire progresser votre artificier au-delà de certaines limites, mais prenez garde au danger.</LetterConstructlinkInstalled>
+
+  <!-- EN: Gene bank needs fuel -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <Fantasy_AlertGenebankUnfueled>Banque de gènes à recharger</Fantasy_AlertGenebankUnfueled>
+
+  <!-- EN: A gene bank is unfueled, so the genepacks inside it are slowly deteriorating. Refuel the gene bank to prevent the genepacks from deteriorating.\n\nOnce the gene bank is fueled, it will slowly reverse the deterioration of the genepacks inside it. -->
+  <!-- Contexte: Description / infobulle -->
+  <Fantasy_AlertGenebankUnfueledDesc>Une banque de gènes n'est plus alimentée, et les packs de gènes qu'elle contient se détériorent lentement. Rechargez-la en carburant pour les protéger.\n\nUne fois rechargée, elle réparera lentement les packs de gènes qu'elle contient.</Fantasy_AlertGenebankUnfueledDesc>
+
+  <!-- EN: Excess: {0} SPU ({1} SPUd Stored) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FantasyBiotech_SteamNetExcess>Excédent : {0} SPU ({1} SPUd stockés)</FantasyBiotech_SteamNetExcess>
+
+  <!-- EN: Not enough steam in network. -->
+  <FantasyBiotech_PipeSystem_NotConnected>Pas assez de vapeur dans le réseau.</FantasyBiotech_PipeSystem_NotConnected>
+
+  <!-- EN: Currently charging {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <FantasyBiotech_SteamCharger_CurrentlyCharging>En charge : {0}</FantasyBiotech_SteamCharger_CurrentlyCharging>
+
+  <!-- EN: Switches steam flow on/off. -->
+  <FantasyBiotech_Valve>Ouvre ou ferme le débit de vapeur.</FantasyBiotech_Valve>
+
+  <!-- EN: Switches steam flow on/off. A pawn will come open/close the valve. -->
+  <!-- Contexte: Description / infobulle -->
+  <FantasyBiotech_ValveDesc>Ouvre ou ferme le débit de vapeur. Un colon viendra actionner la vanne.</FantasyBiotech_ValveDesc>
+
+</LanguageData>

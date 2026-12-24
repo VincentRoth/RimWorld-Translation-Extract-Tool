@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Location cleared -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <seti_ghoulquest.root.nodes.TestDestroyed.node.nodes.Letter.label.slateRef>Lieu nettoyé</seti_ghoulquest.root.nodes.TestDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The hunt is done. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <seti_ghoulquest.root.nodes.TestDestroyed.node.nodes.Letter.text.slateRef>La chasse est terminée.</seti_ghoulquest.root.nodes.TestDestroyed.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: 
+    <li>questDescription -> We have found a sign of necromancer activity.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <seti_ghoulquest.questDescriptionRules.rulesStrings>
+    <li>questDescription -> Nous avons trouvé des traces d'activité d'un nécromancien.</li>
+  </seti_ghoulquest.questDescriptionRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questName(p=3)->[complexAdj] [complex]</li>
+    <li>questName->[complex]</li>
+    <li>complexAdj->decaying</li>
+    <li>complexAdj->silent</li>
+    <li>complexAdj->hidden</li>
+    <li>complexAdj->haunted</li>
+    <li>complexAdj->dusty</li>
+    <li>complex->ghoulish corpses</li>
+    <li>complex->ghouls</li>
+    <li>complex->undead ghouls</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [complexAdj] [complex] -->
+  <seti_ghoulquest.questNameRules.rulesStrings>
+    <li>questName(p=3)->[complex] [complexAdj]</li>
+    <li>questName->[complex]</li>
+    <li>complexAdj->en décomposition</li>
+    <li>complexAdj->sans voix</li>
+    <li>complexAdj->de l'ombre</li>
+    <li>complexAdj->sans repos</li>
+    <li>complexAdj->de poussière</li>
+    <li>complex->cadavres de goules</li>
+    <li>complex->goules</li>
+    <li>complex->goules mortes-vivantes</li>
+  </seti_ghoulquest.questNameRules.rulesStrings>
+
+</LanguageData>

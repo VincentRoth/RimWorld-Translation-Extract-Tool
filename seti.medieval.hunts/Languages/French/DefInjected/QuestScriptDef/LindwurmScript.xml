@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Location cleared -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <seti_lindwurmquest.root.nodes.TestDestroyed.node.nodes.Letter.label.slateRef>Lieu nettoyé</seti_lindwurmquest.root.nodes.TestDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The hunt is done. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <seti_lindwurmquest.root.nodes.TestDestroyed.node.nodes.Letter.text.slateRef>La chasse est terminée.</seti_lindwurmquest.root.nodes.TestDestroyed.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: 
+    <li>questDescription -> We have found a nest of Lindwurms, danger, be wary of the poison.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <seti_lindwurmquest.questDescriptionRules.rulesStrings>
+    <li>questDescription -> Nous avons trouvé un nid de lindwurms. Danger, méfiez-vous du poison.</li>
+  </seti_lindwurmquest.questDescriptionRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questName(p=3)->[complexAdj] [complex]</li>
+    <li>questName->[complex]</li>
+    <li>complexAdj->bloody</li>
+    <li>complexAdj->venomous</li>
+    <li>complexAdj->dusty</li>
+    <li>complexAdj->dangerous</li>
+    <li>complexAdj->poisonous</li>
+    <li>complex->lindwurm palace</li>
+    <li>complex->lindwurm temple</li>
+    <li>complex->lindwurm's subjects</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [complexAdj] [complex] -->
+  <seti_lindwurmquest.questNameRules.rulesStrings>
+    <li>questName(p=3)->[complex] [complexAdj]</li>
+    <li>questName->[complex]</li>
+    <li>complexAdj->sanglant</li>
+    <li>complexAdj->venimeux</li>
+    <li>complexAdj->poussiéreux</li>
+    <li>complexAdj->dangereux</li>
+    <li>complexAdj->empoisonné</li>
+    <li>complex->palais du lindwurm</li>
+    <li>complex->temple du lindwurm</li>
+    <li>complex->domaine du lindwurm</li>
+  </seti_lindwurmquest.questNameRules.rulesStrings>
+
+</LanguageData>

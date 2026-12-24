@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: skeleton -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <BotchJob_Skeleton.label>squelette</BotchJob_Skeleton.label>
+
+  <!-- EN: The reanimated skeletal remains of a human. It is weak in close quarters but can detach bones from itself and launch them a short distance. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BotchJob_Skeleton.description>Les restes squelettiques ranimés d'un humain. Il est faible au corps à corps, mais peut détacher ses propres os et les lancer à courte distance.</BotchJob_Skeleton.description>
+
+  <!-- EN: left hand -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <BotchJob_Skeleton.tools.left_hand.label>main gauche</BotchJob_Skeleton.tools.left_hand.label>
+
+  <!-- EN: right hand -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <BotchJob_Skeleton.tools.right_hand.label>main droite</BotchJob_Skeleton.tools.right_hand.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <BotchJob_Skeleton.tools.head.label>tête</BotchJob_Skeleton.tools.head.label>
+
+  <!-- EN: bone -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BotchJob_Skeleton.comps.Comp_VerbProps.verbProps.0.label>os</BotchJob_Skeleton.comps.Comp_VerbProps.verbProps.0.label>
+
+  <!-- EN: Throw a bone projectile in an arc that inflicts blunt damage on hit. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BotchJob_Skeleton.comps.Comp_VerbProps.verbProps.0.description>Lancer un os en cloche, qui inflige des dégâts contondants à l'impact.</BotchJob_Skeleton.comps.Comp_VerbProps.verbProps.0.description>
+
+  <!-- EN: bone -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <BotchJob_Skeleton.verbs.bone.label>os</BotchJob_Skeleton.verbs.bone.label>
+
+</LanguageData>

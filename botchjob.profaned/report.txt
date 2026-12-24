@@ -1,0 +1,89 @@
+﻿Mod : The Profaned [botchjob.profaned]  — version jeu 1.7
+Entrées defs : 679, Keyed : 13
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Animal Gear, Vanilla Factions Expanded - Empire, Vanilla Expanded Framework, Medieval Overhaul, Dragons Descent, Dubs Bad Hygiene, [LTS]Systems
+Note : Defs du mod : 675 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 49 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   303  ThingDef
+   162  PawnKindDef
+    42  HediffDef
+    28  DamageDef
+    27  RecipeDef
+    24  GeneDef
+    24  MemeDef
+    15  FactionDef
+    10  TerrainDef
+     8  ScenarioDef
+     6  XenotypeDef
+     6  ResearchProjectDef
+     6  WorkGiverDef
+     4  ThoughtDef
+     2  AbilityDef
+     2  CultureDef
+     2  IncidentDef
+     2  DesignatorDropdownGroupDef
+     2  ToolCapacityDef
+     1  ResearchTabDef
+     1  ThingCategoryDef
+     1  StyleCategoryDef
+     1  MVCF.ModDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
+  Medieval Overhaul/Chemfuel_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Component_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ChemfuelMilkable.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ClothChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_LeatherChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MealRetexture.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MetalChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_NoFuelForTorches.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveExostrider.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveHornets.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveJunk.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_SlopDispenser.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_VanillaMineables.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_WoodChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/SetName_Ideology_Buildings.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Schematics.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+
+== Champs texte non marqués ignorés (top 40) ==
+      40  SpecificApparelRequirement.requiredTag
+      22  AlternateGraphic.texPath
+      14  BackstoryCategoryFilter.categories
+      13  GeneDef.exclusionTags
+      12  HeadTypeDef.graphicPath
+      10  SubSoundDef.name
+       8  ThingDef.replaceTags
+       8  VerbProperties.commandIcon
+       8  CompProperties_DiseaseImmunity.hediffsToRemove
+       4  ScenPart_PlanetLayer.tag
+       4  SymbolDef.thing
+       3  SymbolDef.stuff
+       2  CultureDef.iconPath
+       2  MemeDef.iconPath
+       2  MemeDef.replaceRitualsWithTags
+       2  TagFilter.tags
+       2  ExpandableGraphicData.texPath
+       2  ExpandableGraphicData.texPathFadeOut
+       1  ModDef.ActivateFeatures
+       1  StructureLayoutDef.roofGrid
+       1  StructureLayoutDef.terrainGrid
+       1  StructureLayoutDef.modRequirements
+       1  CompProperties_ApparelHediffs.hediffDefnames
+       1  CompProperties_Shield.shieldTags
+       1  CompProperties_AnimalProduct.customResourceString
+       1  CompProperties_InitialHediff.hediffname
+
+== Avertissements ==
+  ParentName introuvable : VFEArch_WoodenParquetBase (def TerrainDef/DankPyon_VFEArch_WoodenParquetDarkWood)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/VFEArch_CobblestoneFloorMarble)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/DankPyon_VFEArch_PolishedStoneFloorClay)
+  ParentName introuvable : StoneSlabsBase (def TerrainDef/DankPyon_VFEArch_SlabsClay)
+  ParentName introuvable : SimpleAnimalGear_Base (def ThingDef/SimpleAnimalGear_BaseSmithable)
+  ParentName introuvable : SimpleAnimalGear_Base (def ThingDef/SimpleAnimalGear_Glittertech)
+  ParentName introuvable : SimpleAnimalGear_BaseTailorable (def ThingDef/DD_DragonSaddle)
+  ParentName introuvable : FineMetalTileBase (def TerrainDef/DankPyon_VFEArch_FineIronTile)

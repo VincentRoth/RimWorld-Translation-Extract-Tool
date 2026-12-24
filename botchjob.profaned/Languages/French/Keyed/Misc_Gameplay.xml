@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Progress -->
+  <!-- FR du jeu de base : Ponte des œufs -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <EggProgress>Progression</EggProgress>
+
+  <!-- EN: Time left -->
+  <!-- FR du jeu de base : Éclosions dans -->
+  <HatchesIn>Temps restant</HatchesIn>
+
+  <!-- EN: Luminous dust production -->
+  <BotchJob_LuminousDustProduction>Production de poussière lumineuse</BotchJob_LuminousDustProduction>
+
+  <!-- EN: Wandering undead -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <LetterLabelBotchJob_WanderingUndead>Morts-vivants errants</LetterLabelBotchJob_WanderingUndead>
+
+  <!-- EN: A horde of undead creatures are passing though the area.\n\nThey don't seem to notice us and should should leave the area soon if left unprovoked.\n\nUndead creatures are very dangerous but can be harvested for rare crafting components if killed. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <LetterBotchJob_WanderingUndead>Une horde de créatures mortes-vivantes traverse la région.\n\nElles ne semblent pas nous remarquer et devraient bientôt repartir si on ne les provoque pas.\n\nLes créatures mortes-vivantes sont très dangereuses, mais on peut prélever sur leurs restes des composants de fabrication rares.</LetterBotchJob_WanderingUndead>
+
+  <!-- EN: Wandering undead dragon -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <LetterLabelBotchJob_WanderingUndeadDragon>Dragon mort-vivant errant</LetterLabelBotchJob_WanderingUndeadDragon>
+
+  <!-- EN: An undead dragon is passing through the area.\n\nDragons are extremely dangerous and unpredictable creatures, one that has somehow defied death is likely to be even more so. It would probably be wise to avoid it unless we are very prepared.\n\nThe undead dragon should leave the area soon if left unprovoked. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <LetterBotchJob_WanderingUndeadDragon>Un dragon mort-vivant traverse la région.\n\nLes dragons sont des créatures extrêmement dangereuses et imprévisibles, et celui qui a su défier la mort l'est sans doute plus encore. Mieux vaut l'éviter, à moins d'être très bien préparé.\n\nLe dragon mort-vivant devrait bientôt repartir si on ne le provoque pas.</LetterBotchJob_WanderingUndeadDragon>
+
+  <!-- EN: Curse Bestowed -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <LetterLabelBestowedCurse>Malédiction transmise</LetterLabelBestowedCurse>
+
+  <!-- EN: {CASTER_nameDef} has bestowed their curse upon the corpse of {TARGET_nameDef}, bringing them back from death as profaned.\n\n{TARGET_nameDef} will be in a coma for the next {CURSECOMADURATION} and suffer from a debilitating sickness for an additional {CURSEWEAKNESSDURATION} while their body adjusts to the changes.\n\n{CASTER_nameDef} will be severely weakened for the next {CURSESHOCKDURATION}. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {CASTER_nameDef} {TARGET_nameDef} {CURSECOMADURATION} {CURSEWEAKNESSDURATION} {CURSESHOCKDURATION} -->
+  <LetterTextBestowedCurse>{CASTER_nameDef} a transmis sa malédiction au cadavre de {TARGET_nameDef}, qui revient d'entre les morts comme profané{TARGET_gender ? : e : (e)}.\n\n{TARGET_nameDef} restera dans le coma pendant {CURSECOMADURATION}, puis souffrira d'une maladie débilitante pendant {CURSEWEAKNESSDURATION}, le temps que son corps s'adapte aux changements.\n\n{CASTER_nameDef} sera très affaibli{CASTER_gender ? : e : (e)} pendant {CURSESHOCKDURATION}.</LetterTextBestowedCurse>
+
+  <!-- EN: Bestow Curse -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <CommandBestowCurse>Transmettre la malédiction</CommandBestowCurse>
+
+  <!-- EN: Force this person to implant their xenogenes into another individual using a special injector organ. If this person's genes are currently regrowing, they will die in the process.\n\nWhen implanted, a xenogerm will overwrite the target's xenogenes. Germline genes will be unaffected. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~369 car. (EN: 282) max=369 -->
+  <CommandBestowCurseDesc>Forcez cette personne à implanter ses xénogènes dans un autre individu à l'aide d'un organe injecteur spécial. Si ses gènes sont en train de se régénérer, elle en mourra.\n\nUne fois implanté, un xénogerme remplace les xénogènes de la cible. Les gènes germinaux ne sont pas affectés.</CommandBestowCurseDesc>
+
+  <!-- EN: {0_labelShort} is already profaned. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0_labelShort} -->
+  <MessageCannotUseOnUndead>{0_labelShort} : déjà au nombre des profanés.</MessageCannotUseOnUndead>
+
+  <!-- EN: {0_labelShort} is already a cursebearer. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0_labelShort} -->
+  <MessageCannotUseAlreadyCursed>{0_labelShort} : déjà porte-malédiction.</MessageCannotUseAlreadyCursed>
+
+</LanguageData>

@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->[ancient] [vault]</li>
+    <li>vault->vault</li>
+    <li>ancient->ancient illan</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [ancient] [vault] -->
+  <Addie_IllanSmallRuinSite.questNameRules.rulesStrings>
+    <li>questName-&gt;[vault] [ancient]</li>
+    <li>vault-&gt;caveau</li>
+    <li>ancient-&gt;illan ancien</li>
+  </Addie_IllanSmallRuinSite.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], has sent us a message. [siteFaction_pawnsPlural] in a newly discovered ancient vault have been disturbing local travel. The ruin is defended by the [siteFaction_name].\n\n[asker_nameDef] is asking us to clear the ruins, which means eliminating all enemies. [asker_label] says that [sitePart0_description].</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_nameFull] [asker_faction_leaderTitle] [asker_faction_name] [siteFaction_pawnsPlural] [siteFaction_name] [asker_nameDef] [asker_label] [sitePart0_description] -->
+  <Addie_IllanSmallRuinSite.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] de cette faction : [asker_faction_name], nous a envoyé un message. Des ennemis ([siteFaction_pawnsPlural]), dans un ancien caveau récemment découvert, perturbent les voyages dans la région. La ruine est défendue par cette faction : [siteFaction_name].\n\n[asker_nameDef] nous demande de nettoyer les ruines, c'est-à-dire d'éliminer tous les ennemis. Description du lieu : [sitePart0_description]</li>
+  </Addie_IllanSmallRuinSite.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : arquebus.morepersonatraits) : à relire -->
+  <Addie_IllanSmallRuinSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</Addie_IllanSmallRuinSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: Local mercenaries have dealt with the ruins. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <Addie_IllanSmallRuinSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Des mercenaires locaux se sont occupés des ruines. La quête [resolvedQuestName] a expiré.</Addie_IllanSmallRuinSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Quest failed: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : shunter.bettertradersguild) : à relire -->
+  <Addie_IllanSmallRuinSite.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</Addie_IllanSmallRuinSite.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The illan remnant has buried the site in a mountain of ice and moved on. The quest [resolvedQuestName] has ended. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <Addie_IllanSmallRuinSite.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>Les vestiges illans ont enseveli le site sous une montagne de glace et sont partis. La quête [resolvedQuestName] est terminée.</Addie_IllanSmallRuinSite.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Payment arrived -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <Addie_IllanSmallRuinSite.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterLabel.slateRef>Paiement arrivé</Addie_IllanSmallRuinSite.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterLabel.slateRef>
+
+  <!-- EN: You have cleared the ruin!\n\nThe payment from [asker_faction_name] has arrived. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_name] -->
+  <!-- Auto (mémoire de traduction, autre mod : dankpyon.medieval.overhaul) : à relire -->
+  <Addie_IllanSmallRuinSite.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>Vous avez nettoyé la ruine !\n\nLe paiement de [asker_faction_name] est arrivé.</Addie_IllanSmallRuinSite.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>
+
+  <!-- EN: [asker_faction_royalFavorLabel] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_royalFavorLabel] -->
+  <!-- Auto (mémoire de traduction, autre mod : shunter.bettertradersguild) : à relire -->
+  <Addie_IllanSmallRuinSite.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.label.slateRef>[asker_faction_royalFavorLabel]</Addie_IllanSmallRuinSite.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.label.slateRef>
+
+  <!-- EN: These colonists participated in the victory for the quest [resolvedQuestName]. [asker_definite] wants to know who should receive the [royalFavorReward_amount] [asker_faction_royalFavorLabel] for this service. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] [asker_definite] [royalFavorReward_amount] [asker_faction_royalFavorLabel] -->
+  <Addie_IllanSmallRuinSite.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>Ces colons ont participé à la victoire de la quête [resolvedQuestName]. [asker_definite] veut savoir qui doit recevoir [royalFavorReward_amount] [asker_faction_royalFavorLabel] pour ce service.</Addie_IllanSmallRuinSite.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>
+
+</LanguageData>
