@@ -3,11 +3,11 @@
 
   <!-- EN: arcane aristocracy -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <TM_ArcaneAristocracy.label>TODO</TM_ArcaneAristocracy.label>
+  <TM_ArcaneAristocracy.label>aristocratie arcanique</TM_ArcaneAristocracy.label>
 
   <!-- EN: We are a nobility of mind. Science and magic lift society; golems, machines and trained beasts carry its burdens. Our hands are for the forge, the book, the spell and the blade, not the mop or the plough. One of our own dying is a catastrophe; the rest of the world's dead are not our concern. -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <TM_ArcaneAristocracy.description>TODO</TM_ArcaneAristocracy.description>
+  <TM_ArcaneAristocracy.description>Nous sommes une noblesse de l'esprit. La science et la magie élèvent la société ; les golems, les machines et les bêtes dressées en portent les fardeaux. Nos mains sont faites pour la forge, le livre, le sort et la lame, pas pour la serpillière ou la charrue. La mort de l'un des nôtres est une catastrophe ; les morts du reste du monde ne nous concernent pas.</TM_ArcaneAristocracy.description>
 
   <!-- EN: 
     <li>memeAdjective->arcane</li>
@@ -17,10 +17,10 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <TM_ArcaneAristocracy.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeAdjective-&gt;arcanique</li>
+    <li>memeAdjective-&gt;noble</li>
+    <li>memeConcept-&gt;la noblesse arcanique</li>
+    <li>memeHyphenPrefix-&gt;arcano</li>
   </TM_ArcaneAristocracy.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -30,8 +30,8 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] -->
   <TM_ArcaneAristocracy.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_ArcaneAristocracy)-&gt;[deity0_name] apprit aux premiers golémanciens à façonner des serviteurs d'argile et de pierre, pour que les sages n'aient jamais à s'abaisser.</li>
+    <li>episode(uses=1,tag=meme_ArcaneAristocracy)-&gt;Quand le premier membre du cercle tomba, le deuil de [deity0_name] dura un an, et serment fut fait que plus personne du cercle ne serait gâché.</li>
   </TM_ArcaneAristocracy.descriptionMaker.rules.rulesStrings>
 
 </LanguageData>
