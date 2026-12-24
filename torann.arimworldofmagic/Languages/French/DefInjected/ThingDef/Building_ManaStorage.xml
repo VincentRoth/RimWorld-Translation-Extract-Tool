@@ -4,19 +4,19 @@
   <!-- EN: Arcane Capacitor -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <TM_ArcaneCapacitor.label>TODO</TM_ArcaneCapacitor.label>
+  <TM_ArcaneCapacitor.label>condensateur arcanique</TM_ArcaneCapacitor.label>
 
   <!-- EN: The Arcane Capacitor is able to store mana as a form of potential energy that mages can draw upon at a later time. Mages assigned to magic tasks will charge the battery until it reaches its set fill level. A mage will only perform this task if their mana level is above 90% of their maximum.\n\nThe arcane capacitor will discharge mana to any undrafted pawn in range if the mana ratio of the capacitor is greater than 250% of the mage. Drafted mages will forcibly draw mana from the capacitor until the capacitor is empty or the mage has 90% or more mana.\n\nSome mana is lost during the discharging process.\nEfficiency: 71% -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <TM_ArcaneCapacitor.description>TODO</TM_ArcaneCapacitor.description>
+  <TM_ArcaneCapacitor.description>Le condensateur arcanique stocke le mana sous forme d'énergie potentielle, dans laquelle les mages peuvent puiser plus tard. Les mages affectés aux tâches de magie le chargent jusqu'au niveau réglé. Un mage n'accomplit cette tâche que si son mana dépasse 90 % de son maximum.\n\nLe condensateur arcanique transmet du mana à toute personne non mobilisée à portée si son taux de mana dépasse 250 % de celui du mage. Les mages mobilisés puisent de force dans le condensateur jusqu'à ce qu'il soit vide ou qu'ils aient au moins 90 % de leur mana.\n\nUne partie du mana est perdue pendant la décharge.\nEfficacité : 71 %</TM_ArcaneCapacitor.description>
 
   <!-- EN: Dimensional Mana Pocket -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <TM_DimensionalManaPocket.label>TODO</TM_DimensionalManaPocket.label>
+  <TM_DimensionalManaPocket.label>poche de mana dimensionnelle</TM_DimensionalManaPocket.label>
 
   <!-- EN: The dimensional mana pocket stores a tremendous amount of mana and has a large distribution coverage area but is slower than the arcane capacitor to redistribute mana when it's needed\n	\nMages assigned to magic tasks will store mana in the dimensional pocket until it reaches its set fill level. A mage will only perform this task if their mana level is above 90% of their maximum.\n\nThe dimensional pocket will discharge mana to any undrafted pawn in range if their mana is below 40% and to any drafted mage with mana lower than 80%.\n\nSome mana is lost during both the charging and discharging process.\nEfficiency: 80% -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <TM_DimensionalManaPocket.description>TODO</TM_DimensionalManaPocket.description>
+  <TM_DimensionalManaPocket.description>La poche de mana dimensionnelle stocke une énorme quantité de mana et la distribue sur une vaste zone, mais plus lentement que le condensateur arcanique en cas de besoin\n\nLes mages affectés aux tâches de magie y stockent du mana jusqu'au niveau réglé. Un mage n'accomplit cette tâche que si son mana dépasse 90 % de son maximum.\n\nLa poche dimensionnelle transmet du mana à toute personne non mobilisée à portée dont le mana est inférieur à 40 % et à tout mage mobilisé dont le mana est inférieur à 80 %.\n\nUne partie du mana est perdue pendant la charge et la décharge.\nEfficacité : 80 %</TM_DimensionalManaPocket.description>
 
 </LanguageData>

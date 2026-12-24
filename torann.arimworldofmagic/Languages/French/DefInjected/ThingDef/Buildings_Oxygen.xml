@@ -4,20 +4,20 @@
   <!-- EN: magical oxygen generator -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <TM_MagicalOxygen.label>TODO</TM_MagicalOxygen.label>
+  <TM_MagicalOxygen.label>générateur d'oxygène magique</TM_MagicalOxygen.label>
 
   <!-- EN: Creates breathable atmosphere within 5 cells of itself and connected mana beacons, even in open vacuum. Uses mana or magicyte without electricity or automatic resource switching. Each generator supports 250 cells at 0.1 mana per second; one magicyte supplies 100 seconds at full output. Larger fields receive partial pressure unless more generators supply the connected network. Stores 100 mana and 50 magicyte. Provides no heat or temperature protection. Air remains through one missed one-second supply check; two consecutive missed checks restore vacuum. On planets outside vacuum, atmosphere mode stays idle: it consumes no resources and requests no network mana or automatic fuel conversion. VGE pipe-network output still consumes resources on planets. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <TM_MagicalOxygen.description>TODO</TM_MagicalOxygen.description>
+  <TM_MagicalOxygen.description>Crée une atmosphère respirable dans un rayon de 5 cases autour de lui et des balises de mana reliées, même dans le vide. Utilise du mana ou de la magicyte, sans électricité ni changement automatique de ressource. Chaque générateur couvre 250 cases pour 0,1 de mana par seconde ; une magicyte assure 100 secondes à plein régime. Un champ plus vaste reçoit une pression partielle, sauf si d'autres générateurs alimentent le réseau. Stocke 100 de mana et 50 de magicyte. Ne fournit ni chaleur ni protection thermique. L'air subsiste après un contrôle d'alimentation d'une seconde manqué ; deux contrôles manqués de suite rétablissent le vide. Sur les planètes, hors du vide, le mode atmosphère reste inactif : il ne consomme aucune ressource et ne demande ni mana au réseau ni conversion automatique de carburant. La sortie vers un réseau de tuyaux VGE consomme toujours des ressources sur les planètes.</TM_MagicalOxygen.description>
 
   <!-- EN: Magicyte -->
   <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
-  <TM_MagicalOxygen.comps.CompRefuelable.fuelLabel>TODO</TM_MagicalOxygen.comps.CompRefuelable.fuelLabel>
+  <TM_MagicalOxygen.comps.CompRefuelable.fuelLabel>magicyte</TM_MagicalOxygen.comps.CompRefuelable.fuelLabel>
 
   <!-- EN: Magicyte -->
   <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
-  <TM_MagicalOxygen.comps.CompRefuelable.fuelGizmoLabel>TODO</TM_MagicalOxygen.comps.CompRefuelable.fuelGizmoLabel>
+  <TM_MagicalOxygen.comps.CompRefuelable.fuelGizmoLabel>magicyte</TM_MagicalOxygen.comps.CompRefuelable.fuelGizmoLabel>
 
 </LanguageData>

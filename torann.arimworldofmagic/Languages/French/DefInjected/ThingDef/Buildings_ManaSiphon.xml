@@ -4,10 +4,10 @@
   <!-- EN: mana siphon -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
-  <TM_ManaSiphon.label>TODO</TM_ManaSiphon.label>
+  <TM_ManaSiphon.label>siphon de mana</TM_ManaSiphon.label>
 
   <!-- EN: A passive station where fully trained mages assigned to magic work donate mana to magofuel reservoirs connected through mana beacons. By default, keeps 20% personal mana and accepts at most 80% of maximum mana per visit. Both limits are configurable from 0% to 100%. A mage must fully regenerate before donating again. An internal 100-mana buffer catches overflow from a transfer already in progress and automatically empties into connected reservoirs when space becomes available. Mages stop donating when the reservoirs are full. The siphon stores no fuel and needs no electricity. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <TM_ManaSiphon.description>TODO</TM_ManaSiphon.description>
+  <TM_ManaSiphon.description>Un poste passif où des mages pleinement formés, affectés aux tâches de magie, donnent du mana aux réservoirs de magofuel reliés par des balises de mana. Par défaut, le mage garde 20 % de son mana et donne au plus 80 % de son mana maximal par visite. Les deux limites se règlent de 0 % à 100 %. Un mage doit se régénérer entièrement avant de donner à nouveau. Une réserve interne de 100 de mana recueille l'excédent d'un transfert déjà commencé et se vide d'elle-même dans les réservoirs reliés lorsqu'il y a de la place. Les mages cessent de donner lorsque les réservoirs sont pleins. Le siphon ne stocke pas de carburant et n'a pas besoin d'électricité.</TM_ManaSiphon.description>
 
 </LanguageData>

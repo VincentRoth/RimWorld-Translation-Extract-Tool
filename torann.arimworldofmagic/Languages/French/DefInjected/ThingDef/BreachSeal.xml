@@ -4,34 +4,34 @@
   <!-- EN: Breach Seal -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
-  <TM_BreachSealWall.label>TODO</TM_BreachSealWall.label>
+  <TM_BreachSealWall.label>sceau de brèche</TM_BreachSealWall.label>
 
   <!-- EN: Creates up to three airtight magical walls on the far edge of a selected 3×3 area, away from the ship core. Requires an owned ship platform and intact floor. Each wall has 300 hit points and lasts one day. Existing allied airtight walls are preserved; active seals cannot be refreshed. Does not repair floors or roofs and supplies no oxygen. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <TM_BreachSealWall.description>TODO</TM_BreachSealWall.description>
+  <TM_BreachSealWall.description>Crée jusqu'à trois murs magiques étanches au bord éloigné d'une zone de 3×3 choisie, du côté opposé au cœur du vaisseau. Nécessite une plateforme de vaisseau vous appartenant et un sol intact. Chaque mur a 300 points de vie et dure un jour. Les murs étanches alliés déjà présents sont préservés ; les sceaux actifs ne peuvent pas être renouvelés. Ne répare ni les sols ni les toits et ne fournit pas d'oxygène.</TM_BreachSealWall.description>
 
   <!-- EN: Learn {0_label} -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Conserver tels quels : {0_label} -->
-  <SpellOf_BreachSeal.comps.CompUsable.useLabel>TODO</SpellOf_BreachSeal.comps.CompUsable.useLabel>
+  <SpellOf_BreachSeal.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_BreachSeal.comps.CompUsable.useLabel>
 
   <!-- EN: Breach Seal — learning scroll -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <SpellOf_BreachSeal.label>TODO</SpellOf_BreachSeal.label>
+  <SpellOf_BreachSeal.label>sceau de brèche : parchemin d'apprentissage</SpellOf_BreachSeal.label>
 
   <!-- EN: Teaches Breach Seal to a mage able to learn general spells. Creates up to three airtight magical walls on the far edge of a selected 3×3 area, away from the ship core. Requires an owned ship platform and intact floor. Each wall has 300 hit points and lasts one day. Existing allied airtight walls are preserved; active seals cannot be refreshed. Does not repair floors or roofs and supplies no oxygen. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <SpellOf_BreachSeal.description>TODO</SpellOf_BreachSeal.description>
+  <SpellOf_BreachSeal.description>Enseigne le sceau de brèche à un mage capable d'apprendre les sorts généraux. Crée jusqu'à trois murs magiques étanches au bord éloigné d'une zone de 3×3 choisie, du côté opposé au cœur du vaisseau. Nécessite une plateforme de vaisseau vous appartenant et un sol intact. Chaque mur a 300 points de vie et dure un jour. Les murs étanches alliés déjà présents sont préservés ; les sceaux actifs ne peuvent pas être renouvelés. Ne répare ni les sols ni les toits et ne fournit pas d'oxygène.</SpellOf_BreachSeal.description>
 
   <!-- EN: Breach Seal — cast scroll -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <TM_CastScroll_BreachSeal.label>TODO</TM_CastScroll_BreachSeal.label>
+  <TM_CastScroll_BreachSeal.label>sceau de brèche : parchemin d'incantation</TM_CastScroll_BreachSeal.label>
 
   <!-- EN: Creates up to three airtight magical walls on the far edge of a selected 3×3 area, away from the ship core. Requires an owned ship platform and intact floor. Each wall has 300 hit points and lasts one day. Existing allied airtight walls are preserved; active seals cannot be refreshed. Does not repair floors or roofs and supplies no oxygen. Use from inventory. Consumes one scroll only on success. Anyone can use it without mana or learned magic. Range: 15 cells. Preparation: 1 second. Cooldown: 60 seconds. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <TM_CastScroll_BreachSeal.description>TODO</TM_CastScroll_BreachSeal.description>
+  <TM_CastScroll_BreachSeal.description>Crée jusqu'à trois murs magiques étanches au bord éloigné d'une zone de 3×3 choisie, du côté opposé au cœur du vaisseau. Nécessite une plateforme de vaisseau vous appartenant et un sol intact. Chaque mur a 300 points de vie et dure un jour. Les murs étanches alliés déjà présents sont préservés ; les sceaux actifs ne peuvent pas être renouvelés. Ne répare ni les sols ni les toits et ne fournit pas d'oxygène. À utiliser depuis l'inventaire. Un parchemin n'est consommé qu'en cas de réussite. Utilisable par tous, sans mana ni magie apprise. Portée : 15 cases. Préparation : 1 seconde. Recharge : 60 secondes.</TM_CastScroll_BreachSeal.description>
 
   <!-- EN: shaft -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -42,10 +42,10 @@
   <!-- EN: Breach Seal — charged staff -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <TM_SpellStaff_BreachSeal.label>TODO</TM_SpellStaff_BreachSeal.label>
+  <TM_SpellStaff_BreachSeal.label>sceau de brèche : bâton chargé</TM_SpellStaff_BreachSeal.label>
 
   <!-- EN: Creates up to three airtight magical walls on the far edge of a selected 3×3 area, away from the ship core. Requires an owned ship platform and intact floor. Each wall has 300 hit points and lasts one day. Existing allied airtight walls are preserved; active seals cannot be refreshed. Does not repair floors or roofs and supplies no oxygen. Equip as the primary weapon. Holds 10 uses, cannot recharge and disappears after its last use. Anyone can use it without mana or learned magic. Range: 15 cells. Preparation: 1 second. Cooldown: 60 seconds. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <TM_SpellStaff_BreachSeal.description>TODO</TM_SpellStaff_BreachSeal.description>
+  <TM_SpellStaff_BreachSeal.description>Crée jusqu'à trois murs magiques étanches au bord éloigné d'une zone de 3×3 choisie, du côté opposé au cœur du vaisseau. Nécessite une plateforme de vaisseau vous appartenant et un sol intact. Chaque mur a 300 points de vie et dure un jour. Les murs étanches alliés déjà présents sont préservés ; les sceaux actifs ne peuvent pas être renouvelés. Ne répare ni les sols ni les toits et ne fournit pas d'oxygène. À équiper comme arme principale. Contient 10 utilisations, ne se recharge pas et disparaît après la dernière. Utilisable par tous, sans mana ni magie apprise. Portée : 15 cases. Préparation : 1 seconde. Recharge : 60 secondes.</TM_SpellStaff_BreachSeal.description>
 
 </LanguageData>
