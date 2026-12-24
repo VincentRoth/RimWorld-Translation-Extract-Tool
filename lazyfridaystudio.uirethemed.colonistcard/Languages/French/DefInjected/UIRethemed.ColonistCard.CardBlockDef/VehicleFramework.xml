@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: status -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <VehicleStatus.label>état</VehicleStatus.label>
+
+  <!-- EN: Whether the vehicle's engine is running, in red when it can't move. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VehicleStatus.description>Si le moteur du véhicule tourne, en rouge s'il ne peut pas avancer.</VehicleStatus.description>
+
+  <!-- EN: Engine on -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <VehicleStatus.yesText>Moteur en marche</VehicleStatus.yesText>
+
+  <!-- EN: Engine off -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <VehicleStatus.noText>Moteur éteint</VehicleStatus.noText>
+
+  <!-- EN: Can't move -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <VehicleStatus.warnText>Ne peut pas avancer</VehicleStatus.warnText>
+
+  <!-- EN: health -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <VehicleHealth.label>santé</VehicleHealth.label>
+
+  <!-- EN: The vehicle's health over all its components. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VehicleHealth.description>La santé du véhicule, tous composants confondus.</VehicleHealth.description>
+
+  <!-- EN: crew -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <VehicleCrew.label>équipage</VehicleCrew.label>
+
+  <!-- EN: Who's aboard against its seats, in red while it hasn't the crew it needs to move. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VehicleCrew.description>Qui est à bord par rapport aux places, en rouge tant qu'il n'a pas l'équipage nécessaire pour avancer.</VehicleCrew.description>
+
+  <!-- EN: It hasn't the crew it needs to move. -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <VehicleCrew.warnText>Il n'a pas l'équipage nécessaire pour avancer.</VehicleCrew.warnText>
+
+  <!-- EN: fuel -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <VehicleFuel.label>combustible</VehicleFuel.label>
+
+  <!-- EN: The vehicle's fuel, or its charge for an electric one, against its tank. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VehicleFuel.description>Le carburant du véhicule, ou sa charge s'il est électrique, par rapport à sa capacité.</VehicleFuel.description>
+
+  <!-- EN: cargo -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VehicleCargo.label>cargaison</VehicleCargo.label>
+
+  <!-- EN: What the vehicle carries against its cargo capacity. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VehicleCargo.description>Ce que transporte le véhicule par rapport à sa capacité.</VehicleCargo.description>
+
+  <!-- EN: speed -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VehicleSpeed.label>vitesse</VehicleSpeed.label>
+
+  <!-- EN: The vehicle's move speed, in cells a second. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VehicleSpeed.description>La vitesse de déplacement du véhicule, en cases par seconde.</VehicleSpeed.description>
+
+  <!-- EN: mass -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <VehicleMass.label>masse</VehicleMass.label>
+
+  <!-- EN: The vehicle's own mass. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VehicleMass.description>La masse propre du véhicule.</VehicleMass.description>
+
+</LanguageData>

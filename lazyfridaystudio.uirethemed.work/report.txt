@@ -1,0 +1,83 @@
+﻿Mod : [LFS] UI Rethemed - Work [lazyfridaystudio.uirethemed.work]  — version jeu 1.7
+Entrées defs : 120, Keyed : 625
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : [FSF] Complex Jobs, [LFS] UI Rethemed - Colonist Portrait, Better Pawn Control
+Note : Defs du mod : 120 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 15 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    73  UIRethemed.Core.ModThemeDef
+    32  UIRethemed.Work.WorkTemplateDef
+    12  UIRethemed.Work.PresetSourceDef
+     2  UIRethemed.Work.PawnGroupSourceDef
+     1  UIRethemed.Core.UIModOverrideDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  [FSF] Complex Jobs/1135_FSFRearming_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Hauling"] ]
+  [FSF] Complex Jobs/1290_FSFSurgeon_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Doctor"] ]
+  [FSF] Complex Jobs/1295_FSFNurse_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Doctor"] ]
+  [FSF] Complex Jobs/295_FSFHauling_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Hauling"] ]
+  [FSF] Complex Jobs/320_FSFCremating_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Hauling"] ]
+  [FSF] Complex Jobs/325_FSFTransport_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Hauling"] ]
+  [FSF] Complex Jobs/405_FSFStoneCut_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Crafting"] ]
+  [FSF] Complex Jobs/410_FSFSmelt_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Crafting"] ]
+  [FSF] Complex Jobs/415_FSFProduction_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Hauling"] ]
+  [FSF] Complex Jobs/425_FSFRefining_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Crafting"] ]
+  [FSF] Complex Jobs/465_FSFFabrication_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Smithing"] ]
+  [FSF] Complex Jobs/470_FSFMachining_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Smithing"] ]
+  [FSF] Complex Jobs/500_FSFDrugs_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Crafting"] ]
+  [FSF] Complex Jobs/595_FSFDrilling_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Mining"] ]
+  [FSF] Complex Jobs/705_FSFHarvesting_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="PlantCutting"] ]
+  [FSF] Complex Jobs/905_FSFDeconstruct_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Construction"] ]
+  [FSF] Complex Jobs/910_FSFRepair_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Construction"] ]
+  [FSF] Complex Jobs/95_FSFScan_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Research"] ]
+  [FSF] Complex Jobs/995_FSFButcher_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Cooking"] ]
+
+== Types de def introuvables (DLL absente ?) ==
+  XmlExtensions.SettingsMenuDef (mod frozensnowfox.complexjobs) : type introuvable, repli sur les champs usuels
+
+== Champs ignorés : utilisés comme identifiant par le code (comparés, clé de dictionnaire, clé Keyed...) ==
+   Une traduction casserait la recherche (cas Facial Animation RightEyeLabel). Une traduction déjà saisie passe en OBSOLETE.
+       3  UIRethemed.Core.UIModOverrideDef.owner  [compare : UIRethemed.Core.UIModOverrides::Apply]  ex. owner = UI Rethemed - Work
+
+== Champs texte non marqués ignorés (top 40) ==
+      50  ModThemeColor.key
+      50  ModThemeColor.color
+      36  GameIconDef.forDef
+      36  GameIconDef.defType
+      36  GameIconDef.icon
+      32  WorkTemplateDef.icon
+      32  WorkTemplateDef.color
+      20  ModThemeColor.group
+       6  ModThemePattern.key
+       6  ModThemePattern.group
+       2  ModThemeDef.mod
+       2  ModThemeDef.icon
+       2  PresetSourceDef.captionKey
+       2  PresetSourceDef.manageKey
+       2  PresetSourceDef.copyKey
+       2  PresetSourceDef.pasteKey
+       2  PresetSourceDef.when
+       2  PresetSourceDef.presets
+       2  PresetSourceDef.active
+       2  PresetSourceDef.name
+       2  PresetSourceDef.id
+       2  PresetSourceDef.pawns
+       2  PresetSourceDef.dirty
+       2  PresetSourceDef.beforePick
+       2  PresetSourceDef.canPaste
+       2  PresetSourceDef.paste
+       2  PresetSourceDef.manage
+       1  PawnGroupSourceDef.icon
+       1  PawnGroupSourceDef.groups
+       1  PawnGroupSourceDef.id
+       1  PawnGroupSourceDef.name
+       1  PawnGroupSourceDef.members
+       1  PawnGroupSourceDef.color
+       1  PawnGroupSourceDef.groupIcon
+       1  PawnGroupSourceDef.when
+       1  PresetSourceDef.followDefaultKey
+       1  PresetSourceDef.pawnWhen
+       1  PresetSourceDef.defaultPreset
+       1  PresetSourceDef.followDefault
+       1  UIModOverrideDef.harmonyId

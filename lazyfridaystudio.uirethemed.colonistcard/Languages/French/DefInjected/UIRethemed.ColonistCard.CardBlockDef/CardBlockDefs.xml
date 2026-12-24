@@ -1,0 +1,922 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: info text -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <InfoText.label>texte d'information</InfoText.label>
+
+  <!-- EN: The game's info text about what's selected, as the card's list, with lines that mods add. It gives room first when the card is full. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <InfoText.description>Le texte d'information du jeu sur la sélection, sous la forme de la liste de la carte, avec les lignes ajoutées par des mods. Il cède la place en premier quand la carte est pleine.</InfoText.description>
+
+  <!-- EN: hit points -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <HitPoints.label>points de vie</HitPoints.label>
+
+  <!-- EN: How damaged it is. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <HitPoints.description>À quel point il est endommagé.</HitPoints.description>
+
+  <!-- EN: value -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <StackValue.label>valeur</StackValue.label>
+
+  <!-- EN: What it's worth: the whole stack together, or one alone. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <StackValue.description>Ce qu'il vaut : toute la pile, ou un seul.</StackValue.description>
+
+  <!-- EN: stack -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <StackCount.label>pile</StackCount.label>
+
+  <!-- EN: How many are in the stack, against the most that stack together. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <StackCount.description>Combien il y en a dans la pile, par rapport au maximum d'une pile.</StackCount.description>
+
+  <!-- EN: quality -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Quality.label>qualité</Quality.label>
+
+  <!-- EN: Its quality, from awful to legendary. Left out while the quality tag is on the card, as it says the same. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <Quality.description>Sa qualité, d'horrible à légendaire. Omise tant que l'étiquette de qualité est sur la carte, car elle dit la même chose.</Quality.description>
+
+  <!-- EN: material -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Material.label>matériau</Material.label>
+
+  <!-- EN: What it's made of. Left out while the material tag is on the card, as it says the same. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <Material.description>Ce dont il est fait. Omis tant que l'étiquette de matériau est sur la carte, car elle dit la même chose.</Material.description>
+
+  <!-- EN: deteriorating -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <Deteriorating.label>détérioration</Deteriorating.label>
+
+  <!-- EN: That it's deteriorating where it lies, and why: unroofed, outdoors, raining or its floor, with how much it loses a day. Yellow, red once it would fall apart within three days. Shows only while it's deteriorating. Hover it for how long it lasts at this rate. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <Deteriorating.description>S'il se détériore là où il se trouve, et pourquoi : sans toit, à l'extérieur, sous la pluie ou à cause du sol, avec la perte par jour. Jaune, puis rouge s'il doit se désagréger d'ici trois jours. Ne s'affiche que pendant la détérioration. Survolez pour savoir combien de temps il tiendra à ce rythme.</Deteriorating.description>
+
+  <!-- EN: category tag -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <ThingCategory.label>étiquette de type</ThingCategory.label>
+
+  <!-- EN: What kind of thing it is ("Ranged weapons", "Furniture"), as a tag. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <ThingCategory.description>Le type d'objet (« Armes à distance », « Mobilier »), en étiquette.</ThingCategory.description>
+
+  <!-- EN: material tag -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <ThingStuff.label>étiquette de matériau</ThingStuff.label>
+
+  <!-- EN: What it's made of, as a tag with that material's icon. Shows only for a thing made of something. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <ThingStuff.description>Ce dont il est fait, en étiquette avec l'icône de ce matériau. Ne s'affiche que pour un objet fait d'un matériau.</ThingStuff.description>
+
+  <!-- EN: quality tag -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <ThingQuality.label>étiquette qualité</ThingQuality.label>
+
+  <!-- EN: Its quality, as a tag. Shows only for a thing with a quality. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <ThingQuality.description>Sa qualité, en étiquette. Ne s'affiche que pour un objet qui en a une.</ThingQuality.description>
+
+  <!-- EN: injuries -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <PawnInjuries.label>blessures</PawnInjuries.label>
+
+  <!-- EN: How many injuries it has now, scars counted, and on hover how many wounds are waiting to be tended. Green with none, red while one waits to be tended, yellow while they heal. The game keeps no count of every injury it's had; its records keep the damage taken. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <PawnInjuries.description>Le nombre de blessures actuelles, cicatrices comprises, et au survol combien de plaies attendent d'être soignées. Vert s'il n'y en a pas, rouge tant qu'une attend des soins, jaune pendant la guérison. Le jeu ne compte pas toutes les blessures passées ; ses archives gardent les dégâts subis.</PawnInjuries.description>
+
+  <!-- EN: gender -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <PawnGender.label>genre</PawnGender.label>
+
+  <!-- EN: The person's gender, its tag in blue or pink. Click it for the Bio tab. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <PawnGender.description>Le genre du personnage, en étiquette bleue ou rose. Cliquez pour ouvrir l'onglet Bio.</PawnGender.description>
+
+  <!-- EN: age -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <PawnAge.label>âge</PawnAge.label>
+
+  <!-- EN: The person's age, its biological age first and their age in years in brackets, tinted by how far through their life they are. Hover it for their age's card. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <PawnAge.description>L'âge du personnage : son âge biologique, puis son âge en années entre parenthèses, teinté selon son avancée dans la vie. Survolez pour voir la fiche de son âge.</PawnAge.description>
+
+  <!-- EN: xenotype -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <PawnXenotype.label>xénotype</PawnXenotype.label>
+
+  <!-- EN: The person's xenotype, with Biotech. Click it for their genes. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <PawnXenotype.description>Le xénotype du personnage, avec Biotech. Cliquez pour voir ses gènes.</PawnXenotype.description>
+
+  <!-- EN: kind -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <PawnKind.label>type</PawnKind.label>
+
+  <!-- EN: What kind of person they are, as the game names anyone not of your colony ("pirate gunner", "ghoul"), tinted by what they are to you. Shows only for them. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <PawnKind.description>Le type de personnage, selon le nom que le jeu donne à ceux qui ne sont pas de votre colonie (« tireur pirate », « goule »), teinté selon ce qu'il est pour vous. Ne s'affiche que pour eux.</PawnKind.description>
+
+  <!-- EN: faction -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <PawnFaction.label>faction</PawnFaction.label>
+
+  <!-- EN: The person's faction, its icon and tag in its colour, with the game's words for them ("guest of", "prisoner of") on hover. Click it to see the faction. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <PawnFaction.description>La faction du personnage, son icône et son étiquette dans sa couleur, avec les mots du jeu (« invité de », « prisonnier de ») au survol. Cliquez pour voir la faction.</PawnFaction.description>
+
+  <!-- EN: ideoligion -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <PawnIdeoligion.label>idéoligion</PawnIdeoligion.label>
+
+  <!-- EN: The person's ideoligion, with Ideology, its icon and tag in its colour, their certainty and role on hover. Click it to see the ideoligion. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <PawnIdeoligion.description>L'idéoligion du personnage, avec Ideology, son icône et son étiquette dans sa couleur, sa certitude et son rôle au survol. Cliquez pour voir l'idéoligion.</PawnIdeoligion.description>
+
+  <!-- EN: health -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <PawnHealth.label>santé</PawnHealth.label>
+
+  <!-- EN: How healthy the person is, naming an illness when they have one, glowing red when it's critical. Hover it for their health; click it for the Health tab. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <PawnHealth.description>L'état de santé du personnage, avec le nom de sa maladie s'il en a une, et une lueur rouge s'il est critique. Survolez pour voir sa santé ; cliquez pour ouvrir l'onglet Santé.</PawnHealth.description>
+
+  <!-- EN: mood -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <PawnMood.label>humeur</PawnMood.label>
+
+  <!-- EN: The person's mood, yellow past a minor break and red past an extreme one. Click it for the Needs tab. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <PawnMood.description>L'humeur du personnage, en jaune sous le seuil d'une crise légère et en rouge sous celui d'une crise extrême. Cliquez pour ouvrir l'onglet Besoins.</PawnMood.description>
+
+  <!-- EN: hunger -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <PawnHunger.label>faim</PawnHunger.label>
+
+  <!-- EN: How hungry the person is, for a ghoul, which has hunger in place of a mood. Click it for the Needs tab. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <PawnHunger.description>La faim du personnage, pour une goule, qui a de la faim au lieu d'une humeur. Cliquez pour ouvrir l'onglet Besoins.</PawnHunger.description>
+
+  <!-- EN: schedule -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <PawnSchedule.label>planning</PawnSchedule.label>
+
+  <!-- EN: What the person's schedule has them doing this hour, in its colour. Click it for the Schedule tab. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <PawnSchedule.description>Ce que prévoit le planning du personnage pour cette heure, dans sa couleur. Cliquez pour ouvrir l'onglet Planning.</PawnSchedule.description>
+
+  <!-- EN: allowed area -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <PawnArea.label>zone autorisée</PawnArea.label>
+
+  <!-- EN: Where the person is allowed to go, in the area's colour, shown on the map on hover. Click it to pick another. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <PawnArea.description>Où le personnage peut aller, dans la couleur de la zone, affichée sur la carte au survol. Cliquez pour en choisir une autre.</PawnArea.description>
+
+  <!-- EN: apparel policy -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <PawnApparelPolicy.label>politique d'habillement</PawnApparelPolicy.label>
+
+  <!-- EN: What the person may wear, as the Assign tab sets it. Click it to pick another. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <PawnApparelPolicy.description>Ce que le personnage peut porter, selon l'onglet Assignations. Cliquez pour choisir une autre politique.</PawnApparelPolicy.description>
+
+  <!-- EN: drug policy -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <PawnDrugPolicy.label>règle sur la drogue</PawnDrugPolicy.label>
+
+  <!-- EN: Which drugs the person may take, as the Assign tab sets it. Click it to pick another. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <PawnDrugPolicy.description>Les drogues que le personnage peut prendre, selon l'onglet Assignations. Cliquez pour choisir une autre règle.</PawnDrugPolicy.description>
+
+  <!-- EN: food policy -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <PawnFoodPolicy.label>politique alimentaire</PawnFoodPolicy.label>
+
+  <!-- EN: What the person may eat, as the Assign tab sets it. Click it to pick another. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <PawnFoodPolicy.description>Ce que le personnage peut manger, selon l'onglet Assignations. Cliquez pour choisir une autre politique.</PawnFoodPolicy.description>
+
+  <!-- EN: mods' readouts -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <PawnModReadouts.label>indicateurs de mods</PawnModReadouts.label>
+
+  <!-- EN: The bars other mods add beside the game's on the inspect pane, side by side. Shows only while there are any. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <PawnModReadouts.description>Les barres que d'autres mods ajoutent à celles du jeu dans le panneau d'inspection, côte à côte. Ne s'affiche que s'il y en a.</PawnModReadouts.description>
+
+  <!-- EN: activity -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <PawnActivity.label>activité</PawnActivity.label>
+
+  <!-- EN: What the person is doing, its task's icon in its colour, with what they're carrying and what's queued next. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <PawnActivity.description>Ce que fait le personnage, avec l'icône de sa tâche dans sa couleur, ce qu'il transporte et ce qui est prévu ensuite.</PawnActivity.description>
+
+  <!-- EN: status effects -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <PawnStatusEffects.label>effets en cours</PawnStatusEffects.label>
+
+  <!-- EN: What's affecting the person (burning, stunned, a mental state, inspired, bleeding) on one bar in their colours, saying when there's nothing. Hover it for them all. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <PawnStatusEffects.description>Ce qui affecte le personnage (en feu, étourdi, crise mentale, inspiration, hémorragie) sur une seule barre, chacun dans sa couleur, ou la mention qu'il n'y a rien. Survolez pour tout voir.</PawnStatusEffects.description>
+
+  <!-- EN: needs -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Needs.label>besoins</Needs.label>
+
+  <!-- EN: The pawn's needs, as the glance's needs card, in as many columns as fit. It lists the ones ticked in the settings' "Needs shown", which leaves minor ones such as beauty and comfort off to begin with. Mood and mech energy are readouts of their own. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <Needs.description>Les besoins du personnage, comme la carte des besoins de l'aperçu, en autant de colonnes que possible. Elle liste ceux cochés sous « Besoins affichés » dans les paramètres, qui omet au départ les moins importants comme la beauté et le confort. L'humeur et l'énergie des mechs ont leurs propres indicateurs.</Needs.description>
+
+  <!-- EN: skills -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Skills.label>compétences</Skills.label>
+
+  <!-- EN: The pawn's skills, as the glance's skills card, in as many columns as fit. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <Skills.description>Les compétences du personnage, comme la carte des compétences de l'aperçu, en autant de colonnes que possible.</Skills.description>
+
+  <!-- EN: growth -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <PlantGrowth.label>croissance</PlantGrowth.label>
+
+  <!-- EN: How far the plant has grown. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <PlantGrowth.description>L'avancée de la croissance de la plante.</PlantGrowth.description>
+
+  <!-- EN: harvest -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <PlantHarvest.label>récolte</PlantHarvest.label>
+
+  <!-- EN: How long until it's fully grown at the rate it grows now, or that it's ready to harvest. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <PlantHarvest.description>Le temps avant sa pleine croissance à son rythme actuel, ou le fait qu'elle est prête à récolter.</PlantHarvest.description>
+
+  <!-- EN: yield -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <PlantYield.label>rendement</PlantYield.label>
+
+  <!-- EN: What it yields if it's harvested now, out of what it yields fully grown. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <PlantYield.description>Ce qu'elle donne si on la récolte maintenant, par rapport à une plante mûre.</PlantYield.description>
+
+  <!-- EN: growth rate -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <PlantGrowthRate.label>vitesse de pousse</PlantGrowthRate.label>
+
+  <!-- EN: How fast it grows against its usual rate. Hover for what makes it up. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <PlantGrowthRate.description>Sa vitesse de croissance par rapport à la normale. Survolez pour voir ce qui la compose.</PlantGrowthRate.description>
+
+  <!-- EN: fertility -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <PlantFertility.label>fertilité</PlantFertility.label>
+
+  <!-- EN: The soil's fertility, and how much it speeds or slows the plant. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <PlantFertility.description>La fertilité du sol, et à quel point elle accélère ou ralentit la plante.</PlantFertility.description>
+
+  <!-- EN: light -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <PlantLight.label>lumière</PlantLight.label>
+
+  <!-- EN: The light where it grows, and how much it speeds or slows the plant. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <PlantLight.description>La lumière là où elle pousse, et à quel point elle accélère ou ralentit la plante.</PlantLight.description>
+
+  <!-- EN: temperature -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <PlantTemperature.label>température</PlantTemperature.label>
+
+  <!-- EN: The temperature where it grows, and how much it speeds or slows the plant. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <PlantTemperature.description>La température là où elle pousse, et à quel point elle accélère ou ralentit la plante.</PlantTemperature.description>
+
+  <!-- EN: lifespan -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <PlantLifespan.label>durée de vie</PlantLifespan.label>
+
+  <!-- EN: How long it has left to live, for a plant that dies of age. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <PlantLifespan.description>Le temps qu'il lui reste à vivre, pour une plante qui meurt de vieillesse.</PlantLifespan.description>
+
+  <!-- EN: condition -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <PlantState.label>état</PlantState.label>
+
+  <!-- EN: What's wrong with it: dying, blighted or leafless. Shows only then. Hover it for why. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <PlantState.description>Ce qui ne va pas : mourante, contaminée ou sans feuilles. Ne s'affiche que dans ce cas. Survolez pour savoir pourquoi.</PlantState.description>
+
+  <!-- EN: crop -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <ZoneCrop.label>culture</ZoneCrop.label>
+
+  <!-- EN: The crop the zone grows, and whether it's being sown. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <ZoneCrop.description>La culture de la zone, et si elle est semée ou non.</ZoneCrop.description>
+
+  <!-- EN: planted -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <ZonePlanted.label>semé</ZonePlanted.label>
+
+  <!-- EN: How many of the zone's cells have its crop in them. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <ZonePlanted.description>Le nombre de cases de la zone qui portent sa culture.</ZonePlanted.description>
+
+  <!-- EN: growth -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <ZoneGrowth.label>croissance</ZoneGrowth.label>
+
+  <!-- EN: How far the zone's crop has grown, on average. Hover it for the plants' average and oldest age. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <ZoneGrowth.description>La croissance moyenne de la culture de la zone. Survolez pour l'âge moyen et le plus vieux plant.</ZoneGrowth.description>
+
+  <!-- EN: ready -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <ZoneMature.label>prêtes</ZoneMature.label>
+
+  <!-- EN: How many of the zone's plants are ready to harvest. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <ZoneMature.description>Le nombre de plants de la zone prêts à récolter.</ZoneMature.description>
+
+  <!-- EN: fertility -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <ZoneFertility.label>fertilité</ZoneFertility.label>
+
+  <!-- EN: The zone's soil's fertility, on average. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <ZoneFertility.description>La fertilité moyenne du sol de la zone.</ZoneFertility.description>
+
+  <!-- EN: growing season -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <GrowingSeason.label>saison de culture</GrowingSeason.label>
+
+  <!-- EN: When the crop grows on this map through the year. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <GrowingSeason.description>La période de l'année où la culture pousse sur cette carte.</GrowingSeason.description>
+
+  <!-- EN: size -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <ZoneSize.label>taille</ZoneSize.label>
+
+  <!-- EN: How many cells the zone has. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <ZoneSize.description>Le nombre de cases de la zone.</ZoneSize.description>
+
+  <!-- EN: fish -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <FishPopulation.label>poissons</FishPopulation.label>
+
+  <!-- EN: How full of fish the zone's water is, on average, with the population it stops at marked. Hover it for how many fish there are. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FishPopulation.description>L'abondance moyenne de poissons dans l'eau de la zone, avec un repère à la population où la pêche s'arrête. Survolez pour connaître le nombre de poissons.</FishPopulation.description>
+
+  <!-- EN: fishing -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <FishingState.label>pêche</FishingState.label>
+
+  <!-- EN: Whether the zone is being fished, or why not. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FishingState.description>Si on pêche dans la zone, ou pourquoi non.</FishingState.description>
+
+  <!-- EN: fish stored -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <FishStock.label>stock de poisson</FishStock.label>
+
+  <!-- EN: How much fish the colony has, against the count the zone stops at. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FishStock.description>La quantité de poisson de la colonie, par rapport au nombre où la zone s'arrête.</FishStock.description>
+
+  <!-- EN: space -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <StorageSpace.label>espace</StorageSpace.label>
+
+  <!-- EN: How many of its cells, or a shelf's slots, are in use. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <StorageSpace.description>Le nombre de ses cases, ou d'emplacements d'une étagère, qui sont occupés.</StorageSpace.description>
+
+  <!-- EN: priority -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <StoragePriority.label>priorité</StoragePriority.label>
+
+  <!-- EN: Its storage priority. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <StoragePriority.description>Sa priorité de stockage.</StoragePriority.description>
+
+  <!-- EN: contents -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <StorageContents.label>contenu</StorageContents.label>
+
+  <!-- EN: Every kind of thing it holds, the most first, with how many. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <StorageContents.description>Tout ce qu'il contient, du plus au moins nombreux, avec les quantités.</StorageContents.description>
+
+  <!-- EN: power -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Power.label>énergie</Power.label>
+
+  <!-- EN: What it draws from the power net, or gives it, and whether it's on. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <Power.description>Ce qu'il prend au réseau électrique, ou lui donne, et s'il est allumé.</Power.description>
+
+  <!-- EN: stored power -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <Battery.label>énergie stockée</Battery.label>
+
+  <!-- EN: How much power a battery holds. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <Battery.description>L'énergie que contient une batterie.</Battery.description>
+
+  <!-- EN: grid excess -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GridExcess.label>excédent réseau</GridExcess.label>
+
+  <!-- EN: What its power grid makes beyond what it uses, and what the grid's batteries hold. Green with power to spare, yellow while batteries cover the shortfall, red once they're empty. Hover it for what the grid makes, uses and stores. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <GridExcess.description>Ce que son réseau produit au-delà de ce qu'il consomme, et ce que contiennent ses batteries. Vert s'il y a de la marge, jaune tant que les batteries comblent le manque, rouge une fois qu'elles sont vides. Survolez pour voir ce que le réseau produit, consomme et stocke.</GridExcess.description>
+
+  <!-- EN: fuel -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <Fuel.label>combustible</Fuel.label>
+
+  <!-- EN: How full of fuel, shells or charges it is. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <Fuel.description>Son niveau de combustible, d'obus ou de charges.</Fuel.description>
+
+  <!-- EN: room -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <Room.label>pièce</Room.label>
+
+  <!-- EN: The room it stands in, and how impressive it is. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <Room.description>La pièce où il se trouve, et à quel point elle est impressionnante.</Room.description>
+
+  <!-- EN: resource below -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DrillResource.label>ressource en dessous</DrillResource.label>
+
+  <!-- EN: What the drill brings up next, with its picture. Green with a resource within reach, yellow once only the rock's chunks are left, red with nothing below at all. Hover it for how much is left within reach. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <DrillResource.description>Ce que la foreuse remontera ensuite, avec son image. Vert s'il y a une ressource à portée, jaune s'il ne reste que des débris de roche, rouge s'il n'y a rien du tout. Survolez pour savoir combien il en reste à portée.</DrillResource.description>
+
+  <!-- EN: next portion -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <DrillProgress.label>prochaine portion</DrillProgress.label>
+
+  <!-- EN: How far the drilling is to the next portion it brings up, as a bar. Gray while it can't be drilled for want of power. Hover it for whether it's being drilled and what a portion brings up. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <DrillProgress.description>L'avancement du forage vers la prochaine portion remontée, en barre. Grise si le manque d'énergie empêche de forer. Survolez pour savoir si on fore et ce que donne une portion.</DrillProgress.description>
+
+  <!-- EN: work speed -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <WorkSpeed.label>vitesse de travail</WorkSpeed.label>
+
+  <!-- EN: How fast work goes at the bench, its bar full at full speed. Green at full speed, yellow a little under it and red well under it, as at a crafting spot. Hover it for the game's whole breakdown. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <WorkSpeed.description>La vitesse de travail à l'établi, barre pleine à pleine vitesse. Vert à pleine vitesse, jaune un peu en dessous et rouge bien en dessous, comme à un lieu d'assemblage. Survolez pour voir le détail complet du jeu.</WorkSpeed.description>
+
+  <!-- EN: work speed changes -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <WorkSpeedModifiers.label>effets sur la vitesse</WorkSpeedModifiers.label>
+
+  <!-- EN: What changes the bench's work speed now. Linked facilities such as a tool cabinet show their picture, and a click selects them. No power, a bad temperature or the wrong room show in red. Shows only while something changes it. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <WorkSpeedModifiers.description>Ce qui modifie en ce moment la vitesse de travail de l'établi. Les installations liées, comme une armoire à outils, montrent leur image, et un clic les sélectionne. Le manque d'énergie, une mauvaise température ou une pièce inadaptée s'affichent en rouge. Ne s'affiche que si quelque chose la modifie.</WorkSpeedModifiers.description>
+
+  <!-- EN: bills -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Bills.label>tâches</Bills.label>
+
+  <!-- EN: The bench's bills in order, each with what it makes and how many. Suspended and paused bills are faint. Click it for the Bills tab. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <Bills.description>Les tâches de l'établi dans l'ordre, avec ce que chacune produit et combien. Celles qui sont suspendues ou en pause sont pâles. Cliquez pour ouvrir l'onglet Tâches.</Bills.description>
+
+  <!-- EN: research speed -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <ResearchSpeed.label>vitesse de recherche</ResearchSpeed.label>
+
+  <!-- EN: How fast research goes at the bench, its bar full at full speed. Green at full speed, yellow a little under it, as at a simple research bench, and red well under it. Hover it for the game's whole breakdown. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <ResearchSpeed.description>La vitesse de recherche au bureau, barre pleine à pleine vitesse. Vert à pleine vitesse, jaune un peu en dessous, comme à un bureau de recherche simple, et rouge bien en dessous. Survolez pour voir le détail complet du jeu.</ResearchSpeed.description>
+
+  <!-- EN: research speed changes -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <ResearchSpeedModifiers.label>effets sur la recherche</ResearchSpeedModifiers.label>
+
+  <!-- EN: What changes the bench's research speed now. Linked facilities such as a multi-analyzer show their picture, and a click selects them. Working outdoors or in a dirty room show in red, a very clean room in green. Shows only while something changes it. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <ResearchSpeedModifiers.description>Ce qui modifie en ce moment la vitesse de recherche du bureau. Les installations liées, comme un multi-analyseur, montrent leur image, et un clic les sélectionne. Travailler dehors ou dans une pièce sale s'affiche en rouge, une pièce très propre en vert. Ne s'affiche que si quelque chose la modifie.</ResearchSpeedModifiers.description>
+
+  <!-- EN: research project -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <ResearchProject.label>projet de recherche</ResearchProject.label>
+
+  <!-- EN: The project being researched and how far along it is. Click it for the Research tab. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <ResearchProject.description>Le projet en cours de recherche et son avancement. Cliquez pour ouvrir l'onglet Recherche.</ResearchProject.description>
+
+  <!-- EN: owners -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <BedOwners.label>propriétaires</BedOwners.label>
+
+  <!-- EN: Who the bed belongs to. A prisoner's name is orange, and a medical bed says so. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <BedOwners.description>À qui appartient le lit. Le nom d'un prisonnier est orange, et un lit médical est signalé.</BedOwners.description>
+
+  <!-- EN: bed for -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <BedFor.label>lit pour</BedFor.label>
+
+  <!-- EN: Who the bed is for: colonists, prisoners in orange or slaves, or a mod's guests. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <BedFor.description>À qui le lit est destiné : colons, prisonniers en orange ou esclaves, ou invités d'un mod.</BedFor.description>
+
+  <!-- EN: damage a second -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <WeaponDps.label>dégâts par seconde</WeaponDps.label>
+
+  <!-- EN: The gun's damage a second if every shot hits, from its damage, burst and how long a full cycle takes. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <WeaponDps.description>Les dégâts par seconde de l'arme si chaque tir touche, d'après ses dégâts, sa rafale et la durée d'un cycle complet.</WeaponDps.description>
+
+  <!-- EN: damage -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <WeaponDamage.label>dégâts</WeaponDamage.label>
+
+  <!-- EN: The gun's damage a shot, and what kind. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <WeaponDamage.description>Les dégâts par tir de l'arme, et leur type.</WeaponDamage.description>
+
+  <!-- EN: armor penetration -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <WeaponArmorPen.label>pénétration d'armure</WeaponArmorPen.label>
+
+  <!-- EN: How well the gun's shot gets through armor. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <WeaponArmorPen.description>La capacité du tir de l'arme à traverser une armure.</WeaponArmorPen.description>
+
+  <!-- EN: range -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <WeaponRange.label>portée</WeaponRange.label>
+
+  <!-- EN: How far the gun shoots, in cells. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <WeaponRange.description>La portée de tir de l'arme, en cases.</WeaponRange.description>
+
+  <!-- EN: aim / cooldown -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <WeaponTiming.label>visée / recharge</WeaponTiming.label>
+
+  <!-- EN: How long the gun aims before it fires, then cools down after. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <WeaponTiming.description>Le temps de visée de l'arme avant le tir, puis son temps de recharge.</WeaponTiming.description>
+
+  <!-- EN: burst -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <WeaponBurst.label>rafale</WeaponBurst.label>
+
+  <!-- EN: How many shots the gun fires a burst. Shows only for more than one. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <WeaponBurst.description>Le nombre de tirs par rafale. Ne s'affiche que s'il y en a plus d'un.</WeaponBurst.description>
+
+  <!-- EN: accuracy -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <WeaponAccuracy.label>précision</WeaponAccuracy.label>
+
+  <!-- EN: The gun's accuracy at touch, short, medium and long range, side by side, each its range's name and percentage. Ranges past the gun's own are greyed. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <WeaponAccuracy.description>La précision de l'arme à bout portant, à courte, moyenne et longue portée, côte à côte, chacune avec son nom et son pourcentage. Celles au-delà de la portée de l'arme sont grisées.</WeaponAccuracy.description>
+
+  <!-- EN: damage a second -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MeleeDps.label>dégâts par seconde</MeleeDps.label>
+
+  <!-- EN: The weapon's average melee damage a second, across its attacks. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MeleeDps.description>Les dégâts de mêlée moyens par seconde de l'arme, toutes attaques confondues.</MeleeDps.description>
+
+  <!-- EN: armor penetration -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MeleeArmorPen.label>pénétration d'armure</MeleeArmorPen.label>
+
+  <!-- EN: How well the weapon's attacks get through armor, on average. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MeleeArmorPen.description>La capacité moyenne des attaques de l'arme à traverser une armure.</MeleeArmorPen.description>
+
+  <!-- EN: cooldown -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <MeleeCooldown.label>recharge</MeleeCooldown.label>
+
+  <!-- EN: How long the weapon takes between attacks, against the usual. Shows only where it differs. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MeleeCooldown.description>Le temps entre deux attaques de l'arme, par rapport à la normale. Ne s'affiche que s'il diffère.</MeleeCooldown.description>
+
+  <!-- EN: sharp armor -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <ArmorSharp.label>armure (tranchant)</ArmorSharp.label>
+
+  <!-- EN: Its armor against sharp damage, the bar full at 200%. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <ArmorSharp.description>Sa protection contre les dégâts tranchants, barre pleine à 200 %.</ArmorSharp.description>
+
+  <!-- EN: blunt armor -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <ArmorBlunt.label>armure (contondant)</ArmorBlunt.label>
+
+  <!-- EN: Its armor against blunt damage, the bar full at 200%. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <ArmorBlunt.description>Sa protection contre les dégâts contondants, barre pleine à 200 %.</ArmorBlunt.description>
+
+  <!-- EN: heat armor -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <ArmorHeat.label>armure (chaleur)</ArmorHeat.label>
+
+  <!-- EN: Its armor against heat, the bar full at 200%. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <ArmorHeat.description>Sa protection contre la chaleur, barre pleine à 200 %.</ArmorHeat.description>
+
+  <!-- EN: insulation -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Insulation.label>isolation</Insulation.label>
+
+  <!-- EN: How far it lets its wearer go into the cold, and into the heat. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <Insulation.description>Jusqu'où il laisse son porteur aller dans le froid et dans la chaleur.</Insulation.description>
+
+  <!-- EN: layers -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <ApparelLayers.label>couches</ApparelLayers.label>
+
+  <!-- EN: Which layers it's worn on. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <ApparelLayers.description>Les couches sur lesquelles il se porte.</ApparelLayers.description>
+
+  <!-- EN: covers -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <ApparelCoverage.label>couvre</ApparelCoverage.label>
+
+  <!-- EN: What it covers on a person. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <ApparelCoverage.description>Les parties du corps qu'il couvre.</ApparelCoverage.description>
+
+  <!-- EN: wearable by -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <WearableBy.label>portable par</WearableBy.label>
+
+  <!-- EN: Who can wear it: adults, children or babies, with the game's picture for the one where only one can. Shows only with Biotech. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <WearableBy.description>Qui peut le porter : adultes, enfants ou bébés, avec l'image du jeu si un seul le peut. Ne s'affiche qu'avec Biotech.</WearableBy.description>
+
+  <!-- EN: condition -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <ApparelCondition.label>état</ApparelCondition.label>
+
+  <!-- EN: How worn it is, and whether it was taken off the dead. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <ApparelCondition.description>Son usure, et s'il a été pris sur un mort.</ApparelCondition.description>
+
+  <!-- EN: nutrition -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Nutrition.label>nutrition</Nutrition.label>
+
+  <!-- EN: Its nutrition: one's, and the stack's together in brackets. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <Nutrition.description>Sa nutrition : pour un seul, et pour toute la pile entre parenthèses.</Nutrition.description>
+
+  <!-- EN: food -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <FoodKind.label>nourriture</FoodKind.label>
+
+  <!-- EN: What kind of food it is, from raw to lavish. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FoodKind.description>Le type de nourriture, de crue à somptueuse.</FoodKind.description>
+
+  <!-- EN: freshness -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Freshness.label>fraîcheur</Freshness.label>
+
+  <!-- EN: How fresh it is, and how long until it rots where it is. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <Freshness.description>Sa fraîcheur, et le temps avant qu'il ne pourrisse là où il est.</Freshness.description>
+
+  <!-- EN: food poisoning -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FoodPoison.label>intoxication</FoodPoison.label>
+
+  <!-- EN: The chance it gives food poisoning. Shows only while there's any. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FoodPoison.description>Le risque d'intoxication alimentaire. Ne s'affiche que s'il y en a un.</FoodPoison.description>
+
+  <!-- EN: addiction -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Addiction.label>dépendance</Addiction.label>
+
+  <!-- EN: Whether a drug is addictive, how much, and to what. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <Addiction.description>Si une drogue rend dépendant, à quel point, et à quoi.</Addiction.description>
+
+  <!-- EN: faction -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Faction.label>faction</Faction.label>
+
+  <!-- EN: The faction it belongs to, and its goodwill with you from -100 to 100, its natural goodwill marked. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <Faction.description>La faction à laquelle il appartient, et sa bonne entente avec vous de -100 à 100, avec un repère à sa bonne entente naturelle.</Faction.description>
+
+  <!-- EN: faction type -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <FactionType.label>type de faction</FactionType.label>
+
+  <!-- EN: What kind of faction it is, and its tech level. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FactionType.description>Le type de faction, et son niveau technologique.</FactionType.description>
+
+  <!-- EN: biome -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Biome.label>biome</Biome.label>
+
+  <!-- EN: The tile's biome. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <Biome.description>Le biome de la case.</Biome.description>
+
+  <!-- EN: terrain -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Terrain.label>terrain</Terrain.label>
+
+  <!-- EN: How hilly the tile is. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <Terrain.description>Le relief de la case.</Terrain.description>
+
+  <!-- EN: movement difficulty -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MovementDifficulty.label>difficulté de déplacement</MovementDifficulty.label>
+
+  <!-- EN: How hard the tile is for a caravan to cross, roads and all. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MovementDifficulty.description>La difficulté pour une caravane de traverser la case, routes comprises.</MovementDifficulty.description>
+
+  <!-- EN: features -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <TileFeatures.label>particularités</TileFeatures.label>
+
+  <!-- EN: What's special about the tile, with Odyssey: a lone mountain, geysers, less animal life. Shows only on a tile with any. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <TileFeatures.description>Ce que la case a de spécial, avec Odyssey : une montagne isolée, des geysers, une faune réduite. Ne s'affiche que s'il y en a.</TileFeatures.description>
+
+  <!-- EN: temperature -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <TileTemperature.label>température</TileTemperature.label>
+
+  <!-- EN: The tile's average temperature, with its year's lowest and highest on hover. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <TileTemperature.description>La température moyenne de la case, avec son minimum et son maximum de l'année au survol.</TileTemperature.description>
+
+  <!-- EN: rainfall -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Rainfall.label>précipitations</Rainfall.label>
+
+  <!-- EN: How much rain the tile has a year. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <Rainfall.description>La quantité de pluie que reçoit la case par an.</Rainfall.description>
+
+  <!-- EN: elevation -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Elevation.label>altitude</Elevation.label>
+
+  <!-- EN: The tile's height above the sea. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <Elevation.description>La hauteur de la case au-dessus de la mer.</Elevation.description>
+
+  <!-- EN: growing season -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TileGrowingSeason.label>saison de culture</TileGrowingSeason.label>
+
+  <!-- EN: When things grow on the tile through the year. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <TileGrowingSeason.description>La période de l'année où les plantes poussent sur la case.</TileGrowingSeason.description>
+
+  <!-- EN: pollution -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Pollution.label>pollution</Pollution.label>
+
+  <!-- EN: How polluted the tile is. Shows only once it's polluted at all. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <Pollution.description>Le niveau de pollution de la case. Ne s'affiche que si elle est polluée.</Pollution.description>
+
+  <!-- EN: distance -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Distance.label>distance</Distance.label>
+
+  <!-- EN: How far it is from your nearest colony, in tiles. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <Distance.description>La distance à votre colonie la plus proche, en cases.</Distance.description>
+
+</LanguageData>

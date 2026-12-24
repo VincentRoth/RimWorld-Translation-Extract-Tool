@@ -1,0 +1,57 @@
+﻿Mod : [LFS] UI Rethemed - Info Card [lazyfridaystudio.uirethemed.infocard]  — version jeu 1.7
+Entrées defs : 59, Keyed : 342
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : [LFS] UI Rethemed - Inspector Tabs, Vehicle Framework, Vanilla Expanded Framework, Sourcing Only in Dev Mode
+Note : Defs du mod : 59 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 2 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    45  UIRethemed.Core.ModThemeDef
+    12  UIRethemed.InfoCard.RecordGroupDef
+     2  UIRethemed.InfoCard.StatListDef
+
+== Champs ignorés : utilisés comme identifiant par le code (comparés, clé de dictionnaire, clé Keyed...) ==
+   Une traduction casserait la recherche (cas Facial Animation RightEyeLabel). Une traduction déjà saisie passe en OBSOLETE.
+      21  UIRethemed.InfoCard.StatBarDef+StatBar.labelKey  [nom en *Key, valeur d'un mot (clé Keyed)]  ex. bars.22.labelKey = Damage
+
+== Champs texte non marqués ignorés (top 40) ==
+     261  StatRowIconDef.labelKeys
+     259  StatRowIconDef.icon
+     241  GameIconDef.defType
+     241  GameIconDef.forDefs
+     239  GameIconDef.icon
+      69  StatCategoryLookDef.categories
+      69  StatCategoryLookDef.icon
+      69  StatCategoryLookDef.colorKey
+      56  StatBar.stat
+      28  ModThemeColor.key
+      28  ModThemeColor.color
+      24  RecordGroupDef.icon
+      24  RecordGroupDef.colorKey
+      22  RecordGroupDef.records
+       2  ModThemeDef.mod
+       2  ModThemeDef.icon
+       2  ModThemeColor.group
+       2  ModThemePattern.key
+       2  ModThemePattern.group
+       2  RecordGroupDef.notInRing
+       2  StatBarDef.mod
+       2  StatDirectionDef.higherIsBetter
+       2  StatDirectionDef.lowerIsBetter
+       2  StatDirectionDef.higherLabelKeys
+       2  StatDirectionDef.lowerLabelKeys
+       2  GameIconDef.iconPath
+       2  StatRowIconDef.thing
+       2  InfoCardPageDef.mod
+       2  InfoCardPageDef.method
+       2  StatListSubject.thingClass
+       2  StatListSubject.given
+       1  StatListDef.mod
+       1  StatListSubject.defClass
+       1  StatListDef.begin
+       1  StatListDef.read
+       1  StatListDef.list
+       1  StatListDef.end
+       1  StatListEntry.value
+       1  StatListEntry.category
+       1  StatListEntry.categoryOrder

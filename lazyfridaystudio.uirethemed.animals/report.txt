@@ -1,0 +1,55 @@
+﻿Mod : [LFS] UI Rethemed - Animals [lazyfridaystudio.uirethemed.animals]  — version jeu 1.7
+Entrées defs : 45, Keyed : 476
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Animal Traits System, Better Pawn Control, Animal Controls, Vanilla Ranching Expanded
+Note : Defs du mod : 45 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 2
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 18 entrées en plus du mod seul
+Note : Éléments de liste sans handle ajoutés par patch (index variable selon les mods) : 2 textes en 2 clés Keyed (DFP_TextPatch.xml), 2 opérations de patch par texte anglais (Patches\DFP_TextPatch.xml)
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    29  UIRethemed.Core.ModThemeDef
+     8  UIRethemed.Animals.PresetSourceDef
+     6  UIRethemed.Animals.AnimalsWindowDef
+     1  UIRethemed.Core.UIModOverrideDef
+     1  UIRethemed.Animals.PenAssignmentDef
+
+== Types de def introuvables (DLL absente ?) ==
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
+  AlphaMemes.RanchAnimalsDef (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
+  GeneticRim.ExtractableAnimalsList (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
+
+== Champs ignorés : utilisés comme identifiant par le code (comparés, clé de dictionnaire, clé Keyed...) ==
+   Une traduction casserait la recherche (cas Facial Animation RightEyeLabel). Une traduction déjà saisie passe en OBSOLETE.
+      70  UIRethemed.Animals.FoodPolicyIconDef.labelKey  [nom en *Key, valeur d'un mot (clé Keyed)]  ex. labelKey = FoodRestrictionLavish
+       5  UIRethemed.Core.UIModOverrideDef.owner  [compare : UIRethemed.Core.UIModOverrides::Apply]  ex. owner = UI Rethemed - Animals
+
+== Champs texte non marqués ignorés (top 40) ==
+      20  FoodPolicyIconDef.icon
+      20  FoodPolicyIconDef.color
+      20  ModThemeColor.key
+      20  ModThemeColor.color
+      14  ModThemeColor.group
+       4  ModThemePattern.key
+       4  ModThemePattern.group
+       3  AnimalsWindowDef.icon
+       3  AnimalsWindowDef.windowClass
+       2  ModThemeDef.mod
+       2  ModThemeDef.icon
+       2  AnimalsWindowDef.arguments
+       2  PresetSourceDef.captionKey
+       2  PresetSourceDef.manageKey
+       2  PresetSourceDef.presets
+       2  PresetSourceDef.active
+       2  PresetSourceDef.name
+       2  PresetSourceDef.id
+       2  PresetSourceDef.pawns
+       2  PresetSourceDef.dirty
+       2  PresetSourceDef.beforePick
+       2  PresetSourceDef.manage
+       1  UIModOverrideDef.harmonyId
+       1  UIModOverrideDef.methods
+       1  UIModOverrideDef.setting
+       1  PenAssignmentDef.comp
+       1  PenAssignmentDef.included
+       1  PenAssignmentDef.excluded

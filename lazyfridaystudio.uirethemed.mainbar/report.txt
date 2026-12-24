@@ -1,0 +1,47 @@
+﻿Mod : [LFS] UI Rethemed - Main Bar [lazyfridaystudio.uirethemed.mainbar]  — version jeu 1.7
+Entrées defs : 41, Keyed : 275
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Events Expanded, Show Mod Updates, Loading Progress, Modern Notifications, [LFS] UI Rethemed - Notifications, [LFS] UI Rethemed - Saves
+Note : Defs du mod : 41 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 10 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    28  UIRethemed.Core.ModThemeDef
+     8  UIRethemed.MainBar.MenuEntryDef
+     2  MainButtonDef
+     2  UIRethemed.MainBar.CornerPanelDef
+     1  KeyBindingDef
+
+== Types de def introuvables (DLL absente ?) ==
+  TabulaRasa.UpdateDef (mod mlie.showmodupdates) : type introuvable, repli sur les champs usuels
+
+== Champs ignorés : utilisés comme identifiant par le code (comparés, clé de dictionnaire, clé Keyed...) ==
+   Une traduction casserait la recherche (cas Facial Animation RightEyeLabel). Une traduction déjà saisie passe en OBSOLETE.
+       8  UIRethemed.MainBar.MenuEntryDef.textKey  [nom en *Key, valeur d'un mot (clé Keyed)]  ex. textKey = SaveAndQuitToMainMenu
+
+== Champs texte non marqués ignorés (top 40) ==
+      18  ModThemeColor.key
+      18  ModThemeColor.color
+      10  ModThemeColor.group
+       4  ModThemePattern.key
+       4  ModThemePattern.group
+       4  MenuEntryDef.icon
+       2  MainButtonDef.iconPath
+       2  ModThemeDef.mod
+       2  ModThemeDef.icon
+       2  MenuEntryDef.window
+       2  MenuEntryDef.hides
+       2  MenuEntryDef.action
+       2  MenuEntryDef.confirmKey
+       2  MenuEntryDef.visible
+       1  MenuEntryDef.textKey
+       1  MenuEntryDef.count
+       1  MenuEntryDef.countKey
+       1  MenuEntryDef.ready
+       1  MenuEntryDef.notReadyKey
+       1  MenuEntryDef.text
+       1  MenuEntryDef.tipKey
+       1  CornerPanelDef.icon
+       1  CornerPanelDef.panelOn
+       1  CalendarLinkDef.open
+       1  CalendarLinkDef.canOpen

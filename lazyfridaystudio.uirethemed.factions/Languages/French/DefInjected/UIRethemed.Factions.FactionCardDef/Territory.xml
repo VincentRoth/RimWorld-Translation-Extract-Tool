@@ -1,0 +1,108 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: airspace -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <UIRethemedFactions_AirTerritories.label>espace aérien</UIRethemedFactions_AirTerritories.label>
+
+  <!-- EN: transit permit -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <UIRethemedFactions_AirTerritories.rows.0.label>permis de transit</UIRethemedFactions_AirTerritories.rows.0.label>
+
+  <!-- EN: You may fly through this faction's airspace. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedFactions_AirTerritories.rows.0.description>Vous pouvez traverser l'espace aérien de cette faction.</UIRethemedFactions_AirTerritories.rows.0.description>
+
+  <!-- EN: Active -->
+  <UIRethemedFactions_AirTerritories.rows.0.format>Actif</UIRethemedFactions_AirTerritories.rows.0.format>
+
+  <!-- EN: passes left -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <UIRethemedFactions_AirTerritories.rows.1.label>passages restants</UIRethemedFactions_AirTerritories.rows.1.label>
+
+  <!-- EN: How many more flights your permit covers. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedFactions_AirTerritories.rows.1.description>Le nombre de vols que couvre encore votre permis.</UIRethemedFactions_AirTerritories.rows.1.description>
+
+  <!-- EN: road construction -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <UIRethemedFactions_RoadsOfTheRim.label>construction de routes</UIRethemedFactions_RoadsOfTheRim.label>
+
+  <!-- EN: road crews -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <UIRethemedFactions_RoadsOfTheRim.rows.0.label>cantonniers</UIRethemedFactions_RoadsOfTheRim.rows.0.label>
+
+  <!-- EN: This faction is helping to build one of your roads. Their help costs goodwill when the work finishes. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedFactions_RoadsOfTheRim.rows.0.description>Cette faction aide à construire une de vos routes. Son aide coûte de la bonne entente à la fin des travaux.</UIRethemedFactions_RoadsOfTheRim.rows.0.description>
+
+  <!-- EN: Helping now -->
+  <UIRethemedFactions_RoadsOfTheRim.rows.0.format>Aide en cours</UIRethemedFactions_RoadsOfTheRim.rows.0.format>
+
+  <!-- EN: road crews -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <UIRethemedFactions_RoadsOfTheRim.rows.1.label>cantonniers</UIRethemedFactions_RoadsOfTheRim.rows.1.label>
+
+  <!-- EN: This faction helped with a road recently, and can't again for a while. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedFactions_RoadsOfTheRim.rows.1.description>Cette faction a récemment aidé à construire une route et ne peut pas recommencer avant un moment.</UIRethemedFactions_RoadsOfTheRim.rows.1.description>
+
+  <!-- EN: In {0} days -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedFactions_RoadsOfTheRim.rows.1.format>Dans {0} jours</UIRethemedFactions_RoadsOfTheRim.rows.1.format>
+
+  <!-- EN: territory -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <UIRethemedFactions_FactionTerritories.label>territoire</UIRethemedFactions_FactionTerritories.label>
+
+  <!-- EN: claimed tiles -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <UIRethemedFactions_FactionTerritories.rows.0.label>cases revendiquées</UIRethemedFactions_FactionTerritories.rows.0.label>
+
+  <!-- EN: The world tiles this faction claims, from Faction Territories and Vassalage. A contested tile counts for each faction claiming it. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedFactions_FactionTerritories.rows.0.description>Les cases du monde que cette faction revendique, d'après Faction Territories and Vassalage. Une case disputée compte pour chaque faction qui la revendique.</UIRethemedFactions_FactionTerritories.rows.0.description>
+
+  <!-- EN: FactionTerritories.TerritoryOwnershipCache:TryGetFactionMapUnsafeForMainThreadOnly.where(Value, factionid) -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <UIRethemedFactions_FactionTerritories.rows.0.value>TODO</UIRethemedFactions_FactionTerritories.rows.0.value>
+
+  <!-- EN: {0} tiles -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedFactions_FactionTerritories.rows.0.format>{0} cases</UIRethemedFactions_FactionTerritories.rows.0.format>
+
+  <!-- EN: vassal outposts -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <UIRethemedFactions_FactionTerritories.rows.1.label>avant-postes vassaux</UIRethemedFactions_FactionTerritories.rows.1.label>
+
+  <!-- EN: Its former settlements that are now your vassal outposts. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedFactions_FactionTerritories.rows.1.description>Ses anciennes implantations devenues vos avant-postes vassaux.</UIRethemedFactions_FactionTerritories.rows.1.description>
+
+  <!-- EN: FactionTerritories.Vassalise.FactionTerritories_VassalOutpost:WorldObjects.where(originalFactionLoadID, factionid) -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <UIRethemedFactions_FactionTerritories.rows.1.value>TODO</UIRethemedFactions_FactionTerritories.rows.1.value>
+
+  <!-- EN: FactionTerritories.Vassalise.FactionTerritories_VassalOutpost:WorldObjects.where(originalFactionLoadID, factionid).join() -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedFactions_FactionTerritories.rows.1.tip>TODO</UIRethemedFactions_FactionTerritories.rows.1.tip>
+
+  <!-- EN: vassalage points -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <UIRethemedFactions_FactionTerritories.rows.2.label>points de vassalité</UIRethemedFactions_FactionTerritories.rows.2.label>
+
+  <!-- EN: Points your vassals of this faction have built up to spend. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedFactions_FactionTerritories.rows.2.description>Les points que vos vassaux issus de cette faction ont accumulés et que vous pouvez dépenser.</UIRethemedFactions_FactionTerritories.rows.2.description>
+
+</LanguageData>

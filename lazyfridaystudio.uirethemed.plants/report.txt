@@ -1,0 +1,107 @@
+﻿Mod : [LFS] UI Rethemed - Plants [lazyfridaystudio.uirethemed.plants]  — version jeu 1.7
+Entrées defs : 57, Keyed : 590
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : [LFS] UI Rethemed - Notifications, Dubs Mint Menus, Vanilla Events Expanded, Vanilla Factions Expanded - Settlers, Vanilla Cooking Expanded, Vanilla Plants Expanded, Vanilla Cooking Expanded - Sushi, Vanilla Brewing Expanded, Vanilla Plants Expanded - Succulents, Vanilla Brewing Expanded - Coffees and Teas, Vanilla Ideology Expanded - Memes and Structures, Vanilla Ideology Expanded - Dryads, Vanilla Plants Expanded - More Plants, Vanilla Factions Expanded - Classical, Vanilla Plants Expanded - Mushrooms, Vanilla Factions Expanded - Medieval 2, Vanilla Landmarks Expanded, Vanilla Plants Expanded - Flowers, Vanilla Gravship Expanded - Chapter 1, Medieval Overhaul, ReGrowth 2, ReGrowth: Boiling, Alpha Biomes, FEB's Biopunk Livestock, Vanilla Expanded Framework
+Note : Defs du mod : 57 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 5 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    34  UIRethemed.Core.ModThemeDef
+    16  UIRethemed.Plants.PlantKindDef
+     2  MainButtonDef
+     2  UIRethemed.Notifications.CalendarSourceDef
+     2  UIRethemed.Plants.ZoneSwitchesDef
+     1  UIRethemed.Core.UIModOverrideDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/JoyGiverDef[defName="RG_BatheJoyGiver"]/baseChance
+  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_SmartFarming
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_PerspectiveOres
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_MakeCamp
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_WeatherStates
+  ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/Beauty
+  ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/BeautyOutdoors
+  ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_SnowOnWalls
+  ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_Puddles
+  ReGrowth 2/TundraCotton_MO.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Chemfuel_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Component_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ChemfuelMilkable.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ClothChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_LeatherChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MealRetexture.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MetalChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_NoFuelForTorches.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveExostrider.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveHornets.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveJunk.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_SlopDispenser.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_VanillaMineables.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_WoodChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/SetName_Ideology_Buildings.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Schematics.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  ReGrowth: Boiling/Slider-Patches.xml: ReGrowthCore.PatchOperationMigrateSlider
+  ReGrowth: Boiling/Slider-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ReGrowthCore.FogMoteSettingsDef[defName="RG_BoilingSmoke"]/sizeMultiplier
+  ReGrowth: Boiling/Slider-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ReGrowthCore.FogMoteSettingsDef[defName="RG_BoilingSmoke"]/spawnRateMultiplier
+
+== Types de def introuvables (DLL absente ?) ==
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.BiomeTempDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishableTerrainDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+
+== Champs ignorés : utilisés comme identifiant par le code (comparés, clé de dictionnaire, clé Keyed...) ==
+   Une traduction casserait la recherche (cas Facial Animation RightEyeLabel). Une traduction déjà saisie passe en OBSOLETE.
+       2  UIRethemed.Core.UIModOverrideDef.owner  [compare : UIRethemed.Core.UIModOverrides::Apply]  ex. owner = UI Rethemed - Plants
+
+== Champs texte non marqués ignorés (top 40) ==
+      24  ModThemeColor.key
+      24  ModThemeColor.color
+      18  ModThemeColor.group
+      16  PlantKindDef.icon
+      16  PlantKindDef.colorKey
+      15  PlantKindDef.plants
+       6  ModThemePattern.key
+       6  ModThemePattern.group
+       2  MainButtonDef.iconPath
+       2  ModThemeDef.mod
+       2  ModThemeDef.icon
+       2  ModThemeColor.description
+       2  SecondHarvestDef.harvest
+       2  SecondHarvestDef.count
+       1  CalendarSourceDef.icon
+       1  CalendarDates.list
+       1  CalendarDates.tick
+       1  CalendarDates.label
+       1  CalendarDates.detail
+       1  CalendarDates.target
+       1  CalendarDates.click
+       1  CalendarDates.icon
+       1  CalendarLinkDef.open
+       1  CalendarLinkDef.canOpen
+       1  UIModOverrideDef.harmonyId
+       1  UIModOverrideDef.setting
+       1  UIModOverrideDef.methods
+       1  ZoneSwitchesDef.active
+       1  ZoneSwitchesDef.harvestingActive
+       1  SecondHarvestDef.random
+       1  SecondHarvestDef.anyOf
+
+== Avertissements ==
+  ParentName introuvable : DBHMosaicBase (def TerrainDef/DankPyon_DBHMosaicClay)
+  ParentName introuvable : BasedWaterTower (def ThingDef/EEG_WaterTowerS)
+  ParentName introuvable : BasedWaterWell (def ThingDef/EGG_AdvancedWell)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_LogBoiler)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_HotWaterTank)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_BurnPit)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_SewageSepticTank)
+  ParentName introuvable : VFEArch_WoodenParquetBase (def TerrainDef/DankPyon_VFEArch_WoodenParquetDarkWood)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/VFEArch_CobblestoneFloorMarble)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/DankPyon_VFEArch_PolishedStoneFloorClay)
+  ParentName introuvable : StoneSlabsBase (def TerrainDef/DankPyon_VFEArch_SlabsClay)
+  ParentName introuvable : FineMetalTileBase (def TerrainDef/DankPyon_VFEArch_FineIronTile)

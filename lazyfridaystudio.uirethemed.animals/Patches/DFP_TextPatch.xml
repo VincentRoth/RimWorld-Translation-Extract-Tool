@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (TextPatches) : éléments de liste sans handle ajoutés par patch, retrouvés par leur texte anglais. {{clé}} = traduction de Keyed\DFP_TextPatch.xml, remplacée par Sync-Translations.ps1. -->
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/PawnColumnDef[defName=&quot;AnimalTraits_SpareTraits&quot;]//li[normalize-space(title)=&quot;Spare or cull&quot;]/title</xpath>
+    <value><title>{{DFP_TP_3e54f3_db931721e2}}</title></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/PawnColumnDef[defName=&quot;AnimalTraits_SpareTraits&quot;]//li[normalize-space(tip)=&quot;A green shield for an animal its traits keep from auto-slaughter, a red mark for one its traits mark for culling. Pick the traits with Spare traits and Cull traits under the filters.&quot;]/tip</xpath>
+    <value><tip>{{DFP_TP_3e54f3_0560b03da3}}</tip></value>
+  </Operation>
+</Patch>

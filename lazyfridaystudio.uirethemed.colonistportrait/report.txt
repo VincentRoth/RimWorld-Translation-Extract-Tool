@@ -1,0 +1,66 @@
+﻿Mod : [LFS] UI Rethemed - Colonist Portrait [lazyfridaystudio.uirethemed.colonistportrait]  — version jeu 1.7
+Entrées defs : 80, Keyed : 573
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Useful Marks, Busywork, Big and Small - Framework
+Note : Defs du mod : 80 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 11 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    69  UIRethemed.Core.ModThemeDef
+     5  UIRethemed.Core.UIModOverrideDef
+     4  UIRethemed.ColonistPortrait.BarPortraitDef
+     2  UIRethemed.ColonistPortrait.RenameTickDef
+
+== Types de def introuvables (DLL absente ?) ==
+  FacialAnimation.SkinTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.EyeballTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.HeadTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.MouthTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.LidTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.BrowTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+
+== Champs ignorés : utilisés comme identifiant par le code (comparés, clé de dictionnaire, clé Keyed...) ==
+   Une traduction casserait la recherche (cas Facial Animation RightEyeLabel). Une traduction déjà saisie passe en OBSOLETE.
+      30  UIRethemed.Core.UIModOverrideDef.owner  [compare : UIRethemed.Core.UIModOverrides::Apply]  ex. owner = UI Rethemed - Colonist Portrait
+
+== Champs texte non marqués ignorés (top 40) ==
+      56  ModThemeColor.key
+      56  ModThemeColor.color
+      38  ModThemeColor.group
+       7  ShownCondition.type
+       5  UIModOverrideDef.harmonyId
+       5  UIModOverrideDef.setting
+       5  UIModOverrideDef.methods
+       5  BarFriendDef.harmonyId
+       5  BarPortraitDef.mod
+       4  BarPortraitDef.when
+       4  BarPortraitDef.follows
+       3  ShownCondition.hediffs
+       2  ModThemeDef.mod
+       2  ModThemeDef.icon
+       2  ModThemePattern.key
+       2  ModThemePattern.group
+       2  BarMarkSourceDef.marks
+       2  BarMarkSourceDef.icon
+       2  BarMarkSourceDef.tip
+       1  BarMarkSourceDef.color
+       1  BarMarkSourceDef.accentIcon
+       1  BarMarkSourceDef.accentColor
+       1  BarMarkSourceDef.tipKeyPrefix
+       1  BarMarkSourceDef.hideWhen
+       1  BarMarkSourceDef.hideValue
+       1  BarMarkSourceDef.quiet
+       1  BarMarkSourceDef.quietTitle
+       1  BarMarkSourceDef.conditions
+       1  BarMarkSourceDef.conditionParam
+       1  BarMarkSourceDef.conditionInverted
+       1  BarMarkSourceDef.doingMark
+       1  RenameTickDef.icon
+       1  RenameTickDef.tipTitleKey
+       1  RenameTickDef.tipKey
+       1  RenameTickDef.isOn
+       1  TitleColorFollowDef.color
+       1  TitleColorFollowDef.shown
+       1  BarPortraitDef.portrait
+       1  BarPortraitDef.showFor
+       1  BarPortraitDef.hideFor

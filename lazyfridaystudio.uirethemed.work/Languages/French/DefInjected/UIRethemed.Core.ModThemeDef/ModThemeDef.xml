@@ -1,0 +1,325 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: work -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <UIRethemedWork_Theme.label>travail</UIRethemedWork_Theme.label>
+
+  <!-- EN: The Work tab: its priority boxes, headings, rows and kinds of colonist, and the patterns on its title bars and slots. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <UIRethemedWork_Theme.description>L'onglet Travail : ses cases de priorité, ses titres, ses lignes et ses types de colons, et les motifs de ses barres de titre et de ses emplacements.</UIRethemedWork_Theme.description>
+
+  <!-- EN: can't do (well) -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <UIRethemedWork_Theme.colors.0.label>fond d'impossible</UIRethemedWork_Theme.colors.0.label>
+
+  <!-- EN: The well behind a job the colonist can't do at all, under its hatching. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedWork_Theme.colors.0.description>Le creux derrière un travail que le colon ne peut pas du tout faire, sous ses hachures.</UIRethemedWork_Theme.colors.0.description>
+
+  <!-- EN: Priority boxes -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <UIRethemedWork_Theme.colors.0.group>Cases de priorité</UIRethemedWork_Theme.colors.0.group>
+
+  <!-- EN: can't do -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <UIRethemedWork_Theme.colors.1.label>impossible</UIRethemedWork_Theme.colors.1.label>
+
+  <!-- EN: The hatching on a job the colonist can't do at all (a trait, their background, their age). -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedWork_Theme.colors.1.description>Les hachures sur un travail que le colon ne peut pas du tout faire (un trait, son passé, son âge).</UIRethemedWork_Theme.colors.1.description>
+
+  <!-- EN: Priority boxes -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <UIRethemedWork_Theme.colors.1.group>Cases de priorité</UIRethemedWork_Theme.colors.1.group>
+
+  <!-- EN: ideoligion won't -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <UIRethemedWork_Theme.colors.2.label>refus d'idéoligion</UIRethemedWork_Theme.colors.2.label>
+
+  <!-- EN: The mark in a box's corner when the colonist's ideoligion holds the job against them. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedWork_Theme.colors.2.description>La marque au coin d'une case quand l'idéoligion du colon réprouve ce travail.</UIRethemedWork_Theme.colors.2.description>
+
+  <!-- EN: Priority boxes -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <UIRethemedWork_Theme.colors.2.group>Cases de priorité</UIRethemedWork_Theme.colors.2.group>
+
+  <!-- EN: body can't -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <UIRethemedWork_Theme.colors.3.label>corps inapte</UIRethemedWork_Theme.colors.3.label>
+
+  <!-- EN: A box's outline when the colonist's body can't do the job just now (no sight, no hands). -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedWork_Theme.colors.3.description>Le contour d'une case quand le corps du colon ne peut pas faire ce travail pour le moment (ni vue, ni mains).</UIRethemedWork_Theme.colors.3.description>
+
+  <!-- EN: Priority boxes -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <UIRethemedWork_Theme.colors.3.group>Cases de priorité</UIRethemedWork_Theme.colors.3.group>
+
+  <!-- EN: very low skill -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <UIRethemedWork_Theme.colors.4.label>compétence très faible</UIRethemedWork_Theme.colors.4.label>
+
+  <!-- EN: A box's outline when the job is on and the colonist's skill at it is 2 or less. Red, as the game's own warning on the box is. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedWork_Theme.colors.4.description>Le contour d'une case quand le travail est activé et que le colon y a une compétence de 2 ou moins. En rouge, comme l'avertissement du jeu sur la case.</UIRethemedWork_Theme.colors.4.description>
+
+  <!-- EN: Priority boxes -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <UIRethemedWork_Theme.colors.4.group>Cases de priorité</UIRethemedWork_Theme.colors.4.group>
+
+  <!-- EN: skill 0 -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <UIRethemedWork_Theme.colors.5.label>compétence 0</UIRethemedWork_Theme.colors.5.label>
+
+  <!-- EN: A box's shade for a colonist with no skill at the job. It's a near-black red, well apart from skill 4's lighter gray, so very low skill shows at a glance, as the gold edge shows high skill. It blends into skill 4's, and is the same whatever the theme. The priority's colour is only on its number. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedWork_Theme.colors.5.description>La teinte d'une case pour un colon sans aucune compétence dans ce travail. C'est un rouge presque noir, bien distinct du gris plus clair de la compétence 4 : une compétence très faible se voit donc d'un coup d'œil, comme le bord doré montre une compétence élevée. Elle se fond dans celle de la compétence 4 et reste la même quel que soit le thème. La couleur de la priorité n'est que sur son nombre.</UIRethemedWork_Theme.colors.5.description>
+
+  <!-- EN: Box shades -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <UIRethemedWork_Theme.colors.5.group>Teintes des cases</UIRethemedWork_Theme.colors.5.group>
+
+  <!-- EN: skill 4 -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <UIRethemedWork_Theme.colors.6.label>compétence 4</UIRethemedWork_Theme.colors.6.label>
+
+  <!-- EN: A box's shade for a colonist with skill 4 at the job, between skill 0's and skill 14's. A job with no skills (hauling, cleaning) is shaded this gray too, so it never looks like low skill. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedWork_Theme.colors.6.description>La teinte d'une case pour un colon de compétence 4 dans ce travail, entre celles des compétences 0 et 14. Un travail sans compétence (transport, nettoyage) a aussi ce gris, pour ne jamais ressembler à une compétence faible.</UIRethemedWork_Theme.colors.6.description>
+
+  <!-- EN: Box shades -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <UIRethemedWork_Theme.colors.6.group>Teintes des cases</UIRethemedWork_Theme.colors.6.group>
+
+  <!-- EN: skill 14 -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <UIRethemedWork_Theme.colors.7.label>compétence 14</UIRethemedWork_Theme.colors.7.label>
+
+  <!-- EN: A box's shade for a colonist with skill 14 at the job, between skill 4's and skill 20's. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedWork_Theme.colors.7.description>La teinte d'une case pour un colon de compétence 14 dans ce travail, entre celles des compétences 4 et 20.</UIRethemedWork_Theme.colors.7.description>
+
+  <!-- EN: Box shades -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <UIRethemedWork_Theme.colors.7.group>Teintes des cases</UIRethemedWork_Theme.colors.7.group>
+
+  <!-- EN: skill 20 -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <UIRethemedWork_Theme.colors.8.label>compétence 20</UIRethemedWork_Theme.colors.8.label>
+
+  <!-- EN: A box's shade for a colonist with skill 20 at the job, warmed as the game's excellent box is, so its gold edge stands out. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedWork_Theme.colors.8.description>La teinte d'une case pour un colon de compétence 20 dans ce travail, réchauffée comme la case excellente du jeu, pour faire ressortir son bord doré.</UIRethemedWork_Theme.colors.8.description>
+
+  <!-- EN: Box shades -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <UIRethemedWork_Theme.colors.8.group>Teintes des cases</UIRethemedWork_Theme.colors.8.group>
+
+  <!-- EN: gold edge -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <UIRethemedWork_Theme.colors.9.label>bord doré</UIRethemedWork_Theme.colors.9.label>
+
+  <!-- EN: The gold a box's edge turns as the colonist's skill rises. It starts at 8, shows clearly by 12 and is all gold from 16, whatever the passion. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedWork_Theme.colors.9.description>L'or que prend le bord d'une case quand la compétence du colon monte. Il commence à 8, se voit nettement à 12 et est complet à partir de 16, quelle que soit la passion.</UIRethemedWork_Theme.colors.9.description>
+
+  <!-- EN: Box shades -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <UIRethemedWork_Theme.colors.9.group>Teintes des cases</UIRethemedWork_Theme.colors.9.group>
+
+  <!-- EN: skill 2 or less -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <UIRethemedWork_Theme.colors.10.label>compétence 2 ou moins</UIRethemedWork_Theme.colors.10.label>
+
+  <!-- EN: A skill's number on a box (the Skill levels switch) at 2 or less, where the game warns the work is very badly done. It blends into the next colour by 5. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedWork_Theme.colors.10.description>Le nombre d'une compétence sur une case (option Niveaux de compétence) à 2 ou moins, où le jeu avertit que le travail est très mal fait. Il se fond dans la couleur suivante vers 5.</UIRethemedWork_Theme.colors.10.description>
+
+  <!-- EN: Skill levels -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <UIRethemedWork_Theme.colors.10.group>Niveaux de compétence</UIRethemedWork_Theme.colors.10.group>
+
+  <!-- EN: skill 5 -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <UIRethemedWork_Theme.colors.11.label>compétence 5</UIRethemedWork_Theme.colors.11.label>
+
+  <!-- EN: A skill's number on a box at 5. It blends into the next colour by 8. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedWork_Theme.colors.11.description>Le nombre d'une compétence sur une case, à 5. Il se fond dans la couleur suivante vers 8.</UIRethemedWork_Theme.colors.11.description>
+
+  <!-- EN: Skill levels -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <UIRethemedWork_Theme.colors.11.group>Niveaux de compétence</UIRethemedWork_Theme.colors.11.group>
+
+  <!-- EN: skill 8 and up -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <UIRethemedWork_Theme.colors.12.label>compétence 8 et plus</UIRethemedWork_Theme.colors.12.label>
+
+  <!-- EN: A skill's number on a box from 8 up. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedWork_Theme.colors.12.description>Le nombre d'une compétence sur une case, à partir de 8.</UIRethemedWork_Theme.colors.12.description>
+
+  <!-- EN: Skill levels -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <UIRethemedWork_Theme.colors.12.group>Niveaux de compétence</UIRethemedWork_Theme.colors.12.group>
+
+  <!-- EN: doing now -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <UIRethemedWork_Theme.colors.13.label>travail en cours</UIRethemedWork_Theme.colors.13.label>
+
+  <!-- EN: The ring round the box of the job the colonist is doing right now, drawn a little lighter so it stands out from the box. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedWork_Theme.colors.13.description>L'anneau autour de la case du travail que fait le colon en ce moment, un peu plus clair pour se détacher de la case.</UIRethemedWork_Theme.colors.13.description>
+
+  <!-- EN: Priority boxes -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <UIRethemedWork_Theme.colors.13.group>Cases de priorité</UIRethemedWork_Theme.colors.13.group>
+
+  <!-- EN: timed hours -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <UIRethemedWork_Theme.colors.14.label>heures réglées</UIRethemedWork_Theme.colors.14.label>
+
+  <!-- EN: The clock on a box, and on a heading, whose job has hours of its own. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedWork_Theme.colors.14.description>L'horloge sur une case, et sur un titre, dont le travail a ses propres heures.</UIRethemedWork_Theme.colors.14.description>
+
+  <!-- EN: Priority boxes -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <UIRethemedWork_Theme.colors.14.group>Cases de priorité</UIRethemedWork_Theme.colors.14.group>
+
+  <!-- EN: someone has it on -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <UIRethemedWork_Theme.colors.15.label>activé par quelqu'un</UIRethemedWork_Theme.colors.15.label>
+
+  <!-- EN: The line under a job's heading while someone who could do it has it on. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedWork_Theme.colors.15.description>La ligne sous le titre d'un travail quand quelqu'un qui peut le faire l'a activé.</UIRethemedWork_Theme.colors.15.description>
+
+  <!-- EN: nobody has it on -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <UIRethemedWork_Theme.colors.16.label>activé par personne</UIRethemedWork_Theme.colors.16.label>
+
+  <!-- EN: The line under a job's heading while nobody who could do it has it on. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedWork_Theme.colors.16.description>La ligne sous le titre d'un travail quand personne parmi ceux qui peuvent le faire ne l'a activé.</UIRethemedWork_Theme.colors.16.description>
+
+  <!-- EN: picked row -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <UIRethemedWork_Theme.colors.17.label>ligne choisie</UIRethemedWork_Theme.colors.17.label>
+
+  <!-- EN: The tint and outline of a colonist's row selected for Batch changes under the list, and the checkbox that selects them. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedWork_Theme.colors.17.description>La teinte et le contour de la ligne d'un colon sélectionné pour Modifications groupées, sous la liste, et la case qui le sélectionne.</UIRethemedWork_Theme.colors.17.description>
+
+  <!-- EN: selected on the map -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <UIRethemedWork_Theme.colors.18.label>sélectionné sur la carte</UIRethemedWork_Theme.colors.18.label>
+
+  <!-- EN: What the row of a colonist selected on the map is lightened towards. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedWork_Theme.colors.18.description>La couleur vers laquelle s'éclaircit la ligne d'un colon sélectionné sur la carte.</UIRethemedWork_Theme.colors.18.description>
+
+  <!-- EN: colonists -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <UIRethemedWork_Theme.colors.19.label>colons</UIRethemedWork_Theme.colors.19.label>
+
+  <!-- EN: Colonists' group in the list, their filter and the slots round their portraits. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedWork_Theme.colors.19.description>Le groupe des colons dans la liste, leur filtre et les emplacements autour de leurs portraits.</UIRethemedWork_Theme.colors.19.description>
+
+  <!-- EN: slaves -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <UIRethemedWork_Theme.colors.20.label>esclaves</UIRethemedWork_Theme.colors.20.label>
+
+  <!-- EN: Slaves' group in the list, their filter and the slots round their portraits. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedWork_Theme.colors.20.description>Le groupe des esclaves dans la liste, leur filtre et les emplacements autour de leurs portraits.</UIRethemedWork_Theme.colors.20.description>
+
+  <!-- EN: guests -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <UIRethemedWork_Theme.colors.21.label>invités</UIRethemedWork_Theme.colors.21.label>
+
+  <!-- EN: Guests' group in the list (refugees and others staying for a quest), their filter and the slots round their portraits. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedWork_Theme.colors.21.description>Le groupe des invités dans la liste (réfugiés et autres personnes présentes pour une quête), leur filtre et les emplacements autour de leurs portraits.</UIRethemedWork_Theme.colors.21.description>
+
+  <!-- EN: prisoners -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <UIRethemedWork_Theme.colors.22.label>prisonniers</UIRethemedWork_Theme.colors.22.label>
+
+  <!-- EN: Prisoners' group in the list, their filter and the slots round their portraits, where a mod puts prisoners to work. Orange, as the game names prisoners. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedWork_Theme.colors.22.description>Le groupe des prisonniers dans la liste, leur filtre et les emplacements autour de leurs portraits, si un mod fait travailler les prisonniers. En orange, comme le jeu nomme les prisonniers.</UIRethemedWork_Theme.colors.22.description>
+
+  <!-- EN: delete -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <UIRethemedWork_Theme.colors.23.label>supprimer</UIRethemedWork_Theme.colors.23.label>
+
+  <!-- EN: The Delete button on a template of your own: red whatever the theme, as it can't be undone. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedWork_Theme.colors.23.description>Le bouton Supprimer d'un de vos modèles : rouge quel que soit le thème, car c'est irréversible.</UIRethemedWork_Theme.colors.23.description>
+
+  <!-- EN: reset -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <UIRethemedWork_Theme.colors.24.label>réinitialiser</UIRethemedWork_Theme.colors.24.label>
+
+  <!-- EN: The Reset button on a template that came with a mod: yellow whatever the theme, as it puts back what you changed. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedWork_Theme.colors.24.description>Le bouton Réinitialiser d'un modèle fourni par un mod : jaune quel que soit le thème, car il annule vos changements.</UIRethemedWork_Theme.colors.24.description>
+
+  <!-- EN: title bar -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <UIRethemedWork_Theme.patterns.0.label>barre de titre</UIRethemedWork_Theme.patterns.0.label>
+
+  <!-- EN: The pattern on the Work tab's title bar. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedWork_Theme.patterns.0.description>Le motif de la barre de titre de l'onglet Travail.</UIRethemedWork_Theme.patterns.0.description>
+
+  <!-- EN: windows -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <UIRethemedWork_Theme.patterns.1.label>fenêtres</UIRethemedWork_Theme.patterns.1.label>
+
+  <!-- EN: The pattern on the title bars of the Work tab's windows: the colonist card, the help, a template's window, the template editor and its icon picker. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedWork_Theme.patterns.1.description>Le motif des barres de titre des fenêtres de l'onglet Travail : la fiche de colon, l'aide, la fenêtre d'un modèle, l'éditeur de modèles et son sélecteur d'icônes.</UIRethemedWork_Theme.patterns.1.description>
+
+  <!-- EN: slots -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <UIRethemedWork_Theme.patterns.2.label>cadres</UIRethemedWork_Theme.patterns.2.label>
+
+  <!-- EN: The pattern behind each colonist's portrait and each group's icon in the table and on the colonist card, and behind the clock on the timed hours strip. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedWork_Theme.patterns.2.description>Le motif derrière le portrait de chaque colon et l'icône de chaque groupe, dans le tableau et sur la fiche de colon, et derrière l'horloge de la bande des heures.</UIRethemedWork_Theme.patterns.2.description>
+
+</LanguageData>

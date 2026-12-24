@@ -1,0 +1,865 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: UI Rethemed - Saves -->
+  <UIRethemedSaves_ModName>UI Rethemed - Saves</UIRethemedSaves_ModName>
+
+  <!-- EN: The save and load windows -->
+  <UIRethemedSaves_WindowPart>Les fenêtres de sauvegarde et de chargement</UIRethemedSaves_WindowPart>
+
+  <!-- EN: The mods mismatch window -->
+  <UIRethemedSaves_MismatchPart>La fenêtre Mods différents</UIRethemedSaves_MismatchPart>
+
+  <!-- EN: The message boxes its windows open -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <UIRethemedSaves_MessagesPart>Les boîtes de message ouvertes par ses fenêtres</UIRethemedSaves_MessagesPart>
+
+  <!-- EN: From RimSaves -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <UIRethemedSaves_CopyTitle>De RimSaves</UIRethemedSaves_CopyTitle>
+
+  <!-- EN: RimSaves' folder holds pictures and notes for {0} saves. Copy them to this mod's own folder so those saves keep them?\n\nThis mod keeps its own from now on, and RimSaves' folder is left as it is. This is asked once here. The mod's settings can ask again. -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedSaves_CopyText>Le dossier de RimSaves contient des images et des notes pour {0} sauvegardes. Les copier dans le dossier de ce mod pour que ces sauvegardes les gardent ?\n\nCe mod garde désormais les siennes, et le dossier de RimSaves n'est pas touché. La question n'est posée qu'une fois ici. Les paramètres du mod permettent de la reposer.</UIRethemedSaves_CopyText>
+
+  <!-- EN: Copy them -->
+  <UIRethemedSaves_CopyYes>Les copier</UIRethemedSaves_CopyYes>
+
+  <!-- EN: Don't copy -->
+  <UIRethemedSaves_CopyNo>Ne pas copier</UIRethemedSaves_CopyNo>
+
+  <!-- EN: Copying RimSaves' pictures and notes -->
+  <UIRethemedSaves_Copying>Copie des images et des notes de RimSaves</UIRethemedSaves_Copying>
+
+  <!-- EN: Copied the pictures and notes of {0} saves from RimSaves. -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedSaves_Copied>Images et notes de {0} sauvegardes copiées depuis RimSaves.</UIRethemedSaves_Copied>
+
+  <!-- EN: Copied the pictures and notes of {0} saves from RimSaves. {1} files couldn't be copied. The log says why. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <UIRethemedSaves_CopiedSome>Images et notes de {0} sauvegardes copiées depuis RimSaves. {1} fichiers n'ont pas pu être copiés. Le journal dit pourquoi.</UIRethemedSaves_CopiedSome>
+
+  <!-- EN: Save game -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <UIRethemedSaves_SaveTitle>Sauvegarder</UIRethemedSaves_SaveTitle>
+
+  <!-- EN: Load game -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <UIRethemedSaves_LoadTitle>Charger</UIRethemedSaves_LoadTitle>
+
+  <!-- EN: Search saves -->
+  <UIRethemedSaves_SearchHint>Rechercher une sauvegarde</UIRethemedSaves_SearchHint>
+
+  <!-- EN: {0} found -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedSaves_Found>{0} trouvé(s)</UIRethemedSaves_Found>
+
+  <!-- EN: Sort by -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vanillatradingexpanded) : à relire -->
+  <UIRethemedSaves_SortBy>Trier par</UIRethemedSaves_SortBy>
+
+  <!-- EN: How the saves are listed. Click a heading over the list to sort by it too. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_SortTip>L'ordre de la liste des sauvegardes. Un clic sur un titre au-dessus de la liste la trie aussi.</UIRethemedSaves_SortTip>
+
+  <!-- EN: Name -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.aquariums) : à relire -->
+  <UIRethemedSaves_SortName>Nom</UIRethemedSaves_SortName>
+
+  <!-- EN: Date -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vanillatradingexpanded) : à relire -->
+  <UIRethemedSaves_SortDate>Date</UIRethemedSaves_SortDate>
+
+  <!-- EN: Size -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.aquariums) : à relire -->
+  <UIRethemedSaves_SortSize>Taille</UIRethemedSaves_SortSize>
+
+  <!-- EN: Categories -->
+  <UIRethemedSaves_Folders>Catégories</UIRethemedSaves_Folders>
+
+  <!-- EN: The category that's open. New saves go in it. Click to open another, or to make, rename or delete one. -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~135 car. (EN: 102) max=135 -->
+  <UIRethemedSaves_FolderButtonTip>La catégorie ouverte. Les nouvelles sauvegardes y vont. Cliquez pour en ouvrir une autre, ou en créer, renommer ou supprimer une.</UIRethemedSaves_FolderButtonTip>
+
+  <!-- EN: Default -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <UIRethemedSaves_DefaultFolder>Par défaut</UIRethemedSaves_DefaultFolder>
+
+  <!-- EN: The Default category is always there. It can't be renamed or deleted. -->
+  <UIRethemedSaves_DefaultStays>La catégorie Par défaut est toujours là. Elle ne peut être ni renommée ni supprimée.</UIRethemedSaves_DefaultStays>
+
+  <!-- EN: New category -->
+  <UIRethemedSaves_NewFolder>Nouvelle catégorie</UIRethemedSaves_NewFolder>
+
+  <!-- EN: Make a category to keep a colony's saves apart from the rest. New saves go in the category that's open. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_NewFolderTip>Crée une catégorie pour séparer les sauvegardes d'une colonie des autres. Les nouvelles sauvegardes vont dans la catégorie ouverte.</UIRethemedSaves_NewFolderTip>
+
+  <!-- EN: Rename category -->
+  <UIRethemedSaves_RenameFolder>Renommer la catégorie</UIRethemedSaves_RenameFolder>
+
+  <!-- EN: Delete category -->
+  <UIRethemedSaves_DeleteFolder>Supprimer la catégorie</UIRethemedSaves_DeleteFolder>
+
+  <!-- EN: Delete this category and every save in it. It asks first. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_DeleteFolderTip>Supprime cette catégorie et toutes ses sauvegardes, après confirmation.</UIRethemedSaves_DeleteFolderTip>
+
+  <!-- EN: Delete the category {0} and the {1} saves in it? This can't be undone. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <UIRethemedSaves_ConfirmDeleteFolder>Supprimer la catégorie {0} et ses {1} sauvegardes ? Cette action est irréversible.</UIRethemedSaves_ConfirmDeleteFolder>
+
+  <!-- EN: Saves -->
+  <UIRethemedSaves_Saves>Sauvegardes</UIRethemedSaves_Saves>
+
+  <!-- EN: {0} saves -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : arandomkiwi.rimsaves) : à relire -->
+  <UIRethemedSaves_SaveCount>{0} sauvegardes</UIRethemedSaves_SaveCount>
+
+  <!-- EN: No saves in this category yet. -->
+  <UIRethemedSaves_NoSaves>Aucune sauvegarde dans cette catégorie pour l'instant.</UIRethemedSaves_NoSaves>
+
+  <!-- EN: No saves match the search. -->
+  <UIRethemedSaves_NoneFound>Aucune sauvegarde ne correspond à la recherche.</UIRethemedSaves_NoneFound>
+
+  <!-- EN: Pick every save shown -->
+  <UIRethemedSaves_PickAll>Choisir toutes les sauvegardes affichées</UIRethemedSaves_PickAll>
+
+  <!-- EN: Unpick them all -->
+  <UIRethemedSaves_PickNone>Tout désélectionner</UIRethemedSaves_PickNone>
+
+  <!-- EN: Pick this save to move or delete it with others -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_PickTip>Choisir cette sauvegarde pour la déplacer ou la supprimer avec d'autres</UIRethemedSaves_PickTip>
+
+  <!-- EN: More -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <UIRethemedSaves_SaveMenu>Plus</UIRethemedSaves_SaveMenu>
+
+  <!-- EN: Up and down pick the save above or below. Loading, Enter loads the picked save. Delete deletes it, and asks first. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_ListKeysTip>Haut et bas choisissent la sauvegarde au-dessus ou en dessous. Au chargement, Entrée charge la sauvegarde choisie. Suppr la supprime, après confirmation.</UIRethemedSaves_ListKeysTip>
+
+  <!-- EN: Rename, copy or move this save, or bring back a backup. Right click the row for the same. Loading, a double click on the row loads it. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_SaveMenuTip>Renomme, copie ou déplace cette sauvegarde, ou récupère une copie de secours. Un clic droit sur la ligne fait de même. Au chargement, un double-clic sur la ligne la charge.</UIRethemedSaves_SaveMenuTip>
+
+  <!-- EN: 1 autosave -->
+  <UIRethemedSaves_OneAutosave>1 sauvegarde auto.</UIRethemedSaves_OneAutosave>
+
+  <!-- EN: {0} autosaves -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedSaves_Autosaves>{0} sauvegardes auto.</UIRethemedSaves_Autosaves>
+
+  <!-- EN: The game's autosaves of this colony. Click to open. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_AutosavesOpenTip>Les sauvegardes automatiques de cette colonie. Cliquez pour déplier.</UIRethemedSaves_AutosavesOpenTip>
+
+  <!-- EN: The game's autosaves of this colony. Click to collapse. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_AutosavesCloseTip>Les sauvegardes automatiques de cette colonie. Cliquez pour replier.</UIRethemedSaves_AutosavesCloseTip>
+
+  <!-- EN: Rename save -->
+  <UIRethemedSaves_RenameSave>Renommer la sauvegarde</UIRethemedSaves_RenameSave>
+
+  <!-- EN: Copy save -->
+  <UIRethemedSaves_CopySave>Copier la sauvegarde</UIRethemedSaves_CopySave>
+
+  <!-- EN: Move to -->
+  <UIRethemedSaves_MoveTo>Déplacer vers</UIRethemedSaves_MoveTo>
+
+  <!-- EN: There's no other category yet. Make one with New category. -->
+  <UIRethemedSaves_NoOtherFolder>Il n'y a pas encore d'autre catégorie. Créez-en une avec Nouvelle catégorie.</UIRethemedSaves_NoOtherFolder>
+
+  <!-- EN: Delete save -->
+  <UIRethemedSaves_DeleteSave>Supprimer la sauvegarde</UIRethemedSaves_DeleteSave>
+
+  <!-- EN: {0} picked -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedSaves_PickedCount>{0} choisi(s)</UIRethemedSaves_PickedCount>
+
+  <!-- EN: Clear -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <UIRethemedSaves_ClearPicks>Effacer</UIRethemedSaves_ClearPicks>
+
+  <!-- EN: Unpick every save. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_ClearPicksTip>Désélectionne toutes les sauvegardes.</UIRethemedSaves_ClearPicksTip>
+
+  <!-- EN: Delete -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <UIRethemedSaves_DeletePicked>Supprimer</UIRethemedSaves_DeletePicked>
+
+  <!-- EN: Delete every picked save. It asks first. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_DeletePickedTip>Supprime toutes les sauvegardes choisies, après confirmation.</UIRethemedSaves_DeletePickedTip>
+
+  <!-- EN: Delete the {0} picked saves? This can't be undone. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedSaves_ConfirmDeletePicked>Supprimer les {0} sauvegardes choisies ? Cette action est irréversible.</UIRethemedSaves_ConfirmDeletePicked>
+
+  <!-- EN: Move every picked save to another category. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_MovePickedTip>Déplace toutes les sauvegardes choisies dans une autre catégorie.</UIRethemedSaves_MovePickedTip>
+
+  <!-- EN: Moved {0} saves to {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <UIRethemedSaves_Moved>{0} sauvegardes déplacées vers {1}.</UIRethemedSaves_Moved>
+
+  <!-- EN: {0} had a name a save there already had, so a number was added to it. -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedSaves_MovedRenamed>{0} portait le nom d'une sauvegarde déjà présente : un numéro y a été ajouté.</UIRethemedSaves_MovedRenamed>
+
+  <!-- EN: Backups -->
+  <UIRethemedSaves_Backups>Copies de secours</UIRethemedSaves_Backups>
+
+  <!-- EN: Bring back this save as it was before it was saved over. It comes back as a new save beside this one. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_BackupsTip>Récupère cette sauvegarde telle qu'elle était avant d'être écrasée. Elle revient sous forme de nouvelle sauvegarde à côté de celle-ci.</UIRethemedSaves_BackupsTip>
+
+  <!-- EN: No backups yet. One is kept each time this save is saved over from the save window. -->
+  <UIRethemedSaves_NoBackups>Aucune copie de secours pour l'instant. Une est gardée chaque fois que cette sauvegarde est écrasée depuis la fenêtre de sauvegarde.</UIRethemedSaves_NoBackups>
+
+  <!-- EN: Bring this back as a new save in the same category. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_RestoreTip>Récupère ceci en nouvelle sauvegarde dans la même catégorie.</UIRethemedSaves_RestoreTip>
+
+  <!-- EN: Brought back as {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedSaves_Restored>Récupérée sous le nom {0}.</UIRethemedSaves_Restored>
+
+  <!-- EN: {0} backup {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <UIRethemedSaves_BackupName>{0} copie {1}</UIRethemedSaves_BackupName>
+
+  <!-- EN: Pick a save to see its colony. -->
+  <UIRethemedSaves_PickASave>Choisissez une sauvegarde pour voir sa colonie.</UIRethemedSaves_PickASave>
+
+  <!-- EN: No colonists noted for this save yet. They show here once it has been loaded or saved again. -->
+  <UIRethemedSaves_NoColonists>Aucun colon noté pour cette sauvegarde pour l'instant. Ils s'afficheront ici une fois qu'elle aura été chargée ou refaite.</UIRethemedSaves_NoColonists>
+
+  <!-- EN: No preview of this save yet. It gets one once it has been loaded or saved again. -->
+  <UIRethemedSaves_NoStagePicture>Aucun aperçu de cette sauvegarde pour l'instant. Elle en aura un une fois chargée ou refaite.</UIRethemedSaves_NoStagePicture>
+
+  <!-- EN: +{0} more -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <UIRethemedSaves_MoreColonists>+{0} de plus</UIRethemedSaves_MoreColonists>
+
+  <!-- EN: Ideoligion -->
+  <!-- Auto (mémoire de traduction, autre mod : kaamalauppias.infocardplus) : à relire -->
+  <UIRethemedSaves_Ideo>Idéoligion</UIRethemedSaves_Ideo>
+
+  <!-- EN: Details -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <UIRethemedSaves_Details>Détails</UIRethemedSaves_Details>
+
+  <!-- EN: Pick a save to see its details. -->
+  <UIRethemedSaves_PickForDetails>Choisissez une sauvegarde pour voir ses détails.</UIRethemedSaves_PickForDetails>
+
+  <!-- EN: No preview -->
+  <UIRethemedSaves_NoPicture>Aucun aperçu</UIRethemedSaves_NoPicture>
+
+  <!-- EN: A small picture of the screen is taken when a game is saved or loaded. Load this save once and it will have one. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_NoPictureTip>Une petite image de l'écran est prise quand une partie est sauvegardée ou chargée. Chargez cette sauvegarde une fois et elle en aura une.</UIRethemedSaves_NoPictureTip>
+
+  <!-- EN: See preview -->
+  <UIRethemedSaves_SeePicture>Voir l'aperçu</UIRethemedSaves_SeePicture>
+
+  <!-- EN: Click to see it bigger. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_SeePictureTip>Cliquez pour l'agrandir.</UIRethemedSaves_SeePictureTip>
+
+  <!-- EN: Save -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <UIRethemedSaves_SaveCard>Enregistrer</UIRethemedSaves_SaveCard>
+
+  <!-- EN: Category -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <UIRethemedSaves_Folder>Catégorie</UIRethemedSaves_Folder>
+
+  <!-- EN: Saved -->
+  <UIRethemedSaves_Saved>Enregistrés</UIRethemedSaves_Saved>
+
+  <!-- EN: Version -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <UIRethemedSaves_Version>Version</UIRethemedSaves_Version>
+
+  <!-- EN: Size -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.aquariums) : à relire -->
+  <UIRethemedSaves_Size>Taille</UIRethemedSaves_Size>
+
+  <!-- EN: Nothing more is known about this save yet. Its colony, storyteller and last events are noted the next time it's saved or loaded. -->
+  <UIRethemedSaves_NoNotes>On n'en sait pas plus sur cette sauvegarde pour l'instant. Sa colonie, son narrateur et ses derniers événements seront notés à la prochaine sauvegarde ou au prochain chargement.</UIRethemedSaves_NoNotes>
+
+  <!-- EN: Colony -->
+  <!-- Auto (mémoire de traduction, autre mod : mrk.dignifieddeparture) : à relire -->
+  <UIRethemedSaves_ColonyCard>Colonie</UIRethemedSaves_ColonyCard>
+
+  <!-- EN: Faction -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <UIRethemedSaves_Faction>Faction</UIRethemedSaves_Faction>
+
+  <!-- EN: Colonists -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <UIRethemedSaves_Colonists>Colons</UIRethemedSaves_Colonists>
+
+  <!-- EN: Colonies -->
+  <UIRethemedSaves_Colonies>Colonies</UIRethemedSaves_Colonies>
+
+  <!-- EN: Wealth -->
+  <UIRethemedSaves_Wealth>Richesse</UIRethemedSaves_Wealth>
+
+  <!-- EN: Date -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vanillatradingexpanded) : à relire -->
+  <UIRethemedSaves_GameDate>Date</UIRethemedSaves_GameDate>
+
+  <!-- EN: Time played -->
+  <UIRethemedSaves_PlayTime>Temps de jeu</UIRethemedSaves_PlayTime>
+
+  <!-- EN: Game -->
+  <!-- Auto (mémoire de traduction, autre mod : astryl.modernnotifications) : à relire -->
+  <UIRethemedSaves_GameCard>Jeu</UIRethemedSaves_GameCard>
+
+  <!-- EN: Storyteller -->
+  <UIRethemedSaves_Storyteller>Narrateur</UIRethemedSaves_Storyteller>
+
+  <!-- EN: Difficulty -->
+  <!-- Auto (mémoire de traduction, autre mod : adamas.hospital) : à relire -->
+  <UIRethemedSaves_Difficulty>Difficulté</UIRethemedSaves_Difficulty>
+
+  <!-- EN: Scenario -->
+  <!-- Auto (mémoire de traduction, autre mod : shunter.xenogermtraderstock) : à relire -->
+  <UIRethemedSaves_Scenario>Scénario</UIRethemedSaves_Scenario>
+
+  <!-- EN: Seed -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <UIRethemedSaves_Seed>Graine</UIRethemedSaves_Seed>
+
+  <!-- EN: Mods -->
+  <!-- Auto (mémoire de traduction, autre mod : ilyvion.loadingprogress) : à relire -->
+  <UIRethemedSaves_Mods>Mods</UIRethemedSaves_Mods>
+
+  <!-- EN: Same as now -->
+  <UIRethemedSaves_ModsSame>Comme maintenant</UIRethemedSaves_ModsSame>
+
+  <!-- EN: Same mods as now -->
+  <UIRethemedSaves_ModsSameRow>Mêmes mods que maintenant</UIRethemedSaves_ModsSameRow>
+
+  <!-- EN: This save was made with the mods running now, in the same order, so it loads without a word about mods. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_ModsSameTip>Cette sauvegarde a été faite avec les mods actifs maintenant, dans le même ordre : elle se charge donc sans aucun message sur les mods.</UIRethemedSaves_ModsSameTip>
+
+  <!-- EN: In the save and running now, but in another place in the order. Most mods don't mind the order, but some must load before or after others. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_MovedChipTip>Dans la sauvegarde et actif maintenant, mais à une autre place dans l'ordre. La plupart des mods n'y sont pas sensibles, mais certains doivent se charger avant ou après d'autres.</UIRethemedSaves_MovedChipTip>
+
+  <!-- EN: This save was made with this mod, but it isn't loaded now. What it added to the game may be lost when the save loads. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_ModMissingTip>Cette sauvegarde a été faite avec ce mod, mais il n'est pas chargé maintenant. Ce qu'il ajoutait au jeu peut être perdu au chargement de la sauvegarde.</UIRethemedSaves_ModMissingTip>
+
+  <!-- EN: This mod is loaded now, but the save was made without it. Most mods can join a game already going, but not all. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_ModAddedTip>Ce mod est chargé maintenant, mais la sauvegarde a été faite sans lui. La plupart des mods peuvent rejoindre une partie en cours, mais pas tous.</UIRethemedSaves_ModAddedTip>
+
+  <!-- EN: +{0} more -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <UIRethemedSaves_MoreMods>+{0} de plus</UIRethemedSaves_MoreMods>
+
+  <!-- EN: {0} saves -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : arandomkiwi.rimsaves) : à relire -->
+  <UIRethemedSaves_HistoryCount>{0} sauvegardes</UIRethemedSaves_HistoryCount>
+
+  <!-- EN: {0} of {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
+  <UIRethemedSaves_HistoryPlace>{0} sur {1}</UIRethemedSaves_HistoryPlace>
+
+  <!-- EN: Click to pick this save. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_HistoryPickTip>Cliquez pour choisir cette sauvegarde.</UIRethemedSaves_HistoryPickTip>
+
+  <!-- EN: Last events -->
+  <UIRethemedSaves_EventsCard>Derniers événements</UIRethemedSaves_EventsCard>
+
+  <!-- EN: Show files -->
+  <UIRethemedSaves_ShowFiles>Voir les fichiers</UIRethemedSaves_ShowFiles>
+
+  <!-- EN: Open the game's saves folder on your computer. There, a save in a category is named after its category, then #§#, then its own name. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_ShowFilesTip>Ouvre le dossier des sauvegardes du jeu sur votre ordinateur. Une sauvegarde dans une catégorie y porte le nom de celle-ci, puis #§#, puis son propre nom.</UIRethemedSaves_ShowFilesTip>
+
+  <!-- EN: Name -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.aquariums) : à relire -->
+  <UIRethemedSaves_NameHint>Nom</UIRethemedSaves_NameHint>
+
+  <!-- EN: Pick a save to load. -->
+  <UIRethemedSaves_PickToLoad>Choisissez une sauvegarde à charger.</UIRethemedSaves_PickToLoad>
+
+  <!-- EN: {0} saves, {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <UIRethemedSaves_CountNote>{0} sauvegardes, {1}</UIRethemedSaves_CountNote>
+
+  <!-- EN: {0} picked, {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <UIRethemedSaves_PickedNote>{0} choisies, {1}</UIRethemedSaves_PickedNote>
+
+  <!-- EN: The category needs a name. -->
+  <UIRethemedSaves_NeedFolderName>La catégorie doit avoir un nom.</UIRethemedSaves_NeedFolderName>
+
+  <!-- EN: A category's name can be {0} letters long at most. -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedSaves_FolderNameLong>Le nom d'une catégorie ne peut pas dépasser {0} caractères.</UIRethemedSaves_FolderNameLong>
+
+  <!-- EN: There's already a category called {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedSaves_FolderExists>Il y a déjà une catégorie nommée {0}.</UIRethemedSaves_FolderExists>
+
+  <!-- EN: A save's name can be {0} letters long at most. -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedSaves_SaveNameLong>Le nom d'une sauvegarde ne peut pas dépasser {0} caractères.</UIRethemedSaves_SaveNameLong>
+
+  <!-- EN: There's already a save called {0} in this category. -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedSaves_SaveExists>Il y a déjà une sauvegarde nommée {0} dans cette catégorie.</UIRethemedSaves_SaveExists>
+
+  <!-- EN: That name has letters a file name can't have. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <UIRethemedSaves_NameBadLetters>Ce nom contient des caractères interdits dans un nom de fichier.</UIRethemedSaves_NameBadLetters>
+
+  <!-- EN: That couldn't be done on the disk. The log says why. -->
+  <UIRethemedSaves_Problem>L'opération n'a pas pu se faire sur le disque. Le journal dit pourquoi.</UIRethemedSaves_Problem>
+
+  <!-- EN: The game can't be saved right now. -->
+  <UIRethemedSaves_CantSaveNow>La partie ne peut pas être sauvegardée pour le moment.</UIRethemedSaves_CantSaveNow>
+
+  <!-- EN: The game couldn't be saved, so it wasn't quit. The log says why. -->
+  <UIRethemedSaves_SaveAndQuitFailed>La partie n'a pas pu être sauvegardée : le jeu n'a donc pas été quitté. Le journal dit pourquoi.</UIRethemedSaves_SaveAndQuitFailed>
+
+  <!-- EN: Saves under the name typed, then quits. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_SaveAndQuitTip>Sauvegarde sous le nom saisi, puis quitte.</UIRethemedSaves_SaveAndQuitTip>
+
+  <!-- EN: There's no quicksave in this category to load. -->
+  <UIRethemedSaves_NoQuicksave>Il n'y a aucune sauvegarde rapide à charger dans cette catégorie.</UIRethemedSaves_NoQuicksave>
+
+  <!-- EN: Quickload is off in commitment mode. -->
+  <UIRethemedSaves_NoQuickloadCommitment>Le chargement rapide est désactivé en mode Engagement.</UIRethemedSaves_NoQuickloadCommitment>
+
+  <!-- EN: Moved mods -->
+  <UIRethemedSaves_MovedMods>Mods déplacés</UIRethemedSaves_MovedMods>
+
+  <!-- EN: Unchanged mods -->
+  <UIRethemedSaves_UnchangedMods>Mods inchangés</UIRethemedSaves_UnchangedMods>
+
+  <!-- EN: Running now, but the save was made without them. Most mods can join a game already going, but not all. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_AddedColumnTip>Actifs maintenant, mais la sauvegarde a été faite sans eux. La plupart des mods peuvent rejoindre une partie en cours, mais pas tous.</UIRethemedSaves_AddedColumnTip>
+
+  <!-- EN: The save was made with them, but they aren't running now. What they added to the game may be lost when the save loads. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_MissingColumnTip>La sauvegarde a été faite avec eux, mais ils ne sont pas actifs maintenant. Ce qu'ils ajoutaient au jeu peut être perdu au chargement de la sauvegarde.</UIRethemedSaves_MissingColumnTip>
+
+  <!-- EN: In the save and running now, but in another place in the order. Each one's tip says where it was. Most mods don't mind the order, but some must load before or after others. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_MovedColumnTip>Dans la sauvegarde et actifs maintenant, mais à une autre place dans l'ordre. L'infobulle de chacun dit où il était. La plupart des mods n'y sont pas sensibles, mais certains doivent se charger avant ou après d'autres.</UIRethemedSaves_MovedColumnTip>
+
+  <!-- EN: In the save and running now, in the same order as the save had them. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_UnchangedColumnTip>Dans la sauvegarde et actifs maintenant, dans le même ordre que dans la sauvegarde.</UIRethemedSaves_UnchangedColumnTip>
+
+  <!-- EN: This mod is in another place in the order than when the save was made. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_ModMovedTip>Ce mod est à une autre place dans l'ordre que lors de la sauvegarde.</UIRethemedSaves_ModMovedTip>
+
+  <!-- EN: It was {0} in the save, after {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <UIRethemedSaves_MovedWas>Il était {0} dans la sauvegarde, après {1}.</UIRethemedSaves_MovedWas>
+
+  <!-- EN: It was first in the save. -->
+  <UIRethemedSaves_MovedWasFirst>Il était premier dans la sauvegarde.</UIRethemedSaves_MovedWasFirst>
+
+  <!-- EN: It's {0} now, after {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <UIRethemedSaves_MovedNow>Il est {0} maintenant, après {1}.</UIRethemedSaves_MovedNow>
+
+  <!-- EN: It's first now. -->
+  <UIRethemedSaves_MovedNowFirst>Il est premier maintenant.</UIRethemedSaves_MovedNowFirst>
+
+  <!-- EN: It's installed but turned off. {0} turns it back on. -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedSaves_ModInstalled>Il est installé mais désactivé. {0} le réactive.</UIRethemedSaves_ModInstalled>
+
+  <!-- EN: It isn't installed, so it can't be turned back on until it is. -->
+  <UIRethemedSaves_ModNotInstalled>Il n'est pas installé : il ne pourra être réactivé qu'une fois installé.</UIRethemedSaves_ModNotInstalled>
+
+  <!-- EN: Close this and don't load the save. Escape does the same. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_GoBackTip>Ferme cette fenêtre sans charger la sauvegarde. Échap fait de même.</UIRethemedSaves_GoBackTip>
+
+  <!-- EN: Save the mods running now as a mod list, to load again from the game's mod manager. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_SaveModListTip>Enregistre les mods actifs maintenant dans une liste de mods, à recharger depuis le gestionnaire de mods du jeu.</UIRethemedSaves_SaveModListTip>
+
+  <!-- EN: Turn on the save's mods in the save's order and restart the game with them. It asks first. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_LoadSaveModsTip>Active les mods de la sauvegarde dans son ordre et redémarre le jeu avec eux, après confirmation.</UIRethemedSaves_LoadSaveModsTip>
+
+  <!-- EN: Load the save with the mods running now. Enter does the same. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_LoadAnywayTip>Charge la sauvegarde avec les mods actifs maintenant. Entrée fait de même.</UIRethemedSaves_LoadAnywayTip>
+
+  <!-- EN: On -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <UIRethemedSaves_Settings_On>Activé</UIRethemedSaves_Settings_On>
+
+  <!-- EN: Off -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <UIRethemedSaves_Settings_Off>Désactivé</UIRethemedSaves_Settings_Off>
+
+  <!-- EN: Themed save windows -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_Windows>Fenêtres de sauvegarde du thème</UIRethemedSaves_Settings_Windows>
+
+  <!-- EN: Draw the game's save and load windows in the theme, with categories, search and details. Off, they're the game's own, and categories, quicksaves and pictures still work. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_Settings_WindowsTip>Dessine aux couleurs du thème les fenêtres de sauvegarde et de chargement du jeu, avec catégories, recherche et détails. Désactivé, ce sont celles du jeu ; les catégories, sauvegardes rapides et images fonctionnent toujours.</UIRethemedSaves_Settings_WindowsTip>
+
+  <!-- EN: These mods also patch the save and load windows, so what they add there may not show in the themed windows. {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedSaves_Settings_OtherMods>Ces mods modifient aussi les fenêtres de sauvegarde et de chargement : ce qu'ils y ajoutent peut ne pas s'afficher dans celles du thème. {0}</UIRethemedSaves_Settings_OtherMods>
+
+  <!-- EN: Themed mods mismatch -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_Mismatch>Mods différents du thème</UIRethemedSaves_Settings_Mismatch>
+
+  <!-- EN: Draw the window the game shows before loading a save made with other mods in the theme, with the mods that moved in a column of their own. Off, it's the game's own. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_Settings_MismatchTip>Dessine aux couleurs du thème la fenêtre que le jeu affiche avant de charger une sauvegarde faite avec d'autres mods, avec les mods déplacés dans leur propre colonne. Désactivé, c'est celle du jeu.</UIRethemedSaves_Settings_MismatchTip>
+
+  <!-- EN: These mods also patch the mods mismatch window, so what they add there may not show in the themed window. {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedSaves_Settings_MismatchOtherMods>Ces mods modifient aussi la fenêtre Mods différents : ce qu'ils y ajoutent peut ne pas s'afficher dans celle du thème. {0}</UIRethemedSaves_Settings_MismatchOtherMods>
+
+  <!-- EN: Window -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_WindowCard>Fenêtre</UIRethemedSaves_Settings_WindowCard>
+
+  <!-- EN: What the save and load windows show. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_WindowHint>Ce que montrent les fenêtres de sauvegarde et de chargement.</UIRethemedSaves_Settings_WindowHint>
+
+  <!-- EN: Save details -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_Details>Détails des sauvegardes</UIRethemedSaves_Settings_Details>
+
+  <!-- EN: Show the picked save's details on the right, with its preview over them while its colonists are on the stage. Off, the stage takes the room. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_Settings_DetailsTip>Affiche à droite les détails de la sauvegarde choisie, surmontés de son aperçu quand ses colons sont sur la scène. Désactivé, la scène prend la place.</UIRethemedSaves_Settings_DetailsTip>
+
+  <!-- EN: Save previews -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_Pictures>Aperçus des sauvegardes</UIRethemedSaves_Settings_Pictures>
+
+  <!-- EN: Take a small square picture of the screen each time a game is saved or loaded, about 35 KB, to show with the save. Windows are left out of it. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_Settings_PicturesTip>Prend une petite image carrée de l'écran chaque fois qu'une partie est sauvegardée ou chargée, environ 35 Ko, à montrer avec la sauvegarde. Les fenêtres n'y figurent pas.</UIRethemedSaves_Settings_PicturesTip>
+
+  <!-- EN: Colonists on the stage -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_StageColonists>Colons sur la scène</UIRethemedSaves_Settings_StageColonists>
+
+  <!-- EN: Show the save's colonists in the middle of the window, as the game drew them when it was saved, so faces, bodies and clothes from your mods show too. Their pictures, a few hundred KB a save, are kept beside your saves, never in them. Off, the middle shows the save's preview instead. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_Settings_StageColonistsTip>Affiche les colons de la sauvegarde au milieu de la fenêtre, tels que le jeu les dessinait lors de la sauvegarde : les visages, corps et vêtements de vos mods s'affichent donc aussi. Leurs images, quelques centaines de Ko par sauvegarde, sont gardées à côté de vos sauvegardes, jamais dedans. Désactivé, le milieu montre l'aperçu de la sauvegarde.</UIRethemedSaves_Settings_StageColonistsTip>
+
+  <!-- EN: Idle colonists -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_Idle>Colons animés</UIRethemedSaves_Settings_Idle>
+
+  <!-- EN: The colonists in the middle of the window breathe and look around now and then. They stand still while animations are off in UI Rethemed - Core. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_Settings_IdleTip>Les colons au milieu de la fenêtre respirent et regardent de temps en temps autour d'eux. Ils restent immobiles si les animations sont désactivées dans UI Rethemed - Core.</UIRethemedSaves_Settings_IdleTip>
+
+  <!-- EN: Fold autosaves -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_FoldAutosaves>Replier les sauvegardes auto.</UIRethemedSaves_Settings_FoldAutosaves>
+
+  <!-- EN: Lists each autosave under the save of its colony. They stay folded until opened. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_Settings_FoldAutosavesTip>Liste chaque sauvegarde automatique sous la sauvegarde de sa colonie. Elles restent repliées tant que vous ne les ouvrez pas.</UIRethemedSaves_Settings_FoldAutosavesTip>
+
+  <!-- EN: Type to search -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_FocusSearch>Taper pour chercher</UIRethemedSaves_Settings_FocusSearch>
+
+  <!-- EN: The load window opens with the search ready to type in. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_Settings_FocusSearchTip>La fenêtre de chargement s'ouvre avec la recherche prête à la saisie.</UIRethemedSaves_Settings_FocusSearchTip>
+
+  <!-- EN: New save names -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_UniqueSaves>Nouveaux noms de sauvegarde</UIRethemedSaves_Settings_UniqueSaves>
+
+  <!-- EN: The save window suggests a name no save has yet, so saving never replaces an old save. Off, as in the game, it suggests the colony's own save and saving replaces it. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_Settings_UniqueSavesTip>La fenêtre de sauvegarde propose un nom qu'aucune sauvegarde ne porte : sauvegarder ne remplace donc jamais une ancienne sauvegarde. Désactivé, elle propose comme le jeu la sauvegarde de la colonie, et la remplace.</UIRethemedSaves_Settings_UniqueSavesTip>
+
+  <!-- EN: Autosaves -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_AutosavesCard>Sauvegardes automatiques</UIRethemedSaves_Settings_AutosavesCard>
+
+  <!-- EN: How often the game autosaves and how many it keeps are in the game's own options. Autosaves go in the category that's open. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_AutosavesHint>La fréquence des sauvegardes automatiques et le nombre gardé se règlent dans les options du jeu. Elles vont dans la catégorie ouverte.</UIRethemedSaves_Settings_AutosavesHint>
+
+  <!-- EN: No autosaves -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_NoAutosaves>Pas de sauvegarde automatique</UIRethemedSaves_Settings_NoAutosaves>
+
+  <!-- EN: Turn the game's autosaves off. Quicksaves and saves made on events still happen. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_Settings_NoAutosavesTip>Désactive les sauvegardes automatiques du jeu. Les sauvegardes rapides et celles faites sur événement ont toujours lieu.</UIRethemedSaves_Settings_NoAutosavesTip>
+
+  <!-- EN: Backups -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_BackupsCard>Copies de secours</UIRethemedSaves_Settings_BackupsCard>
+
+  <!-- EN: Saving over a save from the save window keeps the old one, to bring back from the save's menu. Quicksaves, autosaves and event saves take turns on purpose, so they aren't kept. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_BackupsHint>Écraser une sauvegarde depuis la fenêtre de sauvegarde garde l'ancienne, à récupérer depuis le menu de la sauvegarde. Les sauvegardes rapides, automatiques et sur événement se relaient à dessein : elles ne sont donc pas gardées.</UIRethemedSaves_Settings_BackupsHint>
+
+  <!-- EN: Keep backups -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_Backups>Garder des copies de secours</UIRethemedSaves_Settings_Backups>
+
+  <!-- EN: Before a save is saved over, keep a copy of it with its preview and notes. Its menu brings the copy back as a new save. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_Settings_BackupsTip>Avant qu'une sauvegarde soit écrasée, en garde une copie avec son aperçu et ses notes. Son menu récupère la copie en nouvelle sauvegarde.</UIRethemedSaves_Settings_BackupsTip>
+
+  <!-- EN: Backups kept -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_BackupsKept>Copies gardées</UIRethemedSaves_Settings_BackupsKept>
+
+  <!-- EN: How many backups of each save are kept. Past that, the oldest is deleted. Deleting a save deletes its backups too. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_Settings_BackupsKeptTip>Le nombre de copies de secours gardées par sauvegarde. Au-delà, la plus ancienne est supprimée. Supprimer une sauvegarde supprime aussi ses copies.</UIRethemedSaves_Settings_BackupsKeptTip>
+
+  <!-- EN: RimSaves -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_RimSavesCard>RimSaves</UIRethemedSaves_Settings_RimSavesCard>
+
+  <!-- EN: {0} saves to copy -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedSaves_Settings_RimSavesCount>{0} sauvegardes à copier</UIRethemedSaves_Settings_RimSavesCount>
+
+  <!-- EN: RimSaves' folder still holds previews and notes this mod hasn't copied. They show only once copied over. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_RimSavesHint>Le dossier de RimSaves contient encore des aperçus et des notes que ce mod n'a pas copiés. Ils ne s'affichent qu'une fois copiés.</UIRethemedSaves_Settings_RimSavesHint>
+
+  <!-- EN: Copy from RimSaves -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_CopyRimSaves>Copier depuis RimSaves</UIRethemedSaves_Settings_CopyRimSaves>
+
+  <!-- EN: Asks again whether to copy RimSaves' previews and notes to this mod's folder. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_Settings_CopyRimSavesTip>Demande de nouveau s'il faut copier les aperçus et les notes de RimSaves dans le dossier de ce mod.</UIRethemedSaves_Settings_CopyRimSavesTip>
+
+  <!-- EN: Quicksaves -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : arandomkiwi.rimsaves) : à relire -->
+  <UIRethemedSaves_Settings_QuicksavesCard>Sauvegardes rapides</UIRethemedSaves_Settings_QuicksavesCard>
+
+  <!-- EN: A key to save at once and another to load the newest quicksave in the open category. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_QuicksavesHint>Une touche pour sauvegarder aussitôt et une autre pour charger la dernière sauvegarde rapide de la catégorie ouverte.</UIRethemedSaves_Settings_QuicksavesHint>
+
+  <!-- EN: Quicksave keys -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_Keys>Touches de sauvegarde rapide</UIRethemedSaves_Settings_Keys>
+
+  <!-- EN: The first key quicksaves and the second quickloads. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_Settings_KeysTip>La première touche fait une sauvegarde rapide et la seconde la charge.</UIRethemedSaves_Settings_KeysTip>
+
+  <!-- EN: Ctrl+Home and Ctrl+End -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_KeysHomeEnd>Ctrl + Début et Ctrl + Fin</UIRethemedSaves_Settings_KeysHomeEnd>
+
+  <!-- EN: F5 and F9 -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_KeysF5F9>F5 et F9</UIRethemedSaves_Settings_KeysF5F9>
+
+  <!-- EN: Off -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <UIRethemedSaves_Settings_KeysOff>Désactivé</UIRethemedSaves_Settings_KeysOff>
+
+  <!-- EN: Saved message -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <UIRethemedSaves_Settings_Messages>Message de sauvegarde</UIRethemedSaves_Settings_Messages>
+
+  <!-- EN: Say so at the top of the screen when a quicksave is made, as a save from the window does. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_Settings_MessagesTip>L'annonce en haut de l'écran quand une sauvegarde rapide est faite, comme une sauvegarde depuis la fenêtre.</UIRethemedSaves_Settings_MessagesTip>
+
+  <!-- EN: Quicksave slots -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_Slots>Emplacements de sauvegarde rapide</UIRethemedSaves_Settings_Slots>
+
+  <!-- EN: Quicksaves take turns in a few slots, Quicksave1, Quicksave2 and on, so the last few are kept. Off, each quicksave replaces the last. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_Settings_SlotsTip>Les sauvegardes rapides se relaient dans quelques emplacements, Quicksave1, Quicksave2 et ainsi de suite, pour garder les dernières. Désactivé, chacune remplace la précédente.</UIRethemedSaves_Settings_SlotsTip>
+
+  <!-- EN: Slots -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : petetimessix.simplesidearms) : à relire -->
+  <UIRethemedSaves_Settings_SlotCount>Emplacements</UIRethemedSaves_Settings_SlotCount>
+
+  <!-- EN: How many quicksaves are kept before the oldest is replaced. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_Settings_SlotCountTip>Le nombre de sauvegardes rapides gardées avant que la plus ancienne soit remplacée.</UIRethemedSaves_Settings_SlotCountTip>
+
+  <!-- EN: Keep every quicksave -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_UniqueQuicksaves>Garder toutes les sauvegardes rapides</UIRethemedSaves_Settings_UniqueQuicksaves>
+
+  <!-- EN: Each quicksave gets a name of its own and none is replaced. Saves made on events are kept the same way. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_Settings_UniqueQuicksavesTip>Chaque sauvegarde rapide a son propre nom et aucune n'est remplacée. Les sauvegardes sur événement sont gardées de la même façon.</UIRethemedSaves_Settings_UniqueQuicksavesTip>
+
+  <!-- EN: Save and quit -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_SaveAndQuit>Sauvegarder et quitter</UIRethemedSaves_Settings_SaveAndQuit>
+
+  <!-- EN: A button beside Save that saves, then quits. UI Rethemed - Main Bar can add them to the game's menu too. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_Settings_SaveAndQuitTip>Un bouton à côté de Sauvegarder qui sauvegarde, puis quitte. UI Rethemed - Main Bar peut aussi les ajouter au menu du jeu.</UIRethemedSaves_Settings_SaveAndQuitTip>
+
+  <!-- EN: To the desktop -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_QuitToDesktop>Vers le bureau</UIRethemedSaves_Settings_QuitToDesktop>
+
+  <!-- EN: To the main menu -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_QuitToMainMenu>Vers le menu principal</UIRethemedSaves_Settings_QuitToMainMenu>
+
+  <!-- EN: Event saves -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_EventsCard>Sauvegardes sur événement</UIRethemedSaves_Settings_EventsCard>
+
+  <!-- EN: A quicksave made as a big event's letter comes, so there's a save from just before it. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_EventsHint>Une sauvegarde rapide faite à l'arrivée de la lettre d'un grand événement, pour en avoir une juste avant.</UIRethemedSaves_Settings_EventsHint>
+
+  <!-- EN: Bad events -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.chesterchoose) : à relire -->
+  <UIRethemedSaves_Settings_BadEvents>Événements négatifs</UIRethemedSaves_Settings_BadEvents>
+
+  <!-- EN: Save as a bad event's letter comes, for each event ticked in Bad events saved. These saves are called BadEvent. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_Settings_BadEventsTip>Sauvegarde à l'arrivée de la lettre d'un mauvais événement, pour chacun de ceux cochés dans Mauvais événements sauvegardés. Ces sauvegardes s'appellent BadEvent.</UIRethemedSaves_Settings_BadEventsTip>
+
+  <!-- EN: Bad kept -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_BadKept>Mauvais gardés</UIRethemedSaves_Settings_BadKept>
+
+  <!-- EN: Good events -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_GoodEvents>Bons événements</UIRethemedSaves_Settings_GoodEvents>
+
+  <!-- EN: Save as a good event's letter comes, for each event ticked in Good events saved. These saves are called GoodEvent. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_Settings_GoodEventsTip>Sauvegarde à l'arrivée de la lettre d'un bon événement, pour chacun de ceux cochés dans Bons événements sauvegardés. Ces sauvegardes s'appellent GoodEvent.</UIRethemedSaves_Settings_GoodEventsTip>
+
+  <!-- EN: Good kept -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_GoodKept>Bons gardés</UIRethemedSaves_Settings_GoodKept>
+
+  <!-- EN: How many of these saves are kept in each category. Past that, the oldest is deleted. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_Settings_KeptTip>Le nombre de ces sauvegardes gardées dans chaque catégorie. Au-delà, la plus ancienne est supprimée.</UIRethemedSaves_Settings_KeptTip>
+
+  <!-- EN: All -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <UIRethemedSaves_Settings_KeepAll>Tout</UIRethemedSaves_Settings_KeepAll>
+
+  <!-- EN: Name after letter -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_EventNames>Nommer d'après la lettre</UIRethemedSaves_Settings_EventNames>
+
+  <!-- EN: Add the letter's title to the save's name, so you can tell which event it was from. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_Settings_EventNamesTip>Ajoute le titre de la lettre au nom de la sauvegarde, pour savoir de quel événement elle vient.</UIRethemedSaves_Settings_EventNamesTip>
+
+  <!-- EN: Least gap -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_EventGap>Écart minimal</UIRethemedSaves_Settings_EventGap>
+
+  <!-- EN: The fewest seconds between two event saves of a kind, so a burst of letters makes one save. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedSaves_Settings_EventGapTip>Le nombre minimal de secondes entre deux sauvegardes sur événement du même type, pour qu'une salve de lettres n'en fasse qu'une.</UIRethemedSaves_Settings_EventGapTip>
+
+  <!-- EN: {0} seconds -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : zipender.shadowslavepsycasts) : à relire -->
+  <UIRethemedSaves_Settings_Seconds>{0} secondes</UIRethemedSaves_Settings_Seconds>
+
+  <!-- EN: Bad events saved -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_BadListCard>Mauvais événements sauvegardés</UIRethemedSaves_Settings_BadListCard>
+
+  <!-- EN: Tick the bad events that make a save, or a whole group at once. Other mods' events are here too, some once they've first happened. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_BadListHint>Cochez les mauvais événements qui déclenchent une sauvegarde, ou tout un groupe d'un coup. Ceux d'autres mods sont ici aussi, certains après s'être produits une première fois.</UIRethemedSaves_Settings_BadListHint>
+
+  <!-- EN: bad events -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_BadListName>mauvais événements</UIRethemedSaves_Settings_BadListName>
+
+  <!-- EN: Good events saved -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_GoodListCard>Bons événements sauvegardés</UIRethemedSaves_Settings_GoodListCard>
+
+  <!-- EN: Tick the good events that make a save, or a whole group at once. Other mods' events are here too, some once they've first happened. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_GoodListHint>Cochez les bons événements qui déclenchent une sauvegarde, ou tout un groupe d'un coup. Ceux d'autres mods sont ici aussi, certains après s'être produits une première fois.</UIRethemedSaves_Settings_GoodListHint>
+
+  <!-- EN: good events -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedSaves_Settings_GoodListName>bons événements</UIRethemedSaves_Settings_GoodListName>
+
+  <!-- EN: An incident, from {0}. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedSaves_Settings_IncidentFrom>Un incident, de {0}.</UIRethemedSaves_Settings_IncidentFrom>
+
+  <!-- EN: An interaction, from {0}. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedSaves_Settings_InteractionFrom>Une interaction, de {0}.</UIRethemedSaves_Settings_InteractionFrom>
+
+  <!-- EN: Events from {0} that no other group takes. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedSaves_Settings_ModGroup>Les événements de {0} qui n'entrent dans aucun autre groupe.</UIRethemedSaves_Settings_ModGroup>
+
+</LanguageData>

@@ -1,0 +1,431 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: UI Rethemed - Quests -->
+  <UIRethemedQuests_ModName>UI Rethemed - Quests</UIRethemedQuests_ModName>
+
+  <!-- EN: The Quests tab -->
+  <UIRethemedQuests_TabPart>L'onglet Quêtes</UIRethemedQuests_TabPart>
+
+  <!-- EN: The reward preferences window -->
+  <UIRethemedQuests_RewardPrefsPart>La fenêtre des préférences de récompense</UIRethemedQuests_RewardPrefsPart>
+
+  <!-- EN: Size the Quests tab and its panels, and choose which parts are themed. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_OpenSettingsTip>Dimensionnez l'onglet Quêtes et ses panneaux, et choisissez les éléments aux couleurs du thème.</UIRethemedQuests_OpenSettingsTip>
+
+  <!-- EN: Themed parts -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedQuests_Settings_Parts>Éléments aux couleurs du thème</UIRethemedQuests_Settings_Parts>
+
+  <!-- EN: Untick a part to use the vanilla one. The Quests tab's own options only show while it's themed. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedQuests_Settings_PartsHint>Décochez un élément pour utiliser celui du jeu. Les options propres à l'onglet Quêtes ne s'affichent que s'il est aux couleurs du thème.</UIRethemedQuests_Settings_PartsHint>
+
+  <!-- EN: {0} of {1} themed -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <UIRethemedQuests_Settings_PartsSummary>{0} sur {1} aux couleurs du thème</UIRethemedQuests_Settings_PartsSummary>
+
+  <!-- EN: Window -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedQuests_Settings_Window>Fenêtre</UIRethemedQuests_Settings_Window>
+
+  <!-- EN: Reset window size -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : mrk.spellbook) : à relire -->
+  <UIRethemedQuests_Settings_ResetSize>Rétablir la taille de la fenêtre</UIRethemedQuests_Settings_ResetSize>
+
+  <!-- EN: Puts the Quests tab back to its usual width and height, not fit to the screen. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_Settings_ResetSizeTip>Remet l'onglet Quêtes à sa largeur et à sa hauteur habituelles, sans l'ajuster à l'écran.</UIRethemedQuests_Settings_ResetSizeTip>
+
+  <!-- EN: The Quests tab is already its usual size. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedQuests_Settings_ResetSizeNothing>L'onglet Quêtes a déjà sa taille habituelle.</UIRethemedQuests_Settings_ResetSizeNothing>
+
+  <!-- EN: Put the Quests tab back to its usual size? The width and height you set will be lost. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <UIRethemedQuests_Settings_ResetSizeConfirm>Remettre l'onglet Quêtes à sa taille habituelle ? La largeur et la hauteur que vous avez réglées seront perdues.</UIRethemedQuests_Settings_ResetSizeConfirm>
+
+  <!-- EN: quest list -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedQuests_Settings_ListName>liste des quêtes</UIRethemedQuests_Settings_ListName>
+
+  <!-- EN: details -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedQuests_Settings_DetailsName>détails</UIRethemedQuests_Settings_DetailsName>
+
+  <!-- EN: Quests tab -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedQuests_Settings_QuestsTab>Onglet Quêtes</UIRethemedQuests_Settings_QuestsTab>
+
+  <!-- EN: Replaces the Quests tab with a bigger themed window: every quest with its stage, factions, challenge and time at a glance, sorting and search, and details on the quest picked in tidy cards. Untick to get vanilla's tab back. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_Settings_QuestsTabTip>Remplace l'onglet Quêtes par une fenêtre du thème plus grande : toutes les quêtes avec leur étape, leurs factions, leur difficulté et leur temps d'un coup d'œil, un tri et une recherche, et les détails de la quête choisie en cartes ordonnées. Décochez pour revenir à l'onglet du jeu.</UIRethemedQuests_Settings_QuestsTabTip>
+
+  <!-- EN: Reward preferences -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedQuests_Settings_RewardPrefs>Préférences de récompense</UIRethemedQuests_Settings_RewardPrefs>
+
+  <!-- EN: Restyles the reward preferences window to match: one row per faction with goodwill and honor as switches side by side, and a click on a column's heading to switch it for every faction. Untick to get vanilla's window back. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_Settings_RewardPrefsTip>Redessine de même la fenêtre des préférences de récompense : une ligne par faction, avec la bonne entente et l'honneur en boutons côte à côte, et un clic sur le titre d'une colonne pour la régler pour toutes les factions. Décochez pour revenir à la fenêtre du jeu.</UIRethemedQuests_Settings_RewardPrefsTip>
+
+  <!-- EN: Quests -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.pacingmanager) : à relire -->
+  <UIRethemedQuests_Title>Quêtes</UIRethemedQuests_Title>
+
+  <!-- EN: Search quests, factions, colonists... -->
+  <UIRethemedQuests_SearchHint>Rechercher quêtes, factions, colons...</UIRethemedQuests_SearchHint>
+
+  <!-- EN: {0} found -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedQuests_SearchFound>{0} trouvé(s)</UIRethemedQuests_SearchFound>
+
+  <!-- EN: Quests on offer: accept one before its offer runs out, or dismiss it. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_Page_AvailableTip>Les quêtes proposées : acceptez-en une avant l'expiration de son offre, ou écartez-la.</UIRethemedQuests_Page_AvailableTip>
+
+  <!-- EN: Quests you've accepted that are still under way. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_Page_ActiveTip>Les quêtes acceptées toujours en cours.</UIRethemedQuests_Page_ActiveTip>
+
+  <!-- EN: Finished quests, and quests you dismissed. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_Page_HistoricalTip>Les quêtes terminées, et celles que vous avez écartées.</UIRethemedQuests_Page_HistoricalTip>
+
+  <!-- EN: Needs seeing to -->
+  <UIRethemedQuests_Sum_Soon>À traiter</UIRethemedQuests_Sum_Soon>
+
+  <!-- EN: Offers that run out, or deadlines on quests under way that come up, within a day. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_Sum_SoonTip>Les offres qui expirent, ou les échéances de quêtes en cours, d'ici un jour.</UIRethemedQuests_Sum_SoonTip>
+
+  <!-- EN: Quests that ended in success. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_Sum_SucceededTip>Les quêtes terminées par un succès.</UIRethemedQuests_Sum_SucceededTip>
+
+  <!-- EN: Quests that ended in failure. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_Sum_FailedTip>Les quêtes terminées par un échec.</UIRethemedQuests_Sum_FailedTip>
+
+  <!-- EN: Offers that ran out before anyone accepted them. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_Sum_ExpiredTip>Les offres expirées avant d'être acceptées.</UIRethemedQuests_Sum_ExpiredTip>
+
+  <!-- EN: {0} isn't in any list right now. -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedQuests_NotListed>{0} n'est dans aucune liste pour le moment.</UIRethemedQuests_NotListed>
+
+  <!-- EN: Choose which kinds of reward quests should offer you. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_RewardPrefsTip>Choisit les types de récompense que doivent vous proposer les quêtes.</UIRethemedQuests_RewardPrefsTip>
+
+  <!-- EN: On offer -->
+  <UIRethemedQuests_Stage_Offered>Proposée</UIRethemedQuests_Stage_Offered>
+
+  <!-- EN: Offered and waiting for you to accept it. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_Stage_OfferedTip>Proposée, en attente de votre accord.</UIRethemedQuests_Stage_OfferedTip>
+
+  <!-- EN: Under way -->
+  <UIRethemedQuests_Stage_UnderWay>En cours</UIRethemedQuests_Stage_UnderWay>
+
+  <!-- EN: Accepted and still going. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_Stage_UnderWayTip>Acceptée et toujours en cours.</UIRethemedQuests_Stage_UnderWayTip>
+
+  <!-- EN: Succeeded -->
+  <UIRethemedQuests_Stage_Succeeded>Réussie</UIRethemedQuests_Stage_Succeeded>
+
+  <!-- EN: Ended in success. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_Stage_SucceededTip>Terminée par un succès.</UIRethemedQuests_Stage_SucceededTip>
+
+  <!-- EN: Failed -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <UIRethemedQuests_Stage_Failed>Échouée</UIRethemedQuests_Stage_Failed>
+
+  <!-- EN: Ended in failure. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_Stage_FailedTip>Terminée par un échec.</UIRethemedQuests_Stage_FailedTip>
+
+  <!-- EN: Offer expired -->
+  <UIRethemedQuests_Stage_Expired>Offre expirée</UIRethemedQuests_Stage_Expired>
+
+  <!-- EN: The offer ran out before anyone accepted it. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_Stage_ExpiredTip>L'offre a expiré avant d'être acceptée.</UIRethemedQuests_Stage_ExpiredTip>
+
+  <!-- EN: Ended -->
+  <UIRethemedQuests_Stage_Ended>Terminée</UIRethemedQuests_Stage_Ended>
+
+  <!-- EN: Over, with no clear success or failure. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_Stage_EndedTip>Finie, sans succès ni échec clair.</UIRethemedQuests_Stage_EndedTip>
+
+  <!-- EN: Cancelled -->
+  <!-- Auto (mémoire de traduction, autre mod : hellrevenger.quickarea) : à relire -->
+  <UIRethemedQuests_Stage_Invalid>Annulée</UIRethemedQuests_Stage_Invalid>
+
+  <!-- EN: Ended because it could no longer go on. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_Stage_InvalidTip>Terminée parce qu'elle ne pouvait plus continuer.</UIRethemedQuests_Stage_InvalidTip>
+
+  <!-- EN: Dismissed -->
+  <UIRethemedQuests_Stage_Dismissed>Écartée</UIRethemedQuests_Stage_Dismissed>
+
+  <!-- EN: Dismissed to the history. It still runs as usual; bring it back with the eye button. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_Stage_DismissedTip>Écartée vers l'historique. Elle suit son cours ; faites-la revenir avec le bouton œil.</UIRethemedQuests_Stage_DismissedTip>
+
+  <!-- EN: Charity -->
+  <UIRethemedQuests_Charity>Charité</UIRethemedQuests_Charity>
+
+  <!-- EN: Challenge rating: {0} of 4 stars. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedQuests_RatingTip>Difficulté : {0} étoiles sur 4.</UIRethemedQuests_RatingTip>
+
+  <!-- EN: Challenge rating -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <UIRethemedQuests_RatingTitle>Difficulté</UIRethemedQuests_RatingTitle>
+
+  <!-- EN: Normal -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <UIRethemedQuests_Rating_1>Normal</UIRethemedQuests_Rating_1>
+
+  <!-- EN: Hard -->
+  <UIRethemedQuests_Rating_2>Difficile</UIRethemedQuests_Rating_2>
+
+  <!-- EN: Extreme -->
+  <!-- Auto (mémoire de traduction, autre mod : weilbyte.snapout) : à relire -->
+  <UIRethemedQuests_Rating_3>Extrême</UIRethemedQuests_Rating_3>
+
+  <!-- EN: Ultimate -->
+  <UIRethemedQuests_Rating_4>Ultime</UIRethemedQuests_Rating_4>
+
+  <!-- EN: {0} quests -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedQuests_QuestCount>{0} quêtes</UIRethemedQuests_QuestCount>
+
+  <!-- EN: Showing {0} of {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <UIRethemedQuests_ShownOf>{0} affichées sur {1}</UIRethemedQuests_ShownOf>
+
+  <!-- EN: Vanilla's dev "Show all": lists hidden quests too. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_ShowAllTip>Le « Show all » de développement du jeu : liste aussi les quêtes cachées.</UIRethemedQuests_ShowAllTip>
+
+  <!-- EN: No quests match the search. -->
+  <UIRethemedQuests_NoneFound>Aucune quête ne correspond à la recherche.</UIRethemedQuests_NoneFound>
+
+  <!-- EN: No quests on offer right now. -->
+  <UIRethemedQuests_None_Available>Aucune quête proposée pour le moment.</UIRethemedQuests_None_Available>
+
+  <!-- EN: No quests under way. -->
+  <UIRethemedQuests_None_Active>Aucune quête en cours.</UIRethemedQuests_None_Active>
+
+  <!-- EN: No finished quests yet. -->
+  <UIRethemedQuests_None_Historical>Aucune quête terminée pour l'instant.</UIRethemedQuests_None_Historical>
+
+  <!-- EN: Click to sort by this, again to reverse, and again for the usual order. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_SortTip>Cliquez pour trier selon cela, de nouveau pour inverser, puis encore pour l'ordre habituel.</UIRethemedQuests_SortTip>
+
+  <!-- EN: Quest -->
+  <!-- Auto (mémoire de traduction, autre mod : telardo.romanceontherim) : à relire -->
+  <UIRethemedQuests_Col_Quest>Quête</UIRethemedQuests_Col_Quest>
+
+  <!-- EN: The quest, in the colour of where it stands, with what it's worth, who took it on or how it ended under its name. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_Col_QuestTip>La quête, à la couleur de son état, avec sous son nom ce qu'elle vaut, qui l'a acceptée ou comment elle s'est terminée.</UIRethemedQuests_Col_QuestTip>
+
+  <!-- EN: Factions -->
+  <!-- Auto (mémoire de traduction, autre mod : tlupatac.vveraid) : à relire -->
+  <UIRethemedQuests_Col_Factions>Factions</UIRethemedQuests_Col_Factions>
+
+  <!-- EN: The factions the quest involves. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_Col_FactionsTip>Les factions concernées par la quête.</UIRethemedQuests_Col_FactionsTip>
+
+  <!-- EN: Rating -->
+  <UIRethemedQuests_Col_Rating>Difficulté</UIRethemedQuests_Col_Rating>
+
+  <!-- EN: How challenging the quest is, from one star to four. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_Col_RatingTip>La difficulté de la quête, d'une à quatre étoiles.</UIRethemedQuests_Col_RatingTip>
+
+  <!-- EN: Time -->
+  <UIRethemedQuests_Col_Time>Temps</UIRethemedQuests_Col_Time>
+
+  <!-- EN: How long until the offer runs out. The bar under it runs down with the time left. -->
+  <UIRethemedQuests_Col_TimeTip_Available>Combien de temps avant l'expiration de l'offre. La barre en dessous se vide avec le temps restant.</UIRethemedQuests_Col_TimeTip_Available>
+
+  <!-- EN: How long until its deadline, in red, or how long ago it was accepted. -->
+  <UIRethemedQuests_Col_TimeTip_Active>Combien de temps avant son échéance, en rouge, ou depuis son acceptation.</UIRethemedQuests_Col_TimeTip_Active>
+
+  <!-- EN: How long ago the quest ended. -->
+  <UIRethemedQuests_Col_TimeTip_Historical>Depuis combien de temps la quête est terminée.</UIRethemedQuests_Col_TimeTip_Historical>
+
+  <!-- EN: Rewards worth {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedQuests_RewardWorth>Récompenses d'une valeur de {0}</UIRethemedQuests_RewardWorth>
+
+  <!-- EN: Rewards worth up to {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedQuests_RewardUpTo>Récompenses d'une valeur allant jusqu'à {0}</UIRethemedQuests_RewardUpTo>
+
+  <!-- EN: Accepted by {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedQuests_AcceptedBy>Acceptée par {0}</UIRethemedQuests_AcceptedBy>
+
+  <!-- EN: Delete {0} finished -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedQuests_DeleteFinished>Supprimer {0} terminées</UIRethemedQuests_DeleteFinished>
+
+  <!-- EN: Delete finished quests -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <UIRethemedQuests_DeleteFinished_Title>Supprimer les quêtes terminées</UIRethemedQuests_DeleteFinished_Title>
+
+  <!-- EN: Delete all {0} finished quests from the history at once. Dismissed quests that are still running stay.\n\nShift-click to skip the confirmation. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedQuests_DeleteFinished_Tip>Supprime de l'historique les {0} quêtes terminées d'un coup. Les quêtes écartées toujours en cours restent.\n\nMaj + clic pour passer la confirmation.</UIRethemedQuests_DeleteFinished_Tip>
+
+  <!-- EN: Delete the {0} finished quests the search found. The rest of the history and dismissed quests that are still running stay.\n\nShift-click to skip the confirmation. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedQuests_DeleteFinished_FoundTip>Supprime les {0} quêtes terminées trouvées par la recherche. Le reste de l'historique et les quêtes écartées toujours en cours restent.\n\nMaj + clic pour passer la confirmation.</UIRethemedQuests_DeleteFinished_FoundTip>
+
+  <!-- EN: There are no finished quests here to delete. Dismissed quests that are still running can only be brought back. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_DeleteFinished_NoneTip>Il n'y a ici aucune quête terminée à supprimer. Les quêtes écartées toujours en cours peuvent seulement être rétablies.</UIRethemedQuests_DeleteFinished_NoneTip>
+
+  <!-- EN: Delete {0} finished quests from the history? They can't be brought back. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedQuests_DeleteFinished_Confirm>Supprimer {0} quêtes terminées de l'historique ? Elles ne pourront pas être récupérées.</UIRethemedQuests_DeleteFinished_Confirm>
+
+  <!-- EN: Details -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <UIRethemedQuests_Details>Détails</UIRethemedQuests_Details>
+
+  <!-- EN: Accept the quest. If it needs one of your colonists to take it on, you'll pick who. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_AcceptTip>Accepte la quête. Si un de vos colons doit s'en charger, vous choisirez lequel.</UIRethemedQuests_AcceptTip>
+
+  <!-- EN: Offer runs out in -->
+  <UIRethemedQuests_OfferExpires>L'offre expire dans</UIRethemedQuests_OfferExpires>
+
+  <!-- EN: Appeared -->
+  <UIRethemedQuests_Appeared>Apparue</UIRethemedQuests_Appeared>
+
+  <!-- EN: Accepted -->
+  <UIRethemedQuests_Accepted>Acceptée</UIRethemedQuests_Accepted>
+
+  <!-- EN: {0} ago -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedQuests_Ago>il y a {0}</UIRethemedQuests_Ago>
+
+  <!-- EN: Click to jump to them. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_JumpToAccepterTip>Cliquez pour y aller.</UIRethemedQuests_JumpToAccepterTip>
+
+  <!-- EN: Description -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <UIRethemedQuests_Card_Description>Description</UIRethemedQuests_Card_Description>
+
+  <!-- EN: Reward -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vanillatradingexpanded) : à relire -->
+  <UIRethemedQuests_Card_Reward>Récompense</UIRethemedQuests_Card_Reward>
+
+  <!-- EN: Reward option {0} -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedQuests_RewardOption>Récompense au choix {0}</UIRethemedQuests_RewardOption>
+
+  <!-- EN: What everything in this reward is worth, in silver. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_RewardValueTip>La valeur en argent de tout ce que contient cette récompense.</UIRethemedQuests_RewardValueTip>
+
+  <!-- EN: Accept for this reward -->
+  <UIRethemedQuests_AcceptForThis>Accepter pour cette récompense</UIRethemedQuests_AcceptForThis>
+
+  <!-- EN: Joins -->
+  <UIRethemedQuests_RewardJoins>Rejoint la colonie</UIRethemedQuests_RewardJoins>
+
+  <!-- EN: Where -->
+  <!-- Auto (mémoire de traduction, autre mod : mlie.recipeicons) : à relire -->
+  <UIRethemedQuests_Card_Where>Où</UIRethemedQuests_Card_Where>
+
+  <!-- EN: Jump -->
+  <UIRethemedQuests_Jump>Y aller</UIRethemedQuests_Jump>
+
+  <!-- EN: Click to select them all on the map. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_SelectTip>Cliquez pour les sélectionner tous sur la carte.</UIRethemedQuests_SelectTip>
+
+  <!-- EN: Factions -->
+  <!-- Auto (mémoire de traduction, autre mod : tlupatac.vveraid) : à relire -->
+  <UIRethemedQuests_Card_Factions>Factions</UIRethemedQuests_Card_Factions>
+
+  <!-- EN: Related -->
+  <UIRethemedQuests_Card_Links>Liée</UIRethemedQuests_Card_Links>
+
+  <!-- EN: Click to open this quest. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_OpenQuestTip>Cliquez pour ouvrir cette quête.</UIRethemedQuests_OpenQuestTip>
+
+  <!-- EN: Factions -->
+  <!-- Auto (mémoire de traduction, autre mod : tlupatac.vveraid) : à relire -->
+  <UIRethemedQuests_Rewards_Factions>Factions</UIRethemedQuests_Rewards_Factions>
+
+  <!-- EN: {0} factions -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedQuests_Rewards_Count>{0} factions</UIRethemedQuests_Rewards_Count>
+
+  <!-- EN: Faction -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <UIRethemedQuests_Rewards_Col_Faction>Faction</UIRethemedQuests_Rewards_Col_Faction>
+
+  <!-- EN: Goodwill -->
+  <!-- Auto (mémoire de traduction, autre mod : azravos.factioncustomizer) : à relire -->
+  <UIRethemedQuests_Rewards_Col_Goodwill>Bonne entente</UIRethemedQuests_Rewards_Col_Goodwill>
+
+  <!-- EN: Whether quests from each faction may offer goodwill with them as a reward. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_Rewards_Col_GoodwillTip>Si les quêtes de chaque faction peuvent proposer sa bonne entente en récompense.</UIRethemedQuests_Rewards_Col_GoodwillTip>
+
+  <!-- EN: Honor -->
+  <!-- Auto (mémoire de traduction, autre mod : segaswolf.pawneditor.fork) : à relire -->
+  <UIRethemedQuests_Rewards_Col_Honor>Honneur</UIRethemedQuests_Rewards_Col_Honor>
+
+  <!-- EN: Whether quests from factions with royal titles may offer honor as a reward. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_Rewards_Col_HonorTip>Si les quêtes des factions à titres royaux peuvent proposer de l'honneur en récompense.</UIRethemedQuests_Rewards_Col_HonorTip>
+
+  <!-- EN: Standing -->
+  <UIRethemedQuests_Rewards_Col_Standing>Rapports</UIRethemedQuests_Rewards_Col_Standing>
+
+  <!-- EN: Click to want this from every faction. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_Rewards_AllTip>Cliquez pour l'accepter de toutes les factions.</UIRethemedQuests_Rewards_AllTip>
+
+  <!-- EN: Click to want this from no faction. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_Rewards_NoneTip>Cliquez pour ne l'accepter d'aucune faction.</UIRethemedQuests_Rewards_NoneTip>
+
+  <!-- EN: Wanted -->
+  <UIRethemedQuests_Rewards_Wanted>Souhaité</UIRethemedQuests_Rewards_Wanted>
+
+  <!-- EN: Not wanted -->
+  <UIRethemedQuests_Rewards_NotWanted>Non souhaité</UIRethemedQuests_Rewards_NotWanted>
+
+</LanguageData>

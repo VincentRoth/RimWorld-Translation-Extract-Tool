@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (TextPatches) : éléments de liste sans handle ajoutés par patch, retrouvés par leur texte anglais. {{clé}} = traduction de Keyed\DFP_TextPatch.xml, remplacée par Sync-Translations.ps1. -->
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/InteractionDef[defName=&quot;TameAttempt&quot;]//li[normalize-space(label)=&quot;tamed&quot;]/label</xpath>
+    <value><label>{{DFP_TP_a782bd_fcd72563a5}}</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/InteractionDef[defName=&quot;RecruitAttempt&quot;]//li[normalize-space(label)=&quot;recruited&quot;]/label</xpath>
+    <value><label>{{DFP_TP_c19e62_c49f87c986}}</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/InteractionDef[defName=&quot;RomanceAttempt&quot;]//li[normalize-space(label)=&quot;new lovers&quot;]/label</xpath>
+    <value><label>{{DFP_TP_b5e851_b7fc7829ac}}</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/InteractionDef[defName=&quot;EnslaveAttempt&quot;]//li[normalize-space(label)=&quot;enslaved&quot;]/label</xpath>
+    <value><label>{{DFP_TP_ec3400_ae48ad2aae}}</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/InteractionDef[defName=&quot;ConvertIdeoAttempt&quot;]//li[normalize-space(label)=&quot;converted&quot;]/label</xpath>
+    <value><label>{{DFP_TP_df716d_b4ea7415c2}}</label></value>
+  </Operation>
+</Patch>

@@ -1,0 +1,1064 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: UI Rethemed - Colonist Card -->
+  <UIRethemedColonistCard_ModName>UI Rethemed - Colonist Card</UIRethemedColonistCard_ModName>
+
+  <!-- EN: Colonist card -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedColonistCard_Settings_Card>Fiche de colon</UIRethemedColonistCard_Settings_Card>
+
+  <!-- EN: The inspect pane in the bottom-left corner, for colonists and anything else you select, built like the Inspector Tabs windows above it: the name on a dark title bar with the green honeycomb and a settings gear; the pawn's portrait beside tags for gender, age and faction and what the pawn is doing; the bars as readouts with an icon square like the Gear tab's; and the rest of the info as a list. Buttons, bars and info other mods add to it are kept and themed with it. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_Settings_CardTip>Le panneau d'inspection en bas à gauche, pour les colons et toute autre sélection, bâti comme les fenêtres d'Inspector Tabs au-dessus : le nom sur une barre de titre sombre avec le nid d'abeille vert et un engrenage ; le portrait à côté des étiquettes de genre, d'âge et de faction et de l'activité du personnage ; les barres en indicateurs avec un carré d'icône comme dans l'onglet Matériel ; et le reste en liste. Les boutons, les barres et les informations ajoutés par d'autres mods sont conservés et prennent les couleurs du thème.</UIRethemedColonistCard_Settings_CardTip>
+
+  <!-- EN: Portrait from {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_Settings_ModPortrait>Portrait de {0}</UIRethemedColonistCard_Settings_ModPortrait>
+
+  <!-- EN: Show {0}'s portrait in the card's slot in place of the game's, and leave out the one {0} draws beside the card. Pawns it has no portrait for keep the game's. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_Settings_ModPortraitTip>Affiche le portrait de {0} dans l'emplacement de la fiche au lieu de celui du jeu, et retire celui que {0} dessine à côté. Les personnages pour lesquels ce mod n'a pas de portrait gardent celui du jeu.</UIRethemedColonistCard_Settings_ModPortraitTip>
+
+  <!-- EN: Marks from {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_Settings_ModMarks>Marques de {0}</UIRethemedColonistCard_Settings_ModMarks>
+
+  <!-- EN: Show the marks {0} gives a pawn down the sides of the card's portrait, after any guilty mark. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_Settings_ModMarksTip>Affiche sur les côtés du portrait les marques que {0} donne à un personnage, après une éventuelle marque de culpabilité.</UIRethemedColonistCard_Settings_ModMarksTip>
+
+  <!-- EN: Right click from {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_Settings_ModClick>Clic droit de {0}</UIRethemedColonistCard_Settings_ModClick>
+
+  <!-- EN: Right click the card's portrait to {0}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_Settings_ModClickTip>Clic droit sur le portrait de la fiche pour {0}.</UIRethemedColonistCard_Settings_ModClickTip>
+
+  <!-- EN: Right click to {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_PortraitClick>Clic droit pour {0}.</UIRethemedColonistCard_PortraitClick>
+
+  <!-- EN: Level -->
+  <!-- Auto (mémoire de traduction, autre mod : astryl.psycasts) : à relire -->
+  <UIRethemedColonistCard_Glance_Level>Niveau</UIRethemedColonistCard_Glance_Level>
+
+  <!-- EN: Idle -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <UIRethemedColonistCard_Idle>Inactif</UIRethemedColonistCard_Idle>
+
+  <!-- EN: Card layouts -->
+  <UIRethemedColonistCard_Page_Layouts>Disposition des cartes</UIRethemedColonistCard_Page_Layouts>
+
+  <!-- EN: What each kind of card shows, row by row. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_Page_LayoutsTip>Ce que montre chaque type de carte, ligne par ligne.</UIRethemedColonistCard_Page_LayoutsTip>
+
+  <!-- EN: Tabs -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsmintmenus) : à relire -->
+  <UIRethemedColonistCard_Page_Tabs>Onglets</UIRethemedColonistCard_Page_Tabs>
+
+  <!-- EN: The order of the tab buttons above the card ({0}). -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_Page_TabsTip>L'ordre des boutons d'onglets au-dessus de la fiche ({0}).</UIRethemedColonistCard_Page_TabsTip>
+
+  <!-- EN: your order -->
+  <UIRethemedColonistCard_TabOrder_Yours>votre ordre</UIRethemedColonistCard_TabOrder_Yours>
+
+  <!-- EN: the game's order -->
+  <UIRethemedColonistCard_TabOrder_Games>l'ordre du jeu</UIRethemedColonistCard_TabOrder_Games>
+
+  <!-- EN: Pick what's selected, then drag its tabs along the row to put them in your order. Every selection follows the same order: a tab moved here keeps its place on anything else that has it. The eye on a tab's row hides it from the row above the card. -->
+  <UIRethemedColonistCard_TabOrder_Hint>Choisissez ce qui est sélectionné, puis faites glisser ses onglets le long de la rangée pour les ordonner. Toutes les sélections suivent le même ordre : un onglet déplacé ici garde sa place partout où il existe. L'œil sur la ligne d'un onglet le masque de la rangée au-dessus de la fiche.</UIRethemedColonistCard_TabOrder_Hint>
+
+  <!-- EN: Width -->
+  <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
+  <UIRethemedColonistCard_TabOrder_Width>Largeur</UIRethemedColonistCard_TabOrder_Width>
+
+  <!-- EN: Game's -->
+  <UIRethemedColonistCard_TabOrder_WidthGame>Celle du jeu</UIRethemedColonistCard_TabOrder_WidthGame>
+
+  <!-- EN: Each tab at the game's width, narrowed only where they wouldn't fit the card. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_TabOrder_WidthGameTip>Chaque onglet a la largeur du jeu, réduite seulement s'ils ne tiennent pas sur la fiche.</UIRethemedColonistCard_TabOrder_WidthGameTip>
+
+  <!-- EN: Fill the card -->
+  <UIRethemedColonistCard_TabOrder_WidthFill>Remplir la fiche</UIRethemedColonistCard_TabOrder_WidthFill>
+
+  <!-- EN: The tabs share the card's whole width between them, end to end. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_TabOrder_WidthFillTip>Les onglets se partagent toute la largeur de la fiche, d'un bout à l'autre.</UIRethemedColonistCard_TabOrder_WidthFillTip>
+
+  <!-- EN: Line up -->
+  <UIRethemedColonistCard_TabOrder_Align>Alignement</UIRethemedColonistCard_TabOrder_Align>
+
+  <!-- EN: Left -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <UIRethemedColonistCard_TabOrder_AlignLeft>Gauche</UIRethemedColonistCard_TabOrder_AlignLeft>
+
+  <!-- EN: Right -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <UIRethemedColonistCard_TabOrder_AlignRight>Droite</UIRethemedColonistCard_TabOrder_AlignRight>
+
+  <!-- EN: Which selection's tabs to show and arrange. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_TabOrder_PickTip>La sélection dont les onglets sont à afficher et à ordonner.</UIRethemedColonistCard_TabOrder_PickTip>
+
+  <!-- EN: {0} (and {1} more) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <UIRethemedColonistCard_TabOrder_SetMore>{0} (et {1} de plus)</UIRethemedColonistCard_TabOrder_SetMore>
+
+  <!-- EN: The card -->
+  <UIRethemedColonistCard_TabOrder_PreviewCard>La fiche</UIRethemedColonistCard_TabOrder_PreviewCard>
+
+  <!-- EN: Left to right ({0}) -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <UIRethemedColonistCard_TabOrder_ListHeader>De gauche à droite ({0})</UIRethemedColonistCard_TabOrder_ListHeader>
+
+  <!-- EN: From {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : shea.vanillaoutpostsexpandedqol) : à relire -->
+  <UIRethemedColonistCard_TabOrder_FromMod>Source : {0}</UIRethemedColonistCard_TabOrder_FromMod>
+
+  <!-- EN: Game's order -->
+  <UIRethemedColonistCard_TabOrder_Reset>Ordre du jeu</UIRethemedColonistCard_TabOrder_Reset>
+
+  <!-- EN: Put the tabs back in the game's order. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_TabOrder_ResetTip>Remet les onglets dans l'ordre du jeu.</UIRethemedColonistCard_TabOrder_ResetTip>
+
+  <!-- EN: Nothing to reset: the tabs are in the game's order. -->
+  <UIRethemedColonistCard_TabOrder_ResetNothing>Rien à réinitialiser : les onglets sont dans l'ordre du jeu.</UIRethemedColonistCard_TabOrder_ResetNothing>
+
+  <!-- EN: Put the tab buttons back in the game's order? The order you've set will be lost. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <UIRethemedColonistCard_TabOrder_ResetConfirm>Remettre les boutons d'onglets dans l'ordre du jeu ? Votre ordre sera perdu.</UIRethemedColonistCard_TabOrder_ResetConfirm>
+
+  <!-- EN: Click to open the Needs tab. -->
+  <UIRethemedColonistCard_Glance_OpenNeeds>Cliquez pour ouvrir l'onglet Besoins.</UIRethemedColonistCard_Glance_OpenNeeds>
+
+  <!-- EN: Click to open the Bio tab. -->
+  <UIRethemedColonistCard_Glance_OpenBio>Cliquez pour ouvrir l'onglet Bio.</UIRethemedColonistCard_Glance_OpenBio>
+
+  <!-- EN: Click to open the Health tab. -->
+  <UIRethemedColonistCard_OpenHealth>Cliquez pour ouvrir l'onglet Santé.</UIRethemedColonistCard_OpenHealth>
+
+  <!-- EN: Click to open the Schedule. -->
+  <UIRethemedColonistCard_OpenSchedule>Cliquez pour ouvrir le planning.</UIRethemedColonistCard_OpenSchedule>
+
+  <!-- EN: Click to choose the area this pawn is allowed in. -->
+  <UIRethemedColonistCard_OpenAreas>Cliquez pour choisir la zone autorisée de ce personnage.</UIRethemedColonistCard_OpenAreas>
+
+  <!-- EN: Click to see this faction. -->
+  <UIRethemedColonistCard_OpenFaction>Cliquez pour voir cette faction.</UIRethemedColonistCard_OpenFaction>
+
+  <!-- EN: Click to open the Genes tab. -->
+  <UIRethemedColonistCard_OpenGenes>Cliquez pour ouvrir l'onglet Gènes.</UIRethemedColonistCard_OpenGenes>
+
+  <!-- EN: Click to see this ideoligion. -->
+  <UIRethemedColonistCard_OpenIdeo>Cliquez pour voir cette idéoligion.</UIRethemedColonistCard_OpenIdeo>
+
+  <!-- EN: Click to close the Needs tab. -->
+  <UIRethemedColonistCard_Glance_CloseNeeds>Cliquez pour fermer l'onglet Besoins.</UIRethemedColonistCard_Glance_CloseNeeds>
+
+  <!-- EN: Click to close the Bio tab. -->
+  <UIRethemedColonistCard_Glance_CloseBio>Cliquez pour fermer l'onglet Bio.</UIRethemedColonistCard_Glance_CloseBio>
+
+  <!-- EN: Click to close the Health tab. -->
+  <UIRethemedColonistCard_CloseHealth>Cliquez pour fermer l'onglet Santé.</UIRethemedColonistCard_CloseHealth>
+
+  <!-- EN: Click to close the Schedule. -->
+  <UIRethemedColonistCard_CloseSchedule>Cliquez pour fermer le planning.</UIRethemedColonistCard_CloseSchedule>
+
+  <!-- EN: Click to close the Factions tab. -->
+  <UIRethemedColonistCard_CloseFaction>Cliquez pour fermer l'onglet Factions.</UIRethemedColonistCard_CloseFaction>
+
+  <!-- EN: Click to close the Genes tab. -->
+  <UIRethemedColonistCard_CloseGenes>Cliquez pour fermer l'onglet Gènes.</UIRethemedColonistCard_CloseGenes>
+
+  <!-- EN: Click to close the Ideoligions tab. -->
+  <UIRethemedColonistCard_CloseIdeo>Cliquez pour fermer l'onglet Idéoligions.</UIRethemedColonistCard_CloseIdeo>
+
+  <!-- EN: Click to open the Gear tab. -->
+  <UIRethemedColonistCard_OpenGear>Cliquez pour ouvrir l'onglet Matériel.</UIRethemedColonistCard_OpenGear>
+
+  <!-- EN: Click to close the Gear tab. -->
+  <UIRethemedColonistCard_CloseGear>Cliquez pour fermer l'onglet Matériel.</UIRethemedColonistCard_CloseGear>
+
+  <!-- EN: The card's own tags and readouts go here -->
+  <UIRethemedColonistCard_PreviewHead>Les étiquettes et indicateurs propres à la fiche vont ici</UIRethemedColonistCard_PreviewHead>
+
+  <!-- EN: Certainty: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_IdeoCertainty>Certitude : {0}</UIRethemedColonistCard_IdeoCertainty>
+
+  <!-- EN: Role: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_IdeoRole>Rôle : {0}</UIRethemedColonistCard_IdeoRole>
+
+  <!-- EN: Status effects -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <UIRethemedColonistCard_Status_Title>Effets en cours</UIRethemedColonistCard_Status_Title>
+
+  <!-- EN: No effects -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <UIRethemedColonistCard_Status_None>Aucun effet</UIRethemedColonistCard_Status_None>
+
+  <!-- EN: Nothing is affecting {0} right now. Burning, stuns, mental states, inspirations, guilt and other effects show here, in their colours. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_Status_NoneTip>Rien n'affecte {0} pour le moment. Le feu, les étourdissements, les crises mentales, les inspirations, la culpabilité et d'autres effets s'affichent ici, dans leurs couleurs.</UIRethemedColonistCard_Status_NoneTip>
+
+  <!-- EN: expires in {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <UIRethemedColonistCard_Status_GuiltExpires>expire dans {0}</UIRethemedColonistCard_Status_GuiltExpires>
+
+  <!-- EN: expires in {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <UIRethemedColonistCard_Status_Expires>expire dans {0}</UIRethemedColonistCard_Status_Expires>
+
+  <!-- EN: Allowed area for {0} -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_AreaMenu>Zone autorisée : {0}</UIRethemedColonistCard_AreaMenu>
+
+  <!-- EN: Apparel policy for {0} -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_PolicyMenu_Apparel>Politique d'habillement : {0}</UIRethemedColonistCard_PolicyMenu_Apparel>
+
+  <!-- EN: Drug policy for {0} -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_PolicyMenu_Drugs>Règle sur la drogue : {0}</UIRethemedColonistCard_PolicyMenu_Drugs>
+
+  <!-- EN: Food policy for {0} -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_PolicyMenu_Food>Politique alimentaire : {0}</UIRethemedColonistCard_PolicyMenu_Food>
+
+  <!-- EN: Clear forced apparel -->
+  <UIRethemedColonistCard_ClearForced>Annuler la tenue imposée</UIRethemedColonistCard_ClearForced>
+
+  <!-- EN: Click to keep only these selected. -->
+  <UIRethemedColonistCard_SelectKind>Cliquez pour ne garder que ceux-ci dans la sélection.</UIRethemedColonistCard_SelectKind>
+
+  <!-- EN: Click to select only this one. Shift-click to deselect it. -->
+  <UIRethemedColonistCard_SelectOne>Cliquez pour ne sélectionner que celui-ci. Maj + clic pour le désélectionner.</UIRethemedColonistCard_SelectOne>
+
+  <!-- EN: Tab buttons line up from the card's -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedColonistCard_Settings_TabsAlign>Les onglets s'alignent sur la fiche depuis</UIRethemedColonistCard_Settings_TabsAlign>
+
+  <!-- EN: Which edge of the card the row of tab buttons starts from. The end of the row that's free of the card's edge has a rounded corner, until a tab's window sits on it. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_Settings_TabsAlignTip>Le bord de la fiche d'où part la rangée de boutons d'onglets. L'extrémité libre de la rangée a un coin arrondi, jusqu'à ce que la fenêtre d'un onglet s'y pose.</UIRethemedColonistCard_Settings_TabsAlignTip>
+
+  <!-- EN: Left edge -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedColonistCard_Settings_TabsLeft>Bord gauche</UIRethemedColonistCard_Settings_TabsLeft>
+
+  <!-- EN: Right edge -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedColonistCard_Settings_TabsRight>Bord droit</UIRethemedColonistCard_Settings_TabsRight>
+
+  <!-- EN: Medicine button on the title bar -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <UIRethemedColonistCard_Settings_MedicineButton>Bouton des soins dans la barre de titre</UIRethemedColonistCard_Settings_MedicineButton>
+
+  <!-- EN: Beside a pawn's defensive behaviour button, the medicine they may be treated with, as on the Health tab: a click picks another or opens the defaults. Untick to leave it out. -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~227 car. (EN: 173) max=227 -->
+  <UIRethemedColonistCard_Settings_MedicineButtonTip>À côté du bouton de réaction au danger d'un personnage, les médicaments autorisés pour le soigner, comme dans l'onglet Santé : un clic en choisit d'autres ou ouvre les valeurs par défaut. Décochez pour le retirer.</UIRethemedColonistCard_Settings_MedicineButtonTip>
+
+  <!-- EN: Self-tend toggle on the title bar -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <UIRethemedColonistCard_Settings_SelfTendButton>Bouton d'auto-soin dans la barre de titre</UIRethemedColonistCard_Settings_SelfTendButton>
+
+  <!-- EN: Beside a colonist's defensive behaviour button, whether they may tend their own wounds, lit green while they may, as the Health tab's tick. Untick to leave it out. -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~214 car. (EN: 163) max=214 -->
+  <UIRethemedColonistCard_Settings_SelfTendButtonTip>À côté du bouton de réaction au danger d'un colon, s'il peut soigner ses propres blessures, allumé en vert si c'est le cas, comme la coche de l'onglet Santé. Décochez pour le retirer.</UIRethemedColonistCard_Settings_SelfTendButtonTip>
+
+  <!-- EN: Food policy button on the title bar -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~48 car. (EN: 35) max=48 -->
+  <UIRethemedColonistCard_Settings_FoodButton>Bouton de politique alimentaire dans la barre</UIRethemedColonistCard_Settings_FoodButton>
+
+  <!-- EN: Other mods' buttons on the title bar -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~49 car. (EN: 36) max=49 -->
+  <UIRethemedColonistCard_Settings_ModButtons>Boutons d'autres mods dans la barre de titre</UIRethemedColonistCard_Settings_ModButtons>
+
+  <!-- EN: Buttons other mods draw beside a selection's name, such as Rimdex's, go on the title bar with the card's own, drawn as they are. Untick to leave them where those mods draw them. -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~233 car. (EN: 177) max=233 -->
+  <UIRethemedColonistCard_Settings_ModButtonsTip>Les boutons que d'autres mods dessinent à côté du nom d'une sélection, comme ceux de Rimdex, se placent tels quels dans la barre de titre avec ceux de la fiche. Décochez pour les laisser où ces mods les dessinent.</UIRethemedColonistCard_Settings_ModButtonsTip>
+
+  <!-- EN: Beside a pawn's medicine button, the food they may eat, as on the Assign tab: a click picks another policy or edits them. Untick to leave it out. -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~191 car. (EN: 145) max=191 -->
+  <UIRethemedColonistCard_Settings_FoodButtonTip>À côté du bouton des soins d'un personnage, ce qu'il peut manger, comme dans l'onglet Assignations : un clic choisit une autre politique ou les modifie. Décochez pour le retirer.</UIRethemedColonistCard_Settings_FoodButtonTip>
+
+  <!-- EN: Card layouts button on the title bar -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~49 car. (EN: 36) max=49 -->
+  <UIRethemedColonistCard_Settings_LayoutButton>Bouton de disposition dans la barre de titre</UIRethemedColonistCard_Settings_LayoutButton>
+
+  <!-- EN: A button beside the settings gear, on a card drawn in a layout (an item, a zone, a vehicle...), that opens the settings' "Card layouts" page on that kind of card, to change what it shows. Untick to hide it; the page is still in the settings. -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~316 car. (EN: 241) max=316 -->
+  <UIRethemedColonistCard_Settings_LayoutButtonTip>Un bouton à côté de l'engrenage, sur une carte dessinée selon une disposition (un objet, une zone, un véhicule...), qui ouvre la page « Disposition des cartes » des paramètres sur ce type de carte, pour changer ce qu'elle montre. Décochez pour le masquer ; la page reste dans les paramètres.</UIRethemedColonistCard_Settings_LayoutButtonTip>
+
+  <!-- EN: Click to look at {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_LookAt>Cliquez pour regarder {0}.</UIRethemedColonistCard_LookAt>
+
+  <!-- EN: Card width -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedColonistCard_Settings_Width>Largeur de la fiche</UIRethemedColonistCard_Settings_Width>
+
+  <!-- EN: How wide the colonist card is, from 70% to 130% of its usual width. More tabs still widen it, and the buttons beside the card move over with it. Narrower than its row of tabs, the tabs narrow to fit it (unless the tab buttons are vanilla's, when the card stops at their width). -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_Settings_WidthTip>La largeur de la fiche de colon, de 70 % à 130 % de l'habituelle. Des onglets plus nombreux l'élargissent encore, et les boutons à côté de la fiche se décalent avec elle. Si elle est plus étroite que sa rangée d'onglets, ceux-ci rétrécissent (sauf si ce sont ceux du jeu : la fiche s'arrête alors à leur largeur).</UIRethemedColonistCard_Settings_WidthTip>
+
+  <!-- EN: Card scale -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedColonistCard_Settings_Scale>Échelle de la fiche</UIRethemedColonistCard_Settings_Scale>
+
+  <!-- EN: How big the colonist card is, on the map and the world map, from 70% to 130%. Everything on it grows or shrinks together, so it keeps its look at any size, and its width is the card width above at this scale. The tabs and the tab windows above it move with its top. A kind of card can have a width and height of its own, set in the card layouts editor beside these options. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_Settings_ScaleTip>La taille de la fiche de colon, sur la carte et la carte du monde, de 70 % à 130 %. Tout grandit ou rétrécit ensemble et garde le même aspect, et la largeur est celle réglée ci-dessus à cette échelle. Les onglets et leurs fenêtres suivent le haut de la fiche. Un type de carte peut avoir sa propre largeur et sa propre hauteur, réglées dans l'éditeur de disposition à côté de ces options.</UIRethemedColonistCard_Settings_ScaleTip>
+
+  <!-- EN: The colonist card -->
+  <UIRethemedColonistCard_PartCard>La fiche de colon</UIRethemedColonistCard_PartCard>
+
+  <!-- EN: The colonist card's tab buttons -->
+  <UIRethemedColonistCard_PartTabs>Les boutons d'onglets de la fiche</UIRethemedColonistCard_PartTabs>
+
+  <!-- EN: Portrait -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedColonistCard_Settings_PortraitHeading>Portrait</UIRethemedColonistCard_Settings_PortraitHeading>
+
+  <!-- EN: Weapon on portrait -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedColonistCard_Settings_PortraitWeapon>Arme sur le portrait</UIRethemedColonistCard_Settings_PortraitWeapon>
+
+  <!-- EN: Shows the weapon in their hands at the foot of their portrait. Hover it for its name. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_Settings_PortraitWeaponTip>Montre l'arme tenue en main au bas du portrait. Survolez-la pour son nom.</UIRethemedColonistCard_Settings_PortraitWeaponTip>
+
+  <!-- EN: Activity -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
+  <UIRethemedColonistCard_Settings_ActivityHeading>Activité</UIRethemedColonistCard_Settings_ActivityHeading>
+
+  <!-- EN: What other animals are doing -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedColonistCard_Settings_AnimalActivity>Activité des autres animaux</UIRethemedColonistCard_Settings_AnimalActivity>
+
+  <!-- EN: A wild animal's card, or another faction's animal's, shows what it's doing, as yours do. The game keeps that to itself, so untick to leave their activity row empty. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_Settings_AnimalActivityTip>La fiche d'un animal sauvage ou d'une autre faction montre ce qu'il fait, comme celle des vôtres. Le jeu ne le dit pas : décochez pour laisser cette ligne vide.</UIRethemedColonistCard_Settings_AnimalActivityTip>
+
+  <!-- EN: What visitors and traders are doing -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedColonistCard_Settings_VisitorActivity>Activité des visiteurs et des marchands</UIRethemedColonistCard_Settings_VisitorActivity>
+
+  <!-- EN: The card of someone from a faction that isn't hostile (a visitor, a trader, an ally come to help) shows what they're doing, as yours do. Raiders keep theirs hidden. Untick to leave their activity row empty, as the game has it. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_Settings_VisitorActivityTip>La fiche d'un membre d'une faction non hostile (un visiteur, un marchand, un allié venu aider) montre ce qu'il fait, comme celle des vôtres. Celle des pillards reste cachée. Décochez pour laisser cette ligne vide, comme dans le jeu.</UIRethemedColonistCard_Settings_VisitorActivityTip>
+
+  <!-- EN: Skills -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <UIRethemedColonistCard_Settings_SkillsHeading>Compétences</UIRethemedColonistCard_Settings_SkillsHeading>
+
+  <!-- EN: Needs -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <UIRethemedColonistCard_Settings_NeedsHeading>Besoins</UIRethemedColonistCard_Settings_NeedsHeading>
+
+  <!-- EN: Other mods -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : astryl.psycasts) : à relire -->
+  <UIRethemedColonistCard_Settings_PortraitsHeading>Autres mods</UIRethemedColonistCard_Settings_PortraitsHeading>
+
+  <!-- EN: Skill progress -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedColonistCard_Settings_SkillProgress>Progression des compétences</UIRethemedColonistCard_Settings_SkillProgress>
+
+  <!-- EN: A thin strip along the foot of each skill's bar shows how far the pawn is towards its next level, the bar's whole width for the whole level. Off, the progress rides faintly on the end of the bar's fill instead. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_Settings_SkillProgressTip>Une fine bande au bas de la barre de chaque compétence montre l'avancée vers le niveau suivant, toute la largeur valant un niveau entier. Désactivé, la progression s'affiche en pâle au bout du remplissage de la barre.</UIRethemedColonistCard_Settings_SkillProgressTip>
+
+  <!-- EN: Skill bar notches -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedColonistCard_Settings_SkillNotches>Graduations des compétences</UIRethemedColonistCard_Settings_SkillNotches>
+
+  <!-- EN: Each skill's bar is ticked at each quarter past its fill. Unticked, as it starts, the bars are plain. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_Settings_SkillNotchesTip>La barre de chaque compétence est graduée à chaque quart au-delà de son remplissage. Décoché, comme au départ, les barres sont unies.</UIRethemedColonistCard_Settings_SkillNotchesTip>
+
+  <!-- EN: Skill level on the left -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedColonistCard_Settings_SkillLevelLeft>Niveau de compétence à gauche</UIRethemedColonistCard_Settings_SkillLevelLeft>
+
+  <!-- EN: Each skill's level sits before its bar, just after the skill's name. Untick to put it at the end of the row, after the bar. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_Settings_SkillLevelLeftTip>Le niveau de chaque compétence se trouve avant sa barre, juste après son nom. Décochez pour le placer en bout de ligne, après la barre.</UIRethemedColonistCard_Settings_SkillLevelLeftTip>
+
+  <!-- EN: Skill progress as a percentage -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedColonistCard_Settings_SkillPercent>Compétences en pourcentage</UIRethemedColonistCard_Settings_SkillPercent>
+
+  <!-- EN: Each skill shows how far the pawn is towards its next level as a percentage, in place of its bar. The level stays at the end of the row. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_Settings_SkillPercentTip>Chaque compétence montre l'avancée vers le niveau suivant en pourcentage, à la place de sa barre. Le niveau reste en bout de ligne.</UIRethemedColonistCard_Settings_SkillPercentTip>
+
+  <!-- EN: Skill bar height -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedColonistCard_Settings_SkillBarHeight>Hauteur des barres de compétence</UIRethemedColonistCard_Settings_SkillBarHeight>
+
+  <!-- EN: How tall each skill's bar is, as a share of its row: from a thin 10% line to 100%, the row's full height. 75% is the usual size. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_Settings_SkillBarHeightTip>La hauteur de la barre de chaque compétence, en proportion de sa ligne : d'un fin trait de 10 % à 100 %, toute la hauteur. La taille habituelle est de 75 %.</UIRethemedColonistCard_Settings_SkillBarHeightTip>
+
+  <!-- EN: Needs as a percentage -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedColonistCard_Settings_NeedPercent>Besoins en pourcentage</UIRethemedColonistCard_Settings_NeedPercent>
+
+  <!-- EN: Each need shows its level as a percentage alone, centred where its bar was, in place of its bar. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_Settings_NeedPercentTip>Chaque besoin n'affiche que son niveau en pourcentage, centré à la place de sa barre.</UIRethemedColonistCard_Settings_NeedPercentTip>
+
+  <!-- EN: Need bar notches -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedColonistCard_Settings_NeedNotches>Graduations des besoins</UIRethemedColonistCard_Settings_NeedNotches>
+
+  <!-- EN: Each need's bar is ticked at its thresholds, as the Needs tab ticks them. Untick for plain bars. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_Settings_NeedNotchesTip>La barre de chaque besoin est graduée à ses seuils, comme dans l'onglet Besoins. Décochez pour des barres unies.</UIRethemedColonistCard_Settings_NeedNotchesTip>
+
+  <!-- EN: Need bar height -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedColonistCard_Settings_NeedBarHeight>Hauteur des barres de besoin</UIRethemedColonistCard_Settings_NeedBarHeight>
+
+  <!-- EN: How tall each need's bar is, as a share of its row: from a thin 10% line to 100%, the row's full height. 75% is the usual size. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_Settings_NeedBarHeightTip>La hauteur de la barre de chaque besoin, en proportion de sa ligne : d'un fin trait de 10 % à 100 %, toute la hauteur. La taille habituelle est de 75 %.</UIRethemedColonistCard_Settings_NeedBarHeightTip>
+
+  <!-- EN: Needs shown -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedColonistCard_Settings_NeedsCard>Besoins affichés</UIRethemedColonistCard_Settings_NeedsCard>
+
+  <!-- EN: Which needs a pawn's needs card lists, top to bottom. Drag a need to its place or move it with its arrows, and use its eye to show or hide it. Minor ones such as beauty, comfort and outdoors start hidden, so the card shows what matters. Mood and mech energy aren't here, as the card's readouts show them. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedColonistCard_Settings_NeedsHint>Les besoins listés par la carte des besoins, de haut en bas. Faites glisser un besoin à sa place ou déplacez-le avec ses flèches, et utilisez son œil pour l'afficher ou le masquer. Les moins importants comme la beauté, le confort et le plein air sont masqués au départ, pour ne montrer que l'essentiel. L'humeur et l'énergie des mechs n'y sont pas, car les indicateurs de la fiche les montrent.</UIRethemedColonistCard_Settings_NeedsHint>
+
+  <!-- EN: Defaults -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : dawnsglow.qualcolor) : à relire -->
+  <UIRethemedColonistCard_Settings_NeedsDefaults>Réinitialiser</UIRethemedColonistCard_Settings_NeedsDefaults>
+
+  <!-- EN: Put the needs back in the game's order, each shown or hidden as it comes. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_Settings_NeedsDefaultsTip>Remet les besoins dans l'ordre du jeu, chacun affiché ou masqué comme à l'origine.</UIRethemedColonistCard_Settings_NeedsDefaultsTip>
+
+  <!-- EN: Nothing to reset: the needs are in the game's order, each shown or hidden as it comes. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedColonistCard_Settings_NeedsDefaultsNothing>Rien à réinitialiser : les besoins sont dans l'ordre du jeu, chacun affiché ou masqué comme à l'origine.</UIRethemedColonistCard_Settings_NeedsDefaultsNothing>
+
+  <!-- EN: Put the needs back in the game's order, each shown or hidden as it comes? The order and choices you've set will be lost. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <UIRethemedColonistCard_Settings_NeedsDefaultsConfirm>Remettre les besoins dans l'ordre du jeu, chacun affiché ou masqué comme à l'origine ? Votre ordre et vos choix seront perdus.</UIRethemedColonistCard_Settings_NeedsDefaultsConfirm>
+
+  <!-- EN: Drug needs -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedColonistCard_Settings_DrugNeeds>Besoins de drogue</UIRethemedColonistCard_Settings_DrugNeeds>
+
+  <!-- EN: A pawn's dependency on a drug (psychite, luciferium, alcohol and any other, a mod's too), or on any drug at all. They share this one row. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_Settings_DrugNeedsTip>La dépendance d'un personnage à une drogue (psychite, luciferium, alcool ou toute autre, même d'un mod), ou à n'importe quelle drogue. Elles partagent cette seule ligne.</UIRethemedColonistCard_Settings_DrugNeedsTip>
+
+  <!-- EN: Dynamic height sizing -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedColonistCard_Settings_DynamicHeight>Hauteur adaptée au contenu</UIRethemedColonistCard_Settings_DynamicHeight>
+
+  <!-- EN: The card for an item, a building, a zone or an animal is only as tall as what's on it, and grows to fit all of its card layout's rows, up to most of the screen, past which its info scrolls. Off, it's a colonist's card's full height, growing only for a layout that needs more. A colonist's card with its needs and skills always fits what's on it. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_Settings_DynamicHeightTip>La carte d'un objet, d'un bâtiment, d'une zone ou d'un animal a juste la hauteur de son contenu et grandit pour contenir toutes ses lignes, jusqu'à occuper presque tout l'écran ; au-delà, son contenu défile. Désactivé, elle a la hauteur d'une fiche de colon et ne grandit que si sa disposition l'exige. La fiche d'un colon avec ses besoins et ses compétences s'adapte toujours à son contenu.</UIRethemedColonistCard_Settings_DynamicHeightTip>
+
+  <!-- EN: Tab buttons -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedColonistCard_Settings_Tabs>Boutons d'onglets</UIRethemedColonistCard_Settings_Tabs>
+
+  <!-- EN: The row of buttons above the card that open the Log, Gear, Social, Bio and other tabs, as the theme's dark tabs with the open one lit green. Includes tabs other mods add. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_Settings_TabsTip>La rangée de boutons au-dessus de la fiche qui ouvre les onglets Journal, Matériel, Social, Bio et autres, en onglets sombres du thème, celui qui est ouvert étant allumé en vert. Inclut les onglets ajoutés par d'autres mods.</UIRethemedColonistCard_Settings_TabsTip>
+
+  <!-- EN: Card layouts -->
+  <UIRethemedColonistCard_Layouts>Disposition des cartes</UIRethemedColonistCard_Layouts>
+
+  <!-- EN: Cards for plants, zones, storage, weapons, apparel, food, buildings, items and the world map are drawn in the layouts set here. Untick to show the game's info on them as before. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_LayoutsTip>Les cartes des plantes, zones, stocks, armes, vêtements, nourritures, bâtiments, objets et de la carte du monde suivent les dispositions réglées ici. Décochez pour y afficher les informations du jeu comme avant.</UIRethemedColonistCard_LayoutsTip>
+
+  <!-- EN: Show the game's info on {0} cards instead of this layout -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_KindHide>Afficher les informations du jeu au lieu de cette disposition ({0})</UIRethemedColonistCard_KindHide>
+
+  <!-- EN: Use this layout on {0} cards -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_KindShow>Utiliser cette disposition ({0})</UIRethemedColonistCard_KindShow>
+
+  <!-- EN: Show the picture at the top left of {0} cards, as a creature's card shows its portrait -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_KindPictureOn>Affiche l'image en haut à gauche de ces cartes ({0}), comme le portrait sur la fiche d'une créature</UIRethemedColonistCard_KindPictureOn>
+
+  <!-- EN: Leave the picture off {0} cards, so their rows run the card's full width from the top -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_KindPictureOff>Retire l'image de ces cartes ({0}), dont les lignes occupent alors toute la largeur dès le haut</UIRethemedColonistCard_KindPictureOff>
+
+  <!-- EN: Show the icons beside the words on {0} cards -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_KindIconsOn>Affiche les icônes à côté des mots sur ces cartes ({0})</UIRethemedColonistCard_KindIconsOn>
+
+  <!-- EN: Leave the icons off {0} cards, so each line shows only its words -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_KindIconsOff>Retire les icônes de ces cartes ({0}), dont chaque ligne n'affiche que ses mots</UIRethemedColonistCard_KindIconsOff>
+
+  <!-- EN: You've changed this layout. Reset puts the original back. -->
+  <UIRethemedColonistCard_KindCustomized>Vous avez modifié cette disposition. Réinitialiser remet celle d'origine.</UIRethemedColonistCard_KindCustomized>
+
+  <!-- EN: Reset -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.aquariums) : à relire -->
+  <UIRethemedColonistCard_ResetLayout>Réinitialiser</UIRethemedColonistCard_ResetLayout>
+
+  <!-- EN: Put this kind's original layout back. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_ResetLayoutTip>Remet la disposition d'origine de ce type.</UIRethemedColonistCard_ResetLayoutTip>
+
+  <!-- EN: Nothing to reset: this is the kind's original layout. -->
+  <UIRethemedColonistCard_ResetLayoutNothing>Rien à réinitialiser : c'est la disposition d'origine de ce type.</UIRethemedColonistCard_ResetLayoutNothing>
+
+  <!-- EN: Put the original layout back for {0} cards? Your changes to it will be lost. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_ResetLayoutConfirm>Remettre la disposition d'origine de ces cartes ({0}) ? Vos modifications seront perdues.</UIRethemedColonistCard_ResetLayoutConfirm>
+
+  <!-- EN: Row -->
+  <!-- Auto (mémoire de traduction, autre mod : kopp.chooseyourmedicine) : à relire -->
+  <UIRethemedColonistCard_AddRow>Ligne</UIRethemedColonistCard_AddRow>
+
+  <!-- EN: Add a row at the foot of the card, starting with a block you pick. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_AddRowTip>Ajoute une ligne au bas de la carte, avec un premier bloc au choix.</UIRethemedColonistCard_AddRowTip>
+
+  <!-- EN: Splitter -->
+  <UIRethemedColonistCard_AddSplitter>Séparateur</UIRethemedColonistCard_AddSplitter>
+
+  <!-- EN: Add a splitter at the foot of the card: a rule across it, with a title if you type one. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_AddSplitterTip>Ajoute un séparateur au bas de la carte : un trait en travers, avec un titre si vous en saisissez un.</UIRethemedColonistCard_AddSplitterTip>
+
+  <!-- EN: Rows run down the card, beside its picture where they start beside it. Each holds up to six blocks side by side; click a block to change it, its width, or move or remove it, drag it to another place or another row, and + to add one. Drag rows by their handle. Rows with nothing to show are left out. A row's buttons set its background (each block its own, one shared panel, or none) and its widths (fixed, or left aligned). -->
+  <UIRethemedColonistCard_LayoutHint>Les lignes se suivent sur la carte, à côté de son image si elles commencent à sa hauteur. Chacune contient jusqu'à six blocs côte à côte ; cliquez sur un bloc pour changer son contenu ou sa largeur, le déplacer ou le retirer, faites-le glisser ailleurs ou sur une autre ligne, et utilisez + pour en ajouter un. Faites glisser les lignes par leur poignée. Celles qui n'ont rien à montrer sont omises. Les boutons d'une ligne règlent son fond (un par bloc, un panneau commun ou aucun) et ses largeurs (fixes, ou alignées à gauche).</UIRethemedColonistCard_LayoutHint>
+
+  <!-- EN: Background: each block its own -->
+  <UIRethemedColonistCard_RowBackgroundOwn>Fond : un par bloc</UIRethemedColonistCard_RowBackgroundOwn>
+
+  <!-- EN: Background: one shared panel -->
+  <UIRethemedColonistCard_RowBackgroundShared>Fond : un panneau commun</UIRethemedColonistCard_RowBackgroundShared>
+
+  <!-- EN: Background: none -->
+  <UIRethemedColonistCard_RowBackgroundNone>Fond : aucun</UIRethemedColonistCard_RowBackgroundNone>
+
+  <!-- EN: Click to go round them: each block on a background of its own; the row's blocks on one shared panel, shared with the rows next to it that have one; or no background at all, straight on the card. Blocks without a background of their own have a faint line between them. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_RowBackgroundTip>Cliquez pour passer de l'un à l'autre : chaque bloc sur son propre fond ; les blocs de la ligne sur un panneau commun, partagé avec les lignes voisines qui en ont un ; ou aucun fond, à même la carte. Les blocs sans fond propre sont séparés par un trait pâle.</UIRethemedColonistCard_RowBackgroundTip>
+
+  <!-- EN: Widths: fixed -->
+  <UIRethemedColonistCard_RowAlignFixed>Largeurs : fixes</UIRethemedColonistCard_RowAlignFixed>
+
+  <!-- EN: Widths: left aligned -->
+  <UIRethemedColonistCard_RowAlignLeft>Largeurs : alignées à gauche</UIRethemedColonistCard_RowAlignLeft>
+
+  <!-- EN: Click to switch. Fixed: the blocks share the row by their widths (1x, 2x, 3x), so they line up with the rows above and below. Left aligned: each block only as wide as what it shows, from the left, the last taking the rest of the row; where they don't all fit, they share it as fixed. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_RowAlignTip>Cliquez pour changer. Fixes : les blocs se partagent la ligne selon leur largeur (1x, 2x, 3x) et s'alignent avec les lignes voisines. Alignées à gauche : chaque bloc n'a que la largeur de son contenu, depuis la gauche, et le dernier prend le reste ; s'ils ne tiennent pas tous, ils se partagent la ligne comme en largeurs fixes.</UIRethemedColonistCard_RowAlignTip>
+
+  <!-- EN: No rows. Add a row or a splitter above. -->
+  <UIRethemedColonistCard_LayoutEmpty>Aucune ligne. Ajoutez une ligne ou un séparateur ci-dessus.</UIRethemedColonistCard_LayoutEmpty>
+
+  <!-- EN: Drag to move this row -->
+  <UIRethemedColonistCard_DragRow>Faites glisser pour déplacer cette ligne</UIRethemedColonistCard_DragRow>
+
+  <!-- EN: Remove this row -->
+  <UIRethemedColonistCard_RemoveRow>Supprimer cette ligne</UIRethemedColonistCard_RemoveRow>
+
+  <!-- EN: Move up -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.aquariums) : à relire -->
+  <UIRethemedColonistCard_MoveRowUp>Monter</UIRethemedColonistCard_MoveRowUp>
+
+  <!-- EN: Move down -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.aquariums) : à relire -->
+  <UIRethemedColonistCard_MoveRowDown>Descendre</UIRethemedColonistCard_MoveRowDown>
+
+  <!-- EN: no title -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <UIRethemedColonistCard_SplitterNoTitle>sans titre</UIRethemedColonistCard_SplitterNoTitle>
+
+  <!-- EN: The splitter's title, in the middle of its rule. Leave it empty for a plain rule. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_SplitterTip>Le titre du séparateur, au milieu de son trait. Laissez vide pour un simple trait.</UIRethemedColonistCard_SplitterTip>
+
+  <!-- EN: Add a block to this row -->
+  <UIRethemedColonistCard_AddCell>Ajouter un bloc à cette ligne</UIRethemedColonistCard_AddCell>
+
+  <!-- EN: Missing: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <UIRethemedColonistCard_MissingBlock>Manquant : {0}</UIRethemedColonistCard_MissingBlock>
+
+  <!-- EN: Click for its options. Drag to move it. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_CellTip>Cliquez pour ses options. Faites glisser pour le déplacer.</UIRethemedColonistCard_CellTip>
+
+  <!-- EN: Card width -->
+  <UIRethemedColonistCard_KindWidth>Largeur de la fiche</UIRethemedColonistCard_KindWidth>
+
+  <!-- EN: {0} (follows Card width) -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_KindWidthFollows>{0} (suit Largeur de la fiche)</UIRethemedColonistCard_KindWidthFollows>
+
+  <!-- EN: How wide {0} cards are, from 70% to 130% of the card's usual width, whatever the "Card width" setting is ({1} now). Until you move it, they follow that setting. "Card scale" still draws them bigger or smaller from there. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <UIRethemedColonistCard_KindWidthTip>La largeur de ces cartes ({0}), de 70 % à 130 % de l'habituelle, quel que soit le réglage « Largeur de la fiche » ({1} actuellement). Tant que vous n'y touchez pas, elles suivent ce réglage. « Échelle de la fiche » les agrandit ou les réduit toujours à partir de là.</UIRethemedColonistCard_KindWidthTip>
+
+  <!-- EN: Follow the "Card width" setting again ({0}). -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_KindWidthResetTip>Suit de nouveau le réglage « Largeur de la fiche » ({0}).</UIRethemedColonistCard_KindWidthResetTip>
+
+  <!-- EN: Nothing to reset: these cards follow the "Card width" setting. -->
+  <UIRethemedColonistCard_KindWidthResetNothing>Rien à réinitialiser : ces cartes suivent le réglage « Largeur de la fiche ».</UIRethemedColonistCard_KindWidthResetNothing>
+
+  <!-- EN: Make {0} cards as wide as the "Card width" setting ({1}) again? The width you set for them will be lost. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <UIRethemedColonistCard_KindWidthResetConfirm>Redonner à ces cartes ({0}) la largeur du réglage « Largeur de la fiche » ({1}) ? La largeur que vous avez réglée sera perdue.</UIRethemedColonistCard_KindWidthResetConfirm>
+
+  <!-- EN: Card height -->
+  <UIRethemedColonistCard_KindHeight>Hauteur de la carte</UIRethemedColonistCard_KindHeight>
+
+  <!-- EN: Fit -->
+  <UIRethemedColonistCard_KindHeightFit>Ajusté</UIRethemedColonistCard_KindHeightFit>
+
+  <!-- EN: How tall {0} cards are, from {1} to {2}, before "Card scale". Until you move it they fit what's on them, as "Dynamic height sizing" says. Once it's set they keep that height whatever's on them: a list on them scrolls, and rows that still don't fit are cut short. They never take more than most of the screen. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <UIRethemedColonistCard_KindHeightTip>La hauteur de ces cartes ({0}), de {1} à {2}, avant « Échelle de la fiche ». Tant que vous n'y touchez pas, elles s'adaptent à leur contenu, comme l'indique « Hauteur adaptée au contenu ». Une fois réglée, la hauteur ne change plus : une liste y défile, et les lignes qui ne tiennent pas sont coupées. Elles n'occupent jamais tout l'écran.</UIRethemedColonistCard_KindHeightTip>
+
+  <!-- EN: Fit what's on them again. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_KindHeightResetTip>S'adapte de nouveau au contenu.</UIRethemedColonistCard_KindHeightResetTip>
+
+  <!-- EN: Nothing to reset: these cards fit what's on them. -->
+  <UIRethemedColonistCard_KindHeightResetNothing>Rien à réinitialiser : ces cartes s'adaptent à leur contenu.</UIRethemedColonistCard_KindHeightResetNothing>
+
+  <!-- EN: Let {0} cards fit what's on them again? The height you set for them will be lost. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_KindHeightResetConfirm>Laisser ces cartes ({0}) s'adapter de nouveau à leur contenu ? La hauteur que vous avez réglée sera perdue.</UIRethemedColonistCard_KindHeightResetConfirm>
+
+  <!-- EN: Change block... -->
+  <UIRethemedColonistCard_ChangeBlock>Changer de bloc...</UIRethemedColonistCard_ChangeBlock>
+
+  <!-- EN: Width: {0}x -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_CellWidth>Largeur : {0}x</UIRethemedColonistCard_CellWidth>
+
+  <!-- EN: Turn its background off -->
+  <UIRethemedColonistCard_CellBackgroundOff>Désactiver son fond</UIRethemedColonistCard_CellBackgroundOff>
+
+  <!-- EN: Turn its background on -->
+  <UIRethemedColonistCard_CellBackgroundOn>Activer son fond</UIRethemedColonistCard_CellBackgroundOn>
+
+  <!-- EN: Background: set by its row -->
+  <UIRethemedColonistCard_CellBackgroundByRow>Fond : réglé par sa ligne</UIRethemedColonistCard_CellBackgroundByRow>
+
+  <!-- EN: Contents: left -->
+  <UIRethemedColonistCard_CellAlignLeft>Contenu : à gauche</UIRethemedColonistCard_CellAlignLeft>
+
+  <!-- EN: Contents: centre -->
+  <UIRethemedColonistCard_CellAlignCenter>Contenu : au centre</UIRethemedColonistCard_CellAlignCenter>
+
+  <!-- EN: Contents: right -->
+  <UIRethemedColonistCard_CellAlignRight>Contenu : à droite</UIRethemedColonistCard_CellAlignRight>
+
+  <!-- EN: Move left -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <UIRethemedColonistCard_MoveCellLeft>Aller à gauche</UIRethemedColonistCard_MoveCellLeft>
+
+  <!-- EN: Move right -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <UIRethemedColonistCard_MoveCellRight>Aller à droite</UIRethemedColonistCard_MoveCellRight>
+
+  <!-- EN: Remove -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.aquariums) : à relire -->
+  <UIRethemedColonistCard_RemoveCell>Retirer</UIRethemedColonistCard_RemoveCell>
+
+  <!-- EN: Preview -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <UIRethemedColonistCard_Preview>Aperçu</UIRethemedColonistCard_Preview>
+
+  <!-- EN: Load a game to see a preview here. -->
+  <UIRethemedColonistCard_PreviewNoGame>Chargez une partie pour voir un aperçu ici.</UIRethemedColonistCard_PreviewNoGame>
+
+  <!-- EN: There's no {0} on the current map to preview. Select one in game to see it here. -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_PreviewNone>Aucun élément de ce type ({0}) sur la carte actuelle pour l'aperçu. Sélectionnez-en un en jeu pour le voir ici.</UIRethemedColonistCard_PreviewNone>
+
+  <!-- EN: Choose a block -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <UIRethemedColonistCard_PickerTitle>Choisir un bloc</UIRethemedColonistCard_PickerTitle>
+
+  <!-- EN: For {0} cards -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_PickerFor>Pour ces cartes ({0})</UIRethemedColonistCard_PickerFor>
+
+  <!-- EN: For any card -->
+  <UIRethemedColonistCard_PickerAny>Pour toutes les cartes</UIRethemedColonistCard_PickerAny>
+
+  <!-- EN: Stats -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <UIRethemedColonistCard_PickerStats>Stats</UIRethemedColonistCard_PickerStats>
+
+  <!-- EN: Records (as the Bio tab keeps them) -->
+  <UIRethemedColonistCard_PickerRecords>Archives (comme dans l'onglet Bio)</UIRethemedColonistCard_PickerRecords>
+
+  <!-- EN: Stats ({0} has these) -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <UIRethemedColonistCard_PickerStatsOf>Stats (présentes : {0})</UIRethemedColonistCard_PickerStatsOf>
+
+  <!-- EN: Mature -->
+  <UIRethemedColonistCard_Blk_Mature>Mûre</UIRethemedColonistCard_Blk_Mature>
+
+  <!-- EN: Ready -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <UIRethemedColonistCard_Blk_Ready>Prête</UIRethemedColonistCard_Blk_Ready>
+
+  <!-- EN: {0} wounds, {1} of them waiting to be tended\n{2} scars -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <UIRethemedColonistCard_Blk_InjuriesTip>{0} plaies, dont {1} à soigner\n{2} cicatrices</UIRethemedColonistCard_Blk_InjuriesTip>
+
+  <!-- EN: Not growing -->
+  <UIRethemedColonistCard_Blk_NotGrowing>Ne pousse pas</UIRethemedColonistCard_Blk_NotGrowing>
+
+  <!-- EN: Blighted -->
+  <UIRethemedColonistCard_Blk_Blighted>Contaminée</UIRethemedColonistCard_Blk_Blighted>
+
+  <!-- EN: It can be harvested from {0} grown. -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_Blk_YieldFrom>Récoltable à partir de {0} de croissance.</UIRethemedColonistCard_Blk_YieldFrom>
+
+  <!-- EN: A blighted plant yields nothing. -->
+  <UIRethemedColonistCard_Blk_YieldBlighted>Une plante contaminée ne donne rien.</UIRethemedColonistCard_Blk_YieldBlighted>
+
+  <!-- EN: Dying -->
+  <UIRethemedColonistCard_Blk_Dying>Mourante</UIRethemedColonistCard_Blk_Dying>
+
+  <!-- EN: Leafless -->
+  <UIRethemedColonistCard_Blk_Leafless>Sans feuilles</UIRethemedColonistCard_Blk_Leafless>
+
+  <!-- EN: Sowing -->
+  <UIRethemedColonistCard_Blk_Sowing>Semis activé</UIRethemedColonistCard_Blk_Sowing>
+
+  <!-- EN: Not sowing -->
+  <UIRethemedColonistCard_Blk_NotSowing>Semis désactivé</UIRethemedColonistCard_Blk_NotSowing>
+
+  <!-- EN: {0} cells -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.niceplantsmenu) : à relire -->
+  <UIRethemedColonistCard_Blk_Cells>{0} cases</UIRethemedColonistCard_Blk_Cells>
+
+  <!-- EN: Fishing -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <UIRethemedColonistCard_Blk_Fishing>Pêche</UIRethemedColonistCard_Blk_Fishing>
+
+  <!-- EN: Not allowed -->
+  <!-- Auto (mémoire de traduction, autre mod : weilbyte.snapout) : à relire -->
+  <UIRethemedColonistCard_Blk_FishingOff>Non autorisée</UIRethemedColonistCard_Blk_FishingOff>
+
+  <!-- EN: Frozen -->
+  <UIRethemedColonistCard_Blk_Frozen>Gelée</UIRethemedColonistCard_Blk_Frozen>
+
+  <!-- EN: Paused -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <UIRethemedColonistCard_Blk_Paused>En pause</UIRethemedColonistCard_Blk_Paused>
+
+  <!-- EN: No fish -->
+  <UIRethemedColonistCard_Blk_NoFish>Aucun poisson</UIRethemedColonistCard_Blk_NoFish>
+
+  <!-- EN: +{0} more -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <UIRethemedColonistCard_Blk_More>+{0} de plus</UIRethemedColonistCard_Blk_More>
+
+  <!-- EN: The game's info text goes here -->
+  <UIRethemedColonistCard_Blk_InfoTextPreview>Le texte d'information du jeu va ici</UIRethemedColonistCard_Blk_InfoTextPreview>
+
+  <!-- EN: Off -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <UIRethemedColonistCard_Blk_Off>Désactivé</UIRethemedColonistCard_Blk_Off>
+
+  <!-- EN: {0} Wd stored -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_Blk_GridStored>{0} Wj stockés</UIRethemedColonistCard_Blk_GridStored>
+
+  <!-- EN: {0} damage x {1} shots, every {2}s from aiming to cooling down. Misses aren't counted. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <UIRethemedColonistCard_Blk_DpsTip>{0} dégâts x {1} tirs, toutes les {2} s de la visée à la fin de la recharge. Les tirs manqués ne sont pas comptés.</UIRethemedColonistCard_Blk_DpsTip>
+
+  <!-- EN: Aims for {0}s before firing, then cools down for {1}s. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <UIRethemedColonistCard_Blk_TimingTip>Vise pendant {0} s avant de tirer, puis recharge pendant {1} s.</UIRethemedColonistCard_Blk_TimingTip>
+
+  <!-- EN: Touch ({0} cells) -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_Blk_Touch>À bout portant ({0} cases)</UIRethemedColonistCard_Blk_Touch>
+
+  <!-- EN: Short ({0} cells) -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_Blk_Short>Courte ({0} cases)</UIRethemedColonistCard_Blk_Short>
+
+  <!-- EN: Medium ({0} cells) -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_Blk_Medium>Moyenne ({0} cases)</UIRethemedColonistCard_Blk_Medium>
+
+  <!-- EN: Long ({0} cells) -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_Blk_Long>Longue ({0} cases)</UIRethemedColonistCard_Blk_Long>
+
+  <!-- EN: Touch -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <UIRethemedColonistCard_Blk_RangeTouch>Contact</UIRethemedColonistCard_Blk_RangeTouch>
+
+  <!-- EN: Short -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <UIRethemedColonistCard_Blk_RangeShort>Courte</UIRethemedColonistCard_Blk_RangeShort>
+
+  <!-- EN: Medium -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
+  <UIRethemedColonistCard_Blk_RangeMedium>Moyenne</UIRethemedColonistCard_Blk_RangeMedium>
+
+  <!-- EN: Long -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <UIRethemedColonistCard_Blk_RangeLong>Longue</UIRethemedColonistCard_Blk_RangeLong>
+
+  <!-- EN: tainted -->
+  <UIRethemedColonistCard_Blk_Tainted>porté par un mort</UIRethemedColonistCard_Blk_Tainted>
+
+  <!-- EN: Rotting -->
+  <UIRethemedColonistCard_Blk_Rotting>Pourrit</UIRethemedColonistCard_Blk_Rotting>
+
+  <!-- EN: Not addictive -->
+  <UIRethemedColonistCard_Blk_NotAddictive>Ne rend pas dépendant</UIRethemedColonistCard_Blk_NotAddictive>
+
+  <!-- EN: Yours -->
+  <UIRethemedColonistCard_Blk_YourFaction>À vous</UIRethemedColonistCard_Blk_YourFaction>
+
+  <!-- EN: Natural goodwill: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_Blk_NaturalGoodwill>Bonne entente naturelle : {0}</UIRethemedColonistCard_Blk_NaturalGoodwill>
+
+  <!-- EN: Through the year: {0} to {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <UIRethemedColonistCard_Blk_TemperatureRange>Au fil de l'année : de {0} à {1}</UIRethemedColonistCard_Blk_TemperatureRange>
+
+  <!-- EN: {0} tiles -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <UIRethemedColonistCard_Blk_Tiles>{0} cases</UIRethemedColonistCard_Blk_Tiles>
+
+  <!-- EN: Click to select it. Shift-click to add it to what's selected. -->
+  <UIRethemedColonistCard_Blk_SelectFacility>Cliquez pour le sélectionner. Maj + clic pour l'ajouter à la sélection.</UIRethemedColonistCard_Blk_SelectFacility>
+
+  <!-- EN: No bills -->
+  <UIRethemedColonistCard_Blk_NoBills>Aucune tâche</UIRethemedColonistCard_Blk_NoBills>
+
+  <!-- EN: Suspended -->
+  <UIRethemedColonistCard_Blk_Suspended>Suspendue</UIRethemedColonistCard_Blk_Suspended>
+
+  <!-- EN: Click to open the Bills tab. -->
+  <UIRethemedColonistCard_Blk_OpenBills>Cliquez pour ouvrir l'onglet Tâches.</UIRethemedColonistCard_Blk_OpenBills>
+
+  <!-- EN: Click to close the Bills tab. -->
+  <UIRethemedColonistCard_Blk_CloseBills>Cliquez pour fermer l'onglet Tâches.</UIRethemedColonistCard_Blk_CloseBills>
+
+  <!-- EN: Nothing -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
+  <UIRethemedColonistCard_Blk_NoResearch>Rien</UIRethemedColonistCard_Blk_NoResearch>
+
+  <!-- EN: Nothing is being researched, so the bench sits idle. Pick a project on the Research tab. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_Blk_NoResearchTip>Aucune recherche en cours : le bureau ne sert à rien. Choisissez un projet dans l'onglet Recherche.</UIRethemedColonistCard_Blk_NoResearchTip>
+
+  <!-- EN: {0} of {1} research points done -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <UIRethemedColonistCard_Blk_ResearchTip>{0} points de recherche sur {1}</UIRethemedColonistCard_Blk_ResearchTip>
+
+  <!-- EN: Click to open the Research tab. -->
+  <UIRethemedColonistCard_Blk_OpenResearch>Cliquez pour ouvrir l'onglet Recherche.</UIRethemedColonistCard_Blk_OpenResearch>
+
+  <!-- EN: Click to close the Research tab. -->
+  <UIRethemedColonistCard_Blk_CloseResearch>Cliquez pour fermer l'onglet Recherche.</UIRethemedColonistCard_Blk_CloseResearch>
+
+  <!-- EN: Owner -->
+  <UIRethemedColonistCard_Blk_Owner>Propriétaire</UIRethemedColonistCard_Blk_Owner>
+
+  <!-- EN: Owners -->
+  <UIRethemedColonistCard_Blk_Owners>Propriétaires</UIRethemedColonistCard_Blk_Owners>
+
+  <!-- EN: No one -->
+  <!-- Auto (mémoire de traduction, autre mod : orion.cashregister) : à relire -->
+  <UIRethemedColonistCard_Blk_NoOwner>Personne</UIRethemedColonistCard_Blk_NoOwner>
+
+  <!-- EN: Medical -->
+  <UIRethemedColonistCard_Blk_MedicalBed>Médical</UIRethemedColonistCard_Blk_MedicalBed>
+
+  <!-- EN: Colonists -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <UIRethemedColonistCard_Blk_BedForColonists>Colons</UIRethemedColonistCard_Blk_BedForColonists>
+
+  <!-- EN: Prisoners -->
+  <UIRethemedColonistCard_Blk_BedForPrisoners>Prisonniers</UIRethemedColonistCard_Blk_BedForPrisoners>
+
+  <!-- EN: Slaves -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <UIRethemedColonistCard_Blk_BedForSlaves>Esclaves</UIRethemedColonistCard_Blk_BedForSlaves>
+
+  <!-- EN: At this rate it falls apart in {0}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_Blk_DeterioratingTip>À ce rythme, il se désagrège dans {0}.</UIRethemedColonistCard_Blk_DeterioratingTip>
+
+  <!-- EN: Nothing -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
+  <UIRethemedColonistCard_Blk_DrillNothing>Rien</UIRethemedColonistCard_Blk_DrillNothing>
+
+  <!-- EN: {0} {1} left within the drill's reach. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <UIRethemedColonistCard_Blk_DrillLeft>Il reste {0} {1} à portée de la foreuse.</UIRethemedColonistCard_Blk_DrillLeft>
+
+  <!-- EN: Nothing worth more is left within reach, so it brings up {0} for as long as it's drilled. -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_Blk_DrillRock>Rien de plus précieux ne reste à portée : elle remontera {0} tant qu'on forera.</UIRethemedColonistCard_Blk_DrillRock>
+
+  <!-- EN: Each portion brings up {0} {1}, times the driller's mining yield. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <UIRethemedColonistCard_Blk_DrillPortion>Chaque portion donne {0} {1}, multiplié par le rendement minier du foreur.</UIRethemedColonistCard_Blk_DrillPortion>
+
+  <!-- EN: Being drilled now. -->
+  <UIRethemedColonistCard_Blk_DrillBusy>Forage en cours.</UIRethemedColonistCard_Blk_DrillBusy>
+
+  <!-- EN: It can't be drilled without power. -->
+  <UIRethemedColonistCard_Blk_DrillNoPower>Impossible de forer sans énergie.</UIRethemedColonistCard_Blk_DrillNoPower>
+
+  <!-- EN: Apparel -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <UIRethemedColonistCard_Blk_Apparel>Vêtements</UIRethemedColonistCard_Blk_Apparel>
+
+  <!-- EN: Drugs -->
+  <UIRethemedColonistCard_Blk_Drugs>Drogues</UIRethemedColonistCard_Blk_Drugs>
+
+  <!-- EN: Food -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <UIRethemedColonistCard_Blk_Food>Nourriture</UIRethemedColonistCard_Blk_Food>
+
+  <!-- EN: {0} forced -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_Blk_ForcedCount>{0} imposé(s)</UIRethemedColonistCard_Blk_ForcedCount>
+
+  <!-- EN: Forced to wear {0}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_Blk_ForcedTip>Port imposé : {0}.</UIRethemedColonistCard_Blk_ForcedTip>
+
+  <!-- EN: Click to pick another policy. -->
+  <UIRethemedColonistCard_Blk_PickPolicy>Cliquez pour choisir une autre politique.</UIRethemedColonistCard_Blk_PickPolicy>
+
+  <!-- EN: Themed parts -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedColonistCard_Settings_PartsCard>Éléments aux couleurs du thème</UIRethemedColonistCard_Settings_PartsCard>
+
+  <!-- EN: {0} of {1} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
+  <UIRethemedColonistCard_Settings_PartsSummary>{0} sur {1}</UIRethemedColonistCard_Settings_PartsSummary>
+
+  <!-- EN: Which parts are themed. Untick one to use the game's own. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedColonistCard_Settings_PartsHint>Les éléments aux couleurs du thème. Décochez-en un pour utiliser celui du jeu.</UIRethemedColonistCard_Settings_PartsHint>
+
+  <!-- EN: Card size -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedColonistCard_Settings_CardCard>Taille des cartes</UIRethemedColonistCard_Settings_CardCard>
+
+  <!-- EN: {0} wide, {1} scale -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <UIRethemedColonistCard_Settings_CardSummary>{0} de large, échelle {1}</UIRethemedColonistCard_Settings_CardSummary>
+
+  <!-- EN: Pawns -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedColonistCard_Settings_PawnsCard>Personnages</UIRethemedColonistCard_Settings_PawnsCard>
+
+  <!-- EN: The kind of card being changed. Click to pick another. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_PickKindTip>Le type de carte à modifier. Cliquez pour en choisir un autre.</UIRethemedColonistCard_PickKindTip>
+
+  <!-- EN: off -->
+  <!-- Auto (mémoire de traduction, autre mod : ilyvion.loadingprogress) : à relire -->
+  <UIRethemedColonistCard_KindOff>désactivé</UIRethemedColonistCard_KindOff>
+
+  <!-- EN: {0}... -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedColonistCard_KindGroup>{0}...</UIRethemedColonistCard_KindGroup>
+
+  <!-- EN: {0} silver each, {1} of them. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <UIRethemedColonistCard_SilverEach>{0} argent l'unité, il y en a {1}.</UIRethemedColonistCard_SilverEach>
+
+</LanguageData>

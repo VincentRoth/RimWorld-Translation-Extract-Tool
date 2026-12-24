@@ -1,0 +1,51 @@
+﻿Mod : [LFS] UI Rethemed - Architect [lazyfridaystudio.uirethemed.architect]  — version jeu 1.7
+Entrées defs : 32, Keyed : 522
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Better Architect Menu, Architect Icons, Vanilla Gravship Expanded - Chapter 1, Research Reinvented, Vanilla Expanded Framework
+Note : Defs du mod : 32 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 9 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    25  UIRethemed.Core.ModThemeDef
+     3  UIRethemed.Architect.CardMarkDef
+     2  UIRethemed.Architect.CategoryNestDef
+     1  UIRethemed.Architect.MenuMirrorDef
+     1  UIRethemed.Architect.CategoryIconSourceDef
+
+== Types de def introuvables (DLL absente ?) ==
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.gravship) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+      13  ModThemeColor.key
+      13  ModThemeColor.color
+       7  ModThemeColor.group
+       6  ModThemePattern.key
+       6  ModThemePattern.group
+       2  ModThemeDef.mod
+       2  ModThemeDef.icon
+       2  CategoryNestDef.extension
+       2  CategoryNestDef.parentField
+       1  MaterialListDef.settingType
+       1  MaterialListDef.settingField
+       1  MaterialListDef.freeIcon
+       1  MenuMirrorDef.rowType
+       1  MenuMirrorDef.rowCategory
+       1  MenuMirrorDef.rowCards
+       1  MenuMirrorDef.rowOrders
+       1  MenuMirrorDef.split
+       1  MenuMirrorDef.rows
+       1  MenuMirrorDef.forget
+       1  MenuMirrorDef.hidesTop
+       1  MenuMirrorDef.hidesDesignator
+       1  MenuMirrorDef.keepsOrders
+       1  MenuMirrorDef.asListed
+       1  MenuMirrorDef.restLabel
+       1  SubSoundDef.name
+       1  CategoryIconSourceDef.method
+       1  CategoryIconSourceDef.missing
+       1  CardMarkDef.tagKey
+       1  CardMarkDef.color
+       1  BuildSkillDef.modExtension
+       1  BuildSkillDef.skill
+       1  BuildSkillDef.level
+       1  BuildSkillDef.workType

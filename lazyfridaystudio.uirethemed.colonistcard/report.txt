@@ -1,0 +1,76 @@
+﻿Mod : [LFS] UI Rethemed - Colonist Card [lazyfridaystudio.uirethemed.colonistcard]  — version jeu 1.7
+Entrées defs : 367, Keyed : 273
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Achtung!, Vehicle Framework, Nice Bill Tab, Useful Marks, Smart Farming, ReGrowth 2, Hospitality (Continued), [LFS] UI Rethemed - Assign
+Note : Defs du mod : 367 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 49 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   245  UIRethemed.ColonistCard.CardBlockDef
+    58  UIRethemed.ColonistCard.CardKindDef
+    34  UIRethemed.Core.ModThemeDef
+    20  UIRethemed.ColonistCard.StatusLineDef
+     6  UIRethemed.ColonistCard.CardHeaderButtonDef
+     2  UIRethemed.ColonistCard.PortraitMarkDef
+     1  UIRethemed.ColonistCard.BedUseDef
+     1  UIRethemed.ColonistCard.PortraitClickDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/JoyGiverDef[defName="RG_BatheJoyGiver"]/baseChance
+  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_SmartFarming
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_PerspectiveOres
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_MakeCamp
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_WeatherStates
+  ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/Beauty
+  ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/BeautyOutdoors
+  ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_SnowOnWalls
+  ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_Puddles
+  ReGrowth 2/TundraCotton_MO.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+
+== Types de def introuvables (DLL absente ?) ==
+  VEF.AnimalBehaviours.GenericToggleableAnimalDef (mod regrowth.botr.core) : type introuvable, repli sur les champs usuels
+  VEF.AnimalGenes.FeratypeDef (mod regrowth.botr.core) : type introuvable, repli sur les champs usuels
+  VEF.AnimalGenes.FeratypeFamilyDef (mod regrowth.botr.core) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+     217  CardBlockDef.icon
+     217  CardBlockDef.style
+     217  CardBlockDef.format
+     217  CardBlockDef.colorBy
+     215  CardBlockDef.kinds
+      60  CardBlockDef.infoLines
+      51  CardKindDef.icon
+      40  StatusLineDef.iconPath
+      34  CardBlockDef.part
+      28  StatusLineDef.keys
+      22  ModThemeColor.key
+      22  ModThemeColor.color
+      12  CardKindDef.parent
+      12  StatusLineDef.states
+      10  ModThemeColor.group
+       7  CardBlockDef.value
+       5  CardHeaderButtonDef.icon
+       5  CardHeaderButtonDef.action
+       5  CardHeaderButtonDef.showWhen
+       4  CardBlockDef.givesWayTo
+       4  ModThemePattern.key
+       4  ModThemePattern.group
+       3  CardPortraitDef.mod
+       3  CardPortraitDef.portrait
+       3  CardBlockDef.mostOf
+       3  CardBlockDef.unit
+       2  ModThemeDef.mod
+       2  ModThemeDef.icon
+       2  NeedDefaultsDef.startHidden
+       2  CardPortraitDef.draw
+       2  CardPortraitDef.replaces
+       2  CardBlockDef.warn
+       2  CardBlockDef.when
+       1  CardPortraitDef.showFor
+       1  CardPortraitDef.hideFor
+       1  CardPortraitDef.quiet
+       1  InspectCacheDef.mod
+       1  InspectCacheDef.cache
+       1  CardKindDef.thingClasses
+       1  CardKindDef.hide

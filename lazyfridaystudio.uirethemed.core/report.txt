@@ -1,0 +1,68 @@
+﻿Mod : [LFS] UI Rethemed - Core [lazyfridaystudio.uirethemed.core]  — version jeu 1.7
+Entrées defs : 136, Keyed : 393
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Animal Traits System, Vanilla Skills Expanded, Quality Colors (Continued), Trait and Backstory Icons, Vehicle Framework, Dubs Bad Hygiene, Export and Import Mod Settings, Vanilla Ranching Expanded
+Note : Defs du mod : 136 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 5 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    41  UIRethemed.Core.ModThemeDef
+    30  UIRethemed.Core.PatternDef
+    22  UIRethemed.Core.ThemePaletteDef
+    10  UIRethemed.Core.ActivityLookDef
+    10  UIRethemed.Core.EffectDef
+    10  UIRethemed.Core.RelationKindDef
+     8  UIRethemed.Core.BarLookDef
+     4  UIRethemed.Core.PawnCardDef
+     1  UIRethemed.Core.BuildableIconDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
+
+== Types de def introuvables (DLL absente ?) ==
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
+  AlphaMemes.RanchAnimalsDef (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
+  GeneticRim.ExtractableAnimalsList (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+     593  GameIconDef.defType
+     593  GameIconDef.icon
+     324  GameIconDef.forDefs
+     269  GameIconDef.forDef
+     146  TraitLookDef.icon
+     146  TraitLookDef.color
+      36  ModThemeColor.key
+      36  ModThemeColor.color
+      30  ModThemeColor.group
+      28  PatternDef.texPath
+      22  ThemePaletteDef.icon
+      20  ActivityLookDef.iconPath
+      20  RelationKindDef.color
+      20  RelationKindDef.icon
+      20  ThemePaletteDef.window
+      20  ThemePaletteDef.panel
+      20  ThemePaletteDef.card
+      20  ThemePaletteDef.well
+      20  ThemePaletteDef.green
+      18  ActivityLookDef.states
+      18  QualityColor.color
+      17  GameIconDef.forClasses
+      16  ActivityLookDef.jobs
+       3  ModButtonIconDef.texPath
+       3  ModButtonIconDef.icon
+       2  ActivityLookDef.mentalStates
+       2  ModThemeDef.mod
+       2  ModThemeDef.icon
+       2  PawnCardDef.icon
+       2  PassionWash.value
+       2  PassionWash.color
+       2  QualityColorDef.mod
+       1  PassionLookDef.mod
+       1  PassionLookDef.passion
+       1  PassionLookDef.icon
+       1  PassionLookDef.color
+       1  SkillCapDef.mod
+       1  SkillCapDef.maxLevel
+       1  QualityColorDef.colorsFrom
+       1  QualityColorDef.plain

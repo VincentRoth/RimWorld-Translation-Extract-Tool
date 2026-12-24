@@ -1,0 +1,36 @@
+﻿Mod : [LFS] UI Rethemed - Psycasts [lazyfridaystudio.uirethemed.psycasts]  — version jeu 1.7
+Entrées defs : 92, Keyed : 162
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : VPE - Hydromancer, Psycasts²
+Note : Defs du mod : 92 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 38 entrées en plus du mod seul
+Note : Listes modifiées par une variante conditionnelle avant leur fin : 1 ; à risque (même clé, texte différent selon la condition) : 1 listes, 6 clés ; clés propres à la variante (erreur sans effet sans la condition) : 0 ; clés absentes de la variante : 0
+Note :   à risque : UIRethemed.Core.ModThemeDef/UIRethemedPsycasts_Theme.colors (clés au texte différent : 6)
+Note : Variante « avec VPE - Hydromancer (vpe.hydromancer.sentinel) » : 6 clés au texte différent, 0 propres à cette variante -> Variantes\vpe.hydromancer.sentinel
+Note : Variante « avec Psycasts² (astryl.psycasts) » : 26 clés au texte différent, 0 propres à cette variante -> Variantes\astryl.psycasts
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    82  UIRethemed.Core.ModThemeDef
+     4  UIRethemed.Psycasts.PsycastHookDef
+     2  UIRethemed.Psycasts.ModDialogDef
+     1  UIRethemed.Psycasts.PathPickDef
+     1  UIRethemed.Psycasts.CasterListDef
+     1  UIRethemed.Core.UIModOverrideDef
+     1  UIRethemed.Psycasts.ModCanvasDef
+
+== Champs ignorés : utilisés comme identifiant par le code (comparés, clé de dictionnaire, clé Keyed...) ==
+   Une traduction casserait la recherche (cas Facial Animation RightEyeLabel). Une traduction déjà saisie passe en OBSOLETE.
+       2  UIRethemed.Core.UIModOverrideDef.owner  [compare : UIRethemed.Core.UIModOverrides::Apply]  ex. owner = UI Rethemed - Psycasts
+
+== Champs texte non marqués ignorés (top 40) ==
+      64  ModThemeColor.key
+      64  ModThemeColor.group
+      64  ModThemeColor.color
+       2  ModThemeDef.mod
+       2  ModThemeDef.icon
+       2  ModThemePattern.key
+       2  ModThemePattern.group
+       1  TabButtons.label
+       1  UIModOverrideDef.harmonyId
+       1  UIModOverrideDef.methods
+       1  UIModOverrideDef.setting

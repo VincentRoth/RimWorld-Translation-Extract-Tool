@@ -1,0 +1,198 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: hegemony -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <UIRethemedFactions_Hegemony.label>hégémonie</UIRethemedFactions_Hegemony.label>
+
+  <!-- EN: territory -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <UIRethemedFactions_Hegemony.rows.0.label>territoire</UIRethemedFactions_Hegemony.rows.0.label>
+
+  <!-- EN: The world tiles this faction claims, from Hegemony. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedFactions_Hegemony.rows.0.description>Les cases du monde que cette faction revendique, d'après Hegemony.</UIRethemedFactions_Hegemony.rows.0.description>
+
+  <!-- EN: {0} tiles -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedFactions_Hegemony.rows.0.format>{0} cases</UIRethemedFactions_Hegemony.rows.0.format>
+
+  <!-- EN: at war -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <UIRethemedFactions_Hegemony.rows.1.label>en guerre</UIRethemedFactions_Hegemony.rows.1.label>
+
+  <!-- EN: Hegemony has this faction at war with you. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedFactions_Hegemony.rows.1.description>Cette faction est en guerre contre vous selon Hegemony.</UIRethemedFactions_Hegemony.rows.1.description>
+
+  <!-- EN: FactionTerritories2.HegemonyApi:AreAtWar(faction, player) -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <UIRethemedFactions_Hegemony.rows.1.value>TODO</UIRethemedFactions_Hegemony.rows.1.value>
+
+  <!-- EN: With you -->
+  <UIRethemedFactions_Hegemony.rows.1.format>Avec vous</UIRethemedFactions_Hegemony.rows.1.format>
+
+  <!-- EN: your vassals -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <UIRethemedFactions_Hegemony.rows.2.label>vos vassaux</UIRethemedFactions_Hegemony.rows.2.label>
+
+  <!-- EN: Its settlements that are your vassals, in Hegemony. They're marked under Settlements, and the Vassalage button is under Actions. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedFactions_Hegemony.rows.2.description>Ses implantations qui sont vos vassales, dans Hegemony. Elles sont marquées sous Implantations, et le bouton Vassalité se trouve sous Actions.</UIRethemedFactions_Hegemony.rows.2.description>
+
+  <!-- EN: values -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <UIRethemedFactions_Hegemony.rows.3.label>valeurs</UIRethemedFactions_Hegemony.rows.3.label>
+
+  <!-- EN: What its leader's traits and its memes make it care about, in Hegemony. See a settlement's Overview for faction effects and priorities. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedFactions_Hegemony.rows.3.description>Ce à quoi les traits de son dirigeant et ses mèmes la rendent sensible, dans Hegemony. Consultez la vue d'ensemble d'une implantation pour les effets et les priorités de la faction.</UIRethemedFactions_Hegemony.rows.3.description>
+
+  <!-- EN: agreements -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <UIRethemedFactions_Hegemony.strips.0.label>accords</UIRethemedFactions_Hegemony.strips.0.label>
+
+  <!-- EN: Agreements in force between this faction and you. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedFactions_Hegemony.strips.0.description>Les accords en vigueur entre cette faction et vous.</UIRethemedFactions_Hegemony.strips.0.description>
+
+  <!-- EN: truce -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <UIRethemedFactions_Hegemony.strips.0.chips.0.label>trêve</UIRethemedFactions_Hegemony.strips.0.chips.0.label>
+
+  <!-- EN: A truce with you is in force. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedFactions_Hegemony.strips.0.chips.0.description>Une trêve avec vous est en vigueur.</UIRethemedFactions_Hegemony.strips.0.chips.0.description>
+
+  <!-- EN: FactionTerritories2.HegemonyApi:GetAgreements(faction, player).Truce -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <UIRethemedFactions_Hegemony.strips.0.chips.0.showWhen>TODO</UIRethemedFactions_Hegemony.strips.0.chips.0.showWhen>
+
+  <!-- EN: defensive pact -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <UIRethemedFactions_Hegemony.strips.0.chips.1.label>pacte de défense</UIRethemedFactions_Hegemony.strips.0.chips.1.label>
+
+  <!-- EN: They'll come to your defence, and you to theirs. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedFactions_Hegemony.strips.0.chips.1.description>Elle viendra à votre défense, et vous à la sienne.</UIRethemedFactions_Hegemony.strips.0.chips.1.description>
+
+  <!-- EN: FactionTerritories2.HegemonyApi:GetAgreements(faction, player).DefensivePact -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <UIRethemedFactions_Hegemony.strips.0.chips.1.showWhen>TODO</UIRethemedFactions_Hegemony.strips.0.chips.1.showWhen>
+
+  <!-- EN: open borders -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <UIRethemedFactions_Hegemony.strips.0.chips.2.label>frontières ouvertes</UIRethemedFactions_Hegemony.strips.0.chips.2.label>
+
+  <!-- EN: Your people may cross their territory. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedFactions_Hegemony.strips.0.chips.2.description>Les vôtres peuvent traverser son territoire.</UIRethemedFactions_Hegemony.strips.0.chips.2.description>
+
+  <!-- EN: FactionTerritories2.HegemonyApi:GetAgreements(faction, player).OpenBorders -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <UIRethemedFactions_Hegemony.strips.0.chips.2.showWhen>TODO</UIRethemedFactions_Hegemony.strips.0.chips.2.showWhen>
+
+  <!-- EN: your borders open -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <UIRethemedFactions_Hegemony.strips.0.chips.3.label>vos frontières ouvertes</UIRethemedFactions_Hegemony.strips.0.chips.3.label>
+
+  <!-- EN: Their people may cross your territory. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedFactions_Hegemony.strips.0.chips.3.description>Les siens peuvent traverser votre territoire.</UIRethemedFactions_Hegemony.strips.0.chips.3.description>
+
+  <!-- EN: FactionTerritories2.HegemonyApi:GetAgreements(faction, player).ReverseOpenBorders -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <UIRethemedFactions_Hegemony.strips.0.chips.3.showWhen>TODO</UIRethemedFactions_Hegemony.strips.0.chips.3.showWhen>
+
+  <!-- EN: trade agreement -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <UIRethemedFactions_Hegemony.strips.0.chips.4.label>accord commercial</UIRethemedFactions_Hegemony.strips.0.chips.4.label>
+
+  <!-- EN: A trade agreement with you is in force. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedFactions_Hegemony.strips.0.chips.4.description>Un accord commercial avec vous est en vigueur.</UIRethemedFactions_Hegemony.strips.0.chips.4.description>
+
+  <!-- EN: FactionTerritories2.HegemonyApi:GetAgreements(faction, player).TradeAgreement -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <UIRethemedFactions_Hegemony.strips.0.chips.4.showWhen>TODO</UIRethemedFactions_Hegemony.strips.0.chips.4.showWhen>
+
+  <!-- EN: at war with -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <UIRethemedFactions_Hegemony.strips.1.label>en guerre avec</UIRethemedFactions_Hegemony.strips.1.label>
+
+  <!-- EN: The other factions Hegemony has it at war with. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedFactions_Hegemony.strips.1.description>Les autres factions avec lesquelles elle est en guerre selon Hegemony.</UIRethemedFactions_Hegemony.strips.1.description>
+
+  <!-- EN: FactionTerritories2.HegemonyApi:AreAtWar(faction, other) -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <UIRethemedFactions_Hegemony.strips.1.factionsWhere>TODO</UIRethemedFactions_Hegemony.strips.1.factionsWhere>
+
+  <!-- EN: {0} is at war with {1}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <UIRethemedFactions_Hegemony.strips.1.factionTip>{0} est en guerre avec {1}.</UIRethemedFactions_Hegemony.strips.1.factionTip>
+
+  <!-- EN: power -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <UIRethemedFactions_Hegemony_Power.label>énergie</UIRethemedFactions_Hegemony_Power.label>
+
+  <!-- EN: economy -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <UIRethemedFactions_Hegemony_Power.rows.0.label>économie</UIRethemedFactions_Hegemony_Power.rows.0.label>
+
+  <!-- EN: Recorded prosperity, materials, food and travelling wealth; player colonies use map wealth. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedFactions_Hegemony_Power.rows.0.description>Prospérité, matériaux, nourriture et richesse en voyage enregistrés ; pour les colonies du joueur, la richesse de la carte.</UIRethemedFactions_Hegemony_Power.rows.0.description>
+
+  <!-- EN: military -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <UIRethemedFactions_Hegemony_Power.rows.1.label>armée</UIRethemedFactions_Hegemony_Power.rows.1.label>
+
+  <!-- EN: Estimated healthy troops, active mechs, armed slaves, equipment and technology. This is not a prediction of victory. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedFactions_Hegemony_Power.rows.1.description>Estimation des troupes valides, mechs actifs, esclaves armés, équipement et technologie. Ce n'est pas une prédiction de victoire.</UIRethemedFactions_Hegemony_Power.rows.1.description>
+
+  <!-- EN: settlements -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <UIRethemedFactions_Hegemony_Power.rows.2.label>implantations</UIRethemedFactions_Hegemony_Power.rows.2.label>
+
+  <!-- EN: Settlements included in this faction's recorded domain. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedFactions_Hegemony_Power.rows.2.description>Les implantations comprises dans le domaine enregistré de cette faction.</UIRethemedFactions_Hegemony_Power.rows.2.description>
+
+  <!-- EN: people -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <UIRethemedFactions_Hegemony_Power.rows.3.label>population</UIRethemedFactions_Hegemony_Power.rows.3.label>
+
+  <!-- EN: Recorded population included in this faction's power estimate. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedFactions_Hegemony_Power.rows.3.description>La population enregistrée, comprise dans l'estimation de puissance de cette faction.</UIRethemedFactions_Hegemony_Power.rows.3.description>
+
+  <!-- EN: technology -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <UIRethemedFactions_Hegemony_Power.rows.4.label>technologie</UIRethemedFactions_Hegemony_Power.rows.4.label>
+
+  <!-- EN: Technology used in this faction's power estimate. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedFactions_Hegemony_Power.rows.4.description>La technologie prise en compte dans l'estimation de puissance de cette faction.</UIRethemedFactions_Hegemony_Power.rows.4.description>
+
+</LanguageData>

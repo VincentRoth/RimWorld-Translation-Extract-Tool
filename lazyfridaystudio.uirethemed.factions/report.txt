@@ -1,0 +1,44 @@
+﻿Mod : [LFS] UI Rethemed - Factions [lazyfridaystudio.uirethemed.factions]  — version jeu 1.7
+Entrées defs : 171, Keyed : 142
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Hegemony - Faction Territories and Vassalage 2, Simple Leadership, Simple Warrants, Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Tribals, Vanilla Outposts Expanded
+Note : Defs du mod : 171 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 98 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   113  UIRethemed.Factions.FactionCardDef
+    28  UIRethemed.Core.ModThemeDef
+     9  UIRethemed.Factions.FactionSummaryDef
+     8  UIRethemed.Factions.FactionBadgeDef
+     5  UIRethemed.Factions.FactionButtonDef
+     3  UIRethemed.Factions.FactionTrendDef
+     2  UIRethemed.Factions.SettlementMarkDef
+     2  UIRethemed.Factions.TitleBarSpaceDef
+     1  UIRethemed.Factions.FactionIconDef
+
+== Champs texte non marqués ignorés (top 40) ==
+      42  Row.iconPath
+      28  Row.value
+      14  ModHookDef.requiresType
+      14  ModHookDef.iconPath
+      12  ModThemeColor.key
+      12  ModThemeColor.color
+      11  ModHookDef.showWhen
+      10  Row.tip
+      10  Row.showWhen
+       8  Row.hideWhen
+       8  ModThemePattern.key
+       8  ModThemePattern.group
+       5  ModHookDef.hideWhen
+       4  FactionSummaryDef.value
+       3  Line.value
+       2  FactionTrendDef.value
+       2  ModThemeDef.mod
+       2  ModThemeDef.icon
+       2  Strip.iconPath
+       1  FactionButtonDef.disableWhen
+       1  FactionButtonDef.opens
+       1  FactionButtonDef.settlementWhere
+       1  FactionButtonDef.calls
+       1  Row.settlementsWhere
+       1  FactionIconDef.icon

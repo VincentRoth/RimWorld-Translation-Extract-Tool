@@ -1,0 +1,60 @@
+﻿Mod : [LFS] UI Rethemed - Schedule [lazyfridaystudio.uirethemed.schedule]  — version jeu 1.7
+Entrées defs : 71, Keyed : 367
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : [LFS] UI Rethemed - Colonist Portrait, Better Pawn Control
+Note : Defs du mod : 71 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 15 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    39  UIRethemed.Core.ModThemeDef
+    12  UIRethemed.Schedule.ScheduleTemplateDef
+    12  UIRethemed.Schedule.PresetSourceDef
+     5  UIRethemed.Schedule.ScheduleConditionDef
+     2  UIRethemed.Schedule.PawnGroupSourceDef
+     1  UIRethemed.Core.UIModOverrideDef
+
+== Champs ignorés : utilisés comme identifiant par le code (comparés, clé de dictionnaire, clé Keyed...) ==
+   Une traduction casserait la recherche (cas Facial Animation RightEyeLabel). Une traduction déjà saisie passe en OBSOLETE.
+       3  UIRethemed.Core.UIModOverrideDef.owner  [compare : UIRethemed.Core.UIModOverrides::Apply]  ex. owner = UI Rethemed - Schedule
+
+== Champs texte non marqués ignorés (top 40) ==
+      24  TemplateBlock.activity
+      22  ModThemeColor.key
+      22  ModThemeColor.color
+      12  ScheduleTemplateDef.icon
+      12  ScheduleTemplateDef.color
+      12  ScheduleTemplateDef.fill
+      10  GameIconDef.forDef
+      10  GameIconDef.defType
+      10  GameIconDef.icon
+      10  ScheduleConditionDef.conditions
+      10  ScheduleConditionDef.icon
+      10  ScheduleConditionDef.colorKey
+       6  ModThemePattern.key
+       6  ModThemePattern.group
+       4  ModThemeColor.group
+       2  ModThemeDef.mod
+       2  ModThemeDef.icon
+       2  PresetSourceDef.captionKey
+       2  PresetSourceDef.manageKey
+       2  PresetSourceDef.copyKey
+       2  PresetSourceDef.pasteKey
+       2  PresetSourceDef.presets
+       2  PresetSourceDef.active
+       2  PresetSourceDef.name
+       2  PresetSourceDef.id
+       2  PresetSourceDef.pawns
+       2  PresetSourceDef.dirty
+       2  PresetSourceDef.beforePick
+       2  PresetSourceDef.canPaste
+       2  PresetSourceDef.paste
+       2  PresetSourceDef.manage
+       1  PawnGroupSourceDef.icon
+       1  PawnGroupSourceDef.groups
+       1  PawnGroupSourceDef.id
+       1  PawnGroupSourceDef.name
+       1  PawnGroupSourceDef.members
+       1  PawnGroupSourceDef.color
+       1  PawnGroupSourceDef.groupIcon
+       1  PawnGroupSourceDef.when
+       1  PresetSourceDef.followDefaultKey

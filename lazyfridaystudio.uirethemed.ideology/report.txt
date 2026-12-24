@@ -1,0 +1,43 @@
+﻿Mod : [LFS] UI Rethemed - Ideology [lazyfridaystudio.uirethemed.ideology]  — version jeu 1.7
+Entrées defs : 44, Keyed : 366
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : [LFS] UI Rethemed - Notifications, Vanilla Ideology Expanded - Memes and Structures, Alpha Memes
+Note : Defs du mod : 44 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 12 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    32  UIRethemed.Core.ModThemeDef
+     6  UIRethemed.Ideology.IdeoTabButtonDef
+     3  UIRethemed.Ideology.PreceptGroupDef
+     2  UIRethemed.Core.UIModOverrideDef
+     1  UIRethemed.Ideology.RitualLinkDef
+
+== Champs ignorés : utilisés comme identifiant par le code (comparés, clé de dictionnaire, clé Keyed...) ==
+   Une traduction casserait la recherche (cas Facial Animation RightEyeLabel). Une traduction déjà saisie passe en OBSOLETE.
+      12  UIRethemed.Core.UIModOverrideDef.owner  [compare : UIRethemed.Core.UIModOverrides::Apply]  ex. owner = UI Rethemed - Ideology
+
+== Champs texte non marqués ignorés (top 40) ==
+      16  ModThemeColor.key
+      16  ModThemeColor.color
+       6  ModThemePattern.key
+       6  ModThemePattern.group
+       5  TabFriendDef.harmonyId
+       3  PreceptGroupDef.issue
+       3  PreceptGroupDef.preceptClass
+       3  PreceptGroupDef.labelKey
+       3  PreceptGroupDef.addLabelKey
+       3  IdeoTabButtonDef.labelKey
+       3  IdeoTabButtonDef.icon
+       2  ModThemeDef.mod
+       2  ModThemeDef.icon
+       2  StyleLimitDef.most
+       2  UIModOverrideDef.harmonyId
+       2  UIModOverrideDef.setting
+       2  UIModOverrideDef.methods
+       2  IdeoTabButtonDef.mainButton
+       1  RitualLinkDef.iconPath
+       1  PreceptGroupDef.gender
+       1  IdeoTabButtonDef.windowClass
+       1  PreceptGroupDef.iconPath
+       1  PreceptGroupDef.section
+       1  PreceptGroupDef.meme
