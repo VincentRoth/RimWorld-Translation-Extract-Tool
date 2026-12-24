@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Dragon Thieves -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DragonThieves.label>Voleurs de dragons</DragonThieves.label>
+
+  <!-- EN: You have done it, you escaped capture for your crimes. Now in possession of a dragon egg you must prepare for its arrival, or simply sell it off. Thieves have to survive somehow. \n\nNote: Since you'll start poor and lack technology, this is a difficult scenario. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <DragonThieves.description>Vous avez réussi : vous avez échappé à la justice malgré vos crimes. Vous voilà en possession d'un œuf de dragon, et vous devez préparer sa venue au monde, ou tout simplement le vendre. Les voleurs doivent bien vivre, après tout. \n\nRemarque : vous commencez sans argent ni technologie, ce scénario est donc difficile.</DragonThieves.description>
+
+  <!-- EN: Four runaway tribesmen with a very valuable egg. Difficult. -->
+  <DragonThieves.scenario.summary>Quatre fugitifs d'une tribu avec un œuf très précieux. Difficile.</DragonThieves.scenario.summary>
+
+  <!-- EN: You and your cronies had successfully snuck into the sacred temple; knowing from rumours something very valuable was hidden inside. Once the guards were alerted of your prescence you had no choice but to hide and take what you could get, or else suffer the consequences of attempted theft. When you finally escaped pursuit you decided to see what you managed to grab, and you did it. You stole the dragon egg. Now you must survive with minimal supplies, and a soon to be very hungry dragon.\n\nYour success is currently temporary, and the rest of your journey is going to be difficult, but you will have a great advantage in the future. If you make it that far. -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <DragonThieves.scenario.parts.GameStartDialog.text>Vous et vos complices aviez réussi à vous glisser dans le temple sacré ; d'après la rumeur, il abritait un objet de très grande valeur. Quand les gardes ont été alertés de votre présence, vous n'avez eu d'autre choix que de vous cacher et de prendre ce qui vous tombait sous la main, sous peine de subir le châtiment des voleurs. Une fois vos poursuivants semés, vous avez regardé votre butin, et vous aviez réussi : vous aviez volé l'œuf de dragon. Vous devez maintenant survivre avec un minimum de vivres et un dragon qui aura bientôt très faim.\n\nVotre réussite n'est pour l'instant que provisoire et la suite du voyage sera difficile, mais vous aurez plus tard un grand avantage. Si vous arrivez jusque-là.</DragonThieves.scenario.parts.GameStartDialog.text>
+
+  <!-- EN: Dragon Thieves -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label si scenario.name est vide, avant l'injection) -->
+  <DragonThieves.scenario.name>Voleurs de dragons</DragonThieves.scenario.name>
+
+  <!-- EN: You have done it, you escaped capture for your crimes. Now in possession of a dragon egg you must prepare for its arrival, or simply sell it off. Thieves have to survive somehow. \n\nNote: Since you'll start poor and lack technology, this is a difficult scenario. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) | Texte absent du XML : description affichée dans la liste des scénarios (ScenarioDef.PostLoad copie description si scenario.description est vide, avant l'injection) -->
+  <DragonThieves.scenario.description>Vous avez réussi : vous avez échappé à la justice malgré vos crimes. Vous voilà en possession d'un œuf de dragon, et vous devez préparer sa venue au monde, ou tout simplement le vendre. Les voleurs doivent bien vivre, après tout. \n\nRemarque : vous commencez sans argent ni technologie, ce scénario est donc difficile.</DragonThieves.scenario.description>
+
+</LanguageData>

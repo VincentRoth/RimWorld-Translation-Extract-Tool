@@ -1,0 +1,144 @@
+﻿Mod : Dragons Descent [onyxae.dragonsdescent]  — version jeu 1.7
+Entrées defs : 1070, Keyed : 100
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : A RimWorld of Magic, RimNauts 2, Giddy-Up 2 - Continued, Alpha Biomes, Biomes! Islands
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 2
+Note :   touché : Vanilla Ranching Expanded [vanillaexpanded.ranching] (1 def(s), xpath : Caravan_Outlander_Exotic)
+Note :   touché : Medical System Expansion 2 [mse2.core] (1 def(s), xpath : InstallPowerClawAnimal)
+Note : Defs du mod : 1070 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 20 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
+Note : Fichiers de mots (Strings) : 3 fichiers, 299 lignes, 0 traductions reprises
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   444  PawnKindDef
+   280  ThingDef
+   123  HediffDef
+    51  BodyDef
+    21  DD.RitualDef
+    20  DamageDef
+    18  RecipeDef
+    13  BodyPartGroupDef
+    12  VEF.Abilities.AbilityDef
+    12  RecordDef
+     9  WorkGiverDef
+     8  BodyPartDef
+     8  ResearchProjectDef
+     8  ToolCapacityDef
+     6  ThoughtDef
+     6  ScenarioDef
+     6  ScenPartDef
+     4  DD.GenusDef
+     3  JobDef
+     3  RulePackDef
+     3  ThingCategoryDef
+     2  NeedDef
+     2  LifeStageDef
+     2  IncidentDef
+     2  MVCF.ModDef
+     1  ChemicalDef
+     1  ResearchTabDef
+     1  StuffCategoryDef
+     1  TraderKindDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Giddy-Up 2 - Continued/BiotechOffsets.xml: GiddyUp.PatchOperationDrawingOffset
+  Giddy-Up 2 - Continued/CoreOffsets.xml: GiddyUp.PatchOperationDrawingOffset
+  Giddy-Up 2 - Continued/IdeologyOffsets.xml: GiddyUp.PatchOperationDrawingOffset
+  Giddy-Up 2 - Continued/OdysseyOffsets.xml: GiddyUp.PatchOperationDrawingOffset
+
+== Types de def introuvables (DLL absente ?) ==
+  AbilityUserAI.AbilityUserAIProfileDef (mod torann.arimworldofmagic) : type introuvable, repli sur les champs usuels
+  AbilityUserAI.AbilityAIDef (mod torann.arimworldofmagic) : type introuvable, repli sur les champs usuels
+  AbilityUser.AbilityDef (mod torann.arimworldofmagic) : type introuvable, repli sur les champs usuels
+  AbilityUser.ProjectileDef_Ability (mod torann.arimworldofmagic) : type introuvable, repli sur les champs usuels
+  AbilityUser.ProjectileDef_AbilityLaser (mod torann.arimworldofmagic) : type introuvable, repli sur les champs usuels
+  HugsLib.UpdateFeatureDef (mod torann.arimworldofmagic) : type introuvable, repli sur les champs usuels
+  VanillaPlantsExpandedMorePlants.AquaticGrowZoneTerrainsDef (mod biomesteam.biomescore) : type introuvable, repli sur les champs usuels
+  FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
+  AlphaMemes.RanchAnimalsDef (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
+  GeneticRim.ExtractableAnimalsList (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+     180  AlternateGraphic.texPath
+      80  WingedFlyerVariant.variantPath
+      24  SubSoundDef.name
+      22  CompProperties_DiseaseImmunity.hediffsToRemove
+      22  BreedingPoolExtension.pool
+      20  RitualDef.iconPath
+      12  AllowedLifeStages.allowedLifeStagesCSV
+       8  AbilityDef.iconPath
+       4  CompProperties_EggIncubator.gizmoIconPath
+       4  StockGenerator_BuyTradeTag.tag
+       2  RequireBodyPartExtension.disableMessageKey
+       2  WingedFlyerAbilityExtension.underRoofStartKey
+       2  WingedFlyerAbilityExtension.underRoofEndKey
+       2  CannotUseWhileFormingCaravanExtension.disableMessageKey
+       2  MinimumAgeExtension.underMinAgeKey
+       2  HediffCompProperties_ThoughtEffecter.thoughtDef
+       2  HediffCompProperties_ThoughtEffecter.thoughtDefWhenSuffering
+       2  HediffGiver_Ferocity.penaltyReason
+       2  ExpandableGraphicData.texPath
+       2  ExpandableGraphicData.texPathFadeOut
+       2  SkyfallerProperties.shadow
+       2  ScenPart_PlanetLayer.tag
+       2  ModDef.ActivateFeatures
+
+== Avertissements ==
+  ParentName introuvable : BaseAbility (def AbilityUser.AbilityDef/Forge_Verb)
+  ParentName introuvable : StoneBridgeBase (def TerrainDef/VFEArch_BridgeCoral)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/VFEArch_CobblestoneFloorCoral)
+  ParentName introuvable : StoneSlabsBase (def TerrainDef/VFEArch_SlabsCoral)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/VFEArch_PolishedStoneFloorCoral)
+  ParentName introuvable : VFEC_MosaicsStoneBase (def TerrainDef/VFEC_MosaicsCoral)
+  ParentName introuvable : StoneBridgeBase (def TerrainDef/SBridgeDeepCoral)
+  ParentName introuvable : SimpleAnimalGear_Base (def ThingDef/SimpleAnimalGear_BaseSmithable)
+  ParentName introuvable : SimpleAnimalGear_Base (def ThingDef/SimpleAnimalGear_Glittertech)
+  ParentName introuvable : SimpleAnimalGear_BaseTailorable (def ThingDef/DD_DragonSaddle)
+  ParentName introuvable : DankPyon_MineShaftBase (def RecipeDef/BMT_MakeStoneChunks_Coral)
+  Type ignoré, DLL absente : TorannMagic.TMAbilityDef (Could not find assembly 'AbilityUser, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null'. Either explicitly load this assembly using a method such as LoadFromAssemblyPath() or use a MetadataAssemblyResolver that returns a valid assembly.)
+  ParentName introuvable : BodyPartBionicBaseADS (def ThingDef/BionicLegAnimal)
+  ParentName introuvable : BodyPartBionicBaseADS (def ThingDef/BionicPawAnimal)
+  ParentName introuvable : addedPartAnimal (def HediffDef/BionicPawAnimal)
+  ParentName introuvable : SurgeryFleshAnimal (def RecipeDef/InstallBionicPawAnimal)
+  ParentName introuvable : BodyPartBionicBaseADS (def ThingDef/BionicHoofAnimal)
+  ParentName introuvable : addedPartAnimal (def HediffDef/BionicHoofAnimal)
+  ParentName introuvable : SurgeryFleshAnimal (def RecipeDef/InstallBionicHoofAnimal)
+  ParentName introuvable : BodyPartProstheticBaseADS (def ThingDef/SimpleProstheticLegAnimal)
+  ParentName introuvable : BodyPartProstheticBaseADS (def ThingDef/SimpleProstheticPawAnimal)
+  ParentName introuvable : addedPartAnimal (def HediffDef/SimpleProstheticPawAnimal)
+  ParentName introuvable : SurgeryFleshAnimal (def RecipeDef/InstallSimpleProstheticPawAnimal)
+  ParentName introuvable : BodyPartProstheticBaseADS (def ThingDef/SimpleProstheticHoofAnimal)
+  ParentName introuvable : addedPartAnimal (def HediffDef/SimpleProstheticHoofAnimal)
+  ParentName introuvable : SurgeryFleshAnimal (def RecipeDef/InstallSimpleProstheticHoofAnimal)
+  ParentName introuvable : BodyPartProstheticBaseADS (def ThingDef/SimpleProstheticFootAnimal)
+  ParentName introuvable : addedPartAnimal (def HediffDef/SimpleProstheticFootAnimal)
+  ParentName introuvable : SurgeryFleshAnimal (def RecipeDef/InstallSimpleProstheticFootAnimal)
+  ParentName introuvable : BodyPartProstheticBaseADS (def ThingDef/SimpleProstheticToeAnimal)
+  ParentName introuvable : addedPartAnimal (def HediffDef/SimpleProstheticToeAnimal)
+  ParentName introuvable : SurgeryFleshAnimal (def RecipeDef/InstallSimpleProstheticToeAnimal)
+  ParentName introuvable : AA_MutantAddedBodyPartBase (def HediffDef/AA_MutantBone)
+  ParentName introuvable : AA_BodyPartMutantBase (def ThingDef/AA_MutantBone)
+  ParentName introuvable : AA_MutantAddedBodyPartBase (def HediffDef/AA_MutantFoot)
+  ParentName introuvable : AA_BodyPartMutantBase (def ThingDef/AA_MutantFoot)
+  ParentName introuvable : AA_MutantAddedBodyPartBase (def HediffDef/AA_MutantToe)
+  ParentName introuvable : AA_BodyPartMutantBase (def ThingDef/AA_MutantToe)
+  ParentName introuvable : AA_MutantAddedBodyPartBase (def HediffDef/AA_MutantHand)
+  ParentName introuvable : AA_BodyPartMutantBase (def ThingDef/AA_MutantHand)
+  ParentName introuvable : AA_MutantAddedBodyPartBase (def HediffDef/AA_MutantFinger)
+  ParentName introuvable : AA_BodyPartMutantBase (def ThingDef/AA_MutantFinger)
+  ParentName introuvable : CyberNetProsthetic (def ThingDef/CNAdvancedNetworkedArm)
+  ParentName introuvable : CNHediffProsthetic (def HediffDef/CNAdvancedNetworkedHand)
+  ParentName introuvable : CyberNetProsthetic (def ThingDef/CNAdvancedNetworkedHand)
+  ParentName introuvable : CyberNetSurgery (def RecipeDef/CNInstallAdvancedNetworkedHand)
+  ParentName introuvable : CyberNetProsthetic (def ThingDef/CNAdvancedNetworkedLeg)
+  ParentName introuvable : CyberNetProsthetic (def ThingDef/CNNetworkedArm)
+  ParentName introuvable : CNHediffProsthetic (def HediffDef/CNNetworkedHand)
+  ParentName introuvable : CyberNetProsthetic (def ThingDef/CNNetworkedHand)
+  ParentName introuvable : CyberNetSurgery (def RecipeDef/CNInstallNetworkedHand)
+  ParentName introuvable : CyberNetProsthetic (def ThingDef/CNNetworkedLeg)
+  ParentName introuvable : CyberNetProsthetic (def ThingDef/CyberNetProsthetic_Subsegment)
+  ParentName introuvable : CyberNetSurgery (def RecipeDef/CyberNetSurgery_Subsegment)
+  ParentName introuvable : ArchotechBase (def ThingDef/BodyPartAchotech_Limb)

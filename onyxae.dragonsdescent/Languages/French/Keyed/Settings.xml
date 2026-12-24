@@ -1,0 +1,116 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Dragon's Descent -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <Settings_DragonCategory>Dragons Descent</Settings_DragonCategory>
+
+  <!-- EN: Select All -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <Setting_Select>Tout cocher</Setting_Select>
+
+  <!-- EN: Deselect All -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <Setting_Deselect>Tout décocher</Setting_Deselect>
+
+  <!-- EN: Reset All -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <Setting_Reset>Tout réinitialiser</Setting_Reset>
+
+  <!-- EN: Wild Spawns -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <Setting_WildSpawn>Apparitions sauvages</Setting_WildSpawn>
+
+  <!-- EN: Spawn Wild Dragons [{0}] -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : [{0}] -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <Setting_WildSpawn_Title>Apparition de dragons sauvages [{0}]</Setting_WildSpawn_Title>
+
+  <!-- EN: Allow/deny wild {0} spawn from biome rules. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <Setting_WildSpawn_Description>Autoriser ou interdire l'apparition à l'état sauvage selon les règles des biomes : {0}.</Setting_WildSpawn_Description>
+
+  <!-- EN: Incidents -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <Setting_EventSpawn>Événements</Setting_EventSpawn>
+
+  <!-- EN: Allow Incident [{0}] -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : [{0}] -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <Setting_EventSpawn_Title>Autoriser l'événement [{0}]</Setting_EventSpawn_Title>
+
+  <!-- EN: Control whether the event will trigger or not. -->
+  <!-- Contexte: Description / infobulle -->
+  <Setting_EventSpawn_Description>Détermine si l'événement peut se déclencher ou non.</Setting_EventSpawn_Description>
+
+  <!-- EN: Compatibility Patches -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <Setting_Compatibility>Correctifs de compatibilité</Setting_Compatibility>
+
+  <!-- EN: [Kill For Me]: Use Ability Verbs -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : [Kill For Me] -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <Setting_Compatibility_KFM_Range_Title>[Kill For Me] : utiliser les attaques des capacités</Setting_Compatibility_KFM_Range_Title>
+
+  <!-- EN: Includes ability verbs when dispatched to kill. -->
+  <!-- Contexte: Description / infobulle -->
+  <Setting_Compatibility_KFM_Range_Description>Inclut les attaques des capacités quand un animal est envoyé tuer.</Setting_Compatibility_KFM_Range_Description>
+
+  <!-- EN: [Hunt For Me]: Use Ability Verbs -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : [Hunt For Me] -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <Setting_Compatibility_HFM_Range_Title>[Hunt For Me] : utiliser les attaques des capacités</Setting_Compatibility_HFM_Range_Title>
+
+  <!-- EN: Includes ability verbs when dispatched to hunt. -->
+  <!-- Contexte: Description / infobulle -->
+  <Setting_Compatibility_HFM_Range_Description>Inclut les attaques des capacités quand un animal est envoyé chasser.</Setting_Compatibility_HFM_Range_Description>
+
+  <!-- EN: [Alpha Animals (OLD)]: Replace old VerbCheck patch -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : [Alpha Animals (OLD)] -->
+  <!-- Limite: ~67 car. (EN: 50) max=67 -->
+  <Setting_Compatibility_ARA_VerbCheck_Title>[Alpha Animals (ANCIEN)] : remplacer l'ancien patch VerbCheck</Setting_Compatibility_ARA_VerbCheck_Title>
+
+  <!-- EN: Detects an old prefix patch ARA__VerbCheck_Patch in AA and replaces it with a more compatible version.\n\n(AA has since been updated to use a more compatible version, this patch exists for other mods that are still using the old version) -->
+  <!-- Contexte: Description / infobulle -->
+  <Setting_Compatibility_ARA_VerbCheck_Description>Détecte un ancien patch préfixe ARA__VerbCheck_Patch dans AA et le remplace par une version plus compatible.\n\n(AA utilise depuis une version plus compatible ; ce correctif existe pour les autres mods qui se servent encore de l'ancienne.)</Setting_Compatibility_ARA_VerbCheck_Description>
+
+  <!-- EN: Changes will not be applied until the game is restarted. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <Setting_Compatibility_Warning>Les changements ne prendront effet qu'après le redémarrage du jeu.</Setting_Compatibility_Warning>
+
+  <!-- EN: Compatibility Patch [Fighting Jobs] -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : [Fighting Jobs] -->
+  <Setting_FightingJobs>Correctif de compatibilité [tâches de combat]</Setting_FightingJobs>
+
+  <!-- EN: Some functionality depends on whether the current job that the pawn has is considered a job for 'fighting'.\nIf there is a modded job that a dragon can start doing which involves making the dragon fight, then it should either be patched by the mod maker in PawnUtility.IsFighting(), or added to this compatibility list. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <Setting_FightingJobs_Note>Certaines fonctions dépendent de la tâche en cours du personnage, selon qu'elle est considérée ou non comme une tâche de « combat ».\nSi un mod ajoute une tâche qui fait combattre un dragon, son auteur doit la prendre en charge dans PawnUtility.IsFighting(), ou bien il faut l'ajouter à cette liste de compatibilité.</Setting_FightingJobs_Note>
+
+  <!-- EN: Add JobDef Entry -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <Setting_FightingJobs_Add>Ajouter un JobDef</Setting_FightingJobs_Add>
+
+  <!-- EN: Remove -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.aquariums) : à relire -->
+  <Setting_FightingJobs_Remove>Retirer</Setting_FightingJobs_Remove>
+
+  <!-- EN: Spawns with names -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <Setting_SpawnsNamed>Apparitions avec un nom</Setting_SpawnsNamed>
+
+  <!-- EN: Spawn already named [{0}] chance: {1}% -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : [{0}] {1} -->
+  <!-- Limite: ~52 car. (EN: 38) max=52 -->
+  <Setting_SpawnsNamed_Title>Chance d'apparaître avec un nom [{0}] : {1} %</Setting_SpawnsNamed_Title>
+
+</LanguageData>

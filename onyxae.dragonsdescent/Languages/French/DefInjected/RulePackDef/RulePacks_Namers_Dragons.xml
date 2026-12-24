@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>NameDragonUnisex->Names/Dragon_Unisex</li>
+    <li>NameDragonMale->Names/Dragon_Male</li>
+    <li>NameDragonFemale->Names/Dragon_Female</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerAnimalDragon.rulePack.rulesFiles>
+    <li>NameDragonUnisex->Names/Dragon_Unisex</li>
+    <li>NameDragonMale->Names/Dragon_Male</li>
+    <li>NameDragonFemale->Names/Dragon_Female</li>
+  </NamerAnimalDragon.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>r_name(p=6)->[NameDragonUnisex]</li>
+    <li>r_name(p=6)->[NameDragonMale]</li>
+    <li>exoticname(p=2)->[AdjectiveBadass]</li>
+    <li>exoticname->[ConceptAny]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [NameDragonUnisex] [NameDragonMale] [AdjectiveBadass] [ConceptAny] -->
+  <NamerAnimalDragonMale.rulePack.rulesStrings>
+    <li>r_name(p=6)->[NameDragonUnisex]</li>
+    <li>r_name(p=6)->[NameDragonMale]</li>
+    <li>exoticname(p=2)->[AdjectiveBadass]</li>
+    <li>exoticname->[ConceptAny]</li>
+  </NamerAnimalDragonMale.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_name(p=6)->[NameDragonUnisex]</li>
+    <li>r_name(p=6)->[NameDragonFemale]</li>
+    <li>r_name->[exoticname]</li>
+    <li>exoticname(p=2)->[AdjectiveBadass]</li>
+    <li>exoticname->[ConceptAny]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [NameDragonUnisex] [NameDragonFemale] [exoticname] [AdjectiveBadass] [ConceptAny] -->
+  <NamerAnimalDragonFemale.rulePack.rulesStrings>
+    <li>r_name(p=6)->[NameDragonUnisex]</li>
+    <li>r_name(p=6)->[NameDragonFemale]</li>
+    <li>r_name->[exoticname]</li>
+    <li>exoticname(p=2)->[AdjectiveBadass]</li>
+    <li>exoticname->[ConceptAny]</li>
+  </NamerAnimalDragonFemale.rulePack.rulesStrings>
+
+</LanguageData>

@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_ritualName(p=2)->[memeAdjective] [funeral]</li>
+    <li>r_ritualName->[funeral] of [chosenTheme]</li>
+    <li>r_ritualName->[chosenAdjective] [funeral]</li>
+    <li>r_ritualName->[keyDeity]'s [funeral]</li>
+    <li>r_ritualName->[funeral] of [keyDeity]</li>
+    <li>r_ritualName->[funeral] of [memeConcept]</li>
+    <li>r_ritualName->[funeral] of [chosenIdeoName]</li>
+    <li>r_ritualName(p=0.01)->funeral</li>
+    <li>funeral->funeral</li>
+    <li>funeral->rest</li>
+    <li>funeral->eulogy</li>
+    <li>funeral->burning</li>
+    <li>funeral->interment</li>
+    <li>funeral->requiem</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [memeAdjective] [funeral] [chosenTheme] [chosenAdjective] [keyDeity] [memeConcept] [chosenIdeoName] -->
+  <Crows_NamerPyreFuneral.rulePack.rulesStrings>
+    <li>r_ritualName(p=2)->[funeral] [memeAdjective]</li>
+    <li>r_ritualName->[funeral] de [chosenTheme]</li>
+    <li>r_ritualName->[funeral] [chosenAdjective]</li>
+    <li>r_ritualName->[funeral] de [keyDeity]</li>
+    <li>r_ritualName->[funeral] pour [keyDeity]</li>
+    <li>r_ritualName->[funeral] de [memeConcept]</li>
+    <li>r_ritualName->[funeral] de [chosenIdeoName]</li>
+    <li>r_ritualName(p=0.01)->funérailles</li>
+    <li>funeral->adieu</li>
+    <li>funeral->repos</li>
+    <li>funeral->éloge</li>
+    <li>funeral->bûcher</li>
+    <li>funeral->ensevelissement</li>
+    <li>funeral->requiem</li>
+  </Crows_NamerPyreFuneral.rulePack.rulesStrings>
+
+</LanguageData>

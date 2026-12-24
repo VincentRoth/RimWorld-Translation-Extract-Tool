@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>Veloniri_Male_First->Names/Veloniri_Male_First</li>
+    <li>Veloniri_Female_First->Names/Veloniri_Female_First</li>
+    <li>Veloniri_Name_Last->Names/Veloniri_Name_Last</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <Crows_NamerVeloniriUtility.rulePack.rulesFiles>
+    <li>Veloniri_Male_First->Names/Veloniri_Male_First</li>
+    <li>Veloniri_Female_First->Names/Veloniri_Female_First</li>
+    <li>Veloniri_Name_Last->Names/Veloniri_Name_Last</li>
+  </Crows_NamerVeloniriUtility.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>r_name(p=2)->[Veloniri_Male_First] [Veloniri_Name_Last]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [Veloniri_Male_First] [Veloniri_Name_Last] -->
+  <Crows_VeloniriNamer.rulePack.rulesStrings>
+    <li>r_name(p=2)->[Veloniri_Male_First] [Veloniri_Name_Last]</li>
+  </Crows_VeloniriNamer.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_name(p=2)->[Veloniri_Female_First] [Veloniri_Name_Last]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [Veloniri_Female_First] [Veloniri_Name_Last] -->
+  <Crows_FemaleVeloniriNamer.rulePack.rulesStrings>
+    <li>r_name(p=2)->[Veloniri_Female_First] [Veloniri_Name_Last]</li>
+  </Crows_FemaleVeloniriNamer.rulePack.rulesStrings>
+
+</LanguageData>

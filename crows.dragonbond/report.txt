@@ -1,0 +1,173 @@
+﻿Mod : DragonBond [crows.dragonbond]  — version jeu 1.7
+Entrées defs : 469, Keyed : 15
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Alpha Memes, Alpha Books, Medieval Overhaul, Alpha Animals, Simple FX: Smoke, Dragon Genetics, Grimstone : Beasts, The Profaned, [RWY]Dragon's Descent: Void Dwellers, Vanilla Ideology Expanded - Memes and Structures, Vanilla Factions Expanded - Medieval 2, Progression: Agriculture, Vanilla Races Expanded - Archon, ATH's style Draconic, Vanilla Psycasts Expanded
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 4
+Note :   touché : [WG] RimPacts - Diplomacy Overhaul [wowgag.rimpacts] (7 def(s), xpath : Rpt_Puppet_Industrial)
+Note :   touché : Alpha Genes [sarg.alphagenes] (2 def(s), xpath : AG_OutlanderCivilUnion)
+Note :   touché : VRE Android Factions [rince.vreafaction.coolmodru] (2 def(s), xpath : R_OutlanderAndroid)
+Note :   touché : Vanilla Races Expanded - Saurid [vanillaracesexpanded.saurid] (1 def(s), xpath : VRESaurids_OutlanderRoughSaurid)
+Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\DLC\Biotech\Patches\FactionPatches.xml
+Note : Defs du mod : 469 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 25 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
+Note : Fichiers de mots (Strings) : 6 fichiers, 382 lignes, 0 traductions reprises
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   168  HediffDef
+    60  PawnKindDef
+    48  ThoughtDef
+    30  TattooDef
+    25  RitualOutcomeEffectDef
+    21  FactionDef
+    20  ThingDef
+    20  MemeDef
+    14  RulePackDef
+    12  RitualBehaviorDef
+    12  GeneDef
+     9  PreceptDef
+     7  ScenarioDef
+     4  ResearchProjectDef
+     3  RitualPatternDef
+     3  XenotypeDef
+     2  AbilityDef
+     2  CultureDef
+     2  IssueDef
+     2  HistoryEventDef
+     2  PawnRelationDef
+     2  ScenPartDef
+     1  TraderKindDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Medieval Overhaul/Chemfuel_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Component_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ChemfuelMilkable.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ClothChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_LeatherChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MealRetexture.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MetalChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_NoFuelForTorches.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveExostrider.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveHornets.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveJunk.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_SlopDispenser.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_VanillaMineables.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_WoodChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/SetName_Ideology_Buildings.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Schematics.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Progression: Agriculture/regrowth medieval overhaul patch.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+
+== Types de def introuvables (DLL absente ?) ==
+  VFEInsectoids.InsectGenelineDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VFEInsectoids.InsectWaveDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_MapIncident (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VSEWW.RewardDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  RimBees.BeeCombinationDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  RimBees.BeeListDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+       8  StockGenerator_BuyTradeTag.tag
+       4  IssueDef.iconPath
+       3  PreceptDef.iconPath
+       3  RitualRoleTag.tag
+       2  BackstoryCategoryFilter.categories
+       2  CultureDef.iconPath
+       2  MemeDef.iconPath
+       2  GeneDef.exclusionTags
+       2  ScenPart_PlanetLayer.tag
+       1  FuneralPreceptExtension.corpseRitualRoleID
+       1  StageFailTrigger_StuffNotReachable.takerId
+       1  StageEndTrigger_RoleTagSet.roleIds
+       1  RitualStageAction_FuneralEffectSound.roleID
+       1  RitualOutcomeComp_RolePresentNotSubstituted.roleId
+       1  RitualOutcomeComp_Crafter.roleId
+       1  OutcomeEffectExtension.roleToSpawnOn
+
+== Avertissements ==
+  ParentName introuvable : SimpleAnimalGear_Base (def ThingDef/SimpleAnimalGear_BaseSmithable)
+  ParentName introuvable : SimpleAnimalGear_Base (def ThingDef/SimpleAnimalGear_Glittertech)
+  ParentName introuvable : SimpleAnimalGear_BaseTailorable (def ThingDef/DD_DragonSaddle)
+  ParentName introuvable : DBHMosaicBase (def TerrainDef/DankPyon_DBHMosaicClay)
+  ParentName introuvable : BasedWaterTower (def ThingDef/EEG_WaterTowerS)
+  ParentName introuvable : BasedWaterWell (def ThingDef/EGG_AdvancedWell)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_LogBoiler)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_HotWaterTank)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_BurnPit)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_SewageSepticTank)
+  ParentName introuvable : VFEArch_WoodenParquetBase (def TerrainDef/DankPyon_VFEArch_WoodenParquetDarkWood)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/VFEArch_CobblestoneFloorMarble)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/DankPyon_VFEArch_PolishedStoneFloorClay)
+  ParentName introuvable : StoneSlabsBase (def TerrainDef/DankPyon_VFEArch_SlabsClay)
+  ParentName introuvable : BiomesCore_SaltWaterAnimal (def ThingDef/AA_Fangsquid)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/VFEI2_AA_BlackHive)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/VFEI2_AA_ArtificialBlackHive)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/VFEI2_BlackInsectoidCocoon)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_DarkLargeGlowPod)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_DarkGlowPodFormation)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_BlackJellyMorpher)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_FreezePod)
+  ParentName introuvable : VFEI2_TurretBase (def ThingDef/AA_BlackDefiler)
+  ParentName introuvable : VFEI2_InsectoidWallBase (def ThingDef/AA_BlackJellyWall)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_FoamBelcher)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_BioMechDisruptor)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_BlackCreeper)
+  ParentName introuvable : VFEI2_ThumperBase (def ThingDef/VFEI2_Thumper_BlackEmpress)
+  ParentName introuvable : VFEI2_PherocoreBase (def ThingDef/VFEI2_PherocoreBlack)
+  ParentName introuvable : VFEI2_BaseInsect (def ThingDef/VFEI2_BlackEmpress)
+  ParentName introuvable : VFEI2_BaseInsect (def ThingDef/VFEI2_BlackQueen)
+  ParentName introuvable : VFEI2_BaseInsect (def ThingDef/VFEI2_BlackSwarmling)
+  ParentName introuvable : RB_ResearchPapersBase (def ThingDef/RB_ResearchPapersBaseGenetic)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_OrganicBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CattleBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CluckingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ExplodingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HornedBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HoundBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HybernatingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MegaspideryBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MousyBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_PurringBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ScalyBeeBase)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Organic_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Cattle_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Clucking_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Exploding_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Horned_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hound_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hybernating_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Megaspidery_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Mousy_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Purring_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Scaly_Honeycomb)
+  ParentName introuvable : RB_HoneyBase (def ThingDef/RB_GeneticHoney)
+  ParentName introuvable : RB_BeesWaxBase (def ThingDef/RB_Genewax)
+  ParentName introuvable : FineMetalTileBase (def TerrainDef/DankPyon_VFEArch_FineIronTile)
+  ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunSynthreadSilk)
+  ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunHyperweaveSilk)
+  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_GreaterVileSpit)
+  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_MechanoidRendingClaws)
+  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_EcholocativeFeedbackLoop)
+  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_PhotosensitiveExoskeleton)
+  ParentName introuvable : LTS_Buildings (def ThingDef/BotchJob_ProfanedGate)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_MothAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_InsectoidAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BeeAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_WaspAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_FormicAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_LowerAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_YellowEyes)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_Proboscis)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_PincerMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BeetleMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BeeMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_InsectMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_CompoundEyes)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_MothWings)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BumbledroneWings)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_WaspWings)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_DrainerWings)

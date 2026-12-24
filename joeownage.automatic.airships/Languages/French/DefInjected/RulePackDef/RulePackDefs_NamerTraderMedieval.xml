@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_name(p=4)->[medieval_businessname] [medieval_businesstype]</li>
+    <li>r_name->[NamePerson] [medieval_businesstype]</li>
+    <li>r_name->[maybe_adjective] [Animal] [medieval_businesstype]</li>
+    <li>r_name->[Letter][Letter] [medieval_businesstype]</li>
+    <li>r_name(p=0.5)->[PersonAlly] [medieval_businesstype]</li>
+    <li>r_name(p=0.5)->[AdjectiveFriendly] [medieval_businesstype]</li>
+    <li>r_name(p=0.5)->[AdjectiveBadass] [medieval_businesstype]</li>
+    <li>r_name(p=0.3)->[PersonFamily] [medieval_businesstype]</li>
+    <li>r_name(p=0.3)->[maybe_adjective] [NaturalObject] [medieval_businesstype]</li>
+    <li>r_name(p=0.2)->[maybe_adjective] [TreeType] [medieval_businesstype]</li>
+    <li>r_name(p=0.2)->[maybe_adjective] [Vegetable] [medieval_businesstype]</li>
+    <li>r_name(p=0.2)->[Direction] [medieval_businesstype]</li>
+    <li>maybe_adjective-></li>
+    <li>maybe_adjective->[Color]</li>
+    <li>maybe_adjective->[AdjectiveFriendly]</li>
+    <li>maybe_adjective->[AdjectiveBadass]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [medieval_businessname] [medieval_businesstype] [NamePerson] [maybe_adjective] [Animal] [Letter] [PersonAlly] [AdjectiveFriendly] [AdjectiveBadass] [PersonFamily] [NaturalObject] [TreeType] [Vegetable] [Direction] [Color] -->
+  <NamerTraderMedieval.rulePack.rulesStrings>
+    <li>r_name(p=4)->[medieval_businessname], [medieval_businesstype]</li>
+    <li>r_name->[NamePerson], [medieval_businesstype]</li>
+    <li>r_name(p=1.5)->[Animal], [medieval_businesstype]</li>
+    <li>r_name->[Letter][Letter], [medieval_businesstype]</li>
+    <li>r_name(p=0.3)->[NaturalObject], [medieval_businesstype]</li>
+    <li>r_name(p=0.2)->[TreeType], [medieval_businesstype]</li>
+    <li>r_name(p=0.2)->[Vegetable], [medieval_businesstype]</li>
+  </NamerTraderMedieval.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>medieval_businessname->Names/Medieval/Business</li>
+    <li>medieval_businesstype->Words/Nouns/MedievalBusinessTypes</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerTraderMedieval.rulePack.rulesFiles>
+    <li>medieval_businessname->Names/Medieval/Business</li>
+    <li>medieval_businesstype->Words/Nouns/MedievalBusinessTypes</li>
+  </NamerTraderMedieval.rulePack.rulesFiles>
+
+</LanguageData>

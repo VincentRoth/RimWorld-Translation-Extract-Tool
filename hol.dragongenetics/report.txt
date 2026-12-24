@@ -1,0 +1,88 @@
+﻿Mod : Dragon Genetics [hol.dragongenetics]  — version jeu 1.7
+Entrées defs : 338, Keyed : 10
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Dragons Descent, [RWY]Dragon's Descent: Void Dwellers, HC Creatures Continued, Alpha Mythology, A RimWorld of Magic, Alpha Implants, Biomes! Prehistoric
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Defs du mod : 335 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 1
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   222  PawnKindDef
+    61  ThingDef
+    22  BodyDef
+    12  VEF.Abilities.AbilityDef
+     5  MentalStateDef
+     4  BodyPartDef
+     4  DamageDef
+     3  RecipeDef
+     3  HediffDef
+     1  BodyPartGroupDef
+     1  ToolCapacityDef
+
+== Types de def introuvables (DLL absente ?) ==
+  VanillaPlantsExpandedMorePlants.AquaticGrowZoneTerrainsDef (mod biomesteam.biomescore) : type introuvable, repli sur les champs usuels
+  VBE.BackgroundImageDef (mod biomesteam.biomesprehistoric) : type introuvable, repli sur les champs usuels
+  RimBees.BeeCombinationDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  RimBees.BeeListDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod sarg.magicalmenagerie) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod sarg.magicalmenagerie) : type introuvable, repli sur les champs usuels
+  VFECore.ExpandableProjectileDef (mod sarg.magicalmenagerie) : type introuvable, repli sur les champs usuels
+  AbilityUserAI.AbilityUserAIProfileDef (mod torann.arimworldofmagic) : type introuvable, repli sur les champs usuels
+  AbilityUserAI.AbilityAIDef (mod torann.arimworldofmagic) : type introuvable, repli sur les champs usuels
+  AbilityUser.AbilityDef (mod torann.arimworldofmagic) : type introuvable, repli sur les champs usuels
+  AbilityUser.ProjectileDef_Ability (mod torann.arimworldofmagic) : type introuvable, repli sur les champs usuels
+  AbilityUser.ProjectileDef_AbilityLaser (mod torann.arimworldofmagic) : type introuvable, repli sur les champs usuels
+  HugsLib.UpdateFeatureDef (mod torann.arimworldofmagic) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+     108  SubSoundDef.name
+      27  AnimalStatExtension.statToAdd
+      27  AnimalStatExtension.statValues
+      27  AnimalStatExtension.statDescriptions
+      27  AnimalStatExtension.ImageToShowInInfoCard
+      12  AbilityDef.iconPath
+       9  WingedFlyerVariant.variantPath
+       9  AlternateGraphic.texPath
+       3  ExtractableAnimalsList.tier
+       3  CompProperties_TargetEffect_Extract.tier
+       3  CompProperties_FilthProducer.filthType
+       3  RequireBodyPartExtension.disableMessageKey
+       3  WingedFlyerAbilityExtension.underRoofStartKey
+       3  WingedFlyerAbilityExtension.underRoofEndKey
+       3  CannotUseWhileFormingCaravanExtension.disableMessageKey
+       3  MinimumAgeExtension.underMinAgeKey
+
+== Avertissements ==
+  ParentName introuvable : SimpleAnimalGear_Base (def ThingDef/SimpleAnimalGear_BaseSmithable)
+  ParentName introuvable : SimpleAnimalGear_Base (def ThingDef/SimpleAnimalGear_Glittertech)
+  ParentName introuvable : SimpleAnimalGear_BaseTailorable (def ThingDef/DD_DragonSaddle)
+  ParentName introuvable : RB_ResearchPapersBase (def ThingDef/RB_ResearchPapersBaseGenetic)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_OrganicBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CattleBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CluckingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ExplodingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HornedBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HoundBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HybernatingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MegaspideryBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MousyBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_PurringBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ScalyBeeBase)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Organic_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Cattle_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Clucking_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Exploding_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Horned_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hound_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hybernating_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Megaspidery_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Mousy_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Purring_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Scaly_Honeycomb)
+  ParentName introuvable : RB_HoneyBase (def ThingDef/RB_GeneticHoney)
+  ParentName introuvable : RB_BeesWaxBase (def ThingDef/RB_Genewax)
+  ParentName introuvable : BaseAbility (def AbilityUser.AbilityDef/Forge_Verb)
+  Type ignoré, DLL absente : TorannMagic.TMAbilityDef (Could not find assembly 'AbilityUser, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null'. Either explicitly load this assembly using a method such as LoadFromAssemblyPath() or use a MetadataAssemblyResolver that returns a valid assembly.)
+  ParentName introuvable : SW_Ability_BaseProjectile (def VEF.Abilities.AbilityDef/DG_Ability_ChainLightning)
+  Variante sans packageId connu, non écrite (1 clés) : Dinosauria [non installé]

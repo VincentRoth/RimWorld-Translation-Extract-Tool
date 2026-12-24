@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Dragon Rising -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <Crows_DragonsAwakening.label>L'Éveil du dragon</Crows_DragonsAwakening.label>
+
+  <!-- EN: Your house of Velonir has discovered a dragon egg deep in the ruins of an ancient Veloniri city, along with it's dead mother. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <Crows_DragonsAwakening.description>Votre maison de Vélonirs a découvert un œuf de dragon au plus profond des ruines d'une ancienne cité vélonire, auprès du cadavre de sa mère.</Crows_DragonsAwakening.description>
+
+  <!-- EN: Start with one Velonir and three Baseliners in the ruins of an ancient city, tasked with caring for a dragon egg. -->
+  <Crows_DragonsAwakening.scenario.summary>Commencez avec un Vélonir et trois humains dans les ruines d'une ancienne cité, chargés de veiller sur un œuf de dragon.</Crows_DragonsAwakening.scenario.summary>
+
+  <!-- EN: Start with one Velonir and three Baseliners. -->
+  <Crows_DragonsAwakening.scenario.parts.ConfigurePawnsXenotypes.customSummary>Commencez avec un Vélonir et trois humains.</Crows_DragonsAwakening.scenario.parts.ConfigurePawnsXenotypes.customSummary>
+
+  <!-- EN: As you enter the ruins, you find the remains of a once-mighty dragon. The stench of death lingers, and it is clear that something terrible has occurred here. The dragon egg it died protecting may be the last hope for your House. -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <Crows_DragonsAwakening.scenario.parts.GameStartDialog.text>En pénétrant dans les ruines, vous découvrez la dépouille d'un dragon jadis puissant. L'odeur de la mort plane encore, et il est clair qu'un drame terrible s'est joué ici. L'œuf qu'il est mort en protégeant est peut-être le dernier espoir de votre maison.</Crows_DragonsAwakening.scenario.parts.GameStartDialog.text>
+
+  <!-- EN: Dragon Rising -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label si scenario.name est vide, avant l'injection) -->
+  <Crows_DragonsAwakening.scenario.name>L'Éveil du dragon</Crows_DragonsAwakening.scenario.name>
+
+  <!-- EN: Your house of Velonir has discovered a dragon egg deep in the ruins of an ancient Veloniri city, along with it's dead mother. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) | Texte absent du XML : description affichée dans la liste des scénarios (ScenarioDef.PostLoad copie description si scenario.description est vide, avant l'injection) -->
+  <Crows_DragonsAwakening.scenario.description>Votre maison de Vélonirs a découvert un œuf de dragon au plus profond des ruines d'une ancienne cité vélonire, auprès du cadavre de sa mère.</Crows_DragonsAwakening.scenario.description>
+
+</LanguageData>

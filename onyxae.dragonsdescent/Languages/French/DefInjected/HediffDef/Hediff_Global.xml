@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Dragon -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DragonStandard.label>dragon</DragonStandard.label>
+
+  <!-- EN: The aging of a dragon. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <DragonStandard.description>Le vieillissement d'un dragon.</DragonStandard.description>
+
+  <!-- EN: Dragon -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DragonStandard.labelNoun>dragon</DragonStandard.labelNoun>
+
+  <!-- EN: blood loss -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <DragonBloodLoss.label>perte de sang</DragonBloodLoss.label>
+
+  <!-- EN: A reduction in the normal blood volume. Minor blood loss has relatively mild effects, but when blood loss becomes severe, oxygen transport becomes badly impaired and the victim loses the ability to move. Extreme blood loss leads to death.\nBlood loss naturally recovers over time as the body slowly regenerates its blood supply. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <DragonBloodLoss.description>Une diminution du volume sanguin normal. Une perte de sang mineure a des effets assez légers, mais lorsqu'elle devient sévère, le transport de l'oxygène est gravement perturbé et la victime ne peut plus bouger. Une perte de sang extrême entraîne la mort.\nLa perte de sang se résorbe naturellement avec le temps, à mesure que le corps reconstitue ses réserves.</DragonBloodLoss.description>
+
+  <!-- EN: minor -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <DragonBloodLoss.stages.minor-0.label>mineure</DragonBloodLoss.stages.minor-0.label>
+
+  <!-- EN: minor -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <DragonBloodLoss.stages.minor-1.label>mineure</DragonBloodLoss.stages.minor-1.label>
+
+  <!-- EN: moderate -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <DragonBloodLoss.stages.moderate.label>modérée</DragonBloodLoss.stages.moderate.label>
+
+  <!-- EN: severe -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DragonBloodLoss.stages.severe.label>sévère</DragonBloodLoss.stages.severe.label>
+
+  <!-- EN: extreme -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (officiel) : à relire -->
+  <DragonBloodLoss.stages.extreme.label>extrême</DragonBloodLoss.stages.extreme.label>
+
+  <!-- EN: blood loss -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <DragonBloodLoss.labelNoun>une perte de sang</DragonBloodLoss.labelNoun>
+
+</LanguageData>

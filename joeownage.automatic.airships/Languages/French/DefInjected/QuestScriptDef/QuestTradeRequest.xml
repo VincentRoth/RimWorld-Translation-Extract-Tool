@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->[special] [trade] [requester_label]</li>
+    <li>special->A Special</li>
+    <li>special->A Unique</li>
+    <li>special->A Non-traditional</li>
+    <li>special->An Unconventional</li>
+    <li>special->An Unexpected</li>
+    <li>special->A Puzzling</li>
+    <li>special->An Interesting And Exciting New Shiny</li>
+    <li>trade->Sale to</li>
+    <li>trade->Delivery to</li>
+    <li>trade->Trade with</li>
+    <li>trade->Exchange with</li>
+    <li>trade->Deal with</li>
+    <li>trade->Offer from</li>
+    <li>trade->Business Exchange with</li>
+    <li>trade->Arrangement with</li>
+    <li>trade->Transaction with</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [special] [trade] [requester_label] -->
+  <!-- Auto (mémoire de traduction, autre mod : automatic.traderships) : à relire -->
+  <TraderShipsTradeRequest.questNameRules.rulesStrings>
+    <li>questName-&gt;[tradeM] [specialM] pour [requester_label]</li>
+    <li>questName-&gt;[tradeF] [specialF] pour [requester_label]</li>
+    <li>specialM-&gt;spécial</li>
+    <li>specialM-&gt;unique</li>
+    <li>specialM-&gt;inhabituel</li>
+    <li>specialM-&gt;inattendu</li>
+    <li>specialM-&gt;déroutant</li>
+    <li>specialM-&gt;tout nouveau, intéressant et passionnant</li>
+    <li>tradeM-&gt;Un échange</li>
+    <li>tradeM-&gt;Un marché</li>
+    <li>tradeM-&gt;Un accord</li>
+    <li>tradeM-&gt;Un arrangement</li>
+    <li>specialF-&gt;spéciale</li>
+    <li>specialF-&gt;unique</li>
+    <li>specialF-&gt;inhabituelle</li>
+    <li>specialF-&gt;inattendue</li>
+    <li>specialF-&gt;déroutante</li>
+    <li>specialF-&gt;toute nouvelle, intéressante et passionnante</li>
+    <li>tradeF-&gt;Une vente</li>
+    <li>tradeF-&gt;Une livraison</li>
+    <li>tradeF-&gt;Une offre</li>
+    <li>tradeF-&gt;Une transaction</li>
+    <li>tradeF-&gt;Une affaire</li>
+  </TraderShipsTradeRequest.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->An airship temporarily within range, [requester_label], has sent a raven with a special trade request. They would like to purchase:\n\n  [requestedThingCount]x [requestedThing_label] [qualityInfo](worth [requestedThingMarketValue_money])\n\nIn return, [allRewardsDescriptions]\n\nIf you want to make the trade, accept the quest, and the airship will land. You will have about one day to deliver requested items.</li>
+    <li>qualityInfo(requestedThingHasQuality==True,priority=1)->of normal+ quality</li>
+    <li>qualityInfo-></li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [requester_label] [requestedThingCount] [requestedThing_label] [qualityInfo] [requestedThingMarketValue_money] [allRewardsDescriptions] -->
+  <TraderShipsTradeRequest.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Un dirigeable temporairement à portée, [requester_label], a envoyé un corbeau porteur d'une demande d'échange particulière. Il souhaite acheter :\n\n  [requestedThingCount]x [requestedThing_label] [qualityInfo](d'une valeur de [requestedThingMarketValue_money])\n\nEn échange, [allRewardsDescriptions]\n\nPour conclure l'échange, acceptez la quête et le dirigeable atterrira. Vous aurez environ un jour pour livrer les objets demandés.</li>
+    <li>qualityInfo(requestedThingHasQuality==True,priority=1)-&gt;de qualité normale ou supérieure</li>
+    <li>qualityInfo-&gt;</li>
+  </TraderShipsTradeRequest.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Who should be credited with [asker_faction_royalFavorLabel] for fulfilling the trade request? -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_royalFavorLabel] -->
+  <!-- Auto (mémoire de traduction, autre mod : shunter.bettertradersguild) : à relire -->
+  <TraderShipsTradeRequest.root.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>Qui doit recevoir la faveur [asker_faction_royalFavorLabel] pour avoir satisfait cette commande ?</TraderShipsTradeRequest.root.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>
+
+</LanguageData>

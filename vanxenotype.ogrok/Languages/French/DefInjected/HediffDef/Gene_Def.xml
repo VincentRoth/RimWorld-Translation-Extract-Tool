@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: meat dependency -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <VX_MeatCraving.label>dépendance à la viande</VX_MeatCraving.label>
+
+  <!-- EN: This person has a genetically-induced biochemical dependency on meat. Without regular portions, their body cannot maintain itself in a healthy state and they will suffer degrading health and mood until they die.\n\nTakes effect after age: 13. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <VX_MeatCraving.description>Cette personne a une dépendance biochimique à la viande d'origine génétique. Sans portions régulières, son corps ne peut pas rester en bonne santé : sa santé et son humeur se dégradent jusqu'à la mort.\n\nPrend effet à partir de l'âge de : 13 ans.</VX_MeatCraving.description>
+
+  <!-- EN: craving -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <VX_MeatCraving.stages.craving.label>manque</VX_MeatCraving.stages.craving.label>
+
+  <!-- EN: blind rage -->
+  <!-- Contexte: HediffDef : texte d'un stade de gravité (infobulle Santé / lettre) -->
+  <VX_MeatCraving.stages.3.overrideLabel>rage aveugle</VX_MeatCraving.stages.3.overrideLabel>
+
+  <!-- EN: meat dependency -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <VX_MeatCraving.labelNoun>dépendance à la viande</VX_MeatCraving.labelNoun>
+
+</LanguageData>

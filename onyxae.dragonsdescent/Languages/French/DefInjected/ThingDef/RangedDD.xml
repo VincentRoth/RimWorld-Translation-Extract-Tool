@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: dragonfire launcher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <DD_Gun_DragonfireLauncher.label>lance-feu de dragon</DD_Gun_DragonfireLauncher.label>
+
+  <!-- EN: A large bulky incediary launcher modeled after a dragon. Capable of firing two burst shots of light explosives in quick succession. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DD_Gun_DragonfireLauncher.description>Un gros lanceur incendiaire encombrant, à l'image d'un dragon. Capable de tirer en succession rapide deux salves d'explosifs légers.</DD_Gun_DragonfireLauncher.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DD_Gun_DragonfireLauncher.tools.stock.label>crosse</DD_Gun_DragonfireLauncher.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DD_Gun_DragonfireLauncher.tools.barrel.label>canon</DD_Gun_DragonfireLauncher.tools.barrel.label>
+
+  <!-- EN: dragonfire launcher -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <DD_Gun_DragonfireLauncher.verbs.Verb_Shoot.label>lance-feu de dragon</DD_Gun_DragonfireLauncher.verbs.Verb_Shoot.label>
+
+  <!-- EN: incendiary bolt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <DD_Bullet_IncendiaryLauncherProjectile.label>balle incendiaire</DD_Bullet_IncendiaryLauncherProjectile.label>
+
+  <!-- EN: double crossbow -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <DD_Bow_DoubleCrossbow.label>arbalète double</DD_Bow_DoubleCrossbow.label>
+
+  <!-- EN: A double crossbow. Has two seperate chambers each capable of holding one arrow each, once the trigger is pulled a mechanism looses both in quick succession. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DD_Bow_DoubleCrossbow.description>Une arbalète double. Elle possède deux logements distincts pouvant contenir chacun un trait ; quand on presse la détente, un mécanisme décoche les deux en succession rapide.</DD_Bow_DoubleCrossbow.description>
+
+  <!-- EN: limb -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <DD_Bow_DoubleCrossbow.tools.limb.label>branche</DD_Bow_DoubleCrossbow.tools.limb.label>
+
+  <!-- EN: double crossbow -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DD_Bow_DoubleCrossbow.verbs.Verb_Shoot.label>arbalète double</DD_Bow_DoubleCrossbow.verbs.Verb_Shoot.label>
+
+  <!-- EN: recurve bow arrow -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <DD_Arrow_RecurveProjectile.label>flèche d'arc composite</DD_Arrow_RecurveProjectile.label>
+
+</LanguageData>

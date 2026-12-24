@@ -1,0 +1,136 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Trader airships -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <TraderShipsTitle>Dirigeables marchands</TraderShipsTitle>
+
+  <!-- EN: Send away -->
+  <!-- Auto (mémoire de traduction, autre mod : orion.hospitality) : à relire -->
+  <TraderShipsSendAway>Renvoyer</TraderShipsSendAway>
+
+  <!-- EN: Ask the trader to leave. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Auto (mémoire de traduction, autre mod : automatic.traderships) : à relire -->
+  <TraderShipsSendAwayDesc>Demander au marchand de partir.</TraderShipsSendAwayDesc>
+
+  <!-- EN: Leaving in: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : automatic.traderships) : à relire -->
+  <TraderShipsLeavingIn>Départ dans : {0}</TraderShipsLeavingIn>
+
+  <!-- EN: A trader airship has landed nearby.\n\nThey are known as {0}. They are a {1}.\n\n{2} -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TraderShipsArrival>Un dirigeable marchand a atterri à proximité.\n\nIl est connu sous le nom de {0}. Type de marchand : {1}.\n\n{2}</TraderShipsArrival>
+
+  <!-- EN: Trader airship crashed -->
+  <TraderShipsCrashName>Écrasement d'un dirigeable marchand</TraderShipsCrashName>
+
+  <!-- EN: A trader airship previously known as {0} has crashed nearby.\n\nThey were a {1}.\n\nSome of their stock is scattered around. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TraderShipsCrash>Un dirigeable marchand, connu jusqu'ici sous le nom de {0}, s'est écrasé à proximité.\n\nType de marchand : {1}.\n\nUne partie de sa marchandise est éparpillée aux alentours.</TraderShipsCrash>
+
+  <!-- EN: {0} is leaving because of damage to the ship. -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : automatic.traderships) : à relire -->
+  <TraderShipsLeavingDueToDamage>{0} part à cause des dégâts subis par le dirigeable.</TraderShipsLeavingDueToDamage>
+
+  <!-- EN: Disable orbital traders -->
+  <!-- Auto (mémoire de traduction, autre mod : automatic.traderships) : à relire -->
+  <TraderShipsDisableOrbitalName>Désactiver les marchands orbitaux</TraderShipsDisableOrbitalName>
+
+  <!-- EN: Prevent orbital traders from appearing (trade ships will still come as long as this mod is active). -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Auto (mémoire de traduction, autre mod : automatic.traderships) : à relire -->
+  <TraderShipsDisableOrbitalDesc>Empêche l'apparition des marchands orbitaux (les dirigeables marchands continueront de venir tant que ce mod est actif).</TraderShipsDisableOrbitalDesc>
+
+  <!-- EN: Colored ships -->
+  <!-- Auto (mémoire de traduction, autre mod : automatic.traderships) : à relire -->
+  <TraderShipsColorsName>Dirigeables colorés</TraderShipsColorsName>
+
+  <!-- EN: Allow ships to have different colors. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Auto (mémoire de traduction, autre mod : automatic.traderships) : à relire -->
+  <TraderShipsColorsDesc>Permet aux dirigeables d'avoir des couleurs différentes.</TraderShipsColorsDesc>
+
+  <!-- EN: Require comms console -->
+  <!-- Auto (mémoire de traduction, autre mod : automatic.traderships) : à relire -->
+  <TraderShipsRequireCommssConsoleName>Console de communication requise</TraderShipsRequireCommssConsoleName>
+
+  <!-- EN: Ships won't come unless you have a comms console. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Auto (mémoire de traduction, autre mod : automatic.traderships) : à relire -->
+  <TraderShipsRequireCommssConsoleDesc>Les dirigeables ne viendront pas sans console de communication.</TraderShipsRequireCommssConsoleDesc>
+
+  <!-- EN: Enable quests -->
+  <!-- Auto (mémoire de traduction, autre mod : telardo.romanceontherim) : à relire -->
+  <TraderShipsEnableQuestsName>Activer les quêtes</TraderShipsEnableQuestsName>
+
+  <!-- EN: Enable trade ship-related quests. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Auto (mémoire de traduction, autre mod : automatic.traderships) : à relire -->
+  <TraderShipsEnableQuestsDesc>Active les quêtes liées aux dirigeables marchands.</TraderShipsEnableQuestsDesc>
+
+  <!-- EN: Saturation range -->
+  <!-- Auto (mémoire de traduction, autre mod : automatic.traderships) : à relire -->
+  <TraderShipsSaturationName>Plage de saturation</TraderShipsSaturationName>
+
+  <!-- EN: Generated ships will have HSV color with saturation in specified range (also bound by [0,100]). -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : [0,100] -->
+  <!-- Auto (mémoire de traduction, autre mod : automatic.traderships) : à relire -->
+  <TraderShipsSaturationDesc>Les dirigeables générés auront une couleur TSV dont la saturation est dans cette plage (bornée aussi par [0,100]).</TraderShipsSaturationDesc>
+
+  <!-- EN: Value range -->
+  <!-- Auto (mémoire de traduction, autre mod : automatic.traderships) : à relire -->
+  <TraderShipsValueName>Plage de luminosité</TraderShipsValueName>
+
+  <!-- EN: Generated ships will have HSV color with value in specified range (also bound by [0,100]) -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : [0,100] -->
+  <!-- Auto (mémoire de traduction, autre mod : automatic.traderships) : à relire -->
+  <TraderShipsValueDesc>Les dirigeables générés auront une couleur TSV dont la valeur est dans cette plage (bornée aussi par [0,100])</TraderShipsValueDesc>
+
+  <!-- EN: Reroll colors -->
+  <!-- Auto (mémoire de traduction, autre mod : automatic.traderships) : à relire -->
+  <TraderShipsRerollColors>Tirer de nouvelles couleurs</TraderShipsRerollColors>
+
+  <!-- EN: Landing zone -->
+  <!-- Auto (mémoire de traduction, autre mod : automatic.traderships) : à relire -->
+  <TraderShipsLandingZone>Zone d'atterrissage</TraderShipsLandingZone>
+
+  <!-- EN: Expand landing zone -->
+  <!-- Auto (mémoire de traduction, autre mod : automatic.traderships) : à relire -->
+  <TraderShipsLandingZoneExpandName>Étendre la zone d'atterrissage</TraderShipsLandingZoneExpandName>
+
+  <!-- EN: Create an area that will be preferred as a landing zone by space ships. A ship will try to land in the middle of a landing zone, so if you want a large landing pad with multiple ships on it, designate multiple non-intersecting zones. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Auto (mémoire de traduction, autre mod : automatic.traderships) : à relire -->
+  <TraderShipsLandingZoneExpandDesc>Crée une zone que les dirigeables privilégieront pour atterrir. Un dirigeable tente de se poser au milieu d'une zone d'atterrissage : pour une grande aire avec plusieurs dirigeables, désignez plusieurs zones qui ne se chevauchent pas.</TraderShipsLandingZoneExpandDesc>
+
+  <!-- EN: Clear landing zone -->
+  <!-- Auto (mémoire de traduction, autre mod : automatic.traderships) : à relire -->
+  <TraderShipsLandingZoneClearName>Effacer la zone d'atterrissage</TraderShipsLandingZoneClearName>
+
+  <!-- EN: Remove landing zone area, making space ships choose where to land themselves. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Auto (mémoire de traduction, autre mod : automatic.traderships) : à relire -->
+  <TraderShipsLandingZoneClearDesc>Supprime la zone d'atterrissage : les dirigeables choisiront eux-mêmes où se poser.</TraderShipsLandingZoneClearDesc>
+
+  <!-- EN: Space ship could not land on landing zone: {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : automatic.traderships) : à relire -->
+  <TraderShipsLandingZoneBlocked>Le dirigeable n'a pas pu se poser sur la zone d'atterrissage : {0}.</TraderShipsLandingZoneBlocked>
+
+  <!-- EN: blocked by {0_label} -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : automatic.traderships) : à relire -->
+  <TraderShipsBlockedBy>bloqué par {0_label}</TraderShipsBlockedBy>
+
+  <!-- EN: Requesting: {0} ({1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Auto (mémoire de traduction, autre mod : automatic.traderships) : à relire -->
+  <TraderShipsQuestRequestInfo>Demande : {0} ({1})</TraderShipsQuestRequestInfo>
+
+</LanguageData>

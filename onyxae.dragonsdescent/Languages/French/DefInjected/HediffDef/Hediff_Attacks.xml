@@ -1,0 +1,194 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: toxic buildup -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (officiel) : à relire -->
+  <Toxic_Bite.label>accumulation toxique</Toxic_Bite.label>
+
+  <!-- EN: a toxic bite -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <Toxic_Bite.labelNoun>une morsure venimeuse</Toxic_Bite.labelNoun>
+
+  <!-- EN: A toxic bite. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <Toxic_Bite.description>Une morsure venimeuse.</Toxic_Bite.description>
+
+  <!-- EN: initial -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <Toxic_Bite.stages.initial-0.label>initiale</Toxic_Bite.stages.initial-0.label>
+
+  <!-- EN: initial -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <Toxic_Bite.stages.initial-1.label>initiale</Toxic_Bite.stages.initial-1.label>
+
+  <!-- EN: minor -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <Toxic_Bite.stages.minor.label>mineure</Toxic_Bite.stages.minor.label>
+
+  <!-- EN: moderate -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <Toxic_Bite.stages.moderate.label>modérée</Toxic_Bite.stages.moderate.label>
+
+  <!-- EN: serious -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <Toxic_Bite.stages.serious.label>grave</Toxic_Bite.stages.serious.label>
+
+  <!-- EN: extreme -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (officiel) : à relire -->
+  <Toxic_Bite.stages.extreme.label>extrême</Toxic_Bite.stages.extreme.label>
+
+  <!-- EN: {0} in the {1} -->
+  <!-- Contexte: HediffDef : nom joli (journal de soins) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <Filthy_Wound.labelNounPretty>{0} dans {1}</Filthy_Wound.labelNounPretty>
+
+  <!-- EN: filthy wound -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <Filthy_Wound.label>plaie souillée</Filthy_Wound.label>
+
+  <!-- EN: a filthy wound -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Filthy_Wound.labelNoun>une plaie souillée</Filthy_Wound.labelNoun>
+
+  <!-- EN: A filthy wound, likely to be infected. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <Filthy_Wound.description>Une plaie souillée, qui risque fort de s'infecter.</Filthy_Wound.description>
+
+  <!-- EN: bandaged -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <Filthy_Wound.comps.HediffComp_TendDuration.labelTendedWell>bandé</Filthy_Wound.comps.HediffComp_TendDuration.labelTendedWell>
+
+  <!-- EN: sutured -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <Filthy_Wound.comps.HediffComp_TendDuration.labelTendedWellInner>suturé</Filthy_Wound.comps.HediffComp_TendDuration.labelTendedWellInner>
+
+  <!-- EN: set -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <Filthy_Wound.comps.HediffComp_TendDuration.labelSolidTendedWell>réduit</Filthy_Wound.comps.HediffComp_TendDuration.labelSolidTendedWell>
+
+  <!-- EN: stab scar -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <Filthy_Wound.comps.HediffComp_GetsPermanent.permanentLabel>cicatrice de perforation</Filthy_Wound.comps.HediffComp_GetsPermanent.permanentLabel>
+
+  <!-- EN: Cut off -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : shunter.uniquemeleeweapons) : à relire -->
+  <Filthy_Wound.injuryProps.destroyedLabel>Sectionné(e)</Filthy_Wound.injuryProps.destroyedLabel>
+
+  <!-- EN: Cut out -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <Filthy_Wound.injuryProps.destroyedOutLabel>Sectionné(e)</Filthy_Wound.injuryProps.destroyedOutLabel>
+
+  <!-- EN: concussion -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Concussion.label>commotion</Concussion.label>
+
+  <!-- EN: a concussion -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <Concussion.labelNoun>une commotion</Concussion.labelNoun>
+
+  <!-- EN: A growing concussion. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <Concussion.description>Une commotion qui s'aggrave.</Concussion.description>
+
+  <!-- EN: mild -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <Concussion.stages.mild.label>légère</Concussion.stages.mild.label>
+
+  <!-- EN: moderate -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <Concussion.stages.moderate.label>modérée</Concussion.stages.moderate.label>
+
+  <!-- EN: major -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <Concussion.stages.major.label>majeure</Concussion.stages.major.label>
+
+  <!-- EN: severe -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <Concussion.stages.severe.label>sévère</Concussion.stages.severe.label>
+
+  <!-- EN: extreme -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (officiel) : à relire -->
+  <Concussion.stages.extreme.label>extrême</Concussion.stages.extreme.label>
+
+  <!-- EN: {0} in the {1} -->
+  <!-- Contexte: HediffDef : nom joli (journal de soins) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <Lava.labelNounPretty>{0} dans {1}</Lava.labelNounPretty>
+
+  <!-- EN: Lava -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <Lava.label>lave</Lava.label>
+
+  <!-- EN: a molten burning wound -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <Lava.labelNoun>une brûlure de lave en fusion</Lava.labelNoun>
+
+  <!-- EN: Molten Lava -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <Lava.description>Lave en fusion.</Lava.description>
+
+  <!-- EN: set -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <Lava.comps.HediffComp_TendDuration.labelTendedWell>bandée</Lava.comps.HediffComp_TendDuration.labelTendedWell>
+
+  <!-- EN: set -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <Lava.comps.HediffComp_TendDuration.labelTendedWellInner>soignée</Lava.comps.HediffComp_TendDuration.labelTendedWellInner>
+
+  <!-- EN: set -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <Lava.comps.HediffComp_TendDuration.labelSolidTendedWell>réduit</Lava.comps.HediffComp_TendDuration.labelSolidTendedWell>
+
+  <!-- EN: permanently scarred -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <Lava.comps.HediffComp_GetsPermanent.permanentLabel>cicatrice permanente</Lava.comps.HediffComp_GetsPermanent.permanentLabel>
+
+  <!-- EN: Melted -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <Lava.injuryProps.destroyedLabel>Fondu</Lava.injuryProps.destroyedLabel>
+
+</LanguageData>

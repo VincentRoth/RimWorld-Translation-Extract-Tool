@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: draconic flame -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <DraconicFlame.label>flamme draconique</DraconicFlame.label>
+
+  <!-- EN: {0} has burned to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <DraconicFlame.deathMessage>{0} est {PAWN_gender ? mort brûlé : morte brûlée : mort(e) brûlé(e)}.</DraconicFlame.deathMessage>
+
+  <!-- EN: draconic Explosion -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <DraconicExplosion.label>explosion draconique</DraconicExplosion.label>
+
+  <!-- EN: {0} has been burned to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaarmoury) : à relire -->
+  <DraconicExplosion.deathMessage>{0} est mort{PAWN_gender ? : e} brûlé{PAWN_gender ? : e}.</DraconicExplosion.deathMessage>
+
+  <!-- EN: draconic blunt -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <DraconicBlunt.label>contusion draconique</DraconicBlunt.label>
+
+  <!-- EN: {0} has been blunted to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <DraconicBlunt.deathMessage>{0} a succombé à un choc violent.</DraconicBlunt.deathMessage>
+
+</LanguageData>

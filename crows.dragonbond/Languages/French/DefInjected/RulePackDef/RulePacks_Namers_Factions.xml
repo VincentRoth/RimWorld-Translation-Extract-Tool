@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_name->[VeloniriPlaceNameKingdom] of [VeloniriPlaceNameUtility]</li>
+    <li>r_name->[VeloniriPlaceNameUtility] [VeloniriPlaceNameKingdom]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [VeloniriPlaceNameKingdom] [VeloniriPlaceNameUtility] -->
+  <Crows_VeloniriFactionNames.rulePack.rulesStrings>
+    <li>r_name->[VeloniriPlaceNameKingdom] de [VeloniriPlaceNameUtility]</li>
+  </Crows_VeloniriFactionNames.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>VeloniriPlaceNameKingdom->Words/Nouns/Veloniri_Kingdom</li>
+    <li>VeloniriPlaceNameUtility->Words/Nouns/Veloniri_Place_Names</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <Crows_VeloniriFactionNames.rulePack.rulesFiles>
+    <li>VeloniriPlaceNameKingdom->Words/Nouns/Veloniri_Kingdom</li>
+    <li>VeloniriPlaceNameUtility->Words/Nouns/Veloniri_Place_Names</li>
+  </Crows_VeloniriFactionNames.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>r_name->House [NamerAnimalDragonMale]</li>
+    <li>r_name->House [NamerAnimalDragonFemale]</li>
+    <li>r_name->House [VeloniriPlaceNameUtility]</li>
+    <li>r_name->[NamerAnimalDragonMale]'s [VelonirPlaceNameEnd]-on-the-[TerrainFeature]</li>
+    <li>r_name->[NamerAnimalDragonFemale]'s [VelonirPlaceNameEnd]-by-the-[TerrainFeature]</li>
+    <li>r_name->[VeloniriPlaceNameUtility] [VelonirPlaceNameEnd]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [NamerAnimalDragonMale] [NamerAnimalDragonFemale] [VeloniriPlaceNameUtility] [VelonirPlaceNameEnd] [TerrainFeature] -->
+  <Crows_VeloniriSettlementNames.rulePack.rulesStrings>
+    <li>r_name->Maison [NamerAnimalDragonMale]</li>
+    <li>r_name->Maison [NamerAnimalDragonFemale]</li>
+    <li>r_name->Maison [VeloniriPlaceNameUtility]</li>
+    <li>r_name->[VelonirPlaceNameEnd] de [NamerAnimalDragonMale]</li>
+    <li>r_name->[VelonirPlaceNameEnd] de [NamerAnimalDragonFemale]</li>
+    <li>r_name->[VelonirPlaceNameEnd] de [VeloniriPlaceNameUtility]</li>
+  </Crows_VeloniriSettlementNames.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>VelonirPlaceNameEnd->Words/Nouns/PlaceEnd_Veloniri</li>
+    <li>VeloniriPlaceNameUtility->Words/Nouns/Veloniri_Place_Names</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <Crows_VeloniriSettlementNames.rulePack.rulesFiles>
+    <li>VelonirPlaceNameEnd->Words/Nouns/PlaceEnd_Veloniri</li>
+    <li>VeloniriPlaceNameUtility->Words/Nouns/Veloniri_Place_Names</li>
+  </Crows_VeloniriSettlementNames.rulePack.rulesFiles>
+
+</LanguageData>

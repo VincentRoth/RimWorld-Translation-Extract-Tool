@@ -22,19 +22,19 @@
   <!-- EN: psyfocus fall rate offset -->
   <!-- Contexte: StatDef : nom de statistique affiché à gauche de la valeur (fiche d'objet, panneaux de stats, onglets du châssis/équipement) - la valeur est sur la même ligne : rester COURT -->
   <!-- Limite: ~22 car. (EN: 25) max=22 -->
-  <EBSG_PsyfocusFallRateOffset.label>baisse psyfocus +</EBSG_PsyfocusFallRateOffset.label>
+  <EBSG_PsyfocusFallRateOffset.label>baisse conc. psychique +</EBSG_PsyfocusFallRateOffset.label>
 
   <!-- EN: An offset on the psyfocus change rate. This takes effect before psyfocus fall rate factor, and when negative it can cause the pawn to regenerate focus without meditating, assuming its value is low enough. -->
   <!-- Contexte: StatDef : infobulle de la statistique (survol), longueur libre -->
-  <EBSG_PsyfocusFallRateOffset.description>Un décalage sur la vitesse de variation du psyfocus. S'applique avant le facteur de baisse du psyfocus ; s'il est négatif et assez bas, il peut faire regagner du focus au colon sans méditer.</EBSG_PsyfocusFallRateOffset.description>
+  <EBSG_PsyfocusFallRateOffset.description>Un décalage sur la vitesse de variation de la concentration psychique. S'applique avant le facteur de baisse de la concentration psychique ; s'il est négatif et assez bas, il peut faire regagner de la concentration psychique au personnage sans méditer.</EBSG_PsyfocusFallRateOffset.description>
 
   <!-- EN: psyfocus fall rate factor -->
   <!-- Contexte: StatDef : nom de statistique affiché à gauche de la valeur (fiche d'objet, panneaux de stats, onglets du châssis/équipement) - la valeur est sur la même ligne : rester COURT -->
   <!-- Limite: ~22 car. (EN: 25) max=22 -->
-  <EBSG_PsyfocusFallRateFactor.label>baisse psyfocus ×</EBSG_PsyfocusFallRateFactor.label>
+  <EBSG_PsyfocusFallRateFactor.label>baisse conc. psychique ×</EBSG_PsyfocusFallRateFactor.label>
 
   <!-- EN: A multiplier on the psyfocus change rate. This takes effect after psyfocus fall rate offset. -->
   <!-- Contexte: StatDef : infobulle de la statistique (survol), longueur libre -->
-  <EBSG_PsyfocusFallRateFactor.description>Un multiplicateur sur la vitesse de variation du psyfocus. S'applique après le décalage de baisse du psyfocus.</EBSG_PsyfocusFallRateFactor.description>
+  <EBSG_PsyfocusFallRateFactor.description>Un multiplicateur sur la vitesse de variation de la concentration psychique. S'applique après le décalage de baisse de la concentration psychique.</EBSG_PsyfocusFallRateFactor.description>
 
 </LanguageData>

@@ -1,0 +1,658 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Dragon meat -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <Purple_Nebula_Dragon.race.meatLabel>viande de dragon</Purple_Nebula_Dragon.race.meatLabel>
+
+  <!-- EN: Nebula breath -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Purple_Nebula_Dragon.comps.Comp_VerbProps.verbProps.0.label>souffle de nébuleuse</Purple_Nebula_Dragon.comps.Comp_VerbProps.verbProps.0.label>
+
+  <!-- EN: Fires a massive stream of super-heated gas and dust at the target. Causes severe burns but does not set the area on fire. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Purple_Nebula_Dragon.comps.Comp_VerbProps.verbProps.0.description>Projette sur la cible un jet massif de gaz et de poussière surchauffés. Provoque de graves brûlures, mais n'enflamme pas la zone.</Purple_Nebula_Dragon.comps.Comp_VerbProps.verbProps.0.description>
+
+  <!-- EN: Stardust breath -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Purple_Nebula_Dragon.comps.Comp_VerbProps.verbProps.1.label>souffle de poussière d'étoiles</Purple_Nebula_Dragon.comps.Comp_VerbProps.verbProps.1.label>
+
+  <!-- EN: Engulfs target in glimmering dust. Does no direct damage but causes EMP efffect. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Purple_Nebula_Dragon.comps.Comp_VerbProps.verbProps.1.description>Enveloppe la cible d'une poussière scintillante. N'inflige aucun dégât direct, mais produit un effet IEM.</Purple_Nebula_Dragon.comps.Comp_VerbProps.verbProps.1.description>
+
+  <!-- EN: purple nebula dragon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <Purple_Nebula_Dragon.label>dragon de la nébuleuse violette</Purple_Nebula_Dragon.label>
+
+  <!-- EN: A purple nebula dragon. The key distinctive feature of nebula dragon is its strange energy "mane" usually found on its back that, when in flying through space, this mane engulfs dragons entire body and gives a look of a comet while also allowing them to travel at much higher speed.\n\n They arent as aggressive as usual dragons due to their space faring nature but when hungry, they will kill anything that comes into contact. Also unlike regular dragons, nebula dragon spit causes burns but without actually igniting the area on fire. Additionally every now and then it sheds strange dust. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Purple_Nebula_Dragon.description>Un dragon de la nébuleuse violette. Le trait distinctif des dragons des nébuleuses est l'étrange « crinière » d'énergie qui pousse généralement sur leur dos : lorsqu'ils volent dans l'espace, elle enveloppe tout leur corps, leur donne l'aspect d'une comète et leur permet de voyager bien plus vite.\n\nLeur nature de voyageurs de l'espace les rend moins agressifs que les dragons ordinaires, mais lorsqu'ils ont faim, ils tuent tout ce qu'ils rencontrent. Contrairement à celui des dragons ordinaires, leur crachat brûle sans enflammer la zone. De temps à autre, ils perdent également une étrange poussière.</Purple_Nebula_Dragon.description>
+
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <Purple_Nebula_Dragon.tools.left_claw.label>griffe gauche</Purple_Nebula_Dragon.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <Purple_Nebula_Dragon.tools.right_claw.label>griffe droite</Purple_Nebula_Dragon.tools.right_claw.label>
+
+  <!-- EN: bite -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vgeneticse) : à relire -->
+  <Purple_Nebula_Dragon.tools.bite.label>morsure</Purple_Nebula_Dragon.tools.bite.label>
+
+  <!-- EN: skull bash -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Purple_Nebula_Dragon.tools.skull_bash.label>coup de crâne</Purple_Nebula_Dragon.tools.skull_bash.label>
+
+  <!-- EN: tail whip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Purple_Nebula_Dragon.tools.tail_whip.label>coup de queue</Purple_Nebula_Dragon.tools.tail_whip.label>
+
+  <!-- EN: DD_Knockback -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <Purple_Nebula_Dragon.tools.DD_Knockback.label>projection</Purple_Nebula_Dragon.tools.DD_Knockback.label>
+
+  <!-- EN: Nebula breath -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <Purple_Nebula_Dragon.verbs.Nebula_breath.label>souffle de nébuleuse</Purple_Nebula_Dragon.verbs.Nebula_breath.label>
+
+  <!-- EN: Stardust breath -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Purple_Nebula_Dragon.verbs.Stardust_breath.label>souffle de poussière d'étoiles</Purple_Nebula_Dragon.verbs.Stardust_breath.label>
+
+  <!-- EN: Dragon meat -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <Blue_Nebula_Dragon.race.meatLabel>viande de dragon</Blue_Nebula_Dragon.race.meatLabel>
+
+  <!-- EN: Nebula breath -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Blue_Nebula_Dragon.comps.Comp_VerbProps.verbProps.0.label>souffle de nébuleuse</Blue_Nebula_Dragon.comps.Comp_VerbProps.verbProps.0.label>
+
+  <!-- EN: Fires a massive stream of super-heated gas and dust at the target. Causes severe burns but does not set the area on fire. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Blue_Nebula_Dragon.comps.Comp_VerbProps.verbProps.0.description>Projette sur la cible un jet massif de gaz et de poussière surchauffés. Provoque de graves brûlures, mais n'enflamme pas la zone.</Blue_Nebula_Dragon.comps.Comp_VerbProps.verbProps.0.description>
+
+  <!-- EN: Stardust breath -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Blue_Nebula_Dragon.comps.Comp_VerbProps.verbProps.1.label>souffle de poussière d'étoiles</Blue_Nebula_Dragon.comps.Comp_VerbProps.verbProps.1.label>
+
+  <!-- EN: Engulfs target in glimmering dust. Does no direct damage but causes EMP efffect. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Blue_Nebula_Dragon.comps.Comp_VerbProps.verbProps.1.description>Enveloppe la cible d'une poussière scintillante. N'inflige aucun dégât direct, mais produit un effet IEM.</Blue_Nebula_Dragon.comps.Comp_VerbProps.verbProps.1.description>
+
+  <!-- EN: blue nebula dragon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <Blue_Nebula_Dragon.label>dragon de la nébuleuse bleue</Blue_Nebula_Dragon.label>
+
+  <!-- EN: A blue nebula dragon. The key distinctive feature of nebula dragon is its strange energy "mane" usually found on its back that, when in flying through space, this mane engulfs dragons entire body and gives a look of a comet while also allowing them to travel at much higher speed.\n\n They arent as aggressive as usual dragons due to their space faring nature but when hungry, they will kill anything that comes into contact. Also unlike regular dragons, nebula dragon spit causes burns but without actually igniting the area on fire. Additionally every now and then it sheds strange dust. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Blue_Nebula_Dragon.description>Un dragon de la nébuleuse bleue. Le trait distinctif des dragons des nébuleuses est l'étrange « crinière » d'énergie qui pousse généralement sur leur dos : lorsqu'ils volent dans l'espace, elle enveloppe tout leur corps, leur donne l'aspect d'une comète et leur permet de voyager bien plus vite.\n\nLeur nature de voyageurs de l'espace les rend moins agressifs que les dragons ordinaires, mais lorsqu'ils ont faim, ils tuent tout ce qu'ils rencontrent. Contrairement à celui des dragons ordinaires, leur crachat brûle sans enflammer la zone. De temps à autre, ils perdent également une étrange poussière.</Blue_Nebula_Dragon.description>
+
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <Blue_Nebula_Dragon.tools.left_claw.label>griffe gauche</Blue_Nebula_Dragon.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <Blue_Nebula_Dragon.tools.right_claw.label>griffe droite</Blue_Nebula_Dragon.tools.right_claw.label>
+
+  <!-- EN: bite -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vgeneticse) : à relire -->
+  <Blue_Nebula_Dragon.tools.bite.label>morsure</Blue_Nebula_Dragon.tools.bite.label>
+
+  <!-- EN: skull bash -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Blue_Nebula_Dragon.tools.skull_bash.label>coup de crâne</Blue_Nebula_Dragon.tools.skull_bash.label>
+
+  <!-- EN: tail whip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Blue_Nebula_Dragon.tools.tail_whip.label>coup de queue</Blue_Nebula_Dragon.tools.tail_whip.label>
+
+  <!-- EN: DD_Knockback -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <Blue_Nebula_Dragon.tools.DD_Knockback.label>projection</Blue_Nebula_Dragon.tools.DD_Knockback.label>
+
+  <!-- EN: Nebula breath -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <Blue_Nebula_Dragon.verbs.Nebula_breath.label>souffle de nébuleuse</Blue_Nebula_Dragon.verbs.Nebula_breath.label>
+
+  <!-- EN: Stardust breath -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Blue_Nebula_Dragon.verbs.Stardust_breath.label>souffle de poussière d'étoiles</Blue_Nebula_Dragon.verbs.Stardust_breath.label>
+
+  <!-- EN: Dragon meat -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <Red_Nebula_Dragon.race.meatLabel>viande de dragon</Red_Nebula_Dragon.race.meatLabel>
+
+  <!-- EN: Nebula breath -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Red_Nebula_Dragon.comps.Comp_VerbProps.verbProps.0.label>souffle de nébuleuse</Red_Nebula_Dragon.comps.Comp_VerbProps.verbProps.0.label>
+
+  <!-- EN: Fires a massive stream of super-heated gas and dust at the target. Causes severe burns but does not set the area on fire. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Red_Nebula_Dragon.comps.Comp_VerbProps.verbProps.0.description>Projette sur la cible un jet massif de gaz et de poussière surchauffés. Provoque de graves brûlures, mais n'enflamme pas la zone.</Red_Nebula_Dragon.comps.Comp_VerbProps.verbProps.0.description>
+
+  <!-- EN: Stardust breath -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Red_Nebula_Dragon.comps.Comp_VerbProps.verbProps.1.label>souffle de poussière d'étoiles</Red_Nebula_Dragon.comps.Comp_VerbProps.verbProps.1.label>
+
+  <!-- EN: Engulfs target in glimmering dust. Does no direct damage but causes EMP efffect. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Red_Nebula_Dragon.comps.Comp_VerbProps.verbProps.1.description>Enveloppe la cible d'une poussière scintillante. N'inflige aucun dégât direct, mais produit un effet IEM.</Red_Nebula_Dragon.comps.Comp_VerbProps.verbProps.1.description>
+
+  <!-- EN: Red nebula dragon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <Red_Nebula_Dragon.label>dragon de la nébuleuse rouge</Red_Nebula_Dragon.label>
+
+  <!-- EN: A red nebula dragon. The key distinctive feature of nebula dragon is its strange energy "mane" usually found on its back that, when in flying through space, this mane engulfs dragons entire body and gives a look of a comet while also allowing them to travel at much higher speed.\n\n They arent as aggressive as usual dragons due to their space faring nature but when hungry, they will kill anything that comes into contact. Also unlike regular dragons, nebula dragon spit causes burns but without actually igniting the area on fire. Additionally every now and then it sheds strange dust. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Red_Nebula_Dragon.description>Un dragon de la nébuleuse rouge. Le trait distinctif des dragons des nébuleuses est l'étrange « crinière » d'énergie qui pousse généralement sur leur dos : lorsqu'ils volent dans l'espace, elle enveloppe tout leur corps, leur donne l'aspect d'une comète et leur permet de voyager bien plus vite.\n\nLeur nature de voyageurs de l'espace les rend moins agressifs que les dragons ordinaires, mais lorsqu'ils ont faim, ils tuent tout ce qu'ils rencontrent. Contrairement à celui des dragons ordinaires, leur crachat brûle sans enflammer la zone. De temps à autre, ils perdent également une étrange poussière.</Red_Nebula_Dragon.description>
+
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <Red_Nebula_Dragon.tools.left_claw.label>griffe gauche</Red_Nebula_Dragon.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <Red_Nebula_Dragon.tools.right_claw.label>griffe droite</Red_Nebula_Dragon.tools.right_claw.label>
+
+  <!-- EN: bite -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vgeneticse) : à relire -->
+  <Red_Nebula_Dragon.tools.bite.label>morsure</Red_Nebula_Dragon.tools.bite.label>
+
+  <!-- EN: skull bash -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Red_Nebula_Dragon.tools.skull_bash.label>coup de crâne</Red_Nebula_Dragon.tools.skull_bash.label>
+
+  <!-- EN: tail whip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Red_Nebula_Dragon.tools.tail_whip.label>coup de queue</Red_Nebula_Dragon.tools.tail_whip.label>
+
+  <!-- EN: DD_Knockback -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <Red_Nebula_Dragon.tools.DD_Knockback.label>projection</Red_Nebula_Dragon.tools.DD_Knockback.label>
+
+  <!-- EN: Nebula breath -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <Red_Nebula_Dragon.verbs.Nebula_breath.label>souffle de nébuleuse</Red_Nebula_Dragon.verbs.Nebula_breath.label>
+
+  <!-- EN: Stardust breath -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Red_Nebula_Dragon.verbs.Stardust_breath.label>souffle de poussière d'étoiles</Red_Nebula_Dragon.verbs.Stardust_breath.label>
+
+  <!-- EN: Dragon meat -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <EH_Void_Dragon.race.meatLabel>viande de dragon</EH_Void_Dragon.race.meatLabel>
+
+  <!-- EN: Void Breath -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <EH_Void_Dragon.comps.Comp_VerbProps.verbProps.0.label>souffle du néant</EH_Void_Dragon.comps.Comp_VerbProps.verbProps.0.label>
+
+  <!-- EN: Fires a volley of small singularities causing explosions upon imapct. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <EH_Void_Dragon.comps.Comp_VerbProps.verbProps.0.description>Tire une volée de petites singularités qui explosent à l'impact.</EH_Void_Dragon.comps.Comp_VerbProps.verbProps.0.description>
+
+  <!-- EN: Molten Spit -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <EH_Void_Dragon.comps.Comp_VerbProps.verbProps.1.label>crachat en fusion</EH_Void_Dragon.comps.Comp_VerbProps.verbProps.1.label>
+
+  <!-- EN: Spits several molten projectiles. Completely negates armor. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <EH_Void_Dragon.comps.Comp_VerbProps.verbProps.1.description>Crache plusieurs projectiles en fusion. Ignore totalement l'armure.</EH_Void_Dragon.comps.Comp_VerbProps.verbProps.1.description>
+
+  <!-- EN: Eclipse -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <EH_Void_Dragon.comps.Comp_VerbProps.verbProps.2.label>éclipse</EH_Void_Dragon.comps.Comp_VerbProps.verbProps.2.label>
+
+  <!-- EN: Fires a micro blackhole at target location causing a small anti-grain like explosion. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <EH_Void_Dragon.comps.Comp_VerbProps.verbProps.2.description>Tire un micro-trou noir sur l'emplacement visé, ce qui provoque une petite explosion semblable à celle de l'antimatière.</EH_Void_Dragon.comps.Comp_VerbProps.verbProps.2.description>
+
+  <!-- EN: Black-Hole dragon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <EH_Void_Dragon.label>dragon trou noir</EH_Void_Dragon.label>
+
+  <!-- EN: A void class dragon known for their different appearance and aggressive behaviour compared to other void class dragons. These dragons typically lack any rune markings that most, if not all other void class dragon have. \n\nInstead, they have scar-like cuts on their chest, back or wings. What purpose these openings serve is unknown, but from old archotech databanks there are records speculating that openings act as "vents" to passively flush out excess energy from their bodies. But it has no data whatsoever regarding the cause of this energy build up. Despite that, there is data regarding its behaviour. \n\nSpecifically the abnormal aggression towards any other dragon due to unknown reasons. Some data suggests that it's due to isiolationist nature of these dragons. To anyone that encounters them, extreme caution is advised. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <EH_Void_Dragon.description>Un dragon de la classe du néant, connu pour son apparence différente et son comportement plus agressif que les autres dragons de cette classe. Ces dragons ne portent généralement aucune des marques runiques que possèdent la plupart des autres dragons du néant, sinon tous. \n\nIls ont à la place des entailles semblables à des cicatrices sur le poitrail, le dos ou les ailes. La fonction de ces ouvertures est inconnue, mais d'anciennes banques de données archotech contiennent des documents qui supposent qu'elles servent d'« évents » pour évacuer passivement le surplus d'énergie de leur corps. Elles ne disent toutefois rien de la cause de cette accumulation d'énergie. Il existe malgré tout des données sur leur comportement. \n\nElles signalent en particulier une agressivité anormale envers tout autre dragon, pour des raisons inconnues. Certaines suggèrent qu'elle vient de la nature solitaire de ces dragons. Une extrême prudence est conseillée à quiconque les rencontre.</EH_Void_Dragon.description>
+
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <EH_Void_Dragon.tools.left_claw.label>griffe gauche</EH_Void_Dragon.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <EH_Void_Dragon.tools.right_claw.label>griffe droite</EH_Void_Dragon.tools.right_claw.label>
+
+  <!-- EN: bite -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vgeneticse) : à relire -->
+  <EH_Void_Dragon.tools.bite.label>morsure</EH_Void_Dragon.tools.bite.label>
+
+  <!-- EN: skull bash -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <EH_Void_Dragon.tools.skull_bash.label>coup de crâne</EH_Void_Dragon.tools.skull_bash.label>
+
+  <!-- EN: tail whip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <EH_Void_Dragon.tools.tail_whip.label>coup de queue</EH_Void_Dragon.tools.tail_whip.label>
+
+  <!-- EN: DD_Knockback -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <EH_Void_Dragon.tools.DD_Knockback.label>projection</EH_Void_Dragon.tools.DD_Knockback.label>
+
+  <!-- EN: Void Breath -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <EH_Void_Dragon.verbs.Void_Breath.label>souffle du néant</EH_Void_Dragon.verbs.Void_Breath.label>
+
+  <!-- EN: Molten Spit -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <EH_Void_Dragon.verbs.Molten_Spit.label>crachat en fusion</EH_Void_Dragon.verbs.Molten_Spit.label>
+
+  <!-- EN: Eclipse -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <EH_Void_Dragon.verbs.Eclipse.label>éclipse</EH_Void_Dragon.verbs.Eclipse.label>
+
+  <!-- EN: Dragon meat -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <Destroyer_Void_Dragon.race.meatLabel>viande de dragon</Destroyer_Void_Dragon.race.meatLabel>
+
+  <!-- EN: Void Breath -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Destroyer_Void_Dragon.comps.Comp_VerbProps.verbProps.0.label>souffle du néant</Destroyer_Void_Dragon.comps.Comp_VerbProps.verbProps.0.label>
+
+  <!-- EN: Fires a volley of small singularities causing explosions upon imapct. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Destroyer_Void_Dragon.comps.Comp_VerbProps.verbProps.0.description>Tire une volée de petites singularités qui explosent à l'impact.</Destroyer_Void_Dragon.comps.Comp_VerbProps.verbProps.0.description>
+
+  <!-- EN: Molten Spit -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Destroyer_Void_Dragon.comps.Comp_VerbProps.verbProps.1.label>crachat en fusion</Destroyer_Void_Dragon.comps.Comp_VerbProps.verbProps.1.label>
+
+  <!-- EN: Spits several molten projectiles. Completely negates armor. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Destroyer_Void_Dragon.comps.Comp_VerbProps.verbProps.1.description>Crache plusieurs projectiles en fusion. Ignore totalement l'armure.</Destroyer_Void_Dragon.comps.Comp_VerbProps.verbProps.1.description>
+
+  <!-- EN: Hellfire -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Destroyer_Void_Dragon.comps.Comp_VerbProps.verbProps.2.label>feu infernal</Destroyer_Void_Dragon.comps.Comp_VerbProps.verbProps.2.label>
+
+  <!-- EN: Fires several condensed gas/liquid projectiles. Anything caught in the explosion suffers heavy damage and massive amounts of pain. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Destroyer_Void_Dragon.comps.Comp_VerbProps.verbProps.2.description>Tire plusieurs projectiles de gaz et de liquide condensés. Tout ce qui est pris dans l'explosion subit de lourds dégâts et d'immenses douleurs.</Destroyer_Void_Dragon.comps.Comp_VerbProps.verbProps.2.description>
+
+  <!-- EN: Rend -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Destroyer_Void_Dragon.comps.Comp_VerbProps.verbProps.3.label>lacération</Destroyer_Void_Dragon.comps.Comp_VerbProps.verbProps.3.label>
+
+  <!-- EN: Fires pair of condensed energy bolts causing medium but very high damage explosions. Can be negated with heavy armor. Very inaccurate at long range. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Destroyer_Void_Dragon.comps.Comp_VerbProps.verbProps.3.description>Tire deux décharges d'énergie condensée qui provoquent des explosions de taille moyenne aux dégâts très élevés. Une armure lourde peut les annuler. Très imprécis à longue distance.</Destroyer_Void_Dragon.comps.Comp_VerbProps.verbProps.3.description>
+
+  <!-- EN: Destroyer dragon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Destroyer_Void_Dragon.label>dragon destructeur</Destroyer_Void_Dragon.label>
+
+  <!-- EN: Destroyer - A void class dragon that gets its name from abnormal behaviour. Compared to other void dragons, Destroyers have a total lack of care when it comes to collateral damage. Normally a dragon would limit its attacks to prevent annihilating its prey in order to feed. Destroyers don't have such limit, or any limit at all when it comes to fighting or hunting, which often results in prey getting obliterated. \n\nThis reckless state also prevents them from using more "advanced" abilities that require focus. But it also has its benefits - as compared to other dragons they are capable of various mass bombardments without much effort, something that other dragons would really struggle to achieve. On top of that, they are also far better fighters in close range. \n\nIt is also worth noting their runes. As destruction often causes markings to glow and pulse as if the very release of energy somehow sates it, appease it. Their behaviour also changes based on how saturated its markings are. Saturated markings indicated that dragon is content. Desaturated markings on the other hand... Well, pray that it doesn't see you. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Destroyer_Void_Dragon.description>Destructeur : un dragon de la classe du néant qui doit son nom à son comportement anormal. Contrairement aux autres dragons du néant, les destructeurs ne se soucient absolument pas des dommages collatéraux. Normalement, un dragon limite ses attaques pour ne pas anéantir sa proie, afin de pouvoir s'en nourrir. Les destructeurs n'ont pas cette limite, ni d'ailleurs aucune autre lorsqu'ils combattent ou chassent, et leurs proies finissent souvent pulvérisées. \n\nCette imprudence les empêche aussi d'employer des capacités plus « avancées » qui exigent de la concentration. Mais elle a ses avantages : ils peuvent effectuer sans grand effort divers bombardements massifs que d'autres dragons auraient bien du mal à accomplir. Ils sont en outre de bien meilleurs combattants au corps à corps. \n\nLeurs runes méritent également d'être mentionnées. La destruction fait souvent luire et palpiter leurs marques, comme si la libération d'énergie les rassasiait et les apaisait. Leur comportement change aussi selon la saturation de ces marques. Des marques saturées indiquent que le dragon est satisfait. Des marques ternies, en revanche... Eh bien, priez pour qu'il ne vous voie pas.</Destroyer_Void_Dragon.description>
+
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <Destroyer_Void_Dragon.tools.left_claw.label>griffe gauche</Destroyer_Void_Dragon.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <Destroyer_Void_Dragon.tools.right_claw.label>griffe droite</Destroyer_Void_Dragon.tools.right_claw.label>
+
+  <!-- EN: bite -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vgeneticse) : à relire -->
+  <Destroyer_Void_Dragon.tools.bite.label>morsure</Destroyer_Void_Dragon.tools.bite.label>
+
+  <!-- EN: skull bash -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Destroyer_Void_Dragon.tools.skull_bash.label>coup de crâne</Destroyer_Void_Dragon.tools.skull_bash.label>
+
+  <!-- EN: tail whip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Destroyer_Void_Dragon.tools.tail_whip.label>coup de queue</Destroyer_Void_Dragon.tools.tail_whip.label>
+
+  <!-- EN: DD_Knockback -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <Destroyer_Void_Dragon.tools.DD_Knockback.label>projection</Destroyer_Void_Dragon.tools.DD_Knockback.label>
+
+  <!-- EN: Void Breath -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <Destroyer_Void_Dragon.verbs.Void_Breath.label>souffle du néant</Destroyer_Void_Dragon.verbs.Void_Breath.label>
+
+  <!-- EN: Molten Spit -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <Destroyer_Void_Dragon.verbs.Molten_Spit.label>crachat en fusion</Destroyer_Void_Dragon.verbs.Molten_Spit.label>
+
+  <!-- EN: Hellfire -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Destroyer_Void_Dragon.verbs.Hellfire.label>feu infernal</Destroyer_Void_Dragon.verbs.Hellfire.label>
+
+  <!-- EN: Rend -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <Destroyer_Void_Dragon.verbs.Rend.label>lacération</Destroyer_Void_Dragon.verbs.Rend.label>
+
+  <!-- EN: Dragon meat -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <Eater_Void_Dragon.race.meatLabel>viande de dragon</Eater_Void_Dragon.race.meatLabel>
+
+  <!-- EN: Void Breath -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Eater_Void_Dragon.comps.Comp_VerbProps.verbProps.0.label>souffle du néant</Eater_Void_Dragon.comps.Comp_VerbProps.verbProps.0.label>
+
+  <!-- EN: Fires a volley of small singularities causing explosions upon imapct. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Eater_Void_Dragon.comps.Comp_VerbProps.verbProps.0.description>Tire une volée de petites singularités qui explosent à l'impact.</Eater_Void_Dragon.comps.Comp_VerbProps.verbProps.0.description>
+
+  <!-- EN: Rend -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Eater_Void_Dragon.comps.Comp_VerbProps.verbProps.1.label>lacération</Eater_Void_Dragon.comps.Comp_VerbProps.verbProps.1.label>
+
+  <!-- EN: Fires pair of condensed energy bolts causing medium but very high damage explosions. Can be negated with heavy armor. Very inaccurate at long range. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Eater_Void_Dragon.comps.Comp_VerbProps.verbProps.1.description>Tire deux décharges d'énergie condensée qui provoquent des explosions de taille moyenne aux dégâts très élevés. Une armure lourde peut les annuler. Très imprécis à longue distance.</Eater_Void_Dragon.comps.Comp_VerbProps.verbProps.1.description>
+
+  <!-- EN: Constrain -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Eater_Void_Dragon.comps.Comp_VerbProps.verbProps.2.label>entrave</Eater_Void_Dragon.comps.Comp_VerbProps.verbProps.2.label>
+
+  <!-- EN: Fires a single volatile energy bolt that causes minor damage but incapacitates target for about 2 hours. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Eater_Void_Dragon.comps.Comp_VerbProps.verbProps.2.description>Tire une unique décharge d'énergie instable qui inflige des dégâts mineurs, mais neutralise la cible pendant environ 2 heures.</Eater_Void_Dragon.comps.Comp_VerbProps.verbProps.2.description>
+
+  <!-- EN: World eater dragon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <Eater_Void_Dragon.label>dragon dévoreur de mondes</Eater_Void_Dragon.label>
+
+  <!-- EN: Eater - A void class dragon whose name is self explanatory. Having abnormal if not insane hunger compared to others, aptly named World Eaters are essentially a living extinction event for any creature it considers as food. \n\nDespite being somewhat similiar to destroyers appearance wise, these void dragons lack strenght both in terms of abilities as well as close combat. Their powerful jaws being the only exception. Under normal circumstances these dragons should be extinct as due to weaker state they can be considered as prey. However, this is not the case. Because what they lack in general state, they make up with unique condition - The Abyssal Hunger. \n\nPeriodically an odd change in behaviour occurs to them which might explain as to why they arent hunted by other void dwellers. As their reflexes sharpen, reactions become faster, fatigue and exhaustion become nonexistant. They even learn new abilities, although they seem to only them when in this state. Based on some glitterworld research papers and observations, around every start of new season(quadrum) World Eaters start showing signs of Abyssal Hunger. Which progresses and ends after around 5 days. \n\nFirst, the initial "agitation" and quick responsiveness. After 36 hours this effect increases dramatically and also makes them far more dangerous. After 48 hours most of its sharp reflexes fade away in an instant, no need for rest being only exception. It is also the reason they get the name World Eaters. As during this time dragons metabolism skyrockets and forces it to do nothing but eat. Exact reason this happens is unknown. But there are strange occurences and sightings reported of World Eaters the size of small moons. It's possible that what looks like adult World Eater for a person is in fact nothing more than a juvenile capable of standing on its own. If encountered, it is advised to isolate/lockdown with as much food supplies as possible and wait until it moves on. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Eater_Void_Dragon.description>Dévoreur : un dragon de la classe du néant dont le nom dit tout. Dotés d'une faim anormale, sinon démente, les bien nommés dévoreurs de mondes sont une véritable extinction vivante pour toute créature qu'ils considèrent comme de la nourriture. \n\nMalgré une apparence assez proche de celle des destructeurs, ces dragons du néant manquent de force, tant par leurs capacités qu'au corps à corps. Seules leurs puissantes mâchoires font exception. Dans des circonstances normales, ces dragons devraient avoir disparu, car leur faiblesse en fait des proies possibles. Or ce n'est pas le cas : ce qui leur manque en temps normal, ils le compensent par un état unique, la faim abyssale. \n\nUn étrange changement de comportement s'opère périodiquement chez eux, ce qui explique peut-être pourquoi les autres habitants du néant ne les chassent pas. Leurs réflexes s'aiguisent, leurs réactions s'accélèrent, la fatigue et l'épuisement disparaissent. Ils acquièrent même de nouvelles capacités, qu'ils ne semblent utiliser que dans cet état. D'après des recherches et des observations menées sur des mondes avancés, les dévoreurs de mondes commencent à montrer des signes de faim abyssale vers le début de chaque saison (quadrum). Elle s'aggrave, puis prend fin au bout de 5 jours environ. \n\nVient d'abord une « agitation » initiale, avec une vivacité accrue. Au bout de 36 heures, cet effet s'amplifie considérablement et les rend bien plus dangereux. Au bout de 48 heures, l'essentiel de ces réflexes aiguisés disparaît en un instant ; seule l'absence de besoin de repos demeure. C'est aussi de là que leur vient le nom de dévoreurs de mondes : durant cette période, le métabolisme du dragon s'emballe et l'oblige à ne rien faire d'autre que manger. On ignore la raison exacte de ce phénomène. Mais on rapporte d'étranges apparitions de dévoreurs de mondes de la taille de petites lunes. Il est possible que ce qu'une personne prend pour un dévoreur de mondes adulte ne soit en fait qu'un jeune à peine capable de se débrouiller seul. En cas de rencontre, il est conseillé de s'isoler ou de se barricader avec autant de vivres que possible et d'attendre qu'il s'en aille.</Eater_Void_Dragon.description>
+
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <Eater_Void_Dragon.tools.left_claw.label>griffe gauche</Eater_Void_Dragon.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <Eater_Void_Dragon.tools.right_claw.label>griffe droite</Eater_Void_Dragon.tools.right_claw.label>
+
+  <!-- EN: bite -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vgeneticse) : à relire -->
+  <Eater_Void_Dragon.tools.bite.label>morsure</Eater_Void_Dragon.tools.bite.label>
+
+  <!-- EN: skull bash -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Eater_Void_Dragon.tools.skull_bash.label>coup de crâne</Eater_Void_Dragon.tools.skull_bash.label>
+
+  <!-- EN: tail whip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Eater_Void_Dragon.tools.tail_whip.label>coup de queue</Eater_Void_Dragon.tools.tail_whip.label>
+
+  <!-- EN: DD_Knockback -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <Eater_Void_Dragon.tools.DD_Knockback.label>projection</Eater_Void_Dragon.tools.DD_Knockback.label>
+
+  <!-- EN: Void Breath -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <Eater_Void_Dragon.verbs.Void_Breath.label>souffle du néant</Eater_Void_Dragon.verbs.Void_Breath.label>
+
+  <!-- EN: Rend -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <Eater_Void_Dragon.verbs.Rend.label>lacération</Eater_Void_Dragon.verbs.Rend.label>
+
+  <!-- EN: Constrain -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Eater_Void_Dragon.verbs.Constrain.label>entrave</Eater_Void_Dragon.verbs.Constrain.label>
+
+  <!-- EN: Dragon meat -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <Harbinger_Void_Dragon.race.meatLabel>viande de dragon</Harbinger_Void_Dragon.race.meatLabel>
+
+  <!-- EN: Void Breath -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Harbinger_Void_Dragon.comps.Comp_VerbProps.verbProps.0.label>souffle du néant</Harbinger_Void_Dragon.comps.Comp_VerbProps.verbProps.0.label>
+
+  <!-- EN: Fires a volley of small singularities causing explosions upon imapct. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Harbinger_Void_Dragon.comps.Comp_VerbProps.verbProps.0.description>Tire une volée de petites singularités qui explosent à l'impact.</Harbinger_Void_Dragon.comps.Comp_VerbProps.verbProps.0.description>
+
+  <!-- EN: Void Surge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Harbinger_Void_Dragon.comps.Comp_VerbProps.verbProps.1.label>déferlement du néant</Harbinger_Void_Dragon.comps.Comp_VerbProps.verbProps.1.label>
+
+  <!-- EN: Envelops target in void energy granting powerful boost to attributes. Causes minor bruises. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Harbinger_Void_Dragon.comps.Comp_VerbProps.verbProps.1.description>Enveloppe la cible d'une énergie du néant qui améliore puissamment ses attributs. Provoque de légères contusions.</Harbinger_Void_Dragon.comps.Comp_VerbProps.verbProps.1.description>
+
+  <!-- EN: Mind Flay -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Harbinger_Void_Dragon.comps.Comp_VerbProps.verbProps.2.label>supplice mental</Harbinger_Void_Dragon.comps.Comp_VerbProps.verbProps.2.label>
+
+  <!-- EN: Rends apart users mind and forces it go berserk out of sheer panic. Does minimal direct damage. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Harbinger_Void_Dragon.comps.Comp_VerbProps.verbProps.2.description>Déchire l'esprit de la cible et la fait sombrer dans la folie furieuse sous l'effet de la panique. Inflige très peu de dégâts directs.</Harbinger_Void_Dragon.comps.Comp_VerbProps.verbProps.2.description>
+
+  <!-- EN: Constrain -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Harbinger_Void_Dragon.comps.Comp_VerbProps.verbProps.3.label>entrave</Harbinger_Void_Dragon.comps.Comp_VerbProps.verbProps.3.label>
+
+  <!-- EN: Fires a single volatile energy bolt that causes minor damage but incapacitates target for about 2 hours. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Harbinger_Void_Dragon.comps.Comp_VerbProps.verbProps.3.description>Tire une unique décharge d'énergie instable qui inflige des dégâts mineurs, mais neutralise la cible pendant environ 2 heures.</Harbinger_Void_Dragon.comps.Comp_VerbProps.verbProps.3.description>
+
+  <!-- EN: Harbinger dragon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Harbinger_Void_Dragon.label>dragon héraut</Harbinger_Void_Dragon.label>
+
+  <!-- EN: Harbinger - A void class dragon that is shrouded in mystery as there is very little information about them. Their appearance is that of regular black dragon with few exceptions: rune markings all over the body, abnormal horn formation and lack of regular eyes. There is also a possibility of having other unknown features. \n\nIn terms of behaviour they are also very similiar to a generic dragon as Harbingers aren't as inherently destructive and violent. Often using abilities that break targets mind instead of using brute force. Harbingers also tend to collect their hoard like regular dragons(which is odd as void dragons tend to be nomadic), but instead of gold or silver they seek trinkets, artifacts and objects that are potent with energy. It's also the reason they're named Harbingers. As there are many stories from tribals about these dragons presence often causing heat waves, famine and other disasters shortly after it leaves. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Harbinger_Void_Dragon.description>Héraut : un dragon de la classe du néant entouré de mystère, car on sait très peu de choses à son sujet. Il a l'apparence d'un dragon noir ordinaire, à quelques exceptions près : des marques runiques sur tout le corps, des cornes à la forme anormale et l'absence d'yeux ordinaires. Il se peut aussi qu'il possède d'autres particularités inconnues. \n\nLe comportement des hérauts est également très proche de celui d'un dragon ordinaire, car ils ne sont pas foncièrement destructeurs ni violents. Plutôt que la force brute, ils emploient souvent des capacités qui brisent l'esprit de leur cible. Les hérauts ont aussi tendance à amasser un trésor comme les dragons ordinaires (ce qui est étrange, car les dragons du néant sont plutôt nomades), mais au lieu d'or ou d'argent, ils recherchent des babioles, des artefacts et des objets chargés d'énergie. C'est également ce qui leur vaut leur nom : dans les tribus, de nombreuses histoires racontent que la présence de ces dragons provoque des vagues de chaleur, des famines et d'autres catastrophes peu après leur départ.</Harbinger_Void_Dragon.description>
+
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <Harbinger_Void_Dragon.tools.left_claw.label>griffe gauche</Harbinger_Void_Dragon.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <Harbinger_Void_Dragon.tools.right_claw.label>griffe droite</Harbinger_Void_Dragon.tools.right_claw.label>
+
+  <!-- EN: bite -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vgeneticse) : à relire -->
+  <Harbinger_Void_Dragon.tools.bite.label>morsure</Harbinger_Void_Dragon.tools.bite.label>
+
+  <!-- EN: skull bash -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Harbinger_Void_Dragon.tools.skull_bash.label>coup de crâne</Harbinger_Void_Dragon.tools.skull_bash.label>
+
+  <!-- EN: tail whip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Harbinger_Void_Dragon.tools.tail_whip.label>coup de queue</Harbinger_Void_Dragon.tools.tail_whip.label>
+
+  <!-- EN: DD_Knockback -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <Harbinger_Void_Dragon.tools.DD_Knockback.label>projection</Harbinger_Void_Dragon.tools.DD_Knockback.label>
+
+  <!-- EN: Void Surge -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Harbinger_Void_Dragon.verbs.Void_Surge.label>déferlement du néant</Harbinger_Void_Dragon.verbs.Void_Surge.label>
+
+  <!-- EN: Mind Flay -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Harbinger_Void_Dragon.verbs.Mind_Flay.label>supplice mental</Harbinger_Void_Dragon.verbs.Mind_Flay.label>
+
+  <!-- EN: Void Breath -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <Harbinger_Void_Dragon.verbs.Void_Breath.label>souffle du néant</Harbinger_Void_Dragon.verbs.Void_Breath.label>
+
+  <!-- EN: Constrain -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Harbinger_Void_Dragon.verbs.Constrain.label>entrave</Harbinger_Void_Dragon.verbs.Constrain.label>
+
+  <!-- EN: Dragon meat -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <Rurelion_Zol_Dragon.race.meatLabel>viande de dragon</Rurelion_Zol_Dragon.race.meatLabel>
+
+  <!-- EN: Stardust breath -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Rurelion_Zol_Dragon.comps.Comp_VerbProps.verbProps.0.label>souffle de poussière d'étoiles</Rurelion_Zol_Dragon.comps.Comp_VerbProps.verbProps.0.label>
+
+  <!-- EN: Engulfs target in glimmering dust. Does no direct damage but causes EMP efffect. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Rurelion_Zol_Dragon.comps.Comp_VerbProps.verbProps.0.description>Enveloppe la cible d'une poussière scintillante. N'inflige aucun dégât direct, mais produit un effet IEM.</Rurelion_Zol_Dragon.comps.Comp_VerbProps.verbProps.0.description>
+
+  <!-- EN: Rurelion breath -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Rurelion_Zol_Dragon.comps.Comp_VerbProps.verbProps.1.label>souffle de Rurelion</Rurelion_Zol_Dragon.comps.Comp_VerbProps.verbProps.1.label>
+
+  <!-- EN: Fires condensed light at foes causing massive explosion. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Rurelion_Zol_Dragon.comps.Comp_VerbProps.verbProps.1.description>Projette sur ses ennemis une lumière condensée qui provoque une énorme explosion.</Rurelion_Zol_Dragon.comps.Comp_VerbProps.verbProps.1.description>
+
+  <!-- EN: Rurelion dragon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <Rurelion_Zol_Dragon.label>dragon Rurelion</Rurelion_Zol_Dragon.label>
+
+  <!-- EN: A rather peculiar space dragon. Rurelion Zol is highly intelligent, creative and very arrogant dragon capable of speech. Apparently it is the reason why stars exist as it among its kin are the creators of the universe. \n\nStrangely enough despite all that it is rather docile for a dragon due to a simple desire to have a conversation about how great it is. Also note: do not mention words Bargon or Rantheon if you value your life. Do not ask for why. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Rurelion_Zol_Dragon.description>Un dragon de l'espace plutôt singulier. Rurelion Zol est un dragon très intelligent, créatif et très arrogant, doué de parole. Il serait la raison pour laquelle les étoiles existent, car lui et ses semblables seraient les créateurs de l'univers. \n\nMalgré tout cela, il est étonnamment docile pour un dragon, tant il désire simplement converser de sa propre grandeur. À noter également : ne prononcez jamais les mots Bargon ou Rantheon si vous tenez à la vie. Ne demandez pas pourquoi.</Rurelion_Zol_Dragon.description>
+
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <Rurelion_Zol_Dragon.tools.left_claw.label>griffe gauche</Rurelion_Zol_Dragon.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <Rurelion_Zol_Dragon.tools.right_claw.label>griffe droite</Rurelion_Zol_Dragon.tools.right_claw.label>
+
+  <!-- EN: bite -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vgeneticse) : à relire -->
+  <Rurelion_Zol_Dragon.tools.bite.label>morsure</Rurelion_Zol_Dragon.tools.bite.label>
+
+  <!-- EN: skull bash -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Rurelion_Zol_Dragon.tools.skull_bash.label>coup de crâne</Rurelion_Zol_Dragon.tools.skull_bash.label>
+
+  <!-- EN: tail whip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Rurelion_Zol_Dragon.tools.tail_whip.label>coup de queue</Rurelion_Zol_Dragon.tools.tail_whip.label>
+
+  <!-- EN: DD_Knockback -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <Rurelion_Zol_Dragon.tools.DD_Knockback.label>projection</Rurelion_Zol_Dragon.tools.DD_Knockback.label>
+
+  <!-- EN: Stardust breath -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Rurelion_Zol_Dragon.verbs.Stardust_breath.label>souffle de poussière d'étoiles</Rurelion_Zol_Dragon.verbs.Stardust_breath.label>
+
+  <!-- EN: Rurelion breath -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Rurelion_Zol_Dragon.verbs.Rurelion_breath.label>souffle de Rurelion</Rurelion_Zol_Dragon.verbs.Rurelion_breath.label>
+
+</LanguageData>

@@ -1,0 +1,37 @@
+﻿Mod : [RWY]Dragon's Descent: Void Dwellers [ravvy.dd.void.addon]  — version jeu 1.7
+Entrées defs : 681, Keyed : 0
+Note : Defs du mod : 681 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   288  PawnKindDef
+   222  ThingDef
+    70  BodyDef
+    36  VEF.Abilities.AbilityDef
+    32  HediffDef
+    22  DamageDef
+     4  RulePackDef
+     2  MVCF.ModDef
+     2  DesignationCategoryDef
+     2  ResearchProjectDef
+     1  BodyPartDef
+
+== Champs texte non marqués ignorés (top 40) ==
+      24  AbilityDef.iconPath
+      16  CompProperties_DiseaseImmunity.hediffsToRemove
+      16  CompProperties_DigWhenHungry.customThingToDig
+      16  BreedingPoolExtension.pool
+       4  SubSoundDef.name
+       4  Rule.keyword
+       2  WingedFlyerAbilityExtension.underRoofStartKey
+       2  WingedFlyerAbilityExtension.underRoofEndKey
+       2  CannotUseWhileFormingCaravanExtension.disableMessageKey
+       2  MinimumAgeExtension.underMinAgeKey
+       2  ModDef.ActivateFeatures
+
+== Avertissements ==
+  ParentName introuvable : SimpleAnimalGear_Base (def ThingDef/SimpleAnimalGear_BaseSmithable)
+  ParentName introuvable : SimpleAnimalGear_Base (def ThingDef/SimpleAnimalGear_Glittertech)
+  ParentName introuvable : SimpleAnimalGear_BaseTailorable (def ThingDef/DD_DragonSaddle)

@@ -1,0 +1,164 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Claim the altar before trying to activate the ritual effect. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <RitualNoFactionMessage>Revendiquez l'autel avant d'essayer d'activer l'effet du rituel.</RitualNoFactionMessage>
+
+  <!-- EN: No applicable targets in range. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <RitualNoTargetMessage>Aucune cible valable à portée.</RitualNoTargetMessage>
+
+  <!-- EN: {TARGET} seems mystically sated. (Duration: {DURATION}) -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {TARGET} {DURATION} -->
+  <RitualControlNeedsOnMessage>{TARGET} semble mystérieusement ne plus avoir faim. (Durée : {DURATION})</RitualControlNeedsOnMessage>
+
+  <!-- EN: {TARGET} begins to hunger once more. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {TARGET} -->
+  <RitualControlNeedsOffMessage>{TARGET} recommence à avoir faim.</RitualControlNeedsOffMessage>
+
+  <!-- EN: The dragons mystically feel sated. (Duration: {DURATION}) -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {DURATION} -->
+  <RitualControlNeedsAllOnMessage>Les dragons se sentent mystérieusement rassasiés. (Durée : {DURATION})</RitualControlNeedsAllOnMessage>
+
+  <!-- EN: The dragons begin to hunger once more. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <RitualControlNeedsAllOffMessage>Les dragons recommencent à avoir faim.</RitualControlNeedsAllOffMessage>
+
+  <!-- EN: {TARGET} recovered from {HEDIFF}. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {TARGET} {HEDIFF} -->
+  <RitualHediffRemoveMessage>{TARGET} n'a plus : {HEDIFF}.</RitualHediffRemoveMessage>
+
+  <!-- EN: {COUNT} dragon(s) recovered from {HEDIFF}. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {COUNT} {HEDIFF} -->
+  <RitualHediffRemoveAllMessage>{COUNT} dragon(s) n'ont plus : {HEDIFF}.</RitualHediffRemoveAllMessage>
+
+  <!-- EN: {TARGET} calms down. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {TARGET} -->
+  <RitualCalmDownMessage>{TARGET} se calme.</RitualCalmDownMessage>
+
+  <!-- EN: {COUNT} dragon(s) were calmed down. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {COUNT} -->
+  <RitualCalmDownAllMessage>{COUNT} dragon(s) calmé(s).</RitualCalmDownAllMessage>
+
+  <!-- EN: {TARGET} was banished. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {TARGET} -->
+  <RitualBanishMessage>Le rituel a banni {TARGET}.</RitualBanishMessage>
+
+  <!-- EN: {COUNT} dragon(s) were banished. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {COUNT} -->
+  <RitualBanishAllMessage>{COUNT} dragon(s) banni(s).</RitualBanishAllMessage>
+
+  <!-- EN: The colony is protected from draconic rage. (Duration: {DURATION}) -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {DURATION} -->
+  <RitualWardOnMessage>La colonie est protégée de la rage draconique. (Durée : {DURATION})</RitualWardOnMessage>
+
+  <!-- EN: The colony is no longer protected from draconic rage. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <RitualWardOffMessage>La colonie n'est plus protégée de la rage draconique.</RitualWardOffMessage>
+
+  <!-- EN: Warning -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <RitualConfirmationTitle>Avertissement</RitualConfirmationTitle>
+
+  <!-- EN: Relations with the {FACTION} will change by {GOODWILL}. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {FACTION} {GOODWILL} -->
+  <RitualTargetedGoodwillChangeMessage>Les relations avec {FACTION} changeront de {GOODWILL}.</RitualTargetedGoodwillChangeMessage>
+
+  <!-- EN: Relations with the all other factions will change by {GOODWILL}. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {GOODWILL} -->
+  <RitualOtherGoodwillChangeMessage>Les relations avec toutes les autres factions changeront de {GOODWILL}.</RitualOtherGoodwillChangeMessage>
+
+  <!-- EN: {LABEL} ({COST}) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {LABEL} {COST} -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <RitualLabel>{LABEL} ({COST})</RitualLabel>
+
+  <!-- EN: Type: {TYPE} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {TYPE} -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <RitualLabelType>Type : {TYPE}</RitualLabelType>
+
+  <!-- EN: Duration: {TIME}. -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {TIME} -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <RitualLabelDuration>Durée : {TIME}.</RitualLabelDuration>
+
+  <!-- EN: Cost: {COST} favor. -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {COST} -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <RitualLabelCost>Coût : {COST} faveur(s).</RitualLabelCost>
+
+  <!-- EN: Cooldown: {TIME} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {TIME} -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <RitualLabelCooldown>Délai de réutilisation : {TIME}</RitualLabelCooldown>
+
+  <!-- EN: - Currently Active - -->
+  <RitualActive>- Actif actuellement -</RitualActive>
+
+  <!-- EN: Insufficient Favor: An additional {NEEDED} favor is required. -->
+  <!-- Conserver tels quels : {NEEDED} -->
+  <RitualInsufficientFavor>Faveur insuffisante : il manque {NEEDED} faveur(s).</RitualInsufficientFavor>
+
+  <!-- EN: Cooling down. -->
+  <RitualCoolingDown>En recharge.</RitualCoolingDown>
+
+  <!-- EN: Cooldown will expire in {TIME} -->
+  <!-- Conserver tels quels : {TIME} -->
+  <RitualCooldownExpiry>Recharge terminée dans {TIME}</RitualCooldownExpiry>
+
+  <!-- EN: Effect will expire in {TIME} -->
+  <!-- Conserver tels quels : {TIME} -->
+  <RitualDurationExpiry>L'effet prendra fin dans {TIME}</RitualDurationExpiry>
+
+  <!-- EN: Instananeous Effect -->
+  <RitualTypeInstant>Effet instantané</RitualTypeInstant>
+
+  <!-- EN: Effect over Time -->
+  <RitualTypeTicking>Effet prolongé</RitualTypeTicking>
+
+  <!-- EN: (Local Target) -->
+  <RitualTargetLocal>(cible locale)</RitualTargetLocal>
+
+  <!-- EN: (Map-wide) -->
+  <RitualTargetMap>(toute la carte)</RitualTargetMap>
+
+  <!-- EN: (World Target) -->
+  <RitualTargetWorld>(cible mondiale)</RitualTargetWorld>
+
+  <!-- EN: (Off-map Target) -->
+  <RitualTargetForeign>(cible hors carte)</RitualTargetForeign>
+
+  <!-- EN: {COUNT} target(s) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {COUNT} -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <RitualGlobalLabelTargetCount>{COUNT} cible(s)</RitualGlobalLabelTargetCount>
+
+  <!-- EN: ~{DISTANCE} not in {RANGE} range -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {DISTANCE} {RANGE} -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <RitualGlobalLabelTargetRange>~{DISTANCE} hors de portée ({RANGE})</RitualGlobalLabelTargetRange>
+
+</LanguageData>

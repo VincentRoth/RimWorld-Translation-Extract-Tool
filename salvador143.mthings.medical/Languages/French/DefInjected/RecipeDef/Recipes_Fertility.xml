@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Cut the vas deferens to render the patient unable to reproduce. If the surgery goes wrong the patient will be left permanently sterile. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MThingsMedical_Vasectomy.description>Couper les canaux déférents pour rendre le patient incapable de se reproduire. Si l'opération tourne mal, le patient restera définitivement stérile.</MThingsMedical_Vasectomy.description>
+
+  <!-- EN: perform medieval vasectomy -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MThingsMedical_Vasectomy.label>effectuer une vasectomie médiévale</MThingsMedical_Vasectomy.label>
+
+  <!-- EN: performing a vasectomy on TargetA. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <MThingsMedical_Vasectomy.jobString>Effectue une vasectomie sur TargetA.</MThingsMedical_Vasectomy.jobString>
+
+  <!-- EN: {0} has successfully performed a vasectomy on {1}. -->
+  <!-- Contexte: Message affiché à l'écran après l'opération -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Auto (officiel) : à relire -->
+  <MThingsMedical_Vasectomy.successfullyRemovedHediffMessage>{0} a réussi une vasectomie sur {1}.</MThingsMedical_Vasectomy.successfullyRemovedHediffMessage>
+
+  <!-- EN: reverse medieval vasectomy -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MThingsMedical_ReverseVasectomy.label>inverser une vasectomie médiévale</MThingsMedical_ReverseVasectomy.label>
+
+  <!-- EN: Attempt to reverse the vasectomy and make a man capable of fathering children again. Most vasectomy reversals succeed, but if the surgery goes wrong the man will be left permanently sterile. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MThingsMedical_ReverseVasectomy.description>Tenter d'inverser une vasectomie pour qu'un homme puisse de nouveau avoir des enfants. La plupart des inversions réussissent, mais si l'opération tourne mal, l'homme restera définitivement stérile.</MThingsMedical_ReverseVasectomy.description>
+
+  <!-- EN: performing a vasectomy reversal on TargetA. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <MThingsMedical_ReverseVasectomy.jobString>Effectue une inversion de vasectomie sur TargetA.</MThingsMedical_ReverseVasectomy.jobString>
+
+  <!-- EN: {0} has successfully performed a vasectomy reversal on {1}. -->
+  <!-- Contexte: Message affiché à l'écran après l'opération -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Auto (officiel) : à relire -->
+  <MThingsMedical_ReverseVasectomy.successfullyRemovedHediffMessage>{0} a réussi une inversion de vasectomie sur {1}.</MThingsMedical_ReverseVasectomy.successfullyRemovedHediffMessage>
+
+  <!-- EN: Implant a small metal device in the uterus to prevent pregnancies. It can later be removed, but there is a small chance of leaving the patient permanently sterile. This surgery terminates pregnancies in the first trimester. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MThingsMedical_ImplantIUD.description>Implanter dans l'utérus un petit dispositif métallique qui empêche les grossesses. Il peut être retiré plus tard, avec un faible risque de rendre la patiente définitivement stérile. Cette opération interrompt les grossesses au premier trimestre.</MThingsMedical_ImplantIUD.description>
+
+  <!-- EN: implant simple IUD -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <MThingsMedical_ImplantIUD.label>implanter un stérilet simple</MThingsMedical_ImplantIUD.label>
+
+  <!-- EN: implanting an IUD in TargetA. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MThingsMedical_ImplantIUD.jobString>Implante un stérilet à TargetA.</MThingsMedical_ImplantIUD.jobString>
+
+  <!-- EN: {0} has successfully implanted an IUD in {1}. -->
+  <!-- Contexte: Message affiché à l'écran après l'opération -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Auto (officiel) : à relire -->
+  <MThingsMedical_ImplantIUD.successfullyRemovedHediffMessage>{0} a implanté avec succès un stérilet dans {1}.</MThingsMedical_ImplantIUD.successfullyRemovedHediffMessage>
+
+  <!-- EN: remove simple IUD -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <MThingsMedical_RemoveIUD.label>retirer un stérilet simple</MThingsMedical_RemoveIUD.label>
+
+  <!-- EN: Remove an implanted intrauterine device to allow normal pregnancy. If the surgery goes wrong, the patient will be rendered permanently sterile. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MThingsMedical_RemoveIUD.description>Retirer un stérilet implanté pour permettre une grossesse normale. Si l'opération tourne mal, la patiente restera définitivement stérile.</MThingsMedical_RemoveIUD.description>
+
+  <!-- EN: removing IUD from TargetA. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <MThingsMedical_RemoveIUD.jobString>Retire le stérilet de TargetA.</MThingsMedical_RemoveIUD.jobString>
+
+  <!-- EN: {0} has successfully removed {1}'s IUD. -->
+  <!-- Contexte: Message affiché à l'écran après l'opération -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Auto (officiel) : à relire -->
+  <MThingsMedical_RemoveIUD.successfullyRemovedHediffMessage>{0} a réussi à retirer le stérilet de {1}.</MThingsMedical_RemoveIUD.successfullyRemovedHediffMessage>
+
+</LanguageData>
