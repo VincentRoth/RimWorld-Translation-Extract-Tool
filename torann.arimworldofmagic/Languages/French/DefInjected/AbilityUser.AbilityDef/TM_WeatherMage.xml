@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Clear skies -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <TM_WeatherClearSkies.label>ciel dégagé</TM_WeatherClearSkies.label>
+
+  <!-- EN: Dispels local rain, fog, snow, or thunderstorms, and ends active magical rain or fronts. Upgrades grant a tailwind movement boost, disperse hazardous precipitation such as toxic rain, clear nearby gas, and hold clear weather longer. External forced weather is protected. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_WeatherClearSkies.description>Dissipe localement la pluie, le brouillard, la neige ou les orages, et met fin aux pluies et fronts magiques actifs. Les améliorations accordent un vent arrière qui accélère les déplacements, dispersent les précipitations dangereuses comme la pluie toxique, chassent les gaz proches et maintiennent le beau temps plus longtemps. La météo imposée par une cause extérieure est protégée.</TM_WeatherClearSkies.description>
+
+  <!-- EN: Fertile rain -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <TM_WeatherFertileRain.label>pluie fertile</TM_WeatherFertileRain.label>
+
+  <!-- EN: Calls eight hours of magical rain and boosts exposed plant growth by 20% (up to 50% with upgrades). Upgrades extend duration, improve outdoor harvest yield, and purge crop blight and outdoor fires. Requires suitable outdoor temperatures. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_WeatherFertileRain.description>Appelle huit heures de pluie magique et accélère de 20 % la croissance des plantes exposées (jusqu'à 50 % avec les améliorations). Les améliorations prolongent la durée, augmentent le rendement des récoltes en extérieur et éliminent le mildiou et les incendies extérieurs. Nécessite une température extérieure adaptée.</TM_WeatherFertileRain.description>
+
+  <!-- EN: Warm front -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <TM_WeatherWarmFront.label>front chaud</TM_WeatherWarmFront.label>
+
+  <!-- EN: Raises outdoor map temperature by 8 °C (up to 20 °C with upgrades, plus extra shielding during a cold snap) for eight hours. Replaces an active cool front; recasting an active warm front or using Dismiss Front returns temperature to neutral. Upgrades extend duration and boost allied outdoor work and movement speed. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_WeatherWarmFront.description>Augmente la température extérieure de la carte de 8 °C (jusqu'à 20 °C avec les améliorations, avec une protection supplémentaire pendant une vague de froid) pendant huit heures. Remplace un front froid actif ; relancer un front chaud actif ou le dissiper ramène la température à la normale. Les améliorations prolongent la durée et accélèrent le travail en extérieur et les déplacements des alliés.</TM_WeatherWarmFront.description>
+
+  <!-- EN: Cool front -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <TM_WeatherCoolFront.label>front froid</TM_WeatherCoolFront.label>
+
+  <!-- EN: Lowers outdoor map temperature by 8 °C (up to 20 °C with upgrades, plus extra shielding during a heat wave) for eight hours. Replaces an active warm front; recasting an active cool front or using Dismiss Front returns temperature to neutral. Upgrades extend duration and buffet outdoor enemies with a chilling headwind that slows movement and degrades ranged accuracy. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_WeatherCoolFront.description>Abaisse la température extérieure de la carte de 8 °C (jusqu'à 20 °C avec les améliorations, avec une protection supplémentaire pendant une canicule) pendant huit heures. Remplace un front chaud actif ; relancer un front froid actif ou le dissiper ramène la température à la normale. Les améliorations prolongent la durée et opposent aux ennemis en extérieur un vent glacial qui ralentit leurs déplacements et réduit leur précision à distance.</TM_WeatherCoolFront.description>
+
+  <!-- EN: Disperse fallout -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <TM_WeatherDisperseFallout.label>dissiper les retombées</TM_WeatherDisperseFallout.label>
+
+  <!-- EN: Halves the time remaining on local toxic fallout, leaving at least six hours at base level. Power upgrades cut up to 80% of remaining time and finish off conditions with 12 hours or less left; Versatility upgrades expand dispersal to local cold snaps, heat waves, volcanic winters, flashstorms, and natural atmospheric hazards. World-wide, causer-bound, and quest conditions remain protected. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_WeatherDisperseFallout.description>Réduit de moitié la durée restante des retombées toxiques locales, en laissant au moins six heures au niveau de base. Les améliorations de puissance retranchent jusqu'à 80 % de la durée restante et mettent fin aux conditions auxquelles il reste 12 heures ou moins ; celles de polyvalence étendent l'effet aux vagues de froid, canicules, hivers volcaniques, orages éclair et dangers atmosphériques naturels locaux. Les conditions mondiales, liées à une cause ou à une quête restent protégées.</TM_WeatherDisperseFallout.description>
+
+  <!-- EN: Aurora -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 6) max=22 -->
+  <TM_WeatherAurora.label>aurore</TM_WeatherAurora.label>
+
+  <!-- EN: Summons a radiant aurora over this map for eight hours, granting the aurora mood bonus. Power upgrades infuse the sky with arcane brilliance that accelerates allied mage mana regeneration and class XP gain; Versatility widens the casting window from night into twilight or daytime and dazzles outdoor enemies. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_WeatherAurora.description>Appelle une aurore radieuse sur cette carte pendant huit heures et accorde son bonus d'humeur. Les améliorations de puissance imprègnent le ciel d'un éclat arcanique qui accélère la régénération de mana et le gain d'expérience de classe des mages alliés ; celles de polyvalence étendent la période d'incantation de la nuit au crépuscule ou à la journée et éblouissent les ennemis en extérieur.</TM_WeatherAurora.description>
+
+  <!-- EN: Sovereign sky -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <TM_WeatherSovereignSky.label>ciel souverain</TM_WeatherSovereignSky.label>
+
+  <!-- EN: Ascended atmospheric working: immediately purges an active non-quest, non-causer local atmospheric calamity (including permanent natural fallout, volcanic winter, cold snap, or heat wave) and establishes a 16-hour Sanctuary Sky that moderates outdoor temperatures toward 21 °C, accelerates exposed crop growth, purges blight, and empowers allied mages. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_WeatherSovereignSky.description>Œuvre atmosphérique de transcendé : purge immédiatement une calamité atmosphérique locale active qui n'est liée ni à une quête ni à une cause (y compris les retombées naturelles permanentes, l'hiver volcanique, la vague de froid ou la canicule) et établit pendant 16 heures un ciel sanctuaire qui ramène la température extérieure vers 21 °C, accélère la croissance des cultures exposées, élimine le mildiou et renforce les mages alliés.</TM_WeatherSovereignSky.description>
+
+</LanguageData>

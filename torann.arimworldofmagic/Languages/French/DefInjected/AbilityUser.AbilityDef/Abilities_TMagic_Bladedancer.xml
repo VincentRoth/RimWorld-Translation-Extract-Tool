@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Blade training -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_BladeFocus.label>entraînement à la lame</TM_BladeFocus.label>
+
+  <!-- EN: Training that improves technique and skill with melee weapons and raises the status of the bladedancer. Each level will change the trait of the bladedancer to reflect their skill level.\n\nRanks:\nBladesman: Speed +0.15c/s, MBT -3%, Hit chance +3%, Dodge +5%, Shooting Acc. -20%, Global Workspeed -10%\nBlademaster: Speed +0.2c/s, MBT -5%, Hit chance +6%, Dodge +10%, Shooting Acc. -25%, Global Workspeed -8%\nBladedancer: Speed +0.3c/s, MBT -8%, Hit chance +10%, Dodge +15%, Shooting Acc. -28%, Global Workspeed -6%, Pain threshold +5%\nLegendary Bladedancer: Speed +0.4c/s, MBT -10%, Hit chance +15%, Dodge +20%, Shooting Acc. -30%, Global Workspeed -5%, Pain threshold +10% -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_BladeFocus.description>Entraînement qui améliore la technique et l'adresse aux armes de mêlée et élève le rang du danselame. Chaque niveau change le trait du danselame selon son niveau de compétence.\n\nRangs :\nBretteur : vitesse +0,15 c/s, seuil de crise mentale -3 %, chances de toucher +3 %, esquive +5 %, précision de tir -20 %, vitesse de travail globale -10 %\nMaître-lame : vitesse +0,2 c/s, seuil de crise mentale -5 %, chances de toucher +6 %, esquive +10 %, précision de tir -25 %, vitesse de travail globale -8 %\nDanselame : vitesse +0,3 c/s, seuil de crise mentale -8 %, chances de toucher +10 %, esquive +15 %, précision de tir -28 %, vitesse de travail globale -6 %, seuil de douleur +5 %\nDanselame légendaire : vitesse +0,4 c/s, seuil de crise mentale -10 %, chances de toucher +15 %, esquive +20 %, précision de tir -30 %, vitesse de travail globale -5 %, seuil de douleur +10 %</TM_BladeFocus.description>
+
+  <!-- EN: Body Training -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <TM_BladeArt.label>entraînement physique</TM_BladeArt.label>
+
+  <!-- EN: Training that enhances physical capabilities.\n\nLevel 0: Moving +10%, Manipulation +10%\nLevel 1: Moving +15%, Manipulation +15%\nLevel 2: Moving +20%, Manipulation +20%, Breathing +10%\nLevel 3: Moving +25%, Manipulation +25%, Breathing +15%, Blood pumping +10%, Blood filtration +10% -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_BladeArt.description>Entraînement qui améliore les capacités physiques.\n\nNiveau 0 : mouvement +10 %, manipulation +10 %\nNiveau 1 : mouvement +15 %, manipulation +15 %\nNiveau 2 : mouvement +20 %, manipulation +20 %, respiration +10 %\nNiveau 3 : mouvement +25 %, manipulation +25 %, respiration +15 %, pompage du sang +10 %, filtrage du sang +10 %</TM_BladeArt.description>
+
+  <!-- EN: Blade Spin -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <TM_BladeSpin.label>lame tournoyante</TM_BladeSpin.label>
+
+  <!-- EN: The blademaster seems to blur for a split second, striking all nearby targets in a flurry of steel. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_BladeSpin.description>Le maître-lame semble se troubler une fraction de seconde et frappe toutes les cibles proches dans une rafale d'acier.</TM_BladeSpin.description>
+
+  <!-- EN: Seismic Slash -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <TM_SeismicSlash.label>entaille sismique</TM_SeismicSlash.label>
+
+  <!-- EN: Harnessing the emotionless soul of the blade, the bladedancer unleashes a strike that rends the fabric of space along a line. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_SeismicSlash.description>Exploitant l'âme sans émotion de la lame, le danselame libère une frappe qui déchire le tissu de l'espace en ligne droite.</TM_SeismicSlash.description>
+
+  <!-- EN: Phase Strike -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <TM_PhaseStrike.label>frappe de phase</TM_PhaseStrike.label>
+
+  <!-- EN: Melds the bladedancer's razor focus with the edge of a blade to slip between reality, appearing at a chosen location to execute a vicious strike on unsuspecting enemies.\n\nWarmup: .3s\nCooldown: 25s\nRange: 30 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_PhaseStrike.description>Unit la concentration acérée du danselame au tranchant de sa lame pour se glisser entre les réalités, apparaître à l'endroit choisi et porter une frappe vicieuse à des ennemis qui ne se doutent de rien.\n\nPréparation : 0,3 s\nTemps de recharge : 25 s\nPortée : 30</TM_PhaseStrike.description>
+
+  <!-- EN: Phase Strike (I) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <TM_PhaseStrike_I.label>frappe de phase (I)</TM_PhaseStrike_I.label>
+
+  <!-- EN: Melds the bladedancer's razor focus with the edge of a blade to slip between reality, appearing at a chosen location to execute a vicious strike on unsuspecting enemies.\n	\nWarmup: .2s\nCooldown: 23s\nRange: 35 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_PhaseStrike_I.description>Unit la concentration acérée du danselame au tranchant de sa lame pour se glisser entre les réalités, apparaître à l'endroit choisi et porter une frappe vicieuse à des ennemis qui ne se doutent de rien.\n\nPréparation : 0,2 s\nTemps de recharge : 23 s\nPortée : 35</TM_PhaseStrike_I.description>
+
+  <!-- EN: Phase Strike (II) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 17) max=22 -->
+  <TM_PhaseStrike_II.label>frappe de phase (II)</TM_PhaseStrike_II.label>
+
+  <!-- EN: Melds the bladedancer's razor focus with the edge of a blade to slip between reality, appearing at a chosen location to execute a vicious strike on unsuspecting enemies.\n		\nWarmup: .1s\nCooldown: 21s\nRange: 40 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_PhaseStrike_II.description>Unit la concentration acérée du danselame au tranchant de sa lame pour se glisser entre les réalités, apparaître à l'endroit choisi et porter une frappe vicieuse à des ennemis qui ne se doutent de rien.\n\nPréparation : 0,1 s\nTemps de recharge : 21 s\nPortée : 40</TM_PhaseStrike_II.description>
+
+  <!-- EN: Phase Strike (III) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 18) max=22 -->
+  <TM_PhaseStrike_III.label>frappe de phase (III)</TM_PhaseStrike_III.label>
+
+  <!-- EN: Melds the bladedancer's razor focus with the edge of a blade to slip between reality, appearing at a chosen location to execute a vicious strike on unsuspecting enemies.\n\nWarmup: 0s\nCooldown: 20s\nRange: 45 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_PhaseStrike_III.description>Unit la concentration acérée du danselame au tranchant de sa lame pour se glisser entre les réalités, apparaître à l'endroit choisi et porter une frappe vicieuse à des ennemis qui ne se doutent de rien.\n\nPréparation : 0 s\nTemps de recharge : 20 s\nPortée : 45</TM_PhaseStrike_III.description>
+
+</LanguageData>

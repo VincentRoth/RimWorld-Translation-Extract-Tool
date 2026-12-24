@@ -1,0 +1,175 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Totems are a form of magic that anchors an elemental spirit to the physical world allowing it to influence objects near the totem. This ability increases control over all types of totems. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Totems.description>Les totems sont une forme de magie qui ancre un esprit élémentaire au monde physique et lui permet d'agir sur ce qui l'entoure. Cette capacité améliore la maîtrise de tous les types de totems.</TM_Bridge_Totems.description>
+
+  <!-- EN: Totems -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 6) max=22 -->
+  <TM_Bridge_Totems.label>totems</TM_Bridge_Totems.label>
+
+  <!-- EN: Creates a lightning totem at the target location. Lasts 1 game hr and discharges electrical bolts at enemies within 40m every 2-3 seconds. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Summontotemlightning.description>Crée un totem de foudre à l'emplacement ciblé. Dure 1 heure de jeu et décharge des éclairs sur les ennemis à moins de 40 m toutes les 2-3 secondes.</TM_Bridge_Summontotemlightning.description>
+
+  <!-- EN: Totem: Lightning -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <TM_Bridge_Summontotemlightning.label>totem : foudre</TM_Bridge_Summontotemlightning.label>
+
+  <!-- EN: Creates an earth totem at the target location. Lasts 1 game hour and causes tremors every 3-4 seconds that stagger all pawns within 5 cells. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Summontotemearth.description>Crée un totem de terre à l'emplacement ciblé. Dure 1 heure de jeu et provoque toutes les 3-4 secondes des secousses qui font chanceler tout le monde dans un rayon de 5 cases.</TM_Bridge_Summontotemearth.description>
+
+  <!-- EN: Totem: Earth -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <TM_Bridge_Summontotemearth.label>totem : terre</TM_Bridge_Summontotemearth.label>
+
+  <!-- EN: Creates a healing totem at the target location. Lasts 1 game hour and periodically heals nearby pawns. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Summontotemhealing.description>Crée un totem de guérison à l'emplacement ciblé. Dure 1 heure de jeu et soigne périodiquement les personnes proches.</TM_Bridge_Summontotemhealing.description>
+
+  <!-- EN: Totem: Healing -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_Bridge_Summontotemhealing.label>totem : guérison</TM_Bridge_Summontotemhealing.label>
+
+  <!-- EN: A powerful bolt of lightning that forks after striking its first target. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Chainlightning.description>Un puissant éclair qui se divise après avoir frappé sa première cible.</TM_Bridge_Chainlightning.description>
+
+  <!-- EN: Chain Lightning -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <TM_Bridge_Chainlightning.label>chaîne d'éclairs</TM_Bridge_Chainlightning.label>
+
+  <!-- EN: Places a hex on a target that causes their emotions (Mood) to become fuel for battle rage. The hex will burn itself out once all emotions have been consumed. Hostile targets will immediately become berserk if their mind is susceptible.\n\nAn enraged pawn gains increased movement and manipulation, increased pain resistance, cannot be staggered, and increases melee damage by the percent equal to the severity of enrage (20-50% damage bonus). -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Enrage.description>Jette sur une cible un maléfice qui transforme ses émotions (humeur) en rage de combat. Le maléfice s'éteint une fois toutes les émotions consumées. Les ennemis sensibles deviennent aussitôt fous furieux.\n\nUne personne enragée se déplace et manipule plus vite, résiste mieux à la douleur, ne chancelle pas et inflige au corps à corps des dégâts accrus selon la gravité de la rage (20-50 % de bonus).</TM_Bridge_Enrage.description>
+
+  <!-- EN: Enrage -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 6) max=22 -->
+  <TM_Bridge_Enrage.label>enrager</TM_Bridge_Enrage.label>
+
+  <!-- EN: Hex (I) - places a hex on pawns, additional effects may be applied to hexed targets. Wears off after 6 game hours.\n\nMax targets: 4\nRadius: 3\nRange: 36\nCast time: 1s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Hex.description>Maléfice (I) - jette un maléfice sur des cibles, auxquelles d'autres effets peuvent ensuite être appliqués. Se dissipe après 6 heures de jeu.\n\nCibles maximales : 4\nRayon : 3\nPortée : 36\nTemps d'incantation : 1 s</TM_Bridge_Hex.description>
+
+  <!-- EN: Hex -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 3) max=22 -->
+  <TM_Bridge_Hex.label>maléfice</TM_Bridge_Hex.label>
+
+  <!-- EN: Hex (II) - places a hex on pawns, additional effects may be applied to hexed targets. Wears off after 6 game hours.\n\nMax targets: 5\nRadius: 3\nRange: 40\nCast time: .8s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_HexI.description>Maléfice (II) - jette un maléfice sur des cibles, auxquelles d'autres effets peuvent ensuite être appliqués. Se dissipe après 6 heures de jeu.\n\nCibles maximales : 5\nRayon : 3\nPortée : 40\nTemps d'incantation : 0,8 s</TM_Bridge_HexI.description>
+
+  <!-- EN: Hex -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 3) max=22 -->
+  <TM_Bridge_HexI.label>maléfice</TM_Bridge_HexI.label>
+
+  <!-- EN: Hex (III) - places a hex on pawns, additional effects may be applied to hexed targets. Wears off after 6 game hours.\n\nMax targets: 5\nRadius: 4\nRange: 43\nCast time: .7s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_HexII.description>Maléfice (III) - jette un maléfice sur des cibles, auxquelles d'autres effets peuvent ensuite être appliqués. Se dissipe après 6 heures de jeu.\n\nCibles maximales : 5\nRayon : 4\nPortée : 43\nTemps d'incantation : 0,7 s</TM_Bridge_HexII.description>
+
+  <!-- EN: Hex -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 3) max=22 -->
+  <TM_Bridge_HexII.label>maléfice</TM_Bridge_HexII.label>
+
+  <!-- EN: Hex (IV) - places a hex on pawns, additional effects may be applied to hexed targets. Wears off after 6 game hours.\n\nMax targets: 6\nRadius: 4\nRange: 45\nCast time: .6s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_HexIII.description>Maléfice (IV) - jette un maléfice sur des cibles, auxquelles d'autres effets peuvent ensuite être appliqués. Se dissipe après 6 heures de jeu.\n\nCibles maximales : 6\nRayon : 4\nPortée : 45\nTemps d'incantation : 0,6 s</TM_Bridge_HexIII.description>
+
+  <!-- EN: Hex -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 3) max=22 -->
+  <TM_Bridge_HexIII.label>maléfice</TM_Bridge_HexIII.label>
+
+  <!-- EN: All hexed pawns suffer extreme pain. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_HexPain.description>Toutes les personnes sous maléfice souffrent d'une douleur extrême.</TM_Bridge_HexPain.description>
+
+  <!-- EN: Pain (Hex) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <TM_Bridge_HexPain.label>douleur (maléfice)</TM_Bridge_HexPain.label>
+
+  <!-- EN: Places a short lived curse on all hexed targets that causes extremely bad luck. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_HexCriticalfail.description>Jette sur toutes les cibles sous maléfice une malédiction de courte durée qui leur porte une malchance extrême.</TM_Bridge_HexCriticalfail.description>
+
+  <!-- EN: Critical Fail (Hex) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 19) max=22 -->
+  <TM_Bridge_HexCriticalfail.label>échec critique (maléfice)</TM_Bridge_HexCriticalfail.label>
+
+  <!-- EN: Causes all hexed targets to experience a dramatic and, potentially, overwhelming surge of emotions. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_HexMentalassault.description>Provoque chez toutes les cibles sous maléfice un déferlement d'émotions intense, parfois irrésistible.</TM_Bridge_HexMentalassault.description>
+
+  <!-- EN: Mental Assault (Hex) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <TM_Bridge_HexMentalassault.label>assaut mental (maléfice)</TM_Bridge_HexMentalassault.label>
+
+  <!-- EN: Manifests a pack of spirit wolves. Spirit wolves apply spirit damage which ignores armor and stuns.\n\nRange: 50\nCast time: 3s\nCooldown: 120s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Spiritwolves.description>Fait apparaître une meute de loups spirituels. Ils infligent des dégâts spirituels qui ignorent l'armure et étourdissent.\n\nPortée : 50\nTemps d'incantation : 3 s\nTemps de recharge : 120 s</TM_Bridge_Spiritwolves.description>
+
+  <!-- EN: Spirit Wolves -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <TM_Bridge_Spiritwolves.label>loups spirituels</TM_Bridge_Spiritwolves.label>
+
+  <!-- EN: Manifests a pack of spirit wolves. Spirit wolves apply spirit damage which ignores armor and stuns.\n\nRange: 55\nCast time: 2.7s\nCooldown: 110s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_SpiritwolvesI.description>Fait apparaître une meute de loups spirituels. Ils infligent des dégâts spirituels qui ignorent l'armure et étourdissent.\n\nPortée : 55\nTemps d'incantation : 2,7 s\nTemps de recharge : 110 s</TM_Bridge_SpiritwolvesI.description>
+
+  <!-- EN: Spirit Wolves (I) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 17) max=22 -->
+  <TM_Bridge_SpiritwolvesI.label>loups spirituels (I)</TM_Bridge_SpiritwolvesI.label>
+
+  <!-- EN: Manifests a pack of spirit wolves. Spirit wolves apply spirit damage which ignores armor and stuns.\n\nRange: 60\nCast time: 2.5s\nCooldown: 100s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_SpiritwolvesII.description>Fait apparaître une meute de loups spirituels. Ils infligent des dégâts spirituels qui ignorent l'armure et étourdissent.\n\nPortée : 60\nTemps d'incantation : 2,5 s\nTemps de recharge : 100 s</TM_Bridge_SpiritwolvesII.description>
+
+  <!-- EN: Spirit Wolves (II) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 18) max=22 -->
+  <TM_Bridge_SpiritwolvesII.label>loups spirituels (II)</TM_Bridge_SpiritwolvesII.label>
+
+  <!-- EN: Manifests a pack of spirit wolves. Spirit wolves apply spirit damage which ignores armor and stuns.\n		\nRange: 65\nCast time: 2.4s\nCooldown: 90s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_SpiritwolvesIII.description>Fait apparaître une meute de loups spirituels. Ils infligent des dégâts spirituels qui ignorent l'armure et étourdissent.\n\nPortée : 65\nTemps d'incantation : 2,4 s\nTemps de recharge : 90 s</TM_Bridge_SpiritwolvesIII.description>
+
+  <!-- EN: Spirit Wolves (III) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 19) max=22 -->
+  <TM_Bridge_SpiritwolvesIII.label>loups spirituels (III)</TM_Bridge_SpiritwolvesIII.label>
+
+  <!-- EN: Summons a guardian spirit. Guardian spirits manifest as powerful animals with unique strengths and abilities.\n\nSpirit Bear - represents defense and fortitude; will issue a challenging roar against any that think to ignore this dangerous beast\n\nSpirit Mongoose - represents cunning and agility; able to slip through the spirit realm to deliver a lethal, hidden attack\n\nSpirit Crow - represents magic and insight; will place a hex on enemies and enhances the wisdom of its ward\n		\nOnce determined, a guardian spirit type remains the same, however, this can be forcibly changed using a scroll of spirit binding. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Guardianspirit.description>Invoque un esprit gardien. Les esprits gardiens prennent la forme d'animaux puissants aux forces et capacités uniques.\n\nOurs spirituel - représente la défense et la robustesse ; pousse un rugissement de défi contre quiconque voudrait ignorer cette bête dangereuse\n\nMangouste spirituelle - représente la ruse et l'agilité ; peut traverser le monde des esprits pour porter une attaque cachée et mortelle\n\nCorbeau spirituel - représente la magie et la perspicacité ; jette un maléfice sur les ennemis et accroît la sagesse de son protégé\n\nUne fois déterminé, le type d'esprit gardien ne change plus ; on peut toutefois le forcer avec un parchemin de lien spirituel.</TM_Bridge_Guardianspirit.description>
+
+  <!-- EN: Guardian Spirit -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <TM_Bridge_Guardianspirit.label>esprit gardien</TM_Bridge_Guardianspirit.label>
+
+  <!-- EN: Releases the guardian spirit to return to the spirit realm. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Dismissguardianspirit.description>Libère l'esprit gardien, qui retourne au monde des esprits.</TM_Bridge_Dismissguardianspirit.description>
+
+  <!-- EN: Dismiss Guardian Spirit -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 23) max=22 -->
+  <TM_Bridge_Dismissguardianspirit.label>congédier l'esprit gardien</TM_Bridge_Dismissguardianspirit.label>
+
+</LanguageData>

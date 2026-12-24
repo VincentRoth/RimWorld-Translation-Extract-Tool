@@ -1,0 +1,139 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Provisioner -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <TM_ProvisionerAura.label>intendance</TM_ProvisionerAura.label>
+
+  <!-- EN: Use ability to toggle the Provisioner Aura: improves rest and reduces hunger of nearby pawns. Can be improved to repair equipment, increase natural healing rates, and boost energy regeneration. This aura requires 60 stamina to maintain. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_ProvisionerAura.description>Active ou désactive l'aura d'intendance : améliore le repos et réduit la faim des personnes proches. Peut être améliorée pour réparer l'équipement, augmenter la vitesse de guérison naturelle et stimuler la régénération d'énergie. Cette aura nécessite 60 points d'endurance.</TM_ProvisionerAura.description>
+
+  <!-- EN: Task Master -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <TM_TaskMasterAura.label>contremaître</TM_TaskMasterAura.label>
+
+  <!-- EN: Use ability to toggle the Task Master Aura: increases work speed, eating speed, and carrying capacity but causes pawns to be less social. Pawns under the scrutiny of a Task Master will acquire a mood penalty. This aura requires 70 stamina to maintain. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_TaskMasterAura.description>Active ou désactive l'aura du contremaître : augmente la vitesse de travail, la vitesse d'ingestion et la capacité de transport, mais rend les personnes moins sociables. Les personnes surveillées par un contremaître subissent une pénalité d'humeur. Cette aura nécessite 70 points d'endurance.</TM_TaskMasterAura.description>
+
+  <!-- EN: Commander -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <TM_CommanderAura.label>commandement</TM_CommanderAura.label>
+
+  <!-- EN: Use ability to toggle the Commander Aura: improves the mood of all nearby pawns but decreases their productivity. While this aura is enabled, the Commander will seek out pawns that have broken down due to mental stress and give them a motivational speech to overcome a breakdown. Pawns that overcome a mental break in this manner will not gain Catharsis. This aura requires 80 stamina to maintain. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_CommanderAura.description>Active ou désactive l'aura de commandement : améliore l'humeur de toutes les personnes proches mais réduit leur productivité. Tant que cette aura est active, le commandant va trouver ceux qui ont craqué sous la pression et leur tient un discours de motivation pour les sortir de leur crise. Ceux qui surmontent ainsi une crise mentale ne bénéficient pas de la catharsis. Cette aura nécessite 80 points d'endurance.</TM_CommanderAura.description>
+
+  <!-- EN: Stay Alert! -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <TM_StayAlert.label>restez vigilants !</TM_StayAlert.label>
+
+  <!-- EN: Issues the command for all nearby pawns to stay on high alert. Affected pawns will instantly gain rest and have increased sight. \n\nCooldown: 120s\nMax Targets: 10\nRange: 14\n\nPawns may reject commands if the commander's social skill is below 10; a social skill of 5 would have a 50% chance to be rejected by each pawn in range.\nCommands cause a mood debuff; each command increases the severity of the debuff.\nCommands do not affect the commander. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_StayAlert.description>Ordonne à toutes les personnes proches de rester en alerte maximale. Elles gagnent instantanément du repos et voient mieux.\n\nTemps de recharge : 120 s\nCibles maximales : 10\nPortée : 14\n\nLes personnages peuvent refuser les ordres si la compétence sociale du commandant est inférieure à 10 ; avec une compétence de 5, chaque personnage à portée aurait 50 % de chances de refuser.\nLes ordres entraînent un malus d'humeur, aggravé par chaque nouvel ordre.\nLes ordres n'affectent pas le commandant.</TM_StayAlert.description>
+
+  <!-- EN: Stay Alert! -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <TM_StayAlert_I.label>restez vigilants !</TM_StayAlert_I.label>
+
+  <!-- EN: Issues the command for all nearby pawns to stay on high alert. Affected pawns will instantly gain rest and have increased sight.\n	\nCooldown: 110s\nMax Targets: 12\nRange: 16\n\nPawns may reject commands if the commander's social skill is below 10; a social skill of 5 would have a 50% chance to be rejected by each pawn in range.\nCommands cause a mood debuff; each command increases the severity of the debuff.\nCommands do not affect the commander. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_StayAlert_I.description>Ordonne à toutes les personnes proches de rester en alerte maximale. Elles gagnent instantanément du repos et voient mieux.\n\nTemps de recharge : 110 s\nCibles maximales : 12\nPortée : 16\n\nLes personnages peuvent refuser les ordres si la compétence sociale du commandant est inférieure à 10 ; avec une compétence de 5, chaque personnage à portée aurait 50 % de chances de refuser.\nLes ordres entraînent un malus d'humeur, aggravé par chaque nouvel ordre.\nLes ordres n'affectent pas le commandant.</TM_StayAlert_I.description>
+
+  <!-- EN: Stay Alert! -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <TM_StayAlert_II.label>restez vigilants !</TM_StayAlert_II.label>
+
+  <!-- EN: Issues the command for all nearby pawns to stay on high alert. Affected pawns will instantly gain rest and have increased sight.\n\nCooldown: 100s\nMax Targets: 14\nRange: 18\n\nPawns may reject commands if the commander's social skill is below 10; a social skill of 5 would have a 50% chance to be rejected by each pawn in range.\nCommands cause a mood debuff; each command increases the severity of the debuff.\nCommands do not affect the commander. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_StayAlert_II.description>Ordonne à toutes les personnes proches de rester en alerte maximale. Elles gagnent instantanément du repos et voient mieux.\n\nTemps de recharge : 100 s\nCibles maximales : 14\nPortée : 18\n\nLes personnages peuvent refuser les ordres si la compétence sociale du commandant est inférieure à 10 ; avec une compétence de 5, chaque personnage à portée aurait 50 % de chances de refuser.\nLes ordres entraînent un malus d'humeur, aggravé par chaque nouvel ordre.\nLes ordres n'affectent pas le commandant.</TM_StayAlert_II.description>
+
+  <!-- EN: Stay Alert! -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <TM_StayAlert_III.label>restez vigilants !</TM_StayAlert_III.label>
+
+  <!-- EN: Issues the command for all nearby pawns to stay on high alert. Affected pawns will instantly gain rest and have increased sight.\n\nCooldown: 90s\nMax Targets: 15\nRange: 20\n\nPawns may reject commands if the commander's social skill is below 10; a social skill of 5 would have a 50% chance to be rejected by each pawn in range.\nCommands cause a mood debuff; each command increases the severity of the debuff.\nCommands do not affect the commander. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_StayAlert_III.description>Ordonne à toutes les personnes proches de rester en alerte maximale. Elles gagnent instantanément du repos et voient mieux.\n\nTemps de recharge : 90 s\nCibles maximales : 15\nPortée : 20\n\nLes personnages peuvent refuser les ordres si la compétence sociale du commandant est inférieure à 10 ; avec une compétence de 5, chaque personnage à portée aurait 50 % de chances de refuser.\nLes ordres entraînent un malus d'humeur, aggravé par chaque nouvel ordre.\nLes ordres n'affectent pas le commandant.</TM_StayAlert_III.description>
+
+  <!-- EN: Move Out! -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <TM_MoveOut.label>en avant !</TM_MoveOut.label>
+
+  <!-- EN: Issues the command for all nearby pawns to move out. Affected pawns will instantly gain increased movement and prevents pawns from being staggered or stunned. Pawns have reduced movement at the end of the command to recover their energy.\n\nCooldown: 120s\nMax Targets: 10\nRange: 14\n\nPawns may reject commands if the commander's social skill is below 10; a social skill of 5 would have a 50% chance to be rejected by each pawn in range.\nCommands cause a mood debuff; each command increases the severity of the debuff.\nCommands do not affect the commander. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_MoveOut.description>Ordonne à toutes les personnes proches d'avancer. Leur vitesse de déplacement augmente aussitôt et elles ne peuvent être ni ralenties ni étourdies. Elles se déplacent moins vite à la fin de l'ordre pour récupérer leur énergie.\n\nTemps de recharge : 120 s\nCibles maximales : 10\nPortée : 14\n\nLes personnages peuvent refuser les ordres si la compétence sociale du commandant est inférieure à 10 ; avec une compétence de 5, chaque personnage à portée aurait 50 % de chances de refuser.\nLes ordres entraînent un malus d'humeur, aggravé par chaque nouvel ordre.\nLes ordres n'affectent pas le commandant.</TM_MoveOut.description>
+
+  <!-- EN: Move Out! -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <TM_MoveOut_I.label>en avant !</TM_MoveOut_I.label>
+
+  <!-- EN: Issues the command for all nearby pawns to move out. Affected pawns will instantly gain increased movement and cannot be staggered or stunned. Pawns suffer reduced movement at the end of the command to recover their energy.\n	\nCooldown: 110s\nMax Targets: 12\nRange: 16\n\nPawns may reject commands if the commander's social skill is below 10; a social skill of 5 would have a 50% chance to be rejected by each pawn in range.\nCommands cause a mood debuff; each command increases the severity of the debuff.\nCommands do not affect the commander. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_MoveOut_I.description>Ordonne à toutes les personnes proches d'avancer. Leur vitesse de déplacement augmente aussitôt et elles ne peuvent être ni ralenties ni étourdies. Elles se déplacent moins vite à la fin de l'ordre pour récupérer leur énergie.\n	\nTemps de recharge : 110 s\nCibles maximales : 12\nPortée : 16\n\nLes personnages peuvent refuser les ordres si la compétence sociale du commandant est inférieure à 10 ; avec une compétence de 5, chaque personnage à portée aurait 50 % de chances de refuser.\nLes ordres entraînent un malus d'humeur, aggravé par chaque nouvel ordre.\nLes ordres n'affectent pas le commandant.</TM_MoveOut_I.description>
+
+  <!-- EN: Move Out! -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <TM_MoveOut_II.label>en avant !</TM_MoveOut_II.label>
+
+  <!-- EN: Issues the command for all nearby pawns to move out. Affected pawns will instantly gain increased movement and cannot be staggered or stunned. Pawns suffer reduced movement at the end of the command to recover their energy.\n\nCooldown: 100s\nMax Targets: 14\nRange: 18\n\nPawns may reject commands if the commander's social skill is below 10; a social skill of 5 would have a 50% chance to be rejected by each pawn in range.\nCommands cause a mood debuff; each command increases the severity of the debuff.\nCommands do not affect the commander. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_MoveOut_II.description>Ordonne à toutes les personnes proches d'avancer. Leur vitesse de déplacement augmente aussitôt et elles ne peuvent être ni ralenties ni étourdies. Elles se déplacent moins vite à la fin de l'ordre pour récupérer leur énergie.\n	\nTemps de recharge : 100 s\nCibles maximales : 14\nPortée : 18\n\nLes personnages peuvent refuser les ordres si la compétence sociale du commandant est inférieure à 10 ; avec une compétence de 5, chaque personnage à portée aurait 50 % de chances de refuser.\nLes ordres entraînent un malus d'humeur, aggravé par chaque nouvel ordre.\nLes ordres n'affectent pas le commandant.</TM_MoveOut_II.description>
+
+  <!-- EN: Move Out! -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <TM_MoveOut_III.label>en avant !</TM_MoveOut_III.label>
+
+  <!-- EN: Issues the command for all nearby pawns to move out. Affected pawns will instantly gain increased movement and cannot be staggered or stunned. Pawns suffer reduced movement at the end of the command to recover their energy.\n\nCooldown: 90s\nMax Targets: 15\nRange: 20\n\nPawns may reject commands if the commander's social skill is below 10; a social skill of 5 would have a 50% chance to be rejected by each pawn in range.\nCommands cause a mood debuff; each command increases the severity of the debuff.\nCommands do not affect the commander. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_MoveOut_III.description>Ordonne à toutes les personnes proches d'avancer. Leur vitesse de déplacement augmente aussitôt et elles ne peuvent être ni ralenties ni étourdies. Elles se déplacent moins vite à la fin de l'ordre pour récupérer leur énergie.\n	\nTemps de recharge : 90 s\nCibles maximales : 15\nPortée : 20\n\nLes personnages peuvent refuser les ordres si la compétence sociale du commandant est inférieure à 10 ; avec une compétence de 5, chaque personnage à portée aurait 50 % de chances de refuser.\nLes ordres entraînent un malus d'humeur, aggravé par chaque nouvel ordre.\nLes ordres n'affectent pas le commandant.</TM_MoveOut_III.description>
+
+  <!-- EN: Hold The Line! -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_HoldTheLine.label>tenez la ligne !</TM_HoldTheLine.label>
+
+  <!-- EN: Issues the command for all nearby pawns to hold the line. Affected pawns will gain damage resistance, pain tolerance, mental stability, and increased fire rate but will have reduced movement.\n\nCooldown: 200s\nMax Targets: 7\nRange: 10\n\nPawns may reject commands if the commander's social skill is below 10; a social skill of 5 would have a 50% chance to be rejected by each pawn in range.\nCommands cause a mood debuff; each command increases the severity of the debuff.\nCommands do not affect the commander. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_HoldTheLine.description>Ordonne à toutes les personnes proches de tenir la ligne. Elles gagnent en résistance aux dégâts, en tolérance à la douleur, en stabilité mentale et en cadence de tir, mais se déplacent moins vite.\n\nTemps de recharge : 200 s\nCibles maximales : 7\nPortée : 10\n\nLes personnages peuvent refuser les ordres si la compétence sociale du commandant est inférieure à 10 ; avec une compétence de 5, chaque personnage à portée aurait 50 % de chances de refuser.\nLes ordres entraînent un malus d'humeur, aggravé par chaque nouvel ordre.\nLes ordres n'affectent pas le commandant.</TM_HoldTheLine.description>
+
+  <!-- EN: Hold The Line! -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_HoldTheLine_I.label>tenez la ligne !</TM_HoldTheLine_I.label>
+
+  <!-- EN: Issues the command for all nearby pawns to hold the line. Affected pawns will gain damage resistance, pain tolerance, mental stability, and increased fire rate but will have reduced movement.\n\nCooldown: 180s\nMax Targets: 8\nRange: 12\n\nPawns may reject commands if the commander's social skill is below 10; a social skill of 5 would have a 50% chance to be rejected by each pawn in range.\nCommands cause a mood debuff; each command increases the severity of the debuff.\nCommands do not affect the commander. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_HoldTheLine_I.description>Ordonne à toutes les personnes proches de tenir la ligne. Elles gagnent en résistance aux dégâts, en tolérance à la douleur, en stabilité mentale et en cadence de tir, mais se déplacent moins vite.\n\nTemps de recharge : 180 s\nCibles maximales : 8\nPortée : 12\n\nLes personnages peuvent refuser les ordres si la compétence sociale du commandant est inférieure à 10 ; avec une compétence de 5, chaque personnage à portée aurait 50 % de chances de refuser.\nLes ordres entraînent un malus d'humeur, aggravé par chaque nouvel ordre.\nLes ordres n'affectent pas le commandant.</TM_HoldTheLine_I.description>
+
+  <!-- EN: Hold The Line! -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_HoldTheLine_II.label>tenez la ligne !</TM_HoldTheLine_II.label>
+
+  <!-- EN: Issues the command for all nearby pawns to hold the line. Affected pawns will gain damage resistance, pain tolerance, mental stability, and increased fire rate but will have reduced movement.\n\nCooldown: 160s\nMax Targets: 9\nRange: 14\n\nPawns may reject commands if the commander's social skill is below 10; a social skill of 5 would have a 50% chance to be rejected by each pawn in range.\nCommands cause a mood debuff; each command increases the severity of the debuff.\nCommands do not affect the commander. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_HoldTheLine_II.description>Ordonne à toutes les personnes proches de tenir la ligne. Elles gagnent en résistance aux dégâts, en tolérance à la douleur, en stabilité mentale et en cadence de tir, mais se déplacent moins vite.\n\nTemps de recharge : 160 s\nCibles maximales : 9\nPortée : 14\n\nLes personnages peuvent refuser les ordres si la compétence sociale du commandant est inférieure à 10 ; avec une compétence de 5, chaque personnage à portée aurait 50 % de chances de refuser.\nLes ordres entraînent un malus d'humeur, aggravé par chaque nouvel ordre.\nLes ordres n'affectent pas le commandant.</TM_HoldTheLine_II.description>
+
+  <!-- EN: Hold The Line! -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_HoldTheLine_III.label>tenez la ligne !</TM_HoldTheLine_III.label>
+
+  <!-- EN: Issues the command for all nearby pawns to hold the line. Affected pawns will gain damage resistance, pain tolerance, mental stability, and increased fire rate but will have reduced movement.\n\nCooldown: 150s\nMax Targets: 10\nRange: 15\n\nPawns may reject commands if the commander's social skill is below 10; a social skill of 5 would have a 50% chance to be rejected by each pawn in range.\nCommands cause a mood debuff; each command increases the severity of the debuff.\nCommands do not affect the commander. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_HoldTheLine_III.description>Ordonne à toutes les personnes proches de tenir la ligne. Elles gagnent en résistance aux dégâts, en tolérance à la douleur, en stabilité mentale et en cadence de tir, mais se déplacent moins vite.\n\nTemps de recharge : 150 s\nCibles maximales : 10\nPortée : 15\n\nLes personnages peuvent refuser les ordres si la compétence sociale du commandant est inférieure à 10 ; avec une compétence de 5, chaque personnage à portée aurait 50 % de chances de refuser.\nLes ordres entraînent un malus d'humeur, aggravé par chaque nouvel ordre.\nLes ordres n'affectent pas le commandant.</TM_HoldTheLine_III.description>
+
+</LanguageData>

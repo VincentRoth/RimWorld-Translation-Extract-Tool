@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: mana allergy -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <TM_ManaAllergyTD.degreeDatas.mana_allergy.label>allergie au mana</TM_ManaAllergyTD.degreeDatas.mana_allergy.label>
+
+  <!-- EN: [PAWN_nameDef]'s body violently rejects arcane mana. [PAWN_pronoun] can never awaken as a mage, learn magic classes, or be resurrected by magical means, but this natural resistance grants slightly heightened physical agility and resilience. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] -->
+  <TM_ManaAllergyTD.degreeDatas.mana_allergy.description>Le corps de [PAWN_nameDef] rejette violemment le mana arcanique. [PAWN_pronoun] ne pourra jamais s'éveiller à la magie, apprendre une classe de mage ni être {PAWN_gender ? ressuscité : ressuscitée} par magie, mais cette résistance naturelle lui confère une agilité et une résistance physiques légèrement supérieures.</TM_ManaAllergyTD.degreeDatas.mana_allergy.description>
+
+  <!-- EN: mana allergy -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_ManaAllergyTD.degreeDatas.mana_allergy.labelFemale>allergie au mana</TM_ManaAllergyTD.degreeDatas.mana_allergy.labelFemale>
+
+</LanguageData>

@@ -1,0 +1,193 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Raise undead from corpses. Only works on biological creatures that were once living. \n\nUndead will remain under the Necromancers control indefinitely. The necromancer will incur a mana upkeep cost of 30% of base mana regeneration for each undead, humanlike pawn. Undead animals incur an upkeep cost of 15% for every 100 combat power.\n\nThere is no limit to the number of undead a necromancer may control, however, when the necromancer no longer has mana to maintain undead, they will automatically be consumed until the number of active undead is reduced to a manageable amount. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Raiseundead.description>Réanime les cadavres en morts-vivants. Ne fonctionne que sur les créatures biologiques qui ont vécu.\n\nLes morts-vivants restent indéfiniment sous le contrôle du nécromancien. Chaque mort-vivant humain lui coûte un entretien de 30 % de sa régénération de mana de base. Les animaux morts-vivants coûtent 15 % par tranche de 100 points de puissance de combat.\n\nIl n'y a pas de limite à leur nombre ; cependant, lorsque le nécromancien n'a plus assez de mana pour les entretenir, ils sont automatiquement consumés jusqu'à un nombre supportable.</TM_Bridge_Raiseundead.description>
+
+  <!-- EN: Raise Undead -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <TM_Bridge_Raiseundead.label>réanimer un mort-vivant</TM_Bridge_Raiseundead.label>
+
+  <!-- EN: Dismisses an undead. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Dismissundead.description>Congédie un mort-vivant.</TM_Bridge_Dismissundead.description>
+
+  <!-- EN: Dismiss Undead -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_Bridge_Dismissundead.label>congédier un mort-vivant</TM_Bridge_Dismissundead.label>
+
+  <!-- EN: Mark a victim with a curse that causes their life to flash before their eyes. Cursed victims will lose focus and the will to fight, reducing the attack rate. Marking targets for death empowers Death Bolt. Does not work on mechanoids.\n		\nMax Targets: 4\nCast Time: 3s\nCooldown: 120s\nRange: 34 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Deathmark.description>Marque une victime d'une malédiction qui fait défiler sa vie devant ses yeux. Elle perd sa concentration et l'envie de se battre, et attaque moins vite. Marquer les cibles renforce le trait de mort. Sans effet sur les mécanoïdes.\n\nCibles maximales : 4\nTemps d'incantation : 3 s\nTemps de recharge : 120 s\nPortée : 34</TM_Bridge_Deathmark.description>
+
+  <!-- EN: Death Mark -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <TM_Bridge_Deathmark.label>marque de mort</TM_Bridge_Deathmark.label>
+
+  <!-- EN: Mark a victim with a curse that causes their life to flash before their eyes. Cursed victims will lose focus and the will to fight, reducing the attack rate. Marking targets for death empowers Death Bolt. Does not work on mechanoids.\n		\nMax Targets: 5\nCast Time: 2.5s\nCooldown: 90s\nRange: 38 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_DeathmarkI.description>Marque une victime d'une malédiction qui fait défiler sa vie devant ses yeux. Elle perd sa concentration et l'envie de se battre, et attaque moins vite. Marquer les cibles renforce le trait de mort. Sans effet sur les mécanoïdes.\n\nCibles maximales : 5\nTemps d'incantation : 2,5 s\nTemps de recharge : 90 s\nPortée : 38</TM_Bridge_DeathmarkI.description>
+
+  <!-- EN: Death Mark (I) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_Bridge_DeathmarkI.label>marque de mort (I)</TM_Bridge_DeathmarkI.label>
+
+  <!-- EN: Mark a victim with a curse that causes their life to flash before their eyes. Cursed victims will lose focus and the will to fight, reducing the attack rate. Marking targets for death empowers Death Bolt. Does not work on mechanoids.\n		\nMax Targets: 6\nCast Time: 2s\nCooldown: 60s\nRange: 42 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_DeathmarkII.description>Marque une victime d'une malédiction qui fait défiler sa vie devant ses yeux. Elle perd sa concentration et l'envie de se battre, et attaque moins vite. Marquer les cibles renforce le trait de mort. Sans effet sur les mécanoïdes.\n\nCibles maximales : 6\nTemps d'incantation : 2 s\nTemps de recharge : 60 s\nPortée : 42</TM_Bridge_DeathmarkII.description>
+
+  <!-- EN: Death Mark (II) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <TM_Bridge_DeathmarkII.label>marque de mort (II)</TM_Bridge_DeathmarkII.label>
+
+  <!-- EN: Mark a victim with a curse that causes their life to flash before their eyes. Cursed victims will lose focus and the will to fight, reducing the attack rate. Marking targets for death empowers Death Bolt. Does not work on mechanoids.\n		\nMax Targets: 7\nCast Time: 1.8s\nCooldown: 45s\nRange: 46 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_DeathmarkIII.description>Marque une victime d'une malédiction qui fait défiler sa vie devant ses yeux. Elle perd sa concentration et l'envie de se battre, et attaque moins vite. Marquer les cibles renforce le trait de mort. Sans effet sur les mécanoïdes.\n\nCibles maximales : 7\nTemps d'incantation : 1,8 s\nTemps de recharge : 45 s\nPortée : 46</TM_Bridge_DeathmarkIII.description>
+
+  <!-- EN: Death Mark (III) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <TM_Bridge_DeathmarkIII.label>marque de mort (III)</TM_Bridge_DeathmarkIII.label>
+
+  <!-- EN: Creates a fog that causes pain and suffering to every living creature within. Undead within the fog are slowly healed and suffer no penalties from the fog. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Fogoftorment.description>Crée un brouillard qui cause douleur et souffrance à tout être vivant qui s'y trouve. Les morts-vivants y guérissent lentement et n'en subissent aucune pénalité.</TM_Bridge_Fogoftorment.description>
+
+  <!-- EN: Fog of Torment -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_Bridge_Fogoftorment.label>brouillard de tourment</TM_Bridge_Fogoftorment.label>
+
+  <!-- EN: Consume a corpse or undead to replenish mana. Apparel, items, and equipment remain behind but all material belonging to the corpse is consumed (meat/leather)\n		\nMana Cost: 3\nRange: 50\nCooldown: 20s\nCast Time: 2s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Consumecorpse.description>Consume un cadavre ou un mort-vivant pour récupérer du mana. Les vêtements, objets et équipements restent, mais toute la matière du corps est consumée (viande, cuir).\n\nCoût en mana : 3\nPortée : 50\nTemps de recharge : 20 s\nTemps d'incantation : 2 s</TM_Bridge_Consumecorpse.description>
+
+  <!-- EN: Consume Corpse -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_Bridge_Consumecorpse.label>consumer un cadavre</TM_Bridge_Consumecorpse.label>
+
+  <!-- EN: Consume a corpse or undead to replenish mana. Apparel, items, and equipment remain behind but all material belonging to the corpse is consumed (meat/leather)\n		\nMana Cost: 2.5\nRange: 60\nCooldown: 18s\nCast Time: 1.8s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_ConsumecorpseI.description>Consume un cadavre ou un mort-vivant pour récupérer du mana. Les vêtements, objets et équipements restent, mais toute la matière du corps est consumée (viande, cuir).\n\nCoût en mana : 2,5\nPortée : 60\nTemps de recharge : 18 s\nTemps d'incantation : 1,8 s</TM_Bridge_ConsumecorpseI.description>
+
+  <!-- EN: Consume Corpse (I) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 18) max=22 -->
+  <TM_Bridge_ConsumecorpseI.label>consumer un cadavre (I)</TM_Bridge_ConsumecorpseI.label>
+
+  <!-- EN: Consume a corpse or undead to replenish mana. Apparel, items, and equipment remain behind but all material belonging to the corpse is consumed (meat/leather)\n		\nMana Cost: 2\nRange: 70\nCooldown: 16s\nCast Time: 1.5s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_ConsumecorpseII.description>Consume un cadavre ou un mort-vivant pour récupérer du mana. Les vêtements, objets et équipements restent, mais toute la matière du corps est consumée (viande, cuir).\n\nCoût en mana : 2\nPortée : 70\nTemps de recharge : 16 s\nTemps d'incantation : 1,5 s</TM_Bridge_ConsumecorpseII.description>
+
+  <!-- EN: Consume Corpse (II) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 19) max=22 -->
+  <TM_Bridge_ConsumecorpseII.label>consumer un cadavre (II)</TM_Bridge_ConsumecorpseII.label>
+
+  <!-- EN: Consume a corpse or undead to replenish mana. Apparel, items, and equipment remain behind but all material belonging to the corpse is consumed (meat/leather)\n		\nMana Cost: 1.5\nRange: 80\nCooldown: 15s\nCast Time: 1.2s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_ConsumecorpseIII.description>Consume un cadavre ou un mort-vivant pour récupérer du mana. Les vêtements, objets et équipements restent, mais toute la matière du corps est consumée (viande, cuir).\n\nCoût en mana : 1,5\nPortée : 80\nTemps de recharge : 15 s\nTemps d'incantation : 1,2 s</TM_Bridge_ConsumecorpseIII.description>
+
+  <!-- EN: Consume Corpse (III) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <TM_Bridge_ConsumecorpseIII.label>consumer un cadavre (III)</TM_Bridge_ConsumecorpseIII.label>
+
+  <!-- EN: Consume a group of corpses or undead to replenish mana. Apparel, items, and equipment remain behind but all material belonging to the corpse is consumed (meat/leather). -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_ConsumecorpseMass.description>Consume un groupe de cadavres ou de morts-vivants pour récupérer du mana. Les vêtements, objets et équipements restent, mais toute la matière des corps est consumée (viande, cuir).</TM_Bridge_ConsumecorpseMass.description>
+
+  <!-- EN: Consume Corpse: Mass -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <TM_Bridge_ConsumecorpseMass.label>consumer les cadavres : masse</TM_Bridge_ConsumecorpseMass.label>
+
+  <!-- EN: Mixes arcane energy with chemicals inside a corpse or undead to cause the body to explode after a short delay. Equipment will not automatically be consumed by the explosion, but may be destroyed in the explosion.\n		\nMana Cost: 20%\nRange: 40\nCooldown: 10s\nCast time: 2s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Corpseexplosion.description>Mêle l'énergie arcanique aux substances chimiques d'un cadavre ou d'un mort-vivant pour le faire exploser après un court délai. L'équipement n'est pas automatiquement consumé, mais peut être détruit par l'explosion.\n\nCoût en mana : 20 %\nPortée : 40\nTemps de recharge : 10 s\nTemps d'incantation : 2 s</TM_Bridge_Corpseexplosion.description>
+
+  <!-- EN: Corpse Explosion -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <TM_Bridge_Corpseexplosion.label>explosion de cadavre</TM_Bridge_Corpseexplosion.label>
+
+  <!-- EN: Mixes arcane energy with chemicals inside a corpse or undead to cause the body to explode after a short delay. Equipment will not automatically be consumed by the explosion, but may be destroyed in the explosion.\n		\nMana Cost: 22%\nRange: 50\nCooldown: 7s\nCast time: 1.5s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_CorpseexplosionI.description>Mêle l'énergie arcanique aux substances chimiques d'un cadavre ou d'un mort-vivant pour le faire exploser après un court délai. L'équipement n'est pas automatiquement consumé, mais peut être détruit par l'explosion.\n\nCoût en mana : 22 %\nPortée : 50\nTemps de recharge : 7 s\nTemps d'incantation : 1,5 s</TM_Bridge_CorpseexplosionI.description>
+
+  <!-- EN: Corpse Explosion (I) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <TM_Bridge_CorpseexplosionI.label>explosion de cadavre (I)</TM_Bridge_CorpseexplosionI.label>
+
+  <!-- EN: Mixes arcane energy with chemicals inside a corpse or undead to cause the body to explode after a short delay. Equipment will not automatically be consumed by the explosion, but may be destroyed in the explosion.\n		\nMana Cost: 24%\nRange: 60\nCooldown: 5s\nCast time: 1s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_CorpseexplosionII.description>Mêle l'énergie arcanique aux substances chimiques d'un cadavre ou d'un mort-vivant pour le faire exploser après un court délai. L'équipement n'est pas automatiquement consumé, mais peut être détruit par l'explosion.\n\nCoût en mana : 24 %\nPortée : 60\nTemps de recharge : 5 s\nTemps d'incantation : 1 s</TM_Bridge_CorpseexplosionII.description>
+
+  <!-- EN: Corpse Explosion (II) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 21) max=22 -->
+  <TM_Bridge_CorpseexplosionII.label>explosion de cadavre (II)</TM_Bridge_CorpseexplosionII.label>
+
+  <!-- EN: Mixes arcane energy with chemicals inside a corpse or undead to cause the body to explode after a short delay. Equipment will not automatically be consumed by the explosion, but may be destroyed in the explosion.\n		\nMana Cost: 25%\nRange: 70\nCooldown: 4s\nCast time: .5s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_CorpseexplosionIII.description>Mêle l'énergie arcanique aux substances chimiques d'un cadavre ou d'un mort-vivant pour le faire exploser après un court délai. L'équipement n'est pas automatiquement consumé, mais peut être détruit par l'explosion.\n\nCoût en mana : 25 %\nPortée : 70\nTemps de recharge : 4 s\nTemps d'incantation : 0,5 s</TM_Bridge_CorpseexplosionIII.description>
+
+  <!-- EN: Corpse Explosion (III) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 22) max=22 -->
+  <TM_Bridge_CorpseexplosionIII.label>explosion de cadavre (III)</TM_Bridge_CorpseexplosionIII.label>
+
+  <!-- EN: Transforms the necromancer into an undead lich gaining an immortal existence and arcane power. Once used, there is no return.\n		\nBenefits: \nMaximum Mana: +50\nMana Regeneration: +50%\nGains unnatural immunities to diseases, resistances to damage, health regeneration, and is sustained by mana (no longer required to sleep or eat)\nGains ability: Flight\nGains ability: Death Bolt\n\nPenalties:\nCan no longer perform work involving Caring, Social, Animals, Firefighting, Artistic, or Dumb Labor.\nLoses all passion for work except fighting and research.\nReduced learning speed by 40% and global work speed by 75%\nMovement speed: -2.0 c/s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Lichform.description>Transforme le nécromancien en liche morte-vivante, dotée d'une existence immortelle et d'un pouvoir arcanique. Il n'y a pas de retour possible.\n\nAvantages :\nMana maximal : +50\nRégénération de mana : +50 %\nImmunité surnaturelle aux maladies, résistance aux dégâts, régénération de la santé, et subsistance par le mana (plus besoin de dormir ni de manger)\nCapacité acquise : vol\nCapacité acquise : trait de mort\n\nInconvénients :\nNe peut plus effectuer de travail de soins, social, d'élevage, de lutte contre l'incendie, artistique ou de basses besognes.\nPerd toute passion pour le travail, sauf le combat et la recherche.\nVitesse d'apprentissage réduite de 40 % et vitesse de travail globale de 75 %\nVitesse de déplacement : -2,0 c/s</TM_Bridge_Lichform.description>
+
+  <!-- EN: Lich Form -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <TM_Bridge_Lichform.label>forme de liche</TM_Bridge_Lichform.label>
+
+  <!-- EN: Launches bolts of power carrying the anguish of the dead; causes intense pain to any living creatures caught in the blast.\n\nExplosion Radius: 1.6m\nCooldown: 15s\nBolts: 2\nRange: 40 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Deathbolt.description>Lance des traits de pouvoir porteurs de l'angoisse des morts ; cause une douleur intense à tout être vivant pris dans l'explosion.\n\nRayon d'explosion : 1,6 m\nTemps de recharge : 15 s\nTraits : 2\nPortée : 40</TM_Bridge_Deathbolt.description>
+
+  <!-- EN: Death Bolt -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <TM_Bridge_Deathbolt.label>trait de mort</TM_Bridge_Deathbolt.label>
+
+  <!-- EN: Launches bolts of power carrying the anguish of the dead; causes intense pain to any living creatures caught in the blast.\n\nExplosion Radius: 2m\nCooldown: 14s\nBolts: 2\nRange 40 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_DeathboltI.description>Lance des traits de pouvoir porteurs de l'angoisse des morts ; cause une douleur intense à tout être vivant pris dans l'explosion.\n\nRayon d'explosion : 2 m\nTemps de recharge : 14 s\nTraits : 2\nPortée : 40</TM_Bridge_DeathboltI.description>
+
+  <!-- EN: Death Bolt (I) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_Bridge_DeathboltI.label>trait de mort (I)</TM_Bridge_DeathboltI.label>
+
+  <!-- EN: Launches bolts of power carrying the anguish of the dead; causes intense pain to any living creatures caught in the blast.\n\nExplosion Radius: 2m\nCooldown: 13s\nBolts: 3\nRange 40 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_DeathboltII.description>Lance des traits de pouvoir porteurs de l'angoisse des morts ; cause une douleur intense à tout être vivant pris dans l'explosion.\n\nRayon d'explosion : 2 m\nTemps de recharge : 13 s\nTraits : 3\nPortée : 40</TM_Bridge_DeathboltII.description>
+
+  <!-- EN: Death Bolt (II) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <TM_Bridge_DeathboltII.label>trait de mort (II)</TM_Bridge_DeathboltII.label>
+
+  <!-- EN: Launches bolts of power carrying the anguish of the dead; causes intense pain to any living creatures caught in the blast.\n\nExplosion Radius: 2.4m\nCooldown: 12s\nBolts: 3\nRange: 50 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_DeathboltIII.description>Lance des traits de pouvoir porteurs de l'angoisse des morts ; cause une douleur intense à tout être vivant pris dans l'explosion.\n\nRayon d'explosion : 2,4 m\nTemps de recharge : 12 s\nTraits : 3\nPortée : 50</TM_Bridge_DeathboltIII.description>
+
+  <!-- EN: Death Bolt (III) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <TM_Bridge_DeathboltIII.label>trait de mort (III)</TM_Bridge_DeathboltIII.label>
+
+</LanguageData>

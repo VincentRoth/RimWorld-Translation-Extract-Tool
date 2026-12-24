@@ -1,0 +1,121 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Possess -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 7) max=22 -->
+  <TM_SpiritPossession.label>possession</TM_SpiritPossession.label>
+
+  <!-- EN: Possess a physical body, either dead or living. Possessing a body decreases how quickly spirit energy is lost. Deceased bodies or animals may be freely possessed, but do not generate spirit energy on their own, only another body with an existing spirit host will generate spirit energy. However, a body that is already occupied is more difficult to possess and the possessing spirit may struggle with the original spirit of the host. If the spirit still has energy, then it will extract from the body and become a wandering spirit once again. If a spirit's energy is completely drained, then it will cease to exist. When a spirit leaves a body, then the body will return to its original state or owner. Spirit Energy may be gained by siphoning energy through physical harm, using Spirit Drain, or through meditation. Killing another pawn with spirit drain absorbs a large amount of spirit. The body of a possessed pawn will not recover naturally, and only heals wounds and maladies when it gains spirit energy. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_SpiritPossession.description>Possède un corps physique, mort ou vivant. Posséder un corps ralentit la perte d'énergie spirituelle. Les défunts et les animaux peuvent être possédés librement mais ne produisent pas d'énergie ; seul un corps habité par un esprit en produit. Un corps déjà occupé est cependant plus difficile à posséder, et l'esprit possesseur peut lutter avec celui d'origine. S'il lui reste de l'énergie, l'esprit s'extrait du corps et redevient un esprit errant ; si elle est totalement épuisée, il cesse d'exister. Quand un esprit quitte un corps, celui-ci revient à son état ou à son propriétaire d'origine. L'énergie spirituelle s'obtient en blessant physiquement, avec le drain d'esprit ou par la méditation. Tuer quelqu'un par le drain d'esprit en absorbe une grande quantité. Le corps d'une personne possédée ne guérit pas naturellement : ses blessures et maladies ne guérissent que lorsqu'il reçoit de l'énergie spirituelle.</TM_SpiritPossession.description>
+
+  <!-- EN: Spirit Drain -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <TM_SpiritDrain.label>drain d'esprit</TM_SpiritDrain.label>
+
+  <!-- EN: Fully restores spirit energy after a successful channel. The target moves and thinks 30% less effectively for one day. Draining the target again before it recovers puts it in a coma for 30 days. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_SpiritDrain.description>Restaure entièrement l'énergie spirituelle après une canalisation réussie. La cible se déplace et pense 30 % moins efficacement pendant un jour. La drainer de nouveau avant son rétablissement la plonge dans le coma pendant 30 jours.</TM_SpiritDrain.description>
+
+  <!-- EN: Distort Spirit (I) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 18) max=22 -->
+  <TM_DistortSpirit.label>distordre l'esprit (I)</TM_DistortSpirit.label>
+
+  <!-- EN: Distorts the balance between spirit and body of living pawns in a wide area. Pawns suffering from spirit distortion will take 20% more damage from all sources.\n	\nRange: 35\nCast time: 3s\nRecharge: 60s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_DistortSpirit.description>Distord l'équilibre entre l'esprit et le corps des êtres vivants dans une large zone. Ceux qui en souffrent subissent 20 % de dégâts supplémentaires de toute origine.\n\nPortée : 35\nTemps d'incantation : 3 s\nRecharge : 60 s</TM_DistortSpirit.description>
+
+  <!-- EN: Distort Spirit (II) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 19) max=22 -->
+  <TM_DistortSpirit_I.label>distordre l'esprit (II)</TM_DistortSpirit_I.label>
+
+  <!-- EN: Distorts the balance between spirit and body of living pawns in a wide area. Pawns suffering from spirit distortion will take 20% more damage from all sources.\n	\nRange: 40\nCast time: 2s\nRecharge: 45s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_DistortSpirit_I.description>Distord l'équilibre entre l'esprit et le corps des êtres vivants dans une large zone. Ceux qui en souffrent subissent 20 % de dégâts supplémentaires de toute origine.\n\nPortée : 40\nTemps d'incantation : 2 s\nRecharge : 45 s</TM_DistortSpirit_I.description>
+
+  <!-- EN: Distort Spirit (III) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <TM_DistortSpirit_II.label>distordre l'esprit (III)</TM_DistortSpirit_II.label>
+
+  <!-- EN: Distorts the balance between spirit and body of living pawns in a wide area. Pawns suffering from spirit distortion will take 20% more damage from all sources..\n	\nRange: 45\nCast time: 1.5s\nRecharge: 30s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_DistortSpirit_II.description>Distord l'équilibre entre l'esprit et le corps des êtres vivants dans une large zone. Ceux qui en souffrent subissent 20 % de dégâts supplémentaires de toute origine.\n\nPortée : 45\nTemps d'incantation : 1,5 s\nRecharge : 30 s</TM_DistortSpirit_II.description>
+
+  <!-- EN: Distort Spirit (IV) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 19) max=22 -->
+  <TM_DistortSpirit_III.label>distordre l'esprit (IV)</TM_DistortSpirit_III.label>
+
+  <!-- EN: Distorts the balance between spirit and body of living pawns in a wide area. Pawns suffering from spirit distortion will take 20% more damage from all sources.\n	\nRange: 50\nCast time: 1s\nRecharge: 20s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_DistortSpirit_III.description>Distord l'équilibre entre l'esprit et le corps des êtres vivants dans une large zone. Ceux qui en souffrent subissent 20 % de dégâts supplémentaires de toute origine.\n\nPortée : 50\nTemps d'incantation : 1 s\nRecharge : 20 s</TM_DistortSpirit_III.description>
+
+  <!-- EN: Spirit Animals -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_SummonSpiritAnimalMass.label>animaux spirituels</TM_SummonSpiritAnimalMass.label>
+
+  <!-- EN: Summons 1 of each spirit animal for a short time. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_SummonSpiritAnimalMass.description>Invoque 1 animal spirituel de chaque type pendant un court moment.</TM_SummonSpiritAnimalMass.description>
+
+  <!-- EN: Spirit Rally (I) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <TM_SpiritRally.label>ralliement d'esprits (I)</TM_SpiritRally.label>
+
+  <!-- EN: Enlists the aid of recently deceased pawns to inhabit the form of a spirit wolf and assist the caster for a short time. Spirit Rally is only effective when cast in the proximity of corpses. Each corpse may generate a spirit.\n\nCast time: 2s\nCooldown: 45s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_SpiritRally.description>Appelle les esprits de défunts récents à prendre la forme d'un loup spirituel et à aider le lanceur pendant un court moment. N'agit qu'à proximité de cadavres. Chaque cadavre peut produire un esprit.\n\nTemps d'incantation : 2 s\nTemps de recharge : 45 s</TM_SpiritRally.description>
+
+  <!-- EN: Spirit Rally (II) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 17) max=22 -->
+  <TM_SpiritRally_I.label>ralliement d'esprits (II)</TM_SpiritRally_I.label>
+
+  <!-- EN: Enlists the aid of recently deceased pawns to inhabit the form of a spirit wolf and assist the caster for a short time. Spirit Rally is only effective when cast in the proximity of corpses. Each corpse may generate a spirit.\n\nCast time: 1s\nCooldown: 30s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_SpiritRally_I.description>Appelle les esprits de défunts récents à prendre la forme d'un loup spirituel et à aider le lanceur pendant un court moment. N'agit qu'à proximité de cadavres. Chaque cadavre peut produire un esprit.\n\nTemps d'incantation : 1 s\nTemps de recharge : 30 s</TM_SpiritRally_I.description>
+
+  <!-- EN: Spirit Rally (III) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 18) max=22 -->
+  <TM_SpiritRally_II.label>ralliement d'esprits (III)</TM_SpiritRally_II.label>
+
+  <!-- EN: Enlists the aid of recently deceased pawns to inhabit the form of a spirit wolf and assist the caster for a short time. Spirit Rally is only effective when cast in the proximity of corpses. Each corpse may generate a spirit.\n\nCast time: .5s\nCooldown: 20s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_SpiritRally_II.description>Appelle les esprits de défunts récents à prendre la forme d'un loup spirituel et à aider le lanceur pendant un court moment. N'agit qu'à proximité de cadavres. Chaque cadavre peut produire un esprit.\n\nTemps d'incantation : 0,5 s\nTemps de recharge : 20 s</TM_SpiritRally_II.description>
+
+  <!-- EN: Spirit Rally (IV) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 17) max=22 -->
+  <TM_SpiritRally_III.label>ralliement d'esprits (IV)</TM_SpiritRally_III.label>
+
+  <!-- EN: Enlists the aid of recently deceased pawns to inhabit the form of a spirit wolf and assist the caster for a short time. Spirit Rally is only effective when cast in the proximity of corpses. Each corpse may generate a spirit.\n\nCast time: 0s\nCooldown: 15s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_SpiritRally_III.description>Appelle les esprits de défunts récents à prendre la forme d'un loup spirituel et à aider le lanceur pendant un court moment. N'agit qu'à proximité de cadavres. Chaque cadavre peut produire un esprit.\n\nTemps d'incantation : 0 s\nTemps de recharge : 15 s</TM_SpiritRally_III.description>
+
+  <!-- EN: Spirit Storm -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <TM_SpiritStorm.label>tempête d'esprits</TM_SpiritStorm.label>
+
+  <!-- EN: Create a spirit beacon that attracts spirits of loss, spite, and vengeance. The swarm of angry spirits will quickly develop into a vortex that rips away reality and hope. The malevolent spirits within this storm will seek out the spirits of living beings to inflict their suffering. The direction of the spirit storm can be controlled for a short time after it is created. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_SpiritStorm.description>Crée une balise qui attire les esprits de perte, de rancœur et de vengeance. Cette nuée d'esprits furieux devient vite un vortex qui arrache réalité et espoir. Les esprits malveillants de la tempête recherchent ceux des vivants pour leur infliger leur souffrance. La direction de la tempête peut être contrôlée pendant un court moment après sa création.</TM_SpiritStorm.description>
+
+  <!-- EN: Control Spirit Storm -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <TM_ControlSpiritStorm.label>diriger la tempête d'esprits</TM_ControlSpiritStorm.label>
+
+  <!-- EN: Directs the spirit storm to a designated location. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_ControlSpiritStorm.description>Dirige la tempête d'esprits vers un emplacement choisi.</TM_ControlSpiritStorm.description>
+
+</LanguageData>

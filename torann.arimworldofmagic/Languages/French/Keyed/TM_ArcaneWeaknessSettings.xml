@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Enable Arcane Weakness from daily mana overexertion -->
+  <!-- Contexte: utilisé dans : options du mod -->
+  <TM_EnableArcaneWeakness>TODO</TM_EnableArcaneWeakness>
+
+  <!-- EN: When enabled, mages can safely spend up to the daily mana threshold over a rolling 24-hour period before accumulating Arcane Weakness. Unchecking disables Arcane Weakness buildup and clears any existing Arcane Weakness on standard mages. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <TM_EnableArcaneWeaknessDesc>TODO</TM_EnableArcaneWeaknessDesc>
+
+  <!-- EN: Daily safe mana expenditure before Arcane Weakness: -->
+  <!-- Contexte: utilisé dans : options du mod -->
+  <TM_ArcaneWeaknessDailyLimit>TODO</TM_ArcaneWeaknessDailyLimit>
+
+  <!-- EN: Amount of mana a mage can spend over one in-game day (rolling 24 hours) without incurring any Arcane Weakness. Default: 300. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <TM_ArcaneWeaknessDailyLimitDesc>TODO</TM_ArcaneWeaknessDailyLimitDesc>
+
+  <!-- EN: Daily mana expenditure: {0} / {1} (Arcane Weakness threshold) -->
+  <!-- Contexte: Infobulle | utilisé dans : infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_DailyManaStrainTooltipLine>TODO</TM_DailyManaStrainTooltipLine>
+
+  <!-- EN: Respect daily Arcane Weakness mana limit for autocast -->
+  <!-- Contexte: utilisé dans : options du mod -->
+  <TM_AutocastRespectDailyManaLimit>TODO</TM_AutocastRespectDailyManaLimit>
+
+  <!-- EN: Prevents automatic casting (such as Blink, Mentor Magic, Spell Mending, or addon training spells) from pushing a mage past their daily safe mana limit into Arcane Weakness. Drafted combat autocast can still spend the reserved buffer up to the safe limit, while manual casting remains unrestricted. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <TM_AutocastRespectDailyManaLimitDesc>TODO</TM_AutocastRespectDailyManaLimitDesc>
+
+  <!-- EN: Autocast daily safe mana reserve (saved for combat / manual casts): -->
+  <!-- Contexte: utilisé dans : options du mod -->
+  <TM_AutocastDailyManaReserve>TODO</TM_AutocastDailyManaReserve>
+
+  <!-- EN: Amount of safe daily mana kept in reserve when undrafted. Routine undrafted autocasts pause once rolling daily mana expenditure would enter this reserve, preserving safe mana for emergencies and drafted combat. Set to 0 to let undrafted autocast use up to 100% of the safe daily limit. Default: 60. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <TM_AutocastDailyManaReserveDesc>TODO</TM_AutocastDailyManaReserveDesc>
+
+  <!-- EN: Undrafted autocast daily cap: {0} / {1} ({2} reserved) -->
+  <!-- Contexte: Infobulle | utilisé dans : infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_DailyManaAutocastCapTooltipLine>TODO</TM_DailyManaAutocastCapTooltipLine>
+
+</LanguageData>

@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Training that the ranger's professional skills. Each level will increase the ranger trait to reflect the skill of the ranger.\n	\nRanks:\nWoodsman: Speed +0.15c/s, Aiming Delay -15%, Immunity Gain +20%, Comf. Temperature +-10C., Toxic Sensitivity -10%\nTame and train animal +5%, butchering speed +5%, smelting and construction speed -10%\n\nHunter: Speed +0.2c/s, Aiming Delay -20%, Immunity Gain +25%, Comf. Temperature +-15C., Toxic Sensitivity -15%\nTame and train animal +8%, butchering speed +10%, smelting and construction speed -15%\n\nScout: Speed +0.25c/s, Aiming Delay -30%, Immunity Gain +30%, Comf. Temperature +-18C., Toxic Sensitivity -20%\nTame and train animal +10%, butchering speed +15%, smelting and construction speed -18%\n\nRanger: Speed +0.3c/s, Aiming Delay -40%, Immunity Gain +35%, Comf. Temperature +-25C., Toxic Sensitivity -25%\nTame and train animal +12%, butchering speed +20%, smelting and construction speed -20% -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Rangertraining.description>Entraînement qui améliore les compétences professionnelles du rôdeur. Chaque niveau change son trait selon son niveau de compétence.\n\nRangs :\nHomme des bois : vitesse +0,15 c/s, délai de visée -15 %, gain d'immunité +20 %, température de confort +-10 °C, sensibilité toxique -10 %\nApprivoisement et dressage +5 %, vitesse de boucherie +5 %, vitesse de fonte et de construction -10 %\n\nChasseur : vitesse +0,2 c/s, délai de visée -20 %, gain d'immunité +25 %, température de confort +-15 °C, sensibilité toxique -15 %\nApprivoisement et dressage +8 %, vitesse de boucherie +10 %, vitesse de fonte et de construction -15 %\n\nÉclaireur : vitesse +0,25 c/s, délai de visée -30 %, gain d'immunité +30 %, température de confort +-18 °C, sensibilité toxique -20 %\nApprivoisement et dressage +10 %, vitesse de boucherie +15 %, vitesse de fonte et de construction -18 %\n\nRôdeur : vitesse +0,3 c/s, délai de visée -40 %, gain d'immunité +35 %, température de confort +-25 °C, sensibilité toxique -25 %\nApprivoisement et dressage +12 %, vitesse de boucherie +20 %, vitesse de fonte et de construction -20 %</TM_Bridge_Rangertraining.description>
+
+  <!-- EN: Ranger Training -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <TM_Bridge_Rangertraining.label>entraînement de rôdeur</TM_Bridge_Rangertraining.label>
+
+  <!-- EN: Training that increases damage and accuracy when using a bow.\n	\nLevel 0: Hearing and Sight +20%, +20% bow damage\nLevel 1: Hearing and Sight +40%, +40% bow damage\nLevel 2: Hearing and Sight +60%, Breathing +15%, +60% bow damage\nLevel 3: Hearing and Sight +80%, Breathing +25%, Blood filtration +10%, +80% bow damage -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Bowtraining.description>Entraînement qui améliore les dégâts et la précision à l'arc.\n\nNiveau 0 : ouïe et vue +20 %, dégâts à l'arc +20 %\nNiveau 1 : ouïe et vue +40 %, dégâts à l'arc +40 %\nNiveau 2 : ouïe et vue +60 %, respiration +15 %, dégâts à l'arc +60 %\nNiveau 3 : ouïe et vue +80 %, respiration +25 %, filtrage du sang +10 %, dégâts à l'arc +80 %</TM_Bridge_Bowtraining.description>
+
+  <!-- EN: Bow Training -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <TM_Bridge_Bowtraining.label>entraînement à l'arc</TM_Bridge_Bowtraining.label>
+
+  <!-- EN: The ranger uses a dose of druidic poison to arm a wooden trap. Traps last indefinitely, but a ranger is only able to deploy a limited number at a time.\n\nEnemies caught in the poison will take 1-8 poison damage every 0.66 seconds. Poison damage also applies a slowing effect. Traps will never be triggered by animals. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Poisontrap.description>Le rôdeur arme un piège en bois d'une dose de poison druidique. Les pièges durent indéfiniment, mais il ne peut en poser qu'un nombre limité à la fois.\n\nLes ennemis pris dans le poison subissent 1-8 points de dégâts toutes les 0,66 secondes et sont ralentis. Les animaux ne déclenchent jamais ces pièges.</TM_Bridge_Poisontrap.description>
+
+  <!-- EN: Poison Trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <TM_Bridge_Poisontrap.label>piège empoisonné</TM_Bridge_Poisontrap.label>
+
+  <!-- EN: At home in the wild, the ranger is able to form a bond with creatures of the wild. \n		\nRangers are only able to form a single bond and maintaining the bond reduces the ranger's max stamina by 30; making a new bond breaks an existing bond and will cause the animal with a broken bond to leave forever. Failed attempts may cause the animal to turn manhunter. When using animal bond on the bonded animal may allow the animal to remain in the colony - the chance the animal remains is based on its wildness and how long it had a bond with the ranger.\n\nThe increase in physical capability applies to the animal kin only, in return, the bonded animal will assist the ranger in whatever capacity the animal is capable.\nA bond can be removed by using this ability on a bonded creature. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Animalfriend.description>À l'aise dans la nature, le rôdeur peut nouer un lien avec les créatures sauvages.\n\nIl ne peut avoir qu'un seul lien, qui réduit son endurance maximale de 30 ; en nouer un nouveau rompt l'ancien, et l'animal abandonné part pour toujours. Une tentative ratée peut rendre l'animal fou furieux. Utiliser la capacité sur l'animal lié peut lui permettre de rester dans la colonie : ses chances dépendent de sa sauvagerie et de la durée du lien.\n\nSeul l'animal voit ses capacités physiques augmenter ; en retour, il aide le rôdeur autant qu'il le peut.\nUtilisez cette capacité sur une créature liée pour rompre le lien.</TM_Bridge_Animalfriend.description>
+
+  <!-- EN: Animal Bond -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <TM_Bridge_Animalfriend.label>lien animal</TM_Bridge_Animalfriend.label>
+
+  <!-- EN: Fire a volley of 5 arrows at a target.\nRange: 32 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Arrowstorm.description>Tire une volée de 5 flèches sur une cible.\nPortée : 32</TM_Bridge_Arrowstorm.description>
+
+  <!-- EN: Arrow Storm -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <TM_Bridge_Arrowstorm.label>tempête de flèches</TM_Bridge_Arrowstorm.label>
+
+  <!-- EN: Fire a volley of 6 arrows at a target.\nRange: 34 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_ArrowstormI.description>Tire une volée de 6 flèches sur une cible.\nPortée : 34</TM_Bridge_ArrowstormI.description>
+
+  <!-- EN: Arrow Storm (I) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <TM_Bridge_ArrowstormI.label>tempête de flèches (I)</TM_Bridge_ArrowstormI.label>
+
+  <!-- EN: Fire a rapid volley of 7 arrows at a target.\nRange: 36 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_ArrowstormII.description>Tire une volée rapide de 7 flèches sur une cible.\nPortée : 36</TM_Bridge_ArrowstormII.description>
+
+  <!-- EN: Arrow Storm (II) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <TM_Bridge_ArrowstormII.label>tempête de flèches (II)</TM_Bridge_ArrowstormII.label>
+
+  <!-- EN: Fire a rapid volley of 8 arrows at a target.\nRange: 38 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_ArrowstormIII.description>Tire une volée rapide de 8 flèches sur une cible.\nPortée : 38</TM_Bridge_ArrowstormIII.description>
+
+  <!-- EN: Arrow Storm (III) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 17) max=22 -->
+  <TM_Bridge_ArrowstormIII.label>tempête de flèches (III)</TM_Bridge_ArrowstormIII.label>
+
+</LanguageData>

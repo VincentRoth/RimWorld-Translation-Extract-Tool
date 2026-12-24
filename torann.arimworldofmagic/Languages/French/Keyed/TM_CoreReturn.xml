@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: The bound core is unavailable, disabled or no longer yours. -->
+  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
+  <TM_CoreReturnUnavailable>TODO</TM_CoreReturnUnavailable>
+
+  <!-- EN: Return marks are inactive: the core needs magofuel for upkeep. -->
+  <!-- Contexte: utilisé dans : texte d'inspection -->
+  <TM_CoreReturnUnpaid>TODO</TM_CoreReturnUnpaid>
+
+  <!-- EN: Replace the return mark on {0} after they reach this core? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_CoreReturnRebindConfirm>TODO</TM_CoreReturnRebindConfirm>
+
+  <!-- EN: No eligible unbound colonists on this map. -->
+  <TM_CoreReturnNoCandidates>TODO</TM_CoreReturnNoCandidates>
+
+  <!-- EN: Return {0} pawns to {2} for {1} magofuel? Their equipment and carried items will travel with them. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} {2} {1} -->
+  <TM_CoreReturnConfirm>TODO</TM_CoreReturnConfirm>
+
+  <!-- EN: Warning: animals or prisoners will remain in the caravan without an able colonist. -->
+  <TM_CoreReturnStranding>TODO</TM_CoreReturnStranding>
+
+  <!-- EN: Return marked pawns only -->
+  <TM_CoreReturnMarkedOnly>TODO</TM_CoreReturnMarkedOnly>
+
+  <!-- EN: Include their entire caravans -->
+  <TM_CoreReturnIncludeCaravans>TODO</TM_CoreReturnIncludeCaravans>
+
+  <!-- EN: Return marks: {0}\nUpkeep: {1} magofuel/day\nAvailable magofuel: {2} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Limite: ~91 car. (EN: 68) max=91 -->
+  <TM_CoreReturnStatus>TODO</TM_CoreReturnStatus>
+
+  <!-- EN: Mark pawn -->
+  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
+  <TM_CoreReturnMark>TODO</TM_CoreReturnMark>
+
+  <!-- EN: Choose a colonist to approach this core and receive a return mark. Each mark costs 1 magofuel per day. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_CoreReturnMarkDesc>TODO</TM_CoreReturnMarkDesc>
+
+  <!-- EN: Return all -->
+  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
+  <TM_CoreReturnAll>TODO</TM_CoreReturnAll>
+
+  <!-- EN: Return bound pawns from maps and caravans. Review the roster and cost before confirming. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_CoreReturnAllDesc>TODO</TM_CoreReturnAllDesc>
+
+  <!-- EN: Return to core -->
+  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
+  <TM_CoreReturnSingle>TODO</TM_CoreReturnSingle>
+
+  <!-- EN: Return this pawn with their own inventory and carried items. Cost: {0} magofuel. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_CoreReturnSingleDesc>TODO</TM_CoreReturnSingleDesc>
+
+  <!-- EN: Remove return mark -->
+  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
+  <TM_CoreReturnUnbind>TODO</TM_CoreReturnUnbind>
+
+  <!-- EN: Remove this pawn’s binding and stop its upkeep. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_CoreReturnUnbindDesc>TODO</TM_CoreReturnUnbindDesc>
+
+  <!-- EN: Remove the return mark from {0}? -->
+  <!-- Contexte: Dialogue de confirmation | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_CoreReturnUnbindConfirm>TODO</TM_CoreReturnUnbindConfirm>
+
+  <!-- EN: Return entire caravan -->
+  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
+  <TM_CoreReturnCaravan>TODO</TM_CoreReturnCaravan>
+
+  <!-- EN: Return all caravan members, animals, prisoners and their cargo. Cost: {0} magofuel per member. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_CoreReturnCaravanDesc>TODO</TM_CoreReturnCaravanDesc>
+
+  <!-- EN: The selection changed. Review the return again. -->
+  <TM_CoreReturnChanged>TODO</TM_CoreReturnChanged>
+
+  <!-- EN: Cannot be marked now: downed. -->
+  <TM_CoreReturnBlockDowned>TODO</TM_CoreReturnBlockDowned>
+
+  <!-- EN: Cannot be marked now: mental break. -->
+  <TM_CoreReturnBlockMental>TODO</TM_CoreReturnBlockMental>
+
+  <!-- EN: Cannot be marked now: cannot move. -->
+  <TM_CoreReturnBlockCapacity>TODO</TM_CoreReturnBlockCapacity>
+
+  <!-- EN: A selected pawn is no longer eligible for this return. -->
+  <TM_CoreReturn_InvalidSelection>TODO</TM_CoreReturn_InvalidSelection>
+
+  <!-- EN: The selected pawns are already near the core. -->
+  <TM_CoreReturn_AlreadyNear>TODO</TM_CoreReturn_AlreadyNear>
+
+  <!-- EN: Not enough safe, free landing cells near the core. -->
+  <TM_CoreReturn_NoLanding>TODO</TM_CoreReturn_NoLanding>
+
+  <!-- EN: Not enough connected magofuel for the whole return. -->
+  <TM_CoreReturn_NoFuel>TODO</TM_CoreReturn_NoFuel>
+
+  <!-- EN: Another return or fuel payment is in progress. -->
+  <TM_CoreReturn_Busy>TODO</TM_CoreReturn_Busy>
+
+  <!-- EN: The return failed. Check the log for recovery details. -->
+  <TM_CoreReturn_Failed>TODO</TM_CoreReturn_Failed>
+
+  <!-- EN: Caravans carrying a shuttle cannot use core return. -->
+  <TM_CoreReturn_UnsupportedTransport>TODO</TM_CoreReturn_UnsupportedTransport>
+
+  <!-- EN: Put down the carried pawn before returning; passengers must be accounted for separately. -->
+  <TM_CoreReturn_CarriedPawn>TODO</TM_CoreReturn_CarriedPawn>
+
+</LanguageData>

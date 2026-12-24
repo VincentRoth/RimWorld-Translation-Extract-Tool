@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Sniper Training -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <TM_SniperFocus.label>entraînement de tireur d'élite</TM_SniperFocus.label>
+
+  <!-- EN: Training that improves technique and status as sniper. Each level will change the trait of the sniper to reflect their skill level.\n	\nRanks:\nSharpshooter: Speed +0.1c/s, Aiming Delay -10%, Shooting Acc. +2%, Research and work speed -10%, tame and train animal -10%\nSniper: Speed +0.15c/s, Aiming Delay -15%, Shooting Acc. +4%, Research and work speed -13%, tame and train animal -13%\nMaster Sniper: Speed +0.2c/s, Aiming Delay -22%, Shooting Acc. +6%, Research and work speed -15%, tame and train animal -15%\nLegendary Sniper: Speed +0.25c/s, Aiming Delay -30%, Shooting Acc. +8%, Research and work speed -16%, tame and train animal -16% -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_SniperFocus.description>Entraînement qui améliore la technique et le rang du tireur d'élite. Chaque niveau change son trait selon son niveau de compétence.\n\nRangs :\nTireur de précision : vitesse +0,1 c/s, délai de visée -10 %, précision de tir +2 %, vitesse de recherche et de travail -10 %, apprivoisement et dressage -10 %\nTireur d'élite : vitesse +0,15 c/s, délai de visée -15 %, précision de tir +4 %, vitesse de recherche et de travail -13 %, apprivoisement et dressage -13 %\nMaître tireur d'élite : vitesse +0,2 c/s, délai de visée -22 %, précision de tir +6 %, vitesse de recherche et de travail -15 %, apprivoisement et dressage -15 %\nTireur d'élite légendaire : vitesse +0,25 c/s, délai de visée -30 %, précision de tir +8 %, vitesse de recherche et de travail -16 %, apprivoisement et dressage -16 %</TM_SniperFocus.description>
+
+  <!-- EN: Headshot -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 8) max=22 -->
+  <TM_Headshot.label>tir en pleine tête</TM_Headshot.label>
+
+  <!-- EN: A lethal shot that targets a vital bodypart like the head or heart. Effective on non-humanoids and humanoids alike. Headshot success chance is reduced against targets with thick armor protecting their vital organs. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Headshot.description>Tir mortel qui vise une partie vitale du corps comme la tête ou le cœur. Efficace sur les humanoïdes comme sur les autres. Les chances de réussite baissent si une armure épaisse protège les organes vitaux de la cible.</TM_Headshot.description>
+
+  <!-- EN: Disabling Shot -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_DisablingShot.label>tir incapacitant</TM_DisablingShot.label>
+
+  <!-- EN: A shot that aims to disable the opponent rather than kill. The sniper fires non-lethal rounds that release a jolt of electricity, briefly paralyzing the target for several seconds. Armored targets are unaffected.\n	\nRange: 20\nFiring Delay: 2.5s\nRecharge 45s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_DisablingShot.description>Tir destiné à neutraliser l'adversaire plutôt qu'à le tuer. Le tireur d'élite utilise des munitions non létales qui libèrent une décharge électrique et paralysent brièvement la cible. Sans effet sur les cibles blindées.\n\nPortée : 20\nDélai de tir : 2,5 s\nRecharge : 45 s</TM_DisablingShot.description>
+
+  <!-- EN: Disabling Shot (I) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 18) max=22 -->
+  <TM_DisablingShot_I.label>tir incapacitant (I)</TM_DisablingShot_I.label>
+
+  <!-- EN: A shot that aims to disable the opponent rather than kill. The sniper fires non-lethal rounds that release a jolt of electricity, briefly paralyzing the target for several seconds. Armored targets are unaffected.\n	\nRange: 22\nFiring Delay: 2.3s\nRecharge 43s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_DisablingShot_I.description>Tir destiné à neutraliser l'adversaire plutôt qu'à le tuer. Le tireur d'élite utilise des munitions non létales qui libèrent une décharge électrique et paralysent brièvement la cible. Sans effet sur les cibles blindées.\n\nPortée : 22\nDélai de tir : 2,3 s\nRecharge : 43 s</TM_DisablingShot_I.description>
+
+  <!-- EN: Disabling Shot (II) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 19) max=22 -->
+  <TM_DisablingShot_II.label>tir incapacitant (II)</TM_DisablingShot_II.label>
+
+  <!-- EN: A shot that aims to disable the opponent rather than kill. The sniper fires non-lethal rounds that release a jolt of electricity, briefly paralyzing the target for several seconds. Armored targets are unaffected.\n	\nRange: 25\nFiring Delay: 2.1s\nRecharge 41s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_DisablingShot_II.description>Tir destiné à neutraliser l'adversaire plutôt qu'à le tuer. Le tireur d'élite utilise des munitions non létales qui libèrent une décharge électrique et paralysent brièvement la cible. Sans effet sur les cibles blindées.\n\nPortée : 25\nDélai de tir : 2,1 s\nRecharge : 41 s</TM_DisablingShot_II.description>
+
+  <!-- EN: Disabling Shot (III) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <TM_DisablingShot_III.label>tir incapacitant (III)</TM_DisablingShot_III.label>
+
+  <!-- EN: A shot that aims to disable the opponent rather than kill. The sniper fires non-lethal rounds that release a jolt of electricity, briefly paralyzing the target for several seconds. Armored targets are unaffected.\n	\nRange: 27\nFiring Delay: 2s\nRecharge 40s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_DisablingShot_III.description>Tir destiné à neutraliser l'adversaire plutôt qu'à le tuer. Le tireur d'élite utilise des munitions non létales qui libèrent une décharge électrique et paralysent brièvement la cible. Sans effet sur les cibles blindées.\n\nPortée : 27\nDélai de tir : 2 s\nRecharge : 40 s</TM_DisablingShot_III.description>
+
+  <!-- EN: Anti-Armor -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <TM_AntiArmor.label>antiblindage</TM_AntiArmor.label>
+
+  <!-- EN: The sniper carries anti armor rounds for those special occasions. When this ammunition shatters, it releases nanites that will shred any armor they make contact with. Relatively ineffective against soft targets but does extra damage to armored targets, as long as the resistance on impact activates the nanites. Armored targets may be any mechanoid or a target with a Sharp armor rating above 100%. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_AntiArmor.description>Le tireur d'élite garde des munitions antiblindage pour les grandes occasions. En éclatant, elles libèrent des nanites qui déchiquettent toute armure touchée. Peu efficaces contre les cibles tendres, elles infligent des dégâts supplémentaires aux cibles blindées si la résistance à l'impact active les nanites. Une cible blindée est un mécanoïde ou une cible dont l'armure tranchante dépasse 100 %.</TM_AntiArmor.description>
+
+  <!-- EN: Shadow Slayer -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <TM_ShadowSlayer.label>tueur de l'ombre</TM_ShadowSlayer.label>
+
+  <!-- EN: A trained sniper is an expert at stealth and positioning, and knows the right time and place to strike. \n\nThe shadow slayer cloaking field is a long duration form of invisibility. Unlike normal cloaking technology, this stealth field relies heavily on a form of predictive cloaking that rapidly wears off when the user performs rapid or violent actions (such as firing a weapon). -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_ShadowSlayer.description>Un tireur d'élite entraîné est expert en discrétion et en placement, et sait où et quand frapper.\n\nLe champ de camouflage du tueur de l'ombre est une forme d'invisibilité de longue durée. Contrairement à la technologie habituelle, il repose sur un camouflage prédictif qui s'épuise vite lorsque l'utilisateur fait des gestes rapides ou violents (comme tirer).</TM_ShadowSlayer.description>
+
+</LanguageData>

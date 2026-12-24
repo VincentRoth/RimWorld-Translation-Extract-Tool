@@ -1,0 +1,130 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Golemancy is the art of infusing magical energy into an object through the use of runes or markings that create a link to the caster. This energy link is commonly used for to achieve the purpose of object animation, energy conversion, or information gathering.\n\nBoth the golem and golemancer gain a boost to their capabilities when paired. A golem may only be assigned to one pawn, but multiple golems may be assigned to a single pawn. Golemancy benefits only apply to an assigned golem.\n\nGolems may be crafted from their respective workbenches after the appropriate research is complete. Check the research tab for each golem type and their corresponding workbench. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Golemancy.description>La golémancie est l'art d'insuffler de l'énergie magique dans un objet par des runes ou des marques qui créent un lien avec le lanceur. Ce lien sert le plus souvent à animer un objet, à convertir de l'énergie ou à recueillir des informations.\n\nLe golem et le golémancien voient leurs capacités renforcées lorsqu'ils sont associés. Un golem ne peut être attribué qu'à une personne, mais une personne peut en avoir plusieurs. Les bienfaits de la golémancie ne s'appliquent qu'à un golem attribué.\n\nLes golems se fabriquent à leur établi respectif une fois la recherche appropriée terminée. Consultez l'onglet de recherche pour chaque type de golem et son établi.</TM_Bridge_Golemancy.description>
+
+  <!-- EN: Golemancy -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <TM_Bridge_Golemancy.label>golémancie</TM_Bridge_Golemancy.label>
+
+  <!-- EN: Rune carving is a magical art used to permanently instill magical power into an object. This process has long been performed to inscribe runes into equipment and weapons to bestow magical properties. The Golemancer uses a similar, but more delicate, process using runes to increase the efficacy of bodyparts. While only specific parts may be enhanced through rune carving, any variation of those parts can be enhanced. \n\nRune carving requires additional material resources in a marked stockpile: 100 magicyte, 1 mana potion, and 1 medicine. Successful rune carving is determined by the golemancer's skill in crafting, art, and ability skill. Medical work must also be enabled for the caster since rune carving is a form of a medical operation. Rune carving will never be successful if either crafting or artistic skill is disabled.\n\nTo apply runes, select the pawn you wish to inscribe and create the rune carving surgery under their health options. All components must be available before the surgery option will appear. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Runecarving.description>La gravure de runes est un art magique qui insuffle durablement un pouvoir dans un objet. On s'en sert depuis longtemps pour graver l'équipement et les armes et leur donner des propriétés magiques. Le golémancien emploie un procédé semblable, mais plus délicat, pour accroître l'efficacité des parties du corps. Seules certaines parties peuvent être améliorées ainsi, mais toutes leurs variantes le peuvent.\n\nLa gravure demande des matériaux dans une réserve : 100 magicytes, 1 potion de mana et 1 médicament. Sa réussite dépend des compétences du golémancien en artisanat et en art, et de son niveau dans cette capacité. Le travail de médecin doit aussi être activé, car la gravure est une forme d'opération médicale. Elle échoue toujours si l'artisanat ou l'art est désactivé.\n\nPour appliquer des runes, sélectionnez la personne voulue et ajoutez l'opération de gravure de runes dans ses options de santé. Tous les éléments doivent être disponibles pour que l'option apparaisse.</TM_Bridge_Runecarving.description>
+
+  <!-- EN: Rune Carving -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <TM_Bridge_Runecarving.label>gravure de runes</TM_Bridge_Runecarving.label>
+
+  <!-- EN: Branding is used to create a temporary, magical mark on a pawn that creates a link between the caster and the branded. Multiple brands may be placed on a single pawn as long as each brand is a different type. A caster may create as many brands as they wish, but each brand subtracts from the energy regeneration of the caster. Brands will become dormant if the caster runs out of mana. Brands are a unique type of spell, and each brand must be learned separately. Skill in branding affects all types of brands. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Branding.description>Le marquage pose sur une personne une marque magique temporaire qui crée un lien entre elle et le lanceur. Une même personne peut porter plusieurs marques si elles sont de types différents. Un lanceur peut créer autant de marques qu'il le souhaite, mais chacune réduit sa régénération d'énergie. Les marques deviennent dormantes s'il n'a plus de mana. Elles constituent un type de sort particulier et s'apprennent séparément. La compétence de marquage agit sur tous les types de marques.</TM_Bridge_Branding.description>
+
+  <!-- EN: Branding -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 8) max=22 -->
+  <TM_Bridge_Branding.label>marquage</TM_Bridge_Branding.label>
+
+  <!-- EN: The siphon brand may be placed on another mage to periodically transfer their mana to the caster.\n		\nBrands are a semi-permanent form of magic typically created using some form of marking or engraving, much like a magical tattoo, that creates a link between two pawns. Brands require a constant flow of mana to maintain, however, the brand becomes dormant if the caster is unable to sustain the spell. The brand is removed if the caster dies or chooses to dispel the brand. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Siphonbrand.description>La marque de siphon peut être posée sur un autre mage pour transférer périodiquement son mana au lanceur.\n\nLes marques sont une forme de magie semi-permanente, généralement créée par un marquage ou une gravure, un peu comme un tatouage magique, qui établit un lien entre deux personnes. Elles nécessitent un flux constant de mana, mais deviennent dormantes si le lanceur ne peut pas maintenir le sort. La marque disparaît si le lanceur meurt ou choisit de la dissiper.</TM_Bridge_Siphonbrand.description>
+
+  <!-- EN: Brand: Siphon -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <TM_Bridge_Siphonbrand.label>marque : siphon</TM_Bridge_Siphonbrand.label>
+
+  <!-- EN: The fitness brand may be placed on another pawn to improve their physical performance.\n		\nBrands are a semi-permanent form of magic typically created using some form of marking or engraving, much like a magical tattoo, that creates a link between two pawns. Brands require a constant flow of mana to maintain, however, the brand becomes dormant if the caster is unable to sustain the spell. The brand is removed if the caster dies or chooses to dispel the brand. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Fitnessbrand.description>La marque de forme physique peut être posée sur une autre personne pour améliorer ses performances physiques.\n\nLes marques sont une forme de magie semi-permanente, généralement créée par un marquage ou une gravure, un peu comme un tatouage magique, qui établit un lien entre deux personnes. Elles nécessitent un flux constant de mana, mais deviennent dormantes si le lanceur ne peut pas maintenir le sort. La marque disparaît si le lanceur meurt ou choisit de la dissiper.</TM_Bridge_Fitnessbrand.description>
+
+  <!-- EN: Brand: Fitness -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_Bridge_Fitnessbrand.label>marque : forme physique</TM_Bridge_Fitnessbrand.label>
+
+  <!-- EN: The emotion brand may be placed on another pawn to improve their mood.\n		\nBrands are a semi-permanent form of magic typically created using some form of marking or engraving, much like a magical tattoo, that creates a link between two pawns. Brands require a constant flow of mana to maintain, however, the brand becomes dormant if the caster is unable to sustain the spell. The brand is removed if the caster dies or chooses to dispel the brand. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Emotionbrand.description>La marque d'émotion peut être posée sur une autre personne pour améliorer son humeur.\n\nLes marques sont une forme de magie semi-permanente, généralement créée par un marquage ou une gravure, un peu comme un tatouage magique, qui établit un lien entre deux personnes. Elles nécessitent un flux constant de mana, mais deviennent dormantes si le lanceur ne peut pas maintenir le sort. La marque disparaît si le lanceur meurt ou choisit de la dissiper.</TM_Bridge_Emotionbrand.description>
+
+  <!-- EN: Brand: Emotion -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_Bridge_Emotionbrand.label>marque : émotion</TM_Bridge_Emotionbrand.label>
+
+  <!-- EN: The vitality brand may be placed on another pawn to improve their overall health, healing, and disease resistance.\n		\nBrands are a semi-permanent form of magic typically created using some form of marking or engraving, much like a magical tattoo, that creates a link between two pawns. Brands require a constant flow of mana to maintain, however, the brand becomes dormant if the caster is unable to sustain the spell. The brand is removed if the caster dies or chooses to dispel the brand. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Vitalitybrand.description>La marque de vitalité peut être posée sur une autre personne pour améliorer sa santé générale, sa guérison et sa résistance aux maladies.\n\nLes marques sont une forme de magie semi-permanente, généralement créée par un marquage ou une gravure, un peu comme un tatouage magique, qui établit un lien entre deux personnes. Elles nécessitent un flux constant de mana, mais deviennent dormantes si le lanceur ne peut pas maintenir le sort. La marque disparaît si le lanceur meurt ou choisit de la dissiper.</TM_Bridge_Vitalitybrand.description>
+
+  <!-- EN: Brand: Vitality -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <TM_Bridge_Vitalitybrand.label>marque : vitalité</TM_Bridge_Vitalitybrand.label>
+
+  <!-- EN: The protection brand may be placed on another pawn to absorb attacks. The protection rune recharges periodically.\n		\nBrands are a semi-permanent form of magic typically created using some form of marking or engraving, much like a magical tattoo, that creates a link between two pawns. Brands require a constant flow of mana to maintain, however, the brand becomes dormant if the caster is unable to sustain the spell. The brand is removed if the caster dies or chooses to dispel the brand. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Protectionbrand.description>La marque de protection peut être posée sur une autre personne pour absorber des attaques. La rune de protection se recharge périodiquement.\n\nLes marques sont une forme de magie semi-permanente, généralement créée par un marquage ou une gravure, un peu comme un tatouage magique, qui établit un lien entre deux personnes. Elles nécessitent un flux constant de mana, mais deviennent dormantes si le lanceur ne peut pas maintenir le sort. La marque disparaît si le lanceur meurt ou choisit de la dissiper.</TM_Bridge_Protectionbrand.description>
+
+  <!-- EN: Brand: Protection -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 17) max=22 -->
+  <TM_Bridge_Protectionbrand.label>marque : protection</TM_Bridge_Protectionbrand.label>
+
+  <!-- EN: The awareness brand may be placed on another pawn to increase their vision, hearing, speaking, and intellect.\n		\nBrands are a semi-permanent form of magic typically created using some form of marking or engraving, much like a magical tattoo, that creates a link between two pawns. Brands require a constant flow of mana to maintain, however, the brand becomes dormant if the caster is unable to sustain the spell. The brand is removed if the caster dies or chooses to dispel the brand. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Awarenessbrand.description>La marque de conscience peut être posée sur une autre personne pour améliorer sa vue, son ouïe, sa parole et son intellect.\n\nLes marques sont une forme de magie semi-permanente, généralement créée par un marquage ou une gravure, un peu comme un tatouage magique, qui établit un lien entre deux personnes. Elles nécessitent un flux constant de mana, mais deviennent dormantes si le lanceur ne peut pas maintenir le sort. La marque disparaît si le lanceur meurt ou choisit de la dissiper.</TM_Bridge_Awarenessbrand.description>
+
+  <!-- EN: Brand: Awareness -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <TM_Bridge_Awarenessbrand.label>marque : conscience</TM_Bridge_Awarenessbrand.label>
+
+  <!-- EN: Dispels all active brands. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Dispelbranding.description>Dissipe toutes les marques actives.</TM_Bridge_Dispelbranding.description>
+
+  <!-- EN: Dispel Brands -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <TM_Bridge_Dispelbranding.label>dissiper les marques</TM_Bridge_Dispelbranding.label>
+
+  <!-- EN: Activating this ability causes all brands to become super-charged. This ability causes moderate pain to the Golemancer and triples the energy drain of each brand. Use the ability again to stop surging. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Sigilsurge.description>Surcharge toutes les marques. Cause une douleur modérée au golémancien et triple la consommation d'énergie de chaque marque. Réutilisez la capacité pour arrêter la surcharge.</TM_Bridge_Sigilsurge.description>
+
+  <!-- EN: Sigil Surge -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <TM_Bridge_Sigilsurge.label>surcharge de sceau</TM_Bridge_Sigilsurge.label>
+
+  <!-- EN: Activating this ability causes all brands to invert their effects, granting bonuses to the caster instead of the branded. This ability causes moderate pain to the branded and bonuses to the caster for each brand they control. Use this ability again to stop draining. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Sigildrain.description>Inverse les effets de toutes les marques : les bonus vont au lanceur au lieu des personnes marquées. Cause une douleur modérée à celles-ci et accorde au lanceur des bonus pour chaque marque qu'il contrôle. Réutilisez la capacité pour arrêter le drain.</TM_Bridge_Sigildrain.description>
+
+  <!-- EN: Sigil Drain -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <TM_Bridge_Sigildrain.label>drain de sceau</TM_Bridge_Sigildrain.label>
+
+  <!-- EN: Enchants a wall with purpose allowing it to become semi-intelligent. The living wall will strike out at enemies within reach and will repair itself when damaged. The animated creature within the wall may travel to any adjacent section of wall and treats an entire connected section of wall as an extension of itself. A living wall will attempt to move to the closest wall segment of the closest enemy. The living wall cannot move between disconnected wall segments and may only move to another segment that is cardinal adjacent. A caster can only maintain a single living wall, regardless of the size of the wall it occupies. Multiple living wall's may occupy a single wall. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Livingwall.description>Enchante un mur, lui donne un but et le rend à demi intelligent. Le mur vivant frappe les ennemis à sa portée et se répare lorsqu'il est endommagé. La créature qui l'anime peut se déplacer dans toute section adjacente et considère l'ensemble du mur continu comme une extension d'elle-même. Elle tente de rejoindre la section la plus proche de l'ennemi le plus proche. Elle ne peut passer que d'une section à une autre qui la touche par un côté, jamais entre des murs séparés. Un lanceur ne peut maintenir qu'un seul mur vivant, quelle que soit la taille du mur occupé. Plusieurs murs vivants peuvent occuper un même mur.</TM_Bridge_Livingwall.description>
+
+  <!-- EN: Living Wall -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <TM_Bridge_Livingwall.label>mur vivant</TM_Bridge_Livingwall.label>
+
+  <!-- EN: Dispels the living wall. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Dispellivingwall.description>Dissipe le mur vivant.</TM_Bridge_Dispellivingwall.description>
+
+  <!-- EN: Dispel Living Wall -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 18) max=22 -->
+  <TM_Bridge_Dispellivingwall.label>dissiper le mur vivant</TM_Bridge_Dispellivingwall.label>
+
+</LanguageData>

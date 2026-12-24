@@ -1,0 +1,1336 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Enable Mana Currents, Aether Engineering & Crystals update (Aether Flow) -->
+  <!-- Contexte: utilisé dans : options du mod -->
+  <TM_EnableAetherFlow>TODO</TM_EnableAetherFlow>
+
+  <!-- EN: Master switch for the Mana Currents & Aether Engineering update. Turning this off completely disables planetary leylines, local 1:1 mana & miasma currents, sculpture mana emission, aether walls, pumps, conduits, reservoirs, crystallizers, the Mana Crucible, mortar shells, and hides their research and build/crafting menus. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <TM_EnableAetherFlowDesc>TODO</TM_EnableAetherFlowDesc>
+
+  <!-- EN: Physical 1:1 Cell Mana Depletion (mages consume ambient room mana when regenerating) -->
+  <!-- Contexte: utilisé dans : options du mod -->
+  <TM_HardcoreAetherConservation>TODO</TM_HardcoreAetherConservation>
+
+  <!-- EN: Standalone mana physics toggle (independent from AI Hard Mode). When off (default), room aether density scales mana regen smoothly without being consumed. When on, regenerating mana physically drains aether from the room down to 0% vacuum unless replenished by open air, Arcane Ducts, Aether Grates, Reservoirs, or magical sculptures. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <TM_HardcoreAetherConservationDesc>TODO</TM_HardcoreAetherConservationDesc>
+
+  <!-- EN: Local Aether viscosity (syrupy resistance): -->
+  <!-- Contexte: utilisé dans : options du mod -->
+  <TM_AetherViscosity>TODO</TM_AetherViscosity>
+
+  <!-- EN: Controls how thick and syrupy ambient mana currents feel. Higher viscosity makes mana move more slowly and linger longer inside rooms and vortexes. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <TM_AetherViscosityDesc>TODO</TM_AetherViscosityDesc>
+
+  <!-- EN: Local Aether density: {0}% (×{1} mana recovery) -->
+  <!-- Contexte: Infobulle | utilisé dans : infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AetherManaTooltipLine>TODO</TM_AetherManaTooltipLine>
+
+  <!-- EN: Local Aether flow: {0}% (×{1} arcane efficiency) -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AetherStructureInspect>TODO</TM_AetherStructureInspect>
+
+  <!-- EN: Toggle Mana Flow & Aether Impurity overlay.\n\nDisplays live 1:1 viscous mana density, animated currents, dissolved miasmas, and arcane duct/wall shielding. -->
+  <!-- Contexte: Infobulle | utilisé dans : options du mod -->
+  <TM_ToggleLocalManaFlowTooltip>TODO</TM_ToggleLocalManaFlowTooltip>
+
+  <!-- EN: Toggle Planetary Leylines & Aether Fronts overlay.\n\nDisplays planetary Leyline rivers, Confluence nodes, and moving Mana Surge, Drain, and Storm fronts (with 72h forecast if an Aether Astrolabe is active). -->
+  <!-- Contexte: Infobulle | utilisé dans : options du mod -->
+  <TM_ToggleWorldManaFlowTooltip>TODO</TM_ToggleWorldManaFlowTooltip>
+
+  <!-- EN: stagnant -->
+  <TM_AetherDir_Calm>TODO</TM_AetherDir_Calm>
+
+  <!-- EN: N -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <TM_AetherDir_N>N</TM_AetherDir_N>
+
+  <!-- EN: NE -->
+  <TM_AetherDir_NE>TODO</TM_AetherDir_NE>
+
+  <!-- EN: E -->
+  <!-- Auto (mémoire de traduction, autre mod : cain.mapexpander) : à relire -->
+  <TM_AetherDir_E>E</TM_AetherDir_E>
+
+  <!-- EN: SE -->
+  <TM_AetherDir_SE>TODO</TM_AetherDir_SE>
+
+  <!-- EN: S -->
+  <!-- Auto (mémoire de traduction, autre mod : cain.mapexpander) : à relire -->
+  <TM_AetherDir_S>S</TM_AetherDir_S>
+
+  <!-- EN: SW -->
+  <TM_AetherDir_SW>TODO</TM_AetherDir_SW>
+
+  <!-- EN: W -->
+  <TM_AetherDir_W>TODO</TM_AetherDir_W>
+
+  <!-- EN: NW -->
+  <TM_AetherDir_NW>TODO</TM_AetherDir_NW>
+
+  <!-- EN: Aether Currents · {0} (Ambient {1}%) -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~49 car. (EN: 36) max=49 -->
+  <TM_AetherOverlay_Header>TODO</TM_AetherOverlay_Header>
+
+  <!-- EN: Leyline Confluence -->
+  <TM_AetherTile_Confluence>TODO</TM_AetherTile_Confluence>
+
+  <!-- EN: Aether Calm -->
+  <TM_AetherTile_DeadZone>TODO</TM_AetherTile_DeadZone>
+
+  <!-- EN: Leyline Stream -->
+  <TM_AetherTile_Standard>TODO</TM_AetherTile_Standard>
+
+  <!-- EN: Flow & Density -->
+  <TM_AetherSubMode_Flow>TODO</TM_AetherSubMode_Flow>
+
+  <!-- EN: Impurities -->
+  <TM_AetherSubMode_Impurities>TODO</TM_AetherSubMode_Impurities>
+
+  <!-- EN: Ducts & Walls -->
+  <TM_AetherSubMode_Ducts>TODO</TM_AetherSubMode_Ducts>
+
+  <!-- EN: 0% Vacuum -->
+  <TM_AetherLegend_Vacuum>TODO</TM_AetherLegend_Vacuum>
+
+  <!-- EN: 100% Baseline -->
+  <TM_AetherLegend_Normal>TODO</TM_AetherLegend_Normal>
+
+  <!-- EN: 220%+ Surge -->
+  <TM_AetherLegend_Surge>TODO</TM_AetherLegend_Surge>
+
+  <!-- EN: Aether Shielded Barrier (0% permeability) -->
+  <TM_AetherCursor_SealedBarrier>TODO</TM_AetherCursor_SealedBarrier>
+
+  <!-- EN: Aether: {0}% (Anti-Magic Vacuum) -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AetherCursor_Vacuum>TODO</TM_AetherCursor_Vacuum>
+
+  <!-- EN: Aether: {0}% · Drift {1} c/s ({2}) -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_AetherCursor_DensityFlow>TODO</TM_AetherCursor_DensityFlow>
+
+  <!-- EN: Impurity: {0} ({1}%) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AetherCursor_Impurity>TODO</TM_AetherCursor_Impurity>
+
+  <!-- EN: Arcane Duct (superconducting channel) -->
+  <TM_AetherCursor_DuctActive>TODO</TM_AetherCursor_DuctActive>
+
+  <!-- EN: Aether Filter Grate (blocks harmful miasmas) -->
+  <TM_AetherCursor_FilterGrate>TODO</TM_AetherCursor_FilterGrate>
+
+  <!-- EN: Aether Filter Membrane (90% pure mana, blocks all impurities) -->
+  <TM_AetherCursor_FilterWall>TODO</TM_AetherCursor_FilterWall>
+
+  <!-- EN: Planetary Leylines & Aether Fronts -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <TM_AetherWorld_Title>TODO</TM_AetherWorld_Title>
+
+  <!-- EN: Ambient Aether: {0}% · Drift: {1} · Front: {2} -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_AetherWorld_TileReadout>TODO</TM_AetherWorld_TileReadout>
+
+  <!-- EN: Topography: {0} (Leyline resonance {1}%) -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~54 car. (EN: 40) max=54 -->
+  <TM_AetherWorld_LeylineStatus>TODO</TM_AetherWorld_LeylineStatus>
+
+  <!-- EN: Hover or select any planet tile to inspect Leyline strength and Aether Fronts. -->
+  <TM_AetherWorld_HoverHint>TODO</TM_AetherWorld_HoverHint>
+
+  <!-- EN: Forecast: +{0}h ahead (via {1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AetherWorld_ForecastSlider>TODO</TM_AetherWorld_ForecastSlider>
+
+  <!-- EN: Calm Stream -->
+  <TM_AetherFront_Calm>TODO</TM_AetherFront_Calm>
+
+  <!-- EN: Mana Surge Crest -->
+  <TM_AetherFront_Surge>TODO</TM_AetherFront_Surge>
+
+  <!-- EN: Mana Drain Hollow -->
+  <TM_AetherFront_Drain>TODO</TM_AetherFront_Drain>
+
+  <!-- EN: Arcane Cyclone -->
+  <TM_AetherFront_Storm>TODO</TM_AetherFront_Storm>
+
+  <!-- EN: Miasma Plume -->
+  <TM_AetherFront_Plume>TODO</TM_AetherFront_Plume>
+
+  <!-- EN: {0} forecast: an approaching {1} front will reach your colony within ~24 hours! -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AetherAstrolabeEarlyWarning>TODO</TM_AetherAstrolabeEarlyWarning>
+
+  <!-- EN: Aether resonance: +{0}%/s ambient mana emission -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AetherSculptureInspectPure>TODO</TM_AetherSculptureInspectPure>
+
+  <!-- EN: Aether resonance: +{0}%/s ambient mana & +{1}%/s purifying Anima Grace -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AetherSculptureInspectWithGrace>TODO</TM_AetherSculptureInspectWithGrace>
+
+  <!-- EN: Aether Valve Open -->
+  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
+  <TM_AetherGrate_ToggleOpen>TODO</TM_AetherGrate_ToggleOpen>
+
+  <!-- EN: Open or seal the Aether Filter Grate. When sealed, blocks 100% of mana and miasma currents just like an insulated anti-magic wall. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_AetherGrate_ToggleOpenDesc>TODO</TM_AetherGrate_ToggleOpenDesc>
+
+  <!-- EN: Purify Harmful Miasmas -->
+  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
+  <TM_AetherGrate_ToggleFilter>TODO</TM_AetherGrate_ToggleFilter>
+
+  <!-- EN: When enabled, crystalline wards block Necrotic Miasma, Wild Aether, and Void Haze while allowing pure mana and Anima Grace to flow into your sanctum. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_AetherGrate_ToggleFilterDesc>TODO</TM_AetherGrate_ToggleFilterDesc>
+
+  <!-- EN: Valve: Open -->
+  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : texte d'inspection -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.rimatomics) : à relire -->
+  <TM_AetherGrate_StatusOpen>Vanne : ouverte</TM_AetherGrate_StatusOpen>
+
+  <!-- EN: Valve: Sealed (0%) -->
+  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : texte d'inspection -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <TM_AetherGrate_StatusClosed>TODO</TM_AetherGrate_StatusClosed>
+
+  <!-- EN: Miasma Filter: Active -->
+  <!-- Contexte: utilisé dans : texte d'inspection -->
+  <TM_AetherGrate_FilterOn>TODO</TM_AetherGrate_FilterOn>
+
+  <!-- EN: Miasma Filter: Bypassed -->
+  <!-- Contexte: utilisé dans : texte d'inspection -->
+  <TM_AetherGrate_FilterOff>TODO</TM_AetherGrate_FilterOff>
+
+  <!-- EN: Mode: Pressurize Forward -->
+  <!-- Contexte: utilisé dans : texte d'inspection, bouton de commande (gizmo) -->
+  <TM_AetherPump_ModePressurize>TODO</TM_AetherPump_ModePressurize>
+
+  <!-- EN: Mode: Anti-Magic Vacuum -->
+  <!-- Contexte: utilisé dans : texte d'inspection, bouton de commande (gizmo) -->
+  <TM_AetherPump_ModeVacuum>TODO</TM_AetherPump_ModeVacuum>
+
+  <!-- EN: Switch between Pressurize Forward (pumping dense mana into a sanctum or Arcane Duct up to 245%) and Anti-Magic Vacuum (evacuating all mana behind the pump down to 0% silence). -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_AetherPump_ModeDesc>TODO</TM_AetherPump_ModeDesc>
+
+  <!-- EN: {0} · Intake: {1}% -> Output: {2}% -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_AetherPump_Inspect>TODO</TM_AetherPump_Inspect>
+
+  <!-- EN: Mode: Auto-Buffer -->
+  <!-- Contexte: utilisé dans : texte d'inspection, bouton de commande (gizmo) -->
+  <TM_AetherReservoir_ModeBuffer>TODO</TM_AetherReservoir_ModeBuffer>
+
+  <!-- EN: Mode: Siphon & Capture -->
+  <!-- Contexte: utilisé dans : texte d'inspection, bouton de commande (gizmo) -->
+  <TM_AetherReservoir_ModeSiphon>TODO</TM_AetherReservoir_ModeSiphon>
+
+  <!-- EN: Mode: Vent & Release -->
+  <!-- Contexte: utilisé dans : texte d'inspection, bouton de commande (gizmo) -->
+  <TM_AetherReservoir_ModeVent>TODO</TM_AetherReservoir_ModeVent>
+
+  <!-- EN: Cycle reservoir mode:\n• Auto-Buffer: stores surplus mana during Surges (>130%) and releases it during Drains (<88%).\n• Siphon & Capture: actively draws ambient mana and captures dissolved miasmas.\n• Vent & Release: floods surrounding cells with stored mana and captured miasma. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_AetherReservoir_ModeDesc>TODO</TM_AetherReservoir_ModeDesc>
+
+  <!-- EN: Stored Aether: {0} / {1} ({2}%) · {3} -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <TM_AetherReservoir_Inspect>TODO</TM_AetherReservoir_Inspect>
+
+  <!-- EN: Captured essence: {0} ({1} u) -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AetherReservoir_ImpurityInspect>TODO</TM_AetherReservoir_ImpurityInspect>
+
+  <!-- EN: Ambient Aether: {0}% · +24h: {1}% ({2}) · +48h: {3}% ({4}) -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} -->
+  <TM_AetherAstrolabe_Inspect>TODO</TM_AetherAstrolabe_Inspect>
+
+  <!-- EN: Any (mana & miasmas) -->
+  <TM_AetherFilter_Any>TODO</TM_AetherFilter_Any>
+
+  <!-- EN: Pure mana only -->
+  <TM_AetherFilter_PureMana>TODO</TM_AetherFilter_PureMana>
+
+  <!-- EN: All impurities (air scrub) -->
+  <TM_AetherFilter_AllImpurities>TODO</TM_AetherFilter_AllImpurities>
+
+  <!-- EN: Necrotic miasma -->
+  <TM_AetherFilter_Necrotic>TODO</TM_AetherFilter_Necrotic>
+
+  <!-- EN: Wild aether -->
+  <TM_AetherFilter_Wild>TODO</TM_AetherFilter_Wild>
+
+  <!-- EN: Anima grace -->
+  <TM_AetherFilter_Anima>TODO</TM_AetherFilter_Anima>
+
+  <!-- EN: Void haze -->
+  <TM_AetherFilter_Void>TODO</TM_AetherFilter_Void>
+
+  <!-- EN: Pure Mana -->
+  <!-- Contexte: utilisé dans : texte d'inspection -->
+  <TM_AetherFluid_PureMana>TODO</TM_AetherFluid_PureMana>
+
+  <!-- EN: Intake: {0} -->
+  <!-- Contexte: Texte de bouton - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <TM_AetherPump_FilterBtn>TODO</TM_AetherPump_FilterBtn>
+
+  <!-- EN: Choose which mana or miasma fraction this pump extracts from the surrounding air and pushes into connected Aether Conduits. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_AetherPump_FilterDesc>TODO</TM_AetherPump_FilterDesc>
+
+  <!-- EN: Intake: {0} · Flow: {1}/s ({2} pipe nodes) -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_AetherPump_PipedInspect>TODO</TM_AetherPump_PipedInspect>
+
+  <!-- EN: Selected fraction: {0} -->
+  <!-- Contexte: utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AetherPump_FilterLine>TODO</TM_AetherPump_FilterLine>
+
+  <!-- EN: Valve closed -->
+  <!-- Contexte: utilisé dans : texte d'inspection -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <TM_AetherOutlet_Closed>Vanne fermée</TM_AetherOutlet_Closed>
+
+  <!-- EN: Valve open · Discharging: {0} ({1}/s) -->
+  <!-- Contexte: utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AetherOutlet_Active>TODO</TM_AetherOutlet_Active>
+
+  <!-- EN: Valve open · Connected to conduit (idle) -->
+  <!-- Contexte: utilisé dans : texte d'inspection -->
+  <TM_AetherOutlet_IdleConnected>TODO</TM_AetherOutlet_IdleConnected>
+
+  <!-- EN: Not connected to an Aether Conduit -->
+  <!-- Contexte: utilisé dans : texte d'inspection -->
+  <TM_AetherOutlet_NoPipe>TODO</TM_AetherOutlet_NoPipe>
+
+  <!-- EN: Restrict which mana or miasma fraction this reservoir accepts from connected Aether Conduits. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_AetherReservoir_FilterDesc>TODO</TM_AetherReservoir_FilterDesc>
+
+  <!-- EN: Flush tank -->
+  <!-- Contexte: Texte de bouton - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <TM_AetherReservoir_PurgeBtn>TODO</TM_AetherReservoir_PurgeBtn>
+
+  <!-- EN: Discard stored fluid so the reservoir can accept a different mana or miasma fraction. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_AetherReservoir_PurgeDesc>TODO</TM_AetherReservoir_PurgeDesc>
+
+  <!-- EN: Filter: {0} -->
+  <!-- Contexte: Texte de bouton - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <TM_AetherCrystallizer_FilterBtn>Filtre : {0}</TM_AetherCrystallizer_FilterBtn>
+
+  <!-- EN: Choose which incoming mana or miasma fraction this crystallizer condenses into solid crystals. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_AetherCrystallizer_FilterDesc>TODO</TM_AetherCrystallizer_FilterDesc>
+
+  <!-- EN: Reset chamber -->
+  <!-- Contexte: Texte de bouton - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_AetherCrystallizer_PurgeBtn>TODO</TM_AetherCrystallizer_PurgeBtn>
+
+  <!-- EN: Clear the partial condensation batch so another fluid type can enter. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_AetherCrystallizer_PurgeDesc>TODO</TM_AetherCrystallizer_PurgeDesc>
+
+  <!-- EN: Awaiting fluid from conduit · Filter: {0} -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AetherCrystallizer_InspectEmpty>TODO</TM_AetherCrystallizer_InspectEmpty>
+
+  <!-- EN: Condensing {0}: {1}% ({2}/{3}) · Filter: {4} -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} -->
+  <TM_AetherCrystallizer_InspectProgress>TODO</TM_AetherCrystallizer_InspectProgress>
+
+  <!-- EN: Forming {0} crystal: {1}% ({2}h left) · Filter: {3} -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <TM_AetherCrystallizer_InspectForming>TODO</TM_AetherCrystallizer_InspectForming>
+
+  <!-- EN: Pure Crystal (+300% speed) -->
+  <TM_CrucibleFuel_Pure>TODO</TM_CrucibleFuel_Pure>
+
+  <!-- EN: Anima Crystal (+180% & comfort) -->
+  <TM_CrucibleFuel_Anima>TODO</TM_CrucibleFuel_Anima>
+
+  <!-- EN: Wild Crystal (+400% overclock) -->
+  <TM_CrucibleFuel_Wild>TODO</TM_CrucibleFuel_Wild>
+
+  <!-- EN: Necrotic Crystal (+350% & undead) -->
+  <TM_CrucibleFuel_Necrotic>TODO</TM_CrucibleFuel_Necrotic>
+
+  <!-- EN: Void Crystal (+300% & circles) -->
+  <TM_CrucibleFuel_Void>TODO</TM_CrucibleFuel_Void>
+
+  <!-- EN: Fuel: {0} -->
+  <!-- Contexte: Texte de bouton - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <TM_ManaCrucible_FuelBtn>Carburant : {0}</TM_ManaCrucible_FuelBtn>
+
+  <!-- EN: Select which crystal type colonists load into this Mana Crucible. Switching fuel safely ejects any whole mismatched crystals. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_ManaCrucible_FuelDesc>TODO</TM_ManaCrucible_FuelDesc>
+
+  <!-- EN: Out of crystal fuel · Selected: {0} -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_ManaCrucible_InspectIdle>TODO</TM_ManaCrucible_InspectIdle>
+
+  <!-- EN: Active: {0} · Work speed: +{1}% · Remaining: {2} d -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_ManaCrucible_InspectActive>TODO</TM_ManaCrucible_InspectActive>
+
+  <!-- EN: Combat ability cooldown multiplier: -->
+  <!-- Contexte: utilisé dans : options du mod -->
+  <TM_CombatCooldown>TODO</TM_CombatCooldown>
+
+  <!-- EN: Scales cooldowns of all active combat spells and martial maneuvers (and synchronizes enemy AI combat casting cadence) without altering strategic rituals, crafting, global travel, or toggle stances. Default: 50%. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <TM_CombatCooldownDesc>TODO</TM_CombatCooldownDesc>
+
+  <!-- EN: Silenced by disruptive Aether Resonance — cannot weave spells! -->
+  <TM_AetherMutedCannotCast>TODO</TM_AetherMutedCannotCast>
+
+  <!-- EN: Local Aether depleted ({0}%) — step into fresh mana current to cast heavy spells -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AetherVacuumBlocksHeavySpell>TODO</TM_AetherVacuumBlocksHeavySpell>
+
+  <!-- EN: Aether pocket depleted ({0}%)! -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_Mote_AetherStarved>TODO</TM_Mote_AetherStarved>
+
+  <!-- EN: Aether Silenced! -->
+  <TM_Mote_AetherSilenced>TODO</TM_Mote_AetherSilenced>
+
+  <!-- EN: Aether Belt -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <TM_AetherBelt_GizmoTitle>TODO</TM_AetherBelt_GizmoTitle>
+
+  <!-- EN: Active crystal module: {0} ({1} charges left).\n\nClick to switch or load another Mana/Miasma Crystal (Pure = 110-HP shooting barrier, Wild = weapon overclock & pocket detonation, Necrotic/Void = Inquisitor mana-burn & spell silence on hit, Anima = field bio-regenerator).\n\nExclusively usable by non-gifted combatants (no magic/might class). -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~448 car. (EN: 343) max=448 -->
+  <TM_AetherBelt_GizmoDesc>TODO</TM_AetherBelt_GizmoDesc>
+
+  <!-- EN: Load crystal mode: {0} -->
+  <!-- Contexte: Option / entrée de menu | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AetherBelt_LoadModeOption>TODO</TM_AetherBelt_LoadModeOption>
+
+  <!-- EN: Aura interference (non-gifted pawns only) -->
+  <!-- Contexte: utilisé dans : texte d'inspection, bouton de commande (gizmo) -->
+  <TM_AetherBelt_BlockedGifted>TODO</TM_AetherBelt_BlockedGifted>
+
+  <!-- EN: Module: {0} · Crystal charge: {1} · Barrier: {2}% -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_AetherBelt_Inspect>TODO</TM_AetherBelt_Inspect>
+
+  <!-- EN: Anti-magic dome offline (unpowered) -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <TM_AetherSuppressor_InspectOffline>TODO</TM_AetherSuppressor_InspectOffline>
+
+  <!-- EN: Anti-magic vacuum dome active ({0}m) · Draining {1} aether/step -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AetherSuppressor_InspectActive>TODO</TM_AetherSuppressor_InspectActive>
+
+  <!-- EN: Beam feed: {0} · Pressurized buffer: {1} / {2} -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_AetherTurret_Inspect>TODO</TM_AetherTurret_Inspect>
+
+  <!-- EN: Auto-show Mana Flow overlay while building Aether structures -->
+  <!-- Contexte: utilisé dans : options du mod -->
+  <TM_AutoShowAetherOnBuild>TODO</TM_AutoShowAetherOnBuild>
+
+  <!-- EN: Automatically previews Mana Flow when placing Aether walls, pipes, and structures. You can still toggle the overlay off or on mid-construction using the bottom-right Mana Flow icon, the overlay hotkey, or the [Hide Flow] button on the top-right legend card. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <!-- Conserver tels quels : [Hide Flow] -->
+  <TM_AutoShowAetherOnBuildDesc>TODO</TM_AutoShowAetherOnBuildDesc>
+
+  <!-- EN: Hide Flow -->
+  <TM_AetherBuild_HideFlow>TODO</TM_AetherBuild_HideFlow>
+
+  <!-- EN: Show Mana Flow -->
+  <TM_AetherBuild_ShowFlow>TODO</TM_AetherBuild_ShowFlow>
+
+  <!-- EN: Colorblind-safe Aether Flow palette & hazard patterns -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue, options du mod -->
+  <TM_AetherColorblindPalette>TODO</TM_AetherColorblindPalette>
+
+  <!-- EN: Switches both Planetary and Local Mana Flow overlays to a high-contrast Cividis / Okabe-Ito colorblind-safe ramp (Deep Navy -> Sky Blue -> Ivory Yellow) with dashed streamline pulses and diagonal/cross-hatched shader patterns for harmful miasmas. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : fenêtre/dialogue, options du mod -->
+  <TM_AetherColorblindPaletteDesc>TODO</TM_AetherColorblindPaletteDesc>
+
+  <!-- EN: CB -->
+  <!-- Contexte: Texte de bouton - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <TM_AetherBtn_CB>TODO</TM_AetherBtn_CB>
+
+  <!-- EN: Beneficial -->
+  <TM_AetherNature_Beneficial>TODO</TM_AetherNature_Beneficial>
+
+  <!-- EN: Volatile -->
+  <TM_AetherNature_Volatile>TODO</TM_AetherNature_Volatile>
+
+  <!-- EN: Harmful · Filterable -->
+  <TM_AetherNature_Harmful>TODO</TM_AetherNature_Harmful>
+
+  <!-- EN: Cyclone -->
+  <TM_AetherBadge_Storm>TODO</TM_AetherBadge_Storm>
+
+  <!-- EN: Surge -->
+  <!-- Auto (mémoire de traduction, autre mod : astryl.psycasts) : à relire -->
+  <TM_AetherBadge_Surge>Déferlement</TM_AetherBadge_Surge>
+
+  <!-- EN: Drain -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <TM_AetherBadge_Drain>Drainer</TM_AetherBadge_Drain>
+
+  <!-- EN: {0} — Temporary moving Aether front (drifts along leylines, dissipates in ~{1}). -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AetherWorld_MarkerTooltip>TODO</TM_AetherWorld_MarkerTooltip>
+
+  <!-- EN: temporary -->
+  <TM_AetherFront_MovingTag>TODO</TM_AetherFront_MovingTag>
+
+  <!-- EN: Essence: {0} ({1}%) — {2} -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_AetherWorld_EssenceReadout>TODO</TM_AetherWorld_EssenceReadout>
+
+  <!-- EN: Essence: Pure Mana (Clean) -->
+  <TM_AetherWorld_PureEssence>TODO</TM_AetherWorld_PureEssence>
+
+  <!-- EN: Automation -->
+  <!-- Contexte: Texte de bouton - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <TM_AetherAuto_Btn>TODO</TM_AetherAuto_Btn>
+
+  <!-- EN: {0} — Automation Thresholds -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête | utilisé dans : fenêtre/dialogue -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <TM_AetherAuto_Title>TODO</TM_AetherAuto_Title>
+
+  <!-- EN: Copy threshold and automation settings from this Aether device. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_AetherAuto_CopyDesc>TODO</TM_AetherAuto_CopyDesc>
+
+  <!-- EN: Paste copied threshold and automation settings onto this Aether device. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_AetherAuto_PasteDesc>TODO</TM_AetherAuto_PasteDesc>
+
+  <!-- EN: Safe Presets (200% / 20%) -->
+  <!-- Contexte: Texte de bouton - très court | utilisé dans : fenêtre/dialogue -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <TM_AetherAuto_SafePresetsBtn>TODO</TM_AetherAuto_SafePresetsBtn>
+
+  <!-- EN: Disable All Limits -->
+  <!-- Contexte: Texte de bouton - très court | utilisé dans : fenêtre/dialogue -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <TM_AetherAuto_DisableAllBtn>TODO</TM_AetherAuto_DisableAllBtn>
+
+  <!-- EN: STANDBY / PAUSED -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_AetherAuto_BadgeStandby>TODO</TM_AetherAuto_BadgeStandby>
+
+  <!-- EN: ACTIVE -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Auto (mémoire de traduction, autre mod : chibi.shipholoai) : à relire -->
+  <TM_AetherAuto_BadgeActive>ACTIVE</TM_AetherAuto_BadgeActive>
+
+  <!-- EN: Local sensor — Density: {0}% · Impurities: {1}% -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AetherAuto_SensorLine>TODO</TM_AetherAuto_SensorLine>
+
+  <!-- EN: Configure start/stop thresholds for impurity scrubbing (10% standby power), minimum intake mana reserve, and maximum output density. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_AetherPump_AutoDesc>TODO</TM_AetherPump_AutoDesc>
+
+  <!-- EN: Standby (10% power): impurities {0}% < trigger {1}% -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AetherPump_StandbyImpurity>TODO</TM_AetherPump_StandbyImpurity>
+
+  <!-- EN: Standby (10% power): holding {0}% intake mana reserve -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AetherPump_StandbyReserve>TODO</TM_AetherPump_StandbyReserve>
+
+  <!-- EN: Standby (10% power): output reached {0}% pressure cap -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AetherPump_StandbyMaxOutput>TODO</TM_AetherPump_StandbyMaxOutput>
+
+  <!-- EN: Standby (10% power): downstream network full or capped -->
+  <TM_AetherPump_StandbyDownstream>TODO</TM_AetherPump_StandbyDownstream>
+
+  <!-- EN: Smart impurity scrubber sensor (10% standby wattage) -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_AetherPump_AutoImpToggle>TODO</TM_AetherPump_AutoImpToggle>
+
+  <!-- EN: Automatically turns the pump on when room impurities reach the trigger threshold and drops to 10% sensor power once scrubbed clean. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_AetherPump_AutoImpToggleTip>TODO</TM_AetherPump_AutoImpToggleTip>
+
+  <!-- EN: Start scrubbing when impurities reach: >= {0}% -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AetherPump_ImpStartSlider>TODO</TM_AetherPump_ImpStartSlider>
+
+  <!-- EN: Enter 10% power standby when scrubbed below: <= {0}% -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AetherPump_ImpStopSlider>TODO</TM_AetherPump_ImpStopSlider>
+
+  <!-- EN: Minimum pure mana reserve on intake: Off (0%) -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_AetherPump_IntakeReserveOff>TODO</TM_AetherPump_IntakeReserveOff>
+
+  <!-- EN: Do not drain room pure mana below: {0}% (resumes at {1}%) -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AetherPump_IntakeReserveSlider>TODO</TM_AetherPump_IntakeReserveSlider>
+
+  <!-- EN: Limit maximum pure mana density on output -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_AetherPump_OutCapToggle>TODO</TM_AetherPump_OutCapToggle>
+
+  <!-- EN: Stops pressurizing the target room before causing Arcane Overload (215%). -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_AetherPump_OutCapToggleTip>TODO</TM_AetherPump_OutCapToggleTip>
+
+  <!-- EN: Stop pumping output above: {0}% (resumes at <= {1}%) -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AetherPump_OutCapSlider>TODO</TM_AetherPump_OutCapSlider>
+
+  <!-- EN: Configure maximum room mana pressure and impurity concentration limits for this Pump Outlet. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_AetherOutlet_AutoDesc>TODO</TM_AetherOutlet_AutoDesc>
+
+  <!-- EN: Pressure cutoff holding: room >= {0}% (resumes at <= {1}%) -->
+  <!-- Contexte: utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AetherOutlet_PausedDensity>TODO</TM_AetherOutlet_PausedDensity>
+
+  <!-- EN: Impurity cutoff holding: room >= {0}% (resumes at <= {1}%) -->
+  <!-- Contexte: utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AetherOutlet_PausedImpurity>TODO</TM_AetherOutlet_PausedImpurity>
+
+  <!-- EN: Limit room pure mana density (prevents Arcane Overload) -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_AetherOutlet_RhoCapToggle>TODO</TM_AetherOutlet_RhoCapToggle>
+
+  <!-- EN: Automatically throttles pure mana discharge when the room reaches the target density. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_AetherOutlet_RhoCapToggleTip>TODO</TM_AetherOutlet_RhoCapToggleTip>
+
+  <!-- EN: Max room mana density: {0}% (resumes at <= {1}%) -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AetherOutlet_RhoCapSlider>TODO</TM_AetherOutlet_RhoCapSlider>
+
+  <!-- EN: Limit discharged impurity concentration -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_AetherOutlet_ImpCapToggle>TODO</TM_AetherOutlet_ImpCapToggle>
+
+  <!-- EN: Leave off for outdoor exhaust chimneys; enable to maintain a fixed concentration inside enclosed chambers. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_AetherOutlet_ImpCapToggleTip>TODO</TM_AetherOutlet_ImpCapToggleTip>
+
+  <!-- EN: Max room impurity concentration: {0}% (resumes at <= {1}%) -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AetherOutlet_ImpCapSlider>TODO</TM_AetherOutlet_ImpCapSlider>
+
+  <!-- EN: Eco: active craft -->
+  <!-- Contexte: Texte de bouton - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <TM_ManaCrucible_EcoBtn>TODO</TM_ManaCrucible_EcoBtn>
+
+  <!-- EN: Eco mode: burn crystal only while colonists craft nearby -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_ManaCrucible_EcoToggle>TODO</TM_ManaCrucible_EcoToggle>
+
+  <!-- EN: Automatically pauses crystal fuel consumption and miasma exhaust whenever no crafter is actively working at any linked workbench within radius. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : fenêtre/dialogue, bouton de commande (gizmo) -->
+  <TM_ManaCrucible_EcoDesc>TODO</TM_ManaCrucible_EcoDesc>
+
+  <!-- EN: Configure safety auto-pause cutoffs for workshop miasma buildup, total mana density, and active-crafter eco mode. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_ManaCrucible_AutoDesc>TODO</TM_ManaCrucible_AutoDesc>
+
+  <!-- EN: Auto-paused (miasma >= {0}%, resumes <= {1}%) · Fuel: {2} d -->
+  <!-- Contexte: utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_ManaCrucible_PausedImpurity>TODO</TM_ManaCrucible_PausedImpurity>
+
+  <!-- EN: Auto-paused (density >= {0}%, resumes <= {1}%) · Fuel: {2} d -->
+  <!-- Contexte: utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_ManaCrucible_PausedDensity>TODO</TM_ManaCrucible_PausedDensity>
+
+  <!-- EN: Eco standby ({0}, +{1}% ready) · Fuel preserved: {2} d -->
+  <!-- Contexte: utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_ManaCrucible_WaitingCrafter>TODO</TM_ManaCrucible_WaitingCrafter>
+
+  <!-- EN: Auto-pause before harmful workshop miasma overload -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_ManaCrucible_ImpCutoffToggle>TODO</TM_ManaCrucible_ImpCutoffToggle>
+
+  <!-- EN: Freezes crystal consumption and exhaust when Wild Aether, Necrotic Miasma, or Void Haze reaches the limit, resuming once pumps ventilate by 5%. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_ManaCrucible_ImpCutoffToggleTip>TODO</TM_ManaCrucible_ImpCutoffToggleTip>
+
+  <!-- EN: Pause combustion at miasma: >= {0}% (resumes <= {1}%) -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_ManaCrucible_ImpCutoffSlider>TODO</TM_ManaCrucible_ImpCutoffSlider>
+
+  <!-- EN: Auto-pause before room mana density overload -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_ManaCrucible_RhoCutoffToggle>TODO</TM_ManaCrucible_RhoCutoffToggle>
+
+  <!-- EN: Freezes crystal consumption before ambient room density exceeds 215% (Arcane Overload). -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_ManaCrucible_RhoCutoffToggleTip>TODO</TM_ManaCrucible_RhoCutoffToggleTip>
+
+  <!-- EN: Pause combustion at density: >= {0}% (resumes <= {1}%) -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_ManaCrucible_RhoCutoffSlider>TODO</TM_ManaCrucible_RhoCutoffSlider>
+
+  <!-- EN: Aether Flow: {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <TM_AmbientHd_LabelFormat>TODO</TM_AmbientHd_LabelFormat>
+
+  <!-- EN: Aether Vacuum -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_AmbientHd_StateVacuum>TODO</TM_AmbientHd_StateVacuum>
+
+  <!-- EN: Thin Mana -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <TM_AmbientHd_StateThin>TODO</TM_AmbientHd_StateThin>
+
+  <!-- EN: Dense Mana -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <TM_AmbientHd_StateDense>TODO</TM_AmbientHd_StateDense>
+
+  <!-- EN: Pure Mana -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <TM_AmbientHd_StatePure>TODO</TM_AmbientHd_StatePure>
+
+  <!-- EN: Overload! -->
+  <TM_AmbientHd_ShortOverload>TODO</TM_AmbientHd_ShortOverload>
+
+  <!-- EN: MP {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AmbientHd_ShortRegen>TODO</TM_AmbientHd_ShortRegen>
+
+  <!-- EN: Pwr +{0}% -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AmbientHd_ShortPower>TODO</TM_AmbientHd_ShortPower>
+
+  <!-- EN: Mending -->
+  <TM_AmbientHd_ShortUndeadMend>TODO</TM_AmbientHd_ShortUndeadMend>
+
+  <!-- EN: Heal +{0}% -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AmbientHd_ShortHeal>TODO</TM_AmbientHd_ShortHeal>
+
+  <!-- EN: Work {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AmbientHd_ShortWork>TODO</TM_AmbientHd_ShortWork>
+
+  <!-- EN: Stress {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AmbientHd_ShortStress>TODO</TM_AmbientHd_ShortStress>
+
+  <!-- EN: Shielded -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <TM_AmbientHd_ShortProtected>Protégé</TM_AmbientHd_ShortProtected>
+
+  <!-- EN: Local cell mana: {0}% · Flow: {1} c/s ({2}) -->
+  <!-- Contexte: En-tête de section | utilisé dans : infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Limite: ~58 car. (EN: 43) max=58 -->
+  <TM_AmbientHd_TipCellHeader>TODO</TM_AmbientHd_TipCellHeader>
+
+  <!-- EN: Dissolved mana essences: -->
+  <!-- Contexte: En-tête de section | utilisé dans : infobulle -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <TM_AmbientHd_TipEssencesHeader>TODO</TM_AmbientHd_TipEssencesHeader>
+
+  <!-- EN: Dissolved essences: Pure Mana (no impurities) -->
+  <!-- Contexte: utilisé dans : infobulle -->
+  <TM_AmbientHd_TipPureOnly>TODO</TM_AmbientHd_TipPureOnly>
+
+  <!-- EN: Current influence on this pawn: -->
+  <!-- Contexte: En-tête de section | utilisé dans : infobulle -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <TM_AmbientHd_TipEffectsHeader>TODO</TM_AmbientHd_TipEffectsHeader>
+
+  <!-- EN: Mana recovery: x{0} ({1}{2}%) -->
+  <!-- Contexte: utilisé dans : infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_AmbientHd_EffManaRegen>TODO</TM_AmbientHd_EffManaRegen>
+
+  <!-- EN: Spell power: +{0}% -->
+  <!-- Contexte: utilisé dans : infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AmbientHd_EffSpellPower>TODO</TM_AmbientHd_EffSpellPower>
+
+  <!-- EN: Spell mana cost: {0} · Cast time: {1} -->
+  <!-- Contexte: utilisé dans : infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AmbientHd_EffCastCostWarmup>TODO</TM_AmbientHd_EffCastCostWarmup>
+
+  <!-- EN: Necrotic wound mending: +{0} HP / 3s -->
+  <!-- Contexte: utilisé dans : infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AmbientHd_EffUndeadHeal>TODO</TM_AmbientHd_EffUndeadHeal>
+
+  <!-- EN: Global work speed: {0} -->
+  <!-- Contexte: utilisé dans : infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AmbientHd_EffWorkSpeed>TODO</TM_AmbientHd_EffWorkSpeed>
+
+  <!-- EN: Natural healing: +{0}% · Immunity gain: +{1}% -->
+  <!-- Contexte: utilisé dans : infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AmbientHd_EffAnimaHealing>TODO</TM_AmbientHd_EffAnimaHealing>
+
+  <!-- EN: Mental break threshold: {0} -->
+  <!-- Contexte: utilisé dans : infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AmbientHd_EffMentalBreak>TODO</TM_AmbientHd_EffMentalBreak>
+
+  <!-- EN: Anti-magic vacuum (<20%): grants Antimagic Clarity -->
+  <!-- Contexte: utilisé dans : infobulle -->
+  <TM_AmbientHd_EffVacuumClarity>TODO</TM_AmbientHd_EffVacuumClarity>
+
+  <!-- EN: Anti-magic sanctuary (<18%): soothes Mana Allergy -->
+  <!-- Contexte: utilisé dans : infobulle -->
+  <TM_AmbientHd_EffAllergyRelief>TODO</TM_AmbientHd_EffAllergyRelief>
+
+  <!-- EN: Balanced ambient pressure (no active strain or penalty) -->
+  <!-- Contexte: utilisé dans : infobulle -->
+  <TM_AmbientHd_EffNeutral>TODO</TM_AmbientHd_EffNeutral>
+
+  <!-- EN: Anima Belt -->
+  <!-- Contexte: utilisé dans : infobulle -->
+  <TM_AmbientHd_ProtBelt>TODO</TM_AmbientHd_ProtBelt>
+
+  <!-- EN: Antimagic Clarity -->
+  <!-- Contexte: utilisé dans : infobulle -->
+  <TM_AmbientHd_ProtClarity>TODO</TM_AmbientHd_ProtClarity>
+
+  <!-- EN: Runes (-{0}% overload) -->
+  <!-- Contexte: utilisé dans : infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AmbientHd_ProtRunes>TODO</TM_AmbientHd_ProtRunes>
+
+  <!-- EN: Active protection: {0} -->
+  <!-- Contexte: utilisé dans : infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AmbientHd_ProtLine>TODO</TM_AmbientHd_ProtLine>
+
+  <!-- EN: Overload thresholds — Density: >{0}% · Wild Aether: >25% -->
+  <!-- Contexte: utilisé dans : infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AmbientHd_TipSafetyLimits>TODO</TM_AmbientHd_TipSafetyLimits>
+
+  <!-- EN: Ambient Aether Flow -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <TM_AmbientHd_StatPartLabel>TODO</TM_AmbientHd_StatPartLabel>
+
+  <!-- EN: Mana dissipation (poor mana <50%): -{0}% of base recovery -->
+  <!-- Contexte: utilisé dans : infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AetherEco_ManaDrain>TODO</TM_AetherEco_ManaDrain>
+
+  <!-- EN: Void contamination: absorbing mana inflicts Aether Silence! -->
+  <!-- Contexte: utilisé dans : infobulle -->
+  <TM_AetherEco_VoidMuteWarn>TODO</TM_AetherEco_VoidMuteWarn>
+
+  <!-- EN: Ambient Aether siphon ({0}% mana): covers {1}% of movement upkeep (125%+ sustains perpetual activity) -->
+  <!-- Contexte: Infobulle | utilisé dans : infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AetherEco_GolemSiphonTip>TODO</TM_AetherEco_GolemSiphonTip>
+
+  <!-- EN: Harvest crystals (lossy) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <TM_WildManaBloom_HarvestLabel>TODO</TM_WildManaBloom_HarvestLabel>
+
+  <!-- EN: Order a colonist to crack and harvest this crystal bloom by hand. Once grown to Stage 2+ (15%+), recovers condensed Wild and Impurity Mana Crystals (up to 6 at Stage 5), while ~{0}% of stored energy and any uncondensed remainder vent back into the surrounding air. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_WildManaBloom_HarvestDesc>TODO</TM_WildManaBloom_HarvestDesc>
+
+  <!-- EN: Stored aether: {0} / {1} u ({2} · Stage {3}/5) -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <TM_WildManaBloom_InspectCharge>TODO</TM_WildManaBloom_InspectCharge>
+
+  <!-- EN: Outer crust: {0} · Core: Wild Aether ({1} u) -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_WildManaBloom_InspectLayered>TODO</TM_WildManaBloom_InspectLayered>
+
+  <!-- EN: Core: Pure Wild Aether ({0} u · no impurity crust) -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_WildManaBloom_InspectPureWild>TODO</TM_WildManaBloom_InspectPureWild>
+
+  <!-- EN: Void Haze ({0} u) -->
+  <!-- Contexte: utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_WildManaBloom_CrustVoid>TODO</TM_WildManaBloom_CrustVoid>
+
+  <!-- EN: Necrotic Miasma ({0} u) -->
+  <!-- Contexte: utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_WildManaBloom_CrustNecrotic>TODO</TM_WildManaBloom_CrustNecrotic>
+
+  <!-- EN: Anima Grace ({0} u) -->
+  <!-- Contexte: utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_WildManaBloom_CrustAnima>TODO</TM_WildManaBloom_CrustAnima>
+
+  <!-- EN: Crystallizing (ambient > 200%): absorbing excess mana & impurities -->
+  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : texte d'inspection -->
+  <!-- Limite: ~88 car. (EN: 66) max=88 -->
+  <TM_WildManaBloom_StateGrowing>TODO</TM_WildManaBloom_StateGrowing>
+
+  <!-- EN: Stable equilibrium (ambient 50%–200%) -->
+  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : texte d'inspection -->
+  <!-- Limite: ~51 car. (EN: 37) max=51 -->
+  <TM_WildManaBloom_StateDormant>TODO</TM_WildManaBloom_StateDormant>
+
+  <!-- EN: Sublimating (< 50%): releasing outer unpleasant impurity crust first -->
+  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : texte d'inspection -->
+  <!-- Limite: ~91 car. (EN: 68) max=91 -->
+  <TM_WildManaBloom_StateDissolvingCrust>TODO</TM_WildManaBloom_StateDissolvingCrust>
+
+  <!-- EN: Sublimating (< 50%): releasing outer Anima crust -->
+  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : texte d'inspection -->
+  <!-- Limite: ~65 car. (EN: 48) max=65 -->
+  <TM_WildManaBloom_StateDissolvingAnima>TODO</TM_WildManaBloom_StateDissolvingAnima>
+
+  <!-- EN: Sublimating (< 50%): returning inner Wild Aether core to field -->
+  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : texte d'inspection -->
+  <!-- Limite: ~83 car. (EN: 62) max=83 -->
+  <TM_WildManaBloom_StateDissolvingWild>TODO</TM_WildManaBloom_StateDissolvingWild>
+
+  <!-- EN: Aether output -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_AetherSource_StatLabel>TODO</TM_AetherSource_StatLabel>
+
+  <!-- EN: Aether resonance -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <TM_AetherSource_StatMaterialLabel>TODO</TM_AetherSource_StatMaterialLabel>
+
+  <!-- EN: Aether source -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <TM_AetherSource_InspectPrefix>TODO</TM_AetherSource_InspectPrefix>
+
+  <!-- EN: Aether property -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <TM_AetherSource_InspectMaterialPrefix>TODO</TM_AetherSource_InspectMaterialPrefix>
+
+  <!-- EN: {0} Aether (up to {1}%) · {2} {3} -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <TM_AetherSource_ArtWithImpurity>TODO</TM_AetherSource_ArtWithImpurity>
+
+  <!-- EN: Crafted from resonant arcane material. Passively radiates {0} Pure Aether (plus 42% aura to cardinal neighbor tiles) up to a safe {1}% sanctum equilibrium, while infusing the air with {2} {3}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <TM_AetherSource_ArtWithImpurityDesc>TODO</TM_AetherSource_ArtWithImpurityDesc>
+
+  <!-- EN: {0} Pure Aether (up to {1}%) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AetherSource_PureUpTo>TODO</TM_AetherSource_PureUpTo>
+
+  <!-- EN: Crafted from resonant arcane material. Passively radiates {0} clean Pure Aether (plus 42% aura to cardinal neighbor tiles) up to a safe {1}% sanctum equilibrium without over-pressurizing enclosed rooms. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AetherSource_ArtPureDesc>TODO</TM_AetherSource_ArtPureDesc>
+
+  <!-- EN: Living Anima conduit (active at all growth stages). Continuously radiates {0} ambient Aether up to 175% local density and {1} purifying {2}, which boosts mage recovery by +50% and neutralizes Necrotic Miasma. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_AetherSource_AnimaPlantDesc>TODO</TM_AetherSource_AnimaPlantDesc>
+
+  <!-- EN: {0} Pure Aether (up to 150%) · 72% vein permeability -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AetherSource_MagicyteVein>TODO</TM_AetherSource_MagicyteVein>
+
+  <!-- EN: Natural crystalline ley-ore embedded in rock. Passively seeps {0} Pure Aether up to 150% density and conducts ambient mana currents through mountain rock walls at 72% permeability while unmined. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AetherSource_MagicyteVeinDesc>TODO</TM_AetherSource_MagicyteVeinDesc>
+
+  <!-- EN: {0} ambient Aether siphon (grove-scaled) -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AetherSource_KnowledgeTree>TODO</TM_AetherSource_KnowledgeTree>
+
+  <!-- EN: Draws {0} ambient Aether from surrounding cells (radius 2.2) to nourish arcane wood and Knowledge progression. Mature trees consume 65% maintenance; multiple trees on the same map increase per-tree appetite non-linearly, and trees starved below 25% Aether wither and die without yielding wood. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AetherSource_KnowledgeTreeDesc>TODO</TM_AetherSource_KnowledgeTreeDesc>
+
+  <!-- EN: Stabilizer: absorbs >200% ({0}) · releases <50% (up to {1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AetherSource_WildBloom>TODO</TM_AetherSource_WildBloom>
+
+  <!-- EN: Natural crystal geode stabilizer (capacity 300 Aether units). Absorbs surplus ambient mana and local impurities whenever density exceeds 200%, and sublimates stored essence back into the air whenever density falls below 50% (releasing harmful outer crusts first and Wild Aether last). -->
+  <!-- Contexte: Description / infobulle -->
+  <TM_AetherSource_WildBloomDesc>TODO</TM_AetherSource_WildBloomDesc>
+
+  <!-- EN: Parasitic mana sink (counts toward map Paracyte soft cap) -->
+  <TM_AetherSource_Paracyte>TODO</TM_AetherSource_Paracyte>
+
+  <!-- EN: Arcane-parasitic shrub. Large concentrations of Paracyte bushes and active mages exceeding the map's Paracyte soft cap dampen global mage mana regeneration. -->
+  <!-- Contexte: Description / infobulle -->
+  <TM_AetherSource_ParacyteDesc>TODO</TM_AetherSource_ParacyteDesc>
+
+  <!-- EN: {0} {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AetherSource_ImpurityOnly>TODO</TM_AetherSource_ImpurityOnly>
+
+  <!-- EN: {0} {1} (when rotting) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AetherSource_CorpseWhenRotting>TODO</TM_AetherSource_CorpseWhenRotting>
+
+  <!-- EN: Decaying remains exhale {0} {1} into the local Aether field, chilling living mortals (-50% mage mana recovery) while mending Undead injuries. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AetherSource_CorpseDesc>TODO</TM_AetherSource_CorpseDesc>
+
+  <!-- EN: {0} {1} (up to 85% core / {2} perimeter) -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_AetherSource_VoidEmitter>TODO</TM_AetherSource_VoidEmitter>
+
+  <!-- EN: Otherworldly rift seeping {0} {1} across its footprint (up to 85%) and {2} into adjacent tiles (up to 65% unless contained by Aether Blocking or Filtering Walls). -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_AetherSource_VoidEmitterDesc>TODO</TM_AetherSource_VoidEmitterDesc>
+
+  <!-- EN: {0} Aether · {1} {2} exhaust -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_AetherSource_CrucibleExhaust>TODO</TM_AetherSource_CrucibleExhaust>
+
+  <!-- EN: Idle (when burning: {0} Aether · {1} {2}) -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_AetherSource_CrucibleExhaustIdle>TODO</TM_AetherSource_CrucibleExhaustIdle>
+
+  <!-- EN: While burning Mana Crystals to accelerate nearby workbenches, the Mana Crucible vents dissolved essence exhaust into the room (plus 35% to cardinal neighbors):\n• Pure Crystal: +2.4%/s Aether · +3.0%/s Wild Aether slag\n• Anima Crystal: +3.2%/s Aether · +2.0%/s Anima Grace\n• Wild Crystal: +5.6%/s Aether · +5.4%/s Wild Aether\n• Necrotic Crystal: +2.4%/s Aether · +3.2%/s Necrotic Miasma\n• Void Crystal: +3.2%/s Aether · +3.0%/s Void Haze -->
+  <!-- Contexte: Description / infobulle -->
+  <TM_AetherSource_CrucibleExhaustDesc>TODO</TM_AetherSource_CrucibleExhaustDesc>
+
+  <!-- EN: {0} Pure Aether (up to 115%) · 5-tile directional draft -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AetherSource_DraftBrazier>TODO</TM_AetherSource_DraftBrazier>
+
+  <!-- EN: {0} Pure Aether (up to 115%) · +0.8%/s {1} · 5-tile draft -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AetherSource_DraftBrazierWood>TODO</TM_AetherSource_DraftBrazierWood>
+
+  <!-- EN: Low-tech directional Aether cresset fueled by Raw Magicyte or Wood of Knowledge. Warms and illuminates corridors while radiating +4.0%/s Pure Aether (up to 115%) and pushing a steady 5-tile directional draft stream down mountain tunnels and conducting doors. -->
+  <!-- Contexte: Description / infobulle -->
+  <TM_AetherSource_DraftBrazierDesc>TODO</TM_AetherSource_DraftBrazierDesc>
+
+  <!-- EN: {0} pocket stabilization (up to 100%) · 6-tile directional breeze -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AetherSource_BreezeCantrip>TODO</TM_AetherSource_BreezeCantrip>
+
+  <!-- EN: Mage-sustained arcane circulation node. Drives a clean 6-tile directional Aether breeze down tunnels or workshops without fuel or electricity, and gently stabilizes depleted pockets (<100%) at +2.4%/s. -->
+  <!-- Contexte: Description / infobulle -->
+  <TM_AetherSource_BreezeCantripDesc>TODO</TM_AetherSource_BreezeCantripDesc>
+
+  <!-- EN: {0} subterranean Pure Aether (up to 135%) · radial pulse -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AetherSource_GeomanticTap>TODO</TM_AetherSource_GeomanticTap>
+
+  <!-- EN: Subterranean geomantic well ('Mountain's Heart') anchored beneath Overhead Mountain or underground floors. Continuously draws +18%/s clean Earth Aether from deep bedrock up to 135% density and pulses radial circulation outward through cave halls. -->
+  <!-- Contexte: Description / infobulle -->
+  <TM_AetherSource_GeomanticTapDesc>TODO</TM_AetherSource_GeomanticTapDesc>
+
+  <!-- EN: Flow rotor: +{0}% nearby workbench speed (up to +35%) -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AetherSource_WindmillLive>TODO</TM_AetherSource_WindmillLive>
+
+  <!-- EN: Harnesses moving Aether currents: up to +35% workbench speed & flow relay -->
+  <TM_AetherSource_WindmillSpec>TODO</TM_AetherSource_WindmillSpec>
+
+  <!-- EN: Unpowered medieval vertical-axis Aether rotor. Spins in proportion to local Aether drift speed (from natural winds, Draft Braziers, Aether Breeze cantrips, or Mountain's Heart pulses), accelerating nearby workbenches within 4.9 tiles by up to +35% and relaying flow momentum forward. -->
+  <!-- Contexte: Description / infobulle -->
+  <TM_AetherSource_WindmillDesc>TODO</TM_AetherSource_WindmillDesc>
+
+  <!-- EN: In art/furniture: {0}..{1} Aether + {2} {3} · 72% wall perm. -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <TM_AetherSource_MatManaWood>TODO</TM_AetherSource_MatManaWood>
+
+  <!-- EN: In art/furniture: {0}..{1} Pure Aether · 72% wall perm. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AetherSource_MatPure>TODO</TM_AetherSource_MatPure>
+
+  <!-- EN: Loose raw stacks do not emit Aether on their own. When sculpted into art pieces or quality furniture with artistic engravings (CompArt), this material continuously radiates ambient Aether (scaled by footprint size and quality). Walls and doors built from it conduct 72% / 85% of ambient Aether. -->
+  <!-- Contexte: Description / infobulle -->
+  <TM_AetherSource_MaterialDesc>TODO</TM_AetherSource_MaterialDesc>
+
+  <!-- EN: 100 Aether u · Crucible: +{0}% work speed ({1} {2} exhaust) -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_AetherSource_CrystalSpec>TODO</TM_AetherSource_CrystalSpec>
+
+  <!-- EN: Condensed from 100 pipe units in an Aether Crystallizer (or harvested from Wild Mana Blooms). Burning in a Mana Crucible grants +{0}% workbench speed while venting {1} Aether and {2} {3}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <TM_AetherSource_CrystalDesc>TODO</TM_AetherSource_CrystalDesc>
+
+  <!-- EN: Current: {0}% Aether · Drift {1} c/s ({2}) · {3} -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <TM_AetherWeathervane_InspectLocal>TODO</TM_AetherWeathervane_InspectLocal>
+
+  <!-- EN: Rising ↑ -->
+  <!-- Contexte: utilisé dans : texte d'inspection -->
+  <TM_AetherWeathervane_TrendRising>TODO</TM_AetherWeathervane_TrendRising>
+
+  <!-- EN: Falling ↓ -->
+  <!-- Contexte: utilisé dans : texte d'inspection -->
+  <TM_AetherWeathervane_TrendFalling>TODO</TM_AetherWeathervane_TrendFalling>
+
+  <!-- EN: Steady → -->
+  <!-- Contexte: utilisé dans : texte d'inspection -->
+  <TM_AetherWeathervane_TrendSteady>TODO</TM_AetherWeathervane_TrendSteady>
+
+  <!-- EN: 12h home barometer: {0} ({1}% -> {2}%) -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_AetherWeathervane_InspectBarometer>TODO</TM_AetherWeathervane_InspectBarometer>
+
+  <!-- EN: Unlit · Draft direction: {0} -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AetherDraftBrazier_InspectUnlit>TODO</TM_AetherDraftBrazier_InspectUnlit>
+
+  <!-- EN:  +0.8%/s Anima Grace -->
+  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
+  <!-- Contexte: utilisé dans : texte d'inspection -->
+  <TM_AetherDraftBrazier_WoodBonus>TODO</TM_AetherDraftBrazier_WoodBonus>
+
+  <!-- EN: Pushing Aether draft ({0}, {1} tiles) · +4.0%/s Pure Aether (up to 115%){2} -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_AetherDraftBrazier_InspectLit>TODO</TM_AetherDraftBrazier_InspectLit>
+
+  <!-- EN: Direction: {0} -->
+  <!-- Contexte: Texte de bouton - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_AetherBreeze_RotateBtn>TODO</TM_AetherBreeze_RotateBtn>
+
+  <!-- EN: Rotate the direction in which this Aether Breeze node propels ambient mana currents. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_AetherBreeze_RotateDesc>TODO</TM_AetherBreeze_RotateDesc>
+
+  <!-- EN: Dismiss Aether Breeze -->
+  <!-- Contexte: Texte de bouton - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <TM_AetherBreeze_DismissBtn>TODO</TM_AetherBreeze_DismissBtn>
+
+  <!-- EN: Dispel this summoned Aether Breeze node and release its reserved mana upkeep. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_AetherBreeze_DismissDesc>TODO</TM_AetherBreeze_DismissDesc>
+
+  <!-- EN: Circulating Aether ({0}, {1} tiles) · Sustained by {2} -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_AetherBreeze_InspectWithCaster>TODO</TM_AetherBreeze_InspectWithCaster>
+
+  <!-- EN: Circulating Aether ({0}, {1} tiles) · +2.4%/s pocket stabilization -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AetherBreeze_Inspect>TODO</TM_AetherBreeze_Inspect>
+
+  <!-- EN: Dormant: requires Overhead Mountain roof or underground basement level -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <TM_GeomanticLeyTap_InspectExposed>TODO</TM_GeomanticLeyTap_InspectExposed>
+
+  <!-- EN: Earth ley-vein active ({0}% / 135%) · +18%/s subterranean Pure Aether & radial flow -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_GeomanticLeyTap_InspectActive>TODO</TM_GeomanticLeyTap_InspectActive>
+
+  <!-- EN: Must be placed entirely beneath Overhead Mountain (thick rock roof) or on an underground floor. -->
+  <TM_GeomanticLeyTap_MustBeUnderMountain>TODO</TM_GeomanticLeyTap_MustBeUnderMountain>
+
+  <!-- EN: Too close to another Mountain's Heart ley-tap (minimum {0} tiles apart). -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_GeomanticLeyTap_TooClose>TODO</TM_GeomanticLeyTap_TooClose>
+
+  <!-- EN: Rotor becalmed (drift {0} c/s, {1}% Aether) — place in moving Aether stream or draft -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AetherWindmill_InspectBecalmed>TODO</TM_AetherWindmill_InspectBecalmed>
+
+  <!-- EN: Rotor spinning ({0} c/s, {1}% RPM) · Nearby workbenches: +{2}% speed -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_AetherWindmill_InspectSpinning>TODO</TM_AetherWindmill_InspectSpinning>
+
+  <!-- EN: Aether trap offline (no power or switched off) -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <TM_AetherTrap_InspectOffline>TODO</TM_AetherTrap_InspectOffline>
+
+  <!-- EN: Aether trap inactive (needs raw magicyte) -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <TM_AetherTrap_InspectNoFuel>TODO</TM_AetherTrap_InspectNoFuel>
+
+  <!-- EN: Holding aether: radius {0} · avg density {1}% · wind retention {2}% -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_AetherTrap_InspectActive>TODO</TM_AetherTrap_InspectActive>
+
+  <!-- EN: Crystal: {0} -->
+  <!-- Contexte: Texte de bouton - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <TM_AetherSuppressor_CrystalBtn>TODO</TM_AetherSuppressor_CrystalBtn>
+
+  <!-- EN: Select which Mana Crystal type to load into the bell dampener (up to 4 crystals; switching ejects loaded crystals). Each crystal type tunes effectiveness: Void 1.35x (+1.0r), Necrotic 1.15x (+0.5r), Pure 1.00x, Wild 0.85x (+0.5r), Anima 0.70x. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_AetherSuppressor_CrystalDesc>TODO</TM_AetherSuppressor_CrystalDesc>
+
+  <!-- EN: Awaiting crystals (0/4 loaded · target: {0}) -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AetherSuppressor_InspectNoCrystal>TODO</TM_AetherSuppressor_InspectNoCrystal>
+
+  <!-- EN: Suppressing ({0} {1}/{2} · {3}% power · radius {4}): harvesting {5}/step -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} {5} -->
+  <TM_AetherSuppressor_InspectCrystalActive>TODO</TM_AetherSuppressor_InspectCrystalActive>
+
+  <!-- EN: Cultivated arcane bush (scales with growth; values shown at 100% maturity). Gently radiates up to {0} ambient Aether (capped at {1}% density) and {2} purifying {3}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <TM_AetherSource_PomanaPlantDesc>TODO</TM_AetherSource_PomanaPlantDesc>
+
+  <!-- EN: Unbound -->
+  <!-- Contexte: utilisé dans : texte d'inspection, bouton de commande (gizmo) -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <TM_NecroObelisk_Unbound>Non lié</TM_NecroObelisk_Unbound>
+
+  <!-- EN: Bind: {0} -->
+  <!-- Contexte: Texte de bouton - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <TM_NecroObelisk_BindBtn>TODO</TM_NecroObelisk_BindBtn>
+
+  <!-- EN: Bind this Necromantic Control Obelisk to a Necromancer on this map (max 4 obelisks per Necromancer). While linked to a Heart of the Colony within 8.9 tiles and fueled with Necrotic Mana Crystals (1 per 2 days), it raises the Necromancer's safe undead control limit by +5 slots. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_NecroObelisk_BindDesc>TODO</TM_NecroObelisk_BindDesc>
+
+  <!-- EN: No colonists with magic found on this map -->
+  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
+  <TM_NecroObelisk_NoCandidates>TODO</TM_NecroObelisk_NoCandidates>
+
+  <!-- EN: Clear binding -->
+  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
+  <TM_NecroObelisk_ClearOwner>TODO</TM_NecroObelisk_ClearOwner>
+
+  <!-- EN: {0} already has {1}/{2} bound control obelisks on this map. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_NecroObelisk_CapReached>TODO</TM_NecroObelisk_CapReached>
+
+  <!-- EN: Bound to: {0} -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : lemore.loadoutcabinet) : à relire -->
+  <TM_NecroObelisk_InspectOwner>Lié à : {0}</TM_NecroObelisk_InspectOwner>
+
+  <!-- EN: Heart of the Colony: Linked -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <TM_NecroObelisk_InspectHeartLinked>TODO</TM_NecroObelisk_InspectHeartLinked>
+
+  <!-- EN: Heart of the Colony: Out of range (8.9 tiles) -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <TM_NecroObelisk_InspectHeartMissing>TODO</TM_NecroObelisk_InspectHeartMissing>
+
+  <!-- EN: Active: +{0} undead control slots -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_NecroObelisk_InspectActive>TODO</TM_NecroObelisk_InspectActive>
+
+  <!-- EN: Inactive: needs Necrotic Mana Crystal -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <TM_NecroObelisk_InspectNoFuel>TODO</TM_NecroObelisk_InspectNoFuel>
+
+  <!-- EN: Inactive: switched off -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <TM_NecroObelisk_InspectOffline>TODO</TM_NecroObelisk_InspectOffline>
+
+  <!-- EN: Inactive: bind a Necromancer -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <TM_NecroObelisk_InspectNeedsOwner>TODO</TM_NecroObelisk_InspectNeedsOwner>
+
+  <!-- EN: Inactive: bound Necromancer is off this map -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <TM_NecroObelisk_InspectOffMap>TODO</TM_NecroObelisk_InspectOffMap>
+
+  <!-- EN: Medieval-friendly Colony Atlas recipes -->
+  <!-- Contexte: utilisé dans : options du mod -->
+  <TM_MedievalAtlasRecipes>TODO</TM_MedievalAtlasRecipes>
+
+  <!-- EN: Replaces Plasteel and Industrial/Spacer Components in Heart of the Colony and Atlas Sub-Core construction costs with extra Steel (or Iron Ingots with Medieval Overhaul), Gold, Wood of Knowledge, Raw Magicyte, and Pure Mana Crystals. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <TM_MedievalAtlasRecipesDesc>TODO</TM_MedievalAtlasRecipesDesc>
+
+</LanguageData>

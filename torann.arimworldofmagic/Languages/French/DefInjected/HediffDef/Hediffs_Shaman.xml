@@ -1,0 +1,201 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Enrage -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <TM_EnrageHD.label>TODO</TM_EnrageHD.label>
+
+  <!-- EN: Consume all positive emotions as fuel for physical power, the spell will fade once all happiness is burned off. While under this curse, a pawn is cannot be staggered, has increased pain resistance, attack speed, and melee damage. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <TM_EnrageHD.description>TODO</TM_EnrageHD.description>
+
+  <!-- EN: I -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~4 car. (EN: 1) max=4 -->
+  <TM_EnrageHD.stages.I.label>TODO</TM_EnrageHD.stages.I.label>
+
+  <!-- EN: II -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <TM_EnrageHD.stages.II.label>TODO</TM_EnrageHD.stages.II.label>
+
+  <!-- EN: III -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <TM_EnrageHD.stages.III.label>TODO</TM_EnrageHD.stages.III.label>
+
+  <!-- EN: IV -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <TM_EnrageHD.stages.IV.label>TODO</TM_EnrageHD.stages.IV.label>
+
+  <!-- EN: V -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~4 car. (EN: 1) max=4 -->
+  <TM_EnrageHD.stages.V.label>TODO</TM_EnrageHD.stages.V.label>
+
+  <!-- EN: Enrage -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <TM_EnrageHD.labelNoun>TODO</TM_EnrageHD.labelNoun>
+
+  <!-- EN: Hexed -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <TM_HexHD.label>TODO</TM_HexHD.label>
+
+  <!-- EN: Under the effects of a hex. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <TM_HexHD.description>TODO</TM_HexHD.description>
+
+  <!-- EN: Hexed -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <TM_HexHD.labelNoun>TODO</TM_HexHD.labelNoun>
+
+  <!-- EN: {0} in the {1} -->
+  <!-- Contexte: HediffDef : nom joli (journal de soins) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <TM_PainHD.labelNounPretty>{0} dans {1}</TM_PainHD.labelNounPretty>
+
+  <!-- EN: Pain -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <TM_PainHD.label>TODO</TM_PainHD.label>
+
+  <!-- EN: An injury cursed with extreme pain. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <TM_PainHD.description>TODO</TM_PainHD.description>
+
+  <!-- EN: bandaged -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <TM_PainHD.comps.HediffComp_TendDuration.labelTendedWell>bandé</TM_PainHD.comps.HediffComp_TendDuration.labelTendedWell>
+
+  <!-- EN: sutured -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <TM_PainHD.comps.HediffComp_TendDuration.labelTendedWellInner>suturé</TM_PainHD.comps.HediffComp_TendDuration.labelTendedWellInner>
+
+  <!-- EN: set -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <TM_PainHD.comps.HediffComp_TendDuration.labelSolidTendedWell>réduit</TM_PainHD.comps.HediffComp_TendDuration.labelSolidTendedWell>
+
+  <!-- EN: withered -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <TM_PainHD.comps.HediffComp_GetsPermanent.permanentLabel>TODO</TM_PainHD.comps.HediffComp_GetsPermanent.permanentLabel>
+
+  <!-- EN: withered away -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <TM_PainHD.injuryProps.destroyedLabel>TODO</TM_PainHD.injuryProps.destroyedLabel>
+
+  <!-- EN: withered away -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <TM_PainHD.injuryProps.destroyedOutLabel>TODO</TM_PainHD.injuryProps.destroyedOutLabel>
+
+  <!-- EN: Pain -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <TM_PainHD.labelNoun>TODO</TM_PainHD.labelNoun>
+
+  <!-- EN: Unlucky -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <TM_Hex_CriticalFailHD.label>TODO</TM_Hex_CriticalFailHD.label>
+
+  <!-- EN: Cursed with dangerously bad luck. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <TM_Hex_CriticalFailHD.description>TODO</TM_Hex_CriticalFailHD.description>
+
+  <!-- EN: Unlucky -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <TM_Hex_CriticalFailHD.labelNoun>TODO</TM_Hex_CriticalFailHD.labelNoun>
+
+  <!-- EN: Spirit Bond -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <TM_SpiritBondHD.label>TODO</TM_SpiritBondHD.label>
+
+  <!-- EN: Represents the bond this animal spirit shares with a shaman. Increases physical attributes and enhances healing. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <TM_SpiritBondHD.description>TODO</TM_SpiritBondHD.description>
+
+  <!-- EN: I -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~4 car. (EN: 1) max=4 -->
+  <TM_SpiritBondHD.stages.I.label>TODO</TM_SpiritBondHD.stages.I.label>
+
+  <!-- EN: II -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <TM_SpiritBondHD.stages.II.label>TODO</TM_SpiritBondHD.stages.II.label>
+
+  <!-- EN: III -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <TM_SpiritBondHD.stages.III.label>TODO</TM_SpiritBondHD.stages.III.label>
+
+  <!-- EN: IV -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <TM_SpiritBondHD.stages.IV.label>TODO</TM_SpiritBondHD.stages.IV.label>
+
+  <!-- EN: Spirit Bond -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <TM_SpiritBondHD.labelNoun>TODO</TM_SpiritBondHD.labelNoun>
+
+  <!-- EN: Crows Insight -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_CrowInsightHD.label>TODO</TM_CrowInsightHD.label>
+
+  <!-- EN: Insight gained from the spirit crow - enhances research speed and psychic sensitivity. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <TM_CrowInsightHD.description>TODO</TM_CrowInsightHD.description>
+
+  <!-- EN: I -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~4 car. (EN: 1) max=4 -->
+  <TM_CrowInsightHD.stages.I.label>TODO</TM_CrowInsightHD.stages.I.label>
+
+  <!-- EN: II -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <TM_CrowInsightHD.stages.II.label>TODO</TM_CrowInsightHD.stages.II.label>
+
+  <!-- EN: III -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <TM_CrowInsightHD.stages.III.label>TODO</TM_CrowInsightHD.stages.III.label>
+
+  <!-- EN: IV -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <TM_CrowInsightHD.stages.IV.label>TODO</TM_CrowInsightHD.stages.IV.label>
+
+  <!-- EN: Crows Insight -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_CrowInsightHD.labelNoun>TODO</TM_CrowInsightHD.labelNoun>
+
+  <!-- EN: flying -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <TM_BirdflightHD.label>TODO</TM_BirdflightHD.label>
+
+  <!-- EN: Increased movement while flying. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <TM_BirdflightHD.description>TODO</TM_BirdflightHD.description>
+
+  <!-- EN: flying -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <TM_BirdflightHD.labelNoun>TODO</TM_BirdflightHD.labelNoun>
+
+</LanguageData>

@@ -1,0 +1,872 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Arcane Conduit -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_ArcaneConduitTD.degreeDatas.Arcane_Conduit.label>conduit arcanique</TM_ArcaneConduitTD.degreeDatas.Arcane_Conduit.label>
+
+  <!-- EN: [PAWN_nameDef] is abnormally receptive to the ebb and flow of mana, [PAWN_pronoun] will gain mana 40% faster than normal but [PAWN_possessive] maximum mana capacity is reduced by 20. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] [PAWN_possessive] -->
+  <TM_ArcaneConduitTD.degreeDatas.Arcane_Conduit.description>[PAWN_nameDef] est anormalement {PAWN_gender ? réceptif : réceptive} au flux et au reflux du mana. [PAWN_pronoun] gagne du mana 40 % plus vite que la normale, mais sa capacité maximale de mana est réduite de 20.</TM_ArcaneConduitTD.degreeDatas.Arcane_Conduit.description>
+
+  <!-- EN: Arcane Conduit -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_ArcaneConduitTD.degreeDatas.Arcane_Conduit.labelFemale>conduit arcanique</TM_ArcaneConduitTD.degreeDatas.Arcane_Conduit.labelFemale>
+
+  <!-- EN: Mana Well -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <TM_ManaWellTD.degreeDatas.Mana_Well.label>puits de mana</TM_ManaWellTD.degreeDatas.Mana_Well.label>
+
+  <!-- EN: [PAWN_nameDef] has an increased resistance to the ebb and flow of mana which allows [PAWN_objective] to hold an additional 40 mana, but reduces [PAWN_possessive] mana regeneration by 20%. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_objective] [PAWN_possessive] -->
+  <TM_ManaWellTD.degreeDatas.Mana_Well.description>[PAWN_nameDef] résiste mieux au flux et au reflux du mana, ce qui lui permet de contenir 40 points de mana supplémentaires, mais réduit sa régénération de mana de 20 %.</TM_ManaWellTD.degreeDatas.Mana_Well.description>
+
+  <!-- EN: Mana Well -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_ManaWellTD.degreeDatas.Mana_Well.labelFemale>puits de mana</TM_ManaWellTD.degreeDatas.Mana_Well.labelFemale>
+
+  <!-- EN: Boundless -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <TM_BoundlessTD.degreeDatas.Boundless.label>sans limites</TM_BoundlessTD.degreeDatas.Boundless.label>
+
+  <!-- EN: [PAWN_nameDef] excels at combat arts and is able to execute combat maneuvers 40% more frequently, however, [PAWN_possessive] talent has fostered an arrogant attitude that reduces [PAWN_possessive] experience gain by 25% and causes other fighters to dislike [PAWN_objective]. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] [PAWN_objective] -->
+  <TM_BoundlessTD.degreeDatas.Boundless.description>[PAWN_nameDef] excelle dans les arts du combat et peut exécuter ses manœuvres 40 % plus souvent. Cependant, son talent a nourri une arrogance qui réduit son gain d'expérience de 25 % et lui vaut l'antipathie des autres combattants.</TM_BoundlessTD.degreeDatas.Boundless.description>
+
+  <!-- EN: Boundless -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_BoundlessTD.degreeDatas.Boundless.labelFemale>sans limites</TM_BoundlessTD.degreeDatas.Boundless.labelFemale>
+
+  <!-- EN: Fae blood -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <TM_FaeBloodTD.degreeDatas.Fae_blood.label>sang de fée</TM_FaeBloodTD.degreeDatas.Fae_blood.label>
+
+  <!-- EN: [PAWN_nameDef] is a descendant of fae folk and has a natural connection to the arcane. [PAWN_possessive] arcane resistance is reduced by 40% but mana regeneration and maximum mana is increased by 20%. Spell costs are reduced by 10%. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] -->
+  <TM_FaeBloodTD.degreeDatas.Fae_blood.description>[PAWN_nameDef] descend du peuple des fées et possède un lien naturel avec les arcanes. Sa résistance arcanique est réduite de 40 %, mais sa régénération de mana et son mana maximal sont augmentés de 20 %. Le coût de ses sorts est réduit de 10 %.</TM_FaeBloodTD.degreeDatas.Fae_blood.description>
+
+  <!-- EN: Fae blood -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_FaeBloodTD.degreeDatas.Fae_blood.labelFemale>sang de fée</TM_FaeBloodTD.degreeDatas.Fae_blood.labelFemale>
+
+  <!-- EN: Giants blood -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <TM_GiantsBloodTD.degreeDatas.Giants_blood.label>sang de géant</TM_GiantsBloodTD.degreeDatas.Giants_blood.label>
+
+  <!-- EN: [PAWN_nameDef] is a descendant of giants - endowed with with great strength and stamina, though slow to recover. [PAWN_possessive] max stamina is increased by 80%, but stamina regeneration is reduced by 40%. Any attack made while using a melee weapon, or unarmed, deals an additional 25% damage. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] -->
+  <TM_GiantsBloodTD.degreeDatas.Giants_blood.description>[PAWN_nameDef] descend des géants : [PAWN_pronoun] est {PAWN_gender ? doté : dotée} d'une force et d'une endurance considérables, mais récupère lentement. Son endurance maximale est augmentée de 80 %, mais sa régénération d'endurance est réduite de 40 %. Toute attaque portée avec une arme de mêlée ou à mains nues inflige 25 % de dégâts supplémentaires.</TM_GiantsBloodTD.degreeDatas.Giants_blood.description>
+
+  <!-- EN: Giants blood -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_GiantsBloodTD.degreeDatas.Giants_blood.labelFemale>sang de géant</TM_GiantsBloodTD.degreeDatas.Giants_blood.labelFemale>
+
+  <!-- EN: Enlightened -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <TM_EnlightenedTD.degreeDatas.Enlightened.label>éclairé</TM_EnlightenedTD.degreeDatas.Enlightened.label>
+
+  <!-- EN: [PAWN_nameDef] is blessed by magic, able to harness its power without suffering the full side-effects. Psychic sensitivity is increased by 50% and any magic ability used only incurs half the normal arcane weakness. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <TM_EnlightenedTD.degreeDatas.Enlightened.description>[PAWN_nameDef] est {PAWN_gender ? béni : bénie} par la magie et peut exploiter son pouvoir sans en subir tous les effets secondaires. Sa sensibilité psychique est augmentée de 50 % et toute capacité magique n'entraîne que la moitié de la faiblesse arcanique normale.</TM_EnlightenedTD.degreeDatas.Enlightened.description>
+
+  <!-- EN: Enlightened -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_EnlightenedTD.degreeDatas.Enlightened.labelFemale>éclairée</TM_EnlightenedTD.degreeDatas.Enlightened.labelFemale>
+
+  <!-- EN: Cursed -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <TM_CursedTD.degreeDatas.Cursed.label>maudit</TM_CursedTD.degreeDatas.Cursed.label>
+
+  <!-- EN: [PAWN_nameDef] is cursed by magic - tormented by the constant, burning rush of power through [PAWN_possessive] being, and can only gain relief by expending arcane energy. [PAWN_nameDef] will slowly accumulate arcane weakness up until [PAWN_pronoun] would become catatonic, and may become catatonic at any point while at this threshold. Using magical abilities that would normally incur arcane weakness will instead proportionally reduce arcane weakness, as well as the effects of the curse. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] [PAWN_pronoun] -->
+  <TM_CursedTD.degreeDatas.Cursed.description>[PAWN_nameDef] est {PAWN_gender ? maudit : maudite} par la magie, {PAWN_gender ? tourmenté : tourmentée} par le flot de pouvoir brûlant et constant qui traverse son être. Seule la dépense d'énergie arcanique lui apporte un soulagement. [PAWN_nameDef] accumule lentement de la faiblesse arcanique jusqu'au seuil de la catatonie, et peut y sombrer à tout moment tant qu'[PAWN_pronoun] reste à ce seuil. Utiliser des capacités magiques qui causeraient normalement de la faiblesse arcanique la réduit au contraire en proportion, ainsi que les effets de la malédiction.</TM_CursedTD.degreeDatas.Cursed.description>
+
+  <!-- EN: Cursed -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_CursedTD.degreeDatas.Cursed.labelFemale>maudite</TM_CursedTD.degreeDatas.Cursed.labelFemale>
+
+  <!-- EN: Unaffected by death -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <TM_OKWithDeath.degreeDatas.Unaffected_by_death.label>insensible à la mort</TM_OKWithDeath.degreeDatas.Unaffected_by_death.label>
+
+  <!-- EN: [PAWN_nameDef] has accepted that death is another part of life and doesn't get upset when learning about a dead ally or seeing one of the undead. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <TM_OKWithDeath.degreeDatas.Unaffected_by_death.description>[PAWN_nameDef] accepte que la mort fasse partie de la vie. Apprendre la mort d'un allié ou voir un mort-vivant ne l'affecte pas.</TM_OKWithDeath.degreeDatas.Unaffected_by_death.description>
+
+  <!-- EN: Unaffected by death -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_OKWithDeath.degreeDatas.Unaffected_by_death.labelFemale>insensible à la mort</TM_OKWithDeath.degreeDatas.Unaffected_by_death.labelFemale>
+
+  <!-- EN: Undead -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Undead.degreeDatas.Undead.label>mort-vivant</Undead.degreeDatas.Undead.label>
+
+  <!-- EN: [PAWN_nameDef] has been reanimated as an undead. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <Undead.degreeDatas.Undead.description>[PAWN_nameDef] a été {PAWN_gender ? réanimé en mort-vivant : réanimée en morte-vivante}.</Undead.degreeDatas.Undead.description>
+
+  <!-- EN: Undead -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Undead.degreeDatas.Undead.labelFemale>morte-vivante</Undead.degreeDatas.Undead.labelFemale>
+
+  <!-- EN: magically gifted -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <TM_Gifted.degreeDatas.magically_gifted.label>doué pour la magie</TM_Gifted.degreeDatas.magically_gifted.label>
+
+  <!-- EN: [PAWN_nameDef] has a magical gift. [PAWN_pronoun] can harness this gift to become a mage by studying the mysterious secrets within an arcane script. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] -->
+  <TM_Gifted.degreeDatas.magically_gifted.description>[PAWN_nameDef] possède un don pour la magie. [PAWN_pronoun] peut exploiter ce don et devenir mage en étudiant les mystérieux secrets d'un écrit arcanique.</TM_Gifted.degreeDatas.magically_gifted.description>
+
+  <!-- EN: magically gifted -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_Gifted.degreeDatas.magically_gifted.labelFemale>douée pour la magie</TM_Gifted.degreeDatas.magically_gifted.labelFemale>
+
+  <!-- EN: Empath -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <TM_Empath.degreeDatas.Empath.label>empathe</TM_Empath.degreeDatas.Empath.label>
+
+  <!-- EN: [PAWN_nameDef] is an empath, able to feel and manipulate the emotions of those around [PAWN_objective]. [PAWN_possessive]'s abilities are tied to magic, but have affected [PAWN_objective] on a more innate level. However, with training, [PAWN_nameDef] can still become an adept magic user. For better or worse, empath's have a very strong presence and can easily read the presence of others; the effectiveness of their abilities are closely tied to their aptitude for overcoming another's defenses. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_objective] [PAWN_possessive] -->
+  <TM_Empath.degreeDatas.Empath.description>[PAWN_nameDef] est empathe et peut ressentir et manipuler les émotions de son entourage. Ses capacités sont liées à la magie, mais elles l'ont {PAWN_gender ? marqué : marquée} à un niveau plus inné. Avec de l'entraînement, [PAWN_nameDef] peut tout de même devenir un mage accompli. Pour le meilleur ou pour le pire, les empathes ont une présence très forte et lisent facilement celle des autres ; l'efficacité de leurs capacités dépend étroitement de leur aptitude à franchir les défenses d'autrui.</TM_Empath.degreeDatas.Empath.description>
+
+  <!-- EN: Empath -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_Empath.degreeDatas.Empath.labelFemale>empathe</TM_Empath.degreeDatas.Empath.labelFemale>
+
+  <!-- EN: Wanderer -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <TM_Wanderer.degreeDatas.Wanderer.label>vagabond</TM_Wanderer.degreeDatas.Wanderer.label>
+
+  <!-- EN: [PAWN_nameDef] is a wanderer; an outcast, half-breed mage class frequently dubbed a hedge-mage. [PAWN_possessive] carefree personality has kept [PAWN_possessive] from developing class abilities. Instead, [PAWN_pronoun] has learned to improve on a vast number of utility abilities that allow [PAWN_objective] to adapt to any situation.\n		\nWanderers prefer the open road and gain a mood boost for being in a caravan. Caravans with a wanderer will ignore the movement penalties of any world tile. However, their wanderlust will cause them to suffer a mood penalty for remaining at a colony for too long. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] [PAWN_pronoun] [PAWN_objective] -->
+  <TM_Wanderer.degreeDatas.Wanderer.description>[PAWN_nameDef] est {PAWN_gender ? un vagabond : une vagabonde}, membre d'une classe de mages marginale et bâtarde, souvent surnommés les mages des haies. Son caractère insouciant l'a {PAWN_gender ? empêché : empêchée} de développer des capacités de classe. [PAWN_pronoun] a plutôt appris à perfectionner un grand nombre de capacités utilitaires qui lui permettent de s'adapter à toutes les situations.\n		\nLes vagabonds préfèrent la route et gagnent un bonus d'humeur lorsqu'ils font partie d'une caravane. Les caravanes qui comptent un vagabond ignorent les pénalités de déplacement de toutes les cases du monde. En revanche, leur soif de voyage leur inflige une pénalité d'humeur s'ils restent trop longtemps dans une colonie.</TM_Wanderer.degreeDatas.Wanderer.description>
+
+  <!-- EN: Wanderer -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_Wanderer.degreeDatas.Wanderer.labelFemale>vagabonde</TM_Wanderer.degreeDatas.Wanderer.labelFemale>
+
+  <!-- EN: Fire mage -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <InnerFire.degreeDatas.Fire_mage.label>mage de feu</InnerFire.degreeDatas.Fire_mage.label>
+
+  <!-- EN: [PAWN_nameDef] is attuned with the elements of fire. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <InnerFire.degreeDatas.Fire_mage.description>[PAWN_nameDef] est en harmonie avec les éléments du feu.</InnerFire.degreeDatas.Fire_mage.description>
+
+  <!-- EN: Fire mage -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <InnerFire.degreeDatas.Fire_mage.labelFemale>mage de feu</InnerFire.degreeDatas.Fire_mage.labelFemale>
+
+  <!-- EN: Ice mage -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <HeartOfFrost.degreeDatas.Ice_mage.label>mage de glace</HeartOfFrost.degreeDatas.Ice_mage.label>
+
+  <!-- EN: [PAWN_nameDef] is attuned with the elements of water. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <HeartOfFrost.degreeDatas.Ice_mage.description>[PAWN_nameDef] est en harmonie avec les éléments de l'eau.</HeartOfFrost.degreeDatas.Ice_mage.description>
+
+  <!-- EN: Ice mage -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <HeartOfFrost.degreeDatas.Ice_mage.labelFemale>mage de glace</HeartOfFrost.degreeDatas.Ice_mage.labelFemale>
+
+  <!-- EN: Lightning mage -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <StormBorn.degreeDatas.Lightning_mage.label>mage de foudre</StormBorn.degreeDatas.Lightning_mage.label>
+
+  <!-- EN: [PAWN_nameDef] is attuned with the elements of lightning. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <StormBorn.degreeDatas.Lightning_mage.description>[PAWN_nameDef] est en harmonie avec les éléments de la foudre.</StormBorn.degreeDatas.Lightning_mage.description>
+
+  <!-- EN: Lightning mage -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <StormBorn.degreeDatas.Lightning_mage.labelFemale>mage de foudre</StormBorn.degreeDatas.Lightning_mage.labelFemale>
+
+  <!-- EN: Arcane mage -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <Arcanist.degreeDatas.Arcane_mage.label>arcaniste</Arcanist.degreeDatas.Arcane_mage.label>
+
+  <!-- EN: [PAWN_nameDef] is attuned with arcane forces, interacting directly with raw arcane power to move matter and energy at will. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <Arcanist.degreeDatas.Arcane_mage.description>[PAWN_nameDef] est en harmonie avec les forces arcaniques et manipule directement le pouvoir arcanique brut pour déplacer la matière et l'énergie à volonté.</Arcanist.degreeDatas.Arcane_mage.description>
+
+  <!-- EN: Arcane mage -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Arcanist.degreeDatas.Arcane_mage.labelFemale>arcaniste</Arcanist.degreeDatas.Arcane_mage.labelFemale>
+
+  <!-- EN: Druid -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Druid.degreeDatas.Druid.label>druide</Druid.degreeDatas.Druid.label>
+
+  <!-- EN: [PAWN_nameDef] is attuned with the forces of nature. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <Druid.degreeDatas.Druid.description>[PAWN_nameDef] est en harmonie avec les forces de la nature.</Druid.degreeDatas.Druid.description>
+
+  <!-- EN: Druid -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Druid.degreeDatas.Druid.labelFemale>druidesse</Druid.degreeDatas.Druid.labelFemale>
+
+  <!-- EN: Paladin -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Paladin.degreeDatas.Paladin.label>paladin</Paladin.degreeDatas.Paladin.label>
+
+  <!-- EN: [PAWN_nameDef] has been bestowed with divine might and has sworn to uphold justice wherever [PAWN_pronoun] stands. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] -->
+  <Paladin.degreeDatas.Paladin.description>[PAWN_nameDef] a reçu une puissance divine et a juré de faire respecter la justice partout où [PAWN_pronoun] se trouve.</Paladin.degreeDatas.Paladin.description>
+
+  <!-- EN: Paladin -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Paladin.degreeDatas.Paladin.labelFemale>paladine</Paladin.degreeDatas.Paladin.labelFemale>
+
+  <!-- EN: Summoner -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Summoner.degreeDatas.Summoner.label>invocateur</Summoner.degreeDatas.Summoner.label>
+
+  <!-- EN: [PAWN_nameDef] is able to summon beings and materialize objects from other planes of existence. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <Summoner.degreeDatas.Summoner.description>[PAWN_nameDef] peut invoquer des êtres et matérialiser des objets venus d'autres plans d'existence.</Summoner.degreeDatas.Summoner.description>
+
+  <!-- EN: Summoner -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Summoner.degreeDatas.Summoner.labelFemale>invocatrice</Summoner.degreeDatas.Summoner.labelFemale>
+
+  <!-- EN: Necromancer -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <Necromancer.degreeDatas.Necromancer.label>nécromancien</Necromancer.degreeDatas.Necromancer.label>
+
+  <!-- EN: [PAWN_nameDef] is attuned with the forces of death. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <Necromancer.degreeDatas.Necromancer.description>[PAWN_nameDef] est en harmonie avec les forces de la mort.</Necromancer.degreeDatas.Necromancer.description>
+
+  <!-- EN: Necromancer -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Necromancer.degreeDatas.Necromancer.labelFemale>nécromancienne</Necromancer.degreeDatas.Necromancer.labelFemale>
+
+  <!-- EN: Lich -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <Lich.degreeDatas.Lich.label>liche</Lich.degreeDatas.Lich.label>
+
+  <!-- EN: [PAWN_nameDef] has transformed into a lich, forsaking life in exchange for an power and an immortal existence. [PAWN_pronoun] disdains menial taks, choosing to employ undead for trivial matters. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] -->
+  <Lich.degreeDatas.Lich.description>[PAWN_nameDef] s'est {PAWN_gender ? transformé : transformée} en liche, renonçant à la vie en échange du pouvoir et d'une existence immortelle. [PAWN_pronoun] dédaigne les tâches ingrates et préfère confier les affaires triviales aux morts-vivants.</Lich.degreeDatas.Lich.description>
+
+  <!-- EN: Lich -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Lich.degreeDatas.Lich.labelFemale>liche</Lich.degreeDatas.Lich.labelFemale>
+
+  <!-- EN: Priest -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Priest.degreeDatas.Priest.label>prêtre</Priest.degreeDatas.Priest.label>
+
+  <!-- EN: [PAWN_nameDef] is attuned with the forces of life and healing and has taken a vow against harming others. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <Priest.degreeDatas.Priest.description>[PAWN_nameDef] est en harmonie avec les forces de la vie et de la guérison, et a fait le vœu de ne pas nuire aux autres.</Priest.degreeDatas.Priest.description>
+
+  <!-- EN: Priest -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Priest.degreeDatas.Priest.labelFemale>prêtresse</Priest.degreeDatas.Priest.labelFemale>
+
+  <!-- EN: Entertainer -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <TM_Bard.degreeDatas.Entertainer.label>saltimbanque</TM_Bard.degreeDatas.Entertainer.label>
+
+  <!-- EN: [PAWN_nameDef] is a natural entertainer, able to lighten the mood and lift the spirits of everyone around [PAWN_objective]. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_objective] -->
+  <TM_Bard.degreeDatas.Entertainer.description>[PAWN_nameDef] divertit les gens naturellement et sait détendre l'atmosphère et remonter le moral de tout son entourage.</TM_Bard.degreeDatas.Entertainer.description>
+
+  <!-- EN: Performer -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <TM_Bard.degreeDatas.Performer.label>artiste</TM_Bard.degreeDatas.Performer.label>
+
+  <!-- EN: [PAWN_nameDef] is a performer; expanding on natural talent, [PAWN_pronoun] has begun to take an conscious role to improve the mood of other colonists. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] -->
+  <TM_Bard.degreeDatas.Performer.description>[PAWN_nameDef] est artiste. Développant son talent naturel, [PAWN_pronoun] s'emploie désormais consciemment à améliorer l'humeur des autres colons.</TM_Bard.degreeDatas.Performer.description>
+
+  <!-- EN: Minstrel -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <TM_Bard.degreeDatas.Minstrel.label>ménestrel</TM_Bard.degreeDatas.Minstrel.label>
+
+  <!-- EN: Everyone loves being around [PAWN_nameDef]. [PAWN_pronoun] has talent, wit and skill in many forms of entertainment and is able to make a personal connection with almost everyone. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] -->
+  <TM_Bard.degreeDatas.Minstrel.description>Tout le monde aime la compagnie de [PAWN_nameDef]. [PAWN_pronoun] a du talent, de l'esprit et de l'adresse dans de nombreuses formes de divertissement, et sait nouer un lien personnel avec presque tout le monde.</TM_Bard.degreeDatas.Minstrel.description>
+
+  <!-- EN: Bard -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <TM_Bard.degreeDatas.Bard.label>barde</TM_Bard.degreeDatas.Bard.label>
+
+  <!-- EN: [PAWN_nameDef] is a master entertainer. Sharp wit, deft hands, and dry humor are [PAWN_possessive] weapons, and [PAWN_pronoun] is a master of all [PAWN_possessive] weapons. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] [PAWN_pronoun] -->
+  <TM_Bard.degreeDatas.Bard.description>[PAWN_nameDef] maîtrise parfaitement l'art du divertissement. Un esprit vif, des mains agiles et un humour pince-sans-rire sont ses armes, et [PAWN_pronoun] les maîtrise toutes.</TM_Bard.degreeDatas.Bard.description>
+
+  <!-- EN: Entertainer -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_Bard.degreeDatas.Entertainer.labelFemale>saltimbanque</TM_Bard.degreeDatas.Entertainer.labelFemale>
+
+  <!-- EN: Performer -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_Bard.degreeDatas.Performer.labelFemale>artiste</TM_Bard.degreeDatas.Performer.labelFemale>
+
+  <!-- EN: Minstrel -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_Bard.degreeDatas.Minstrel.labelFemale>ménestrelle</TM_Bard.degreeDatas.Minstrel.labelFemale>
+
+  <!-- EN: Bard -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_Bard.degreeDatas.Bard.labelFemale>barde</TM_Bard.degreeDatas.Bard.labelFemale>
+
+  <!-- EN: Succubus -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Succubus.degreeDatas.Succubus.label>succube</Succubus.degreeDatas.Succubus.label>
+
+  <!-- EN: [PAWN_nameDef] has a strange genetic strain that grants her enhanced physical attributes. She is also extremely attractive with an exotic facial structure that captures the eye. A succubus is more likely to exploit her physical advantages and have others do her work for her. [PAWN_possessive] succubus charm has its disadvantages and can cause some to become jealous and even despise [PAWN_objective]. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] [PAWN_objective] -->
+  <Succubus.degreeDatas.Succubus.description>[PAWN_nameDef] possède une étrange souche génétique qui lui confère des attributs physiques améliorés. Elle est aussi extrêmement séduisante, avec un visage exotique qui attire le regard. Une succube a tendance à exploiter ses avantages physiques et à laisser les autres travailler à sa place. Son charme a ses inconvénients : il peut rendre certaines personnes jalouses, au point qu'elles la méprisent.</Succubus.degreeDatas.Succubus.description>
+
+  <!-- EN: Succubus -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Succubus.degreeDatas.Succubus.labelFemale>succube</Succubus.degreeDatas.Succubus.labelFemale>
+
+  <!-- EN: Warlock -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Warlock.degreeDatas.Warlock.label>démoniste</Warlock.degreeDatas.Warlock.label>
+
+  <!-- EN: [PAWN_nameDef] is a Warlock - able to manifest physical and demonic forces using his unique access to arcane power. The warlock shares the same genetic mixture as a succubus, but as a male, [PAWN_pronoun] is affected with mental enhancements that include clairvoyance and telekineses. The warlock can occasionally affect the outcome of a social interaction using their mental capabilities, regardless of how the interaction actually occurred. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] -->
+  <Warlock.degreeDatas.Warlock.description>[PAWN_nameDef] est un démoniste, capable de manifester des forces physiques et démoniaques grâce à son accès unique au pouvoir arcanique. Le démoniste partage le mélange génétique de la succube mais, chez l'homme, celui-ci apporte des améliorations mentales, dont la clairvoyance et la télékinésie. Le démoniste peut parfois influencer l'issue d'une interaction sociale par ses facultés mentales, quel que soit son déroulement réel.</Warlock.degreeDatas.Warlock.description>
+
+  <!-- EN: Warlock -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Warlock.degreeDatas.Warlock.labelFemale>démoniste</Warlock.degreeDatas.Warlock.labelFemale>
+
+  <!-- EN: Geomancer -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Geomancer.degreeDatas.Geomancer.label>géomancien</Geomancer.degreeDatas.Geomancer.label>
+
+  <!-- EN: [PAWN_nameDef] is attuned with the earth and natural order, drawing power from the physical realm and intertwining it with arcane energy. [PAWN_pronoun] is capable of reinforcing physical elements, and bending them, as [PAWN_pronoun] needs. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] -->
+  <Geomancer.degreeDatas.Geomancer.description>[PAWN_nameDef] est en harmonie avec la terre et l'ordre naturel. [PAWN_pronoun] puise son pouvoir dans le monde physique et l'entremêle à l'énergie arcanique, et peut renforcer les éléments physiques ou les façonner selon ses besoins.</Geomancer.degreeDatas.Geomancer.description>
+
+  <!-- EN: Geomancer -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Geomancer.degreeDatas.Geomancer.labelFemale>géomancienne</Geomancer.degreeDatas.Geomancer.labelFemale>
+
+  <!-- EN: Technomancer -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <Technomancer.degreeDatas.Technomancer.label>technomancien</Technomancer.degreeDatas.Technomancer.label>
+
+  <!-- EN: [PAWN_nameDef] has learned to see magic and science as two parts of the same force and is able to use arcane power to interface directly with components of technology. [PAWN_pronoun] is capable of manipulating objects with advanced mechanics, electronics, or computing it to achieve [PAWN_possessive] goals, but has difficulty interacting with biological systems. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] [PAWN_possessive] -->
+  <Technomancer.degreeDatas.Technomancer.description>[PAWN_nameDef] a appris à voir la magie et la science comme les deux faces d'une même force et peut utiliser le pouvoir arcanique pour interagir directement avec les composants technologiques. [PAWN_pronoun] sait manipuler les objets à mécanique, électronique ou informatique avancée pour parvenir à ses fins, mais a du mal à interagir avec les systèmes biologiques.</Technomancer.degreeDatas.Technomancer.description>
+
+  <!-- EN: Technomancer -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Technomancer.degreeDatas.Technomancer.labelFemale>technomancienne</Technomancer.degreeDatas.Technomancer.labelFemale>
+
+  <!-- EN: Blood Mage -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <BloodMage.degreeDatas.Blood_Mage.label>mage de sang</BloodMage.degreeDatas.Blood_Mage.label>
+
+  <!-- EN: [PAWN_nameDef] is a blood mage and has consigned to the dark art of manipulating the life blood of living things as a means of increasing [PAWN_possessive] power.\n\nAs a blood mage, [PAWN_nameDef] has learned to control the life force within and command it to [PAWN_possessive] will. [PAWN_possessive] connection to life makes it easier to associate with other living things, but doesn't appreciate effort without immediate results. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] -->
+  <BloodMage.degreeDatas.Blood_Mage.description>[PAWN_nameDef] est mage de sang et s'est {PAWN_gender ? voué : vouée} à l'art obscur de manipuler le sang vital des êtres vivants pour accroître son pouvoir.\n\nEn tant que mage de sang, [PAWN_nameDef] a appris à maîtriser sa force vitale et à la plier à sa volonté. Son lien avec la vie lui permet de s'entendre plus facilement avec les autres êtres vivants, mais [PAWN_pronoun] n'apprécie pas les efforts sans résultat immédiat.</BloodMage.degreeDatas.Blood_Mage.description>
+
+  <!-- EN: Blood Mage -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <BloodMage.degreeDatas.Blood_Mage.labelFemale>mage de sang</BloodMage.degreeDatas.Blood_Mage.labelFemale>
+
+  <!-- EN: Enchanter -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Enchanter.degreeDatas.Enchanter.label>enchanteur</Enchanter.degreeDatas.Enchanter.label>
+
+  <!-- EN: [PAWN_nameDef] is an enchanter, attuned to the composition of matter and materials. [PAWN_pronoun] can manipulate matter to [PAWN_possessive] will, frequently in unnatural ways, and [PAWN_possessive] powers of transmutation can be permanent when sufficient effort is applied. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] [PAWN_possessive] -->
+  <Enchanter.degreeDatas.Enchanter.description>[PAWN_nameDef] pratique l'enchantement et est en harmonie avec la composition de la matière et des matériaux. [PAWN_pronoun] peut manipuler la matière à sa guise, souvent de façon peu naturelle, et ses pouvoirs de transmutation peuvent être permanents au prix d'efforts suffisants.</Enchanter.degreeDatas.Enchanter.description>
+
+  <!-- EN: Enchanter -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Enchanter.degreeDatas.Enchanter.labelFemale>enchanteresse</Enchanter.degreeDatas.Enchanter.labelFemale>
+
+  <!-- EN: Chronomancer -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <Chronomancer.degreeDatas.Chronomancer.label>chronomancien</Chronomancer.degreeDatas.Chronomancer.label>
+
+  <!-- EN: [PAWN_nameDef] is a chronomancer. Through arcane sight, [PAWN_pronoun] is able to view reality as it once was and as it could be, and can manipulate objects between those realities. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] -->
+  <Chronomancer.degreeDatas.Chronomancer.description>[PAWN_nameDef] pratique la chronomancie. Grâce à sa vision arcanique, [PAWN_pronoun] peut voir la réalité telle qu'elle était et telle qu'elle pourrait être, et déplacer des objets entre ces réalités.</Chronomancer.degreeDatas.Chronomancer.description>
+
+  <!-- EN: Chronomancer -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Chronomancer.degreeDatas.Chronomancer.labelFemale>chronomancienne</Chronomancer.degreeDatas.Chronomancer.labelFemale>
+
+  <!-- EN: Chaos Mage -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <ChaosMage.degreeDatas.Chaos_Mage.label>mage du chaos</ChaosMage.degreeDatas.Chaos_Mage.label>
+
+  <!-- EN: [PAWN_nameDef] has rejected all predefined magic paths and refuses to attribute objective reality in [PAWN_possessive] search for power; there are no truths, all magic is permitted. This tradition has enabled [PAWN_nameDef] to learn any type of magic, although [PAWN_pronoun] will never master any. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] [PAWN_pronoun] -->
+  <ChaosMage.degreeDatas.Chaos_Mage.description>[PAWN_nameDef] a rejeté toutes les voies magiques établies et refuse d'admettre une réalité objective dans sa quête de pouvoir : il n'y a pas de vérités, toute magie est permise. Cette tradition permet à [PAWN_nameDef] d'apprendre n'importe quel type de magie, mais [PAWN_pronoun] n'en maîtrisera jamais aucun.</ChaosMage.degreeDatas.Chaos_Mage.description>
+
+  <!-- EN: Chaos Mage -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <ChaosMage.degreeDatas.Chaos_Mage.labelFemale>mage du chaos</ChaosMage.degreeDatas.Chaos_Mage.labelFemale>
+
+  <!-- EN: Shadow -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <TM_TheShadow.degreeDatas.Shadow.label>ombre</TM_TheShadow.degreeDatas.Shadow.label>
+
+  <!-- EN: [PAWN_nameDef] is a half-breed demon with an affinity for shadow magic. [PAWN_pronoun] has developed [PAWN_possessive] unique talents through combat training and physical conditioning making [PAWN_objective] the perfect assassin. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] [PAWN_possessive] [PAWN_objective] -->
+  <TM_TheShadow.degreeDatas.Shadow.description>[PAWN_nameDef] est à moitié démon et possède une affinité avec la magie de l'ombre. [PAWN_pronoun] a développé ses talents uniques par l'entraînement au combat et le conditionnement physique, ce qui fait de {PAWN_gender ? lui un assassin parfait : elle une assassin parfaite}.</TM_TheShadow.degreeDatas.Shadow.description>
+
+  <!-- EN: Shadow -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_TheShadow.degreeDatas.Shadow.labelFemale>ombre</TM_TheShadow.degreeDatas.Shadow.labelFemale>
+
+  <!-- EN: Brightmage -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <TM_Brightmage.degreeDatas.Brightmage.label>mage de lumière</TM_Brightmage.degreeDatas.Brightmage.label>
+
+  <!-- EN: [PAWN_nameDef] is a brightmage, able to harness the powers of light to purge evil. [PAWN_pronoun] approaches any task with an unrivaled fervor that usually places [PAWN_objective] at the forefront. Being a Brightmage introduces a dependency on the sun and light, because of this, [PAWN_nameDef] has developed an intense hatred for shadowy and dark caricatures. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] [PAWN_objective] -->
+  <TM_Brightmage.degreeDatas.Brightmage.description>[PAWN_nameDef] est mage de lumière et peut exploiter les pouvoirs de la lumière pour purger le mal. [PAWN_pronoun] aborde chaque tâche avec une ferveur sans égale qui l'amène souvent en première ligne. Les mages de lumière dépendent du soleil et de la lumière, et [PAWN_nameDef] a donc développé une haine intense des êtres d'ombre et de ténèbres.</TM_Brightmage.degreeDatas.Brightmage.description>
+
+  <!-- EN: Brightmage -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_Brightmage.degreeDatas.Brightmage.labelFemale>mage de lumière</TM_Brightmage.degreeDatas.Brightmage.labelFemale>
+
+  <!-- EN: Shaman -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <TM_Shaman.degreeDatas.Shaman.label>chaman</TM_Shaman.degreeDatas.Shaman.label>
+
+  <!-- EN: Shamans take a more harmonious approach to arcane powers than most mages, choosing to pursue a path that works with the ebb and flow of magic to offset or enhance the natural order. [PAWN_nameDef] is kin to the spirit realm and more attuned to nature and its elements. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <TM_Shaman.degreeDatas.Shaman.description>Les chamans abordent les pouvoirs arcaniques de façon plus harmonieuse que la plupart des mages : ils suivent une voie qui accompagne le flux et le reflux de la magie pour compenser ou renforcer l'ordre naturel. [PAWN_nameDef] est proche du monde des esprits et davantage en harmonie avec la nature et ses éléments.</TM_Shaman.degreeDatas.Shaman.description>
+
+  <!-- EN: Shaman -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_Shaman.degreeDatas.Shaman.labelFemale>chamane</TM_Shaman.degreeDatas.Shaman.labelFemale>
+
+  <!-- EN: Golemancer -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <TM_Golemancer.degreeDatas.Golemancer.label>golémancien</TM_Golemancer.degreeDatas.Golemancer.label>
+
+  <!-- EN: Golemancers prefer to weave their magic through powerful runes and sigils that are able to transfer purpose into an object. [PAWN_nameDef] is no exception; [PAWN_pronoun] can create runes that enhance basic mechanics, alter chemicals in biological matter, and animate mundane material into life-like, monstrous creatures. Golemancers are most effective when channeling their magic through symbols and find it more difficult to convert mana to energy directly but are also have higher arcane resistances. Most golemancers tend to find rocks more interesting than people and have little concern for cleanliness. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] -->
+  <TM_Golemancer.degreeDatas.Golemancer.description>Les golémanciens préfèrent tisser leur magie à travers des runes et des sceaux puissants, capables de donner un but à un objet. [PAWN_nameDef] ne fait pas exception : [PAWN_pronoun] peut créer des runes qui améliorent des mécanismes simples, modifient la chimie de la matière biologique et animent la matière ordinaire en créatures monstrueuses presque vivantes. Les golémanciens sont plus efficaces lorsqu'ils canalisent leur magie par des symboles et ont plus de mal à convertir directement le mana en énergie, mais ils ont aussi une meilleure résistance arcanique. La plupart trouvent les pierres plus intéressantes que les gens et se soucient peu de la propreté.</TM_Golemancer.degreeDatas.Golemancer.description>
+
+  <!-- EN: Golemancer -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_Golemancer.degreeDatas.Golemancer.labelFemale>golémancienne</TM_Golemancer.degreeDatas.Golemancer.labelFemale>
+
+  <!-- EN: Possessed -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <TM_Possessed.degreeDatas.Possessed.label>possédé</TM_Possessed.degreeDatas.Possessed.label>
+
+  <!-- EN: The body of [PAWN_nameDef] is inhabited by the spirit of another pawn. Possession in a living pawn creates an internal conflict as the functions of the body are shared between two souls. This conflict can be reduced if personalities align, but will become further aggravated if they contrast. Possession of a deceased pawn will not experience mental conflicts, but will slowly deplete the energy of the possessing spirit. Spirit can be recharged through meditation or absorption. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <TM_Possessed.degreeDatas.Possessed.description>Le corps de [PAWN_nameDef] est habité par l'esprit d'une autre personne. Chez un être vivant, la possession crée un conflit intérieur, car deux âmes se partagent les fonctions du corps. Ce conflit s'atténue si les personnalités s'accordent, mais s'aggrave si elles s'opposent. La possession d'un défunt n'entraîne pas de conflit mental, mais épuise lentement l'énergie de l'esprit possesseur. L'esprit peut se recharger par la méditation ou l'absorption.</TM_Possessed.degreeDatas.Possessed.description>
+
+  <!-- EN: Possessed -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_Possessed.degreeDatas.Possessed.labelFemale>possédée</TM_Possessed.degreeDatas.Possessed.labelFemale>
+
+  <!-- EN: Spirit -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <TM_Possessor.degreeDatas.Spirit.label>esprit</TM_Possessor.degreeDatas.Spirit.label>
+
+  <!-- EN: The body of [PAWN_nameDef] is inhabited by the spirit of another pawn. Possession in a living pawn creates an internal conflict as the functions of the body are shared between two souls. This conflict can be reduced if personalities align, but will become further aggravated if they contrast. Possession of a deceased pawn will not experience mental conflicts, but will slowly deplete the energy of the possessing spirit. Spirit can be recharged through meditation or absorption. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <TM_Possessor.degreeDatas.Spirit.description>Le corps de [PAWN_nameDef] est habité par l'esprit d'une autre personne. Chez un être vivant, la possession crée un conflit intérieur, car deux âmes se partagent les fonctions du corps. Ce conflit s'atténue si les personnalités s'accordent, mais s'aggrave si elles s'opposent. La possession d'un défunt n'entraîne pas de conflit mental, mais épuise lentement l'énergie de l'esprit possesseur. L'esprit peut se recharger par la méditation ou l'absorption.</TM_Possessor.degreeDatas.Spirit.description>
+
+  <!-- EN: Spirit -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_Possessor.degreeDatas.Spirit.labelFemale>esprit</TM_Possessor.degreeDatas.Spirit.labelFemale>
+
+  <!-- EN: physically adept -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <PhysicalProdigy.degreeDatas.physically_adept.label>doué pour le combat</PhysicalProdigy.degreeDatas.physically_adept.label>
+
+  <!-- EN: [PAWN_nameDef] is physically adept and has potential to learn special combat forms. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <PhysicalProdigy.degreeDatas.physically_adept.description>[PAWN_nameDef] est {PAWN_gender ? doué : douée} pour le combat et a le potentiel d'apprendre des techniques de combat particulières.</PhysicalProdigy.degreeDatas.physically_adept.description>
+
+  <!-- EN: physically adept -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <PhysicalProdigy.degreeDatas.physically_adept.labelFemale>douée pour le combat</PhysicalProdigy.degreeDatas.physically_adept.labelFemale>
+
+  <!-- EN: Wayfarer -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <TM_Wayfarer.degreeDatas.Wayfarer.label>voyageur</TM_Wayfarer.degreeDatas.Wayfarer.label>
+
+  <!-- EN: [PAWN_nameDef] is a wayfarer; an self-disciplined fighter that excels at tricks and dirty fighting. [PAWN_possessive] carefree personality has kept [PAWN_objective] from developing class abilities. Instead, [PAWN_pronoun] has learned to improve a vast number of utility abilities that allow [PAWN_objective] to adapt to any situation.\n\nWayfarers prefer the open road and will gain a mood boost for being in a caravan, and any caravan with a wayfarer will travel 25% faster. However, wayfarers will suffer a mood penalty if they remain at colony for too long. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] [PAWN_objective] [PAWN_pronoun] -->
+  <TM_Wayfarer.degreeDatas.Wayfarer.description>[PAWN_nameDef] est {PAWN_gender ? un voyageur : une voyageuse}, membre d'une classe de combattants autodisciplinés qui excellent dans les ruses et les coups bas. Son caractère insouciant l'a {PAWN_gender ? empêché : empêchée} de développer des capacités de classe. [PAWN_pronoun] a plutôt appris à perfectionner un grand nombre de capacités utilitaires qui lui permettent de s'adapter à toutes les situations.\n\nLes voyageurs préfèrent la route et gagnent un bonus d'humeur lorsqu'ils font partie d'une caravane, et toute caravane qui en compte un se déplace 25 % plus vite. En revanche, ils subissent une pénalité d'humeur s'ils restent trop longtemps dans une colonie.</TM_Wayfarer.degreeDatas.Wayfarer.description>
+
+  <!-- EN: Wayfarer -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_Wayfarer.degreeDatas.Wayfarer.labelFemale>voyageuse</TM_Wayfarer.degreeDatas.Wayfarer.labelFemale>
+
+  <!-- EN: Apothecary -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <TM_Apothecary.degreeDatas.Apothecary.label>apothicaire</TM_Apothecary.degreeDatas.Apothecary.label>
+
+  <!-- EN: [PAWN_nameDef] is an apothecary, trained in the preparation of medicines, balms, tinctures and drugs. [PAWN_possessive] profession exhibits strict discipline and dedication, and [PAWN_pronoun] has learned to apply [PAWN_possessive] discipline to more generic, physical skills. With training, [PAWN_pronoun] can become capable in many combat techniques to augment [PAWN_possessive] skill in herbs. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] [PAWN_pronoun] -->
+  <TM_Apothecary.degreeDatas.Apothecary.description>[PAWN_nameDef] est apothicaire et connaît la préparation des médicaments, baumes, teintures et drogues. Son métier exige une discipline et un dévouement stricts, et [PAWN_pronoun] a appris à appliquer cette discipline à des compétences physiques plus générales. Avec de l'entraînement, [PAWN_pronoun] peut maîtriser de nombreuses techniques de combat pour compléter sa science des herbes.</TM_Apothecary.degreeDatas.Apothecary.description>
+
+  <!-- EN: Apothecary -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_Apothecary.degreeDatas.Apothecary.labelFemale>apothicaire</TM_Apothecary.degreeDatas.Apothecary.labelFemale>
+
+  <!-- EN: Gladiator -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Gladiator.degreeDatas.Gladiator.label>gladiateur</Gladiator.degreeDatas.Gladiator.label>
+
+  <!-- EN: [PAWN_nameDef] has learned how to train the Gladiator combat style. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <Gladiator.degreeDatas.Gladiator.description>[PAWN_nameDef] a appris à s'entraîner au style de combat du gladiateur.</Gladiator.degreeDatas.Gladiator.description>
+
+  <!-- EN: Gladiator -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Gladiator.degreeDatas.Gladiator.labelFemale>gladiatrice</Gladiator.degreeDatas.Gladiator.labelFemale>
+
+  <!-- EN: Woodsman -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Ranger.degreeDatas.Woodsman.label>homme des bois</Ranger.degreeDatas.Woodsman.label>
+
+  <!-- EN: [PAWN_nameDef] is a trained woodsman; preferring the silence and lethality of a bow and armed with field-craft and cunning, [PAWN_pronoun] is prepared to defend [PAWN_possessive] land from invaders. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] [PAWN_possessive] -->
+  <Ranger.degreeDatas.Woodsman.description>[PAWN_nameDef] connaît bien les bois. Préférant le silence et la létalité de l'arc, {PAWN_gender ? armé : armée} de sa connaissance du terrain et de sa ruse, [PAWN_pronoun] est {PAWN_gender ? prêt : prête} à défendre ses terres contre les envahisseurs.</Ranger.degreeDatas.Woodsman.description>
+
+  <!-- EN: Hunter -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Ranger.degreeDatas.Hunter.label>chasseur</Ranger.degreeDatas.Hunter.label>
+
+  <!-- EN: [PAWN_nameDef] is a hunter; [PAWN_pronoun] employs field-craft, cunning, and skill with a bow to defend [PAWN_possessive] land from invaders. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] [PAWN_possessive] -->
+  <Ranger.degreeDatas.Hunter.description>[PAWN_nameDef] est {PAWN_gender ? un chasseur : une chasseuse}. [PAWN_pronoun] se sert de sa connaissance du terrain, de sa ruse et de son adresse à l'arc pour défendre ses terres contre les envahisseurs.</Ranger.degreeDatas.Hunter.description>
+
+  <!-- EN: Scout -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Ranger.degreeDatas.Scout.label>éclaireur</Ranger.degreeDatas.Scout.label>
+
+  <!-- EN: [PAWN_nameDef] is a scout; comfortable in the wilds, and relied upon to be the eyes and ears of a colony. [PAWN_pronoun] employs expertise in field-craft, cunning, and the bow to defend [PAWN_possessive] land from invaders. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] [PAWN_possessive] -->
+  <Ranger.degreeDatas.Scout.description>[PAWN_nameDef] est {PAWN_gender ? un éclaireur : une éclaireuse}, à l'aise dans la nature, sur qui l'on compte pour être les yeux et les oreilles de la colonie. [PAWN_pronoun] se sert de sa connaissance du terrain, de sa ruse et de son arc pour défendre ses terres contre les envahisseurs.</Ranger.degreeDatas.Scout.description>
+
+  <!-- EN: Ranger -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Ranger.degreeDatas.Ranger.label>rôdeur</Ranger.degreeDatas.Ranger.label>
+
+  <!-- EN: [PAWN_nameDef] is a ranger; master of the wilds.  [PAWN_pronoun] is a master of [PAWN_possessive] craft and defender of [PAWN_possessive] land. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] [PAWN_possessive] -->
+  <Ranger.degreeDatas.Ranger.description>[PAWN_nameDef] est {PAWN_gender ? un rôdeur : une rôdeuse} et règne sur les terres sauvages. [PAWN_pronoun] maîtrise parfaitement son art et défend ses terres.</Ranger.degreeDatas.Ranger.description>
+
+  <!-- EN: Woodsman -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Ranger.degreeDatas.Woodsman.labelFemale>femme des bois</Ranger.degreeDatas.Woodsman.labelFemale>
+
+  <!-- EN: Hunter -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Ranger.degreeDatas.Hunter.labelFemale>chasseuse</Ranger.degreeDatas.Hunter.labelFemale>
+
+  <!-- EN: Scout -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Ranger.degreeDatas.Scout.labelFemale>éclaireuse</Ranger.degreeDatas.Scout.labelFemale>
+
+  <!-- EN: Ranger -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Ranger.degreeDatas.Ranger.labelFemale>rôdeuse</Ranger.degreeDatas.Ranger.labelFemale>
+
+  <!-- EN: Sharpshooter -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <TM_Sniper.degreeDatas.Sharpshooter.label>tireur de précision</TM_Sniper.degreeDatas.Sharpshooter.label>
+
+  <!-- EN: [PAWN_nameDef] has trained to become a sniper, skilled in the economy and accuracy of long range, small arms combat. Training to become a sniper has caused some colonists to be uncomfortable around [PAWN_objective], not that [PAWN_pronoun] cares. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_objective] [PAWN_pronoun] -->
+  <TM_Sniper.degreeDatas.Sharpshooter.description>[PAWN_nameDef] suit l'entraînement des tireurs d'élite et maîtrise l'économie et la précision du tir à longue portée à l'arme légère. Cet entraînement met certains colons mal à l'aise en sa présence, mais [PAWN_pronoun] s'en moque.</TM_Sniper.degreeDatas.Sharpshooter.description>
+
+  <!-- EN: Sniper -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <TM_Sniper.degreeDatas.Sniper.label>tireur d'élite</TM_Sniper.degreeDatas.Sniper.label>
+
+  <!-- EN: [PAWN_nameDef] has trained to become a sniper, skilled in the economy and accuracy of long range, small arms combat. Becoming a sniper has caused [PAWN_objective] to become distanced from other colonists and somewhat unapproachable, not that [PAWN_pronoun] cares. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_objective] [PAWN_pronoun] -->
+  <TM_Sniper.degreeDatas.Sniper.description>[PAWN_nameDef] a terminé l'entraînement des tireurs d'élite et maîtrise l'économie et la précision du tir à longue portée à l'arme légère. Cela l'a {PAWN_gender ? éloigné : éloignée} des autres colons et rendu d'un abord difficile, mais [PAWN_pronoun] s'en moque.</TM_Sniper.degreeDatas.Sniper.description>
+
+  <!-- EN: Master Sniper -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_Sniper.degreeDatas.Master_Sniper.label>maître tireur d'élite</TM_Sniper.degreeDatas.Master_Sniper.label>
+
+  <!-- EN: [PAWN_nameDef] is a master sniper, skilled in the economy and accuracy of long range, small arms combat. Being a sniper has made [PAWN_objective] avoid other colonists, not that they care. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_objective] -->
+  <TM_Sniper.degreeDatas.Master_Sniper.description>[PAWN_nameDef] est {PAWN_gender ? passé : passée} maître dans l'art du tir d'élite et maîtrise l'économie et la précision du tir à longue portée à l'arme légère. Depuis, [PAWN_pronoun] évite les autres colons, qui ne s'en plaignent pas.</TM_Sniper.degreeDatas.Master_Sniper.description>
+
+  <!-- EN: Legendary Sniper -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <TM_Sniper.degreeDatas.Legendary_Sniper.label>tireur d'élite légendaire</TM_Sniper.degreeDatas.Legendary_Sniper.label>
+
+  <!-- EN: [PAWN_nameDef] is a legendary sniper, skilled in the economy and accuracy of long range, small arms combat.  Other colonists avoid eye contact and whisper in corners about how dangerous [PAWN_pronoun] is and that suits [PAWN_objective] just fine. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] [PAWN_objective] -->
+  <TM_Sniper.degreeDatas.Legendary_Sniper.description>[PAWN_nameDef] est {PAWN_gender ? un tireur : une tireuse} d'élite légendaire et maîtrise l'économie et la précision du tir à longue portée à l'arme légère. Les autres colons évitent son regard et chuchotent dans les coins qu'[PAWN_pronoun] est très {PAWN_gender ? dangereux : dangereuse}, ce qui lui convient parfaitement.</TM_Sniper.degreeDatas.Legendary_Sniper.description>
+
+  <!-- EN: Sharpshooter -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_Sniper.degreeDatas.Sharpshooter.labelFemale>tireuse de précision</TM_Sniper.degreeDatas.Sharpshooter.labelFemale>
+
+  <!-- EN: Sniper -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_Sniper.degreeDatas.Sniper.labelFemale>tireuse d'élite</TM_Sniper.degreeDatas.Sniper.labelFemale>
+
+  <!-- EN: Master Sniper -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_Sniper.degreeDatas.Master_Sniper.labelFemale>maître tireuse d'élite</TM_Sniper.degreeDatas.Master_Sniper.labelFemale>
+
+  <!-- EN: Legendary Sniper -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_Sniper.degreeDatas.Legendary_Sniper.labelFemale>tireuse d'élite légendaire</TM_Sniper.degreeDatas.Legendary_Sniper.labelFemale>
+
+  <!-- EN: Bladesman -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Bladedancer.degreeDatas.Bladesman.label>bretteur</Bladedancer.degreeDatas.Bladesman.label>
+
+  <!-- EN: [PAWN_nameDef] is training to become a master of the blade and excels at fighting in melee combat. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <Bladedancer.degreeDatas.Bladesman.description>[PAWN_nameDef] s'entraîne pour devenir maître de la lame et excelle au corps à corps.</Bladedancer.degreeDatas.Bladesman.description>
+
+  <!-- EN: Blademaster -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <Bladedancer.degreeDatas.Blademaster.label>maître-lame</Bladedancer.degreeDatas.Blademaster.label>
+
+  <!-- EN: [PAWN_nameDef] has trained to become a sword master, dangerously skilled in melee combat. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <Bladedancer.degreeDatas.Blademaster.description>[PAWN_nameDef] s'est {PAWN_gender ? entraîné : entraînée} pour devenir maître d'armes et fait preuve d'un talent redoutable au corps à corps.</Bladedancer.degreeDatas.Blademaster.description>
+
+  <!-- EN: Bladedancer -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <Bladedancer.degreeDatas.Bladedancer.label>danselame</Bladedancer.degreeDatas.Bladedancer.label>
+
+  <!-- EN: [PAWN_nameDef] is a blade dancer, highly skilled in melee combat.  Watching [PAWN_objective] fight is like watching a dance, every action precise and flawless as it flows from one form into another. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_objective] -->
+  <Bladedancer.degreeDatas.Bladedancer.description>[PAWN_nameDef] est danselame et possède un grand talent au corps à corps. L'observer au combat, c'est comme regarder une danse : chaque geste est précis et sans défaut, et s'enchaîne d'une figure à l'autre.</Bladedancer.degreeDatas.Bladedancer.description>
+
+  <!-- EN: Legendary bladedancer -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Bladedancer.degreeDatas.Legendary_bladedancer.label>danselame légendaire</Bladedancer.degreeDatas.Legendary_bladedancer.label>
+
+  <!-- EN: [PAWN_nameDef] has become a legend, [PAWN_possessive] skill in melee combat is is known across the world. [PAWN_possessive] skill in combat makes it look as if each movement, each strike, is merely a stitch in a tapestry that depicts [PAWN_possessive] victory. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] -->
+  <Bladedancer.degreeDatas.Legendary_bladedancer.description>[PAWN_nameDef] est {PAWN_gender ? devenu : devenue} une légende et son talent au corps à corps est connu dans le monde entier. Au combat, chaque mouvement, chaque coup semble n'être qu'un point dans une tapisserie qui représente sa victoire.</Bladedancer.degreeDatas.Legendary_bladedancer.description>
+
+  <!-- EN: Bladesman -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Bladedancer.degreeDatas.Bladesman.labelFemale>bretteuse</Bladedancer.degreeDatas.Bladesman.labelFemale>
+
+  <!-- EN: Blademaster -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Bladedancer.degreeDatas.Blademaster.labelFemale>maître-lame</Bladedancer.degreeDatas.Blademaster.labelFemale>
+
+  <!-- EN: Bladedancer -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Bladedancer.degreeDatas.Bladedancer.labelFemale>danselame</Bladedancer.degreeDatas.Bladedancer.labelFemale>
+
+  <!-- EN: Legendary bladedancer -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Bladedancer.degreeDatas.Legendary_bladedancer.labelFemale>danselame légendaire</Bladedancer.degreeDatas.Legendary_bladedancer.labelFemale>
+
+  <!-- EN: Faceless -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Faceless.degreeDatas.Faceless.label>sans-visage</Faceless.degreeDatas.Faceless.label>
+
+  <!-- EN: [PAWN_nameDef] is a master of disguise and imitation; able to manipulate and capture the muscle and mental actions of another and release it as their own. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <Faceless.degreeDatas.Faceless.description>[PAWN_nameDef] excelle dans le déguisement et l'imitation. [PAWN_pronoun] sait manipuler et capturer les actions musculaires et mentales d'autrui, puis les reproduire comme les siennes.</Faceless.degreeDatas.Faceless.description>
+
+  <!-- EN: Faceless -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Faceless.degreeDatas.Faceless.labelFemale>sans-visage</Faceless.degreeDatas.Faceless.labelFemale>
+
+  <!-- EN: Psionic -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <TM_Psionic.degreeDatas.Psionic.label>psionique</TM_Psionic.degreeDatas.Psionic.label>
+
+  <!-- EN: [PAWN_nameDef] is a Psionic - able to manifest mental willpower into raw energy without the use of a psychic amplifier. [PAWN_pronoun] is able to project psionic energy but finds it easier and more efficient to apply it as an extension of [PAWN_possessive] body. For this reason, [PAWN_pronoun] prefers to be free of encumbering weapons when manifesting psionic energy.\n\n[PAWN_nameDef] has become less social since developing psionic powers, preferring to be unhindered by other pawns.\n\n*The regeneration rate of psionic energy is based on psychic sensitivity - reducing sensitivity to 0 will prevent psionic energy from regenerating. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] [PAWN_possessive] -->
+  <TM_Psionic.degreeDatas.Psionic.description>[PAWN_nameDef] est psionique et peut transformer sa volonté en énergie brute sans l'aide d'un amplificateur psychique. [PAWN_pronoun] peut projeter l'énergie psionique, mais trouve plus simple et plus efficace de l'employer comme une extension de son corps. C'est pourquoi [PAWN_pronoun] préfère ne pas s'encombrer d'armes lorsqu'[PAWN_pronoun] manifeste cette énergie.\n\n[PAWN_nameDef] est moins sociable depuis l'apparition de ses pouvoirs psioniques et préfère que personne ne l'entrave.\n\n*La vitesse de régénération de l'énergie psionique dépend de la sensibilité psychique : une sensibilité réduite à 0 empêche toute régénération.</TM_Psionic.degreeDatas.Psionic.description>
+
+  <!-- EN: Psionic -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_Psionic.degreeDatas.Psionic.labelFemale>psionique</TM_Psionic.degreeDatas.Psionic.labelFemale>
+
+  <!-- EN: Death Knight -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <DeathKnight.degreeDatas.Death_Knight.label>chevalier de la mort</DeathKnight.degreeDatas.Death_Knight.label>
+
+  <!-- EN: [PAWN_nameDef] is a Death Knight - harbinger of doom and a representative of the ever approaching inevitability of death and decay. [PAWN_possessive] solemn attitude makes most pawns uneasy and even fewer approve of [PAWN_possessive] methods. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] -->
+  <DeathKnight.degreeDatas.Death_Knight.description>[PAWN_nameDef] est {PAWN_gender ? un chevalier : une chevaleresse} de la mort, annonciateur du désastre et symbole de l'approche inévitable de la mort et de la décomposition. Son attitude solennelle met la plupart des gens mal à l'aise, et plus rares encore sont ceux qui approuvent ses méthodes.</DeathKnight.degreeDatas.Death_Knight.description>
+
+  <!-- EN: Death Knight -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <DeathKnight.degreeDatas.Death_Knight.labelFemale>chevaleresse de la mort</DeathKnight.degreeDatas.Death_Knight.labelFemale>
+
+  <!-- EN: Monk -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <TM_Monk.degreeDatas.Monk.label>moine</TM_Monk.degreeDatas.Monk.label>
+
+  <!-- EN: [PAWN_nameDef] is a Monk, dedicated to mastering Chi - the energy that connects all life in the universe. [PAWN_pronoun] harnesses Chi to create magical effects and exceed [PAWN_possessive] physical capabilities. [PAWN_nameDef] is also able to disrupt the Chi in others, affecting their command over spells and abilities. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] [PAWN_possessive] -->
+  <TM_Monk.degreeDatas.Monk.description>[PAWN_nameDef] est {PAWN_gender ? un moine voué : une moniale vouée} à la maîtrise du chi, l'énergie qui relie toute vie dans l'univers. [PAWN_pronoun] exploite le chi pour créer des effets magiques et dépasser ses capacités physiques. [PAWN_nameDef] peut aussi perturber le chi des autres et leur maîtrise des sorts et des capacités.</TM_Monk.degreeDatas.Monk.description>
+
+  <!-- EN: Monk -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_Monk.degreeDatas.Monk.labelFemale>moniale</TM_Monk.degreeDatas.Monk.labelFemale>
+
+  <!-- EN: Commander -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <TM_Commander.degreeDatas.Commander.label>commandant</TM_Commander.degreeDatas.Commander.label>
+
+  <!-- EN: As a Commander, [PAWN_nameDef] exhibits a charismatic personality and stalwart presence that makes other pawns want to follow [PAWN_possessive] lead. Commander's utilize the weight of their presence to inspire nearby pawns, and when that's not enough, they can issue orders that drive their followers to victory. Because [PAWN_nameDef] is used to everyone doing [PAWN_possessive] bidding, [PAWN_pronoun] considers menial tasks beneath [PAWN_possessive] status, and is generally a lackluster worker. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] [PAWN_pronoun] -->
+  <TM_Commander.degreeDatas.Commander.description>[PAWN_nameDef] commande : sa personnalité charismatique et sa présence inébranlable donnent envie aux autres de suivre son exemple. Les commandants se servent du poids de leur présence pour inspirer leur entourage et, quand cela ne suffit pas, donnent des ordres qui mènent leurs troupes à la victoire. {PAWN_gender ? Habitué : Habituée} à ce que chacun lui obéisse, [PAWN_nameDef] juge les tâches ingrates indignes de son rang et travaille en général sans ardeur.</TM_Commander.degreeDatas.Commander.description>
+
+  <!-- EN: Commander -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_Commander.degreeDatas.Commander.labelFemale>commandante</TM_Commander.degreeDatas.Commander.labelFemale>
+
+  <!-- EN: Super Soldier -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_SuperSoldier.degreeDatas.Super_Soldier.label>super-soldat</TM_SuperSoldier.degreeDatas.Super_Soldier.label>
+
+  <!-- EN: [PAWN_nameDef] is a highly trained Soldier, specializing in pistol, shotgun, or rifle weapons. [PAWN_possessive] weapon specialization is augmented by a standard set of combat training. Super Soldiers are trained to be aggressive and consider violence the natural solution to any argument. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] -->
+  <TM_SuperSoldier.degreeDatas.Super_Soldier.description>[PAWN_nameDef] a reçu un entraînement militaire poussé et se spécialise dans les pistolets, les fusils à pompe ou les fusils. Cette spécialisation est complétée par un entraînement au combat standard. Les super-soldats sont formés à l'agressivité et voient dans la violence la solution naturelle à tout désaccord.</TM_SuperSoldier.degreeDatas.Super_Soldier.description>
+
+  <!-- EN: Super Soldier -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_SuperSoldier.degreeDatas.Super_Soldier.labelFemale>super-soldate</TM_SuperSoldier.degreeDatas.Super_Soldier.labelFemale>
+
+</LanguageData>

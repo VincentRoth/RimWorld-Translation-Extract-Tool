@@ -1,0 +1,404 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Grimoire editor -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête | utilisé dans : fenêtre/dialogue -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <TM_EditorTitle>TODO</TM_EditorTitle>
+
+  <!-- EN: Open grimoire editor -->
+  <TM_EditorOpen>TODO</TM_EditorOpen>
+
+  <!-- EN: Edit this pawn's RWoM class and progression. The editor stays bound to the pawn named in its header. -->
+  <!-- Contexte: Infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_EditorOpenTip>TODO</TM_EditorOpenTip>
+
+  <!-- EN: DEV: Grimoire editor -->
+  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
+  <TM_EditorDev>TODO</TM_EditorDev>
+
+  <!-- EN: No class -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorNoClass>TODO</TM_EditorNoClass>
+
+  <!-- EN: Class and progression -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorClassTab>TODO</TM_EditorClassTab>
+
+  <!-- EN: Levels and points -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorProgressTab>TODO</TM_EditorProgressTab>
+
+  <!-- EN: Spells and techniques -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorSkillsTab>TODO</TM_EditorSkillsTab>
+
+  <!-- EN: Magic level -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorMagicLevel>TODO</TM_EditorMagicLevel>
+
+  <!-- EN: Might level -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorMightLevel>TODO</TM_EditorMightLevel>
+
+  <!-- EN: Learned skills: {0} -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_EditorLearnedCount>TODO</TM_EditorLearnedCount>
+
+  <!-- EN: Counts distinct learned spell and technique families, including passives. Higher tiers and repeated entries do not count as extra skills. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorCountTip>TODO</TM_EditorCountTip>
+
+  <!-- EN: The current RWoM class, base vocation and progression rank. Mage, Warrior and Warrior-Mage are base branches; they do not grant a specialization or free levels. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorClassTip>TODO</TM_EditorClassTip>
+
+  <!-- EN: Beta class progression -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorBeta>TODO</TM_EditorBeta>
+
+  <!-- EN: Choose the progression system for the next class assignment. Beta must be enabled in RWoM settings. Changing this checkbox alone does not alter the pawn. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorModeTip>TODO</TM_EditorModeTip>
+
+  <!-- EN: Filter classes by name or internal identifier. Select an entry, then apply the class change. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorSearchClassTip>TODO</TM_EditorSearchClassTip>
+
+  <!-- EN: Search spells and techniques by name. Hover over a card to read the ability description. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorSearchSkillTip>TODO</TM_EditorSearchSkillTip>
+
+  <!-- EN: Changing class resets skill investments. Review the reset rules before applying. -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorClassResetHint>TODO</TM_EditorClassResetHint>
+
+  <!-- EN: Classic class changes reset experience, levels and upgrades. Beta changes retain experience and levels only in shared magic/might branches, resetting upgrades and recalculating free points. A new branch starts at zero. Independently learned scroll spells are retained. Spirit transformations and gene-owned classes require their own supported actions. Changing class discards unapplied drafts in all editor sections. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorClassResetTip>TODO</TM_EditorClassResetTip>
+
+  <!-- EN: Apply class change -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorApplyClass>TODO</TM_EditorApplyClass>
+
+  <!-- EN: Total experience -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorXP>TODO</TM_EditorXP>
+
+  <!-- EN: Unspent points -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorPoints>TODO</TM_EditorPoints>
+
+  <!-- EN: Set the level within this class's supported limit. Total experience is adjusted to the selected level's interval when necessary. Free points are edited separately. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorLevelTip>TODO</TM_EditorLevelTip>
+
+  <!-- EN: Total accumulated experience. On application it is limited to the selected level's interval so the next game tick does not undo the chosen level. No learning items or resources are consumed. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorXPTip>TODO</TM_EditorXPTip>
+
+  <!-- EN: Unspent upgrade points. Changing this value does not buy or remove any skill upgrades. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorPointsTip>TODO</TM_EditorPointsTip>
+
+  <!-- EN: Apply changes -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorApply>TODO</TM_EditorApply>
+
+  <!-- EN: Discard and reload -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorDiscard>TODO</TM_EditorDiscard>
+
+  <!-- EN: Changes applied. -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorApplied>TODO</TM_EditorApplied>
+
+  <!-- EN: Edits stay in the draft until applied. Closing discards unapplied changes. -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorDraftHint>TODO</TM_EditorDraftHint>
+
+  <!-- EN: Another pawn's grimoire editor is open. Discard its unapplied changes and open the selected pawn? -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorDiscardSwitch>TODO</TM_EditorDiscardSwitch>
+
+  <!-- EN: This pawn cannot be edited now. Finish any active transformation or possession first. -->
+  <TM_EditorUnavailable>TODO</TM_EditorUnavailable>
+
+  <!-- EN: The pawn's progression changed while this draft was open. Reload its current values before applying. -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorStale>TODO</TM_EditorStale>
+
+  <!-- EN: A value is outside its supported range. Levels and points cannot be negative. -->
+  <TM_EditorRange>TODO</TM_EditorRange>
+
+  <!-- EN: Assign a matching magic or might class before editing this progression branch. -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorMissingBranch>TODO</TM_EditorMissingBranch>
+
+  <!-- EN: Enable beta progression in RWoM settings before assigning a beta class. -->
+  <TM_EditorBetaDisabled>TODO</TM_EditorBetaDisabled>
+
+  <!-- EN: This class or transformation has no supported editor assignment. -->
+  <TM_EditorUnsupportedClass>TODO</TM_EditorUnsupportedClass>
+
+  <!-- EN: Learned -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Auto (mémoire de traduction, autre mod : lazyfridaystudio.uirethemed.inspectortabs) : à relire -->
+  <TM_EditorSkillLearned>Appris</TM_EditorSkillLearned>
+
+  <!-- EN: Grant or forget this skill when you apply. Forgetting resets its tier and upgrades. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorSkillLearnedTip>TODO</TM_EditorSkillLearnedTip>
+
+  <!-- EN: Advanced editing -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorAdvanced>TODO</TM_EditorAdvanced>
+
+  <!-- EN: Bypass class learning-stage requirements. A matching magic or might branch is still required. This does not enable developer mode. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorAdvancedTip>TODO</TM_EditorAdvancedTip>
+
+  <!-- EN: Skill tier -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorSkillTier>TODO</TM_EditorSkillTier>
+
+  <!-- EN: Select the ability variant within this skill family. Zero is the first tier; the existing cooldown is preserved. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorSkillTierTip>TODO</TM_EditorSkillTierTip>
+
+  <!-- EN: Power -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <TM_EditorSkillPower>Puissance</TM_EditorSkillPower>
+
+  <!-- EN: Efficiency -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Auto (mémoire de traduction, autre mod : mrhydralisk.voeadditionaloutposts) : à relire -->
+  <TM_EditorSkillEfficiency>Efficacité</TM_EditorSkillEfficiency>
+
+  <!-- EN: Versatility -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorSkillVersatility>TODO</TM_EditorSkillVersatility>
+
+  <!-- EN: Set the upgrade rank within the skill's supported range. A maximum of zero means this upgrade is unavailable. Editor changes do not spend or refund skill points. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorSkillRankTip>TODO</TM_EditorSkillRankTip>
+
+  <!-- EN: Autocast preference -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorSkillAutocast>TODO</TM_EditorSkillAutocast>
+
+  <!-- EN: Save the autocast preference for this skill. Only abilities with autocast support can use it. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorSkillAutocastTip>TODO</TM_EditorSkillAutocastTip>
+
+  <!-- EN: Apply this skill's pending edits to the pawn, grimoire and ability buttons. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorSkillApplyTip>TODO</TM_EditorSkillApplyTip>
+
+  <!-- EN: Back to skills -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorSkillBack>TODO</TM_EditorSkillBack>
+
+  <!-- EN: Return to the list and discard unapplied changes to this skill. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorSkillBackTip>TODO</TM_EditorSkillBackTip>
+
+  <!-- EN: This skill is locked by the current class progression. -->
+  <TM_EditorSkillLocked>TODO</TM_EditorSkillLocked>
+
+  <!-- EN: Global upgrades -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorGlobalTab>TODO</TM_EditorGlobalTab>
+
+  <!-- EN: Apply all pending global upgrades. Skill points are not spent or refunded. Current mana and stamina are not refilled. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorGlobalApplyTip>TODO</TM_EditorGlobalApplyTip>
+
+  <!-- EN: Discard pending global upgrades and reload the pawn's current values. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorGlobalDiscardTip>TODO</TM_EditorGlobalDiscardTip>
+
+  <!-- EN: Resources -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Auto (mémoire de traduction, autre mod : wcb.landingzone) : à relire -->
+  <TM_EditorResourceTab>Ressources</TM_EditorResourceTab>
+
+  <!-- EN: Mana -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorMana>TODO</TM_EditorMana>
+
+  <!-- EN: Stamina -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorStamina>TODO</TM_EditorStamina>
+
+  <!-- EN: Fill -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Auto (mémoire de traduction, autre mod : mlie.kvimpassablemapmaker) : à relire -->
+  <TM_EditorFill>Remplir</TM_EditorFill>
+
+  <!-- EN: Edit the current resource amount in the same units as the grimoire (100 = one base pool). Fill stages the current normal maximum; press Apply to commit. Existing overcharged mana is preserved if left unchanged. This does not change the maximum or regeneration. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorResourceTip>TODO</TM_EditorResourceTip>
+
+  <!-- EN: Discard pending resource edits and read the pawn's current amounts. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorResourceDiscardTip>TODO</TM_EditorResourceDiscardTip>
+
+  <!-- EN: This pawn has no mana or stamina need yet. Assign a class and let RWoM initialize its resources first. -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorMissingResources>TODO</TM_EditorMissingResources>
+
+  <!-- EN: Reset RWoM ability cooldowns on Apply -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorResetCooldowns>TODO</TM_EditorResetCooldowns>
+
+  <!-- EN: Clear current and saved RWoM magic and might cooldowns. Learned skills and their upgrades remain unchanged. Takes effect only when you press Apply. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorResetCooldownsTip>TODO</TM_EditorResetCooldownsTip>
+
+  <!-- EN: This stage requires a dedicated advancement or transformation action. -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorStageSeparateAction>TODO</TM_EditorStageSeparateAction>
+
+  <!-- EN: Complete this stage's trial first, or explicitly use advanced editing to bypass it. -->
+  <TM_EditorTrialRequired>TODO</TM_EditorTrialRequired>
+
+  <!-- EN: Class stages -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorStages>TODO</TM_EditorStages>
+
+  <!-- EN: Inspect beta disciplines, their current stage and recorded trials. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorStagesTip>TODO</TM_EditorStagesTip>
+
+  <!-- EN: No beta discipline has been chosen. Select a class first. -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorNoDiscipline>TODO</TM_EditorNoDiscipline>
+
+  <!-- EN: Advance one stage -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorAdvanceStage>TODO</TM_EditorAdvanceStage>
+
+  <!-- EN: Advance this magic discipline to Adept or Master and grant its stage skills without consuming a book, XP or points. Normal editing requires the trial; advanced editing also marks it complete. This action applies immediately after confirmation. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorStageAdvanceTip>TODO</TM_EditorStageAdvanceTip>
+
+  <!-- EN: Foundation -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.semirandompfork.continued) : à relire -->
+  <TM_EditorStageFoundation>Fondation</TM_EditorStageFoundation>
+
+  <!-- EN: Adept -->
+  <TM_EditorStageAdept>TODO</TM_EditorStageAdept>
+
+  <!-- EN: Master -->
+  <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
+  <TM_EditorStageMaster>Maître</TM_EditorStageMaster>
+
+  <!-- EN: Ascended -->
+  <TM_EditorStageAscended>TODO</TM_EditorStageAscended>
+
+  <!-- EN: Grant ascension -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorAscend>TODO</TM_EditorAscend>
+
+  <!-- EN: Grant this discipline's ascended stage and ultimate ability without consuming a ritual offering. Advanced mode also records the ascension trial. Only one eligible magic discipline may ascend. This grants the ability; it does not cast it or transform the pawn into a lich. Applies after confirmation. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorAscendTip>TODO</TM_EditorAscendTip>
+
+  <!-- EN: Choose advancement -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorMartialChoose>TODO</TM_EditorMartialChoose>
+
+  <!-- EN: Choose the next warrior stage and its specialization through the class's normal grant logic. Advanced mode can complete the trial. Level 30 is still required for ascension; edit the level separately if needed. XP and skill points are preserved. Applies after confirmation. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorMartialTip>TODO</TM_EditorMartialTip>
+
+  <!-- EN: Warrior level 30 is required for this advancement. Change it in Levels and points if desired. -->
+  <TM_EditorMartialLevelRequired>TODO</TM_EditorMartialLevelRequired>
+
+  <!-- EN: The class refused this choice. Its required ability may be missing, or the choice conflicts with retained progression. The editor did not complete the trial. -->
+  <TM_EditorMartialChoiceRefused>TODO</TM_EditorMartialChoiceRefused>
+
+  <!-- EN: Last Circle -->
+  <TM_EditorLastCircle>TODO</TM_EditorLastCircle>
+
+  <!-- EN: Cover ally -->
+  <TM_EditorCoverAlly>TODO</TM_EditorCoverAlly>
+
+  <!-- EN: Choose the super soldier's weapon school. This grants its specialization without changing level, experience or progression stage. The school is chosen once for this discipline. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorSchoolTip>TODO</TM_EditorSchoolTip>
+
+  <!-- EN: Not learned -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Auto (mémoire de traduction, autre mod : lazyfridaystudio.uirethemed.inspectortabs) : à relire -->
+  <TM_EditorSkillUnlearned>Non appris</TM_EditorSkillUnlearned>
+
+  <!-- EN: Forgetting this spell also cancels the current time mark and discards its saved destination, health and needs snapshot. Your pawn's current health and needs are not changed. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorRecallForgetTip>TODO</TM_EditorRecallForgetTip>
+
+  <!-- EN: The ability could not be updated. The editor restored the previous skill data and ability commands; your draft remains open. -->
+  <TM_EditorSkillFailed>TODO</TM_EditorSkillFailed>
+
+  <!-- EN: The stage abilities could not be granted. The previous stage, trials and skill data have been restored. You can try again. -->
+  <TM_EditorStageFailed>TODO</TM_EditorStageFailed>
+
+  <!-- EN: Apply the levels, experience and available points in this section. Pending edits in other tabs are kept. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorProgressApplyTip>TODO</TM_EditorProgressApplyTip>
+
+  <!-- EN: Discard pending levels, experience and points in this section and reload the pawn's current values. Pending edits in other tabs are kept. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorProgressDiscardTip>TODO</TM_EditorProgressDiscardTip>
+
+  <!-- EN: Close the editor and discard all unapplied changes. Changes already applied remain on the pawn. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_EditorCloseTip>TODO</TM_EditorCloseTip>
+
+  <!-- EN: Lineage -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorLineage>TODO</TM_EditorLineage>
+
+  <!-- EN: Magic generation -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorLineageMagic>TODO</TM_EditorLineageMagic>
+
+  <!-- EN: Martial generation -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorLineageMight>TODO</TM_EditorLineageMight>
+
+  <!-- EN: Back to levels -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorLineageBack>TODO</TM_EditorLineageBack>
+
+  <!-- EN: Enter each generation separately. Use 0 to clear inherited lineage, then click Apply. -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorLineageHint>TODO</TM_EditorLineageHint>
+
+  <!-- EN: Clear -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <TM_EditorLineageClear>Effacer</TM_EditorLineageClear>
+
+  <!-- EN: Enter a non-negative whole number. -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorLineageInvalid>TODO</TM_EditorLineageInvalid>
+
+  <!-- EN: No inherited lineage. -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <TM_EditorLineageNone>TODO</TM_EditorLineageNone>
+
+  <!-- EN: Generation {0}. Ability damage +{1}. Resource recovery +{2}. -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_EditorLineageActivePreview>TODO</TM_EditorLineageActivePreview>
+
+  <!-- EN: Generation {0} (dormant). When active, ability damage +{1} and resource recovery +{2}. -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_EditorLineageDormantPreview>TODO</TM_EditorLineageDormantPreview>
+
+</LanguageData>

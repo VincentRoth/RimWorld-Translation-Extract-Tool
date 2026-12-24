@@ -1,0 +1,339 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Recharging ({0}s remaining). -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_SupportOnCooldown>TODO</TM_SupportOnCooldown>
+
+  <!-- EN: Not enough mana (requires {0}). -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_SupportNotEnoughMana>TODO</TM_SupportNotEnoughMana>
+
+  <!-- EN: Not enough stamina (requires {0}). -->
+  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_SupportNotEnoughStamina>TODO</TM_SupportNotEnoughStamina>
+
+  <!-- EN: Mood is too low (requires at least {0}%). -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_SupportNotEnoughMood>TODO</TM_SupportNotEnoughMood>
+
+  <!-- EN: Repertoire: {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <TM_BardRepertoireLabel>TODO</TM_BardRepertoireLabel>
+
+  <!-- EN: Choose the active musical motif for Entertain and Battle Hymn with zero mana cost or cooldown.\n\nCurrent motif: {0} -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_BardRepertoireDesc>TODO</TM_BardRepertoireDesc>
+
+  <!-- EN: Ballad of Respite (+rest, immunity & calm) -->
+  <TM_BardCadence_Rest>TODO</TM_BardCadence_Rest>
+
+  <!-- EN: Rhythm of Labor (+work & construction speed) -->
+  <TM_BardCadence_Work>TODO</TM_BardCadence_Work>
+
+  <!-- EN: Marksman's March (+accuracy, aim & move speed) -->
+  <TM_BardCadence_Marksman>TODO</TM_BardCadence_Marksman>
+
+  <!-- EN: Anthem of Resolve (-incoming damage, +dodge & pain threshold) -->
+  <TM_BardCadence_Bastion>TODO</TM_BardCadence_Bastion>
+
+  <!-- EN: Respite -->
+  <TM_BardCadenceShort_Rest>TODO</TM_BardCadenceShort_Rest>
+
+  <!-- EN: Labor -->
+  <TM_BardCadenceShort_Work>TODO</TM_BardCadenceShort_Work>
+
+  <!-- EN: Marksman -->
+  <TM_BardCadenceShort_Marksman>TODO</TM_BardCadenceShort_Marksman>
+
+  <!-- EN: Bastion -->
+  <TM_BardCadenceShort_Bastion>TODO</TM_BardCadenceShort_Bastion>
+
+  <!-- EN: {0} shifted repertoire to {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_BardRepertoireChanged>TODO</TM_BardRepertoireChanged>
+
+  <!-- EN: Crescendo Finale -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <TM_BardFinaleLabel>TODO</TM_BardFinaleLabel>
+
+  <!-- EN: Discharge accumulated Battle Hymn verses into a thunderous finale (20 mana, 45s cooldown): clears panic and stuns on nearby allies, grants Crescendo Resolve, and stuns nearby enemies. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_BardFinaleDesc>TODO</TM_BardFinaleDesc>
+
+  <!-- EN: Requires active Battle Hymn or nearby allies with Battle Hymn verses. -->
+  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
+  <TM_BardFinaleNeedHymn>TODO</TM_BardFinaleNeedHymn>
+
+  <!-- EN: {0} unleashed a Crescendo Finale ({1} allies bolstered, {2} enemies stunned)! -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_BardFinaleCast>TODO</TM_BardFinaleCast>
+
+  <!-- EN: Diplomatic Performance -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <TM_BardConcertLabel>TODO</TM_BardConcertLabel>
+
+  <!-- EN: Perform for a visiting guest/trader or a colony prisoner (25 mana, 120s cooldown). Grants Silver-Tongued Envoy (+trade & negotiation) and faction goodwill (+2..+4 once per day) with visitors, or calms prisoners and lowers recruitment resistance. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_BardConcertDesc>TODO</TM_BardConcertDesc>
+
+  <!-- EN: Select a visiting guest/trader or a colony prisoner within range. -->
+  <TM_BardConcertInvalidTarget>TODO</TM_BardConcertInvalidTarget>
+
+  <!-- EN: {0} charmed {1} with a diplomatic performance! -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_BardConcertEnvoyDone>TODO</TM_BardConcertEnvoyDone>
+
+  <!-- EN: {0} soothed prisoner {1} (resistance reduced by {2}). -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_BardConcertPrisonerDone>TODO</TM_BardConcertPrisonerDone>
+
+  <!-- EN: Ward Seal: {0} ({1}/{2}) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <TM_PriestWardModeLabel>TODO</TM_PriestWardModeLabel>
+
+  <!-- EN: Select which proactive Sacred Ward to bestow, or dismiss active wards.\n\n• Life: accelerates healing and intercepts a severe/life-threatening blow, sealing bleeding.\n• Purity: fortifies immunity (+18..+35%) and toxin resistance (+30..+60%).\nActive wards: {1}/{2}. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Conserver tels quels : {1} {2} -->
+  <TM_PriestWardModeDesc>TODO</TM_PriestWardModeDesc>
+
+  <!-- EN: Ward of Life -->
+  <TM_PriestWardType_Life>TODO</TM_PriestWardType_Life>
+
+  <!-- EN: Ward of Purity -->
+  <TM_PriestWardType_Purity>TODO</TM_PriestWardType_Purity>
+
+  <!-- EN: Bestow {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <TM_PriestWardCastLabel>TODO</TM_PriestWardCastLabel>
+
+  <!-- EN: Place a proactive {0} on an ally for 24 hours (15 mana, light hourly mana upkeep, up to {1} active wards). -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_PriestWardCastDesc>TODO</TM_PriestWardCastDesc>
+
+  <!-- EN: {0} bestowed {1} upon {2}. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_PriestWardApplied>TODO</TM_PriestWardApplied>
+
+  <!-- EN: Sacred Ward of Life shielded {0} from a severe blow and sealed their bleeding! -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_PriestWardTriggered>TODO</TM_PriestWardTriggered>
+
+  <!-- EN: Dismiss ward on {0} -->
+  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_PriestWardDismissOne>TODO</TM_PriestWardDismissOne>
+
+  <!-- EN: Dismiss all active wards -->
+  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
+  <TM_PriestWardDismissAll>TODO</TM_PriestWardDismissAll>
+
+  <!-- EN: Prayer of Relief -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <TM_PriestPrayerLabel>TODO</TM_PriestPrayerLabel>
+
+  <!-- EN: Offer a swift restorative prayer over an ally (22 mana, 35s cooldown): clears food poisoning, eases chemical withdrawal, and grants Merciful Relief (+20..+35% immunity gain, -15..25% pain) for 12 hours. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_PriestPrayerDesc>TODO</TM_PriestPrayerDesc>
+
+  <!-- EN: {0}'s prayer brought merciful relief to {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_PriestPrayerApplied>TODO</TM_PriestPrayerApplied>
+
+  <!-- EN: Calm Break -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <TM_EmpathCalmLabel>TODO</TM_EmpathCalmLabel>
+
+  <!-- EN: Absorb emotional turmoil to immediately end a non-hostile pawn's active mental break (costs {0}% mood, 60s cooldown) and leave them with soothing clarity. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_EmpathCalmDesc>TODO</TM_EmpathCalmDesc>
+
+  <!-- EN: Target must currently be in a mental break. -->
+  <TM_EmpathCalmNeedBreak>TODO</TM_EmpathCalmNeedBreak>
+
+  <!-- EN: {0} absorbed {1}'s emotional storm and ended their mental break. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_EmpathCalmSuccess>TODO</TM_EmpathCalmSuccess>
+
+  <!-- EN: Share Burden -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <TM_EmpathBurdenLabel>TODO</TM_EmpathBurdenLabel>
+
+  <!-- EN: Draw the heaviest negative memory from a troubled ally onto the empath in softened form (costs 12% mood, 90s cooldown), granting the ally deep emotional relief. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_EmpathBurdenDesc>TODO</TM_EmpathBurdenDesc>
+
+  <!-- EN: {0} has no heavy sorrow to lift right now. -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_EmpathBurdenNone>TODO</TM_EmpathBurdenNone>
+
+  <!-- EN: {0} lifted the weight of '{2}' from {1}. -->
+  <!-- Conserver tels quels : {0} {2} {1} -->
+  <TM_EmpathBurdenSuccess>TODO</TM_EmpathBurdenSuccess>
+
+  <!-- EN: Kindle Passion -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_EmpathKindleLabel>TODO</TM_EmpathKindleLabel>
+
+  <!-- EN: Mentor an ally without sacrificing an inspiration (costs 22% mood, 24h cooldown): choose a skill to elevate by +1 passion tier and grant Kindled Passion (+25..+50% learning speed) for 3 days. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_EmpathKindleDesc>TODO</TM_EmpathKindleDesc>
+
+  <!-- EN: {0} kindled {1}'s passion for {2} for 3 days! -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <TM_EmpathKindleSuccess>TODO</TM_EmpathKindleSuccess>
+
+  <!-- EN: Symbiotic Surge -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <TM_SymbiosisSurgeLabel>TODO</TM_SymbiosisSurgeLabel>
+
+  <!-- EN: Project a surge of mental clarity from the linked empath (10% empath mood, 30s cooldown): clears stun/stagger and grants +15% consciousness, -50% pain, and +0.35 move speed for 12s. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_SymbiosisSurgeDesc>TODO</TM_SymbiosisSurgeDesc>
+
+  <!-- EN: {0} channeled a Symbiotic Surge into {1}! -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_SymbiosisSurgeApplied>TODO</TM_SymbiosisSurgeApplied>
+
+  <!-- EN: Sever Symbiosis -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <TM_SymbiosisSeverLabel>TODO</TM_SymbiosisSeverLabel>
+
+  <!-- EN: Safely sever the symbiotic link at any distance, waking the empath without fatal feedback. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_SymbiosisSeverDesc>TODO</TM_SymbiosisSeverDesc>
+
+  <!-- EN: {0} survived fatal symbiotic feedback with psychic backlash! -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_SymbiosisBacklashSaved>TODO</TM_SymbiosisBacklashSaved>
+
+  <!-- EN: Rune: {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <TM_EnchanterRuneLabel>TODO</TM_EnchanterRuneLabel>
+
+  <!-- EN: Choose the rune imbued by Enchant Weapon (supports melee & ranged weapons, persists across sidearm swaps, and offers Aegis Armor runes), or selectively dispel individual stones and enchantments. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_EnchanterRuneDesc>TODO</TM_EnchanterRuneDesc>
+
+  <!-- EN: Random Elemental -->
+  <TM_EnchanterRune_Random>TODO</TM_EnchanterRune_Random>
+
+  <!-- EN: Flame -->
+  <TM_EnchanterRune_Fire>TODO</TM_EnchanterRune_Fire>
+
+  <!-- EN: Frost -->
+  <TM_EnchanterRune_Ice>TODO</TM_EnchanterRune_Ice>
+
+  <!-- EN: Lightning -->
+  <TM_EnchanterRune_Lit>TODO</TM_EnchanterRune_Lit>
+
+  <!-- EN: Shadow -->
+  <TM_EnchanterRune_Dark>TODO</TM_EnchanterRune_Dark>
+
+  <!-- EN: Aegis (Armor) -->
+  <TM_EnchanterRune_Aegis>TODO</TM_EnchanterRune_Aegis>
+
+  <!-- EN: {0} attuned runes to {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_EnchanterRuneSelected>TODO</TM_EnchanterRuneSelected>
+
+  <!-- EN: {0} needs an equipped weapon for elemental weapon runes (or select Aegis Armor rune). -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_EnchanterNoWeaponToEnchant>TODO</TM_EnchanterNoWeaponToEnchant>
+
+  <!-- EN: Dismiss stone: {0} -->
+  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_EnchanterDispelStoneItem>TODO</TM_EnchanterDispelStoneItem>
+
+  <!-- EN: Dispel rune on {0} -->
+  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_EnchanterDispelPawnItem>TODO</TM_EnchanterDispelPawnItem>
+
+  <!-- EN: Unbind bench: {0} -->
+  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_EnchanterDispelBenchItem>TODO</TM_EnchanterDispelBenchItem>
+
+  <!-- EN: Arcane Artifice -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <TM_EnchanterArtificeLabel>TODO</TM_EnchanterArtificeLabel>
+
+  <!-- EN: Inscribe sustained arcane runes onto a workbench or research bench (25 mana, 30s cooldown, up to {0} active benches). Grants +18..+32% work/research speed to its user and a 20..35% chance to upgrade crafted item quality by +1 tier. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_EnchanterArtificeDesc>TODO</TM_EnchanterArtificeDesc>
+
+  <!-- EN: Select a colony workbench or research bench. -->
+  <TM_EnchanterArtificeInvalid>TODO</TM_EnchanterArtificeInvalid>
+
+  <!-- EN: {0} inscribed Arcane Artifice runes onto {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_EnchanterArtificeBound>TODO</TM_EnchanterArtificeBound>
+
+  <!-- EN: Arcane Artifice elevated {0} to {1} quality! -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_EnchanterArtificeQualityUp>TODO</TM_EnchanterArtificeQualityUp>
+
+  <!-- EN: Focus Fire -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <TM_CommanderFocusLabel>TODO</TM_CommanderFocusLabel>
+
+  <!-- EN: Designate a hostile priority target in line of sight (15 stamina, 25s cooldown): marks the target for 15s (+15..+25% incoming damage, -5..-8 dodge) and grants nearby allied shooters +3 accuracy and -15% aiming delay. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Limite: ~283 car. (EN: 216) max=283 -->
+  <TM_CommanderFocusDesc>TODO</TM_CommanderFocusDesc>
+
+  <!-- EN: Select a visible hostile target within range. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~61 car. (EN: 45) max=61 -->
+  <TM_CommanderFocusInvalid>TODO</TM_CommanderFocusInvalid>
+
+  <!-- EN: {0} called Focus Fire on {1}! -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <TM_CommanderFocusApplied>TODO</TM_CommanderFocusApplied>
+
+  <!-- EN: Preventive Infusion -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <TM_ApothecaryBrewLabel>TODO</TM_ApothecaryBrewLabel>
+
+  <!-- EN: Brew and share a warm herbal infusion with nearby allies (costs 20 herb stock & 15 stamina, 12h cooldown): grants +15..+26% immunity gain, wider temperature comfort (-5..-10°C / +4..+8°C), +20..+35% toxin resistance, and +4 mood for 24 hours. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_ApothecaryBrewDesc>TODO</TM_ApothecaryBrewDesc>
+
+  <!-- EN: Requires at least 20 herb stock (current: {0}). -->
+  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_ApothecaryBrewLowHerbs>TODO</TM_ApothecaryBrewLowHerbs>
+
+  <!-- EN: {0} shared a preventive herbal infusion with {1} colonists. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_ApothecaryBrewApplied>TODO</TM_ApothecaryBrewApplied>
+
+</LanguageData>

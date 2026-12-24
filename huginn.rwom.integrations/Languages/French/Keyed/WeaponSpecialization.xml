@@ -1,0 +1,340 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Super Soldier: weapon specializations -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête | utilisé dans : fenêtre/dialogue, options du mod -->
+  <!-- Limite: ~51 car. (EN: 37) max=51 -->
+  <RWOMI_WeaponTitle>TODO</RWOMI_WeaponTitle>
+
+  <!-- EN: Choose specialization compatibility for individual ranged weapons and compare definition-based enhancements. No weapon mod or Gizmo Finder is required. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : fenêtre/dialogue, options du mod -->
+  <RWOMI_WeaponSettingsDescription>TODO</RWOMI_WeaponSettingsDescription>
+
+  <!-- EN: Weapon compatibility and enhancement simulator -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue, options du mod -->
+  <RWOMI_WeaponOpen>TODO</RWOMI_WeaponOpen>
+
+  <!-- EN: Open the searchable weapon catalog, category overrides and read-only enhancement simulator. Category edits save immediately to mod settings; they do not edit XML or grant skills. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue, options du mod -->
+  <RWOMI_WeaponOpenTip>TODO</RWOMI_WeaponOpenTip>
+
+  <!-- EN: Choose a weapon on the left. Category overrides save immediately; school, Power and attack selection are simulation only. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponWindowDescription>TODO</RWOMI_WeaponWindowDescription>
+
+  <!-- EN: Close this window. Actual category changes have already been saved; simulation choices do not change pawns or items. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponCloseTip>TODO</RWOMI_WeaponCloseTip>
+
+  <!-- EN: Search weapons -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponSearch>TODO</RWOMI_WeaponSearch>
+
+  <!-- EN: Search by translated weapon name, internal defName, mod name or package ID. Combine with the mod filter below. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponSearchTip>TODO</RWOMI_WeaponSearchTip>
+
+  <!-- EN: All mods -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Auto (mémoire de traduction, autre mod : nuanki.adaptivestorageglobalsettings) : à relire -->
+  <RWOMI_WeaponAllMods>Tous les mods</RWOMI_WeaponAllMods>
+
+  <!-- EN: Mod -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Auto (mémoire de traduction, autre mod : astryl.psycasts) : à relire -->
+  <RWOMI_WeaponMod>Mod</RWOMI_WeaponMod>
+
+  <!-- EN: Limit the catalog to one originating mod. All mods removes this filter without clearing your search. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponModTip>TODO</RWOMI_WeaponModTip>
+
+  <!-- EN: Weapons found: {0} -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Conserver tels quels : {0} -->
+  <RWOMI_WeaponCount>TODO</RWOMI_WeaponCount>
+
+  <!-- EN: Scroll through the matching ranged weapons. Select one to view its category and forecast. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponListTip>TODO</RWOMI_WeaponListTip>
+
+  <!-- EN: No matching weapons. Clear the search or choose All mods. -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponNoResults>TODO</RWOMI_WeaponNoResults>
+
+  <!-- EN: Select this definition. No item is created or equipped. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponSelectTip>TODO</RWOMI_WeaponSelectTip>
+
+  <!-- EN: Select a ranged weapon from the list. If the list is empty, clear the search or mod filter. -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponNoSelection>TODO</RWOMI_WeaponNoSelection>
+
+  <!-- EN: Scroll to see category settings, simulation controls, all comparison rows and forecast limitations. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponDetailsTip>TODO</RWOMI_WeaponDetailsTip>
+
+  <!-- EN: Multiplayer session: category and reset edits are locked; browsing and simulation remain available. All peers must use the same overrides before starting. These settings are not automatically synchronized. -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponMultiplayerLocked>TODO</RWOMI_WeaponMultiplayerLocked>
+
+  <!-- EN: Multiplayer: set identical overrides on all peers before starting a session. These settings are not automatically synchronized; category edits are locked during a session. -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponMultiplayerNote>TODO</RWOMI_WeaponMultiplayerNote>
+
+  <!-- EN: Specialization category -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponCategory>TODO</RWOMI_WeaponCategory>
+
+  <!-- EN: Currently compatible schools: {0} -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Conserver tels quels : {0} -->
+  <RWOMI_WeaponRecognized>TODO</RWOMI_WeaponRecognized>
+
+  <!-- EN: none -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <RWOMI_WeaponUnrecognized>aucun</RWOMI_WeaponUnrecognized>
+
+  <!-- EN: Changes only this weapon's specialization compatibility and saves immediately. Auto uses the existing name/XML/wildcard rules; an explicit category is exclusive. Disabled leaves the weapon available but excludes these specialization bonuses. No school or Power rank is granted. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponCategoryTip>TODO</RWOMI_WeaponCategoryTip>
+
+  <!-- EN: Auto (existing rules) -->
+  <RWOMI_WeaponCategory_Auto>TODO</RWOMI_WeaponCategory_Auto>
+
+  <!-- EN: Disabled -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <RWOMI_WeaponCategory_Disabled>Désactivé</RWOMI_WeaponCategory_Disabled>
+
+  <!-- EN: Pistol -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <RWOMI_WeaponCategory_Pistol>Pistolet</RWOMI_WeaponCategory_Pistol>
+
+  <!-- EN: Rifle -->
+  <RWOMI_WeaponCategory_Rifle>TODO</RWOMI_WeaponCategory_Rifle>
+
+  <!-- EN: Shotgun -->
+  <RWOMI_WeaponCategory_Shotgun>TODO</RWOMI_WeaponCategory_Shotgun>
+
+  <!-- EN: Remove this override and use the existing weapon-name, XML category and wildcard rules. This does not grant a specialization. -->
+  <RWOMI_WeaponCategoryTip_Auto>TODO</RWOMI_WeaponCategoryTip_Auto>
+
+  <!-- EN: Exclude this weapon from pistol, rifle and shotgun specialization compatibility. The item itself is not disabled or removed. -->
+  <RWOMI_WeaponCategoryTip_Disabled>TODO</RWOMI_WeaponCategoryTip_Disabled>
+
+  <!-- EN: Treat this weapon exclusively as a pistol for specialization compatibility, ahead of existing name/XML rules. -->
+  <RWOMI_WeaponCategoryTip_Pistol>TODO</RWOMI_WeaponCategoryTip_Pistol>
+
+  <!-- EN: Treat this weapon exclusively as a rifle for specialization compatibility, ahead of existing name/XML rules. -->
+  <RWOMI_WeaponCategoryTip_Rifle>TODO</RWOMI_WeaponCategoryTip_Rifle>
+
+  <!-- EN: Treat this weapon exclusively as a shotgun for specialization compatibility, ahead of existing name/XML rules. -->
+  <RWOMI_WeaponCategoryTip_Shotgun>TODO</RWOMI_WeaponCategoryTip_Shotgun>
+
+  <!-- EN: Reset selected weapon to Auto -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponResetSelected>TODO</RWOMI_WeaponResetSelected>
+
+  <!-- EN: Remove only the selected weapon's override and save immediately. Existing default matching is restored. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponResetSelectedTip>TODO</RWOMI_WeaponResetSelectedTip>
+
+  <!-- EN: Reset all weapon overrides… -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponResetAll>TODO</RWOMI_WeaponResetAll>
+
+  <!-- EN: Ask for confirmation, then remove every saved weapon override, including entries from currently absent mods. Search and simulation choices are not settings. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponResetAllTip>TODO</RWOMI_WeaponResetAllTip>
+
+  <!-- EN: Reset ALL weapon specialization overrides to Auto? This includes weapons hidden by the filters and entries from currently absent mods. Existing default matching will be restored. No skills or ranks will be changed. -->
+  <!-- Contexte: Dialogue de confirmation | utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponResetAllConfirm>TODO</RWOMI_WeaponResetAllConfirm>
+
+  <!-- EN: Enhancement simulator -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponSimulator>TODO</RWOMI_WeaponSimulator>
+
+  <!-- EN: Simulated school -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponSchool>TODO</RWOMI_WeaponSchool>
+
+  <!-- EN: Choose the school for this forecast only. A real wielder still needs the matching learned specialization and its Power rank. This does not teach or switch a pawn's school. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponSchoolTip>TODO</RWOMI_WeaponSchoolTip>
+
+  <!-- EN: Pistol specialization -->
+  <RWOMI_WeaponSchool_TM_PistolSpec>TODO</RWOMI_WeaponSchool_TM_PistolSpec>
+
+  <!-- EN: Rifle specialization -->
+  <RWOMI_WeaponSchool_TM_RifleSpec>TODO</RWOMI_WeaponSchool_TM_RifleSpec>
+
+  <!-- EN: Shotgun specialization -->
+  <RWOMI_WeaponSchool_TM_ShotgunSpec>TODO</RWOMI_WeaponSchool_TM_ShotgunSpec>
+
+  <!-- EN: Simulated Power: {0} / {1} -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RWOMI_WeaponPower>TODO</RWOMI_WeaponPower>
+
+  <!-- EN: Slide from zero to the selected school's actual maximum Power rank. Zero has no enhancement. This is a forecast, not a change to a pawn or learned rank. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponPowerTip>TODO</RWOMI_WeaponPowerTip>
+
+  <!-- EN: No ranged attack definition -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponNoVerb>TODO</RWOMI_WeaponNoVerb>
+
+  <!-- EN: Attack {0}: {1} -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RWOMI_WeaponVerbName>TODO</RWOMI_WeaponVerbName>
+
+  <!-- EN: Select which ranged attack definition supplies the forecast. Attack numbers retain their original definition indices. Only one attack is compared at a time; no firing is simulated. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponVerbTip>TODO</RWOMI_WeaponVerbTip>
+
+  <!-- EN: No supported enhancement forecast is available for this selection. -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponReason_None>TODO</RWOMI_WeaponReason_None>
+
+  <!-- EN: This weapon's specialization compatibility is Disabled. These specialization bonuses do not apply; values stay unchanged. -->
+  <RWOMI_WeaponReason_Disabled>TODO</RWOMI_WeaponReason_Disabled>
+
+  <!-- EN: This weapon does not match the simulated school under the current category rules. Values stay unchanged. -->
+  <RWOMI_WeaponReason_Mismatch>TODO</RWOMI_WeaponReason_Mismatch>
+
+  <!-- EN: Power is zero. There is no enhancement; values stay unchanged. -->
+  <RWOMI_WeaponReason_RankZero>TODO</RWOMI_WeaponReason_RankZero>
+
+  <!-- EN: Forecast unavailable for custom or unsupported attack mechanics. A dash means unknown, not zero bonus: actual live stat bonuses may still apply. Check the weapon mod's behavior in play. -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponReason_Unsupported>TODO</RWOMI_WeaponReason_Unsupported>
+
+  <!-- EN: Compatible with the simulated school. Enhanced values assume a real wielder has this matching specialization learned at the selected Power rank; settings do not grant it. -->
+  <RWOMI_WeaponReason_Eligible>TODO</RWOMI_WeaponReason_Eligible>
+
+  <!-- EN: Parameter -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponParameter>TODO</RWOMI_WeaponParameter>
+
+  <!-- EN: Baseline -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Auto (mémoire de traduction, autre mod : ilyvion.loadingprogress) : à relire -->
+  <RWOMI_WeaponBaseline>Référence</RWOMI_WeaponBaseline>
+
+  <!-- EN: Enhanced -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponEnhanced>TODO</RWOMI_WeaponEnhanced>
+
+  <!-- EN: Change -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Auto (mémoire de traduction, autre mod : sandy.rpgstyleinventory.avilmask.revamped) : à relire -->
+  <RWOMI_WeaponDelta>Modifier</RWOMI_WeaponDelta>
+
+  <!-- EN: Damage multiplier (×) -->
+  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : fenêtre/dialogue -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <RWOMI_WeaponStat_Damage>TODO</RWOMI_WeaponStat_Damage>
+
+  <!-- EN: Cooldown (s; lower is better) -->
+  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : fenêtre/dialogue -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <RWOMI_WeaponStat_Cooldown>TODO</RWOMI_WeaponStat_Cooldown>
+
+  <!-- EN: Touch accuracy (%) -->
+  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : fenêtre/dialogue -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <RWOMI_WeaponStat_Touch>TODO</RWOMI_WeaponStat_Touch>
+
+  <!-- EN: Short accuracy (%) -->
+  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : fenêtre/dialogue -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <RWOMI_WeaponStat_Short>TODO</RWOMI_WeaponStat_Short>
+
+  <!-- EN: Medium accuracy (%) -->
+  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : fenêtre/dialogue -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <RWOMI_WeaponStat_Medium>TODO</RWOMI_WeaponStat_Medium>
+
+  <!-- EN: Long accuracy (%) -->
+  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : fenêtre/dialogue -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <RWOMI_WeaponStat_Long>TODO</RWOMI_WeaponStat_Long>
+
+  <!-- EN: Range (cells) -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <RWOMI_WeaponStat_Range>TODO</RWOMI_WeaponStat_Range>
+
+  <!-- EN: Warmup (s; lower is better) -->
+  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : fenêtre/dialogue -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <RWOMI_WeaponStat_Warmup>TODO</RWOMI_WeaponStat_Warmup>
+
+  <!-- EN: Shots per burst -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : kaamalauppias.infocardplus) : à relire -->
+  <RWOMI_WeaponStat_Burst>Tirs par rafale</RWOMI_WeaponStat_Burst>
+
+  <!-- EN: Burst interval (ticks; lower is better) -->
+  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : fenêtre/dialogue -->
+  <!-- Limite: ~53 car. (EN: 39) max=53 -->
+  <RWOMI_WeaponStat_Interval>TODO</RWOMI_WeaponStat_Interval>
+
+  <!-- EN: Lower is better. A negative change is a shorter delay. -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponLowerBetter>TODO</RWOMI_WeaponLowerBetter>
+
+  <!-- EN: Higher values mean more of this parameter. Actual combat results depend on the weapon and situation. -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponHigherBetter>TODO</RWOMI_WeaponHigherBetter>
+
+  <!-- EN: Definition baseline / shared-formula enhancement / enhanced minus baseline. Display values are rounded; the calculation uses the underlying values. Unknown custom forecasts show dashes, not proof that a bonus is absent. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponComparisonTip>TODO</RWOMI_WeaponComparisonTip>
+
+  <!-- EN: Time: seconds for warmup/cooldown, ticks for burst interval (60 ticks = 1 s). Range: cells. Accuracy changes: percentage points (pp). Damage is a multiplier, not projectile damage. -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponUnitsNote>TODO</RWOMI_WeaponUnitsNote>
+
+  <!-- EN:  pp -->
+  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponUnit_PercentagePoints>TODO</RWOMI_WeaponUnit_PercentagePoints>
+
+  <!-- EN: % -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponUnit_Percent>TODO</RWOMI_WeaponUnit_Percent>
+
+  <!-- EN: × -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <!-- Auto (mémoire de traduction, autre mod : orion.cashregister) : à relire -->
+  <RWOMI_WeaponUnit_Multiplier>×</RWOMI_WeaponUnit_Multiplier>
+
+  <!-- EN: The calculated burst change rounds to the same whole number of shots at this rank. -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponRoundedBurst>TODO</RWOMI_WeaponRoundedBurst>
+
+  <!-- EN: The calculated burst-interval change rounds to the same whole number of ticks at this rank. -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponRoundedInterval>TODO</RWOMI_WeaponRoundedInterval>
+
+  <!-- EN: Definition-only forecast, not a particular pawn's combat damage. It uses the same enhancement formula as live specialization, without creating or firing a weapon. Quality, material, pawn/target effects, other modifiers and third-party custom mechanics are not guaranteed by this comparison. No pawn, item, resource, random state or save data is changed by simulation. -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
+  <RWOMI_WeaponForecast>TODO</RWOMI_WeaponForecast>
+
+  <!-- EN: Choose how existing RWoM spell buttons are displayed. Their original names remain searchable; no ability is granted. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue, options du mod -->
+  <RWOMI_FinderLabelTip>TODO</RWOMI_FinderLabelTip>
+
+  <!-- EN: Allow Gizmo Finder to match the spell's translated name in addition to the original/displayed button name. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue, options du mod -->
+  <RWOMI_FinderSpellNamesTip>TODO</RWOMI_FinderSpellNamesTip>
+
+  <!-- EN: Allow Gizmo Finder to match the spell's internal defName, useful for identifying definitions and mods. -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue, options du mod -->
+  <RWOMI_FinderDefNamesTip>TODO</RWOMI_FinderDefNamesTip>
+
+</LanguageData>

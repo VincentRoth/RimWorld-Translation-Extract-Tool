@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: mage -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <TM_VocationMage.degreeDatas.mage.label>mage</TM_VocationMage.degreeDatas.mage.label>
+
+  <!-- EN: [PAWN_nameDef] has awakened to magic. Disciplines are learned through the grimoire and initiation books. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <TM_VocationMage.degreeDatas.mage.description>[PAWN_nameDef] s'est {PAWN_gender ? éveillé : éveillée} à la magie. Les disciplines s'apprennent grâce au grimoire et aux livres d'initiation.</TM_VocationMage.degreeDatas.mage.description>
+
+  <!-- EN: mage -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_VocationMage.degreeDatas.mage.labelFemale>mage</TM_VocationMage.degreeDatas.mage.labelFemale>
+
+  <!-- EN: warrior -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <TM_VocationWarrior.degreeDatas.warrior.label>guerrier</TM_VocationWarrior.degreeDatas.warrior.label>
+
+  <!-- EN: [PAWN_nameDef] follows the martial vocation. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <TM_VocationWarrior.degreeDatas.warrior.description>[PAWN_nameDef] suit la voie martiale.</TM_VocationWarrior.degreeDatas.warrior.description>
+
+  <!-- EN: warrior -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_VocationWarrior.degreeDatas.warrior.labelFemale>guerrière</TM_VocationWarrior.degreeDatas.warrior.labelFemale>
+
+  <!-- EN: warrior-mage -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <TM_VocationWarriorMage.degreeDatas.warriormage.label>mage guerrier</TM_VocationWarriorMage.degreeDatas.warriormage.label>
+
+  <!-- EN: [PAWN_nameDef] follows both the magical and martial vocations. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <TM_VocationWarriorMage.degreeDatas.warriormage.description>[PAWN_nameDef] suit à la fois la voie de la magie et la voie martiale.</TM_VocationWarriorMage.degreeDatas.warriormage.description>
+
+  <!-- EN: warrior-mage -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <TM_VocationWarriorMage.degreeDatas.warriormage.labelFemale>mage guerrière</TM_VocationWarriorMage.degreeDatas.warriormage.labelFemale>
+
+</LanguageData>

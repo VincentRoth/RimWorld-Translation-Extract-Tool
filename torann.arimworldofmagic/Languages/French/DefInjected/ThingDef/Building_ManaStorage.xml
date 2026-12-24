@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Arcane Capacitor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <TM_ArcaneCapacitor.label>TODO</TM_ArcaneCapacitor.label>
+
+  <!-- EN: The Arcane Capacitor is able to store mana as a form of potential energy that mages can draw upon at a later time. Mages assigned to magic tasks will charge the battery until it reaches its set fill level. A mage will only perform this task if their mana level is above 90% of their maximum.\n\nThe arcane capacitor will discharge mana to any undrafted pawn in range if the mana ratio of the capacitor is greater than 250% of the mage. Drafted mages will forcibly draw mana from the capacitor until the capacitor is empty or the mage has 90% or more mana.\n\nSome mana is lost during the discharging process.\nEfficiency: 71% -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <TM_ArcaneCapacitor.description>TODO</TM_ArcaneCapacitor.description>
+
+  <!-- EN: Dimensional Mana Pocket -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <TM_DimensionalManaPocket.label>TODO</TM_DimensionalManaPocket.label>
+
+  <!-- EN: The dimensional mana pocket stores a tremendous amount of mana and has a large distribution coverage area but is slower than the arcane capacitor to redistribute mana when it's needed\n	\nMages assigned to magic tasks will store mana in the dimensional pocket until it reaches its set fill level. A mage will only perform this task if their mana level is above 90% of their maximum.\n\nThe dimensional pocket will discharge mana to any undrafted pawn in range if their mana is below 40% and to any drafted mage with mana lower than 80%.\n\nSome mana is lost during both the charging and discharging process.\nEfficiency: 80% -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <TM_DimensionalManaPocket.description>TODO</TM_DimensionalManaPocket.description>
+
+</LanguageData>

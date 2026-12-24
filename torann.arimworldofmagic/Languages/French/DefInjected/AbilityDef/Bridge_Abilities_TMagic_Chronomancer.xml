@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Enables Prediction - a conscious effort dedicated to deciphering future events. Prediction has two components.\n	\nThe first component is a self-awareness and intuition that makes the chronomancer uncannily difficult to harm, however, this splits the attention of the chronomancer and reduces their physical acuity and speed.\n\nThe second component focuses on the prediction of significant events. Indicators such as flight of birds, a cloud of dust, a sound in the wind are highlighted to the chronomancer and woven together into a tapestry depicting a possible future.\n\nNeither method is infallible, but practice can improve the accuracy of prediction and reduce the focus required to sustain it.\n\nThis ability reduces mana regeneration by 50%. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Prediction.description>Active la prédiction, un effort conscient consacré à déchiffrer les événements futurs. La prédiction a deux parties.\n	\nLa première est une conscience de soi et une intuition qui rendent le chronomancien étrangement difficile à blesser ; elle divise cependant son attention et réduit son acuité physique et sa vitesse.\n\nLa seconde porte sur la prédiction des événements importants. Des signes comme un vol d'oiseaux, un nuage de poussière ou un bruit dans le vent se révèlent au chronomancien et se tissent en une tapisserie qui dépeint un avenir possible.\n\nAucune des deux méthodes n'est infaillible, mais la pratique peut améliorer la précision des prédictions et réduire la concentration nécessaire.\n\nCette capacité réduit la régénération de mana de 50 %.</TM_Bridge_Prediction.description>
+
+  <!-- EN: Prediction -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <TM_Bridge_Prediction.label>prédiction</TM_Bridge_Prediction.label>
+
+  <!-- EN: Alter the flow of time to avoid predicted disasters. This ability relies on accurate Predictions to shape the future. Highly skilled chronomancers can revert environmental conditions even after they occur.\n	\nAlter Fate is most effective against environmental conditions. This ability can backfire, however, causing the event to change, become more severe, or trigger the infamous "butterfly effect." -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Alterfate.description>Altère le cours du temps pour éviter les désastres prédits. Cette capacité s'appuie sur des prédictions exactes pour façonner l'avenir. Les chronomanciens les plus habiles peuvent annuler des conditions environnementales même après leur apparition.\n	\nCette capacité est surtout efficace contre les conditions environnementales. Elle peut toutefois se retourner contre son auteur : l'événement peut changer, s'aggraver ou déclencher le fameux « effet papillon ».</TM_Bridge_Alterfate.description>
+
+  <!-- EN: Alter Fate -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <TM_Bridge_Alterfate.label>altérer le destin</TM_Bridge_Alterfate.label>
+
+  <!-- EN: Accelerate Time applies a field around the target where all physical matter rapidly ages.\n\nWhen applied to inanimate objects, the effect is instant and will deteriorate items significantly; this can cause an item to disassemble into its base components. There is no area of effect for this function, only the object at the center will be affected.\n\nLiving tissue will resist instant change, and requires a more gradual approach. Any living pawn affected will have increased movement and manipulation speed. Neutral elements (plants) will experience rapid growth.\n\nWhen use at a location or on a hostile enemy, all enemies in the area will be cursed with rapid aging. This will drain rest and energy from the target, accelerate other health conditions, and may inflict age related ailments.\n\nWhen used on friendly pawns, there is no area of effect, only the primary target will be affected. The aging process for friendly pawns is much more gradual, and may be canceled by Reverse Time. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Acceleratetime.description>Applique autour de la cible un champ où toute matière physique vieillit rapidement.\n\nSur les objets inanimés, l'effet est instantané et les détériore fortement ; un objet peut ainsi se décomposer en ses éléments de base. Il n'y a pas de zone d'effet dans ce cas : seul l'objet au centre est affecté.\n\nLes tissus vivants résistent à un changement instantané et demandent une approche plus progressive. Tout être vivant affecté se déplace et manipule plus vite. Les éléments neutres (plantes) poussent rapidement.\n\nLancée sur un lieu ou un ennemi, la capacité maudit tous les ennemis de la zone d'un vieillissement rapide : elle draine leur repos et leur énergie, accélère leurs autres problèmes de santé et peut causer des affections liées à l'âge.\n\nSur un allié, il n'y a pas de zone d'effet : seule la cible principale est affectée. Le vieillissement des alliés est bien plus progressif et peut être annulé par « inverser le temps ».</TM_Bridge_Acceleratetime.description>
+
+  <!-- EN: Accelerate Time -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <TM_Bridge_Acceleratetime.label>accélérer le temps</TM_Bridge_Acceleratetime.label>
+
+  <!-- EN: Reverse Time applies a field around the target where all physical matter reverses its natural decay. Reversing the effects of time is more difficult - it requires more energy than accelerating time and can only be applied to a single target at a time.\n\nWhen applied to inanimate objects, the effect is instant and will regenerate items and restore material to a previous state. Reverse Time can be used to restore rotting food, decaying equipment, and tainted material.\n\nLiving tissue will resist instant change and requires a more gradual approach. Any living pawn affected will have decreased movement and manipulation speed and their biological aging will reverse. This can remove many ailments that were caused recently as the tissue is restored to a state prior to the ailment; this includes wounds, diseases, and age related ailments that occurred within the window of time reversal. \n\nWarning: when used to reverse a death condition, both the chronomancer and pawn returned from death will suffer memory and skill loss.\n\nReverse Time can be dispelled/countered with Accelerate Time. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Reversetime.description>Applique autour de la cible un champ où toute matière physique inverse sa dégradation naturelle. Inverser les effets du temps est plus difficile que l'accélérer : cela demande plus d'énergie et ne peut viser qu'une seule cible à la fois.\n\nSur les objets inanimés, l'effet est instantané : il régénère les objets et ramène la matière à un état antérieur. La capacité peut restaurer la nourriture avariée, l'équipement abîmé et les matières souillées.\n\nLes tissus vivants résistent à un changement instantané et demandent une approche plus progressive. Tout être vivant affecté se déplace et manipule plus lentement, et son vieillissement biologique s'inverse. Cela peut supprimer de nombreuses affections récentes, car les tissus reviennent à l'état antérieur : blessures, maladies et affections liées à l'âge survenues dans la période remontée.\n\nAttention : utilisée pour annuler une mort, elle fait perdre des souvenirs et des compétences au chronomancien comme à la personne ramenée.\n\nLa capacité peut être dissipée ou contrée par « accélérer le temps ».</TM_Bridge_Reversetime.description>
+
+  <!-- EN: Reverse Time -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <TM_Bridge_Reversetime.label>inverser le temps</TM_Bridge_Reversetime.label>
+
+  <!-- EN: Chronostatic Field (also referred to as a time bubble) places all living creatures within the effected area out of phase with the flow of time. Interaction with affected creatures is impossible until they are returned to the natural flow of time.\n\nRadius: 3\nRange: 40\nCast time: 1s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Chronostaticfield.description>Le champ chronostatique (aussi appelé bulle temporelle) place toutes les créatures vivantes de la zone hors du cours du temps. Toute interaction avec elles est impossible jusqu'à leur retour dans le cours naturel du temps.\n\nRayon : 3\nPortée : 40\nTemps d'incantation : 1 s</TM_Bridge_Chronostaticfield.description>
+
+  <!-- EN: Chronostatic Field -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 18) max=22 -->
+  <TM_Bridge_Chronostaticfield.label>champ chronostatique</TM_Bridge_Chronostaticfield.label>
+
+  <!-- EN: Chronostatic Field (also referred to as a time bubble) places all living creatures within the effected area out of phase with the flow of time. Interaction with affected creatures is impossible until they are returned to the natural flow of time.\n\nRadius: 3.5\nRange: 44\nCast time: .8s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_ChronostaticfieldI.description>Le champ chronostatique (aussi appelé bulle temporelle) place toutes les créatures vivantes de la zone hors du cours du temps. Toute interaction avec elles est impossible jusqu'à leur retour dans le cours naturel du temps.\n\nRayon : 3,5\nPortée : 44\nTemps d'incantation : 0,8 s</TM_Bridge_ChronostaticfieldI.description>
+
+  <!-- EN: Chronostatic Field (I) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 22) max=22 -->
+  <TM_Bridge_ChronostaticfieldI.label>champ chronostatique (I)</TM_Bridge_ChronostaticfieldI.label>
+
+  <!-- EN: Chronostatic Field (also referred to as a time bubble) places all living creatures within the effected area out of phase with the flow of time. Interaction with affected creatures is impossible until they are returned to the natural flow of time.\n\nRadius: 4\nRange: 48\nCast time: .6s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_ChronostaticfieldII.description>Le champ chronostatique (aussi appelé bulle temporelle) place toutes les créatures vivantes de la zone hors du cours du temps. Toute interaction avec elles est impossible jusqu'à leur retour dans le cours naturel du temps.\n\nRayon : 4\nPortée : 48\nTemps d'incantation : 0,6 s</TM_Bridge_ChronostaticfieldII.description>
+
+  <!-- EN: Chronostatic Field (II) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 23) max=22 -->
+  <TM_Bridge_ChronostaticfieldII.label>champ chronostatique (II)</TM_Bridge_ChronostaticfieldII.label>
+
+  <!-- EN: Chronostatic Field (also referred to as a time bubble) places all living creatures within the effected area out of phase with the flow of time. Interaction with affected creatures is impossible until they are returned to the natural flow of time.\n\nRadius: 4.5\nRange: 50\nCast time: .5s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_ChronostaticfieldIII.description>Le champ chronostatique (aussi appelé bulle temporelle) place toutes les créatures vivantes de la zone hors du cours du temps. Toute interaction avec elles est impossible jusqu'à leur retour dans le cours naturel du temps.\n\nRayon : 4,5\nPortée : 50\nTemps d'incantation : 0,5 s</TM_Bridge_ChronostaticfieldIII.description>
+
+  <!-- EN: Chronostatic Field (III) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 24) max=22 -->
+  <TM_Bridge_ChronostaticfieldIII.label>champ chronostatique (III)</TM_Bridge_ChronostaticfieldIII.label>
+
+  <!-- EN: The chronomancer is able to capture their status at a specific point in time and return themselves to that point. This ability does not change time or affect anything else besides the chronomancer. The chronomancer will retain any memories they have at the time recall is activated; automated activation from a killing blow can inflict mental breaks since the chronomancer will remember their death.\n\nRecall has a limited effective span (~1 day) before the time marker expires and must be re-applied. When the time marker is active, max MP is reduced by 40 mana and mana regeneration is decreased by 30%.\n\nWhen set to autocast, the chronomancer will attempt to maintain a recall marker at all times - this does not affect activation triggers (downed/dead) which will always trigger if the skill is learned and time is marked.\n\nTo maintain physical cohesion during a recall, the caster will retain all conditions with permanence (missing or added body parts, permanent injuries).  All chronomancer spells are reset following a Recall except Recall itself. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Timemark.description>Le chronomancien peut enregistrer son état à un instant précis et y revenir. Cette capacité ne change pas le temps et n'affecte rien d'autre que lui. Il conserve ses souvenirs au moment du rappel ; une activation automatique après un coup mortel peut provoquer des crises mentales, car il se souvient de sa mort.\n\nLe rappel a une durée limitée (~1 jour), après quoi la marque temporelle expire et doit être posée de nouveau. Tant que la marque est active, le mana maximal est réduit de 40 et la régénération de mana de 30 %.\n\nEn lancement automatique, le chronomancien tente de garder une marque en permanence ; cela ne change rien aux déclencheurs (à terre ou mort), qui agissent toujours si la compétence est apprise et la marque posée.\n\nPour préserver sa cohésion physique, le lanceur conserve lors d'un rappel toutes ses conditions permanentes (parties du corps manquantes ou ajoutées, blessures permanentes). Tous les sorts du chronomancien sont réinitialisés après un rappel, sauf le rappel lui-même.</TM_Bridge_Timemark.description>
+
+  <!-- EN: Time Mark -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <TM_Bridge_Timemark.label>marque temporelle</TM_Bridge_Timemark.label>
+
+  <!-- EN: Returns the caster to a previous point in time. Cannot be used without an active time marker. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Recall.description>Ramène le lanceur à un instant antérieur. Inutilisable sans marque temporelle active.</TM_Bridge_Recall.description>
+
+  <!-- EN: Recall -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 6) max=22 -->
+  <TM_Bridge_Recall.label>rappel</TM_Bridge_Recall.label>
+
+</LanguageData>

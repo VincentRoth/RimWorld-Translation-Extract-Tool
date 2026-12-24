@@ -1,0 +1,417 @@
+﻿Mod : A RimWorld of Magic: Aetheric [torann.arimworldofmagic]  — version jeu 1.7
+Entrées defs : 11884, Keyed : 5030
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : RWoM Core: Aetheric, Save Our Ship 2, Medieval Overhaul
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 10
+Note :   touché : Alpha Animals [sarg.alphaanimals] (154 def(s), xpath : AA_AcanthamoebaGiganteaSmall)
+Note :   touché : Vanilla Animals Expanded [vanillaexpanded.vanillaanimalsexpanded] (63 def(s), xpath : AEXP_Coyote)
+Note :   touché : The Dead Man's Switch [aoba.deadmanswitch.core] (51 def(s), xpath : DMS_AMO)
+Note :   touché : Alpha Mechs [sarg.alphamechs] (41 def(s), xpath : AM_Aura)
+Note :   touché : Apex Mechanoids [mortis.apexmechanoids] (35 def(s), xpath : APM_Mech_Aegis)
+Note :   touché : Vanilla Factions Expanded - Insectoids 2 [oskarpotocki.vfe.insectoid2] (24 def(s), xpath : VFEI2_Acidspitter)
+Note :   touché : Vanilla Ranching Expanded [vanillaexpanded.ranching] (21 def(s), xpath : VRE_Collie)
+Note :   touché : Vanilla Quests Expanded - Drone Factory [vanillaquestsexpanded.dronefactory] (18 def(s), xpath : VQE_AutobroadcasterDrone)
+Note :   touché : Vanilla Ideology Expanded - Dryads [vanillaexpanded.ideo.dryads] (15 def(s), xpath : VDE_AwakenedDryad_Carrier)
+Note :   touché : Cinders of the Embergarden [breadmo.cinders] (13 def(s), xpath : Cinder_Mech_WalkerHellfireATGM)
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Defs du mod : 11866 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 1
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 21 entrées en plus du mod seul
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note :   clés sur les defs de aoba.deadmanswitch.core : 2
+Note :   clés sur les defs de mortis.apexmechanoids : 10
+Note :   clés sur les defs de breadmo.cinders : 1
+Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 4
+Note : Textes du XML remplacés par ceux de la traduction anglaise du mod (le jeu affiche ces derniers en anglais) : 55
+Note : Éléments de liste sans handle ajoutés par patch, textes plus profonds non convertis (index instable) : 14 (ex. Mechanoid.thinkRoot.subNodes.9.subNodes.0.subNodes.1.subNodes.4.subNodes.1.subNodes.0.reportStringOverride)
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+  2564  HediffDef
+  2396  ThingDef
+  1170  PawnKindDef
+   948  AbilityUser.AbilityDef
+   940  AbilityDef
+   917  RecipeDef
+   468  ThoughtDef
+   416  JobDef
+   276  TorannMagic.TMDefs.TM_GolemUpgradeDef
+   227  BodyPartDef
+   204  TraitDef
+   178  BodyDef
+   135  DamageDef
+    80  LifeStageDef
+    76  ResearchProjectDef
+    69  FactionDef
+    65  BackstoryDef
+    60  PreceptDef
+    50  RitualOutcomeEffectDef
+    49  GameConditionDef
+    40  BodyPartGroupDef
+    40  InspirationDef
+    37  TorannMagic.ClassProgression.ClassDisciplineDef
+    30  WorkGiverDef
+    26  ScenarioDef
+    24  RitualBehaviorDef
+    22  IncidentDef
+    22  GeneDef
+    19  MentalStateDef
+    18  InteractionDef
+    17  ICE.CodexCardDef
+    16  TorannMagic.TMDefs.TM_GolemAbilityDef
+    16  NeedDef
+    16  MemeDef
+    15  KeyBindingDef
+    15  TorannMagic.Visuals.TM_VfxDef
+    15  XenotypeDef
+    14  ThinkTreeDef
+    12  StatDef
+    12  HistoryEventDef
+    12  ThingCategoryDef
+    12  TorannMagic.Visuals.TM_ElementalAspectDef
+    11  ToolCapacityDef
+    10  DesignatorDropdownGroupDef
+    10  RulePackDef
+    10  TraderKindDef
+     8  TorannMagic.AetherFlow.TMAetherImpurityDef
+     8  IssueDef
+     8  QuestScriptDef
+     7  PawnColumnDef
+     7  ScenPartDef
+     6  ConceptDef
+     5  WorkTypeDef
+     4  MainButtonDef
+     4  RitualPatternDef
+     4  RaidStrategyDef
+     4  MapGeneratorDef
+     4  SitePartDef
+     4  SpecialThingFilterDef
+     4  WeatherDef
+     4  WorldObjectDef
+     4  ICE.CodexFolderDef
+     4  TMAbilityDef
+     3  RitualAttachableOutcomeEffectDef
+     2  DesignationCategoryDef
+     2  KeyBindingCategoryDef
+     2  ChemicalDef
+     2  ApparelLayerDef
+     1  PawnCapacityDef
+     1  ResearchTabDef
+     1  TerrainDef
+     1  OrderedTakeGroupDef
+     1  GeneCategoryDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Medieval Overhaul/Chemfuel_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Component_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ChemfuelMilkable.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ClothChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_LeatherChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MealRetexture.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MetalChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_NoFuelForTorches.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveExostrider.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveHornets.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveJunk.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_SlopDispenser.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_VanillaMineables.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_WoodChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/SetName_Ideology_Buildings.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Schematics.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  The Dead Man's Switch/DeployableTurret_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/Security_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/BullHound_Mounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/CiviGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsGatling_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsHeavy_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsLight_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsMounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsOneUse_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Apex Mechanoids/SpecialWeapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Apex Mechanoids/WeaponPatches.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Cinders of the Embergarden/BiomeDef.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/BiomeDef
+  Cinders of the Embergarden/Apparel_Various.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/ThingDef[defName="Cinder_Apparel_ScavHeavyCoat"]
+  Cinders of the Embergarden/Apparel_Various.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/ThingDef[defName="Cinder_Apparel_WorkwearJacket"]
+  Cinders of the Embergarden/Apparel_Various.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/ThingDef[defName="Cinder_Apparel_BulletproofEquipment"]
+  Cinders of the Embergarden/Buildings_Security.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Cinders of the Embergarden/TurretWalkerCE.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/ThingDef[defName="Cinder_Mech_WalkerAutoCannon" or defName="Cinder_Mech_WalkerRocket" or defName="Cinder_Mech_WalkerSniper" or defName="Cinder_Mech_WalkerHellfireATGM"]
+  Cinders of the Embergarden/TurretWalkerCE.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/ThingDef[@Name="Cinder_MiniTurretWalker"]
+  Cinders of the Embergarden/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Cinders of the Embergarden/Weapons_Mech.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Cinders of the Embergarden/Weapons_Mounted.xml: CombatExtended.PatchOperationMakeGunCECompatible
+
+== Types de def introuvables (DLL absente ?) ==
+  ICE.CodexFolderDef (mod torann.arimworldofmagic) : type introuvable, repli sur les champs usuels
+  ICE.CodexCardDef (mod torann.arimworldofmagic) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
+  AlphaMemes.RanchAnimalsDef (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
+  VanillaPsycastsExpanded.PsycasterPathDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_MapIncident (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VSEWW.RewardDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  Fortified.AerocraftTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.AirDefenseTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.AirDefenseAlertTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.InterceptDebrisProfileDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissilePartCategoryDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissileSizeClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.HoldFireClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.CombatDomainDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.TransferFlightTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoSetDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  VREAndroids.AndroidGeneDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  FactionLanguages.DialectDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  FactionTerritories2.BuildingDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  FactionTerritories2.FactionDispositionDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoCategoryDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
+  FacialAnimation.FaceAnimationDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
+  FacialAnimation.EmotionShapeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
+  FacialAnimation.HeadShapeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
+  FacialAnimation.LidOptionShapeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
+  FacialAnimation.LidShapeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
+  FacialAnimation.MouthShapeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
+  FacialAnimation.BrowTypeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
+  FacialAnimation.EmotionTypeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
+  FacialAnimation.EyeballTypeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
+  FacialAnimation.HeadTypeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
+  FacialAnimation.LidOptionTypeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
+  FacialAnimation.LidTypeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
+  FacialAnimation.MouthTypeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
+  FacialAnimation.SkinTypeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
+  AlienRace.RaceSettings (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
+  AlienRace.ThingDef_AlienRace (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
+  rjw.RaceGroupDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
+  GeneticRim.ExtractableAnimalsList (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
+  VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VFEPirates.WarcasketDef (mod sarg.alphamechs) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+    1422  AbilityDef.uiIconPath
+    1386  SpellIdentityExtension.spellId
+    1386  SpellIdentityExtension.domain
+    1380  TMBridgeAbilityDef.spellId
+     549  AbilityDecisionNode_PickAbilityWithMatchingTags.tags
+     348  AbilityAIDef.tags
+     156  TM_CustomSkill.description
+     138  TM_Autocast.targetType
+     138  TM_GolemUpgradeDef.graphicsPath
+     138  SubSoundDef.name
+     111  ClassDisciplineDef.profileId
+     105  TM_CategoryHediff.hediffDefname
+     105  TM_CategoryHediff.requiredSkillName
+     105  TM_CategoryHediff.powerSkillName
+      90  StockGenerator_BuyTradeTag.tag
+      75  ClassDisciplineDef.magicPowerList
+      72  ClassDisciplineDef.adeptTrialId
+      69  ClassDisciplineDef.masterTrialId
+      51  BestiaryFamilyDef.encounterKey
+      48  SkyfallerProperties.shadow
+      45  TM_VfxLayerDef.name
+      45  TM_VfxLayerDef.element
+      45  TM_VfxLayerDef.glow
+      45  TM_VfxLayerDef.color
+      45  TM_VfxLayerDef.glowColor
+      39  TM_GolemDef.golemFramePath
+      39  TM_VfxLayerDef.opacity
+      39  CompProperties_AnimatedBuildingLayer.texPath
+      30  ScenPart_PlanetLayer.tag
+      30  ShaderProgramDefinition.vertexShaderFileName
+      30  ShaderProgramDefinition.fragmentShaderFileName
+      30  GeneDef.exclusionTags
+      27  TM_Autocast.advancedConditionDefs
+      27  FactionClassRole.profileId
+      27  TM_VfxElementDef.texPath
+      24  ThingDef.replaceTags
+      24  TM_VfxElementDef.glowTexPath
+      21  TM_CustomClass.classTexturePath
+      21  IssueDef.iconPath
+      21  PreceptDef.iconPath
+
+== Avertissements ==
+  Mods actifs touchés par les patchs : 59, seuls les 10 plus touchés sont chargés (xpath trop général ?)
+  ParentName introuvable : DBHMosaicBase (def TerrainDef/DankPyon_DBHMosaicClay)
+  ParentName introuvable : BasedWaterTower (def ThingDef/EEG_WaterTowerS)
+  ParentName introuvable : BasedWaterWell (def ThingDef/EGG_AdvancedWell)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_LogBoiler)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_HotWaterTank)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_BurnPit)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_SewageSepticTank)
+  ParentName introuvable : VFEArch_WoodenParquetBase (def TerrainDef/DankPyon_VFEArch_WoodenParquetDarkWood)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/VFEArch_CobblestoneFloorMarble)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/DankPyon_VFEArch_PolishedStoneFloorClay)
+  ParentName introuvable : StoneSlabsBase (def TerrainDef/DankPyon_VFEArch_SlabsClay)
+  ParentName introuvable : FineMetalTileBase (def TerrainDef/DankPyon_VFEArch_FineIronTile)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_VenomSpit)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackScarab)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackSpelopede)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_StrengthenInsect)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackSpider)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonMammothWorm)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackQueen)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonHive)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonEyeling)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_OcularSprout)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_StrikeEyes)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_EyeEruption)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonOcularOriginator)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonEyelingHorde)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_GreaterOcularSprout)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Slice)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_ClawFrenzy)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_DisablingStrike)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Skewer)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Charge)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_ChargeAndSkewer)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_EmpBlow)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SpinCut)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_LegSkip)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_KO)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_FatalBlow)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_ChemfuelNodules)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Hover)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_FungalSkin)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_WebSlinging)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_LightSustenance)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_AcidSpit)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Laser)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Electrify)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Regeneration)
+  ParentName introuvable : BiomesCore_SaltWaterAnimal (def ThingDef/AA_Fangsquid)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base60mmMortarShell_DF)
+  ParentName introuvable : HeavyAmmoBase (def ThingDef/9M311Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_9M311_SAM)
+  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeAmmo_9M311_SAM)
+  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Napalm)
+  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Prometheum)
+  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Bioferrite)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMS_Bullet_GravekeeperStugna_CE)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Gecko_FlameTurret)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Iguana_SubMachineGun)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_SubTurret_127Gatling)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Tarbosaurus_SubMachineGun)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Tarbosaurus_ShotgunGun)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Dozer_KordMG)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/DMS_SyntheticSkin)
+  ParentName introuvable : VFE_MechanoidWalker (def ThingDef/VFE_Mech_Aura)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Aura)
+  ParentName introuvable : VFE_MechanoidWalker (def ThingDef/VFE_Mech_Daggersnout)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Daggersnout)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Fireworm)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Fireworm)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Goliath)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Goliath)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Phalanx)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Phalanx)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Siegebreaker)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Siegebreaker)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Goliath)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Goliath)
+  ParentName introuvable : VFE_AdvancedMechanoidWalker (def ThingDef/VFE_Mech_Advanced_Aura)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Aura)
+  ParentName introuvable : VFE_AdvancedMechanoidWalker (def ThingDef/VFE_Mech_Advanced_Daggersnout)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Daggersnout)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Phalanx)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Phalanx)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Fireworm)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Fireworm)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Siegebreaker)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Siegebreaker)
+  ParentName introuvable : Base12x64mmChargedBullet (def ThingDef/APM_CE_Bullet_MaulBlaster)
+  ParentName introuvable : 81mmMortarShellBaseCraftableBase (def ThingDef/CinderShell_ErosionCE)
+  ParentName introuvable : Base81mmMortarShell (def ThingDef/CinderBullet_Shell_ErosionCE)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeCinderShell_ErosionCE)
+  ParentName introuvable : AmmoAntiMaterielBase (def ThingDef/Ammo_AntiMateriel_Erosion)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_AntiMateriel_Erosion)
+  ParentName introuvable : AmmoPistolBase (def ThingDef/Ammo_Pistol_Erosion)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_Pistol_Erosion)
+  ParentName introuvable : AmmoPistomMagnum (def ThingDef/Ammo_PistolMagnum_Erosion)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_PistolMagnum_Erosion)
+  ParentName introuvable : AmmoRifleBase (def ThingDef/Ammo_Rifle_Erosion)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_Rifle_Erosion)
+  ParentName introuvable : AmmoRifleIntermediateBase (def ThingDef/Ammo_RifleIntermediate_Erosion)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_RifleIntermediate_Erosion)
+  ParentName introuvable : Ammo127x108mmBase (def ThingDef/Ammo_127x108mm_Erosion)
+  ParentName introuvable : Base127x108mmBullet (def ThingDef/Bullet_127x108mm_Erosion)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_127x108mm_Erosion)
+  ParentName introuvable : Ammo145x114mmBase (def ThingDef/Ammo_145x114mm_Erosion)
+  ParentName introuvable : Base145x114mmBullet (def ThingDef/Bullet_145x114mm_Erosion)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_145x114mm_Erosion)
+  ParentName introuvable : Ammo50BMGBase (def ThingDef/Ammo_50BMG_Erosion)
+  ParentName introuvable : Base50BMGBullet (def ThingDef/Bullet_50BMG_Erosion)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_50BMG_Erosion)
+  ParentName introuvable : 44MagnumBase (def ThingDef/Ammo_44Magnum_Erosion)
+  ParentName introuvable : Base44MagnumBullet (def ThingDef/Bullet_44Magnum_Erosion)
+  ParentName introuvable : Base44MagnumBullet (def ThingDef/Bullet_44Magnum_HV_Erosion)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_44Magnum_Erosion)
+  ParentName introuvable : 45ACPBase (def ThingDef/Ammo_45ACP_Erosion)
+  ParentName introuvable : Base45ACPBullet (def ThingDef/Bullet_45ACP_Erosion)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_45ACP_Erosion)
+  ParentName introuvable : 46x30mmBase (def ThingDef/Ammo_46x30mm_CinderErosion)
+  ParentName introuvable : Base46x30mmBullet (def ThingDef/Bullet_46x30mm_CinderErosion)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_46x30mm_CinderErosion)
+  ParentName introuvable : 9x19mmParaBase (def ThingDef/Ammo_9x19mmPara_Erosion)
+  ParentName introuvable : Base9x19mmParaBullet (def ThingDef/Bullet_9x19mmPara_Erosion)
+  ParentName introuvable : Base9x19mmParaSDBullet (def ThingDef/Bullet_9x19mmParaSD_Erosion)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_9x19mmPara_Erosion)
+  ParentName introuvable : BaseGrenadeEquipment (def ThingDef/Cinder_PEG)
+  ParentName introuvable : GrenadeRecipeBase (def RecipeDef/MakeWeapon_PEG)
+  ParentName introuvable : 127x55mmBase (def ThingDef/Ammo_127x55mm_Erosion)
+  ParentName introuvable : Base127x55mmBullet (def ThingDef/Bullet_127x55mm_Erosion)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_127x55mm_Erosion)
+  ParentName introuvable : 303BritishBase (def ThingDef/Ammo_303British_Erosion)
+  ParentName introuvable : Base303BritishBullet (def ThingDef/Bullet_303British_Erosion)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_303British_Erosion)
+  ParentName introuvable : 473x33mmCaselessBase (def ThingDef/Ammo_473x33mmCaseless_Erosion)
+  ParentName introuvable : Base473x33mmCaselessBullet (def ThingDef/Bullet_473x33mmCaseless_Erosion)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_473x33mmCaseless_Erosion)
+  ParentName introuvable : 545x39mmSovietBase (def ThingDef/Ammo_545x39mmSoviet_Erosion)
+  ParentName introuvable : Base545x39mmSovietBullet (def ThingDef/Bullet_545x39mmSoviet_Erosion)
+  ParentName introuvable : Base545x39mmSovietBullet (def ThingDef/Bullet_545x39mmSoviet_Erosion_SB)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_545x39mmSoviet_Erosion)
+  ParentName introuvable : 556x45mmNATOBase (def ThingDef/Ammo_556x45mmNATO_Erosion)
+  ParentName introuvable : Base556x45mmNATOBullet (def ThingDef/Bullet_556x45mmNATO_Erosion)
+  ParentName introuvable : Base556x45mmNATOBullet (def ThingDef/Bullet_556x45mmNATO_Erosion_SB)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_556x45mmNATO_Erosion)
+  ParentName introuvable : 58x42mmDBP10Base (def ThingDef/Ammo_58x42mmDBP10_Erosion)
+  ParentName introuvable : Base58x42mmDBP10Bullet (def ThingDef/Bullet_58x42mmDBP10_Erosion)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_58x42mmDBP10_Erosion)
+  ParentName introuvable : 5x50mmCaselessBase (def ThingDef/Ammo_5x50mmCaseless_FMJ)
+  ParentName introuvable : 5x50mmCaselessBase (def ThingDef/Ammo_5x50mmCaseless_AP)
+  ParentName introuvable : 5x50mmCaselessBase (def ThingDef/Ammo_5x50mmCaseless_HP)
+  ParentName introuvable : 5x50mmCaselessBase (def ThingDef/Ammo_5x50mmCaseless_Incendiary)
+  ParentName introuvable : 5x50mmCaselessBase (def ThingDef/Ammo_5x50mmCaseless_HE)
+  ParentName introuvable : 5x50mmCaselessBase (def ThingDef/Ammo_5x50mmCaseless_Erosion)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Base5x50mmCaselessBullet)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_5x50mmCaseless_FMJ)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_5x50mmCaseless_AP)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_5x50mmCaseless_HP)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_5x50mmCaseless_Incendiary)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_5x50mmCaseless_HE)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_5x50mmCaseless_Erosion)
+  ParentName introuvable : 762x39mmSovietBase (def ThingDef/Ammo_762x39mmSoviet_Erosion)
+  ParentName introuvable : Base762x39mmSovietBullet (def ThingDef/Bullet_762x39mmSoviet_Erosion)
+  ParentName introuvable : Base762x39mmSovietBullet (def ThingDef/Bullet_762x39mmSoviet_Erosion_SB)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_762x39mmSoviet_Erosion)
+  ParentName introuvable : 762x51mmNATOBase (def ThingDef/Ammo_762x51mmNATO_Erosion)
+  ParentName introuvable : Base762x51mmNATOBullet (def ThingDef/Bullet_762x51mmNATO_Erosion)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_762x51mmNATO_Erosion)
+  ParentName introuvable : 762x54mmRBase (def ThingDef/Ammo_762x54mmR_Erosion)
+  ParentName introuvable : Base762x54mmRBullet (def ThingDef/Bullet_762x54mmR_Erosion)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_762x54mmR_Erosion)
+  ParentName introuvable : HeavyAmmoBase (def ThingDef/Cinder152mmM81AShellBase)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_Cinder152mmM81A_Canister)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Bullet_Cinder152mmM81A_ATGM)
+  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_Cinder152mmM81A_Canister)
+  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_Cinder152mmM81A_ATGM)
+  ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunSynthreadSilk)
+  ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunHyperweaveSilk)
+  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_GreaterVileSpit)
+  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_MechanoidRendingClaws)
+  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_EcholocativeFeedbackLoop)
+  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_PhotosensitiveExoskeleton)
+  ParentName introuvable : VFEP_WarcasketArmorBase (def VFEPirates.WarcasketDef/VFEP_Warcasket_MechController)
+  ParentName introuvable : VFEP_WarcasketShoulderPadBase (def VFEPirates.WarcasketDef/VFEP_Warcasket_Shoulders_MechController)
+  ParentName introuvable : VFEP_WarcasketHelmetBase (def VFEPirates.WarcasketDef/VFEP_Warcasket_Helmet_MechController)

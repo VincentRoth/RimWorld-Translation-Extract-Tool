@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Give a work order to up to three nearby allies. Accepted orders grant 10/15/20% work speed for 30 seconds while they continue their job. Costs 20% stamina. Cooldown 45 seconds. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_CommanderWorkCrew.description>Donnez un ordre de travail à trois alliés proches au maximum. Les ordres acceptés accordent 10/15/20 % de vitesse de travail pendant 30 secondes tant que l'allié poursuit sa tâche. Coûte 20 % de l'endurance. Temps de recharge : 45 secondes.</TM_Bridge_CommanderWorkCrew.description>
+
+  <!-- EN: Work Crew -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <TM_Bridge_CommanderWorkCrew.label>équipe de travail</TM_Bridge_CommanderWorkCrew.label>
+
+  <!-- EN: Set a point within 12 cells. Up to 2/3/4 accepting allies inside its three-cell radius receive 15 protection for eight seconds. Costs 25% stamina. Cooldown 40 seconds. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_CommanderRally.description>Placez un point dans un rayon de 12 cases. Jusqu'à 2/3/4 alliés consentants dans son rayon de trois cases reçoivent 15 points de protection pendant huit secondes. Coûte 25 % de l'endurance. Temps de recharge : 40 secondes.</TM_Bridge_CommanderRally.description>
+
+  <!-- EN: Rally Point -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <TM_Bridge_CommanderRally.label>point de ralliement</TM_Bridge_CommanderRally.label>
+
+  <!-- EN: After five seconds of preparation, up to four accepting allies gain 20% speed and 25 protection for 20 seconds. The commander must maintain position and sight. Costs 60% stamina. Both operation modes share a two-day cooldown. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_CommanderOperationEvac.description>Après cinq secondes de préparation, jusqu'à quatre alliés consentants gagnent 20 % de vitesse et 25 points de protection pendant 20 secondes. Le commandant doit garder sa position et la vue sur eux. Coûte 60 % de l'endurance. Les deux modes d'opération partagent un temps de recharge de deux jours.</TM_Bridge_CommanderOperationEvac.description>
+
+  <!-- EN: Everyone Home: evacuation -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 25) max=22 -->
+  <TM_Bridge_CommanderOperationEvac.label>tous à l'abri : évacuation</TM_Bridge_CommanderOperationEvac.label>
+
+  <!-- EN: After five seconds of preparation, boost up to four accepting rescue, tending or repair workers for 20 seconds. All materials are consumed normally. Both modes impose command fatigue and share a two-day cooldown. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_CommanderOperationAid.description>Après cinq secondes de préparation, stimule pendant 20 secondes jusqu'à quatre alliés consentants chargés de secours, de soins ou de réparations. Tous les matériaux sont consommés normalement. Les deux modes imposent une fatigue de commandement et partagent un temps de recharge de deux jours.</TM_Bridge_CommanderOperationAid.description>
+
+  <!-- EN: Everyone Home: emergency work -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 29) max=22 -->
+  <TM_Bridge_CommanderOperationAid.label>tous à l'abri : travail d'urgence</TM_Bridge_CommanderOperationAid.label>
+
+</LanguageData>

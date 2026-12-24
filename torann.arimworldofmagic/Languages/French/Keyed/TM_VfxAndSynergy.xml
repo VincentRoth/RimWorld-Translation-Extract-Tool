@@ -1,0 +1,137 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Spell VFX & glow intensity: -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue, options du mod -->
+  <TM_VfxIntensity>TODO</TM_VfxIntensity>
+
+  <!-- EN: Controls the brightness and opacity of declarative spell compositions, dual-pass glow, warmup cast circles, and sanctuary floors. Default (85%) keeps crisp tactical clarity without eye strain. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <TM_VfxIntensityDesc>TODO</TM_VfxIntensityDesc>
+
+  <!-- EN: Show 2.5D warmup cast circles & subtle target telegraph -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue, options du mod -->
+  <TM_ShowWarmupTelegraph>TODO</TM_ShowWarmupTelegraph>
+
+  <!-- EN: Draws a perspective-flattened rune circle in front of the caster's hands during warmup along with a restrained landing reticle and miniature spell icon showing where and which spell is incoming. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <TM_ShowWarmupTelegraphDesc>TODO</TM_ShowWarmupTelegraphDesc>
+
+  <!-- EN: Show under-pawn sanctuary floors & Avatar body glow -->
+  <!-- Contexte: utilisé dans : fenêtre/dialogue, options du mod -->
+  <TM_ShowAvatarAndGroundVfx>TODO</TM_ShowAvatarAndGroundVfx>
+
+  <!-- EN: Renders sacred, harmonic, and ritual circles beneath walls and pawns (queue 2900) and form-fitting silhouette luminescence for Liches, Spirits, and Ascended mages. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <TM_ShowAvatarAndGroundVfxDesc>TODO</TM_ShowAvatarAndGroundVfxDesc>
+
+  <!-- EN: Show ability gizmo rank pips, resource cost badge & cooldown seconds -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court | utilisé dans : fenêtre/dialogue, options du mod -->
+  <!-- Limite: ~91 car. (EN: 68) max=91 -->
+  <TM_ShowEnhancedGizmoFrames>TODO</TM_ShowEnhancedGizmoFrames>
+
+  <!-- EN: Adds subtle school/domain corner accents, Rank I-III pips, top-right resource cost badges (turning red when insufficient), and exact numeric cooldown timers on ability buttons. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court | utilisé dans : options du mod -->
+  <!-- Limite: ~231 car. (EN: 176) max=231 -->
+  <TM_ShowEnhancedGizmoFramesDesc>TODO</TM_ShowEnhancedGizmoFramesDesc>
+
+  <!-- EN: Enable cross-elemental spell reactions (Melt, Conduct, Eclipse, Crimson Shatter, Wildfire) -->
+  <!-- Contexte: utilisé dans : options du mod -->
+  <TM_EnableElementalReactions>TODO</TM_EnableElementalReactions>
+
+  <!-- EN: Sequential hits from complementary schools within 7s trigger tactical combo reactions with a 2s internal cooldown per target. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <TM_EnableElementalReactionsDesc>TODO</TM_EnableElementalReactionsDesc>
+
+  <!-- EN: ▶ Preview: -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <TM_VfxPreview_Title>TODO</TM_VfxPreview_Title>
+
+  <!-- EN: Live preview of this ability's visual layers, warmup telegraph, and rank scaling -->
+  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <TM_VfxPreview_Tooltip>TODO</TM_VfxPreview_Tooltip>
+
+  <!-- EN: Rank: -->
+  <TM_VfxPreview_Rank>TODO</TM_VfxPreview_Rank>
+
+  <!-- EN: Elemental Visual Aspect (VFX Palette) -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~51 car. (EN: 37) max=51 -->
+  <TM_VisualAspect_Header>TODO</TM_VisualAspect_Header>
+
+  <!-- EN: School Default -->
+  <TM_VisualAspect_Default>TODO</TM_VisualAspect_Default>
+
+  <!-- EN: {0} must be awakened to magic to attune a visual aspect scroll. -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_AspectScroll_NotMage>TODO</TM_AspectScroll_NotMage>
+
+  <!-- EN: {0} has already unlocked the {1} visual aspect. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AspectScroll_AlreadyKnown>TODO</TM_AspectScroll_AlreadyKnown>
+
+  <!-- EN: {0} unlocked the {1} visual aspect! You can switch VFX palettes anytime in the Grimoire. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_AspectScroll_Learned>TODO</TM_AspectScroll_Learned>
+
+  <!-- EN: Thermal Shock! -->
+  <TM_Reaction_Melt>TODO</TM_Reaction_Melt>
+
+  <!-- EN: Conduct! -->
+  <TM_Reaction_Conduct>TODO</TM_Reaction_Conduct>
+
+  <!-- EN: Eclipse! -->
+  <TM_Reaction_Eclipse>TODO</TM_Reaction_Eclipse>
+
+  <!-- EN: Crimson Shatter! -->
+  <TM_Reaction_CrimsonShatter>TODO</TM_Reaction_CrimsonShatter>
+
+  <!-- EN: Wildfire! -->
+  <TM_Reaction_Wildfire>TODO</TM_Reaction_Wildfire>
+
+  <!-- EN: Fire -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <TM_Primer_Fire>Feu</TM_Primer_Fire>
+
+  <!-- EN: Frost -->
+  <TM_Primer_Ice>TODO</TM_Primer_Ice>
+
+  <!-- EN: Storm -->
+  <!-- Auto (mémoire de traduction, autre mod : lazyfridaystudio.uirethemed.mainbar) : à relire -->
+  <TM_Primer_Lightning>Tempête</TM_Primer_Lightning>
+
+  <!-- EN: Light -->
+  <!-- Auto (mémoire de traduction, autre mod : lazyfridaystudio.uirethemed.plants) : à relire -->
+  <TM_Primer_Holy>Lumière</TM_Primer_Holy>
+
+  <!-- EN: Shadow -->
+  <TM_Primer_Shadow>TODO</TM_Primer_Shadow>
+
+  <!-- EN: Blood -->
+  <TM_Primer_Blood>TODO</TM_Primer_Blood>
+
+  <!-- EN: Nature -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <TM_Primer_Nature>Nature</TM_Primer_Nature>
+
+  <!-- EN: No missing structural parts to restore -->
+  <TM_GolemGrimoire_NoMissingParts>TODO</TM_GolemGrimoire_NoMissingParts>
+
+  <!-- EN: Show "Grimoire progression ready" alert (unspent points & trials) -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) | utilisé dans : options du mod -->
+  <TM_ShowGrimoireMilestoneAlert>TODO</TM_ShowGrimoireMilestoneAlert>
+
+  <!-- EN: Shows a right-hand HUD alert when colonists have 4+ unspent Grimoire ability points or a completed stage trial. Uncheck in large late-game colonies with many high-level mages. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <TM_ShowGrimoireMilestoneAlertDesc>TODO</TM_ShowGrimoireMilestoneAlertDesc>
+
+  <!-- EN: Show Golem critical condition, Undead mana deficit & Portal charge alerts -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) | utilisé dans : options du mod -->
+  <TM_ShowTacticalStatusAlerts>TODO</TM_ShowTacticalStatusAlerts>
+
+  <!-- EN: Toggles right-hand HUD alerts for critically damaged or drained Golems, Necromancer undead mana deficits, and low Arcane Portal charge. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <TM_ShowTacticalStatusAlertsDesc>TODO</TM_ShowTacticalStatusAlertsDesc>
+
+</LanguageData>

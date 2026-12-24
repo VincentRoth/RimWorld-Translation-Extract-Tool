@@ -1,0 +1,175 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Demons, or those possessing the power of a demon, can creates a soul bond (soul contract) with another pawn who will sustain (or host) the bond. The bond provides energy from the soul of the host to the demonkin, in exchange, the emotions of the host are washed away in bliss. The soul bond also creates a link that allows the demonkin to travel to, or summon, the host.\n		\nThe soul bond contract may be canceled at any time by the demonkin by re-using the ability on the current host. Creating a soul bond with another host will cancel any previous contracts. The contract will also end if either party dies or is destroyed. \n\nSuccubi and Warlocks form distinct types of soul bonds - warlocks bonds are mentally reciprocal while a succubus bonds are physical in nature. Demonkin can only sustain a single bond; hosts can only sustain a single bond of each type (mental/physical). -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Soulbond.description>Les démons, ou ceux qui possèdent le pouvoir d'un démon, peuvent créer un lien d'âme (un contrat d'âme) avec une autre personne qui entretient le lien (l'hôte). Le lien fournit au sang-démon l'énergie de l'âme de l'hôte ; en échange, les émotions de l'hôte se dissolvent dans la béatitude. Le lien permet aussi au sang-démon de rejoindre l'hôte ou de l'invoquer.\n		\nLe sang-démon peut rompre le contrat à tout moment en réutilisant la capacité sur l'hôte actuel. Créer un lien avec un autre hôte annule tout contrat antérieur. Le contrat prend aussi fin si l'une des parties meurt ou est détruite.\n\nLes succubes et les démonistes forment des liens différents : ceux des démonistes sont mentaux et réciproques, ceux des succubes sont de nature physique. Un sang-démon ne peut entretenir qu'un seul lien ; un hôte ne peut en entretenir qu'un de chaque type (mental ou physique).</TM_Bridge_Soulbond.description>
+
+  <!-- EN: SoulBond -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 8) max=22 -->
+  <TM_Bridge_Soulbond.label>lien d'âme</TM_Bridge_Soulbond.label>
+
+  <!-- EN: Commands the soul of a bonded host to travel to your location. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Shadowcall.description>Ordonne à l'âme d'un hôte lié de venir à votre emplacement.</TM_Bridge_Shadowcall.description>
+
+  <!-- EN: Shadow Call -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <TM_Bridge_Shadowcall.label>appel de l'ombre</TM_Bridge_Shadowcall.label>
+
+  <!-- EN: Step through shadow to the location of your soul bonded host. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Shadowstep.description>Traversez l'ombre jusqu'à l'emplacement de l'hôte lié à votre âme.</TM_Bridge_Shadowstep.description>
+
+  <!-- EN: Shadow Step -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <TM_Bridge_Shadowstep.label>pas de l'ombre</TM_Bridge_Shadowstep.label>
+
+  <!-- EN: Launches a Shadow Bolt. Any creature caught in its path is touched by the shadow. Upon impact, Shadow energy is released in a violent wave of darkness.\n		\nCast time: 2s\nCooldown : 20s\nRange: 40 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Shadowbolt.description>Lance un trait d'ombre. Toute créature sur sa trajectoire est touchée par l'ombre. À l'impact, l'énergie de l'ombre se libère en une violente vague de ténèbres.\n		\nTemps d'incantation : 2 s\nTemps de recharge : 20 s\nPortée : 40</TM_Bridge_Shadowbolt.description>
+
+  <!-- EN: Shadow Bolt -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <TM_Bridge_Shadowbolt.label>trait d'ombre</TM_Bridge_Shadowbolt.label>
+
+  <!-- EN: Launches a Shadow Bolt. Any creature caught in its path is touched by the shadow. Upon impact, Shadow energy is released in a violent wave of darkness.\n		\nCast time: 1.8s\nCooldown : 18s\nRange: 45 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_ShadowboltI.description>Lance un trait d'ombre. Toute créature sur sa trajectoire est touchée par l'ombre. À l'impact, l'énergie de l'ombre se libère en une violente vague de ténèbres.\n		\nTemps d'incantation : 1,8 s\nTemps de recharge : 18 s\nPortée : 45</TM_Bridge_ShadowboltI.description>
+
+  <!-- EN: Shadow Bolt -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <TM_Bridge_ShadowboltI.label>trait d'ombre</TM_Bridge_ShadowboltI.label>
+
+  <!-- EN: Launches a Shadow Bolt. Any creature caught in its path is touched by the shadow. Upon impact, Shadow energy is released in a violent wave of darkness.\n		\nCast time: 1.6s\nCooldown : 16s\nRange: 50 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_ShadowboltII.description>Lance un trait d'ombre. Toute créature sur sa trajectoire est touchée par l'ombre. À l'impact, l'énergie de l'ombre se libère en une violente vague de ténèbres.\n		\nTemps d'incantation : 1,6 s\nTemps de recharge : 16 s\nPortée : 50</TM_Bridge_ShadowboltII.description>
+
+  <!-- EN: Shadow Bolt -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <TM_Bridge_ShadowboltII.label>trait d'ombre</TM_Bridge_ShadowboltII.label>
+
+  <!-- EN: Launches a Shadow Bolt. Any creature caught in its path is touched by the shadow. Upon impact, Shadow energy is released in a violent wave of darkness.\n		\nCast time: 1.5s\nCooldown : 15s\nRange: 55 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_ShadowboltIII.description>Lance un trait d'ombre. Toute créature sur sa trajectoire est touchée par l'ombre. À l'impact, l'énergie de l'ombre se libère en une violente vague de ténèbres.\n		\nTemps d'incantation : 1,5 s\nTemps de recharge : 15 s\nPortée : 55</TM_Bridge_ShadowboltIII.description>
+
+  <!-- EN: Shadow Bolt -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <TM_Bridge_ShadowboltIII.label>trait d'ombre</TM_Bridge_ShadowboltIII.label>
+
+  <!-- EN: Command the shadow to envelope your enemies in a living nightmare that will surround them in their greatest fears. Nearby enemies close enough to witness the fear in a dominated pawn may also succumb to fear and allow the shadow to dominate their own mind.\n		\nWarlocks and Succubi dominate their foes in different ways. Warlocks will attempt to break the mind of their enemies, while a succubus will reduce the physical prowess of their victims. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Dominate.description>Ordonne à l'ombre d'envelopper vos ennemis dans un cauchemar éveillé où ils affrontent leurs plus grandes peurs. Les ennemis assez proches pour voir la terreur d'une personne dominée peuvent y succomber à leur tour et laisser l'ombre dominer leur esprit.\n		\nLes démonistes et les succubes dominent leurs ennemis de façon différente : les premiers tentent de briser leur esprit, les secondes réduisent leurs capacités physiques.</TM_Bridge_Dominate.description>
+
+  <!-- EN: Dominate -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 8) max=22 -->
+  <TM_Bridge_Dominate.label>domination</TM_Bridge_Dominate.label>
+
+  <!-- EN: Creates a large shadow well that draws all nearby pawns into its center. Shadows will cling to any creature affected by Attraction, drastically reducing their movement speed for a short time.\n\nCast time: 3s\nRange: 40\nCooldown: 60 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Attraction.description>Crée un grand puits d'ombre qui attire en son centre toutes les personnes proches. Les ombres s'accrochent à toute créature touchée et réduisent fortement sa vitesse de déplacement pendant un court moment.\n\nTemps d'incantation : 3 s\nPortée : 40\nTemps de recharge : 60</TM_Bridge_Attraction.description>
+
+  <!-- EN: Attraction -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <TM_Bridge_Attraction.label>attraction</TM_Bridge_Attraction.label>
+
+  <!-- EN: Creates a large shadow well that draws all nearby pawns into its center. Shadows will cling to any creature affected by Attraction, drastically reducing their movement speed for a short time.\n\nCast time: 2.6s\nRange: 45\nCooldown: 55 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_AttractionI.description>Crée un grand puits d'ombre qui attire en son centre toutes les personnes proches. Les ombres s'accrochent à toute créature touchée et réduisent fortement sa vitesse de déplacement pendant un court moment.\n\nTemps d'incantation : 2,6 s\nPortée : 45\nTemps de recharge : 55</TM_Bridge_AttractionI.description>
+
+  <!-- EN: Attraction -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <TM_Bridge_AttractionI.label>attraction</TM_Bridge_AttractionI.label>
+
+  <!-- EN: Creates a large shadow well that draws all nearby pawns into its center. Shadows will cling to any creature affected by Attraction, drastically reducing their movement speed for a short time.\n\nCast time: 2.3s\nRange: 50\nCooldown: 50 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_AttractionII.description>Crée un grand puits d'ombre qui attire en son centre toutes les personnes proches. Les ombres s'accrochent à toute créature touchée et réduisent fortement sa vitesse de déplacement pendant un court moment.\n\nTemps d'incantation : 2,3 s\nPortée : 50\nTemps de recharge : 50</TM_Bridge_AttractionII.description>
+
+  <!-- EN: Attraction -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <TM_Bridge_AttractionII.label>attraction</TM_Bridge_AttractionII.label>
+
+  <!-- EN: Creates a large shadow well that draws all nearby pawns into its center. Shadows will cling to any creature affected by Attraction, drastically reducing their movement speed for a short time.\n\nCast time: 2s\nRange: 55\nCooldown: 45 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_AttractionIII.description>Crée un grand puits d'ombre qui attire en son centre toutes les personnes proches. Les ombres s'accrochent à toute créature touchée et réduisent fortement sa vitesse de déplacement pendant un court moment.\n\nTemps d'incantation : 2 s\nPortée : 55\nTemps de recharge : 45</TM_Bridge_AttractionIII.description>
+
+  <!-- EN: Attraction -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <TM_Bridge_AttractionIII.label>attraction</TM_Bridge_AttractionIII.label>
+
+  <!-- EN: The Warlock generates a burst of energy at a target cell with enough force to launch nearby creatures away from the center.\n\nCast time: 1s\nRange: 40\nCooldown: 30s\nRadius: 5 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Repulsion.description>Le démoniste génère sur une case ciblée une décharge d'énergie assez forte pour projeter les créatures proches loin du centre.\n\nTemps d'incantation : 1 s\nPortée : 40\nTemps de recharge : 30 s\nRayon : 5</TM_Bridge_Repulsion.description>
+
+  <!-- EN: Repulsion -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <TM_Bridge_Repulsion.label>répulsion</TM_Bridge_Repulsion.label>
+
+  <!-- EN: The Warlock generates a burst of energy at a target cell with enough force to launch nearby creatures away from the center.\n\nCast time: .8s\nRange: 47\nCooldown: 25s\nRadius: 6 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_RepulsionI.description>Le démoniste génère sur une case ciblée une décharge d'énergie assez forte pour projeter les créatures proches loin du centre.\n\nTemps d'incantation : 0,8 s\nPortée : 47\nTemps de recharge : 25 s\nRayon : 6</TM_Bridge_RepulsionI.description>
+
+  <!-- EN: Repulsion -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <TM_Bridge_RepulsionI.label>répulsion</TM_Bridge_RepulsionI.label>
+
+  <!-- EN: The Warlock generates a burst of energy at a target cell with enough force to launch nearby creatures away from the center.\n\nCast time: .6s\nRange: 54\nCooldown: 20s\nRadius: 7 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_RepulsionII.description>Le démoniste génère sur une case ciblée une décharge d'énergie assez forte pour projeter les créatures proches loin du centre.\n\nTemps d'incantation : 0,6 s\nPortée : 54\nTemps de recharge : 20 s\nRayon : 7</TM_Bridge_RepulsionII.description>
+
+  <!-- EN: Repulsion -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <TM_Bridge_RepulsionII.label>répulsion</TM_Bridge_RepulsionII.label>
+
+  <!-- EN: The Warlock generates a burst of energy at a target cell with enough force to launch nearby creatures away from the center.\n\nCast time: .5s\nRange: 60\nCooldown: 15s\nRadius: 8 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_RepulsionIII.description>Le démoniste génère sur une case ciblée une décharge d'énergie assez forte pour projeter les créatures proches loin du centre.\n\nTemps d'incantation : 0,5 s\nPortée : 60\nTemps de recharge : 15 s\nRayon : 8</TM_Bridge_RepulsionIII.description>
+
+  <!-- EN: Repulsion -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <TM_Bridge_RepulsionIII.label>répulsion</TM_Bridge_RepulsionIII.label>
+
+  <!-- EN: The succubus uses her demonic powers to partially transform into a winged demon, launching herself towards a distant location to crush her foes in a torrent of dark fury.\n		\nA succubus will retain her partial demon form for a short period after using this ability, granting her improved physical capacities and a damage shield. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Scorn.description>La succube utilise ses pouvoirs démoniaques pour se transformer partiellement en démon ailé et se projeter vers un lieu éloigné, où elle écrase ses ennemis sous un torrent de fureur obscure.\n		\nElle conserve sa forme partielle pendant un court moment après l'utilisation, ce qui améliore ses capacités physiques et lui accorde un bouclier contre les dégâts.</TM_Bridge_Scorn.description>
+
+  <!-- EN: Scorn -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 5) max=22 -->
+  <TM_Bridge_Scorn.label>mépris</TM_Bridge_Scorn.label>
+
+  <!-- EN: The Warlock removes all mental barriers and projects a powerful wave of psychic energy. Any pawns caught in the wave will be bombarded by psychic power and will briefly be subjected to the will of the Warlock. \n		\nThe Warlock who will use the minds of others to propagate the psychic wave. The Warlock will also attempt to destroy the mind of any enemy touched by psychic energy. Being subjected to this mental assault will disorient pawns for a short period and may even disorient the warlock if he is affected by reflected psychic energy. Psychic Shock receives a bonus based on the psychic sensitivity of the warlock and may fail to affect pawns with reduced psychic sensitivity. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Psychicshock.description>Le démoniste abaisse toutes ses barrières mentales et projette une puissante vague d'énergie psychique. Toute personne prise dans la vague est bombardée de puissance psychique et brièvement soumise à la volonté du démoniste.\n		\nLe démoniste se sert de l'esprit des autres pour propager la vague et tente de détruire l'esprit de tout ennemi touché. Cet assaut mental désoriente les victimes pendant un court moment, et peut désorienter le démoniste lui-même s'il est atteint par l'énergie psychique réfléchie. Le choc psychique reçoit un bonus selon la sensibilité psychique du démoniste et peut rester sans effet sur les personnes peu sensibles.</TM_Bridge_Psychicshock.description>
+
+  <!-- EN: Psychic Shock -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <TM_Bridge_Psychicshock.label>choc psychique</TM_Bridge_Psychicshock.label>
+
+  <!-- EN: Manifest true demonic power through the manipulation of both physical and mental soul bonds. This dark power exacts a heavy toll and its use should only be considered under dire circumstances.\n \nThe summoning is initiated when a Succubus anchors the physical offering and is completed when a Warlock finalizes the terms of the demonic contract. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Summondemon.description>Manifeste un véritable pouvoir démoniaque en manipulant à la fois un lien d'âme physique et un lien d'âme mental. Ce pouvoir obscur a un lourd coût et ne devrait être employé qu'en dernier recours.\n \nL'invocation commence lorsqu'une succube ancre l'offrande physique et s'achève lorsqu'un démoniste conclut les termes du contrat démoniaque.</TM_Bridge_Summondemon.description>
+
+  <!-- EN: Summon Demon -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <TM_Bridge_Summondemon.label>invocation de démon</TM_Bridge_Summondemon.label>
+
+</LanguageData>

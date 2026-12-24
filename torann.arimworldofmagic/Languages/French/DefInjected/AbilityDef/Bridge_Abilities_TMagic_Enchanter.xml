@@ -1,0 +1,121 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Grows extra limbs to improve manipulation and increases fighting speed. This enchantment tends to make the enchanter look quite horrifying and can alarm other pawns. This spell is sustained and reduces max mp by 20 and mana regeneration by 30%.\n	\nUsing this ability while the enchantment is active will dispel the enchantment. Only one enchantment type may be active at a given time.\n\n*All Enchanted Body skills apply to Enchanted Aura -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Enchantedbody.description>Fait pousser des membres supplémentaires qui améliorent la manipulation et la vitesse de combat. Cet enchantement donne à l'enchanteur un aspect assez horrible et peut inquiéter les autres. Ce sort est maintenu et réduit le mana maximal de 20 et la régénération de mana de 30 %.\n	\nUtiliser cette capacité pendant que l'enchantement est actif le dissipe. Un seul type d'enchantement peut être actif à la fois.\n\n*Toutes les compétences du corps enchanté s'appliquent à l'aura enchantée</TM_Bridge_Enchantedbody.description>
+
+  <!-- EN: Enchanted Body -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_Bridge_Enchantedbody.label>corps enchanté</TM_Bridge_Enchantedbody.label>
+
+  <!-- EN: Radiates a charming aura that disarms social barriers and improves social interaction and opinions. This spell is sustained and reduces max mp by 20 and mana regeneration by 30%.\n	\nUsing this ability while the enchantment is active will dispel the enchantment. Only one enchantment type may be active at a given time. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Enchantedaura.description>Dégage une aura charmante qui abaisse les barrières sociales et améliore les interactions et les opinions. Ce sort est maintenu et réduit le mana maximal de 20 et la régénération de mana de 30 %.\n	\nUtiliser cette capacité pendant que l'enchantement est actif le dissipe. Un seul type d'enchantement peut être actif à la fois.</TM_Bridge_Enchantedaura.description>
+
+  <!-- EN: Enchanted Aura -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_Bridge_Enchantedaura.label>aura enchantée</TM_Bridge_Enchantedaura.label>
+
+  <!-- EN: Transmutates one material into another material of equal or greater value. The amount of new material created from the old material is based on the value of the old material; some material will be consumed in the conversion process.\n\nThis ability only works on raw resources (silver, steel, furs, cloth, etc) and bricks by default, but can be upgraded to transmutate other material.\n\nCheck skill descriptions for additional details. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Transmutate.description>Transmute un matériau en un autre de valeur égale ou supérieure. La quantité obtenue dépend de la valeur de l'ancien matériau ; une partie est consommée dans la conversion.\n\nPar défaut, cette capacité ne fonctionne que sur les ressources brutes (argent, acier, fourrures, tissu, etc.) et les briques, mais elle peut être améliorée pour transmuter d'autres matériaux.\n\nConsultez les descriptions des compétences pour plus de détails.</TM_Bridge_Transmutate.description>
+
+  <!-- EN: Transmutate -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <TM_Bridge_Transmutate.label>transmutation</TM_Bridge_Transmutate.label>
+
+  <!-- EN: Creates an artifact out of raw material and imbues it with magical properties. An enchanter can have as many artifacts as they wish, but each artifact reduces max MP by 20.\n	\nThe benefits of the artifact are granted to the pawn that has the item equipped. Artifacts have unique equipment slots.\n\nThis ability is used on raw resources such as stone chunks, steel, or silver - see skill descriptions for a full list of resources that can be used to create an enchanter's stone. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Enchanterstone.description>Crée un artefact à partir de matière brute et l'imprègne de propriétés magiques. Un enchanteur peut posséder autant d'artefacts qu'il le souhaite, mais chacun réduit son mana maximal de 20.\n	\nLes bienfaits de l'artefact reviennent à la personne qui le porte. Les artefacts ont des emplacements d'équipement particuliers.\n\nCette capacité s'utilise sur des ressources brutes comme les blocs de pierre, l'acier ou l'argent ; consultez les descriptions des compétences pour la liste complète des ressources utilisables.</TM_Bridge_Enchanterstone.description>
+
+  <!-- EN: Enchanter's Stone -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 17) max=22 -->
+  <TM_Bridge_Enchanterstone.label>pierre d'enchanteur</TM_Bridge_Enchanterstone.label>
+
+  <!-- EN: Destroys the oldest enchanter's stone -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Dismissenchanterstones.description>Détruit la plus ancienne pierre d'enchanteur</TM_Bridge_Dismissenchanterstones.description>
+
+  <!-- EN: Dismiss Enchanter Stone -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 23) max=22 -->
+  <TM_Bridge_Dismissenchanterstones.label>dissiper la pierre d'enchanteur</TM_Bridge_Dismissenchanterstones.label>
+
+  <!-- EN: Enchant a melee weapon equipped by a target pawn. Enchanted weapons gain elemental properties. \n\nFire enchantment deals additional burn damage and may set the target on fire\nIce enchantment reduces the efficiency of the struck bodypart\nLightning enchantment may stun the enemy.\nDark enchantment may blind the enemy.\n		\nEnchanted weapons require an allotment of mana equal to the casting cost to sustain. The number of weapon enchantments is limited only by the enchanter mana capacity.\n\nThe enchantment will only remain active as long as the pawn holds the enchanted weapon. If it is dropped or swapped for another weapon, the enchantment will disperse. Weapon enchantments only affect melee weapons. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Enchantweapon.description>Enchante une arme de mêlée tenue par la cible. Les armes enchantées acquièrent des propriétés élémentaires.\n\nL'enchantement de feu inflige des brûlures supplémentaires et peut enflammer la cible.\nL'enchantement de glace réduit l'efficacité de la partie du corps touchée.\nL'enchantement de foudre peut étourdir l'ennemi.\nL'enchantement des ténèbres peut aveugler l'ennemi.\n		\nLes armes enchantées exigent pour être maintenues une part de mana égale au coût d'incantation. Le nombre d'enchantements n'est limité que par la capacité de mana de l'enchanteur.\n\nL'enchantement ne reste actif que tant que la personne tient l'arme. Si elle la lâche ou en change, il se dissipe. Les enchantements d'arme n'affectent que les armes de mêlée.</TM_Bridge_Enchantweapon.description>
+
+  <!-- EN: Enchant Weapon -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_Bridge_Enchantweapon.label>enchantement d'arme</TM_Bridge_Enchantweapon.label>
+
+  <!-- EN: Removes all weapon enchantments maintained by this enchanter. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Dispelenchantweapon.description>Retire tous les enchantements d'arme maintenus par cet enchanteur.</TM_Bridge_Dispelenchantweapon.description>
+
+  <!-- EN: Dispel Weapon Enchantment -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 25) max=22 -->
+  <TM_Bridge_Dispelenchantweapon.label>dissiper l'enchantement d'arme</TM_Bridge_Dispelenchantweapon.label>
+
+  <!-- EN: Transforms pawns in the target area into random beasts. The polymorphed creature will still retain enough of its original self to recognize, and be enraged by, its predicament. Allies can be controlled (drafted), but may still exhibit 'animal' behavior without a specific task.\n		\nAllies may be polymorphed, but most will be upset by the altercation. Enchanters cannot use this method to polymorph themselves.\n\nUse of polymorph on a creature already affected by polymorph will end the existing polymorph enchantment. The polymorph enchantment is also broken if the polymorph creature dies. If a polymorph dies, the enchanted pawn will return to normal, but if a polymorphed enemy dies, the enchantment becomes permanent.\n\nThe polymorph enchantment masks all wounds until the polymorph effect ends. All wounds acquired while polymorphed vanish when the enchantment ends.   \n\nMax targets: 4\nRadius: 3\nRange: 36\nCast time: 3s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Polymorph.description>Transforme les personnes de la zone ciblée en bêtes aléatoires. La créature métamorphosée garde assez de conscience pour comprendre sa situation et en être furieuse. Les alliés peuvent être contrôlés (mobilisés), mais se comportent en animaux s'ils n'ont pas de tâche précise.\n		\nLes alliés peuvent être métamorphosés, mais la plupart en seront contrariés. Les enchanteurs ne peuvent pas se métamorphoser eux-mêmes par ce moyen.\n\nUtiliser la métamorphose sur une créature déjà métamorphosée met fin à l'enchantement. Il est aussi rompu si la créature meurt : un allié reprend alors sa forme normale, mais un ennemi métamorphosé qui meurt le reste définitivement.\n\nL'enchantement masque toutes les blessures tant qu'il dure. Celles reçues sous forme animale disparaissent à la fin.\n\nCibles maximales : 4\nRayon : 3\nPortée : 36\nTemps d'incantation : 3 s</TM_Bridge_Polymorph.description>
+
+  <!-- EN: Polymorph -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <TM_Bridge_Polymorph.label>métamorphose</TM_Bridge_Polymorph.label>
+
+  <!-- EN: Transforms pawns in the target area into random beasts. The polymorphed creature will still retain enough of its original self to recognize, and be enraged by, its predicament. Allies can be controlled (drafted), but will still exhibit 'animal' behavior without a specific task.\n		\nAllies may be polymorphed, but most will be upset by the altercation. Enchanters cannot use this method to polymorph themselves.\n\nUse of polymorph on a creature already affected by polymorph will end the existing polymorph enchantment. The polymorph enchantment is also broken if the polymorph creature dies. If a polymorph dies, the enchanted pawn will return to normal, but if a polymorphed enemy dies, the enchantment becomes permanent.\n\nThe polymorph enchantment masks all wounds until the polymorph effect ends. All wounds acquired while polymorphed vanish when the enchantment ends. \n\nMax targets: 5\nRadius: 3\nRange: 38\nCast time: 2.8s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_PolymorphI.description>Transforme les personnes de la zone ciblée en bêtes aléatoires. La créature métamorphosée garde assez de conscience pour comprendre sa situation et en être furieuse. Les alliés peuvent être contrôlés (mobilisés), mais se comportent en animaux s'ils n'ont pas de tâche précise.\n		\nLes alliés peuvent être métamorphosés, mais la plupart en seront contrariés. Les enchanteurs ne peuvent pas se métamorphoser eux-mêmes par ce moyen.\n\nUtiliser la métamorphose sur une créature déjà métamorphosée met fin à l'enchantement. Il est aussi rompu si la créature meurt : un allié reprend alors sa forme normale, mais un ennemi métamorphosé qui meurt le reste définitivement.\n\nL'enchantement masque toutes les blessures tant qu'il dure. Celles reçues sous forme animale disparaissent à la fin.\n\nCibles maximales : 5\nRayon : 3\nPortée : 38\nTemps d'incantation : 2,8 s</TM_Bridge_PolymorphI.description>
+
+  <!-- EN: Polymorph (I) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <TM_Bridge_PolymorphI.label>métamorphose (I)</TM_Bridge_PolymorphI.label>
+
+  <!-- EN: Transforms pawns in the target area into random beasts. The polymorphed creature will still retain enough of its original self to recognize, and be enraged by, its predicament. Allies can be controlled (drafted), but will still exhibit 'animal' behavior without a specific task.\n		\nAllies may be polymorphed, but most will be upset by the altercation. Enchanters cannot use this method to polymorph themselves.\n\nUse of polymorph on a creature already affected by polymorph will end the existing polymorph enchantment. The polymorph enchantment is also broken if the polymorph creature dies. If a polymorph dies, the enchanted pawn will return to normal, but if a polymorphed enemy dies, the enchantment becomes permanent.\n\nThe polymorph enchantment masks all wounds until the polymorph effect ends. All wounds acquired while polymorphed vanish when the enchantment ends. \n\nMax targets: 5\nRadius: 4\nRange: 40\nCast time: 2.6s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_PolymorphII.description>Transforme les personnes de la zone ciblée en bêtes aléatoires. La créature métamorphosée garde assez de conscience pour comprendre sa situation et en être furieuse. Les alliés peuvent être contrôlés (mobilisés), mais se comportent en animaux s'ils n'ont pas de tâche précise.\n		\nLes alliés peuvent être métamorphosés, mais la plupart en seront contrariés. Les enchanteurs ne peuvent pas se métamorphoser eux-mêmes par ce moyen.\n\nUtiliser la métamorphose sur une créature déjà métamorphosée met fin à l'enchantement. Il est aussi rompu si la créature meurt : un allié reprend alors sa forme normale, mais un ennemi métamorphosé qui meurt le reste définitivement.\n\nL'enchantement masque toutes les blessures tant qu'il dure. Celles reçues sous forme animale disparaissent à la fin.\n\nCibles maximales : 5\nRayon : 4\nPortée : 40\nTemps d'incantation : 2,6 s</TM_Bridge_PolymorphII.description>
+
+  <!-- EN: Polymorph (II) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_Bridge_PolymorphII.label>métamorphose (II)</TM_Bridge_PolymorphII.label>
+
+  <!-- EN: Transforms pawns in the target area into random beasts. The polymorphed creature will still retain enough of its original self to recognize, and be enraged by, its predicament. Allies can be controlled (drafted), but will still exhibit 'animal' behavior without a specific task.\n		\nAllies may be polymorphed, but most will be upset by the altercation. Enchanters cannot use this method to polymorph themselves.\n\nUse of polymorph on a creature already affected by polymorph will end the existing polymorph enchantment. The polymorph enchantment is also broken if the polymorph creature dies. If a polymorph dies, the enchanted pawn will return to normal, but if a polymorphed enemy dies, the enchantment becomes permanent.\n\nThe polymorph enchantment masks all wounds until the polymorph effect ends. All wounds acquired while polymorphed vanish when the enchantment ends. \n\nMax targets: 6\nRadius: 4\nRange: 42\nCast time: 2.4s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_PolymorphIII.description>Transforme les personnes de la zone ciblée en bêtes aléatoires. La créature métamorphosée garde assez de conscience pour comprendre sa situation et en être furieuse. Les alliés peuvent être contrôlés (mobilisés), mais se comportent en animaux s'ils n'ont pas de tâche précise.\n		\nLes alliés peuvent être métamorphosés, mais la plupart en seront contrariés. Les enchanteurs ne peuvent pas se métamorphoser eux-mêmes par ce moyen.\n\nUtiliser la métamorphose sur une créature déjà métamorphosée met fin à l'enchantement. Il est aussi rompu si la créature meurt : un allié reprend alors sa forme normale, mais un ennemi métamorphosé qui meurt le reste définitivement.\n\nL'enchantement masque toutes les blessures tant qu'il dure. Celles reçues sous forme animale disparaissent à la fin.\n\nCibles maximales : 6\nRayon : 4\nPortée : 42\nTemps d'incantation : 2,4 s</TM_Bridge_PolymorphIII.description>
+
+  <!-- EN: Polymorph -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <TM_Bridge_PolymorphIII.label>métamorphose</TM_Bridge_PolymorphIII.label>
+
+  <!-- EN: Shapeshift into a random creature. The enchanter will retain their sense of self and will retain control of their actions. Damage suffered while shape shifted vanishes when the polymorph enchantment ends. The enchantment will also end if the polymorph is killed, but the enchanter will remain unharmed.\n	\nShapeshifting is not without minor side effects; shapeshifting into an animal will cause the enchanter to inherit instincts and behavior of the animal, if they haven't been given specific instructions, they will wander or do other random tasks an animal would normally do. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Shapeshift.description>Prenez la forme d'une créature aléatoire. L'enchanteur garde sa conscience et le contrôle de ses actes. Les dégâts subis sous cette forme disparaissent à la fin de l'enchantement, qui cesse aussi si la créature est tuée ; l'enchanteur en sort alors indemne.\n	\nChanger de forme a de légers effets secondaires : l'enchanteur hérite des instincts et du comportement de l'animal et, sans consigne précise, il erre ou fait ce que ferait cet animal.</TM_Bridge_Shapeshift.description>
+
+  <!-- EN: Shapeshift -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <TM_Bridge_Shapeshift.label>changement de forme</TM_Bridge_Shapeshift.label>
+
+  <!-- EN: Shapeshift into a dire wolf. The enchanter will retain their sense of self and remain in control of most of their actions. Damage suffered while shape shifted vanishes when the polymorph enchantment ends. The enchantment will also end if the polymorph is killed, but the enchanter will remain unharmed.\n	\nShapeshifting is not without minor side effects; shapeshifting into an animal will cause the enchanter to inherit instincts and behavior of the animal, if they haven't been given specific instructions, they will wander or do other random tasks an animal would normally do.\n	\nDire wolves are unique animals with a special connection to magic. While in dire wolf form, enchanters can exert small quantities of magic to allow the dire wolf to briefly phase in and out of reality. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Shapeshiftdw.description>Prenez la forme d'un loup sinistre. L'enchanteur garde sa conscience et le contrôle de la plupart de ses actes. Les dégâts subis sous cette forme disparaissent à la fin de l'enchantement, qui cesse aussi si la créature est tuée ; l'enchanteur en sort alors indemne.\n	\nChanger de forme a de légers effets secondaires : l'enchanteur hérite des instincts et du comportement de l'animal et, sans consigne précise, il erre ou fait ce que ferait cet animal.\n	\nLes loups sinistres sont des animaux uniques, liés à la magie. Sous cette forme, l'enchanteur peut dépenser de petites quantités de magie pour permettre au loup d'entrer et de sortir brièvement de la réalité.</TM_Bridge_Shapeshiftdw.description>
+
+  <!-- EN: Shapeshift: Dire Wolf -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 21) max=22 -->
+  <TM_Bridge_Shapeshiftdw.label>changement de forme : loup sinistre</TM_Bridge_Shapeshiftdw.label>
+
+</LanguageData>

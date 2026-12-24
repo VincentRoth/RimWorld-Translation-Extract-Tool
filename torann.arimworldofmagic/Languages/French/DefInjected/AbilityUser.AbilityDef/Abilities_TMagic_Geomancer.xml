@@ -1,0 +1,139 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Stoneskin -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <TM_Stoneskin.label>peau de pierre</TM_Stoneskin.label>
+
+  <!-- EN: Applies stoneskin to the target pawn. Each charge of stoneskin absorbs a single attack, regardless of how powerful, or weak, the attack is. Stoneskin is an unsubstantial defense, meaning the defensive measures it employs are not physical and will not interfere with the combat capabilities of its ward.\n		\nStoneskin requires a constant reserve of mana to maintain, each application will reduce the casters maximum mana by 15. The caster can only maintain a limited number of stoneskin instances regardless of how much mana the caster has available.\n\nApplying stoneskin to a target that already has stoneskin will remove all charges of stoneskin on the target and dissipate the spell (returning mana reserves back to the caster). -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Stoneskin.description>Applique une peau de pierre à la cible. Chaque charge absorbe une seule attaque, quelle que soit sa puissance. La peau de pierre est une défense immatérielle : elle n'agit pas physiquement et ne gêne pas les capacités de combat de la personne protégée.\n\nElle exige une réserve constante de mana : chaque application réduit de 15 le mana maximal du lanceur. Celui-ci ne peut en maintenir qu'un nombre limité, quelle que soit sa réserve de mana.\n\nAppliquer le sort à une cible déjà protégée retire toutes les charges et le dissipe (la réserve de mana revient au lanceur).</TM_Stoneskin.description>
+
+  <!-- EN: Dispel Stoneskin -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <TM_DispelStoneskin.label>dissiper la peau de pierre</TM_DispelStoneskin.label>
+
+  <!-- EN: Dispels all instances of stoneskin maintained by this pawn. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_DispelStoneskin.description>Dissipe toutes les peaux de pierre maintenues par cette personne.</TM_DispelStoneskin.description>
+
+  <!-- EN: Encase -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 6) max=22 -->
+  <TM_Encase.label>enceinte de pierre</TM_Encase.label>
+
+  <!-- EN: Encloses a target area in a ring of stone, effective at isolating sections of the battlefield.\n\nRadius: 3\nRange: 50\nCast time: 1.5s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Encase.description>Entoure une zone d'un anneau de pierre, efficace pour isoler des parties du champ de bataille.\n\nRayon : 3\nPortée : 50\nTemps d'incantation : 1,5 s</TM_Encase.description>
+
+  <!-- EN: Encase I -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 8) max=22 -->
+  <TM_Encase_I.label>enceinte de pierre (I)</TM_Encase_I.label>
+
+  <!-- EN: Encloses a target area in a ring of stone, effective at isolating sections of the battlefield.\n		\nRadius: 4\nRange: 55\nCast time: 1.3s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Encase_I.description>Entoure une zone d'un anneau de pierre, efficace pour isoler des parties du champ de bataille.\n\nRayon : 4\nPortée : 55\nTemps d'incantation : 1,3 s</TM_Encase_I.description>
+
+  <!-- EN: Encase II -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <TM_Encase_II.label>enceinte de pierre (II)</TM_Encase_II.label>
+
+  <!-- EN: Encloses a target area in a ring of stone, effective at isolating sections of the battlefield.\n		\nRadius: 5\nRange: 60\nCast time: 1.1s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Encase_II.description>Entoure une zone d'un anneau de pierre, efficace pour isoler des parties du champ de bataille.\n\nRayon : 5\nPortée : 60\nTemps d'incantation : 1,1 s</TM_Encase_II.description>
+
+  <!-- EN: Encase III -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <TM_Encase_III.label>enceinte de pierre (III)</TM_Encase_III.label>
+
+  <!-- EN: Encloses a target area in a ring of stone, effective at isolating sections of the battlefield.\n		\nRadius: 6\nRange: 65\nCast time: 1.0s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Encase_III.description>Entoure une zone d'un anneau de pierre, efficace pour isoler des parties du champ de bataille.\n\nRayon : 6\nPortée : 65\nTemps d'incantation : 1 s</TM_Encase_III.description>
+
+  <!-- EN: Earth Sprites -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <TM_EarthSprites.label>lutins de terre</TM_EarthSprites.label>
+
+  <!-- EN: Calls forth earth sprites to transform the terrain. Sprites appear as flecks of light and can easily be missed by the inattentive, but they are diligent workers capable of breaking rock or stone down into its base component or increase the richness and fertility of soil. \n		\nOnce summoned, they will continue to work on the terrain, even moving to nearby area's, until dismissed by the geomancer. Earth sprites only understand basic instructions and will move randomly to a new area to continue their work; if no nearby area needs work, the summoning will end. If earth sprites are summoned into an area named "earth sprites" then they will only move to nearby cells within this area.\n\nIn exchange for their efforts, earth sprites expect a steady and substantial supply of mana. If the geomancer fails to meet this request, the earth sprites will fade away. Each geomancer can only request the help of a single earth sprite, regardless of how much mana they have. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_EarthSprites.description>Appelle des lutins de terre pour transformer le terrain. Ils ressemblent à des éclats de lumière et échappent facilement aux distraits, mais ce sont des travailleurs appliqués, capables de réduire la roche en ses éléments de base ou d'enrichir et de fertiliser le sol.\n\nUne fois invoqués, ils continuent de travailler le terrain, et même les zones proches, jusqu'à ce que le géomancien les congédie. Ils ne comprennent que des consignes simples et se déplacent au hasard vers une nouvelle zone ; si aucune zone proche n'a besoin de travaux, l'invocation prend fin. S'ils sont invoqués dans une zone nommée « earth sprites », ils n'iront que vers les cases proches de cette zone.\n\nEn échange de leurs efforts, ils attendent un apport de mana régulier et conséquent. Si le géomancien ne le fournit pas, ils disparaissent. Chaque géomancien ne peut demander l'aide que d'un seul groupe de lutins, quelle que soit sa réserve de mana.</TM_EarthSprites.description>
+
+  <!-- EN: Dismiss Earth Sprites -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 21) max=22 -->
+  <TM_DismissEarthSprites.label>dissiper les lutins de terre</TM_DismissEarthSprites.label>
+
+  <!-- EN: Dismisses a active earth sprite. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_DismissEarthSprites.description>Dissipe les lutins de terre actifs.</TM_DismissEarthSprites.description>
+
+  <!-- EN: Earthern Hammer -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <TM_EarthernHammer.label>marteau de terre</TM_EarthernHammer.label>
+
+  <!-- EN: The geomancer manipulates the laws of gravity to catapult massive stones from the surrounding earth. The amount of gravitational energy reversed is finite; nearby surface stones require minimal energy while subterranean stones require significantly more.\n		\nThe first, and every third stone after, will always be subterranean unless there is insufficient gravitational energy in which case the geomancer will attempt to use the remaining energy throwing nearby stones. The extreme shift in gravity will temporarily disorient the geomancer. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_EarthernHammer.description>Le géomancien manipule les lois de la gravité pour catapulter d'énormes pierres du sol environnant. La quantité d'énergie gravitationnelle inversée est limitée : les pierres de surface en demandent peu, les pierres souterraines bien plus.\n\nLa première pierre, puis une sur trois, est toujours souterraine ; si l'énergie manque, le géomancien tente d'utiliser le reste pour lancer des pierres proches. Ce changement extrême de gravité le désoriente temporairement.</TM_EarthernHammer.description>
+
+  <!-- EN: Sentinel -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 8) max=22 -->
+  <TM_Sentinel.label>sentinelle</TM_Sentinel.label>
+
+  <!-- EN: Creates a stone sentinel to defend an area. Sentinels will remain dormant until an enemy is within range, then they will break free of their stone prison to defend their terrain.\n		\nUsing this ability on a dormant sentinel will dismiss the sentinel. Each sentinel reduces max MP by 20.\n\n*Aesthetic note: sentinels will always face away from the caster. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Sentinel.description>Crée une sentinelle de pierre pour défendre une zone. Elle reste dormante jusqu'à ce qu'un ennemi soit à portée, puis se libère de sa prison de pierre pour défendre son terrain.\n\nUtiliser cette capacité sur une sentinelle dormante la congédie. Chaque sentinelle réduit le mana maximal de 20.\n\n*Note esthétique : les sentinelles tournent toujours le dos au lanceur.</TM_Sentinel.description>
+
+  <!-- EN: Shatter Sentinel -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <TM_ShatterSentinel.label>briser la sentinelle</TM_ShatterSentinel.label>
+
+  <!-- EN: All sentinels maintained by this pawn are shattered in a violent eruption. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_ShatterSentinel.description>Toutes les sentinelles maintenues par cette personne volent en éclats dans une violente éruption.</TM_ShatterSentinel.description>
+
+  <!-- EN: Meteor -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 6) max=22 -->
+  <TM_Meteor.label>météore</TM_Meteor.label>
+
+  <!-- EN: Collects rock, dust, and debris from the atmosphere and space and forms it into a meteorite. The geomancer directs its descent to bury a target location.\n		\nThe core of the meteorite is always composed of valuable material.\n\nRadius: 2\nCast time: 5s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Meteor.description>Rassemble la roche, la poussière et les débris de l'atmosphère et de l'espace en une météorite, dont le géomancien dirige la chute pour ensevelir l'emplacement ciblé.\n\nLe cœur de la météorite contient toujours un matériau de valeur.\n\nRayon : 2\nTemps d'incantation : 5 s</TM_Meteor.description>
+
+  <!-- EN: Meteor I -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 8) max=22 -->
+  <TM_Meteor_I.label>météore (I)</TM_Meteor_I.label>
+
+  <!-- EN: Collects rock, dust, and debris from the atmosphere and space and forms it into a meteorite. The geomancer directs its descent to bury a target location.\n		\nThe core of the meteorite is always composed of valuable material.\n\nRadius: 3\nCast time: 4.6s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Meteor_I.description>Rassemble la roche, la poussière et les débris de l'atmosphère et de l'espace en une météorite, dont le géomancien dirige la chute pour ensevelir l'emplacement ciblé.\n\nLe cœur de la météorite contient toujours un matériau de valeur.\n\nRayon : 3\nTemps d'incantation : 4,6 s</TM_Meteor_I.description>
+
+  <!-- EN: Meteor II -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <TM_Meteor_II.label>météore (II)</TM_Meteor_II.label>
+
+  <!-- EN: Collects rock, dust, and debris from the atmosphere and space and forms it into a meteorite. The geomancer directs its descent to bury a target location.\n		\nThe core of the meteorite is always composed of valuable material.\n\nRadius: 4\nCast time: 4.2s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Meteor_II.description>Rassemble la roche, la poussière et les débris de l'atmosphère et de l'espace en une météorite, dont le géomancien dirige la chute pour ensevelir l'emplacement ciblé.\n\nLe cœur de la météorite contient toujours un matériau de valeur.\n\nRayon : 4\nTemps d'incantation : 4,2 s</TM_Meteor_II.description>
+
+  <!-- EN: Meteor III -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <TM_Meteor_III.label>météore (III)</TM_Meteor_III.label>
+
+  <!-- EN: Collects rock, dust, and debris from the atmosphere and space and forms it into a meteorite. The geomancer directs its descent to bury a target location.\n		\nThe core of the meteorite is always composed of valuable material.\n\nRadius: 6\nCast time: 3.8s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Meteor_III.description>Rassemble la roche, la poussière et les débris de l'atmosphère et de l'espace en une météorite, dont le géomancien dirige la chute pour ensevelir l'emplacement ciblé.\n\nLe cœur de la météorite contient toujours un matériau de valeur.\n\nRayon : 6\nTemps d'incantation : 3,8 s</TM_Meteor_III.description>
+
+</LanguageData>

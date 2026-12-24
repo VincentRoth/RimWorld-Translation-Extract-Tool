@@ -1,0 +1,427 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Magical heater -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_Heater.label>chauffage magique</TM_Heater.label>
+
+  <!-- EN: Creates a dimensional pocket that taps into the Plane of Fire, generating constant heat in a confined area. The heater must be sustained by the mage - reduces max mana by 25 while active. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Heater.description>Crée une poche dimensionnelle reliée au plan du Feu, qui produit une chaleur constante dans un espace clos. Le chauffage doit être maintenu par le mage : réduit le mana maximal de 25 tant qu'il est actif.</TM_Heater.description>
+
+  <!-- EN: Dismiss Heater -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_DismissHeater.label>dissiper le chauffage</TM_DismissHeater.label>
+
+  <!-- EN: Dismisses a magical heater -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_DismissHeater.description>Dissipe un chauffage magique</TM_DismissHeater.description>
+
+  <!-- EN: Magical cooler -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_Cooler.label>climatiseur magique</TM_Cooler.label>
+
+  <!-- EN: Creates a dimensional pocket that taps into the Plane of Ice, reducing heat in a confined area. The cooler must be sustained by the mage - reduces max mana by 25 while active. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Cooler.description>Crée une poche dimensionnelle reliée au plan de la Glace, qui réduit la chaleur dans un espace clos. Le climatiseur doit être maintenu par le mage : réduit le mana maximal de 25 tant qu'il est actif.</TM_Cooler.description>
+
+  <!-- EN: Dismiss Cooler -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_DismissCooler.label>dissiper le climatiseur</TM_DismissCooler.label>
+
+  <!-- EN: Dismisses a magical cooler -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_DismissCooler.description>Dissipe un climatiseur magique</TM_DismissCooler.description>
+
+  <!-- EN: Aether breeze -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <TM_AetherBreeze.label>brise d'éther</TM_AetherBreeze.label>
+
+  <!-- EN: Conjures a rune-ringed Aether circulation node on the floor that continuously propels ambient mana currents in a chosen direction across 6 tiles and stabilizes depleted air pockets. Ideal for ventilating stagnant mountain tunnels or driving Aether Windmills without electricity. Reduces max mana by 15 while sustained. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_AetherBreeze.description>Fait apparaître au sol un nœud de circulation d'éther cerclé de runes, qui pousse sans cesse les courants de mana ambiants dans la direction choisie sur 6 cases et stabilise les poches d'air épuisées. Idéal pour ventiler les tunnels de montagne ou entraîner des éoliennes à éther sans électricité. Réduit le mana maximal de 15 tant qu'il est maintenu.</TM_AetherBreeze.description>
+
+  <!-- EN: Dismiss Aether Breeze -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 21) max=22 -->
+  <TM_DismissAetherBreeze.label>dissiper la brise d'éther</TM_DismissAetherBreeze.label>
+
+  <!-- EN: Dismisses a sustained Aether Breeze node and frees its reserved mana. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_DismissAetherBreeze.description>Dissipe un nœud de brise d'éther maintenu et libère le mana réservé.</TM_DismissAetherBreeze.description>
+
+  <!-- EN: Arcane Power Node -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 17) max=22 -->
+  <TM_PowerNode.label>nœud d'énergie arcanique</TM_PowerNode.label>
+
+  <!-- EN: Creates an energy node that slowly releases arcane energy in the form of electricity. Can be used as a power source. The power node must be sustained by the mage - reduces max mana by 25 and mana regen by 25% while active. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_PowerNode.description>Crée un nœud d'énergie qui libère lentement de l'énergie arcanique sous forme d'électricité. Peut servir de source d'énergie. Il doit être maintenu par le mage : réduit le mana maximal de 25 et la régénération de mana de 25 % tant qu'il est actif.</TM_PowerNode.description>
+
+  <!-- EN: Dismiss Power Node -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 18) max=22 -->
+  <TM_DismissPowerNode.label>dissiper le nœud d'énergie</TM_DismissPowerNode.label>
+
+  <!-- EN: Dismisses an arcane power node -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_DismissPowerNode.description>Dissipe un nœud d'énergie arcanique</TM_DismissPowerNode.description>
+
+  <!-- EN: Sun Light -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <TM_Sunlight.label>lumière solaire</TM_Sunlight.label>
+
+  <!-- EN: Creates a beacon of sunlight strong enough to grow plants. The beacon must be sustained by the mage - reduces max mana by 40 and mana regeneration by 40% while active. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Sunlight.description>Crée une balise de lumière solaire assez forte pour faire pousser les plantes. Elle doit être maintenue par le mage : réduit le mana maximal de 40 et la régénération de mana de 40 % tant qu'elle est active.</TM_Sunlight.description>
+
+  <!-- EN: Dismiss Sun Light -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 17) max=22 -->
+  <TM_DismissSunlight.label>dissiper la lumière solaire</TM_DismissSunlight.label>
+
+  <!-- EN: Dismisses a Sun Light -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_DismissSunlight.description>Dissipe une lumière solaire</TM_DismissSunlight.description>
+
+  <!-- EN: Dry Ground -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <TM_DryGround.label>assécher le sol</TM_DryGround.label>
+
+  <!-- EN: Infuses the ground with heat, evaporating most of the moisture from a patch of ground. Only works on muddy ground. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_DryGround.description>Insuffle de la chaleur dans le sol et évapore l'essentiel de l'humidité d'une parcelle. Ne fonctionne que sur un sol boueux.</TM_DryGround.description>
+
+  <!-- EN: Moisturize Ground -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 17) max=22 -->
+  <TM_WetGround.label>humidifier le sol</TM_WetGround.label>
+
+  <!-- EN: Infuses sand with water, creating usable soil. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_WetGround.description>Imprègne le sable d'eau et crée un sol exploitable.</TM_WetGround.description>
+
+  <!-- EN: Charge Battery -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_ChargeBattery.label>charger une batterie</TM_ChargeBattery.label>
+
+  <!-- EN: Converts raw magic power into electrical energy. This spell can only be used on batteries or golems. Generates 400Wd. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_ChargeBattery.description>Convertit le pouvoir magique brut en énergie électrique. Ce sort ne s'utilise que sur les batteries et les golems. Produit 400 Wj.</TM_ChargeBattery.description>
+
+  <!-- EN: Smoke Cloud -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <TM_SmokeCloud.label>nuage de fumée</TM_SmokeCloud.label>
+
+  <!-- EN: Draws in and ignites water and dirt particles in the air to create a smoke screen that temporarily conceals the area. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_SmokeCloud.description>Attire et enflamme les particules d'eau et de terre de l'air pour créer un écran de fumée qui dissimule temporairement la zone.</TM_SmokeCloud.description>
+
+  <!-- EN: Extinguish -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <TM_Extinguish.label>extinction</TM_Extinguish.label>
+
+  <!-- EN: Removes the fire element from the target location, instantly extinguishing undesired fires. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Extinguish.description>Retire l'élément du feu de l'emplacement ciblé et éteint aussitôt les incendies indésirables.</TM_Extinguish.description>
+
+  <!-- EN: EMP -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 3) max=22 -->
+  <TM_EMP.label>IEM</TM_EMP.label>
+
+  <!-- EN: Generate a burst of electromagnetic radiation at a target site, disabling mechanoids for a short period. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_EMP.description>Produit une décharge de rayonnement électromagnétique à l'emplacement ciblé et neutralise les mécanoïdes pendant un court moment.</TM_EMP.description>
+
+  <!-- EN: Transfer Mana -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <TM_TransferMana.label>transfert de mana</TM_TransferMana.label>
+
+  <!-- EN: Transfers magical energy from one caster to another. Recipients that are not magic users will receive significant, if random, physical augmentation for a short period. Can be harmful, even lethal, at extreme levels. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_TransferMana.description>Transfère de l'énergie magique d'un lanceur à un autre. Une personne qui n'utilise pas la magie reçoit pendant un court moment une amélioration physique importante mais aléatoire. Peut être nocif, voire mortel, à des niveaux extrêmes.</TM_TransferMana.description>
+
+  <!-- EN: Siphon Mana -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <TM_SiphonMana.label>siphon de mana</TM_SiphonMana.label>
+
+  <!-- EN: Siphons magical energy from another caster. Recipients that are not magic users will have physical capacities drained instead. Can be lethal if too much life force is drained. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_SiphonMana.description>Siphonne l'énergie magique d'un autre lanceur. Une personne qui n'utilise pas la magie voit ses capacités physiques drainées à la place. Peut être mortel si trop de force vitale est drainée.</TM_SiphonMana.description>
+
+  <!-- EN: Mana Shield -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <TM_ManaShield.label>bouclier de mana</TM_ManaShield.label>
+
+  <!-- EN: Summons a protective barrier that draws power from the caster's mana. Damage absorption rate is 1dmg to 1 mana. The barrier breaks when the caster has insufficient mana to absorb an attack.  \n\nCasting the spell when a barrier is active will remove the barrier. Can be used in conjunction with shield belts. Does not impede spell casting of any type. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_ManaShield.description>Invoque une barrière protectrice alimentée par le mana du lanceur. Absorbe 1 point de dégâts pour 1 point de mana. La barrière se brise lorsque le lanceur n'a plus assez de mana pour absorber une attaque.\n\nRelancer le sort lorsqu'une barrière est active la retire. Peut s'utiliser avec un bouclier individuel. Ne gêne aucune incantation.</TM_ManaShield.description>
+
+  <!-- EN: Arcane Barrier -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_ArcaneBarrier.label>barrière arcanique</TM_ArcaneBarrier.label>
+
+  <!-- EN: Creates an arcane barrier at the target location that is horizontal to the caster. The barrier lasts 60 seconds. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_ArcaneBarrier.description>Crée à l'emplacement ciblé une barrière arcanique horizontale par rapport au lanceur. Elle dure 60 secondes.</TM_ArcaneBarrier.description>
+
+  <!-- EN: Flight -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 6) max=22 -->
+  <TM_Flight.label>vol</TM_Flight.label>
+
+  <!-- EN: Quickly fly to a target location. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Flight.description>S'envole rapidement vers l'emplacement ciblé.</TM_Flight.description>
+
+  <!-- EN: Fertile Lands -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <TM_FertileLands.label>terres fertiles</TM_FertileLands.label>
+
+  <!-- EN: Infuses an area of land with power from the druid that increases its fertility. This ability must be maintained and reduces mana regeneration by 40%. The druid is limited to one area. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_FertileLands.description>Imprègne une zone de terre du pouvoir du druide, ce qui augmente sa fertilité. Cette capacité doit être maintenue et réduit la régénération de mana de 40 %. Le druide est limité à une zone.</TM_FertileLands.description>
+
+  <!-- EN: End Fertile Lands -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 17) max=22 -->
+  <TM_DismissFertileLands.label>fin des terres fertiles</TM_DismissFertileLands.label>
+
+  <!-- EN: Releases the druid's power infusing the land with fertility. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_DismissFertileLands.description>Libère le pouvoir du druide qui fertilise la terre.</TM_DismissFertileLands.description>
+
+  <!-- EN: Spell Mending -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <TM_SpellMending.label>réparation magique</TM_SpellMending.label>
+
+  <!-- EN: Cast an enchantment upon a person that slowly reconstructs their equipment at a molecular level. Spell mending requires a the equipment to be worn in order to extract 'memories' from the wearer to perform the reconstruction. This places a physical strain on the affected pawn and will slow their physical activities. Spell mending dissipates after several hours. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_SpellMending.description>Lance sur une personne un enchantement qui reconstruit lentement son équipement au niveau moléculaire. L'équipement doit être porté, car le sort extrait des « souvenirs » du porteur pour effectuer la réparation. Cela fatigue la personne et ralentit ses activités physiques. L'enchantement se dissipe après plusieurs heures.</TM_SpellMending.description>
+
+  <!-- EN: Cauterize Wounds -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <TM_CauterizeWound.label>cautériser les blessures</TM_CauterizeWound.label>
+
+  <!-- EN: The fire mage invokes elemental fire to instantly cauterize wounds on a patient. However, this process is likely to leave burn scars. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_CauterizeWound.description>Le mage de feu invoque le feu élémentaire pour cautériser instantanément les blessures d'un patient. Ce procédé risque toutefois de laisser des cicatrices de brûlure.</TM_CauterizeWound.description>
+
+  <!-- EN: Mentor Magic -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <TM_TeachMagic.label>enseigner la magie</TM_TeachMagic.label>
+
+  <!-- EN: Mentor a mage of lesser level to increase their magic skill. \n		\nMentored mages will gain class XP.  The amount of XP gained depends on the social status and difference in levels between the two mages. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_TeachMagic.description>Enseigne à un mage de niveau inférieur pour améliorer sa maîtrise de la magie.\n\nLe mage formé gagne de l'expérience de classe. La quantité dépend de leur relation sociale et de l'écart de niveau entre les deux mages.</TM_TeachMagic.description>
+
+  <!-- EN: Combat Training -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <TM_TeachMight.label>enseigner le combat</TM_TeachMight.label>
+
+  <!-- EN: Train a fighter of lesser level to increase their combat skill. \n		\nTrained fighters will gain class XP.  The amount of XP gained depends on the social status and difference in levels between the two fighters. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_TeachMight.description>Entraîne un combattant de niveau inférieur pour améliorer sa maîtrise du combat.\n\nLe combattant formé gagne de l'expérience de classe. La quantité dépend de leur relation sociale et de l'écart de niveau entre les deux combattants.</TM_TeachMight.description>
+
+  <!-- EN: Blur -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 4) max=22 -->
+  <TM_Blur.label>flou</TM_Blur.label>
+
+  <!-- EN: Additional 20% chance to avoid all attacks by distorting light around the caster. Requires 20 mana to sustain and reduces mana regeneration by 10%. Re-use the ability to deactivate blur. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Blur.description>Déforme la lumière autour du lanceur, qui a 20 % de chances supplémentaires d'éviter toute attaque. Nécessite 20 points de mana et réduit la régénération de mana de 10 %. Réutilisez la capacité pour la désactiver.</TM_Blur.description>
+
+  <!-- EN: Blank Mind -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <TM_BlankMind.label>esprit vide</TM_BlankMind.label>
+
+  <!-- EN: Wipes the memories of a pawn and breaks them out of any mental state but will induce a brief period of confusion as they gather their wits. When used on enemies, it will apply a mental freeze, stunning the enemy for a brief period.\n		\nAoE effects are only applied when the primary target is not a friendly pawn. Friendly pawns will lose both good and bad memories. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_BlankMind.description>Efface les souvenirs d'une personne et la sort de toute crise mentale, mais provoque une brève confusion, le temps qu'elle reprenne ses esprits. Sur un ennemi, le blocage mental l'étourdit pendant un court moment.\n\nLes effets de zone ne s'appliquent que si la cible principale n'est pas alliée. Les alliés perdent leurs bons comme leurs mauvais souvenirs.</TM_BlankMind.description>
+
+  <!-- EN: Dirt Devil -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <TM_DirtDevil.label>tourbillon de poussière</TM_DirtDevil.label>
+
+  <!-- EN: Create a small vacuum of elemental air that seeks out and vaporizes dirt and debris. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_DirtDevil.description>Crée un petit tourbillon d'air élémentaire qui cherche et pulvérise la saleté et les débris.</TM_DirtDevil.description>
+
+  <!-- EN: Reprogram Mechanites -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <TM_MechaniteReprogramming.label>reprogrammer les mécanites</TM_MechaniteReprogramming.label>
+
+  <!-- EN: Reprograms fibrous or sensory mechanites to harmonize with a hosts biological systems. The result will significantly reduce the strain on the host while the mechanites are active. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_MechaniteReprogramming.description>Reprogramme les mécanites fibreuses ou sensorielles pour les harmoniser avec les systèmes biologiques de l'hôte. Son organisme en souffre alors beaucoup moins tant qu'elles sont actives.</TM_MechaniteReprogramming.description>
+
+  <!-- EN: Arcane Bolt -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <TM_ArcaneBolt.label>trait arcanique</TM_ArcaneBolt.label>
+
+  <!-- EN: Launches a bolt of raw arcane energy. This ability will slowly grow in power based on the casters magic level.\n\nArcane Bolt is inefficient because of the unrefined nature of the spell, but it can be learned and cast by any mage capable of violence. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_ArcaneBolt.description>Lance un trait d'énergie arcanique brute. La puissance de cette capacité augmente lentement avec le niveau de magie du lanceur.\n\nLe trait arcanique est inefficace en raison de sa nature brute, mais tout mage capable de violence peut l'apprendre et le lancer.</TM_ArcaneBolt.description>
+
+  <!-- EN: Throwing Knife -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_ThrowingKnife.label>couteau de lancer</TM_ThrowingKnife.label>
+
+  <!-- EN: A ranged attack using a concealed throwing knife, designed to complement any equipped weapon system. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_ThrowingKnife.description>Attaque à distance avec un couteau de lancer dissimulé, conçu pour compléter toute arme équipée.</TM_ThrowingKnife.description>
+
+  <!-- EN: Pommel Strike -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <TM_PommelStrike.label>coup de pommeau</TM_PommelStrike.label>
+
+  <!-- EN: A melee attack that delivers a non-lethal blow dealing minor damage and stunning the target for a short period. \n	\nThis ability can instantly down a target pawn; the more pain the target is in, the more likely the blow will knock down the target instead of stun.\n\nAutocast only triggers when the target has 80% or greater chance of being downed from this attack. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_PommelStrike.description>Attaque de mêlée non létale qui inflige des dégâts mineurs et étourdit la cible pendant un court moment.\n\nCette capacité peut mettre la cible à terre sur-le-champ : plus elle souffre, plus le coup a de chances de la faire tomber au lieu de l'étourdir.\n\nLe lancement automatique ne se déclenche que si la cible a au moins 80 % de chances d'être mise à terre.</TM_PommelStrike.description>
+
+  <!-- EN: Lightning Trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_LightningTrap.label>piège de foudre</TM_LightningTrap.label>
+
+  <!-- EN: Elemental lightning is charged inside a hardened arcane shell and placed as a trap. Arcane strands that activate the spell are extended around the trap and trigger when disturbed by enemies. Traps last indefinitely, but a mage is only able to sustain a single trap. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_LightningTrap.description>De la foudre élémentaire est chargée dans une coque arcanique durcie et posée comme un piège. Des filaments arcaniques s'étendent autour de lui et déclenchent le sort lorsqu'un ennemi les touche. Le piège dure indéfiniment, mais un mage ne peut en maintenir qu'un seul.</TM_LightningTrap.description>
+
+  <!-- EN: Dismiss Lightning Trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 22) max=22 -->
+  <TM_DismissLightningTrap.label>dissiper le piège de foudre</TM_DismissLightningTrap.label>
+
+  <!-- EN: Dismisses a lightning trap -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_DismissLightningTrap.description>Dissipe un piège de foudre</TM_DismissLightningTrap.description>
+
+  <!-- EN: Invisibility -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <TM_Invisibility.label>invisibilité</TM_Invisibility.label>
+
+  <!-- EN: Become invisible for 20 seconds. Any overt interaction will immediately break the spell. Clears caster from all hostile targeting. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Invisibility.description>Devenez invisible pendant 20 secondes. Toute interaction manifeste rompt aussitôt le sort. Le lanceur n'est plus la cible d'aucun ennemi.</TM_Invisibility.description>
+
+  <!-- EN: Briar Patch -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <TM_BriarPatch.label>roncier</TM_BriarPatch.label>
+
+  <!-- EN: Creates a hazard made of thorny vines. Any movement over the affected area will be slowed, and creatures moving through the briar patch may take minor damage. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_BriarPatch.description>Crée un obstacle de lianes épineuses. Tout déplacement dans la zone est ralenti, et les créatures qui la traversent peuvent subir des dégâts mineurs.</TM_BriarPatch.description>
+
+  <!-- EN: Magelight -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <TM_MageLight.label>lumière magique</TM_MageLight.label>
+
+  <!-- EN: Creates a small orb of light that banishes the darkness. Magelight will remain in the proximity of the casting mage. This spell has an upkeep cost of 10 mana and 5% mana regen.\n\nMagelight grants a 20% vision bonus; only the caster benefits from this bonus.\n\nMagelight can be dispelled by using this ability on the caster. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_MageLight.description>Crée un petit orbe de lumière qui chasse l'obscurité. Il reste à proximité du mage qui l'a créé. Ce sort a un coût d'entretien de 10 points de mana et de 5 % de régénération de mana.\n\nLa lumière magique accorde un bonus de vue de 20 %, au lanceur seulement.\n\nUtilisez cette capacité sur le lanceur pour la dissiper.</TM_MageLight.description>
+
+  <!-- EN: Legion -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 6) max=22 -->
+  <TM_Legion.label>légion</TM_Legion.label>
+
+  <!-- EN: Copy an ability from another fighter. All bonuses and restrictions of the copied ability apply. Only one ability may be stored at a time. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Legion.description>Copie une capacité d'un autre combattant. Tous les bonus et restrictions de la capacité copiée s'appliquent. Une seule capacité peut être gardée à la fois.</TM_Legion.description>
+
+  <!-- EN: Tempest Strike -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_TempestStrike.label>frappe de tempête</TM_TempestStrike.label>
+
+  <!-- EN: Launch multiple attacks in rapid succession. Each attack consumes 20 stamina. Tempest Strike will end when the fighter has insufficient stamina or after 5 attacks.\n	\nMelee weapons generate blades of energy.\n	\nThis attack only works when the weapon equipped is not normally consumed after use. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_TempestStrike.description>Porte plusieurs attaques en succession rapide. Chaque attaque consomme 20 points d'endurance. La capacité s'arrête lorsque l'endurance ne suffit plus ou après 5 attaques.\n\nLes armes de mêlée produisent des lames d'énergie.\n\nCette attaque ne fonctionne que si l'arme équipée n'est pas consommée à l'usage.</TM_TempestStrike.description>
+
+  <!-- EN: Ignite -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 6) max=22 -->
+  <TM_Ignite.label>enflammer</TM_Ignite.label>
+
+  <!-- EN: Concentrates and enormous amount of heat at a focus point and then releases it. The released heat can ignite nearby creatures and will always set fire to corpses. The released heat will also dramatically increase the room temperature for any enclosed area. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Ignite.description>Concentre une énorme quantité de chaleur en un point puis la libère. Cette chaleur peut enflammer les créatures proches et enflamme toujours les cadavres. Elle augmente aussi fortement la température de toute pièce close.</TM_Ignite.description>
+
+  <!-- EN: Snap Freeze -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <TM_SnapFreeze.label>gel instantané</TM_SnapFreeze.label>
+
+  <!-- EN: Removes almost all heat at a focus point causing a snap freeze of any living object. Creatures may suffer from frostbite and most plant life will die. The removal of heat will also dramatically decrease the room temperature for any enclosed area. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_SnapFreeze.description>Retire presque toute la chaleur d'un point et gèle instantanément tout être vivant. Les créatures peuvent souffrir d'engelures et la plupart des plantes meurent. La température de toute pièce close baisse aussi fortement.</TM_SnapFreeze.description>
+
+  <!-- EN: Discord -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 7) max=22 -->
+  <TM_Discord.label>discorde</TM_Discord.label>
+
+  <!-- EN: A channeled ability that continually assaults the senses of the victim with random and jarring signals. This sensory overload will gradually weaken mental stability and eventually the mental harmony of the target will collapse altogether. The results of this ability vary, but will grow stronger with each iteration. \n		\nEffects include dizziness, nausea, vision and hearing loss, vomiting, inability to determine friend from foe, can no longer maths, dislike of other pawns, loss of motor skills, loss of reason, urge to discuss politics, paroxysm, brain hemorrhaging and cranial detonation. Results may vary when targeting friendly pawns. Consult your therapist channel before using. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Discord.description>Capacité canalisée qui assaille sans relâche les sens de la victime de signaux aléatoires et discordants. Cette surcharge sensorielle affaiblit peu à peu sa stabilité mentale, puis son harmonie mentale s'effondre. Les résultats varient, mais s'aggravent à chaque répétition.\n\nEffets possibles : vertiges, nausées, perte de la vue et de l'ouïe, vomissements, incapacité à distinguer l'ami de l'ennemi, ne sait plus compter, aversion pour autrui, perte des facultés motrices, perte de la raison, envie irrépressible de parler politique, paroxysme, hémorragie cérébrale et détonation crânienne. Les résultats peuvent varier sur les alliés. Consultez votre thérapeute avant canalisation.</TM_Discord.description>
+
+  <!-- EN: Magic Wardrobe -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_MagicWardrobe.label>garde-robe magique</TM_MagicWardrobe.label>
+
+  <!-- EN: A simple ability that stores all equipped clothing in a dimensional pocket. When used again, the stored clothing becomes equipped and any current equipment becomes stored. Works for all apparel, but not weapons or held items. Useful for storing gear or for quickly swapping between equipment sets. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_MagicWardrobe.description>Une capacité simple qui range tous les vêtements portés dans une poche dimensionnelle. Réutilisée, elle équipe les vêtements rangés et range ceux qui sont portés. Fonctionne pour tous les vêtements, mais pas pour les armes ni les objets tenus. Utile pour ranger du matériel ou changer rapidement de tenue.</TM_MagicWardrobe.description>
+
+  <!-- EN: Heat Shield -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <TM_HeatShield.label>bouclier thermique</TM_HeatShield.label>
+
+  <!-- EN: Place a heat barrier on allies that provides 75% bonus protection against heat damage and prevents catching on fire. Effects up to 6 targets and lasts about 30 seconds. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_HeatShield.description>Place sur les alliés une barrière thermique qui accorde 75 % de protection supplémentaire contre les dégâts de chaleur et les empêche de prendre feu. Affecte 6 cibles au maximum et dure environ 30 secondes.</TM_HeatShield.description>
+
+  <!-- EN: Alter Storm -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <TM_AlterStorm.label>altérer la tempête</TM_AlterStorm.label>
+
+  <!-- EN: Alters the weather to create new conditions. Rainy storms will be changed to healing rain. Snow will be changed to a hailstorm. The hailstorm can be partially controlled by directing the hail towards enemies on the map, but once this weather even is started it must run its course and cannot be influenced by rainmaker. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_AlterStorm.description>Modifie la météo pour créer de nouvelles conditions. Les orages de pluie deviennent une pluie de guérison, la neige devient une tempête de grêle. Celle-ci peut être en partie dirigée vers les ennemis de la carte mais, une fois lancée, elle doit aller à son terme et le faiseur de pluie n'a pas d'effet sur elle.</TM_AlterStorm.description>
+
+</LanguageData>

@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (TextPatches) : éléments de liste sans handle ajoutés par patch, retrouvés par leur texte anglais. {{clé}} = traduction de Keyed\DFP_TextPatch.xml, remplacée par Sync-Translations.ps1. -->
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/UIRethemed.Core.ModThemeDef[defName=&quot;UIRethemedResearch_Theme&quot;]//li[normalize-space(label)=&quot;magic&quot;]/label</xpath>
+    <value><label>{{DFP_TP_ffa5b5_4a7a4da7c2}}</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/UIRethemed.Core.ModThemeDef[defName=&quot;UIRethemedResearch_Theme&quot;]//li[normalize-space(description)=&quot;A RimWorld of Magic&apos;s arcane research wheel button colour.&quot;]/description</xpath>
+    <value><description>{{DFP_TP_ffa5b5_9706ff6811}}</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/UIRethemed.Core.ModThemeDef[defName=&quot;UIRethemedResearch_Theme&quot;]//li[normalize-space(group)=&quot;Tech levels&quot;]/group</xpath>
+    <value><group>{{DFP_TP_ffa5b5_a454ded1ee}}</group></value>
+  </Operation>
+</Patch>

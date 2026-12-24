@@ -1,0 +1,103 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: The techno-bit is a small, autonomous orb that assists the technomancer in many tasks and provides the technomancer with additional support capabilities. The techno-bit assist can be toggled and will not perform any task while disabled.\n	\nUndrafted: the techno-bit assists in crafting, mining and construction tasks. It will also repair nearby buildings, androids, and mechanoids.\n\nDrafted: uses an internal focus-LED to fire micro lasers at the technomancers target. Performs accelerated repairs to nearby robotic pawns or buildings. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Technobit.description>Le techno-bit est un petit orbe autonome qui assiste le technomancien dans de nombreuses tâches et lui apporte un soutien supplémentaire. Son assistance peut être activée ou non ; désactivé, il n'effectue aucune tâche.\n\nNon mobilisé : le techno-bit aide à l'artisanat, au minage et à la construction. Il répare aussi les bâtiments, androïdes et mécanoïdes proches.\n\nMobilisé : une DEL de focalisation interne tire des microlasers sur la cible du technomancien. Répare plus vite les robots et bâtiments proches.</TM_Bridge_Technobit.description>
+
+  <!-- EN: Techno-Bit -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <TM_Bridge_Technobit.label>techno-bit</TM_Bridge_Technobit.label>
+
+  <!-- EN: Deploys and establishes a neural link to the Mark-IV turret. The Mark-IV is remotely controlled by the caster. Rockets and mortars consume mana per shot.\n\nThe Mark-IV will automatically miniaturize itself when it takes critical damage and can cause neural feedback to the technomancer controlling the system. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Technoturret.description>Déploie la tourelle Mark-IV et établit un lien neural avec elle. Le lanceur la contrôle à distance. Les roquettes et les mortiers consomment du mana à chaque tir.\n\nLa Mark-IV se miniaturise automatiquement lorsqu'elle subit des dégâts critiques, ce qui peut causer un retour neural au technomancien qui la contrôle.</TM_Bridge_Technoturret.description>
+
+  <!-- EN: Mark-IV Turret -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_Bridge_Technoturret.label>tourelle Mark-IV</TM_Bridge_Technoturret.label>
+
+  <!-- EN: The technomancer applies their knowledge of engineering and magic to create a modified version of an existing weapon.  This weapon is molded out of raw mana and physically anchored to the technomancer as an extension of their body.\nBecause of this, the weapon will disintegrate if separated from the technomancer.  This weapon will be automatically equipped by the technomancer once created.\n\nWeapon specialists also have access to modified ammunition and nano stimulants for improved combat capabilities.\n\nTo create a techno weapon: target a weapon on the ground. Targeted weapon must be ranged, with an industrial or higher tech level, and use standard firing action. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Technoweapon.description>Le technomancien applique ses connaissances de l'ingénierie et de la magie pour créer une version modifiée d'une arme existante. Façonnée dans le mana brut, elle est physiquement ancrée au technomancien comme une extension de son corps.\nElle se désintègre donc si elle est séparée de lui. Il s'en équipe automatiquement dès sa création.\n\nLes spécialistes des armes ont aussi accès à des munitions modifiées et à des nanostimulants qui améliorent leurs capacités de combat.\n\nPour créer une techno-arme : ciblez une arme au sol. Elle doit être à distance, de niveau technologique industriel ou supérieur, et utiliser un tir standard.</TM_Bridge_Technoweapon.description>
+
+  <!-- EN: Engineer Weapon -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <TM_Bridge_Technoweapon.label>modifier une arme</TM_Bridge_Technoweapon.label>
+
+  <!-- EN: An injection of nanites that temporarily enhances the combat capabilities of the user. This stimulant is specially synthesized by the technomancer for their own unique biological and genetic makeup. It isn't chemically addictive, but is harmful for any other pawn. \n\nThe nanites are fueled by mana and energy within the body and will rapidly cause fatigue. \n\nWhen the nanites burn out, they will form platelets to cauterize and stop bleeding and even heal small wounds. Use of nano stimulants will accelerate any active disease or infection. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Nanostimulant.description>Une injection de nanites qui améliore temporairement les capacités de combat de l'utilisateur. Le technomancien synthétise ce stimulant pour sa propre constitution biologique et génétique. Il ne crée pas de dépendance chimique, mais nuit à toute autre personne.\n\nLes nanites se nourrissent du mana et de l'énergie du corps et causent rapidement de la fatigue.\n\nEn s'épuisant, elles forment des plaquettes qui cautérisent, arrêtent les saignements et soignent même les petites blessures. Les nanostimulants accélèrent toute maladie ou infection active.</TM_Bridge_Nanostimulant.description>
+
+  <!-- EN: Nano Stimulant -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_Bridge_Nanostimulant.label>nanostimulant</TM_Bridge_Nanostimulant.label>
+
+  <!-- EN: Surrounds the target in a kinetic field that repels inbound projectiles. The kinetic shield is able to deflect projectiles depending on their kinetic energy, heavier projectiles are more difficult to deflect and will penetrate low powered shields. \n		\nThe amount of kinetic energy involved in a deflection is determined by the amount of damage that would be caused by the projectile. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Technoshield.description>Entoure la cible d'un champ cinétique qui repousse les projectiles. Il peut les dévier selon leur énergie cinétique : les plus lourds sont plus difficiles à dévier et traversent les boucliers de faible puissance.\n\nL'énergie cinétique en jeu dépend des dégâts que le projectile aurait causés.</TM_Bridge_Technoshield.description>
+
+  <!-- EN: Kinetic Shield -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_Bridge_Technoshield.label>bouclier cinétique</TM_Bridge_Technoshield.label>
+
+  <!-- EN: Sabotage overrides the targets mechanical failsafes, logic functions, and any other exploitable system within a small area. The effects of sabotage can range from reduced mechanical performance, temporary shutdown, self destruction, catastrophic failure and even loss of ability to determine friend from foe.\n\nCan be applied to: batteries, power generators, turrets, robots, androids, and mechanoids. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Sabotage.description>Le sabotage neutralise les sécurités mécaniques, les fonctions logiques et tout autre système exploitable des cibles dans une petite zone. Les effets vont d'une baisse des performances à l'arrêt temporaire, à l'autodestruction, à la défaillance catastrophique et même à l'incapacité de distinguer l'ami de l'ennemi.\n\nS'applique aux : batteries, générateurs, tourelles, robots, androïdes et mécanoïdes.</TM_Bridge_Sabotage.description>
+
+  <!-- EN: Sabotage -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 8) max=22 -->
+  <TM_Bridge_Sabotage.label>sabotage</TM_Bridge_Sabotage.label>
+
+  <!-- EN: Overdrive the targeted mechanical, electrical, or AI system with fabricated nanites that pushes the system beyond its limits. Overdrive will cause damage to the system periodically.\n\nCan be applied to: power generators, turrets, robots, androids, and mechanoids. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Overdrive.description>Pousse le système mécanique, électrique ou d'IA ciblé au-delà de ses limites grâce à des nanites fabriquées. Le surrégime endommage périodiquement le système.\n\nS'applique aux : générateurs, tourelles, robots, androïdes et mécanoïdes.</TM_Bridge_Overdrive.description>
+
+  <!-- EN: Overdrive -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <TM_Bridge_Overdrive.label>surrégime</TM_Bridge_Overdrive.label>
+
+  <!-- EN: Hack into a network of orbital bombardment satellites and enter a target designation. By using random, arcane signatures to mask their activity, technomancers can continually manipulate advanced systems without being positively identified and locked out.\n		\nRange: 70\nWarmup: 3s\nRadius: 2.5 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_Orbitalstrike.description>Pirate un réseau de satellites de bombardement orbital et saisit une cible. En masquant leur activité par des signatures arcaniques aléatoires, les technomanciens peuvent manipuler sans cesse des systèmes avancés sans être identifiés ni bloqués.\n\nPortée : 70\nPréparation : 3 s\nRayon : 2,5</TM_Bridge_Orbitalstrike.description>
+
+  <!-- EN: Orbital Strike -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <TM_Bridge_Orbitalstrike.label>frappe orbitale</TM_Bridge_Orbitalstrike.label>
+
+  <!-- EN: Hack into a network of orbital bombardment satellites and enter a target designation. By using random, arcane signatures to mask their activity, technomancers can continually manipulate advanced systems without being positively identified and locked out.\n		\nRange: 80\nWarmup: 2.1s\nRadius: 4.2 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_OrbitalstrikeI.description>Pirate un réseau de satellites de bombardement orbital et saisit une cible. En masquant leur activité par des signatures arcaniques aléatoires, les technomanciens peuvent manipuler sans cesse des systèmes avancés sans être identifiés ni bloqués.\n\nPortée : 80\nPréparation : 2,1 s\nRayon : 4,2</TM_Bridge_OrbitalstrikeI.description>
+
+  <!-- EN: Orbital Strike I -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <TM_Bridge_OrbitalstrikeI.label>frappe orbitale (I)</TM_Bridge_OrbitalstrikeI.label>
+
+  <!-- EN: Hack into a network of orbital bombardment satellites and enter a target designation. By using random, arcane signatures to mask their activity, technomancers can continually manipulate advanced systems without being positively identified and locked out.\n		\nRange: 90\nWarmup: 1.8s\nRadius: 5.0 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_OrbitalstrikeII.description>Pirate un réseau de satellites de bombardement orbital et saisit une cible. En masquant leur activité par des signatures arcaniques aléatoires, les technomanciens peuvent manipuler sans cesse des systèmes avancés sans être identifiés ni bloqués.\n\nPortée : 90\nPréparation : 1,8 s\nRayon : 5</TM_Bridge_OrbitalstrikeII.description>
+
+  <!-- EN: Orbital Strike II -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 17) max=22 -->
+  <TM_Bridge_OrbitalstrikeII.label>frappe orbitale (II)</TM_Bridge_OrbitalstrikeII.label>
+
+  <!-- EN: Hack into a network of orbital bombardment satellites and enter a target designation. By using random, arcane signatures to mask their activity, technomancers can continually manipulate advanced systems without being positively identified and locked out.\n		\nRange: 100\nWarmup: 1.6s\nRadius: 5.6 -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TM_Bridge_OrbitalstrikeIII.description>Pirate un réseau de satellites de bombardement orbital et saisit une cible. En masquant leur activité par des signatures arcaniques aléatoires, les technomanciens peuvent manipuler sans cesse des systèmes avancés sans être identifiés ni bloqués.\n\nPortée : 100\nPréparation : 1,6 s\nRayon : 5,6</TM_Bridge_OrbitalstrikeIII.description>
+
+  <!-- EN: Orbital Strike III -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 18) max=22 -->
+  <TM_Bridge_OrbitalstrikeIII.label>frappe orbitale (III)</TM_Bridge_OrbitalstrikeIII.label>
+
+</LanguageData>
