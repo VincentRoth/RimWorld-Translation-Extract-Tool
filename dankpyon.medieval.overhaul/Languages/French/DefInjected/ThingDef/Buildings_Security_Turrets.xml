@@ -1,0 +1,164 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: scorpio -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <DankPyon_Turret_Scorpio.label>scorpion</DankPyon_Turret_Scorpio.label>
+
+  <!-- EN: Developed during ancient times, the scorpio is a powerful missile weapon capable of launching large darts over long distances. Effective in both siege and defense, the precise design strikes fear into enemies but must be reloaded after every bolt fired. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DankPyon_Turret_Scorpio.description>Conçu dans l'Antiquité, le scorpion est une puissante arme de jet capable de projeter de gros traits sur de longues distances. Efficace en siège comme en défense, sa précision sème la peur chez l'ennemi, mais il faut le recharger après chaque tir.</DankPyon_Turret_Scorpio.description>
+
+  <!-- EN: Scorpio bolts -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <DankPyon_Turret_Scorpio.comps.CompRefuelable.fuelLabel>Carreaux de scorpion</DankPyon_Turret_Scorpio.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Scorpio bolts -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <DankPyon_Turret_Scorpio.comps.CompRefuelable.fuelGizmoLabel>Carreaux de scorpion</DankPyon_Turret_Scorpio.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot shoot: Needs scorpio bolts -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DankPyon_Turret_Scorpio.comps.CompRefuelable.outOfFuelMessage>Tir impossible : carreaux de scorpion nécessaires</DankPyon_Turret_Scorpio.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: scorpio bolt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <DankPyon_Bullet_Scorpio.label>carreau de scorpion</DankPyon_Bullet_Scorpio.label>
+
+  <!-- EN: scorpio -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <DankPyon_Gun_ScorpioTurret.label>scorpion</DankPyon_Gun_ScorpioTurret.label>
+
+  <!-- EN: An ancient military siege engine in a form of a crossbow mounted on a wooden construct. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vfesecurity) : à relire -->
+  <DankPyon_Gun_ScorpioTurret.description>Un ancien engin de siège militaire, en forme d'arbalète montée sur une structure en bois.</DankPyon_Gun_ScorpioTurret.description>
+
+  <!-- EN: scorpio -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <DankPyon_Gun_ScorpioTurret.verbs.Verb_Shoot.label>scorpion</DankPyon_Gun_ScorpioTurret.verbs.Verb_Shoot.label>
+
+  <!-- EN: Ballista -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <DankPyon_Turret_Ballista.label>baliste</DankPyon_Turret_Ballista.label>
+
+  <!-- EN: Developed during ancient times, the ballista is a powerful missile weapon capable of launching large darts over long distances. Effective in both siege and defense, the precise design strikes fear into enemies but must be reloaded after every bolt fired. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DankPyon_Turret_Ballista.description>Conçue dans l'Antiquité, la baliste est une puissante arme de jet capable de projeter de gros traits sur de longues distances. Efficace en siège comme en défense, sa précision sème la peur chez l'ennemi, mais il faut la recharger après chaque tir.</DankPyon_Turret_Ballista.description>
+
+  <!-- EN: Ballista bolts -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vfesecurity) : à relire -->
+  <DankPyon_Turret_Ballista.comps.CompRefuelable.fuelLabel>Carreaux de baliste</DankPyon_Turret_Ballista.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Ballista bolts -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vfesecurity) : à relire -->
+  <DankPyon_Turret_Ballista.comps.CompRefuelable.fuelGizmoLabel>Carreaux de baliste</DankPyon_Turret_Ballista.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot shoot: Needs ballista bolts -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DankPyon_Turret_Ballista.comps.CompRefuelable.outOfFuelMessage>Tir impossible : carreaux de baliste nécessaires</DankPyon_Turret_Ballista.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: ballista bolt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vfesecurity) : à relire -->
+  <DankPyon_Bullet_Ballista.label>carreau de baliste</DankPyon_Bullet_Ballista.label>
+
+  <!-- EN: ballista -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vfesecurity) : à relire -->
+  <DankPyon_Gun_BallistaTurret.label>baliste</DankPyon_Gun_BallistaTurret.label>
+
+  <!-- EN: An ancient military siege engine in a form of a crossbow mounted on a wooden construct. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vfesecurity) : à relire -->
+  <DankPyon_Gun_BallistaTurret.description>Un ancien engin de siège militaire, en forme d'arbalète montée sur une structure en bois.</DankPyon_Gun_BallistaTurret.description>
+
+  <!-- EN: ballista -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vfesecurity) : à relire -->
+  <DankPyon_Gun_BallistaTurret.verbs.Verb_Shoot.label>baliste</DankPyon_Gun_BallistaTurret.verbs.Verb_Shoot.label>
+
+  <!-- EN: trebuchet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <DankPyon_Turret_Trebuchet.label>trébuchet</DankPyon_Turret_Trebuchet.label>
+
+  <!-- EN: The trebuchet relies on powerful torsion to launch stones over a great distance and with such power to destroy walls. This makes the trebuchet a fearsome siege weapon capable of ravaging defenses; where siege attackers used to climb palisades under enemy missiles, they can now create openings before the battle even begins. Upon seeing the great trebuchet deployed to fields, defenders should attempt to destroy it quickly. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DankPyon_Turret_Trebuchet.description>Le trébuchet utilise une puissante force pour lancer des pierres sur une grande distance, assez fort pour détruire des murs. C'est une arme de siège redoutable, capable de ravager les défenses : là où les assaillants devaient grimper aux palissades sous les traits ennemis, ils peuvent désormais ouvrir des brèches avant même le début de la bataille. En voyant un trébuchet déployé, les défenseurs doivent s'efforcer de le détruire rapidement.</DankPyon_Turret_Trebuchet.description>
+
+  <!-- EN: trebuchet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <DankPyon_Artillery_Trebuchet.label>trébuchet</DankPyon_Artillery_Trebuchet.label>
+
+  <!-- EN: Mortar launcher. Lobs bombs over walls. Very inaccurate but long-ranged. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (officiel) : à relire -->
+  <DankPyon_Artillery_Trebuchet.description>Les mortiers tirent des obus par-dessus les murs. Ils sont très peu précis mais ont un long rayon d'action.</DankPyon_Artillery_Trebuchet.description>
+
+  <!-- EN: trebuchet -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <DankPyon_Artillery_Trebuchet.verbs.Verb_Shoot.label>trébuchet</DankPyon_Artillery_Trebuchet.verbs.Verb_Shoot.label>
+
+  <!-- EN: Ballista repeater -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <DankPyon_Turret_RepeaterBallista.label>baliste à répétition</DankPyon_Turret_RepeaterBallista.label>
+
+  <!-- EN: Developed during ancient times, the ballista repeater is a pinnacle of medieval engineering, it is a powerful missile weapon capable of launching multiple large darts over a quick sucession. Effective in both siege and defense, the precise design strikes fear into enemies but must be reloaded after every bolt fired. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DankPyon_Turret_RepeaterBallista.description>Conçue dans l'Antiquité, la baliste à répétition est un sommet de l'ingénierie médiévale : une puissante arme de jet capable de projeter plusieurs gros traits en succession rapide. Efficace en siège comme en défense, sa précision sème la peur chez l'ennemi, mais il faut la recharger une fois ses carreaux tirés.</DankPyon_Turret_RepeaterBallista.description>
+
+  <!-- EN: Ballista bolts -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vfesecurity) : à relire -->
+  <DankPyon_Turret_RepeaterBallista.comps.CompRefuelable.fuelLabel>Carreaux de baliste</DankPyon_Turret_RepeaterBallista.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Ballista bolts -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vfesecurity) : à relire -->
+  <DankPyon_Turret_RepeaterBallista.comps.CompRefuelable.fuelGizmoLabel>Carreaux de baliste</DankPyon_Turret_RepeaterBallista.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot shoot: Needs ballista bolts -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DankPyon_Turret_RepeaterBallista.comps.CompRefuelable.outOfFuelMessage>Tir impossible : carreaux de baliste nécessaires</DankPyon_Turret_RepeaterBallista.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: ballista repeater turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <DankPyon_Gun_RepeaterBallistaTurret.label>tourelle de baliste à répétition</DankPyon_Gun_RepeaterBallistaTurret.label>
+
+  <!-- EN: An ancient military siege engine in a form of a crossbow mounted on a wooden construct. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vfesecurity) : à relire -->
+  <DankPyon_Gun_RepeaterBallistaTurret.description>Un ancien engin de siège militaire, en forme d'arbalète montée sur une structure en bois.</DankPyon_Gun_RepeaterBallistaTurret.description>
+
+  <!-- EN: ballista repeater turret -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <DankPyon_Gun_RepeaterBallistaTurret.verbs.Verb_Shoot.label>tourelle de baliste à répétition</DankPyon_Gun_RepeaterBallistaTurret.verbs.Verb_Shoot.label>
+
+  <!-- EN: trebuchet -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <DankPyon_Artillery_Trebuchet.verbs.Verb_ShootMortarCE.label>trébuchet</DankPyon_Artillery_Trebuchet.verbs.Verb_ShootMortarCE.label>
+
+</LanguageData>

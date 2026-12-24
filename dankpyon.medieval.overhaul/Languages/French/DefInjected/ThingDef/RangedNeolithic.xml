@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: hunting bow -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <DankPyon_Bow_Hunting.label>arc de chasse</DankPyon_Bow_Hunting.label>
+
+  <!-- EN: A simple and short weapon, the hunting bow mixes dense wood for the belly along with springier wood for the front. This allows the dense wood to bend, but the wood always fights to return to the straight, and so ousts arrows pulled along the strand at great force. Smaller than the war bow, resulting in less distance and penetration, but deadly in the hands of a skilled archer or hunter. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DankPyon_Bow_Hunting.description>Arme simple et courte, l'arc de chasse associe un bois dense à l'intérieur et un bois plus souple à l'extérieur. Le bois dense plie, mais lutte toujours pour se redresser, et projette ainsi la flèche avec force. Plus petit que l'arc de guerre, il porte moins loin et pénètre moins, mais il est mortel entre les mains d'un archer ou d'un chasseur habile.</DankPyon_Bow_Hunting.description>
+
+  <!-- EN: limb -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <DankPyon_Bow_Hunting.tools.limb.label>branche</DankPyon_Bow_Hunting.tools.limb.label>
+
+  <!-- EN: hunting bow -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DankPyon_Bow_Hunting.verbs.Verb_Shoot.label>arc de chasse</DankPyon_Bow_Hunting.verbs.Verb_Shoot.label>
+
+  <!-- EN: hunting bow arrow -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <DankPyon_Arrow_Hunting.label>flèche d'arc de chasse</DankPyon_Arrow_Hunting.label>
+
+  <!-- EN: war bow -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <Bow_War.label>arc de guerre</Bow_War.label>
+
+  <!-- EN: A long bow carved from beautiful yew with tips steamed to provide slight bend and painted to keep the bow from shattering under stress—and the bow indeed experiences stress as the long body allows the hemp strand to pull further and with more tension. This helps arrows fly further and better penetrate surfaces, making the war bow a deadly weapon for combat. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Bow_War.description>Un arc long taillé dans un bel if, aux extrémités cintrées à la vapeur et peintes pour qu'il ne se brise pas sous l'effort. Et l'effort est grand : son long corps permet de tirer la corde de chanvre plus loin et avec plus de tension. Les flèches volent plus loin et pénètrent mieux, ce qui fait de l'arc de guerre une arme mortelle au combat.</Bow_War.description>
+
+  <!-- EN: limb -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <Bow_War.tools.limb.label>branche</Bow_War.tools.limb.label>
+
+  <!-- EN: war bow -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Bow_War.verbs.Verb_Shoot.label>arc de guerre</Bow_War.verbs.Verb_Shoot.label>
+
+  <!-- EN: war bow arrow -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <DankPyon_Arrow_War.label>flèche d'arc de guerre</DankPyon_Arrow_War.label>
+
+</LanguageData>

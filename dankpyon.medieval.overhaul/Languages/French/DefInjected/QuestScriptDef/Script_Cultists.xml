@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName(siteFaction==DankPyon_ShadowSect)->small cultist hideout discovered!</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DankPyon_Cultist_1Tier.questNameRules.rulesStrings>
+    <li>questName(siteFaction==DankPyon_ShadowSect)-&gt;Petit repaire de cultistes découvert !</li>
+  </DankPyon_Cultist_1Tier.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription(siteFaction==DankPyon_ShadowSect)->At first glance, this compound appears to be a small, unremarkable collection of buildings. There are a few ramshackle structures that seem to be used for living and storage, and a larger, more well-constructed building that could be a workshop or meeting place. However, upon closer inspection, you notice a few strange details that raise your suspicions. The windows of the buildings are covered with heavy curtains, and there are few signs of activity. It is possible that this compound is being used as a cover for the Shadow Sect's operations, and that there may be a hidden entrance to their actual hideout somewhere within. It will be up to you to investigate further and determine the truth.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DankPyon_Cultist_1Tier.questDescriptionRules.rulesStrings>
+    <li>questDescription(siteFaction==DankPyon_ShadowSect)-&gt;À première vue, cet enclos semble n'être qu'un petit groupe de bâtiments sans intérêt. Quelques constructions délabrées paraissent servir de logements et d'entrepôts, et un bâtiment plus grand et mieux construit pourrait être un atelier ou un lieu de réunion. En y regardant de plus près, vous remarquez toutefois des détails étranges qui éveillent vos soupçons. Les fenêtres sont masquées par d'épais rideaux et il y a peu de signes d'activité. Il est possible que cet enclos serve de couverture à la secte de l'ombre et qu'une entrée cachée mène à son véritable repaire. À vous d'enquêter et de découvrir la vérité.</li>
+  </DankPyon_Cultist_1Tier.questDescriptionRules.rulesStrings>
+
+  <!-- EN: You entered the compound and managed to take out all of the cultists, purging the location of their presence. You were able to gather a wealth of intel, including information that could lead you to the larger location of their temple. You have disrupted the cultists activities and dealt a blow to their operations. Good work! -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DankPyon_Cultist_1Tier.root.nodes.conditionCauserDestroyed.node.nodes.Letter.text.slateRef>Vous avez pénétré dans l'enclos et éliminé tous les cultistes, débarrassant les lieux de leur présence. Vous avez recueilli une foule de renseignements, dont certains pourraient vous mener à l'emplacement de leur temple, plus vaste. Vous avez perturbé leurs activités et porté un coup à leurs opérations. Bon travail !</DankPyon_Cultist_1Tier.root.nodes.conditionCauserDestroyed.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Small cultist hideout -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DankPyon_Cultist_1Tier.modExtensions.0.label>petit repaire de cultistes</DankPyon_Cultist_1Tier.modExtensions.0.label>
+
+  <!-- EN: 
+    <li>questName(siteFaction==DankPyon_ShadowSect)->medium cultist hideout discovered!</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DankPyon_Cultists_2Tier.questNameRules.rulesStrings>
+    <li>questName(siteFaction==DankPyon_ShadowSect)-&gt;Repaire de cultistes moyen découvert !</li>
+  </DankPyon_Cultists_2Tier.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription(siteFaction==DankPyon_ShadowSect)->At first glance, this monastery appears to be a peaceful, secluded place of worship. It is surrounded by lush gardens and is situated on a hill overlooking the surrounding countryside. The main building is a large, impressive structure with tall, arched windows and a grand entrance. However, upon closer inspection, you notice a few strange details that raise your suspicions. The windows are covered with heavy curtains, and there are few signs of activity within. It is possible that this monastery is being used as a cover for the Shadow Sect's operations, and that there may be hidden rooms or areas within that are being used for their secretive activities. It will be up to you to investigate further and determine the truth.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DankPyon_Cultists_2Tier.questDescriptionRules.rulesStrings>
+    <li>questDescription(siteFaction==DankPyon_ShadowSect)-&gt;À première vue, ce monastère semble être un lieu de culte paisible et retiré. Entouré de jardins luxuriants, il se dresse sur une colline qui domine la campagne environnante. Le bâtiment principal est une grande structure imposante aux hautes fenêtres en arc et à l'entrée majestueuse. En y regardant de plus près, vous remarquez toutefois des détails étranges qui éveillent vos soupçons. Les fenêtres sont masquées par d'épais rideaux et il y a peu de signes d'activité à l'intérieur. Il est possible que ce monastère serve de couverture à la secte de l'ombre et que des salles cachées abritent ses activités secrètes. À vous d'enquêter et de découvrir la vérité.</li>
+  </DankPyon_Cultists_2Tier.questDescriptionRules.rulesStrings>
+
+  <!-- EN: You entered the monastery and managed to take out all of the cultists, purging the location of their presence. You were able to gather a wealth of intel, including information that could lead you to the larger location of their temple. You have disrupted the cultists activities and dealt a blow to their operations. Good work! -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DankPyon_Cultists_2Tier.root.nodes.conditionCauserDestroyed.node.nodes.Letter.text.slateRef>Vous avez pénétré dans le monastère et éliminé tous les cultistes, débarrassant les lieux de leur présence. Vous avez recueilli une foule de renseignements, dont certains pourraient vous mener à l'emplacement de leur temple, plus vaste. Vous avez perturbé leurs activités et porté un coup à leurs opérations. Bon travail !</DankPyon_Cultists_2Tier.root.nodes.conditionCauserDestroyed.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Medium cultist hideout -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DankPyon_Cultists_2Tier.modExtensions.0.label>repaire de cultistes moyen</DankPyon_Cultists_2Tier.modExtensions.0.label>
+
+  <!-- EN: 
+    <li>questName(siteFaction==DankPyon_ShadowSect)->large cultist hideout discovered!</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DankPyon_Cultist_3Tier.questNameRules.rulesStrings>
+    <li>questName(siteFaction==DankPyon_ShadowSect)-&gt;Grand repaire de cultistes découvert !</li>
+  </DankPyon_Cultist_3Tier.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription(siteFaction==DankPyon_ShadowSect)->At first glance, this monastery appears to be a peaceful, secluded place of worship. It is surrounded by lush gardens and is situated on a hill overlooking the surrounding countryside. The main building is a large, impressive structure with tall, arched windows and a grand entrance. However, upon closer inspection, you notice a few strange details that raise your suspicions. The windows are covered with heavy curtains, and there are few signs of activity within. It is possible that this monastery is being used as a cover for the Shadow Sect's operations, and that there may be hidden rooms or areas within that are being used for their secretive activities. It will be up to you to investigate further and determine the truth.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DankPyon_Cultist_3Tier.questDescriptionRules.rulesStrings>
+    <li>questDescription(siteFaction==DankPyon_ShadowSect)-&gt;À première vue, ce monastère semble être un lieu de culte paisible et retiré. Entouré de jardins luxuriants, il se dresse sur une colline qui domine la campagne environnante. Le bâtiment principal est une grande structure imposante aux hautes fenêtres en arc et à l'entrée majestueuse. En y regardant de plus près, vous remarquez toutefois des détails étranges qui éveillent vos soupçons. Les fenêtres sont masquées par d'épais rideaux et il y a peu de signes d'activité à l'intérieur. Il est possible que ce monastère serve de couverture à la secte de l'ombre et que des salles cachées abritent ses activités secrètes. À vous d'enquêter et de découvrir la vérité.</li>
+  </DankPyon_Cultist_3Tier.questDescriptionRules.rulesStrings>
+
+  <!-- EN: You entered the monastery and managed to take out all of the cultists, purging the location of their presence. You were able to gather a wealth of intel, including information that could lead you to the larger location of their temple. You have disrupted the cultists activities and dealt a blow to their operations. Good work! -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DankPyon_Cultist_3Tier.root.nodes.conditionCauserDestroyed.node.nodes.Letter.text.slateRef>Vous avez pénétré dans le monastère et éliminé tous les cultistes, débarrassant les lieux de leur présence. Vous avez recueilli une foule de renseignements, dont certains pourraient vous mener à l'emplacement de leur temple, plus vaste. Vous avez perturbé leurs activités et porté un coup à leurs opérations. Bon travail !</DankPyon_Cultist_3Tier.root.nodes.conditionCauserDestroyed.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: large cultists hideout -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DankPyon_Cultist_3Tier.modExtensions.0.label>grand repaire de cultistes</DankPyon_Cultist_3Tier.modExtensions.0.label>
+
+</LanguageData>

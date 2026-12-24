@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: water barrel -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <EEG_WaterTowerS.label>tonneau d'eau</EEG_WaterTowerS.label>
+
+  <!-- EN: water well -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <EGG_AdvancedWell.label>puits</EGG_AdvancedWell.label>
+
+  <!-- EN: Accesses ground water which can be pumped by water pumps. The presence of sewage or other pollution will reduce water quality and can cause contamination. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <EGG_AdvancedWell.description>Donne accès à l'eau souterraine, que des pompes peuvent puiser. Les eaux usées et les autres pollutions réduisent la qualité de l'eau et peuvent la contaminer.</EGG_AdvancedWell.description>
+
+  <!-- EN: log boiler -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <DankPyon_LogBoiler.label>chaudière à bois</DankPyon_LogBoiler.label>
+
+  <!-- EN: Produces 2000 heating units for piped radiators and hot water tanks. Heats the room and adjacent baths. Requires wood logs for fuel. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <DankPyon_LogBoiler.description>Produit 2 000 unités de chauffage pour les radiateurs et ballons d'eau chaude raccordés. Chauffe la pièce et les baignoires voisines. Consomme du bois.</DankPyon_LogBoiler.description>
+
+  <!-- EN: Power Mode -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <DankPyon_LogBoiler.comps.CompBoiler.GizmoLabel>Mode puissance</DankPyon_LogBoiler.comps.CompBoiler.GizmoLabel>
+
+  <!-- EN: hot water tank -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <DankPyon_HotWaterTank.label>ballon d'eau chaude</DankPyon_HotWaterTank.label>
+
+  <!-- EN: Stores hot running water for showers and baths. Connect to any boiler to heat. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <DankPyon_HotWaterTank.description>Stocke l'eau chaude des douches et des bains. À raccorder à une chaudière pour chauffer.</DankPyon_HotWaterTank.description>
+
+  <!-- EN: burn pit -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <DankPyon_BurnPit.label>fosse à brûler</DankPyon_BurnPit.label>
+
+  <!-- EN: Eliminates fecal sludge by burning it as fuel. Can also be used for disposing of corpses or other detritus. Colonists may become sick if they spend too long near burning waste. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <DankPyon_BurnPit.description>Élimine les boues fécales en les brûlant comme combustible. Sert aussi à se débarrasser des cadavres et autres restes. Les colons peuvent tomber malades s'ils restent trop longtemps près des déchets en feu.</DankPyon_BurnPit.description>
+
+  <!-- EN: septic tank -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <DankPyon_SewageSepticTank.label>fosse septique</DankPyon_SewageSepticTank.label>
+
+  <!-- EN: Slowly cleans sewage over time. Sewage is directed to septic tanks first. If it reaches full capacity, excess sewage is sent to sewage outlets. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <DankPyon_SewageSepticTank.description>Épure lentement les eaux usées. Elles sont d'abord dirigées vers les fosses septiques. Une fois celles-ci pleines, l'excédent part vers les évacuations.</DankPyon_SewageSepticTank.description>
+
+</LanguageData>

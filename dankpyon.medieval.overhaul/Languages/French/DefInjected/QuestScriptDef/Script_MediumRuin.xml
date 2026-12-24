@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->The [bandit] [camp]</li>
+    <li>questName->[bandit] [camp]</li>
+    <li>questName->[asker_nameDef] and the [camp]</li>
+    <li>camp->Camp</li>
+    <li>camp->Ruin</li>
+    <li>camp->Lair</li>
+    <li>camp->Labryinth</li>
+    <li>bandit->Bandit</li>
+    <li>bandit->Raider</li>
+    <li>bandit->Outlaw</li>
+    <li>bandit->Desperado</li>
+    <li>bandit->Fugitive</li>
+    <li>bandit->Marauder</li>
+    <li>bandit->Robber</li>
+    <li>bandit->Brigand</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [bandit] [camp] [asker_nameDef] -->
+  <DankPyon_OpportunitySite_MediumRuin.questNameRules.rulesStrings>
+    <li>questName-&gt;Le [camp] des [bandit]</li>
+    <li>questName-&gt;[camp] des [bandit]</li>
+    <li>questName-&gt;[asker_nameDef] et le [camp]</li>
+    <li>camp-&gt;camp</li>
+    <li>camp-&gt;château en ruine</li>
+    <li>camp-&gt;repaire</li>
+    <li>camp-&gt;labyrinthe</li>
+    <li>bandit-&gt;bandits</li>
+    <li>bandit-&gt;pillards</li>
+    <li>bandit-&gt;hors-la-loi</li>
+    <li>bandit-&gt;desperados</li>
+    <li>bandit-&gt;fugitifs</li>
+    <li>bandit-&gt;maraudeurs</li>
+    <li>bandit-&gt;voleurs</li>
+    <li>bandit-&gt;brigands</li>
+  </DankPyon_OpportunitySite_MediumRuin.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], has sent us a message. Apparently, [siteFaction_pawnsPlural] inhabited in a nearby ruin have been raiding their caravans. The ruin is controlled by [siteFaction_name].\n\n[asker_nameDef] is asking us to clear the ruins, which means eliminating all enemies. [asker_label] says that [sitePart0_description].</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_nameFull] [asker_faction_leaderTitle] [asker_faction_name] [siteFaction_pawnsPlural] [siteFaction_name] [asker_nameDef] [asker_label] [sitePart0_description] -->
+  <DankPyon_OpportunitySite_MediumRuin.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] de [asker_faction_name], nous a envoyé un message. Des [siteFaction_pawnsPlural] installés dans une ruine voisine attaqueraient ses caravanes. La ruine est contrôlée par [siteFaction_name].\n\n[asker_nameDef] nous demande de nettoyer les ruines, c'est-à-dire d'éliminer tous les ennemis. Description du lieu : [sitePart0_description]</li>
+  </DankPyon_OpportunitySite_MediumRuin.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : arquebus.morepersonatraits) : à relire -->
+  <DankPyon_OpportunitySite_MediumRuin.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</DankPyon_OpportunitySite_MediumRuin.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The bandits has looted the ruins and moved on. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <DankPyon_OpportunitySite_MediumRuin.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Les bandits ont pillé les ruines et sont partis. La quête [resolvedQuestName] a expiré.</DankPyon_OpportunitySite_MediumRuin.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Quest failed: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : shunter.bettertradersguild) : à relire -->
+  <DankPyon_OpportunitySite_MediumRuin.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</DankPyon_OpportunitySite_MediumRuin.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: After being discovered, the bandit camp has dispersed. The quest [resolvedQuestName] has ended. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
+  <DankPyon_OpportunitySite_MediumRuin.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>Après avoir été découvert, le camp de bandits s'est dispersé. La quête [resolvedQuestName] est terminée.</DankPyon_OpportunitySite_MediumRuin.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Payment arrived -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <DankPyon_OpportunitySite_MediumRuin.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterLabel.slateRef>Paiement arrivé</DankPyon_OpportunitySite_MediumRuin.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterLabel.slateRef>
+
+  <!-- EN: You have cleared the ruin!\n\nThe payment from [asker_faction_name] has arrived. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_name] -->
+  <DankPyon_OpportunitySite_MediumRuin.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>Vous avez nettoyé la ruine !\n\nLe paiement de [asker_faction_name] est arrivé.</DankPyon_OpportunitySite_MediumRuin.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>
+
+  <!-- EN: [asker_faction_royalFavorLabel] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_royalFavorLabel] -->
+  <!-- Auto (mémoire de traduction, autre mod : shunter.bettertradersguild) : à relire -->
+  <DankPyon_OpportunitySite_MediumRuin.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.label.slateRef>[asker_faction_royalFavorLabel]</DankPyon_OpportunitySite_MediumRuin.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.label.slateRef>
+
+  <!-- EN: These colonists participated in the victory for the quest [resolvedQuestName]. [asker_definite] wants to know who should receive the [royalFavorReward_amount] [asker_faction_royalFavorLabel] for this service. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] [asker_definite] [royalFavorReward_amount] [asker_faction_royalFavorLabel] -->
+  <DankPyon_OpportunitySite_MediumRuin.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>Ces colons ont participé à la victoire de la quête [resolvedQuestName]. [asker_definite] veut savoir qui doit recevoir [royalFavorReward_amount] [asker_faction_royalFavorLabel] pour ce service.</DankPyon_OpportunitySite_MediumRuin.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>
+
+</LanguageData>

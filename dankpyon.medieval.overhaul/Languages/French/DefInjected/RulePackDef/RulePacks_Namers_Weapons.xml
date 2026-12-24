@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_name(p=3)->[ImperialNameFirstMale]'s [BluntName]</li>
+    <li>r_name(p=2)->[BluntName]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [ImperialNameFirstMale] [BluntName] -->
+  <DankPyon_Namer_WeaponsBlunt.rulePack.rulesStrings>
+    <li>r_name(p=3)->[BluntName] de [ImperialNameFirstMale]</li>
+    <li>r_name(p=2)->[BluntName]</li>
+  </DankPyon_Namer_WeaponsBlunt.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>BluntName->Names/Blunt</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <DankPyon_Namer_WeaponsBlunt.rulePack.rulesFiles>
+    <li>BluntName->Names/Blunt</li>
+  </DankPyon_Namer_WeaponsBlunt.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>r_name(p=3)->[ImperialNameFirstMale]'s [SlashName]</li>
+    <li>r_name(p=2)->[SlashName]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [ImperialNameFirstMale] [SlashName] -->
+  <DankPyon_Namer_WeaponsSlash.rulePack.rulesStrings>
+    <li>r_name(p=3)->[SlashName] de [ImperialNameFirstMale]</li>
+    <li>r_name(p=2)->[SlashName]</li>
+  </DankPyon_Namer_WeaponsSlash.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>SlashName->Names/Slash</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <DankPyon_Namer_WeaponsSlash.rulePack.rulesFiles>
+    <li>SlashName->Names/Slash</li>
+  </DankPyon_Namer_WeaponsSlash.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>ImperialNameFirstMale->Names/Imperial_First_Male</li>
+    <li>ImperialNameLast->Names/Imperial_Last</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <DankPyon_NameHumanUtility.rulePack.rulesFiles>
+    <li>ImperialNameFirstMale->Names/Imperial_First_Male</li>
+    <li>ImperialNameLast->Names/Imperial_Last</li>
+  </DankPyon_NameHumanUtility.rulePack.rulesFiles>
+
+</LanguageData>
