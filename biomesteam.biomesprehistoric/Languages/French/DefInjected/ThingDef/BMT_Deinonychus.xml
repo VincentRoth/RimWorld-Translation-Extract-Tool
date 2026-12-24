@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: deinonychus -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <BMT_Deinonychus.label>deinonychus</BMT_Deinonychus.label>
+
+  <!-- EN: Its long fingers are equipped with three large curved claws, but it is the sickle claws on its feet that are its deadliest weapons.\n\nScientific name: Deinonychus antirrhopus (Counterbalanced terrible claw) \n\nThe discovery of Deinonychus, an active, agile predator, was strong evidence against the previously held assumption that dinosaurs were slow-moving, cold blooded reptiles. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_Deinonychus.description>Ses longs doigts portent trois grandes griffes courbes, mais ce sont les griffes en faucille de ses pattes qui sont ses armes les plus meurtrières.\n\nNom scientifique : Deinonychus antirrhopus (terrible griffe à contrepoids) \n\nLa découverte du deinonychus, prédateur actif et agile, a fortement contredit l'idée que les dinosaures étaient des reptiles lents à sang froid.</BMT_Deinonychus.description>
+
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <BMT_Deinonychus.tools.left_claw.label>griffe gauche</BMT_Deinonychus.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <BMT_Deinonychus.tools.right_claw.label>griffe droite</BMT_Deinonychus.tools.right_claw.label>
+
+  <!-- EN: left sickle claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BMT_Deinonychus.tools.left_sickle_claw.label>griffe en faucille gauche</BMT_Deinonychus.tools.left_sickle_claw.label>
+
+  <!-- EN: right sickle claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BMT_Deinonychus.tools.right_sickle_claw.label>griffe en faucille droite</BMT_Deinonychus.tools.right_sickle_claw.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <BMT_Deinonychus.tools.head.label>tête</BMT_Deinonychus.tools.head.label>
+
+  <!-- EN: deinonychus egg (fert.) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BMT_DeinonychusEggFertilized.label>œuf de deinonychus (fécondé)</BMT_DeinonychusEggFertilized.label>
+
+  <!-- EN: A fertilized deinonychus egg. If all goes well, it should hatch into a baby deinonychus. It can be eaten raw, but it's much better cooked. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_DeinonychusEggFertilized.description>Un œuf de deinonychus fécondé. Si tout va bien, il devrait en éclore un petit. Il peut se manger cru, mais il est bien meilleur cuit.</BMT_DeinonychusEggFertilized.description>
+
+  <!-- EN: deinonychus egg (unfert.) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BMT_DeinonychusEggUnfertilized.label>œuf de deinonychus (non fécondé)</BMT_DeinonychusEggUnfertilized.label>
+
+  <!-- EN: An unfertilized deinonychus egg. It can be eaten raw, but it's much, much better cooked. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_DeinonychusEggUnfertilized.description>Un œuf de deinonychus non fécondé. Il peut se manger cru, mais il est bien, bien meilleur cuit.</BMT_DeinonychusEggUnfertilized.description>
+
+  <!-- EN: left sickle claw(stab) -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <BMT_Deinonychus.tools.left_sickle_clawstab.label>griffe en faucille gauche (estoc)</BMT_Deinonychus.tools.left_sickle_clawstab.label>
+
+  <!-- EN: right sickle claw(stab) -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <BMT_Deinonychus.tools.right_sickle_clawstab.label>griffe en faucille droite (estoc)</BMT_Deinonychus.tools.right_sickle_clawstab.label>
+
+  <!-- EN: front left claws -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BMT_Deinonychus.tools.front_left_claws.label>griffes avant gauches</BMT_Deinonychus.tools.front_left_claws.label>
+
+  <!-- EN: front right claws -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BMT_Deinonychus.tools.front_right_claws.label>griffes avant droites</BMT_Deinonychus.tools.front_right_claws.label>
+
+</LanguageData>

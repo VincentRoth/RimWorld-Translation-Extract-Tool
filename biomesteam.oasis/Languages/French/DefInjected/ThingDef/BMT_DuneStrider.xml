@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: dune strider -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <BMT_DuneStrider.label>arpenteur des dunes</BMT_DuneStrider.label>
+
+  <!-- EN: A hulking, genetically-modified goat relative adapted for life in the harshest environments. Dune striders sport a shaggy fold of skin that helps them regulate their body temperature, as well as a furry coating on their hump which can be trimmed for a small amount of woolly hair. These animals are often seen accompanying desert nomads in their planet-wide journeys, their long necks announcing the caravan's presence over the desertic landscape.\n\nWhen in a caravan, people can ride dune striders to increase the caravan's speed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_DuneStrider.description>Un imposant parent de la chèvre, génétiquement modifié pour vivre dans les milieux les plus rudes. Les arpenteurs des dunes ont un repli de peau hirsute qui les aide à réguler leur température, ainsi qu'une toison sur leur bosse que l'on peut tondre pour obtenir un peu de poil laineux. On les voit souvent accompagner les nomades du désert dans leurs voyages autour de la planète, leur long cou annonçant la caravane dans le paysage désertique.\n\nEn caravane, les gens peuvent monter les arpenteurs des dunes pour augmenter la vitesse du groupe.</BMT_DuneStrider.description>
+
+  <!-- EN: left hoof -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <BMT_DuneStrider.tools.left_hoof.label>sabot gauche</BMT_DuneStrider.tools.left_hoof.label>
+
+  <!-- EN: right hoof -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <BMT_DuneStrider.tools.right_hoof.label>sabot droit</BMT_DuneStrider.tools.right_hoof.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <BMT_DuneStrider.tools.head.label>tête</BMT_DuneStrider.tools.head.label>
+
+  <!-- EN: dune strider wool -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <BMT_WoolStrider.label>laine d'arpenteur des dunes</BMT_WoolStrider.label>
+
+  <!-- EN: The dune strider's wool is somewhat tough. It also insulates well against the desert heat. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_WoolStrider.description>La laine de l'arpenteur des dunes est assez solide. Elle isole aussi bien de la chaleur du désert.</BMT_WoolStrider.description>
+
+  <!-- EN: dune strider wool -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BMT_WoolStrider.stuffProps.stuffAdjective>laine d'arpenteur des dunes</BMT_WoolStrider.stuffProps.stuffAdjective>
+
+</LanguageData>

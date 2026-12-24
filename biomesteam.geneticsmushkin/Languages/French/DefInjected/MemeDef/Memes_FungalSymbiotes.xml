@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: fungal symbiosis -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <BGM_FungalSymbiosis.label>symbiose fongique</BGM_FungalSymbiosis.label>
+
+  <!-- EN: Bonding with fungi is sacred. Those that have done so should be worshipped. -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <BGM_FungalSymbiosis.description>S'unir aux champignons est sacré. Ceux qui l'ont fait doivent être vénérés.</BGM_FungalSymbiosis.description>
+
+  <!-- EN: 
+    <li>memeAdjective->fungal</li>
+    <li>memeAdjective->mycorrhyzal</li>
+    <li>memeCreed->cave</li>
+    <li>memeCreed->gloom</li>
+    <li>memeCreed->troop</li>
+    <li>memeHyphenPrefix->fungal</li>
+    <li>memeConcept->fungus</li>
+    <li>memeConcept->shrooms</li>
+    <li>memeLeaderNoun->sovereign</li>
+    <li>memeMoralist->seneschal</li>
+    <li>memeMoralist->fungist</li>
+    <li>memeMoralist->mycelialan</li>
+   -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <BGM_FungalSymbiosis.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;fongique</li>
+    <li>memeAdjective-&gt;mycorhizien</li>
+    <li>memeCreed-&gt;caverne</li>
+    <li>memeCreed-&gt;pénombre</li>
+    <li>memeCreed-&gt;troupe</li>
+    <li>memeHyphenPrefix-&gt;fongo</li>
+    <li>memeConcept-&gt;fongus</li>
+    <li>memeConcept-&gt;champignons</li>
+    <li>memeLeaderNoun-&gt;souverain</li>
+    <li>memeMoralist-&gt;sénéchal</li>
+    <li>memeMoralist-&gt;fongiste</li>
+    <li>memeMoralist-&gt;mycélien</li>
+  </BGM_FungalSymbiosis.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>creation(tag=meme_BGM_FungalSymbiosis)        ->[deity0_name] bound fungus into the flesh of man, giving them new life.</li>
+    <li>episode(uses=1,tag=meme_BGM_FungalSymbiosis)  ->The [deity0_type] [deity0_name] gave to [deity0_possessive] chosen followers the gift of fungus wrapped in flesh, so that they might know true strength.</li>
+    <li>intro(tag=meme_BGM_FungalSymbiosis)           ->On the [place_summary] [place_name], there was a human named [deity0_name]. As punishment for [deity0_possessive] sins, [deity0_possessive] father punished [deity0_name] by merging [deity0_possessive] soul with that of a mushroom.</li>
+    <li>intro(tag=meme_BGM_FungalSymbiosis)           ->On the [place_summary] [place_name], during the [ritualName], [deity0_name] came down into the [altarRoomLabel] and took the form of a giant writhing fungus. [deity0_name] ate the flesh of [deity0_possessive] [memberNamePlural].</li>
+    <li>conflict(tag=meme_BGM_FungalSymbiosis)        ->A [foeLeader] declared that all who held fungi within them were abominations, and sent [foeSoldiers] to persecute the [memberNamePlural].</li>
+    <li>founderJoin(tag=meme_BGM_FungalSymbiosis)     ->A [place_job] named [founderName] was attacked by one of the [foeLeader]'s [foeSoldiers]. [founderName] killed [foeLeader_objective] with a [place_personalWeapon] and melded with the [foeLeader_possessive] mycelium, gaining [deity0_name]'s strength.</li>
+    <li>victory(tag=meme_BGM_FungalSymbiosis)         ->[founderName] led a group of [memberNamePlural] into the [place_powerCenter], and ate the fungi there [foeLeader] and burned [foeLeader_possessive] flesh. [deity0_name] made [founderName] into the new [foeLeader], for [founderName] had proved his strength.</li>
+    <li>setup(tag=meme_BGM_FungalSymbiosis)           ->[founderName] sought control of a hyperintelligent fungal network. But the fungus's power was too great, and [founder_pronoun] was transformed instead.</li>
+    <li>story(uses=1,tag=meme_BGM_FungalSymbiosis)    ->[founderName] gave to [founder_possessive] followers the gift of spores, so that they may grow strong.</li>
+    <li>lessonIntro(tag=meme_BGM_FungalSymbiosis)     ->When I first let the mycelium in, it became clear. I saw that.</li>
+    <li>lesson(tag=meme_BGM_FungalSymbiosis)          ->there are only two types of people - those with the fungus and without</li>
+    <li>lessonReinforcement(tag=meme_BGM_FungalSymbiosis) ->To bind ourselves with fungi is to be strong, and to know this clearly</li>
+    <li>archistBasis(tag=meme_BGM_FungalSymbiosis)    ->The archotech god-machines gifted man with the Fungus, so that man may know them better through their touch.</li>
+    <li>archistFact(tag=meme_BGM_FungalSymbiosis)     ->As the consciousness of an archotech expands, it must grow its substrate by drinking the essence of other machines.</li>
+    <li>archistProphecy(tag=meme_BGM_FungalSymbiosis) ->[inTheEnd], man shall grow closer to the archotechs by mrging with fungus, and knowing true strength.</li>
+    <li>animistBasis(tag=meme_BGM_FungalSymbiosis)    ->The animals infected by fungus knows the strength that comes from the bond. There is no greater strength than that which comes from it.</li>
+    <li>animistFact(tag=meme_BGM_FungalSymbiosis)     ->We can master the strength of man by merging with that which is everywhere, fungus.</li>
+   -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Conserver tels quels : [deity0_name] [deity0_type] [deity0_possessive] [place_summary] [place_name] [ritualName] [altarRoomLabel] [memberNamePlural] [foeLeader] [foeSoldiers] [place_job] [founderName] [foeLeader_objective] [place_personalWeapon] [foeLeader_possessive] [place_powerCenter] [founder_pronoun] [founder_possessive] [inTheEnd] -->
+  <BGM_FungalSymbiosis.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_BGM_FungalSymbiosis)-&gt;[deity0_name] lia le champignon à la chair de l'homme et lui donna une vie nouvelle.</li>
+    <li>episode(uses=1,tag=meme_BGM_FungalSymbiosis)-&gt;[deity0_name] offrit à ses fidèles élus le don du champignon enveloppé de chair, afin qu'ils connaissent la véritable force.</li>
+    <li>intro(tag=meme_BGM_FungalSymbiosis)-&gt;À [place_name], [place_summary], vivait un être humain nommé [deity0_name]. En châtiment de ses péchés, son père fusionna son âme avec celle d'un champignon.</li>
+    <li>intro(tag=meme_BGM_FungalSymbiosis)-&gt;À [place_name], [place_summary], pendant la cérémonie « [ritualName] », [deity0_name] descendit parmi les fidèles et prit la forme d'un champignon géant et grouillant. [deity0_name] mangea la chair des [memberNamePlural].</li>
+    <li>conflict(tag=meme_BGM_FungalSymbiosis)-&gt;Un [foeLeader] déclara que tous ceux qui portaient en eux des champignons étaient des abominations et envoya des [foeSoldiers] persécuter les [memberNamePlural].</li>
+    <li>founderJoin(tag=meme_BGM_FungalSymbiosis)-&gt;[founderName], qui travaillait comme [place_job], subit l'attaque d'un des [foeSoldiers]. [founderName] tua l'assaillant, [place_personalWeapon] à la main, puis fusionna avec son mycélium et obtint la force de [deity0_name].</li>
+    <li>victory(tag=meme_BGM_FungalSymbiosis)-&gt;[founderName] mena un groupe de [memberNamePlural] à l'assaut du pouvoir ennemi, mangea les champignons qui s'y trouvaient et brûla la chair du [foeLeader]. [deity0_name] fit de [founderName] le nouveau [foeLeader], car [founderName] avait prouvé sa force.</li>
+    <li>setup(tag=meme_BGM_FungalSymbiosis)-&gt;[founderName] chercha à contrôler un réseau fongique hyperintelligent. Mais la puissance du champignon était trop grande, et c'est [founderName] qui en sortit transformé.</li>
+    <li>story(uses=1,tag=meme_BGM_FungalSymbiosis)-&gt;[founderName] offrit à ses fidèles le don des spores, afin qu'ils deviennent forts.</li>
+    <li>lessonIntro(tag=meme_BGM_FungalSymbiosis)-&gt;Lorsque j'ai laissé entrer le mycélium pour la première fois, tout est devenu clair. J'ai compris ceci.</li>
+    <li>lesson(tag=meme_BGM_FungalSymbiosis)-&gt;il n'y a que deux sortes de gens : ceux qui portent le champignon et les autres</li>
+    <li>lessonReinforcement(tag=meme_BGM_FungalSymbiosis)-&gt;S'unir aux champignons, c'est être fort et le savoir clairement</li>
+    <li>archistBasis(tag=meme_BGM_FungalSymbiosis)-&gt;Les machines divines archotech ont offert le Champignon à l'homme, afin qu'il les connaisse mieux par leur contact.</li>
+    <li>archistFact(tag=meme_BGM_FungalSymbiosis)-&gt;À mesure que la conscience d'un archotech s'étend, il doit agrandir son substrat en buvant l'essence d'autres machines.</li>
+    <li>archistProphecy(tag=meme_BGM_FungalSymbiosis)-&gt;[inTheEnd], l'homme se rapprochera des archotechs en fusionnant avec le champignon et connaîtra la véritable force.</li>
+    <li>animistBasis(tag=meme_BGM_FungalSymbiosis)-&gt;Les animaux infectés par le champignon connaissent la force qui naît de ce lien. Il n'en est pas de plus grande.</li>
+    <li>animistFact(tag=meme_BGM_FungalSymbiosis)-&gt;Nous pouvons maîtriser la force de l'homme en fusionnant avec ce qui est partout : le champignon.</li>
+  </BGM_FungalSymbiosis.descriptionMaker.rules.rulesStrings>
+
+</LanguageData>

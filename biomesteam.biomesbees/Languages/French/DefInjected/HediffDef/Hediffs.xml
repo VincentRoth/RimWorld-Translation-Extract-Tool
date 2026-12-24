@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: bee swarming -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <BMT_BeeSwarming.label>essaimage d'abeilles</BMT_BeeSwarming.label>
+
+  <!-- EN: This hediff should never be visible. It is used solely to make bees look like a shifting swarm. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BMT_BeeSwarming.description>Cet état ne devrait jamais être visible. Il sert uniquement à donner aux abeilles l'apparence d'un essaim mouvant.</BMT_BeeSwarming.description>
+
+  <!-- EN: This is a hediff to make a visual effect. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <BMT_BeeSwarming.descriptionShort>Un état qui sert à créer un effet visuel.</BMT_BeeSwarming.descriptionShort>
+
+  <!-- EN: It's a swarm of bees. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <BMT_BeeSwarming.inspectString>C'est un essaim d'abeilles.</BMT_BeeSwarming.inspectString>
+
+  <!-- EN: bee swarming -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <BMT_BeeSwarming.labelNoun>essaimage d'abeilles</BMT_BeeSwarming.labelNoun>
+
+  <!-- EN: pollen buzz -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <BMT_PollenBuzz.label>euphorie du pollen</BMT_PollenBuzz.label>
+
+  <!-- EN: The effect of snorting pollen in the bloodstream. It gives a very mild high and increases immunity, but makes it slightly harder to breathe. This can lead to occasional mild confusion. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BMT_PollenBuzz.description>L'effet du pollen sniffé dans le sang. Il procure une très légère euphorie et renforce l'immunité, mais gêne un peu la respiration. Cela peut parfois provoquer une légère confusion.</BMT_PollenBuzz.description>
+
+  <!-- EN: pollen buzz -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <BMT_PollenBuzz.labelNoun>euphorie du pollen</BMT_PollenBuzz.labelNoun>
+
+  <!-- EN: small -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <BMT_PollenTolerance.stages.small.label>faible</BMT_PollenTolerance.stages.small.label>
+
+  <!-- EN: large -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <BMT_PollenTolerance.stages.large.label>importante</BMT_PollenTolerance.stages.large.label>
+
+  <!-- EN: massive -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <BMT_PollenTolerance.stages.massive.label>massive</BMT_PollenTolerance.stages.massive.label>
+
+  <!-- EN: pollen tolerance -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BMT_PollenTolerance.label>tolérance au pollen</BMT_PollenTolerance.label>
+
+  <!-- EN: A built-up tolerance to pollen. The more severe this tolerance is, the more pollen it takes to get the same effect. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BMT_PollenTolerance.description>Une tolérance acquise au pollen. Plus elle est forte, plus il faut de pollen pour obtenir le même effet.</BMT_PollenTolerance.description>
+
+  <!-- EN: pollen tolerance -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BMT_PollenTolerance.labelNoun>tolérance au pollen</BMT_PollenTolerance.labelNoun>
+
+  <!-- EN: pollen addiction -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BMT_PollenAddiction.label>dépendance au pollen</BMT_PollenAddiction.label>
+
+  <!-- EN: A chemical addiction to bee pollen. Long-term presence of pollen has caused neurological adaptations at the cellular level, so the brain can no longer function properly without the drug.\n\nWithout regular doses of pollen, withdrawal symptoms will begin. However, extended abstinence will force the brain to adapt back to its normal state, resolving the addiction. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BMT_PollenAddiction.description>Une dépendance chimique au pollen d'abeille. La présence à long terme de pollen a provoqué des adaptations neurologiques au niveau cellulaire, de sorte que le cerveau ne peut plus fonctionner correctement sans cette drogue.\n\nSans doses régulières de pollen, les symptômes de sevrage commenceront. Cependant, une abstinence prolongée forcera le cerveau à revenir à son état normal, faisant disparaître la dépendance.</BMT_PollenAddiction.description>
+
+  <!-- EN: withdrawal -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <BMT_PollenAddiction.stages.withdrawal.label>sevrage</BMT_PollenAddiction.stages.withdrawal.label>
+
+  <!-- EN: pollen addiction -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BMT_PollenAddiction.labelNoun>dépendance au pollen</BMT_PollenAddiction.labelNoun>
+
+</LanguageData>

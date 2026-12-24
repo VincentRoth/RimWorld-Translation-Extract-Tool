@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: cave spider -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <BMT_CaveSpider.label>araignée des cavernes</BMT_CaveSpider.label>
+
+  <!-- EN: Huge and horrifying, these spiders are one of the most dangerous predators in the UnderRim. They are fiercely territorial and intelligent, with a tendency to lay claim to commonly traveled tunnels for easy prey, including humanoids. Their powerful bite injects potent venom into their victims. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_CaveSpider.description>Énormes et effroyables, ces araignées comptent parmi les prédateurs les plus dangereux du Sous-Rim. Farouchement territoriales et intelligentes, elles s'approprient volontiers les tunnels fréquentés pour y trouver des proies faciles, humanoïdes compris. Leur puissante morsure injecte un venin redoutable à leurs victimes.</BMT_CaveSpider.description>
+
+  <!-- EN: venom-fangs -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <BMT_CaveSpider.tools.venomfangs.label>crochets à venin</BMT_CaveSpider.tools.venomfangs.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <BMT_CaveSpider.tools.head.label>tête</BMT_CaveSpider.tools.head.label>
+
+  <!-- EN: legs -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <BMT_CaveSpider.tools.legs-0.label>pattes</BMT_CaveSpider.tools.legs-0.label>
+
+  <!-- EN: legs -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <BMT_CaveSpider.tools.legs-1.label>pattes</BMT_CaveSpider.tools.legs-1.label>
+
+  <!-- EN: cave spider egg (fert.) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BMT_EggCaveSpiderFertilized.label>œuf d'araignée des cavernes (fécondé)</BMT_EggCaveSpiderFertilized.label>
+
+  <!-- EN: A cave spider egg. If all goes well, it should hatch into a horrifying baby spider. It can be eaten raw, but it's much better cooked. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_EggCaveSpiderFertilized.description>Un œuf d'araignée des cavernes. Si tout va bien, il devrait en éclore un petit. Il peut se manger cru, mais il est bien meilleur cuit.</BMT_EggCaveSpiderFertilized.description>
+
+  <!-- EN: cave spider egg (unfert.) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BMT_EggCaveSpiderUnfertilized.label>œuf d'araignée des cavernes (non fécondé)</BMT_EggCaveSpiderUnfertilized.label>
+
+  <!-- EN: An unfertilized cave spider egg. It can be eaten raw, but it's much, much better cooked. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_EggCaveSpiderUnfertilized.description>Un œuf d'araignée des cavernes non fécondé. Il peut se manger cru, mais il est bien, bien meilleur cuit.</BMT_EggCaveSpiderUnfertilized.description>
+
+  <!-- EN: giant spider silk -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <BMT_SpiderSilk.label>soie d'araignée géante</BMT_SpiderSilk.label>
+
+  <!-- EN: A type of silk produced by a species of massive spider. It is weirdly sticky, but quite strong. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_SpiderSilk.description>Un type de soie produit par une espèce d'araignée massive. Elle est étrangement collante, mais très solide.</BMT_SpiderSilk.description>
+
+  <!-- EN: giant spider silk -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BMT_SpiderSilk.stuffProps.stuffAdjective>soie d'araignée géante</BMT_SpiderSilk.stuffProps.stuffAdjective>
+
+</LanguageData>

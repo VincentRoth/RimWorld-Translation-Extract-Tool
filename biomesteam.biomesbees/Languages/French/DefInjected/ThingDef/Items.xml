@@ -1,0 +1,118 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: honeycomb -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <BMT_Honeycomb.label>rayon de miel</BMT_Honeycomb.label>
+
+  <!-- EN: Honeycomb from a beehive or apiary. While edible, it is better when processed separately into honey and wax. This can be done at cooking sites. While longlasting, it does not last as long as pure honey. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_Honeycomb.description>Un rayon de miel provenant d'une ruche ou d'un rucher. Il est comestible, mais il vaut mieux en séparer le miel et la cire, ce qui peut se faire sur les lieux de cuisson. Il se conserve longtemps, mais moins que le miel pur.</BMT_Honeycomb.description>
+
+  <!-- EN: wax block -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <BMT_Waxblock.label>bloc de cire</BMT_Waxblock.label>
+
+  <!-- EN: A block of wax made from processed honeycomb. It can be used to make art, such as wax sculptures, as well as some buildings. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_Waxblock.description>Un bloc de cire tiré de rayons de miel. Il peut servir à fabriquer des œuvres d'art, comme des sculptures en cire, ainsi que certains bâtiments.</BMT_Waxblock.description>
+
+  <!-- EN: waxy -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <BMT_Waxblock.stuffProps.stuffAdjective>en cire</BMT_Waxblock.stuffProps.stuffAdjective>
+
+  <!-- EN: honey -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.rimbees) : à relire -->
+  <BMT_Honey.label>miel</BMT_Honey.label>
+
+  <!-- EN: Honey is produced by a small variety of bees. It is smooth, gooey, sweet, and fulfills the recreation need of those that consume it. Virtually any creature can eat it due to its unique properties and it lasts a long time before going bad. It is unwise to give it to babies, however. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_Honey.description>Le miel est produit par quelques espèces d'abeilles. Onctueux, collant et sucré, il satisfait le besoin de loisirs de ceux qui en consomment. Presque toutes les créatures peuvent en manger grâce à ses propriétés uniques, et il se conserve longtemps. Il est toutefois déconseillé d'en donner aux bébés.</BMT_Honey.description>
+
+  <!-- EN: queen bee -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <BMT_QueenBee.label>reine des abeilles</BMT_QueenBee.label>
+
+  <!-- EN: A queen bee encased safely in a jar. She can be used to build a new apiary. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_QueenBee.description>Une reine des abeilles à l'abri dans un bocal. Elle peut servir à construire un nouveau rucher.</BMT_QueenBee.description>
+
+  <!-- EN: smoker -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <BMT_BeltSmoker.label>enfumoir</BMT_BeltSmoker.label>
+
+  <!-- EN: A bee smoker worn to the side, used to calm bees for harvesting their precious honeycomb. While it helps, it does not gaurantee not being stung when harvesting. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_BeltSmoker.description>Un enfumoir porté à la ceinture, qui sert à calmer les abeilles pour récolter leurs précieux rayons de miel. Il aide, mais ne garantit pas d'éviter les piqûres pendant la récolte.</BMT_BeltSmoker.description>
+
+  <!-- EN: beekeeper mask -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <BMT_BeekeeperMask.label>masque d'apiculteur</BMT_BeekeeperMask.label>
+
+  <!-- EN: A specialized piece of headgear that helps protect the user from bee stings and toxic environments. It might make the wearer look like they belong in a cult. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_BeekeeperMask.description>Un couvre-chef spécialisé qui aide à protéger son porteur des piqûres d'abeilles et des milieux toxiques. Il peut donner l'air d'appartenir à une secte.</BMT_BeekeeperMask.description>
+
+  <!-- EN: Drink {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <BMT_Mead.ingestible.ingestCommandString>Boire {0}</BMT_Mead.ingestible.ingestCommandString>
+
+  <!-- EN: Drinking {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <BMT_Mead.ingestible.ingestReportString>Boit {0}.</BMT_Mead.ingestible.ingestReportString>
+
+  <!-- EN: honey mead -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <BMT_Mead.label>hydromel</BMT_Mead.label>
+
+  <!-- EN: One of the first fermented beverages, mead is made with sweet honey. It is more alcoholic than beer but is generally considered to taste better. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_Mead.description>L'une des premières boissons fermentées, faite de miel sucré. L'hydromel est plus alcoolisé que la bière, mais on considère en général qu'il a meilleur goût.</BMT_Mead.description>
+
+  <!-- EN: bottle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <BMT_Mead.tools.bottle.label>bouteille</BMT_Mead.tools.bottle.label>
+
+  <!-- EN: neck -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <BMT_Mead.tools.neck.label>goulot</BMT_Mead.tools.neck.label>
+
+  <!-- EN: Snort {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (officiel) : à relire -->
+  <BMT_Pollen.ingestible.ingestCommandString>Sniffer du {0}</BMT_Pollen.ingestible.ingestCommandString>
+
+  <!-- EN: Snorting {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (officiel) : à relire -->
+  <BMT_Pollen.ingestible.ingestReportString>Sniffe du {0}.</BMT_Pollen.ingestible.ingestReportString>
+
+  <!-- EN: bee pollen -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <BMT_Pollen.label>pollen d'abeille</BMT_Pollen.label>
+
+  <!-- EN: A collection of powdery pollen gathered from domestic bees. It gives a minor high when snorted. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_Pollen.description>Du pollen en poudre recueilli auprès d'abeilles domestiques. Il procure une légère euphorie lorsqu'on le sniffe.</BMT_Pollen.description>
+
+</LanguageData>

@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: capscool -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <BMT_CapscoolFungus.label>chapeau-frais</BMT_CapscoolFungus.label>
+
+  <!-- EN: A strange mushroom that grows in extremely hot environments underground. When harvested, it gives a gooey salve that protects against the heat. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_CapscoolFungus.description>Un étrange champignon qui pousse sous terre dans des milieux extrêmement chauds. À la récolte, il donne un baume visqueux qui protège de la chaleur.</BMT_CapscoolFungus.description>
+
+  <!-- EN: Take {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vgeneticse) : à relire -->
+  <BMT_CoolingSalve.ingestible.ingestCommandString>Prendre {0}</BMT_CoolingSalve.ingestible.ingestCommandString>
+
+  <!-- EN: Taking {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vgeneticse) : à relire -->
+  <BMT_CoolingSalve.ingestible.ingestReportString>Prend {0}.</BMT_CoolingSalve.ingestible.ingestReportString>
+
+  <!-- EN: cooling salve -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <BMT_CoolingSalve.label>baume rafraîchissant</BMT_CoolingSalve.label>
+
+  <!-- EN: A package of cooling salve gathered from a strange mushroom. This salve grants considerably higher heat tolerance. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_CoolingSalve.description>Une dose de baume rafraîchissant tiré d'un étrange champignon. Ce baume augmente considérablement la tolérance à la chaleur.</BMT_CoolingSalve.description>
+
+</LanguageData>

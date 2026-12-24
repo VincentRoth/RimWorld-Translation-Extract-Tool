@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>BMT_NameDino->Names/BMT_DinoNames</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <BMT_NamerDino.rulePack.rulesFiles>
+    <li>BMT_NameDino->Names/BMT_DinoNames</li>
+  </BMT_NamerDino.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>r_name(p=6)->[NameAnimalUnisex]</li>
+    <li>r_name(p=6)->[BMT_NameDino]</li>
+    <li>r_name->[exoticname]</li>
+    <li>exoticname(p=2)->[AdjectiveBadass]</li>
+    <li>exoticname(p=2)->[PersonBadass]</li>
+    <li>exoticname->[Enemy]</li>
+    <li>exoticname->[ConceptAny]</li>
+    <li>exoticname->[Color]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [NameAnimalUnisex] [BMT_NameDino] [exoticname] [AdjectiveBadass] [PersonBadass] [Enemy] [ConceptAny] [Color] -->
+  <BMT_NamerDino.rulePack.rulesStrings>
+    <li>r_name(p=6)->[NameAnimalUnisex]</li>
+    <li>r_name(p=6)->[BMT_NameDino]</li>
+    <li>r_name->[exoticname]</li>
+    <li>exoticname(p=2)->[AdjectiveBadass]</li>
+    <li>exoticname(p=2)->[PersonBadass]</li>
+    <li>exoticname->[Enemy]</li>
+    <li>exoticname->[ConceptAny]</li>
+    <li>exoticname->[Color]</li>
+  </BMT_NamerDino.rulePack.rulesStrings>
+
+</LanguageData>

@@ -1,0 +1,308 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Open -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <GeologicalLandforms.Editor.Open>Ouvrir</GeologicalLandforms.Editor.Open>
+
+  <!-- EN: Select landform to edit -->
+  <!-- Contexte: Infobulle -->
+  <GeologicalLandforms.Editor.Open.Tooltip>Choisir le relief à modifier</GeologicalLandforms.Editor.Open.Tooltip>
+
+  <!-- EN: Reset -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.aquariums) : à relire -->
+  <GeologicalLandforms.Editor.Reset>Réinitialiser</GeologicalLandforms.Editor.Reset>
+
+  <!-- EN: Reset this landform to default -->
+  <GeologicalLandforms.Editor.Reset.Long>Réinitialiser ce relief</GeologicalLandforms.Editor.Reset.Long>
+
+  <!-- EN: Reset config for this landform to default -->
+  <!-- Contexte: Infobulle -->
+  <GeologicalLandforms.Editor.Reset.Tooltip>Rétablir la configuration par défaut de ce relief</GeologicalLandforms.Editor.Reset.Tooltip>
+
+  <!-- EN: Copy -->
+  <!-- Auto (mémoire de traduction, autre mod : kopp.chooseyourmedicine) : à relire -->
+  <GeologicalLandforms.Editor.Copy>Copier</GeologicalLandforms.Editor.Copy>
+
+  <!-- EN: Create a copy of this landform -->
+  <GeologicalLandforms.Editor.Copy.Long>Créer une copie de ce relief</GeologicalLandforms.Editor.Copy.Long>
+
+  <!-- EN: Create a new custom landform (with selected one as template) -->
+  <!-- Contexte: Infobulle -->
+  <GeologicalLandforms.Editor.Copy.Tooltip>Créer un nouveau relief personnalisé (sur le modèle du relief sélectionné)</GeologicalLandforms.Editor.Copy.Tooltip>
+
+  <!-- EN: Delete -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <GeologicalLandforms.Editor.Delete>Supprimer</GeologicalLandforms.Editor.Delete>
+
+  <!-- EN: Delete this custom landform -->
+  <GeologicalLandforms.Editor.Delete.Long>Supprimer ce relief personnalisé</GeologicalLandforms.Editor.Delete.Long>
+
+  <!-- EN: Delete selected custom landform -->
+  <!-- Contexte: Infobulle -->
+  <GeologicalLandforms.Editor.Delete.Tooltip>Supprimer le relief personnalisé sélectionné</GeologicalLandforms.Editor.Delete.Tooltip>
+
+  <!-- EN: Tools -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <GeologicalLandforms.Editor.Tools>Outils</GeologicalLandforms.Editor.Tools>
+
+  <!-- EN: For mod developers -->
+  <GeologicalLandforms.Editor.Tools.ForModDevs>Pour les créateurs de mods</GeologicalLandforms.Editor.Tools.ForModDevs>
+
+  <!-- EN: Save changes in mod "{0}" -->
+  <!-- Conserver tels quels : {0} -->
+  <GeologicalLandforms.Editor.SaveInMod>Enregistrer les modifications dans le mod « {0} »</GeologicalLandforms.Editor.SaveInMod>
+
+  <!-- EN: Successfully applied changes to file "{0}" -->
+  <!-- Conserver tels quels : {0} -->
+  <GeologicalLandforms.Editor.SaveInMod.Success>Modifications appliquées au fichier « {0} »</GeologicalLandforms.Editor.SaveInMod.Success>
+
+  <!-- EN: There are currently no new changes to be applied. -->
+  <GeologicalLandforms.Editor.SaveInMod.NoChanges>Il n'y a actuellement aucune nouvelle modification à appliquer.</GeologicalLandforms.Editor.SaveInMod.NoChanges>
+
+  <!-- EN: Failed to apply changes to file "{0}" -->
+  <!-- Conserver tels quels : {0} -->
+  <GeologicalLandforms.Editor.SaveInMod.Error>Échec de l'application des modifications au fichier « {0} »</GeologicalLandforms.Editor.SaveInMod.Error>
+
+  <!-- EN: Are you sure you want to reset the config for the selected landform to default? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <GeologicalLandforms.Editor.ConfirmReset>Voulez-vous vraiment rétablir la configuration par défaut du relief sélectionné ?</GeologicalLandforms.Editor.ConfirmReset>
+
+  <!-- EN: Are you sure you want to delete the selected custom landform? It will be gone forever! -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <GeologicalLandforms.Editor.ConfirmDelete>Voulez-vous vraiment supprimer le relief personnalisé sélectionné ? Il sera perdu pour toujours !</GeologicalLandforms.Editor.ConfirmDelete>
+
+  <!-- EN: This landform is provided by the mod "{0}". By default, when you make changes to this landform, they will be saved in your personal config folder, while the original file in the mod folder stays untouched. This has the advantage that your changes will not be overridden when the mod is updated, for example through Steam.\n\nHowever, if you are a mod developer working on "{0}", you probably want to apply your changes to the original file in the mod's folder, so that you can commit it via Git, or push out the changes as part of an update of your mod. Apply your changes to the original file in the mod folder now? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <GeologicalLandforms.Editor.ConfirmSaveInMod>Ce relief est fourni par le mod « {0} ». Par défaut, vos modifications sont enregistrées dans votre dossier de configuration personnel, et le fichier d'origine du dossier du mod reste intact. Vos modifications ne sont donc pas écrasées lorsque le mod est mis à jour, par exemple par Steam.\n\nSi vous êtes l'un des créateurs de « {0} », vous voudrez sans doute appliquer vos modifications au fichier d'origine, dans le dossier du mod, pour pouvoir les intégrer à un commit Git ou les publier dans une mise à jour. Appliquer maintenant vos modifications au fichier d'origine du dossier du mod ?</GeologicalLandforms.Editor.ConfirmSaveInMod>
+
+  <!-- EN: Id -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.Id>Id</GeologicalLandforms.Settings.Landform.Id>
+
+  <!-- EN: Display name -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.DisplayName>Nom affiché</GeologicalLandforms.Settings.Landform.DisplayName>
+
+  <!-- EN: Show direction -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.DisplayNameHasDirection>Afficher la direction</GeologicalLandforms.Settings.Landform.DisplayNameHasDirection>
+
+  <!-- EN: Topology -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.Topology>Topologie</GeologicalLandforms.Settings.Landform.Topology>
+
+  <!-- EN: Biome -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : kaamalauppias.infocardplus) : à relire -->
+  <GeologicalLandforms.Settings.Landform.AllowedBiomes>Biome</GeologicalLandforms.Settings.Landform.AllowedBiomes>
+
+  <!-- EN: ({0} biomes selected) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <GeologicalLandforms.Settings.Landform.AllowedBiomes.Some>({0} biomes sélectionnés)</GeologicalLandforms.Settings.Landform.AllowedBiomes.Some>
+
+  <!-- EN: World object nearby -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.WorldObjectNearby>Objet du monde à proximité</GeologicalLandforms.Settings.Landform.WorldObjectNearby>
+
+  <!-- EN: ({0} world objects) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <GeologicalLandforms.Settings.Landform.WorldObjectNearby.Some>({0} objets du monde)</GeologicalLandforms.Settings.Landform.WorldObjectNearby.Some>
+
+  <!-- EN: River shape -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.AllowedRiverTypes>Forme de rivière</GeologicalLandforms.Settings.Landform.AllowedRiverTypes>
+
+  <!-- EN: ({0} shapes selected) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <GeologicalLandforms.Settings.Landform.AllowedRiverTypes.Some>({0} formes sélectionnées)</GeologicalLandforms.Settings.Landform.AllowedRiverTypes.Some>
+
+  <!-- EN: Commonness -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.Commonness>Fréquence</GeologicalLandforms.Settings.Landform.Commonness>
+
+  <!-- EN: Hilliness -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : wcb.landingzone) : à relire -->
+  <GeologicalLandforms.Settings.Landform.HillinessRequirement>Vallonnement</GeologicalLandforms.Settings.Landform.HillinessRequirement>
+
+  <!-- EN: Road -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <GeologicalLandforms.Settings.Landform.RoadRequirement>Route</GeologicalLandforms.Settings.Landform.RoadRequirement>
+
+  <!-- EN: River -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <GeologicalLandforms.Settings.Landform.RiverRequirement>Rivière</GeologicalLandforms.Settings.Landform.RiverRequirement>
+
+  <!-- EN: River or road -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.RiverOrRoadRequirement>Rivière ou route</GeologicalLandforms.Settings.Landform.RiverOrRoadRequirement>
+
+  <!-- EN: Elevation -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : wcb.landingzone) : à relire -->
+  <GeologicalLandforms.Settings.Landform.ElevationRequirement>Altitude</GeologicalLandforms.Settings.Landform.ElevationRequirement>
+
+  <!-- EN: Average temperature -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.AvgTemperatureRequirement>Température moyenne</GeologicalLandforms.Settings.Landform.AvgTemperatureRequirement>
+
+  <!-- EN: Rainfall -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : wcb.landingzone) : à relire -->
+  <GeologicalLandforms.Settings.Landform.RainfallRequirement>Précipitations</GeologicalLandforms.Settings.Landform.RainfallRequirement>
+
+  <!-- EN: Swampiness -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : wcb.landingzone) : à relire -->
+  <GeologicalLandforms.Settings.Landform.SwampinessRequirement>Caractère marécageux</GeologicalLandforms.Settings.Landform.SwampinessRequirement>
+
+  <!-- EN: Bordering biomes -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.BiomeTransitionsRequirement>Biomes voisins</GeologicalLandforms.Settings.Landform.BiomeTransitionsRequirement>
+
+  <!-- EN: Topology value -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.TopologyValueRequirement>Valeur de topologie</GeologicalLandforms.Settings.Landform.TopologyValueRequirement>
+
+  <!-- EN: Depth in cave system -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.DepthInCaveSystemRequirement>Profondeur dans le réseau de grottes</GeologicalLandforms.Settings.Landform.DepthInCaveSystemRequirement>
+
+  <!-- EN: Add requirement -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.AddRequirement>Ajouter une condition</GeologicalLandforms.Settings.Landform.AddRequirement>
+
+  <!-- EN: Allow non-player settlements -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.AllowSettlements>Autoriser les implantations non joueur</GeologicalLandforms.Settings.Landform.AllowSettlements>
+
+  <!-- EN: Allow quest sites -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.AllowSites>Autoriser les sites de quête</GeologicalLandforms.Settings.Landform.AllowSites>
+
+  <!-- EN: Cave chance -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.CaveChance>Probabilité de grottes</GeologicalLandforms.Settings.Landform.CaveChance>
+
+  <!-- EN: Allow caves -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.AllowCaves>Autoriser les grottes</GeologicalLandforms.Settings.Landform.AllowCaves>
+
+  <!-- EN: Require caves -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.RequireCaves>Exiger des grottes</GeologicalLandforms.Settings.Landform.RequireCaves>
+
+  <!-- EN: Priority -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <GeologicalLandforms.Settings.Landform.Priority>Priorité</GeologicalLandforms.Settings.Landform.Priority>
+
+  <!-- EN: Layer -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.LayerId>Couche</GeologicalLandforms.Settings.Landform.LayerId>
+
+  <!-- EN: Atlas size -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.WorldTileGraphic.AtlasSize>Taille de l'atlas</GeologicalLandforms.Settings.Landform.WorldTileGraphic.AtlasSize>
+
+  <!-- EN: Tex path -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.WorldTileGraphic.TexPath>Chemin de la texture</GeologicalLandforms.Settings.Landform.WorldTileGraphic.TexPath>
+
+  <!-- EN: Draw mode -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.WorldTileGraphic.DrawMode>Mode de dessin</GeologicalLandforms.Settings.Landform.WorldTileGraphic.DrawMode>
+
+  <!-- EN: Hex (random) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.WorldTileGraphic.DrawMode.HexRandom>Hexagone (aléatoire)</GeologicalLandforms.Settings.Landform.WorldTileGraphic.DrawMode.HexRandom>
+
+  <!-- EN: Hex (adjacency) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.WorldTileGraphic.DrawMode.HexAdjacency>Hexagone (adjacence)</GeologicalLandforms.Settings.Landform.WorldTileGraphic.DrawMode.HexAdjacency>
+
+  <!-- EN: Hex (cave adjacency) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.WorldTileGraphic.DrawMode.HexAdjacencyCaves>Hexagone (adjacence des grottes)</GeologicalLandforms.Settings.Landform.WorldTileGraphic.DrawMode.HexAdjacencyCaves>
+
+  <!-- EN: Quad (random) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.WorldTileGraphic.DrawMode.QuadRandom>Quad (aléatoire)</GeologicalLandforms.Settings.Landform.WorldTileGraphic.DrawMode.QuadRandom>
+
+  <!-- EN: Quad (static) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.WorldTileGraphic.DrawMode.QuadStatic>Quad (statique)</GeologicalLandforms.Settings.Landform.WorldTileGraphic.DrawMode.QuadStatic>
+
+  <!-- EN: Any -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <GeologicalLandforms.Settings.Landform.Topology.Any>Toutes</GeologicalLandforms.Settings.Landform.Topology.Any>
+
+  <!-- EN: Inland -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.Topology.Inland>Intérieur des terres</GeologicalLandforms.Settings.Landform.Topology.Inland>
+
+  <!-- EN: Coast on one side -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.Topology.CoastOneSide>Côte sur un côté</GeologicalLandforms.Settings.Landform.Topology.CoastOneSide>
+
+  <!-- EN: Coast on two adjacent sides -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.Topology.CoastTwoSides>Côte sur deux côtés adjacents</GeologicalLandforms.Settings.Landform.Topology.CoastTwoSides>
+
+  <!-- EN: Coast on two opposite sides -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.Topology.CoastLandbridge>Côte sur deux côtés opposés</GeologicalLandforms.Settings.Landform.Topology.CoastLandbridge>
+
+  <!-- EN: Coast on three sides -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.Topology.CoastThreeSides>Côte sur trois côtés</GeologicalLandforms.Settings.Landform.Topology.CoastThreeSides>
+
+  <!-- EN: Coast on all sides -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.Topology.CoastAllSides>Côte sur tous les côtés</GeologicalLandforms.Settings.Landform.Topology.CoastAllSides>
+
+  <!-- EN: Cliff on one side -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.Topology.CliffOneSide>Falaise sur un côté</GeologicalLandforms.Settings.Landform.Topology.CliffOneSide>
+
+  <!-- EN: Cliff on two adjacent sides -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.Topology.CliffTwoSides>Falaise sur deux côtés adjacents</GeologicalLandforms.Settings.Landform.Topology.CliffTwoSides>
+
+  <!-- EN: Cliff on two opposite sides -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.Topology.CliffValley>Falaise sur deux côtés opposés</GeologicalLandforms.Settings.Landform.Topology.CliffValley>
+
+  <!-- EN: Cliff on three sides -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.Topology.CliffThreeSides>Falaise sur trois côtés</GeologicalLandforms.Settings.Landform.Topology.CliffThreeSides>
+
+  <!-- EN: Cliff on all sides -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.Topology.CliffAllSides>Falaise sur tous les côtés</GeologicalLandforms.Settings.Landform.Topology.CliffAllSides>
+
+  <!-- EN: Cliff and coast -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.Topology.CliffAndCoast>Falaise et côte</GeologicalLandforms.Settings.Landform.Topology.CliffAndCoast>
+
+  <!-- EN: Cave system entrance -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.Topology.CaveEntrance>Entrée de réseau de grottes</GeologicalLandforms.Settings.Landform.Topology.CaveEntrance>
+
+  <!-- EN: Cave system tunnel -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.Topology.CaveTunnel>Tunnel de réseau de grottes</GeologicalLandforms.Settings.Landform.Topology.CaveTunnel>
+
+  <!-- EN: Ocean -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landform.Topology.Ocean>Océan</GeologicalLandforms.Settings.Landform.Topology.Ocean>
+
+</LanguageData>

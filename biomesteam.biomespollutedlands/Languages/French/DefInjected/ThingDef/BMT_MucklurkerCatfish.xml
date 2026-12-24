@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: A mucklurker catfish swallowed {PAWN_nameDef} whole! Kill the fish before it digests {PAWN_nameDef}. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <BMT_MucklurkerCatfish.comps.CompDevourer.messageDigested>Un poisson-chat des fanges a avalé {PAWN_nameDef} d'un coup ! Tuez le poisson avant qu'il ne digère {PAWN_nameDef}.</BMT_MucklurkerCatfish.comps.CompDevourer.messageDigested>
+
+  <!-- EN: {PAWN_nameDef} emerged from the catfish. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <BMT_MucklurkerCatfish.comps.CompDevourer.messageEmerged>{PAWN_nameDef} est {PAWN_gender ? sorti : sortie : sorti(e)} du poisson-chat.</BMT_MucklurkerCatfish.comps.CompDevourer.messageEmerged>
+
+  <!-- EN: {PAWN_nameDef} emerged from the catfish's corpse. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <BMT_MucklurkerCatfish.comps.CompDevourer.messageEmergedCorpse>{PAWN_nameDef} est {PAWN_gender ? sorti : sortie : sorti(e)} du cadavre du poisson-chat.</BMT_MucklurkerCatfish.comps.CompDevourer.messageEmergedCorpse>
+
+  <!-- EN: The mucklurker catfish has regurgitated {PAWN_nameDef}. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <BMT_MucklurkerCatfish.comps.CompDevourer.messageDigestionCompleted>Le poisson-chat des fanges a régurgité {PAWN_nameDef}.</BMT_MucklurkerCatfish.comps.CompDevourer.messageDigestionCompleted>
+
+  <!-- EN: Digesting {PAWN_nameDef}: {SECONDS} seconds left -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {SECONDS} -->
+  <!-- Auto (officiel) : à relire -->
+  <BMT_MucklurkerCatfish.comps.CompDevourer.digestingInspector>Digère {PAWN_nameDef} : encore {SECONDS} s</BMT_MucklurkerCatfish.comps.CompDevourer.digestingInspector>
+
+  <!-- EN: mucklurker catfish -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <BMT_MucklurkerCatfish.label>poisson-chat des fanges</BMT_MucklurkerCatfish.label>
+
+  <!-- EN: Huge yet slow, the mucklurker catfish waits along the filthy bottom of waterways for its prey to come to it, luring them in using the glowing tips of its whiskers. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_MucklurkerCatfish.description>Énorme mais lent, le poisson-chat des fanges attend sur le fond crasseux des cours d'eau que ses proies viennent à lui, attirées par l'extrémité luisante de ses barbillons.</BMT_MucklurkerCatfish.description>
+
+  <!-- EN: teeth -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <BMT_MucklurkerCatfish.tools.teeth.label>dents</BMT_MucklurkerCatfish.tools.teeth.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <BMT_MucklurkerCatfish.tools.head.label>tête</BMT_MucklurkerCatfish.tools.head.label>
+
+  <!-- EN: mucklurker catfish egg (fert.) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BMT_EggMucklurkerCatfishFertilized.label>œuf de poisson-chat des fanges (fécondé)</BMT_EggMucklurkerCatfishFertilized.label>
+
+  <!-- EN: A fertilized mucklurker catfish egg. If all goes well, it should hatch into a baby catfish. It can be eaten raw, but it's much better cooked. This egg needs to be kept in water to survive. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_EggMucklurkerCatfishFertilized.description>Un œuf de poisson-chat des fanges fécondé. Si tout va bien, il devrait en éclore un petit. Il peut se manger cru, mais il est bien meilleur cuit. Cet œuf doit être conservé dans l'eau pour survivre.</BMT_EggMucklurkerCatfishFertilized.description>
+
+  <!-- EN: mucklurker catfish egg (unfert.) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <BMT_EggMucklurkerCatfishUnfertilized.label>œuf de poisson-chat des fanges (non fécondé)</BMT_EggMucklurkerCatfishUnfertilized.label>
+
+  <!-- EN: An unfertilized mucklurker catfish egg. It can be eaten raw, but it's much, much better cooked. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_EggMucklurkerCatfishUnfertilized.description>Un œuf de poisson-chat des fanges non fécondé. Il peut se manger cru, mais il est bien, bien meilleur cuit.</BMT_EggMucklurkerCatfishUnfertilized.description>
+
+</LanguageData>

@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->Dinosaur Nesting Site</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <OpportunitySite_NestingSite.questNameRules.rulesStrings>
+    <li>questName-&gt;Site de nidification de dinosaures</li>
+  </OpportunitySite_NestingSite.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->Nesting dinosaurs have set up near [map_definite]! They will remain until their eggs hatch. You can ignore them, hunt them, or sneak in to steal fertilized eggs!</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [map_definite] -->
+  <OpportunitySite_NestingSite.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Des dinosaures ont installé leurs nids près de [map_definite] ! Ils resteront jusqu'à l'éclosion de leurs œufs. Vous pouvez les ignorer, les chasser ou vous faufiler pour voler des œufs fécondés !</li>
+  </OpportunitySite_NestingSite.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : arquebus.morepersonatraits) : à relire -->
+  <OpportunitySite_NestingSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_NestingSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The dinosaurs have moved on from the nesting site. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <OpportunitySite_NestingSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Les dinosaures ont quitté le site de nidification. La quête [resolvedQuestName] a expiré.</OpportunitySite_NestingSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

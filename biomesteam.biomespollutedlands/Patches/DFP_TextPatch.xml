@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (TextPatches) : éléments de liste sans handle ajoutés par patch, retrouvés par leur texte anglais. {{clé}} = traduction de Keyed\DFP_TextPatch.xml, remplacée par Sync-Translations.ps1. -->
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualOutcomeEffectDef[defName=&quot;ChildBirth&quot;]//li[normalize-space(label)=&quot;{PAWN_labelShort}&apos;s mutagenes&quot;]/label</xpath>
+    <value><label>{{DFP_TP_1f6683_99df467253}}</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualOutcomeEffectDef[defName=&quot;ChildBirth&quot;]//li[normalize-space(labelAbstract)=&quot;mother&apos;s mutagenes&quot;]/labelAbstract</xpath>
+    <value><labelAbstract>{{DFP_TP_1f6683_50e8f524ef}}</labelAbstract></value>
+  </Operation>
+</Patch>

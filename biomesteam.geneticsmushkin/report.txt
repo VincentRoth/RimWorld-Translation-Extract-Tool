@@ -1,0 +1,38 @@
+﻿Mod : Genetics! Mushkin [biomesteam.geneticsmushkin]  — version jeu 1.7
+Entrées defs : 385, Keyed : 4
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Races Expanded - Fungoid, Biomes! Core
+Note : Defs du mod : 383 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 2
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 36 entrées en plus du mod seul
+Note : Fichiers de mots (Strings) : 2 fichiers, 170 lignes, 0 traductions reprises
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   129  GeneDef
+    72  PawnKindDef
+    57  HediffDef
+    30  AbilityDef
+    24  ThoughtDef
+    20  XenotypeDef
+    13  ThingDef
+    12  PreceptDef
+     7  FactionDef
+     7  ScenarioDef
+     4  MemeDef
+     3  GeneCategoryDef
+     2  QuestScriptDef
+     2  RulePackDef
+     1  IncidentDef
+     1  IssueDef
+     1  HistoryEventDef
+
+== Types de def introuvables (DLL absente ?) ==
+  VanillaPlantsExpandedMorePlants.AquaticGrowZoneTerrainsDef (mod biomesteam.biomescore) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+      16  GeneDef.exclusionTags
+      14  TagFilter.tags
+       4  BackstoryCategoryFilter.categories
+       4  ScenPart_PlanetLayer.tag
+       2  MemeDef.iconPath
+       2  BackstoryCategoryFilter.categoriesAdulthood
+       2  IssueDef.iconPath

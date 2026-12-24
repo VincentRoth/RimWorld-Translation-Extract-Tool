@@ -1,0 +1,362 @@
+﻿Mod : Biomes! Caverns [biomesteam.biomescaverns]  — version jeu 1.7
+Entrées defs : 3498, Keyed : 18
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Alpha Animals, Alpha Biomes, Alpha Mythology, UI Not Included: Customizable UI Overhaul, Vanilla Brewing Expanded, Vanilla Backgrounds Expanded, Vanilla Helixien Gas Expanded, Vanilla Factions Expanded - Mechanoids, Vanilla Plants Expanded - Mushrooms, Vanilla Fishing Expanded, Medieval Overhaul, Vanilla Furniture Expanded - Architect, Dubs Skylights, Vanilla Expanded Framework, Vanilla Factions Expanded - Insectoids, ReGrowth 2, Vanilla Events Expanded, Vanilla Plants Expanded - More Plants, Biomes! Islands, Vanilla Cooking Expanded
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 8
+Note :   touché : Vanilla Factions Expanded - Empire [oskarpotocki.vfe.empire] (6 def(s), xpath : VFEE_Archcount)
+Note :   touché : The Dead Man's Switch - Expedition [aoba.deadmanswitch.expedition] (4 def(s), xpath : DMSE_BallisticLaunchSite_MapGen)
+Note :   touché : Vanilla Furniture Expanded [vanillaexpanded.vfecore] (1 def(s), xpath : Stone_DarklightCampfire)
+Note :   touché : Dlc collaboration - Void universe [hailuan.voiduniverse] (1 def(s), xpath : UV_WarpedObelisk)
+Note :   touché : [DG]Wall Mounted Function Furniture [wallmounted.functionfurniture] (1 def(s), xpath : WMFF_WallMountedShardBeacon)
+Note :   touché : Cosmic Monoliths [metalocif.cosmicmonoliths] (1 def(s), xpath : WarpedObelisk_CosmicObelisk)
+Note :   touché : Anomaly for Gravship [als.anomalygravship] (1 def(s), xpath : GravShardBeacon)
+Note :   touché : Fortification - Ballistic [aoba.fortification.ballistic] (1 def(s), xpath : DMSE_EarlyLaunchSite_MapGen)
+Note : Defs du mod : 3498 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 103 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
+Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 46 clés defs + 16 Keyed. Couverture des textes extraits : 15/3516 (0 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 3501.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+  2010  PawnKindDef
+  1002  ThingDef
+   128  BodyDef
+    91  HediffDef
+    78  RecipeDef
+    26  TerrainDef
+    24  IncidentDef
+    24  ThoughtDef
+    23  MusicExpanded.TrackDef
+    13  GameConditionDef
+    10  DamageDef
+     9  BiomesCore.PlantSproutIncidentDef
+     6  BiomeDef
+     6  BiomeVariantDef
+     6  ResearchProjectDef
+     6  WorkGiverDef
+     6  SeedsPlease.SeedDef
+     4  RulePackDef
+     4  WeatherDef
+     4  MusicExpanded.ThemeDef
+     2  WorldObjectDef
+     2  TaleDef
+     2  NeedDef
+     2  JobDef
+     2  MemeDef
+     2  PreceptDef
+     2  VBE.BackgroundImageDef
+     1  ToolCapacityDef
+     1  ChemicalDef
+     1  TerrainAffordanceDef
+     1  DesignatorDropdownGroupDef
+
+== Traduction déjà fournie par le mod ==
+  Le mod embarque déjà une traduction (French) : 46 clés defs + 16 Keyed. Couverture des textes extraits : 15/3516 (0 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 3501.
+  Anciennes clés indexées dans la traduction du mod : 4 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
+  Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 42
+    ~ defName
+    ~ ItW_Brightbells.description
+    ~ ItW_Brightbells.label
+    ~ ItW_FillMushroomFermentingBarrel.label
+    ~ ItW_FillMushroomFermentingBarrelJob.reportString
+    ~ ItW_FungiponicsBasin.description
+    ~ ItW_FungiponicsBasin.label
+    ~ ItW_Gleamcap.description
+    ~ ItW_Gleamcap.label
+    ~ ItW_GleamcapSalve.description
+    ~ ItW_GleamcapSalve.label
+    ~ ItW_Glowbulb.description
+    ~ ItW_Glowbulb.label
+    ~ ItW_Greyfields.description
+    ~ ItW_Greyfields.label
+    ~ ItW_HediffGleamcapSmoke.description
+    ~ ItW_HediffGleamcapSmoke.label
+    ~ ItW_MakeMushroomMust.description
+    ~ ItW_MakeMushroomMust.jobString
+    ~ ItW_MakeMushroomMust.label
+    ~ ItW_MushroomFermentingBarrel.description
+    ~ ItW_MushroomFermentingBarrel.label
+    ~ ItW_MushroomMust.description
+    ~ ItW_MushroomMust.label
+    ~ ItW_MushroomWine.description
+    ~ ItW_MushroomWine.label
+    ~ ItW_Mycelium.description
+    ~ ItW_Mycelium.label
+    ~ ItW_RawGlowbulb.description
+    ~ ItW_RawGlowbulb.label
+  Entrées extraites sans traduction dans le mod : 3498 defs, 3 Keyed
+     2010  PawnKindDef  ex: BMT_AaroxisDendoriaLarvae.label
+     1002  ThingDef  ex: BMT_AaroxisDendoriaLarvae.label
+      128  BodyDef  ex: BMT_Bat.label
+       91  HediffDef  ex: BMT_ChemSnailDefense.label
+       78  RecipeDef  ex: BMT_Caverns_MakeGoJuiceFromGlitter1c.label
+       26  TerrainDef  ex: BMT_WoodPlankFloorMushroom.label
+       24  IncidentDef  ex: CaveIn.label
+       24  ThoughtDef  ex: BMT_Thought_PhosphoricLights.stages.mesmerizing_lights.label
+       23  MusicExpanded.TrackDef  ex: BMT_Caverns_Quiet_Finally_ACOUSTIC_MainMenu.label
+       13  GameConditionDef  ex: Earthquake.label
+       10  DamageDef  ex: BMT_Crystalope_SharpBomb.label
+        9  BiomesCore.PlantSproutIncidentDef  ex: BMT_AmbrosyxSprout.label
+        6  BiomeDef  ex: BMT_CrystalCaverns.label
+        6  BiomeVariantDef  ex: BMT_DesertShallows.label
+        6  ResearchProjectDef  ex: BMT_AdvancedFungi.label
+        6  WorkGiverDef  ex: BMT_TakeMushroomWineOutOfFermentingBarrel.label
+        6  SeedsPlease.SeedDef  ex: BMT_BrightbellsSeed.label
+        4  RulePackDef  ex: BMT_FeatureNamer_CavernCommon.rulePack.rulesStrings
+        4  WeatherDef  ex: BMT_Calm.label
+        4  MusicExpanded.ThemeDef  ex: BMT_Caverns_FungalForest.label
+        2  WorldObjectDef  ex: BMT_TravelingDrillPods.label
+        2  TaleDef  ex: BMT_PhosphoricLights_Tale.label
+        2  NeedDef  ex: Chemical_Salve.label
+        2  JobDef  ex: BMT_FillMushroomFermentingBarrelJob.reportString
+        2  MemeDef  ex: BMT_CavernDweller.label
+        2  PreceptDef  ex: BMT_FungusEating_DontCare.label
+        2  VBE.BackgroundImageDef  ex: BMT_Cavern_Splash.label
+        1  ToolCapacityDef  ex: BMT_BloodSuck.label
+        1  ChemicalDef  ex: CoolingSalve.label
+        1  TerrainAffordanceDef  ex: BMT_Crystal.label
+        1  DesignatorDropdownGroupDef  ex: Floor_Totemic_Boards.label
+    Keyed : Caveworld_Flora_Unleashed.TooHot
+    Keyed : BMT_LetterLabelThrumbungusPasses
+    Keyed : BMT_LetterThrumbungusPasses
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/JoyGiverDef[defName="RG_BatheJoyGiver"]/baseChance
+  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_SmartFarming
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_PerspectiveOres
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_MakeCamp
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_WeatherStates
+  ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/Beauty
+  ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/BeautyOutdoors
+  ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_SnowOnWalls
+  ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_Puddles
+  ReGrowth 2/TundraCotton_MO.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Chemfuel_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Component_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ChemfuelMilkable.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ClothChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_LeatherChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MealRetexture.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MetalChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_NoFuelForTorches.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveExostrider.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveHornets.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveJunk.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_SlopDispenser.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_VanillaMineables.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_WoodChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/SetName_Ideology_Buildings.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Schematics.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Biomes! Caverns/MOPatchesForCompat.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  The Dead Man's Switch/DeployableTurret_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/Security_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/BullHound_Mounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/CiviGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsGatling_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsHeavy_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsLight_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsMounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsOneUse_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch - Expedition/GenerationTurrets_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch - Expedition/LongRangeArty_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch - Expedition/Security_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch - Expedition/EarlyTurrets_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch - Expedition/HeavyMortar_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch - Expedition/Weapons_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+
+== Types de def introuvables (DLL absente ?) ==
+  BiomeVariantDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
+  BiomesCore.Defs.AvoidTerrainOnGameStartDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
+  BiomesCore.PlantSproutIncidentDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
+  VanillaPsycastsExpanded.PsycasterPathDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VFEInsectoids.InsectGenelineDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VFEInsectoids.InsectWaveDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_MapIncident (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VSEWW.RewardDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VFECore.ExpandableProjectileDef (mod sarg.magicalmenagerie) : type introuvable, repli sur les champs usuels
+  ItemProcessor.CombinationDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
+  VanillaFurnitureExpanded.ConfigurableSpawnerDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.BiomeTempDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishableTerrainDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+  RimWar.RimWarDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
+  MusicExpanded.ThemeDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
+  MusicExpanded.TrackDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
+  SeedsPlease.SeedDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod sarg.magicalmenagerie) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod sarg.magicalmenagerie) : type introuvable, repli sur les champs usuels
+  Fortified.AerocraftTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.AirDefenseTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.AirDefenseAlertTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.InterceptDebrisProfileDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissilePartCategoryDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissileSizeClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.HoldFireClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.CombatDomainDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.TransferFlightTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoSetDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  VREAndroids.AndroidGeneDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  FactionLanguages.DialectDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  FactionTerritories2.BuildingDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  FactionTerritories2.FactionDispositionDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  Fortified.MissileDoctrineDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
+  Fortified.LaunchFxProfileDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
+  Fortified.MissilePartDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
+  Fortified.MissileBodyDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
+  Fortified.MissileNamerDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoCategoryDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+     114  SubSoundDef.name
+      16  PlantProperties.wildTerrainTags
+      12  AlternateGraphic.texPath
+       4  SkyfallerProperties.shadow
+       4  ThingDef.replaceTags
+       2  MemeDef.iconPath
+       2  WeatherDefExtension.icon
+       1  CompProperties_DigPeriodically.customThingToDig
+       1  CompProperties_DigWhenHungry.customThingsToDig
+       1  BackgroundImageDef.path
+       1  BackgroundImageDef.iconPath
+
+== Avertissements ==
+  ParentName introuvable : VFEC_MosaicsStoneBase (def TerrainDef/VFEC_MosaicsCoral)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_VenomSpit)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackScarab)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackSpelopede)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_StrengthenInsect)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackSpider)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonMammothWorm)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackQueen)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonHive)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonEyeling)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_OcularSprout)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_StrikeEyes)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_EyeEruption)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonOcularOriginator)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonEyelingHorde)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_GreaterOcularSprout)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Slice)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_ClawFrenzy)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_DisablingStrike)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Skewer)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Charge)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_ChargeAndSkewer)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_EmpBlow)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SpinCut)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_LegSkip)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_KO)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_FatalBlow)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_ChemfuelNodules)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Hover)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_FungalSkin)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_WebSlinging)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_LightSustenance)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_AcidSpit)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Laser)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Electrify)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Regeneration)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/VFEI2_AA_BlackHive)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/VFEI2_AA_ArtificialBlackHive)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/VFEI2_BlackInsectoidCocoon)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_DarkLargeGlowPod)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_DarkGlowPodFormation)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_BlackJellyMorpher)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_FreezePod)
+  ParentName introuvable : VFEI2_TurretBase (def ThingDef/AA_BlackDefiler)
+  ParentName introuvable : VFEI2_InsectoidWallBase (def ThingDef/AA_BlackJellyWall)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_FoamBelcher)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_BioMechDisruptor)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_BlackCreeper)
+  ParentName introuvable : VFEI2_ThumperBase (def ThingDef/VFEI2_Thumper_BlackEmpress)
+  ParentName introuvable : VFEI2_PherocoreBase (def ThingDef/VFEI2_PherocoreBlack)
+  ParentName introuvable : VFEI2_BaseInsect (def ThingDef/VFEI2_BlackEmpress)
+  ParentName introuvable : VFEI2_BaseInsect (def ThingDef/VFEI2_BlackQueen)
+  ParentName introuvable : VFEI2_BaseInsect (def ThingDef/VFEI2_BlackSwarmling)
+  ParentName introuvable : LWM_DeepStorage (def ThingDef/VFE_MechanoidLiquidFreezer)
+  ParentName introuvable : DBHMosaicBase (def TerrainDef/DankPyon_DBHMosaicClay)
+  ParentName introuvable : BasedWaterTower (def ThingDef/EEG_WaterTowerS)
+  ParentName introuvable : BasedWaterWell (def ThingDef/EGG_AdvancedWell)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_LogBoiler)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_HotWaterTank)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_BurnPit)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_SewageSepticTank)
+  ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunSynthreadSilk)
+  ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunHyperweaveSilk)
+  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_GreaterVileSpit)
+  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_MechanoidRendingClaws)
+  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_EcholocativeFeedbackLoop)
+  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_PhotosensitiveExoskeleton)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_BrightbellsSeed)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_GleamcapSeed)
+  ParentName introuvable : ExtractSeed (def RecipeDef/BMT_ExtractSeed_Gleamcap)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_ShimmershroomSeed)
+  ParentName introuvable : ExtractSeed (def RecipeDef/BMT_ExtractSeed_Shimmershroom)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_GlowbulbSeed)
+  ParentName introuvable : ExtractSeed (def RecipeDef/BMT_ExtractSeed_Glowbulb)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_GreyfieldsSeed)
+  ParentName introuvable : ExtractSeed (def RecipeDef/BMT_ExtractSeed_Greyfields)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_RoyalBracketSeed)
+  ParentName introuvable : ExtractSeed (def RecipeDef/BMT_ExtractSeed_RoyalBracket)
+  ParentName introuvable : SweetSodaBase (def RecipeDef/BMT_BlendShimmersmoothie)
+  ParentName introuvable : StoneBridgeBase (def TerrainDef/SBridgeDeepCoral)
+  Passes « toutes conditions sauf » limitées à 12 : regrowth.botr.wastelands [non installé] et les suivants non essayés
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base60mmMortarShell_DF)
+  ParentName introuvable : HeavyAmmoBase (def ThingDef/9M311Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_9M311_SAM)
+  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeAmmo_9M311_SAM)
+  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Napalm)
+  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Prometheum)
+  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Bioferrite)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMS_Bullet_GravekeeperStugna_CE)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Gecko_FlameTurret)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Iguana_SubMachineGun)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_SubTurret_127Gatling)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Tarbosaurus_SubMachineGun)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Tarbosaurus_ShotgunGun)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Dozer_KordMG)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/DMS_SyntheticSkin)
+  ParentName introuvable : 5x50mmCaselessBase (def ThingDef/Ammo_5x50mmCaseless_FMJ)
+  ParentName introuvable : 5x50mmCaselessBase (def ThingDef/Ammo_5x50mmCaseless_AP)
+  ParentName introuvable : 5x50mmCaselessBase (def ThingDef/Ammo_5x50mmCaseless_HP)
+  ParentName introuvable : 5x50mmCaselessBase (def ThingDef/Ammo_5x50mmCaseless_Incendiary)
+  ParentName introuvable : 5x50mmCaselessBase (def ThingDef/Ammo_5x50mmCaseless_HE)
+  ParentName introuvable : BaseBulletCE (def ThingDef/DMSE_Base5x50mmCaselessBullet)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_5x50mmCaseless_FMJ)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_5x50mmCaseless_AP)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_5x50mmCaseless_HP)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_5x50mmCaseless_Incendiary)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_5x50mmCaseless_HE)
+  ParentName introuvable : 155mmHowitzerShellBase (def ThingDef/Ammo_155mmHowitzerShell_Cluster)
+  ParentName introuvable : Base155mmHowitzerShell (def ThingDef/Bullet_155mmHowitzerShell_Cluster)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Bullet_Bomblet_I)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Bullet_Bomblet_II)
+  ParentName introuvable : ArtilleryAmmoRecipeBase (def RecipeDef/MakeAmmo_155mmHowitzerShell_Cluster)
+  ParentName introuvable : Base20x102mmNATOBullet (def ThingDef/DMSE_Bullet_20x102mmNATO_AP_HV)
+  ParentName introuvable : Base20x102mmNATOBullet (def ThingDef/DMSE_Bullet_20x102mmNATO_Incendiary_HV)
+  ParentName introuvable : Base20x102mmNATOBullet (def ThingDef/DMSE_Bullet_20x102mmNATO_HE_HV)
+  ParentName introuvable : Base20x102mmNATOBullet (def ThingDef/DMSE_Bullet_20x102mmNATO_Sabot_HV)
+  ParentName introuvable : MediumAmmoBase (def ThingDef/DMSE_Ammo37x250mmFlakBase)
+  ParentName introuvable : BaseBulletCE (def ThingDef/DMSE_Base37x250mmFlakBullet)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeDMSE_Ammo_37x250mmFlak_AP)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeDMSE_Ammo_37x250mmFlak_Incendiary)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeDMSE_Ammo_37x250mmFlak_HE)
+  ParentName introuvable : 762x385mmRCannonShellBase (def ThingDef/DMSE_Ammo_762x385mmRCannonShell_PELE)
+  ParentName introuvable : Base762x385mmRCannonShell (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_PELE_HV)
+  ParentName introuvable : BaseFragment (def ThingDef/DMSE_Fragment_Large)
+  ParentName introuvable : BaseFragment (def ThingDef/DMSE_Fragment_Medium)
+  ParentName introuvable : BaseFragment (def ThingDef/DMSE_Fragment_Small)
+  ParentName introuvable : Base762x385mmRCannonShell (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_HEAT_HV)
+  ParentName introuvable : Base40x365mmBoforsBullet (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_AP_HV)
+  ParentName introuvable : Base762x385mmRCannonShell (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_HE_HV)
+  ParentName introuvable : Base40x365mmBoforsBullet (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_APCR_HV)
+  ParentName introuvable : Base762x385mmRCannonShell (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_EMP_HV)
+  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeDMSE_Ammo_762x385mmRCannonShell_PELE)

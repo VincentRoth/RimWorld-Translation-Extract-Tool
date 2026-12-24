@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>Biomes_NameAquatic->Names/Biomes_Aquatic</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <Biomes_NamerAquatic.rulePack.rulesFiles>
+    <li>Biomes_NameAquatic->Names/Biomes_Aquatic</li>
+  </Biomes_NamerAquatic.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>r_name(p=6)->[NameAnimalUnisex]</li>
+    <li>r_name(p=6)->[Biomes_NameAquatic]</li>
+    <li>r_name->[exoticname]</li>
+    <li>exoticname(p=2)->[AdjectiveBadass]</li>
+    <li>exoticname(p=2)->[PersonBadass]</li>
+    <li>exoticname->[Enemy]</li>
+    <li>exoticname->[ConceptAny]</li>
+    <li>exoticname->[Color]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [NameAnimalUnisex] [Biomes_NameAquatic] [exoticname] [AdjectiveBadass] [PersonBadass] [Enemy] [ConceptAny] [Color] -->
+  <Biomes_NamerAquatic.rulePack.rulesStrings>
+    <li>r_name(p=6)->[NameAnimalUnisex]</li>
+    <li>r_name(p=6)->[Biomes_NameAquatic]</li>
+    <li>r_name->[exoticname]</li>
+    <li>exoticname(p=2)->[AdjectiveBadass]</li>
+    <li>exoticname(p=2)->[PersonBadass]</li>
+    <li>exoticname->[Enemy]</li>
+    <li>exoticname->[ConceptAny]</li>
+    <li>exoticname->[Color]</li>
+  </Biomes_NamerAquatic.rulePack.rulesStrings>
+
+</LanguageData>

@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: condensed sand -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <BMT_SandWall.label>sable condensé</BMT_SandWall.label>
+
+  <!-- EN: A wall of condensed sand. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_SandWall.description>Un mur de sable condensé.</BMT_SandWall.description>
+
+  <!-- EN: soft sand wall -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <BMT_LightSandWall.label>mur de sable meuble</BMT_LightSandWall.label>
+
+  <!-- EN: An relatively weak wall created using soft sand. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_LightSandWall.description>Un mur relativement faible, fait de sable meuble.</BMT_LightSandWall.description>
+
+  <!-- EN: dense sand wall -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <BMT_DenseSandWall.label>mur de sable dense</BMT_DenseSandWall.label>
+
+  <!-- EN: A wall created using compacted sand. It uses more sand but is tougher than its softer version. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_DenseSandWall.description>Un mur fait de sable compacté. Il demande plus de sable, mais il est plus solide que sa version meuble.</BMT_DenseSandWall.description>
+
+  <!-- EN: A block of fine-grained sand. It's coarse, rough, and irritating, and it gets everywhere. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_SandBlock.description>Un bloc de sable à grain fin. C'est grossier, rugueux et irritant, et ça s'infiltre partout.</BMT_SandBlock.description>
+
+  <!-- EN: sandy -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <BMT_SandBlock.stuffProps.stuffAdjective>en sable</BMT_SandBlock.stuffProps.stuffAdjective>
+
+  <!-- EN: sand block -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <BMT_SandBlock.label>bloc de sable</BMT_SandBlock.label>
+
+  <!-- EN: A block of ultra-cold, ultra-dense ice. Its special molecular structure makes it immune to melting. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_IceBlock.description>Un bloc de glace ultrafroide et ultradense. Sa structure moléculaire particulière l'empêche de fondre.</BMT_IceBlock.description>
+
+  <!-- EN: icy -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <BMT_IceBlock.stuffProps.stuffAdjective>en glace</BMT_IceBlock.stuffProps.stuffAdjective>
+
+  <!-- EN: ice block -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <BMT_IceBlock.label>bloc de glace</BMT_IceBlock.label>
+
+  <!-- EN: ice -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~6 car. (EN: 3) max=6 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : metalocif.cosmicmonoliths) : à relire -->
+  <BMT_IceWall.label>glace</BMT_IceWall.label>
+
+  <!-- EN: A wall of ultra-cold, ultra-dense ice. Its special molecular structure makes it immune to melting. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_IceWall.description>Un mur de glace ultrafroide et ultradense. Sa structure moléculaire particulière l'empêche de fondre.</BMT_IceWall.description>
+
+  <!-- EN: constructed ice -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <BMT_IceWallBuildable.label>mur de glace construit</BMT_IceWallBuildable.label>
+
+  <!-- EN: A wall of ultra-cold, ultra-dense ice. Its special molecular structure makes it immune to melting. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_IceWallBuildable.description>Un mur de glace ultrafroide et ultradense. Sa structure moléculaire particulière l'empêche de fondre.</BMT_IceWallBuildable.description>
+
+</LanguageData>

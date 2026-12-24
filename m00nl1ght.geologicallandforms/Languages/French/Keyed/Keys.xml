@@ -1,0 +1,355 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: General -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.aquariums) : à relire -->
+  <GeologicalLandforms.Settings.Tab.General>Général</GeologicalLandforms.Settings.Tab.General>
+
+  <!-- EN: Map Features -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : wcb.landingzone) : à relire -->
+  <GeologicalLandforms.Settings.Tab.Landforms>Caractéristiques de carte</GeologicalLandforms.Settings.Tab.Landforms>
+
+  <!-- EN: Biome Config -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Tab.BiomeConfig>Config. des biomes</GeologicalLandforms.Settings.Tab.BiomeConfig>
+
+  <!-- EN: Biome Variants -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Tab.BiomeVariants>Variantes de biome</GeologicalLandforms.Settings.Tab.BiomeVariants>
+
+  <!-- EN: Debug -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : ogre.ogrestack) : à relire -->
+  <GeologicalLandforms.Settings.Tab.Debug>Débogage</GeologicalLandforms.Settings.Tab.Debug>
+
+  <!-- EN: Max landform search radius on world map -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.MaxLandformSearchRadius>Rayon maximal de recherche de reliefs sur la carte du monde</GeologicalLandforms.Settings.MaxLandformSearchRadius>
+
+  <!-- EN: Animal amount in secluded areas (Island, Fjord, etc.) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.AnimalDensityFactorForSecludedAreas>Quantité d'animaux dans les zones isolées (île, fjord, etc.)</GeologicalLandforms.Settings.AnimalDensityFactorForSecludedAreas>
+
+  <!-- EN: Enable cell finder optimizations -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.EnableCellFinderOptimization>Activer les optimisations de la recherche de cellules</GeologicalLandforms.Settings.EnableCellFinderOptimization>
+
+  <!-- EN: Show content source labels for map features -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~58 car. (EN: 43) max=58 -->
+  <GeologicalLandforms.Settings.ShowTileMutatorContentSourceLabel>Afficher l'origine du contenu pour les caractéristiques de carte</GeologicalLandforms.Settings.ShowTileMutatorContentSourceLabel>
+
+  <!-- EN: Scale landforms with map size -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.EnableLandformScaling>Adapter les reliefs à la taille de la carte</GeologicalLandforms.Settings.EnableLandformScaling>
+
+  <!-- EN: Enable experimental landforms -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.EnableExperimentalLandforms>Activer les reliefs expérimentaux</GeologicalLandforms.Settings.EnableExperimentalLandforms>
+
+  <!-- EN: Enable god mode (allows placing landforms manually) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.EnableGodMode>Activer le mode dieu (permet de placer des reliefs à la main)</GeologicalLandforms.Settings.EnableGodMode>
+
+  <!-- EN: Open landform editor -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.OpenEditor>Ouvrir l'éditeur de reliefs</GeologicalLandforms.Settings.OpenEditor>
+
+  <!-- EN: Reset everything to default -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.ResetAll>Tout réinitialiser</GeologicalLandforms.Settings.ResetAll>
+
+  <!-- EN: Open custom landform data directory -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.OpenDataDir>Ouvrir le dossier des reliefs personnalisés</GeologicalLandforms.Settings.OpenDataDir>
+
+  <!-- EN: Are you sure you want to fully reset the settings for this mod, including all landform configs? This will also unrecoverably delete ALL custom landforms you created! -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <GeologicalLandforms.Settings.ConfirmResetAll>Voulez-vous vraiment réinitialiser entièrement les paramètres de ce mod, y compris la configuration de tous les reliefs ? TOUS les reliefs personnalisés que vous avez créés seront aussi supprimés, sans récupération possible !</GeologicalLandforms.Settings.ConfirmResetAll>
+
+  <!-- EN: custom -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landforms.Custom>personnalisé</GeologicalLandforms.Settings.Landforms.Custom>
+
+  <!-- EN: experimental -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landforms.Experimental>expérimental</GeologicalLandforms.Settings.Landforms.Experimental>
+
+  <!-- EN: provided by mod {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <GeologicalLandforms.Settings.Landforms.DefinedInMod>fourni par le mod {0}</GeologicalLandforms.Settings.Landforms.DefinedInMod>
+
+  <!-- EN: misconfigured with 0 commonness -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landforms.ZeroCommonness>mal configuré, avec une fréquence de 0</GeologicalLandforms.Settings.Landforms.ZeroCommonness>
+
+  <!-- EN: replaces vanilla cliff -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landforms.ReplacesVanillaCliff>remplace la falaise du jeu de base</GeologicalLandforms.Settings.Landforms.ReplacesVanillaCliff>
+
+  <!-- EN: replaces vanilla coast -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landforms.ReplacesVanillaCoast>remplace la côte du jeu de base</GeologicalLandforms.Settings.Landforms.ReplacesVanillaCoast>
+
+  <!-- EN: replaces vanilla river -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Landforms.ReplacesVanillaRiver>remplace la rivière du jeu de base</GeologicalLandforms.Settings.Landforms.ReplacesVanillaRiver>
+
+  <!-- EN: replaces the {1} "{0}" map feature -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {1} {0} -->
+  <GeologicalLandforms.Settings.Landforms.ReplacesMutator>remplace la caractéristique de carte « {0} » de {1}</GeologicalLandforms.Settings.Landforms.ReplacesMutator>
+
+  <!-- EN: obsolete due to the "{0}" map feature from {1} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <GeologicalLandforms.Settings.Landforms.MadeObsoleteByMutator>obsolète en raison de la caractéristique de carte « {0} » de {1}</GeologicalLandforms.Settings.Landforms.MadeObsoleteByMutator>
+
+  <!-- EN: Configure for each biome whether landforms (LF) and multi-biome features (MB) can appear there: -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~126 car. (EN: 95) max=126 -->
+  <GeologicalLandforms.Settings.BiomeConfig.Header>Indiquez pour chaque biome si des reliefs (LF) et des éléments à plusieurs biomes (MB) peuvent y apparaître :</GeologicalLandforms.Settings.BiomeConfig.Header>
+
+  <!-- EN: preconfigured by author -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.BiomeConfig.ExcludedByAuthor>préconfiguré par l'auteur</GeologicalLandforms.Settings.BiomeConfig.ExcludedByAuthor>
+
+  <!-- EN: Geological Landforms -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <GeologicalLandforms.Settings.Landforms.Subheader.GeologicalLandforms>Geological Landforms</GeologicalLandforms.Settings.Landforms.Subheader.GeologicalLandforms>
+
+  <!-- EN: Note: The "{0}" landform (which you have just enabled) conflicts with the {2} map feature "{1}" - therefore this {2} map feature has been automatically set to disabled. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} {2} {1} -->
+  <GeologicalLandforms.Settings.Landforms.ExclusionToLandform>Remarque : le relief « {0} », que vous venez d'activer, est en conflit avec la caractéristique de carte « {1} » de {2}. Celle-ci a donc été désactivée automatiquement.</GeologicalLandforms.Settings.Landforms.ExclusionToLandform>
+
+  <!-- EN: Note: The {2} map feature "{1}" (which you have just enabled) conflicts with the "{0}" landform - therefore the "{0}" landform has been automatically set to disabled. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {2} {1} {0} -->
+  <GeologicalLandforms.Settings.Landforms.ExclusionToMutator>Remarque : la caractéristique de carte « {1} » de {2}, que vous venez d'activer, est en conflit avec le relief « {0} ». Celui-ci a donc été désactivé automatiquement.</GeologicalLandforms.Settings.Landforms.ExclusionToMutator>
+
+  <!-- EN: Show advanced debug info -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.ShowWorldTileDebugInfo>Afficher les infos de débogage avancées</GeologicalLandforms.Settings.Debug.ShowWorldTileDebugInfo>
+
+  <!-- EN: Use unidirectional biome transition algorithm (experimental) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.UnidirectionalBiomeTransitions>Utiliser l'algorithme de transition de biomes unidirectionnel (expérimental)</GeologicalLandforms.Settings.Debug.UnidirectionalBiomeTransitions>
+
+  <!-- EN: Disable biome transition post-processing -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.DisableBiomeTransitionPostProcessing>Désactiver le post-traitement des transitions de biomes</GeologicalLandforms.Settings.Debug.DisableBiomeTransitionPostProcessing>
+
+  <!-- EN: Biome grid enabled (on current map) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.BiomeGridEnabledForCurrentMap>Grille de biomes activée (sur la carte actuelle)</GeologicalLandforms.Settings.Debug.BiomeGridEnabledForCurrentMap>
+
+  <!-- EN: Ignore world tile requirements (unsafe) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.IgnoreWorldTileReqInGodMode>Ignorer les conditions des tuiles du monde (risqué)</GeologicalLandforms.Settings.Debug.IgnoreWorldTileReqInGodMode>
+
+  <!-- EN: Replace all stone on current map -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.ReplaceStoneOnCurrentMap>Remplacer toute la pierre sur la carte actuelle</GeologicalLandforms.Settings.Debug.ReplaceStoneOnCurrentMap>
+
+  <!-- EN: Set terrain in area -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.SetTerrainInArea>Définir le terrain dans la zone</GeologicalLandforms.Settings.Debug.SetTerrainInArea>
+
+  <!-- EN: Refresh all world tiles -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.RefreshWorldTileData>Actualiser toutes les tuiles du monde</GeologicalLandforms.Settings.Debug.RefreshWorldTileData>
+
+  <!-- EN: Refresh all world tiles (forced) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.RefreshWorldTileDataForced>Actualiser toutes les tuiles du monde (forcé)</GeologicalLandforms.Settings.Debug.RefreshWorldTileDataForced>
+
+  <!-- EN: Biome grid entries -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <GeologicalLandforms.Settings.Debug.BiomeGridEntriesHeader>Entrées de la grille de biomes</GeologicalLandforms.Settings.Debug.BiomeGridEntriesHeader>
+
+  <!-- EN: Total capacity of plant ecosystem -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.WholeMapDesiredPlants>Capacité totale de l'écosystème végétal</GeologicalLandforms.Settings.Debug.WholeMapDesiredPlants>
+
+  <!-- EN: Open ground factor -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.OpenGroundFactor>Facteur de terrain dégagé</GeologicalLandforms.Settings.Debug.OpenGroundFactor>
+
+  <!-- EN: Animal density factor -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.AnimalDensityFactor>Facteur de densité animale</GeologicalLandforms.Settings.Debug.AnimalDensityFactor>
+
+  <!-- EN: Override dev quick test map generation -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.DevQuickTestOverrideEnabled>Remplacer la génération de carte du test rapide (dev)</GeologicalLandforms.Settings.Debug.DevQuickTestOverrideEnabled>
+
+  <!-- EN: Dev quick test landform -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.DevQuickTestOverrideLandform>Relief du test rapide (dev)</GeologicalLandforms.Settings.Debug.DevQuickTestOverrideLandform>
+
+  <!-- EN: Dev quick test biome -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.DevQuickTestOverrideBiome>Biome du test rapide (dev)</GeologicalLandforms.Settings.Debug.DevQuickTestOverrideBiome>
+
+  <!-- EN: Dev quick test map size -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.DevQuickTestOverrideMapSize>Taille de carte du test rapide (dev)</GeologicalLandforms.Settings.Debug.DevQuickTestOverrideMapSize>
+
+  <!-- EN: + -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : uranv.betterfilter) : à relire -->
+  <GeologicalLandforms.Settings.Debug.BiomeGridEntryAddShort>+</GeologicalLandforms.Settings.Debug.BiomeGridEntryAddShort>
+
+  <!-- EN: - -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : uranv.betterfilter) : à relire -->
+  <GeologicalLandforms.Settings.Debug.BiomeGridEntryRemoveShort>-</GeologicalLandforms.Settings.Debug.BiomeGridEntryRemoveShort>
+
+  <!-- EN: E -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : cain.mapexpander) : à relire -->
+  <GeologicalLandforms.Settings.Debug.BiomeGridEntryExportToAreasShort>E</GeologicalLandforms.Settings.Debug.BiomeGridEntryExportToAreasShort>
+
+  <!-- EN: B -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : imranfish.xmlextensions) : à relire -->
+  <GeologicalLandforms.Settings.Debug.BiomeGridEntrySetBaseShort>B</GeologicalLandforms.Settings.Debug.BiomeGridEntrySetBaseShort>
+
+  <!-- EN: I -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.BiomeGridEntryInfoShort>I</GeologicalLandforms.Settings.Debug.BiomeGridEntryInfoShort>
+
+  <!-- EN: V+ -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.BiomeGridEntryAddVariantShort>V+</GeologicalLandforms.Settings.Debug.BiomeGridEntryAddVariantShort>
+
+  <!-- EN: V- -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.BiomeGridEntryRemoveVariantShort>V-</GeologicalLandforms.Settings.Debug.BiomeGridEntryRemoveVariantShort>
+
+  <!-- EN: S -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.BiomeGridEntrySetFromAreaShort>S</GeologicalLandforms.Settings.Debug.BiomeGridEntrySetFromAreaShort>
+
+  <!-- EN: R -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : imranfish.xmlextensions) : à relire -->
+  <GeologicalLandforms.Settings.Debug.BiomeGridEntryRegenerateAllShort>R</GeologicalLandforms.Settings.Debug.BiomeGridEntryRegenerateAllShort>
+
+  <!-- EN: Add entry -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.BiomeGridEntryAdd>Ajouter une entrée</GeologicalLandforms.Settings.Debug.BiomeGridEntryAdd>
+
+  <!-- EN: Remove entry -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.BiomeGridEntryRemove>Retirer l'entrée</GeologicalLandforms.Settings.Debug.BiomeGridEntryRemove>
+
+  <!-- EN: Export all entries to Map Areas -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.BiomeGridEntryExportToAreas>Exporter toutes les entrées vers des zones de la carte</GeologicalLandforms.Settings.Debug.BiomeGridEntryExportToAreas>
+
+  <!-- EN: Set base biome -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.BiomeGridEntrySetBase>Définir le biome de base</GeologicalLandforms.Settings.Debug.BiomeGridEntrySetBase>
+
+  <!-- EN: Show details -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.BiomeGridEntryInfo>Afficher les détails</GeologicalLandforms.Settings.Debug.BiomeGridEntryInfo>
+
+  <!-- EN: Add variant -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.BiomeGridEntryAddVariant>Ajouter une variante</GeologicalLandforms.Settings.Debug.BiomeGridEntryAddVariant>
+
+  <!-- EN: Remove variant -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.BiomeGridEntryRemoveVariant>Retirer une variante</GeologicalLandforms.Settings.Debug.BiomeGridEntryRemoveVariant>
+
+  <!-- EN: Set cells from Map Area -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.BiomeGridEntrySetFromArea>Définir les cellules d'après une zone de la carte</GeologicalLandforms.Settings.Debug.BiomeGridEntrySetFromArea>
+
+  <!-- EN: Regenerate from world tile -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.BiomeGridEntryRegenerateAll>Régénérer d'après la tuile du monde</GeologicalLandforms.Settings.Debug.BiomeGridEntryRegenerateAll>
+
+  <!-- EN: Plant commonalities -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.BiomeGridDetails.PotentialPlants>Fréquences des plantes</GeologicalLandforms.Settings.Debug.BiomeGridDetails.PotentialPlants>
+
+  <!-- EN: Animal commonalities -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GeologicalLandforms.Settings.Debug.BiomeGridDetails.PotentialAnimals>Fréquences des animaux</GeologicalLandforms.Settings.Debug.BiomeGridDetails.PotentialAnimals>
+
+  <!-- EN: Topology -->
+  <GeologicalLandforms.WorldMap.Topology>Topologie</GeologicalLandforms.WorldMap.Topology>
+
+  <!-- EN: Topology direction -->
+  <GeologicalLandforms.WorldMap.TopologyDirection>Direction de la topologie</GeologicalLandforms.WorldMap.TopologyDirection>
+
+  <!-- EN: Swampiness -->
+  <!-- Auto (mémoire de traduction, autre mod : wcb.landingzone) : à relire -->
+  <GeologicalLandforms.WorldMap.Swampiness>Caractère marécageux</GeologicalLandforms.WorldMap.Swampiness>
+
+  <!-- EN: River width -->
+  <GeologicalLandforms.WorldMap.RiverWidth>Largeur de la rivière</GeologicalLandforms.WorldMap.RiverWidth>
+
+  <!-- EN: River angle -->
+  <GeologicalLandforms.WorldMap.RiverAngle>Angle de la rivière</GeologicalLandforms.WorldMap.RiverAngle>
+
+  <!-- EN: Main road multiplier -->
+  <GeologicalLandforms.WorldMap.MainRoadMultiplier>Multiplicateur de la route principale</GeologicalLandforms.WorldMap.MainRoadMultiplier>
+
+  <!-- EN: Main road angle -->
+  <GeologicalLandforms.WorldMap.MainRoadAngle>Angle de la route principale</GeologicalLandforms.WorldMap.MainRoadAngle>
+
+  <!-- EN: Depth in cave system -->
+  <GeologicalLandforms.WorldMap.DepthInCaveSystem>Profondeur dans le réseau de grottes</GeologicalLandforms.WorldMap.DepthInCaveSystem>
+
+  <!-- EN: biome transition -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <GeologicalLandforms.WorldMap.FeatureLabelBiomeTransition>transition de biomes</GeologicalLandforms.WorldMap.FeatureLabelBiomeTransition>
+
+  <!-- EN: Biomes from adjacent tiles cover some parts of this world tile. -->
+  <!-- Contexte: Description / infobulle -->
+  <GeologicalLandforms.WorldMap.FeatureDescriptionBiomeTransition>Les biomes des tuiles adjacentes couvrent certaines parties de cette tuile du monde.</GeologicalLandforms.WorldMap.FeatureDescriptionBiomeTransition>
+
+  <!-- EN: A landform added by the {0} mod. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <GeologicalLandforms.WorldMap.FeatureDescriptionLandform>Un relief ajouté par le mod {0}.</GeologicalLandforms.WorldMap.FeatureDescriptionLandform>
+
+  <!-- EN: Search for map feature nearby -->
+  <GeologicalLandforms.WorldMap.FindLandform>Chercher une caractéristique de carte à proximité</GeologicalLandforms.WorldMap.FindLandform>
+
+  <!-- EN: (Landform) -->
+  <GeologicalLandforms.WorldMap.FindLandformPrefix>(Relief)</GeologicalLandforms.WorldMap.FindLandformPrefix>
+
+  <!-- EN: (Landform) Any -->
+  <GeologicalLandforms.WorldMap.FindLandformAny>(Relief) N'importe lequel</GeologicalLandforms.WorldMap.FindLandformAny>
+
+  <!-- EN: (Landform) Any (POI) -->
+  <GeologicalLandforms.WorldMap.FindLandformAnyPOI>(Relief) N'importe lequel (POI)</GeologicalLandforms.WorldMap.FindLandformAnyPOI>
+
+  <!-- EN: Found {0} map feature {1} tiles away -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <GeologicalLandforms.WorldMap.FindLandformSuccess>Caractéristique de carte trouvée : {0}, à {1} tuiles</GeologicalLandforms.WorldMap.FindLandformSuccess>
+
+  <!-- EN: Could not find any {0} map feature within {1} tiles (max distance can be changed in mod settings) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <GeologicalLandforms.WorldMap.FindLandformFail>Aucune caractéristique de carte « {0} » trouvée à moins de {1} tuiles (la distance maximale peut être changée dans les paramètres du mod)</GeologicalLandforms.WorldMap.FindLandformFail>
+
+  <!-- EN: Set landform override (god mode) -->
+  <GeologicalLandforms.WorldMap.SetLandform>Imposer un relief (mode dieu)</GeologicalLandforms.WorldMap.SetLandform>
+
+  <!-- EN: Auto -->
+  <!-- Auto (mémoire de traduction, autre mod : tgbm.vve.secondary.weapons) : à relire -->
+  <GeologicalLandforms.WorldMap.SetLandformAuto>Auto</GeologicalLandforms.WorldMap.SetLandformAuto>
+
+</LanguageData>

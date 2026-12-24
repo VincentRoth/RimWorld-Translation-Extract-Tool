@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>name(p=5)->[mush_word]</li>
+    <li>name(p=1)->[mush_syl]</li>
+    <li>name(p=7)->[mush_syl][mush_syl]</li>
+    <li>name(p=5)->[mush_syl][mush_syl][mush_syl]</li>
+    <li>name(p=3)->[mush_syl][mush_syl][mush_syl][mush_syl]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [mush_word] [mush_syl] -->
+  <BMT_NamerMushkin.rulePack.rulesStrings>
+    <li>name(p=5)->[mush_word]</li>
+    <li>name(p=1)->[mush_syl]</li>
+    <li>name(p=7)->[mush_syl][mush_syl]</li>
+    <li>name(p=5)->[mush_syl][mush_syl][mush_syl]</li>
+    <li>name(p=3)->[mush_syl][mush_syl][mush_syl][mush_syl]</li>
+  </BMT_NamerMushkin.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>mush_syl->Names/Mushkin_Syllables</li>
+    <li>mush_word->Names/Mushroom_Words</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <BMT_NamerMushkin.rulePack.rulesFiles>
+    <li>mush_syl->Names/Mushkin_Syllables</li>
+    <li>mush_word->Names/Mushroom_Words</li>
+  </BMT_NamerMushkin.rulePack.rulesFiles>
+
+</LanguageData>

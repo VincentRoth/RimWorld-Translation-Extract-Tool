@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: bioluminescent tide -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <GlowTide.label>marée bioluminescente</GlowTide.label>
+
+  <!-- EN: 
+    <li>tale_noun->the time an eerie tide washed over [PAWN_nameDef]'s [Community]</li>
+    <li>tale_noun->the time [PAWN_nameDef]'s [Community] was surrounded by glowing plankton</li>
+    <li>tale_noun->the time the water around [PAWN_nameDef]'s [Community] was filled with bioluminescence</li>
+    <li>tale_noun->[PAWN_nameDef]'s [Community] illuminated by soft organic light</li>
+    <li>image->the water illuminated in [Color]s [circumstance_phrase]</li>
+    <li>image->a tide of [Color] lights [circumstance_phrase]</li>
+    <li>image->dancing [Color] lights [circumstance_group]</li>
+    <li>image->an entrancing pattern of lights [circumstance_phrase]</li>
+    <li>circumstance_phrase->next to a [TerrainFeature]</li>
+    <li>circumstance_phrase->surrounding a [TerrainFeature]</li>
+    <li>circumstance_phrase->illuminating a [TerrainFeature]</li>
+    <li>circumstance_phrase->floating next to a [Community]</li>
+    <li>circumstance_phrase->filling the water next to a [Community]</li>
+    <li>circumstance_phrase->with a [AdjectiveFriendly] expression</li>
+    <li>desc_sentence->Nearby, [PAWN_nameDef] plays [Game] with a [AdjectiveFriendly] look.</li>
+    <li>desc_sentence->[PAWN_nameDef] watches with awe on [PAWN_possessive] face.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [PersonJob]s watch from the shore.</li>
+    <li>desc_sentence->[PAWN_nameDef] sits near a [TerrainFeature], gazing at the ocean.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal]s swim peacefully.</li>
+    <li>desc_sentence->There is no [Enemy] in sight.</li>
+    <li>desc_sentence->The moon rises over a [TerrainFeature].</li>
+    <li>action->gazing in amazement</li>
+   -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [Community] [Color] [circumstance_phrase] [circumstance_group] [TerrainFeature] [AdjectiveFriendly] [Game] [PAWN_possessive] [Quantity_adjphrase] [PersonJob] [Animal] [Enemy] -->
+  <GlowTide.rulePack.rulesStrings>
+    <li>tale_noun->le jour où une étrange marée a baigné la communauté de [PAWN_nameDef]</li>
+    <li>tale_noun->le jour où un plancton luisant a entouré la communauté de [PAWN_nameDef]</li>
+    <li>tale_noun->le jour où l'eau autour de la communauté de [PAWN_nameDef] s'est emplie de bioluminescence</li>
+    <li>tale_noun->la communauté de [PAWN_nameDef] baignée d'une douce lumière organique</li>
+    <li>image->l'eau illuminée de [Color] [circumstance_phrase]</li>
+    <li>image->une marée de lueurs, du [Color], [circumstance_phrase]</li>
+    <li>image->des lueurs dansantes, du [Color], [circumstance_group]</li>
+    <li>image->un motif de lumières envoûtant [circumstance_phrase]</li>
+    <li>circumstance_phrase->près de [TerrainFeature]</li>
+    <li>circumstance_phrase->autour de [TerrainFeature]</li>
+    <li>circumstance_phrase->éclairant [TerrainFeature]</li>
+    <li>circumstance_phrase->flottant près du rivage</li>
+    <li>circumstance_phrase->emplissant l'eau près du rivage</li>
+    <li>circumstance_phrase->sous des regards émerveillés</li>
+    <li>desc_sentence->À proximité, [PAWN_nameDef] joue dans l'eau.</li>
+    <li>desc_sentence->[PAWN_nameDef] regarde, l'émerveillement sur le visage.</li>
+    <li>desc_sentence->Une foule observe depuis le rivage.</li>
+    <li>desc_sentence->[PAWN_nameDef] contemple l'océan, près de [TerrainFeature].</li>
+    <li>desc_sentence->Des animaux nagent paisiblement.</li>
+    <li>desc_sentence->Aucun ennemi en vue.</li>
+    <li>desc_sentence->La lune se lève sur [TerrainFeature].</li>
+    <li>action->contemplant la scène avec stupeur</li>
+  </GlowTide.rulePack.rulesStrings>
+
+</LanguageData>

@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: tox-sheep wool -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <BMT_ToxWoolSheep.label>toxilaine</BMT_ToxWoolSheep.label>
+
+  <!-- EN: Tox-sheep's wool. It provides good insulation and protects against environmental toxins. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_ToxWoolSheep.description>La laine d'un mouton à toxilaine. Elle isole bien et protège contre les toxines environnementales.</BMT_ToxWoolSheep.description>
+
+  <!-- EN: tox-sheep wool -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <BMT_ToxWoolSheep.stuffProps.stuffAdjective>toxilaine</BMT_ToxWoolSheep.stuffProps.stuffAdjective>
+
+  <!-- EN: tox wood -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <BMT_Toxwood.label>toxibois</BMT_Toxwood.label>
+
+  <!-- EN: Wood from trees or other fibrous plants that live in polluted areas. Useful for building structures and weapons. It is a good fuel for campfires and generators, and can be refined into chemfuel. In a pinch, a piece of wood can be used as a weapon or a leg. Due to its poor quality, anything made from it will be of lesser quality. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_Toxwood.description>Le bois d'arbres ou d'autres plantes fibreuses vivant dans des zones polluées. Utile pour construire des structures et des armes. C'est un bon combustible pour les feux de camp et les générateurs, et il peut être raffiné en chemfuel. Au besoin, un morceau de bois peut servir d'arme ou de jambe. En raison de sa piètre qualité, tout ce que l'on en fait est de moindre qualité.</BMT_Toxwood.description>
+
+  <!-- EN: tox-wooden -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <BMT_Toxwood.stuffProps.stuffAdjective>en toxibois</BMT_Toxwood.stuffProps.stuffAdjective>
+
+  <!-- EN: log -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <!-- Auto (officiel) : à relire -->
+  <BMT_Toxwood.tools.log.label>bûche</BMT_Toxwood.tools.log.label>
+
+  <!-- EN: regal milk -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : van.beasts) : à relire -->
+  <BMT_RegalMilk.label>lait royal</BMT_RegalMilk.label>
+
+  <!-- EN: Regal milk from the hideous maligoat. It is delightfully delicious when eaten raw. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BMT_RegalMilk.description>Le lait royal de la hideuse malichèvre. Cru, il est divinement bon.</BMT_RegalMilk.description>
+
+</LanguageData>

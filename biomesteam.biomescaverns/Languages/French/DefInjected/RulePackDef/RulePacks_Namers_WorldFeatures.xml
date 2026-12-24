@@ -1,0 +1,281 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_name(p=20)->[place_name] [biome_terrain_word]</li>
+    <li>r_name(p=10)->[place_name] [terrain_word]</li>
+    <li>r_name(p=2)->[story_name] [biome_terrain_word]</li>
+    <li>r_name->[story_name] [terrain_word]</li>
+    <li>place_name(p=8)->[PlaceOutlander]</li>
+    <li>place_name(p=6)->[WordTribal]</li>
+    <li>place_name(p=4)->[biome_item_word]</li>
+    <li>place_name->[item_word]</li>
+    <li>story_name(p=20)->[story_subject]'s [story_result]</li>
+    <li>story_name(p=10)->[story_subject]'s [biome_item_word]</li>
+    <li>story_name(p=3)->[story_subject]'s [item_word]</li>
+    <li>story_name(p=2)->[story_subject]'s [BodyPart]</li>
+    <li>story_name->[story_subject]'s [Gore]</li>
+    <li>story_subject(p=5)->[NamePerson]</li>
+    <li>story_subject->[WordTribal]</li>
+    <li>story_subject->[PlaceOutlander]</li>
+    <li>item_word->bloodrop moth</li>
+    <li>item_word->crystal crab</li>
+    <li>item_word->dripstone</li>
+    <li>item_word->hive</li>
+    <li>item_word->megascarab</li>
+    <li>item_word->megaspider</li>
+    <li>item_word->mycelium</li>
+    <li>item_word->pillbug</li>
+    <li>item_word->spelopede</li>
+    <li>item_word->stalactite</li>
+    <li>item_word->stalagmite</li>
+    <li>story_result(p=7)->bane</li>
+    <li>story_result->achievement</li>
+    <li>story_result->arrogance</li>
+    <li>story_result->bluff</li>
+    <li>story_result->bounty</li>
+    <li>story_result->cataclysm</li>
+    <li>story_result->collapse</li>
+    <li>story_result->conceit</li>
+    <li>story_result->debt</li>
+    <li>story_result->deception</li>
+    <li>story_result->delight</li>
+    <li>story_result->delusion</li>
+    <li>story_result->destruction</li>
+    <li>story_result->downfall</li>
+    <li>story_result->end</li>
+    <li>story_result->facade</li>
+    <li>story_result->fault</li>
+    <li>story_result->finale</li>
+    <li>story_result->folly</li>
+    <li>story_result->fraud</li>
+    <li>story_result->honor</li>
+    <li>story_result->jackpot</li>
+    <li>story_result->jewel</li>
+    <li>story_result->joy</li>
+    <li>story_result->loss</li>
+    <li>story_result->lunacy</li>
+    <li>story_result->misstep</li>
+    <li>story_result->mistake</li>
+    <li>story_result->pride</li>
+    <li>story_result->prize</li>
+    <li>story_result->retirement</li>
+    <li>story_result->ruin</li>
+    <li>story_result->ruination</li>
+    <li>story_result->ruse</li>
+    <li>story_result->stand</li>
+    <li>story_result->trophy</li>
+    <li>story_result->undoing</li>
+    <li>story_result->vice</li>
+    <li>story_result->wonder</li>
+    <li>terrain_word->abyss</li>
+    <li>terrain_word->caves</li>
+    <li>terrain_word->caverns</li>
+    <li>terrain_word->chasm</li>
+    <li>terrain_word->cleft</li>
+    <li>terrain_word->darkness</li>
+    <li>terrain_word->depths</li>
+    <li>terrain_word->halls</li>
+    <li>terrain_word->hollows</li>
+    <li>terrain_word->labyrinth</li>
+    <li>terrain_word->network</li>
+    <li>terrain_word->rift</li>
+    <li>terrain_word->tunnels</li>
+    <li>terrain_word->underworld</li>
+    <li>terrain_word->void</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [place_name] [biome_terrain_word] [terrain_word] [story_name] [PlaceOutlander] [WordTribal] [biome_item_word] [item_word] [story_subject] [story_result] [BodyPart] [Gore] [NamePerson] -->
+  <BMT_FeatureNamer_CavernCommon.rulePack.rulesStrings>
+    <li>r_name(p=20)->[biome_terrain_word] [place_name]</li>
+    <li>r_name(p=10)->[terrain_word] [place_name]</li>
+    <li>r_name(p=2)->[biome_terrain_word] [story_name]</li>
+    <li>r_name->[terrain_word] [story_name]</li>
+    <li>place_name(p=8)->de [PlaceOutlander]</li>
+    <li>place_name(p=6)->de [WordTribal]</li>
+    <li>place_name(p=4)->[biome_item_word]</li>
+    <li>place_name->[item_word]</li>
+    <li>story_name(p=20)->[story_result] de [story_subject]</li>
+    <li>story_name(p=10)->[biome_item_word] de [story_subject]</li>
+    <li>story_name(p=3)->[item_word] de [story_subject]</li>
+    <li>story_name(p=2)->de [story_subject]</li>
+    <li>story_name->des ossements de [story_subject]</li>
+    <li>story_subject(p=5)->[NamePerson]</li>
+    <li>story_subject->[WordTribal]</li>
+    <li>story_subject->[PlaceOutlander]</li>
+    <li>item_word->aux phalènes</li>
+    <li>item_word->aux crabes de cristal</li>
+    <li>item_word->aux concrétions</li>
+    <li>item_word->au nid</li>
+    <li>item_word->aux mégascarabées</li>
+    <li>item_word->aux méga-araignées</li>
+    <li>item_word->au mycélium</li>
+    <li>item_word->aux cloportes</li>
+    <li>item_word->aux spélopèdes</li>
+    <li>item_word->aux stalactites</li>
+    <li>item_word->aux stalagmites</li>
+    <li>story_result(p=7)->du fléau</li>
+    <li>story_result->de l'exploit</li>
+    <li>story_result->de l'arrogance</li>
+    <li>story_result->du bluff</li>
+    <li>story_result->de la prime</li>
+    <li>story_result->du cataclysme</li>
+    <li>story_result->de l'effondrement</li>
+    <li>story_result->de la vanité</li>
+    <li>story_result->de la dette</li>
+    <li>story_result->de la tromperie</li>
+    <li>story_result->du délice</li>
+    <li>story_result->du délire</li>
+    <li>story_result->de la destruction</li>
+    <li>story_result->de la déchéance</li>
+    <li>story_result->de la fin</li>
+    <li>story_result->de la façade</li>
+    <li>story_result->de la faute</li>
+    <li>story_result->du final</li>
+    <li>story_result->de la folie</li>
+    <li>story_result->de l'imposture</li>
+    <li>story_result->de l'honneur</li>
+    <li>story_result->du gros lot</li>
+    <li>story_result->du joyau</li>
+    <li>story_result->de la joie</li>
+    <li>story_result->de la perte</li>
+    <li>story_result->de la démence</li>
+    <li>story_result->du faux pas</li>
+    <li>story_result->de l'erreur</li>
+    <li>story_result->de l'orgueil</li>
+    <li>story_result->du prix</li>
+    <li>story_result->de la retraite</li>
+    <li>story_result->de la ruine</li>
+    <li>story_result->du naufrage</li>
+    <li>story_result->de la ruse</li>
+    <li>story_result->de la résistance</li>
+    <li>story_result->du trophée</li>
+    <li>story_result->de la perdition</li>
+    <li>story_result->du vice</li>
+    <li>story_result->de la merveille</li>
+    <li>terrain_word->abîme</li>
+    <li>terrain_word->grottes</li>
+    <li>terrain_word->cavernes</li>
+    <li>terrain_word->gouffre</li>
+    <li>terrain_word->crevasse</li>
+    <li>terrain_word->ténèbres</li>
+    <li>terrain_word->profondeurs</li>
+    <li>terrain_word->salles</li>
+    <li>terrain_word->cavités</li>
+    <li>terrain_word->labyrinthe</li>
+    <li>terrain_word->réseau</li>
+    <li>terrain_word->faille</li>
+    <li>terrain_word->tunnels</li>
+    <li>terrain_word->monde souterrain</li>
+    <li>terrain_word->néant</li>
+  </BMT_FeatureNamer_CavernCommon.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>biome_item_word(p=6)->crystal</li>
+    <li>biome_item_word->crystalcap</li>
+    <li>biome_item_word->crystalope</li>
+    <li>biome_item_word->crystal beetle</li>
+    <li>biome_item_word->crystal mantis</li>
+    <li>biome_item_word->facet moth</li>
+    <li>biome_item_word->glowslug</li>
+    <li>biome_item_word->glowsnail</li>
+    <li>biome_item_word->jewelbug</li>
+    <li>biome_terrain_word->cluster</li>
+    <li>biome_terrain_word->dazzle</li>
+    <li>biome_terrain_word->geode</li>
+    <li>biome_terrain_word->glitter</li>
+    <li>biome_terrain_word->glow</li>
+    <li>biome_terrain_word->iridescence</li>
+    <li>biome_terrain_word->luminescence</li>
+    <li>story_result(p=20)->purple lung</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <BMT_FeatureNamer_CrystalCaverns.rulePack.rulesStrings>
+    <li>biome_item_word(p=6)->aux cristaux</li>
+    <li>biome_item_word->aux chapeaux-cristal</li>
+    <li>biome_item_word->aux crystalopes</li>
+    <li>biome_item_word->aux scarabées de cristal</li>
+    <li>biome_item_word->aux mantes de cristal</li>
+    <li>biome_item_word->aux phalènes à facettes</li>
+    <li>biome_item_word->aux limaces luisantes</li>
+    <li>biome_item_word->aux escargots luisants</li>
+    <li>biome_item_word->aux insectes-joyaux</li>
+    <li>biome_terrain_word->amas</li>
+    <li>biome_terrain_word->éblouissement</li>
+    <li>biome_terrain_word->géode</li>
+    <li>biome_terrain_word->scintillement</li>
+    <li>biome_terrain_word->lueur</li>
+    <li>biome_terrain_word->irisation</li>
+    <li>biome_terrain_word->luminescence</li>
+    <li>story_result(p=20)->du poumon violet</li>
+  </BMT_FeatureNamer_CrystalCaverns.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>biome_item_word(p=6)->magma</li>
+    <li>biome_item_word(p=6)->lava</li>
+    <li>biome_item_word->ash</li>
+    <li>biome_item_word->basilisk</li>
+    <li>biome_item_word->boom moth</li>
+    <li>biome_item_word->foundry beetle</li>
+    <li>biome_item_word->metallosnail</li>
+    <li>biome_terrain_word->caldera</li>
+    <li>biome_terrain_word->crucible</li>
+    <li>biome_terrain_word->forge</li>
+    <li>biome_terrain_word->furnace</li>
+    <li>biome_terrain_word->hell</li>
+    <li>biome_terrain_word->inferno</li>
+    <li>biome_terrain_word->volcano</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <BMT_FeatureNamer_EarthenDepths.rulePack.rulesStrings>
+    <li>biome_item_word(p=6)->au magma</li>
+    <li>biome_item_word(p=6)->à la lave</li>
+    <li>biome_item_word->aux cendres</li>
+    <li>biome_item_word->aux basilics</li>
+    <li>biome_item_word->aux phalènes explosives</li>
+    <li>biome_item_word->aux scarabées des fonderies</li>
+    <li>biome_item_word->aux escargots métalliques</li>
+    <li>biome_terrain_word->caldeira</li>
+    <li>biome_terrain_word->creuset</li>
+    <li>biome_terrain_word->forge</li>
+    <li>biome_terrain_word->fournaise</li>
+    <li>biome_terrain_word->enfer</li>
+    <li>biome_terrain_word->brasier</li>
+    <li>biome_terrain_word->volcan</li>
+  </BMT_FeatureNamer_EarthenDepths.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>biome_item_word(p=4)->mushroom</li>
+    <li>biome_item_word(p=4)->fungus</li>
+    <li>biome_item_word(p=4)->mycelium</li>
+    <li>biome_item_word->aaroxis dendoria</li>
+    <li>biome_item_word->fungal ferret</li>
+    <li>biome_item_word->fungal mantis</li>
+    <li>biome_item_word->maxolotl</li>
+    <li>biome_item_word->moss beetle</li>
+    <li>biome_item_word->sonar rabbit</li>
+    <li>biome_item_word->yooka</li>
+    <li>biome_terrain_word->fungal forest</li>
+    <li>biome_terrain_word->fungal jungle</li>
+    <li>biome_terrain_word->mold</li>
+    <li>biome_terrain_word->undergrowth</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <BMT_FeatureNamer_FungalForest.rulePack.rulesStrings>
+    <li>biome_item_word(p=4)->aux champignons</li>
+    <li>biome_item_word(p=4)->aux moisissures</li>
+    <li>biome_item_word(p=4)->au mycélium</li>
+    <li>biome_item_word->aux aaroxis</li>
+    <li>biome_item_word->aux furets fongiques</li>
+    <li>biome_item_word->aux mantes fongiques</li>
+    <li>biome_item_word->aux maxolotls</li>
+    <li>biome_item_word->aux scarabées des mousses</li>
+    <li>biome_item_word->aux lapins sonar</li>
+    <li>biome_item_word->aux yookas</li>
+    <li>biome_terrain_word->forêt fongique</li>
+    <li>biome_terrain_word->jungle fongique</li>
+    <li>biome_terrain_word->moisissure</li>
+    <li>biome_terrain_word->sous-bois</li>
+  </BMT_FeatureNamer_FungalForest.rulePack.rulesStrings>
+
+</LanguageData>

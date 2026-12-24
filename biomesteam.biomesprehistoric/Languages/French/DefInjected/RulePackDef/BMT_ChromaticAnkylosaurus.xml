@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>BMT_NameDino->Names/BMT_EggDescription</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <BMT_ArtDescription_Egg.rulePack.rulesFiles>
+    <li>BMT_NameDino->Names/BMT_EggDescription</li>
+  </BMT_ArtDescription_Egg.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>physical_description_root->[BMT_EggDescription]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [BMT_EggDescription] -->
+  <BMT_ArtDescription_Egg.rulePack.rulesStrings>
+    <li>physical_description_root->[BMT_EggDescription]</li>
+  </BMT_ArtDescription_Egg.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>BMT_NameDino->Names/BMT_Egg</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <BMT_NamerArtEgg.rulePack.rulesFiles>
+    <li>BMT_NameDino->Names/BMT_Egg</li>
+  </BMT_NamerArtEgg.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>r_name(p=6)->[BMT_Egg]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [BMT_Egg] -->
+  <BMT_NamerArtEgg.rulePack.rulesStrings>
+    <li>r_name(p=6)->[BMT_Egg]</li>
+  </BMT_NamerArtEgg.rulePack.rulesStrings>
+
+</LanguageData>

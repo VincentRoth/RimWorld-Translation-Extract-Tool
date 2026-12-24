@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {0} recovered from the bleeding. -->
+  <!-- Conserver tels quels : {0} -->
+  <BMT_PL_ConjoinedHeartRemoveBloodloss>L'hémorragie de {0} s'est arrêtée.</BMT_PL_ConjoinedHeartRemoveBloodloss>
+
+  <!-- EN: {0}'s bodypart is destroyed due to infection. -->
+  <!-- Conserver tels quels : {0} -->
+  <BMT_PL_ProtectiveLeprosyDestroyPart>Une partie du corps de {0} a été détruite par une infection.</BMT_PL_ProtectiveLeprosyDestroyPart>
+
+  <!-- EN: The target has an inappropriate rotting stage. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <BMT_PL_MessageWrongRottingStage>Le stade de décomposition de la cible ne convient pas.</BMT_PL_MessageWrongRottingStage>
+
+  <!-- EN: Mutation -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BMT_LetterLabelMutaPoxMutation>Mutation</BMT_LetterLabelMutaPoxMutation>
+
+  <!-- EN: {PAWN_nameFull} has mutated the {0} gene due to Mutapox. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {PAWN_nameFull} {0} -->
+  <BMT_LetterMutaPoxMutation>La mutavariole a fait muter {PAWN_nameFull}, qui a reçu le gène suivant : {0}.</BMT_LetterMutaPoxMutation>
+
+  <!-- EN: Locusts! -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BMT_LetterLabelHungryLocustsArrived>Criquets !</BMT_LetterLabelHungryLocustsArrived>
+
+  <!-- EN: A pack of ravenous locusts infected with the Hungering disease have arrived! They will eat everything in sight, and you can either fight them head on, or wait for them to leave in a few days. -->
+  <BMT_HungryLocustsArrived>Un groupe de criquets voraces, atteints de la maladie de la faim, est arrivé ! Ils mangeront tout ce qu'ils verront. Vous pouvez les combattre de front ou attendre leur départ dans quelques jours.</BMT_HungryLocustsArrived>
+
+  <!-- EN: Mutapox Infected Wanderer joins: {PAWN_nameDef} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <!-- Limite: ~64 car. (EN: 47) max=64 -->
+  <BMT_LetterLabelMutapoxJoins>Un vagabond atteint de mutavariole vous rejoint : {PAWN_nameDef}</BMT_LetterLabelMutapoxJoins>
+
+  <!-- EN: A {PAWN_title} named {PAWN_nameDef} has arrived and wants to join the colony.\n\n[PAWN_pronoun] was infected with Mutapox, and so was exiled from their last colony, but is willing to contribute, but will not leave voluntarily, claiming to have nowhere else to go. You can choose to turn {PAWN_objective} down and send {PAWN_objective} away. However, your colonists will be disturbed at sending someone away in need. If you accept, you'll have to treat - or dont treat - their Mutapox to stop it from causing massive mutations to them. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {PAWN_title} {PAWN_nameDef} [PAWN_pronoun] {PAWN_objective} -->
+  <BMT_LetterMutapoxJoins>{PAWN_nameDef}, {PAWN_title}, est {PAWN_gender ? arrivé : arrivée : arrivé(e)} et veut rejoindre la colonie.\n\nAtteint de mutavariole et banni de sa dernière colonie pour cette raison, ce personnage est prêt à se rendre utile, mais ne partira pas de lui-même et affirme n'avoir nulle part où aller. Vous pouvez refuser et renvoyer {PAWN_nameDef}, mais vos colons seront troublés de voir chasser quelqu'un dans le besoin. Si vous acceptez, à vous de traiter ou non sa mutavariole pour empêcher de lourdes mutations.</BMT_LetterMutapoxJoins>
+
+  <!-- EN: Bunker bugs -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <BMT_LetterLabelBunkerBugPasses>Insectes-bunkers</BMT_LetterLabelBunkerBugPasses>
+
+  <!-- EN: A small swarm of bunker bugs have wandered into the area.\n\nLargel but not entirely peaceful by nature, these rare creatures are extremely dangerous when confronted. Some traders are willing to pay a lot of money for their precious chitin and claws.\n\nBunker bugs will leave the area in a few days. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <BMT_LetterBunkerBugPasses>Un petit essaim d'insectes-bunkers s'est aventuré dans la région.\n\nEn grande partie paisibles, mais pas entièrement, ces créatures rares sont extrêmement dangereuses lorsqu'on s'en prend à elles. Certains marchands sont prêts à payer très cher leur précieuse chitine et leurs griffes.\n\nLes insectes-bunkers quitteront la région dans quelques jours.</BMT_LetterBunkerBugPasses>
+
+</LanguageData>
