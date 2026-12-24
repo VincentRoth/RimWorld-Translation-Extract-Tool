@@ -61,11 +61,11 @@
   <AM_Artist.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Artist)        -&gt;[deity0_name] apprit à tous ses fidèles à peindre, écrire et sculpter, car toutes ces activités lui étaient sacrées.</li>
     <li>episode(uses=1,tag=meme_Artist)  -&gt;S'adressant à ses croyants, [deity0_name] déclara : « Tout enfant est un artiste. Le problème, c'est de rester un artiste en grandissant. »</li>
-    <li>intro(tag=meme_Artist)           -&gt;[place_summary] [place_name] était renommé pour ses collections d'art raffiné dédiées à [deity0_name].</li>
+    <li>intro(tag=meme_Artist)           -&gt;[place_name], [place_summary], devait sa renommée à ses collections d'art raffiné dédiées à [deity0_name].</li>
     <li>conflict(tag=meme_Artist)        -&gt;Un [foeLeader] avide, voulant accroître ses richesses déjà indécentes, voulut vendre toutes les œuvres d'art pour s'en débarrasser.</li>
-    <li>founderJoin(tag=meme_Artist)     -&gt;[deity0_name] inspira à notre fondateur, [founderName], une créativité incroyable, et une œuvre d'une qualité si merveilleuse fut créée que le [foeLeader] fondit en larmes, ému par sa beauté.</li>
+    <li>founderJoin(tag=meme_Artist)     -&gt;[deity0_name] inspira à [founderName], à l'origine de notre mouvement, une créativité incroyable, et une œuvre d'une qualité si merveilleuse fut créée que le [foeLeader] fondit en larmes, ému par sa beauté.</li>
     <li>victory(tag=meme_Artist)         -&gt;[founderName] nous fit tous comprendre que l'art nous permet de nous trouver et de nous perdre en même temps.</li>
-    <li>setup(tag=meme_Artist)           -&gt;[founderName] était peintre, souvent comparé aux grands artistes de la Vieille Terre. [founder_pronoun] passa des décennies à perfectionner son style et fut considéré comme un véritable maître.</li>
+    <li>setup(tag=meme_Artist)           -&gt;[founderName] était peintre, et l'on comparait souvent ses œuvres à celles des grands artistes de la Vieille Terre. [founder_pronoun] passa des décennies à perfectionner son style et finit par atteindre une véritable maîtrise.</li>
     <li>story(uses=1,tag=meme_Artist)    -&gt;[founderName] comprenait mieux que quiconque que l'art n'est pas ce que l'on voit, mais ce que l'on donne à voir aux autres.</li>
     <li>lessonIntro(tag=meme_Artist)         -&gt;Il suffit d'étudier l'histoire ancienne de l'art pour comprendre que</li>
     <li>lesson(tag=meme_Artist)              -&gt;on ne fait pas d'erreurs, seulement de joyeux petits accidents</li>
@@ -159,10 +159,10 @@
   <AM_Madness.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Madness)        -&gt;[deity0_name] fit face à ses fidèles et retourna leur esprit comme un gant.</li>
     <li>episode(uses=1,tag=meme_Madness)  -&gt;S'adressant à ses croyants, [deity0_name] déclara : « Mes enfants, vous devez affronter la sale vérité sur le tricot. » Ce qui n'avait aucun rapport avec la situation, mais c'est pour cela que [deity0_name] est la divinité de la Folie.</li>
-    <li>intro(tag=meme_Madness)           -&gt;[place_summary] [place_name] était un lieu où régnait la folie, pour la gloire de [deity0_name].</li>
+    <li>intro(tag=meme_Madness)           -&gt;[place_name], [place_summary], était un lieu où régnait la folie, pour la gloire de [deity0_name].</li>
     <li>conflict(tag=meme_Madness)        -&gt;Un [foeLeader] fourbe, voulant imposer sa volonté aux fidèles de [deity0_name], tenta une attaque avec l'aide d'une puissante armée.</li>
-    <li>founderJoin(tag=meme_Madness)     -&gt;[deity0_name] inspira à notre fondateur, [founderName], une folie totale, et [founder_pronoun] attaqua seul l'immense armée. Nu.</li>
-    <li>victory(tag=meme_Madness)         -&gt;Par un coup de chance insensé, [founderName] frappa le [foeLeader] à la tête avec une pierre de jet, et le reste de l'armée ne put que regarder, stupéfait, un unique cinglé tuer à lui seul son chef. Puis, bien sûr, ils mirent [founderName] en pièces.</li>
+    <li>founderJoin(tag=meme_Madness)     -&gt;[deity0_name] inspira à [founderName], à l'origine de notre mouvement, une folie totale, et [founder_pronoun] attaqua l'immense armée sans l'aide de personne. Et sans vêtements.</li>
+    <li>victory(tag=meme_Madness)         -&gt;Par un coup de chance insensé, [founderName] frappa le [foeLeader] à la tête avec une pierre de jet, et le reste de l'armée ne put que regarder, stupéfait, une seule tête brûlée tuer son chef. Puis, bien sûr, ils mirent [founderName] en pièces.</li>
     <li>setup(tag=meme_Madness)           -&gt;[founderName] était une personne très sage. [founder_pronoun] avait le don de peindre des chansons et de sentir des tableaux le mardi. [founder_pronoun] adorait la pâte de limburger sauvage nappée de thé aux coquilles Saint-Jacques à température ambiante. Sans une pointe de cannelle, ce serait de la folie.</li>
     <li>story(uses=1,tag=meme_Madness)    -&gt;[founderName] répétait toujours la même phrase, encore et encore. Et encore. Et encore : aucun homme de la Bordure n'a pas de nombril, cela prouve que tous les croyants de la Bordure sont des menteurs.</li>
     <li>lessonIntro(tag=meme_Madness)         -&gt;Laissez-moi vous dire : la liberté d'expression académique est un sacré mensonge. Ils refusent de voir la vérité. Et la vérité, ce sont les porcs-épics. Vous devez comprendre que</li>
@@ -258,9 +258,9 @@
   <AM_Sadist.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Sadist)        -&gt;[deity0_name] était sans pitié. [deity0_pronoun] ordonna que tous les apostats et les hérétiques soient écorchés vifs, jusqu'à ce que la cacophonie de leurs hurlements d'agonie soit le seul bruit audible.</li>
     <li>episode(uses=1,tag=meme_Sadist)  -&gt;S'adressant à ses croyants, [deity0_name] déclara : « Voir souffrir fait du bien, faire souffrir encore plus. »</li>
-    <li>intro(tag=meme_Sadist)           -&gt;[place_summary] [place_name] luisait du sang séché qui avait coulé des crucifiés, témoignage de la gloire de [deity0_name].</li>
+    <li>intro(tag=meme_Sadist)           -&gt;[place_name], [place_summary], luisait du sang séché qui avait coulé des crucifiés, témoignage de la gloire de [deity0_name].</li>
     <li>conflict(tag=meme_Sadist)        -&gt;Un [foeLeader] enragé, voulant libérer ceux qui devaient être exécutés au nom de [deity0_name], tenta une attaque avec l'aide de ses nombreux [foeSoldiers].</li>
-    <li>founderJoin(tag=meme_Sadist)     -&gt;[deity0_name] confia à notre fondateur, [founderName], la relique [relic0_name], et [founder_pronoun] s'en servit pour rallier une force incroyable et résister à l'assaut.</li>
+    <li>founderJoin(tag=meme_Sadist)     -&gt;[deity0_name] confia la relique [relic0_name] à [founderName], à l'origine de notre mouvement, et [founder_pronoun] s'en servit pour rallier une force incroyable et résister à l'assaut.</li>
     <li>victory(tag=meme_Sadist)         -&gt;Le massacre fut divin. [founderName] abattit d'innombrables ennemis, et les corbeaux se repurent des monceaux de leurs cadavres pourrissants pendant des semaines.</li>
     <li>setup(tag=meme_Sadist)           -&gt;[founderName] comprit que la douleur est la grande libératrice. Ce n'est qu'en faisant souffrir les autres que l'on a du pouvoir sur eux. Le goût du tourment est pour certains ce que l'attrait du gain est pour d'autres.</li>
     <li>story(uses=1,tag=meme_Sadist)    -&gt;[founderName] répétait toujours la même leçon, encore et encore : certaines âmes peuvent sembler dures aux autres, mais ce n'est qu'une façon, connue d'elles seules, d'aimer et de ressentir plus profondément.</li>
@@ -385,11 +385,11 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [place_summary] [place_name] [memberNamePlural] [foeLeader] [founderName] [foeLeader_objective] [founder_pronoun] [inTheEnd] [itIsSaid] -->
   <AM_BiologicalDefilers.descriptionMaker.rules.rulesStrings>
-    <li>creation(tag=meme_BiologicalDefilers)        -&gt;[deity0_name] s'adressa à ses fidèles : « L'humanité est allée trop loin. Je suis le seul créateur de la vie, et toutes ces... monstruosités que vous avez créées me sont obscènes. Elles doivent être éradiquées. »</li>
+    <li>creation(tag=meme_BiologicalDefilers)        -&gt;[deity0_name] s'adressa à ses fidèles : « L'humanité est allée trop loin. La création de la vie n'appartient qu'à moi, et toutes ces... monstruosités que vous avez créées me sont obscènes. Elles doivent être éradiquées. »</li>
     <li>episode(uses=1,tag=meme_BiologicalDefilers)  -&gt;Suivant les enseignements de [deity0_name], nous avons ratissé la galaxie à la recherche d'abominations génétiques et réduit leur nombre.</li>
-    <li>intro(tag=meme_BiologicalDefilers)           -&gt;Sur [place_summary] [place_name], les [memberNamePlural] bâtirent un gigantesque abattoir, où d'innombrables abominations génétiques furent sacrifiées pour la gloire de [deity0_name].</li>
+    <li>intro(tag=meme_BiologicalDefilers)           -&gt;Sur [place_name], [place_summary], les [memberNamePlural] bâtirent un gigantesque abattoir, où d'innombrables abominations génétiques furent sacrifiées pour la gloire de [deity0_name].</li>
     <li>conflict(tag=meme_BiologicalDefilers)        -&gt;Un [foeLeader] égaré, éprouvant une compassion tordue pour ces animaux grotesques, tenta d'aller contre la volonté de [deity0_name] et de libérer ceux qui devaient être éliminés.</li>
-    <li>founderJoin(tag=meme_BiologicalDefilers)     -&gt;[founderName], grand scientifique, montra les données brutes à le [foeLeader] et le convainquit que l'humanité abîmait la galaxie entière en voulant en faire une pâle imitation de la Vieille Terre.</li>
+    <li>founderJoin(tag=meme_BiologicalDefilers)     -&gt;[founderName], sommité de la science, montra les données brutes à le [foeLeader] et le convainquit que l'humanité abîmait la galaxie entière en voulant en faire une pâle imitation de la Vieille Terre.</li>
     <li>victory(tag=meme_BiologicalDefilers)         -&gt;Le [foeLeader] finit par croire fermement aux avertissements de [deity0_name].</li>
     <li>setup(tag=meme_BiologicalDefilers)           -&gt;[founderName] était biologiste sur un monde avancé. [founder_pronoun] contempla la ménagerie grotesque de créatures et de plantes génétiquement modifiées créées par l'humanité, et éprouva un profond dégoût. L'humanité était allée trop loin.</li>
     <li>story(uses=1,tag=meme_BiologicalDefilers)    -&gt;[founderName] nous apprit que jouer à Dieu est obscène, et que l'humanité abîme la galaxie entière en voulant en faire une pâle imitation de la Vieille Terre.</li>
@@ -498,11 +498,11 @@
   <AM_GauranlenSupremacy.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_GauranlenSupremacy)        -&gt;[deity0_name] créa les arbres Gauranlen et les dryades, deux formes de vie symbiotiques qui partagent un lien psychique avec l'humanité.</li>
     <li>episode(uses=1,tag=meme_GauranlenSupremacy)  -&gt;Les dryades Gauranlen sont des êtres sacrés, enfants de [deity0_name], et nous devons les honorer et les respecter.</li>
-    <li>intro(tag=meme_GauranlenSupremacy)           -&gt;Une tribu oubliée de druides anciens arriva la première sur [place_summary] [place_name] et y planta un bosquet sacré d'arbres Gauranlen pour vénérer le [deity0_type] [deity0_name].</li>
+    <li>intro(tag=meme_GauranlenSupremacy)           -&gt;Une tribu oubliée de druides anciens arriva la première sur [place_name], [place_summary], et y planta un bosquet sacré d'arbres Gauranlen pour vénérer [deity0_name], [deity0_type].</li>
     <li>conflict(tag=meme_GauranlenSupremacy)        -&gt;Un [foeLeader] malfaisant détruisit de nombreux arbres Gauranlen, tenant hérétiquement les dryades pour des nuisibles, et les [memberNamePlural] pleurèrent les arbres assassinés.</li>
-    <li>founderJoin(tag=meme_GauranlenSupremacy)     -&gt;Le prophète [founderName] avait un lien mystique avec les arbres et leurs dryades. [founder_pronoun] était considéré comme le meilleur druide de sa tribu.</li>
+    <li>founderJoin(tag=meme_GauranlenSupremacy)     -&gt;[founderName], prophète, avait un lien mystique avec les arbres et leurs dryades. De mémoire de tribu, personne n'avait jamais si bien maîtrisé l'art des druides.</li>
     <li>victory(tag=meme_GauranlenSupremacy)         -&gt;[founderName] trouva le [foeLeader] et appela toutes les dryades survivantes à l'attaque. Le [foeLeader] fut submergé par d'innombrables dryades furieuses, et il ne resta que des brindilles et des branches là où il se tenait.</li>
-    <li>setup(tag=meme_GauranlenSupremacy)           -&gt;[founderName] était un grand érudit : [founder_pronoun] étudia pendant des décennies la relation symbiotique complexe entre les arbres Gauranlen et leurs dryades, ainsi que l'intrigant lien psychique qu'ils partagent avec l'humanité.</li>
+    <li>setup(tag=meme_GauranlenSupremacy)           -&gt;[founderName] avait une immense érudition : [founder_pronoun] étudia pendant des décennies la relation symbiotique complexe entre les arbres Gauranlen et leurs dryades, ainsi que l'intrigant lien psychique qu'ils partagent avec l'humanité.</li>
     <li>story(uses=1,tag=meme_GauranlenSupremacy)    -&gt;[founderName] avança qu'un scientifique oublié avait dû créer cette fascinante relation par bio-ingénierie il y a des siècles. Mais dans quel but ?</li>
     <li>lessonIntro(tag=meme_GauranlenSupremacy)         -&gt;Les arbres Gauranlen sont un exemple fascinant des possibilités de la manipulation génétique des êtres vivants. En examinant leurs feuilles, j'ai su que</li>
     <li>lesson(tag=meme_GauranlenSupremacy)              -&gt;la relation symbiotique complexe entre les arbres Gauranlen et leurs dryades ne peut pas être un phénomène naturel</li>
@@ -579,9 +579,9 @@
   <AM_BiologicalReconstructors.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_BiologicalReconstructors)        -&gt;[deity0_name] s'adressa à ses fidèles : « L'humanité m'honore depuis des siècles en créant toutes sortes de créatures merveilleuses. Cela me plaît. »</li>
     <li>episode(uses=1,tag=meme_BiologicalReconstructors)  -&gt;Suivant les enseignements de [deity0_name], nous avons ratissé la galaxie à la recherche de ces merveilles génétiques, en recensant leurs multiples formes.</li>
-    <li>intro(tag=meme_BiologicalReconstructors)           -&gt;Sur [place_summary] [place_name], les [memberNamePlural] bâtirent un gigantesque zoo, où d'innombrables merveilles génétiques furent analysées pour la gloire de [deity0_name].</li>
+    <li>intro(tag=meme_BiologicalReconstructors)           -&gt;Sur [place_name], [place_summary], les [memberNamePlural] bâtirent un gigantesque zoo, où d'innombrables merveilles génétiques furent analysées pour la gloire de [deity0_name].</li>
     <li>conflict(tag=meme_BiologicalReconstructors)        -&gt;Un [foeLeader] égaré, éprouvant une compassion tordue pour ces animaux, tenta d'aller contre la volonté de [deity0_name] et de libérer ceux qu'on étudiait dans les installations.</li>
-    <li>founderJoin(tag=meme_BiologicalReconstructors)     -&gt;[founderName], grand scientifique, montra les données brutes à le [foeLeader] et le convainquit que l'humanité accomplit l'œuvre de [deity0_name] en étudiant et en recensant toutes ces créatures merveilleuses.</li>
+    <li>founderJoin(tag=meme_BiologicalReconstructors)     -&gt;[founderName], sommité de la science, montra les données brutes à le [foeLeader] et le convainquit que l'humanité accomplit l'œuvre de [deity0_name] en étudiant et en recensant toutes ces créatures merveilleuses.</li>
     <li>victory(tag=meme_BiologicalReconstructors)         -&gt;Le [foeLeader] finit par croire fermement aux avertissements de [deity0_name].</li>
     <li>setup(tag=meme_BiologicalReconstructors)           -&gt;[founderName] était biologiste sur un monde avancé. [founder_pronoun] contempla l'incroyable variété de créatures et de plantes génétiquement modifiées créées par l'humanité, et éprouva une profonde admiration. L'humanité s'était surpassée.</li>
     <li>story(uses=1,tag=meme_BiologicalReconstructors)    -&gt;[founderName] nous apprit que le génie génétique avait été la clé de l'expansion humaine, et que l'humanité refait la galaxie entière en paradis, à l'imitation de la Vieille Terre.</li>
@@ -678,11 +678,11 @@
   <AM_Bulwark.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Bulwark)        -&gt;[deity0_name] s'adressa à ses fidèles : « La nuit est avancée, le jour approche. Dépouillons-nous donc des œuvres des ténèbres, et revêtons les armes de la lumière. »</li>
     <li>episode(uses=1,tag=meme_Bulwark)  -&gt;Suivant les enseignements de [deity0_name], nous avons consacré nos armures afin de pouvoir tenir ferme contre les ruses du diable.</li>
-    <li>intro(tag=meme_Bulwark)           -&gt;Sur [place_summary] [place_name], les [memberNamePlural] bâtirent une armurerie, où d'innombrables armures étincelantes furent forgées pour la gloire de [deity0_name].</li>
+    <li>intro(tag=meme_Bulwark)           -&gt;Sur [place_name], [place_summary], les [memberNamePlural] bâtirent une armurerie, où d'innombrables armures étincelantes furent forgées pour la gloire de [deity0_name].</li>
     <li>conflict(tag=meme_Bulwark)        -&gt;Un [foeLeader] avide, voulant toutes les armures pour ses propres soldats, tenta d'aller contre la volonté de [deity0_name] et de les voler toutes.</li>
-    <li>founderJoin(tag=meme_Bulwark)     -&gt;[founderName], le plus grand de nos guerriers, fut averti du plan {replace: de le [foeLeader]; "de le a"-"de l'a"; "de le hy"-"de l'hy"; "de le "-"du "} par [deity0_name], et quand le [foeLeader] attaqua l'armurerie, un immense contingent de gardes l'attendait.</li>
+    <li>founderJoin(tag=meme_Bulwark)     -&gt;[deity0_name] avertit [founderName], à la tête de nos guerriers, du plan {replace: de le [foeLeader]; "de le a"-"de l'a"; "de le hy"-"de l'hy"; "de le "-"du "}, et quand le [foeLeader] attaqua l'armurerie, un immense contingent de gardes l'attendait.</li>
     <li>victory(tag=meme_Bulwark)         -&gt;Le [foeLeader] fut promptement jugé, reconnu coupable et exécuté pour ses crimes contre la volonté de [deity0_name].</li>
-    <li>setup(tag=meme_Bulwark)           -&gt;[founderName] était maître forgeron sur un monde médiéval. [founder_pronoun] avait vu les vaisseaux spatiaux qui se posaient parfois sur sa planète et savait que ses talents seraient bien mieux employés parmi les étoiles.</li>
+    <li>setup(tag=meme_Bulwark)           -&gt;[founderName] forgeait des armures sur un monde médiéval. [founder_pronoun] avait vu les vaisseaux spatiaux qui se posaient parfois sur sa planète et savait que ses talents seraient bien mieux employés parmi les étoiles.</li>
     <li>story(uses=1,tag=meme_Bulwark)    -&gt;[founderName] quitta son monde natal arriéré et répandit de nouvelles techniques de forge d'armures sur toute la Bordure.</li>
     <li>lessonIntro(tag=meme_Bulwark)         -&gt;Le plus solide armurier de notre communauté m'a un jour enseigné l'histoire de la forge : comment une armure bien conçue peut vous sauver la vie. Il m'amenait à comprendre que</li>
     <li>lesson(tag=meme_Bulwark)              -&gt;s'il y a des failles dans votre armure, votre adversaire les trouvera</li>
@@ -777,11 +777,11 @@
   <AM_Sharpshooter.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Sharpshooter)        -&gt;[deity0_name] s'adressa à ses fidèles : « Vous serez assaillis par d'innombrables ennemis plus forts que vous, mais ma Volonté est que vous soyez l'instrument de ma vengeance. Vos coups seront rapides et précis. »</li>
     <li>episode(uses=1,tag=meme_Sharpshooter)  -&gt;Suivant les enseignements de [deity0_name], nous sommes devenus experts en armes à longue portée, capables de frapper nos ennemis avant même qu'ils nous voient venir.</li>
-    <li>intro(tag=meme_Sharpshooter)           -&gt;Sur [place_summary] [place_name], les [memberNamePlural] bâtirent une armurerie, où d'innombrables armes de précision furent fabriquées pour la gloire de [deity0_name].</li>
+    <li>intro(tag=meme_Sharpshooter)           -&gt;Sur [place_name], [place_summary], les [memberNamePlural] bâtirent une armurerie, où d'innombrables armes de précision furent fabriquées pour la gloire de [deity0_name].</li>
     <li>conflict(tag=meme_Sharpshooter)        -&gt;Un [foeLeader] avide, voulant tous les fusils pour ses propres soldats, tenta d'aller contre la volonté de [deity0_name] et de les voler tous.</li>
-    <li>founderJoin(tag=meme_Sharpshooter)     -&gt;[founderName], le plus grand de nos guerriers, fut averti du plan {replace: de le [foeLeader]; "de le a"-"de l'a"; "de le hy"-"de l'hy"; "de le "-"du "} par [deity0_name], et quand le [foeLeader] attaqua l'armurerie, un immense contingent de gardes l'attendait.</li>
+    <li>founderJoin(tag=meme_Sharpshooter)     -&gt;[deity0_name] avertit [founderName], à la tête de nos guerriers, du plan {replace: de le [foeLeader]; "de le a"-"de l'a"; "de le hy"-"de l'hy"; "de le "-"du "}, et quand le [foeLeader] attaqua l'armurerie, un immense contingent de gardes l'attendait.</li>
     <li>victory(tag=meme_Sharpshooter)         -&gt;Le [foeLeader] fut promptement jugé, reconnu coupable et exécuté pour ses crimes contre la volonté de [deity0_name].</li>
-    <li>setup(tag=meme_Sharpshooter)           -&gt;[founderName] était maître armurier sur un monde industriel. [founder_pronoun] avait vu les vaisseaux spatiaux qui se posaient parfois sur sa planète et savait que ses talents seraient bien mieux employés parmi les étoiles.</li>
+    <li>setup(tag=meme_Sharpshooter)           -&gt;[founderName] fabriquait des armes sur un monde industriel. [founder_pronoun] avait vu les vaisseaux spatiaux qui se posaient parfois sur sa planète et savait que ses talents seraient bien mieux employés parmi les étoiles.</li>
     <li>story(uses=1,tag=meme_Sharpshooter)    -&gt;[founderName] quitta son monde natal arriéré et répandit de nouvelles techniques de fabrication d'armes sur toute la Bordure.</li>
     <li>lessonIntro(tag=meme_Sharpshooter)         -&gt;Le plus habile armurier de notre communauté m'a un jour enseigné l'histoire de la fabrication des fusils : comment l'humanité n'a jamais cessé d'améliorer les armes à projectiles, et comment certains modèles du passé ont résisté à l'épreuve du temps. Il m'amenait à comprendre que</li>
     <li>lesson(tag=meme_Sharpshooter)              -&gt;un seul homme peut changer le monde avec une balle au bon endroit</li>
@@ -876,11 +876,11 @@
   <AM_Gladiator.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Gladiator)        -&gt;[deity0_name] s'adressa à ses fidèles : « Si vous ne voyez pas le blanc des yeux de votre ennemi quand vous le tuez, vous êtes un lâche à mes yeux. »</li>
     <li>episode(uses=1,tag=meme_Gladiator)  -&gt;Suivant les enseignements de [deity0_name], nous sommes devenus experts en armes de mêlée et nous sommes jetés avec joie dans la bataille.</li>
-    <li>intro(tag=meme_Gladiator)           -&gt;Sur [place_summary] [place_name], les [memberNamePlural] bâtirent une armurerie, où d'innombrables armes de mêlée furent forgées pour la gloire de [deity0_name].</li>
+    <li>intro(tag=meme_Gladiator)           -&gt;Sur [place_name], [place_summary], les [memberNamePlural] bâtirent une armurerie, où d'innombrables armes de mêlée furent forgées pour la gloire de [deity0_name].</li>
     <li>conflict(tag=meme_Gladiator)        -&gt;Un [foeLeader] avide, voulant toutes les épées pour ses propres soldats, tenta d'aller contre la volonté de [deity0_name] et de les voler toutes.</li>
-    <li>founderJoin(tag=meme_Gladiator)     -&gt;[founderName], le plus grand de nos guerriers, fut averti du plan {replace: de le [foeLeader]; "de le a"-"de l'a"; "de le hy"-"de l'hy"; "de le "-"du "} par [deity0_name], et quand le [foeLeader] attaqua l'armurerie, un immense contingent de gardes l'attendait.</li>
+    <li>founderJoin(tag=meme_Gladiator)     -&gt;[deity0_name] avertit [founderName], à la tête de nos guerriers, du plan {replace: de le [foeLeader]; "de le a"-"de l'a"; "de le hy"-"de l'hy"; "de le "-"du "}, et quand le [foeLeader] attaqua l'armurerie, un immense contingent de gardes l'attendait.</li>
     <li>victory(tag=meme_Gladiator)         -&gt;Le [foeLeader] fut promptement jugé, reconnu coupable et exécuté pour ses crimes contre la volonté de [deity0_name].</li>
-    <li>setup(tag=meme_Gladiator)           -&gt;[founderName] était forgeron sur un monde primitif. [founder_pronoun] avait vu les vaisseaux spatiaux qui se posaient parfois sur sa planète et savait que ses talents seraient bien mieux employés parmi les étoiles.</li>
+    <li>setup(tag=meme_Gladiator)           -&gt;[founderName] travaillait à la forge sur un monde primitif. [founder_pronoun] avait vu les vaisseaux spatiaux qui se posaient parfois sur sa planète et savait que ses talents seraient bien mieux employés parmi les étoiles.</li>
     <li>story(uses=1,tag=meme_Gladiator)    -&gt;[founderName] quitta son monde natal arriéré et répandit de nouvelles techniques de forge sur toute la Bordure.</li>
     <li>lessonIntro(tag=meme_Gladiator)         -&gt;Le plus habile forgeron de notre communauté m'a un jour enseigné l'histoire de la fabrication des armes : comment l'humanité n'a jamais cessé d'améliorer les armes de mêlée, et comment certains modèles du passé ont résisté à l'épreuve du temps. Il m'amenait à comprendre que</li>
     <li>lesson(tag=meme_Gladiator)              -&gt;ce n'est pas la taille de l'épée qui compte, c'est la façon de s'en servir</li>
@@ -970,11 +970,11 @@
   <AM_Iconoclast.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Iconoclast)        -&gt;[deity0_name] s'adressa à ses fidèles : « Vous n'élèverez jamais de figure à mon image, car l'idolâtrie est le plus grand des péchés. »</li>
     <li>episode(uses=1,tag=meme_Iconoclast)  -&gt;S'adressant aux croyants, [deity0_name] déclara : « Les reliques et les icônes me sont obscènes. Qui offre à Dieu la seconde place ne lui en offre aucune. »</li>
-    <li>intro(tag=meme_Iconoclast)           -&gt;Sur [place_summary] [place_name], les [memberNamePlural] bâtirent un immense temple pour la gloire de [deity0_name].</li>
+    <li>intro(tag=meme_Iconoclast)           -&gt;Sur [place_name], [place_summary], les [memberNamePlural] bâtirent un immense temple pour la gloire de [deity0_name].</li>
     <li>conflict(tag=meme_Iconoclast)        -&gt;Un vieux [foeLeader] voulut ériger une statue de [deity0_name], mais les [memberNamePlural] l'avertirent que les préceptes de leur foi l'interdisaient. Le désaccord dégénéra en une âpre querelle.</li>
-    <li>founderJoin(tag=meme_Iconoclast)     -&gt;[founderName], grand théologien, raisonna le [foeLeader] en lui expliquant que les images étaient obscènes aux yeux de [deity0_name].</li>
+    <li>founderJoin(tag=meme_Iconoclast)     -&gt;[founderName], sommité de la théologie, raisonna le [foeLeader] en lui expliquant que les images étaient obscènes aux yeux de [deity0_name].</li>
     <li>victory(tag=meme_Iconoclast)         -&gt;Le [foeLeader] fut convaincu, et devint avec le temps l'un des meilleurs iconoclastes du clergé de [deity0_name].</li>
-    <li>setup(tag=meme_Iconoclast)           -&gt;[founderName] était théologien sur un monde avancé. [founder_pronoun] enseignait que l'idolâtrie consiste à vénérer ce qui devrait servir, ou à se servir de ce qui doit être vénéré.</li>
+    <li>setup(tag=meme_Iconoclast)           -&gt;[founderName] étudiait la théologie sur un monde avancé. [founder_pronoun] enseignait que l'idolâtrie consiste à vénérer ce qui devrait servir, ou à se servir de ce qui doit être vénéré.</li>
     <li>story(uses=1,tag=meme_Iconoclast)    -&gt;[founderName] nous montra que l'idolâtrie est très répandue au sein des communautés religieuses lorsque la vérité doctrinale est élevée au rang de faux dieu.</li>
     <li>lessonIntro(tag=meme_Iconoclast)         -&gt;L'homme le plus sage de notre colonie était un érudit spécialiste de l'histoire de la civilisation, jusqu'aux cultures anciennes de la Vieille Terre. Il m'a appris que</li>
     <li>lesson(tag=meme_Iconoclast)              -&gt;l'esprit de l'homme est comme un entrepôt d'idolâtrie et de superstition</li>
@@ -1080,11 +1080,11 @@
   <AM_Monastic.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Monastic)        -&gt;[deity0_name] s'adressa à ses fidèles : « Le silence vous illuminera à mes yeux... et vous délivrera des fantômes de l'ignorance. »</li>
     <li>episode(uses=1,tag=meme_Monastic)  -&gt;S'adressant aux croyants, [deity0_name] déclara : « Étudiez les Écritures, observez la discipline monastique et chantez chaque jour les offices ; étudiez, enseignez et écrivez, car tout cela me plaît. »</li>
-    <li>intro(tag=meme_Monastic)           -&gt;Sur [place_summary] [place_name], les [memberNamePlural] bâtirent un immense monastère pour la gloire de [deity0_name].</li>
+    <li>intro(tag=meme_Monastic)           -&gt;Sur [place_name], [place_summary], les [memberNamePlural] bâtirent un immense monastère pour la gloire de [deity0_name].</li>
     <li>conflict(tag=meme_Monastic)        -&gt;Un vieux [foeLeader] vit le mode de vie austère et humble des [memberNamePlural] et méprisa ce qu'il voyait. À ses yeux, le monastère devait être détruit.</li>
-    <li>founderJoin(tag=meme_Monastic)     -&gt;[founderName], grand théologien, raisonna le [foeLeader] en lui expliquant que le monastère témoignait de la Volonté de [deity0_name].</li>
+    <li>founderJoin(tag=meme_Monastic)     -&gt;[founderName], sommité de la théologie, raisonna le [foeLeader] en lui expliquant que le monastère témoignait de la Volonté de [deity0_name].</li>
     <li>victory(tag=meme_Monastic)         -&gt;Le [foeLeader] fut convaincu, et décida de passer le reste de sa vie retiré dans un monastère.</li>
-    <li>setup(tag=meme_Monastic)           -&gt;[founderName] était théologien sur un monde avancé. [founder_pronoun] affirmait qu'une vie de gloutonnerie et de vices n'a pas de sens, et que seule une vie austère et monastique mène à la véritable illumination.</li>
+    <li>setup(tag=meme_Monastic)           -&gt;[founderName] étudiait la théologie sur un monde avancé. [founder_pronoun] affirmait qu'une vie de gloutonnerie et de vices n'a pas de sens, et que seule une vie austère et monastique mène à la véritable illumination.</li>
     <li>story(uses=1,tag=meme_Monastic)    -&gt;[founderName] nous montra que passer sa vie dans la contemplation et la méditation est une entreprise réellement digne.</li>
     <li>lessonIntro(tag=meme_Monastic)         -&gt;Le plus vieux yogi de notre colonie était un érudit de l'art de la méditation transcendantale. Il m'a appris que</li>
     <li>lesson(tag=meme_Monastic)              -&gt;passer sa vie dans la contemplation et la méditation est une entreprise réellement digne</li>
@@ -1256,7 +1256,7 @@
   <AM_WaterPrimacy.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_WaterPrimacy)        -&gt;[deity0_name] s'adressa à ses fidèles : « Que les eaux purifient votre âme et vous donnent la vie éternelle. »</li>
     <li>episode(uses=1,tag=meme_WaterPrimacy)  -&gt;S'adressant aux croyants, [deity0_name] déclara : « Par la pureté de l'eau, vous trouverez le renouveau et la force d'accomplir ma volonté. »</li>
-    <li>intro(tag=meme_WaterPrimacy)           -&gt;Sur [place_summary] [place_name], les [memberNamePlural] bâtirent un sanctuaire dédié au caractère sacré de l'eau, pour la gloire de [deity0_name].</li>
+    <li>intro(tag=meme_WaterPrimacy)           -&gt;Sur [place_name], [place_summary], les [memberNamePlural] bâtirent un sanctuaire dédié au caractère sacré de l'eau, pour la gloire de [deity0_name].</li>
     <li>conflict(tag=meme_WaterPrimacy)        -&gt;Un groupe rival pollua les eaux sacrées des [memberNamePlural], provoquant l'indignation et des appels à agir.</li>
     <li>founderJoin(tag=meme_WaterPrimacy)     -&gt;[founderName], prophète de la pureté, convainquit le chef rival de la valeur sacrée des eaux, mettant fin à la profanation.</li>
     <li>victory(tag=meme_WaterPrimacy)         -&gt;Le chef rival se repentit et jura de protéger le caractère sacré des eaux, rejoignant les [memberNamePlural].</li>
@@ -1394,10 +1394,10 @@
   <AM_Deforestation.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Deforestation)        -&gt;[deity0_name] dépouilla la terre de ses arbres, déclarant que le sol devait être dégagé pour que son peuple le façonne à sa guise. C'est la première leçon de domination de [deity0_name].</li>
     <li>episode(uses=1,tag=meme_Deforestation)  -&gt;[deity0_name] réduisit les forêts en cendres, révélant à ses enfants la richesse du sol et la liberté du ciel ouvert.</li>
-    <li>intro(tag=meme_Deforestation)           -&gt;Quand les grands défricheurs arrivèrent sur [place_summary] [place_name], ils levèrent leurs haches vers les cieux et abattirent les arbres immenses en louant le [deity0_type] [deity0_name].</li>
+    <li>intro(tag=meme_Deforestation)           -&gt;Quand les grands défricheurs arrivèrent sur [place_name], [place_summary], ils levèrent leurs haches vers les cieux et abattirent les arbres immenses en louant [deity0_name], [deity0_type].</li>
     <li>conflict(tag=meme_Deforestation)        -&gt;Un [foeLeader] zélé bâtit une forteresse au cœur de la forêt, mais les [memberNamePlural] mirent le feu aux bois et chassèrent l'ennemi de son bastion de feuillage.</li>
-    <li>founderJoin(tag=meme_Deforestation)     -&gt;On dit que le prophète [founderName] dégagea la première grande clairière de [place_name], proclamant le début d'une ère nouvelle, libérée de l'ombre des arbres.</li>
-    <li>victory(tag=meme_Deforestation)         -&gt;[founderName] tendit une embuscade à le [foeLeader] dans le [place_powerCenter] et laissa son corps pendu au dernier arbre, sinistre avertissement à tous ceux qui voudraient replanter.</li>
+    <li>founderJoin(tag=meme_Deforestation)     -&gt;On dit que [founderName], prophète, dégagea la première grande clairière de [place_name], proclamant le début d'une ère nouvelle, libérée de l'ombre des arbres.</li>
+    <li>victory(tag=meme_Deforestation)         -&gt;[founderName] tendit une embuscade à le [foeLeader] au siège du pouvoir ([place_powerCenter]) et laissa son corps pendu au dernier arbre, sinistre avertissement à tous ceux qui voudraient replanter.</li>
     <li>setup(tag=meme_Deforestation)           -&gt;Dans un monde envahi par les forêts, [founderName] vit la lumière du ciel ouvert et commença la croisade contre la tyrannie des arbres.</li>
     <li>story(uses=1,tag=meme_Deforestation)    -&gt;[founderName] mena les fatigués et les opprimés vers les clairières, où ils se libérèrent de l'étreinte étouffante des bois.</li>
     <li>lessonIntro(tag=meme_Deforestation)         -&gt;Cela peut vous sembler étrange, mais j'ai compris cette vérité en regardant tomber le dernier arbre. Car en son absence,</li>
@@ -1583,10 +1583,10 @@
   <AM_Cowboys.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Cowboys)        -&gt;[deity0_name] bénit la terre de vastes pâturages, proclamant qu'elle avait été faite pour que son peuple dompte et rassemble les bêtes de la terre. C'est le premier don de [deity0_name] aux cow-boys.</li>
     <li>episode(uses=1,tag=meme_Cowboys)  -&gt;[deity0_name] apporta les pluies pour nourrir les prairies, assurant à ses enfants et à leurs troupeaux des pâturages sans fin où prospérer.</li>
-    <li>intro(tag=meme_Cowboys)           -&gt;Quand les premiers cow-boys arrivèrent sur [place_summary] [place_name], ils sellèrent leurs chevaux, prirent au lasso les bêtes sauvages et louèrent le [deity0_type] [deity0_name] pour ces terres infinies.</li>
+    <li>intro(tag=meme_Cowboys)           -&gt;Quand les premiers cow-boys arrivèrent sur [place_name], [place_summary], ils sellèrent leurs chevaux, prirent au lasso les bêtes sauvages et louèrent [deity0_name], [deity0_type], pour ces terres infinies.</li>
     <li>conflict(tag=meme_Cowboys)        -&gt;Un [foeLeader] rival s'empara des meilleurs pâturages, mais les [memberNamePlural] partirent au combat à cheval et reprirent les champs pour leurs troupeaux.</li>
-    <li>founderJoin(tag=meme_Cowboys)     -&gt;On dit que le pionnier [founderName] dompta le premier troupeau sauvage de [place_name], posant les bases d'un nouveau mode de vie en harmonie avec les grands espaces.</li>
-    <li>victory(tag=meme_Cowboys)         -&gt;[founderName] tendit une embuscade à le [foeLeader] au [place_powerCenter], s'empara de son bétail et chassa les ennemis hors de la frontière.</li>
+    <li>founderJoin(tag=meme_Cowboys)     -&gt;On dit que [founderName], figure des pionniers, dompta le premier troupeau sauvage de [place_name], posant les bases d'un nouveau mode de vie en harmonie avec les grands espaces.</li>
+    <li>victory(tag=meme_Cowboys)         -&gt;[founderName] tendit une embuscade à le [foeLeader] au siège du pouvoir ([place_powerCenter]), s'empara de son bétail et chassa les ennemis hors de la frontière.</li>
     <li>setup(tag=meme_Cowboys)           -&gt;Dans une terre de chaos et de bêtes sauvages, [founderName] imagina l'ordre par la force du ranch et de la selle.</li>
     <li>story(uses=1,tag=meme_Cowboys)    -&gt;[founderName] rassembla les errants et les affamés et leur apprit à monter, à manier le lasso et à élever le bétail, forgeant une nouvelle société fière dans les grands espaces.</li>
     <li>lessonIntro(tag=meme_Cowboys)         -&gt;Cela peut vous sembler simple, mais j'ai compris cette vérité en regardant le troupeau traverser les plaines. Car dans leur calme,</li>

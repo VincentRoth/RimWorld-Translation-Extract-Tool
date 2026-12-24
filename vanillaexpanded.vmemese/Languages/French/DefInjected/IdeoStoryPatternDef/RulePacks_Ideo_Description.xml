@@ -170,8 +170,8 @@
     <li>lessonAttribution-&gt;[founder_nameFull], [speech] sur [TerrainFeatureAny_indef]</li>
     <li>lessonAttribution-&gt;[founder_nameFull], [speech] dans [CommunityAny_indef]</li>
     <li>attributionSource-&gt;[memeConcept]</li>
-    <li>attributionSource-&gt;[memeConcept] [memeAdjective]</li>
-    <li>attributionSource-&gt;Une vie [memeAdjective]</li>
+    <li>attributionSource-&gt;Traité [memeAdjective] sur [memeConcept]</li>
+    <li>attributionSource-&gt;Un mode de vie [memeAdjective]</li>
     <li>attributionSource-&gt;Réflexions d'un [attributionJob]</li>
     <li>attributionSource-&gt;Journal d'un [attributionJob]</li>
     <li>attributionSource-&gt;Pensées d'un [attributionJob]</li>
@@ -183,7 +183,7 @@
     <li>lessonIntro-&gt;Après tant de nuits blanches à réfléchir avec soin, je suis arrivé à une conclusion simple :</li>
     <li>lessonIntro-&gt;Quelle est la vérité fondamentale de l'existence humaine ?</li>
     <li>lessonIntro-&gt;J'ai beaucoup souffert dans cette vie. Mais cette souffrance m'a appris un principe simple :</li>
-    <li>lessonIntro-&gt;En grandissant dans la misère, sur [place_summary] [place_name], j'ai appris un axiome sincère :</li>
+    <li>lessonIntro-&gt;En grandissant dans la misère, sur [place_name], [place_summary], j'ai appris un axiome sincère :</li>
     <li>lessonIntro-&gt;Intériorisez cette leçon, elle vous sera utile :</li>
     <li>lessonIntro-&gt;Vous vous sentez perdu ? Peut-être n'avez-vous pas encore saisi ce concept tout simple :</li>
     <li>lessonIntro-&gt;Ils ont voulu me tenter avec une vie de productivité riche et morne, mais ils ne m'ont pas eu :</li>
@@ -328,11 +328,11 @@
   <!-- Conserver tels quels : [founderName] [leaderTitle] [founder_possessive] [honorific] [memberNamePlural] [memeAdjective] -->
   <VME_CultOfPersonalityDescription.rules.rulesStrings>
     <li>story(priority=-999)-&gt;</li>
-    <li>setup-&gt;Il n'y a pas d'ordre sans une main ferme pour diriger les choses. C'était clair pour [founderName], notre premier [leaderTitle].</li>
-    <li>setup-&gt;Nous sommes les Élus de sa Volonté divine. Les fils et les filles de [founderName] [honorific], notre premier [leaderTitle].</li>
-    <li>setup-&gt;On raconte que le premier [leaderTitle] de notre peuple, [founderName] [honorific], fut façonné par l'Univers dans l'argile même de la création.</li>
-    <li>setup-&gt;Du terrible chaos embrassé par nos anciens surgit [founderName], notre premier [leaderTitle].</li>
-    <li>setup-&gt;Parti d'origines humbles et ordinaires, [founderName], notre premier [leaderTitle], s'éleva au-dessus de sa condition et imposa sa volonté inébranlable.</li>
+    <li>setup-&gt;Il n'y a pas d'ordre sans une main ferme pour diriger les choses. C'était clair pour [founderName], notre [leaderTitle] des origines.</li>
+    <li>setup-&gt;Nous sommes les Élus de sa Volonté divine. Les fils et les filles de [founderName] [honorific], notre [leaderTitle] des origines.</li>
+    <li>setup-&gt;On raconte que l'Univers façonna [founderName] [honorific], [leaderTitle] des origines de notre peuple, dans l'argile même de la création.</li>
+    <li>setup-&gt;Du terrible chaos embrassé par nos anciens surgit [founderName], notre [leaderTitle] des origines.</li>
+    <li>setup-&gt;D'origines humbles et ordinaires, [founderName], notre [leaderTitle] des premiers temps, s'éleva au-dessus de sa condition et imposa sa volonté inébranlable.</li>
     <li>honorific-&gt;le Magnifique</li>
     <li>honorific-&gt;le Grand</li>
     <li>honorific-&gt;le Saint</li>
@@ -342,7 +342,7 @@
     <li>story(uses=1,priority=-10)-&gt;Les [memberNamePlural] jurèrent une loyauté éternelle à [founderName] et à ses descendants, à jamais liés par une servitude dévouée.</li>
     <li>story(uses=1,priority=-10)-&gt;[founderName] inspira beaucoup de gens à mener une vie droite, et reçut ainsi notre dévotion sans fin.</li>
     <li>story(uses=1,priority=-10)-&gt;Avec une armée de fidèles à ses ordres, la lignée de [founderName] a duré jusqu'à nos jours, représentée par notre chef bien-aimé.</li>
-    <li>story(uses=1,priority=-10)-&gt;Notre chef bien-aimé, dernier successeur de [founderName], nous mènera à la prospérité et nous permettra à tous de vivre une vie [memeAdjective].</li>
+    <li>story(uses=1,priority=-10)-&gt;Notre chef bien-aimé, dernier successeur de [founderName], nous mènera à la prospérité et nous permettra à tous d'adopter un mode de vie [memeAdjective].</li>
   </VME_CultOfPersonalityDescription.rules.rulesStrings>
 
   <!-- EN: 
@@ -365,7 +365,7 @@
     <li>creation-&gt;Il y avait un vide sans fin. Dans ce vide se forma [deity0_name], et ainsi commença le compte du temps.</li>
     <li>episode(uses=1)-&gt;Ce n'est qu'en étudiant attentivement [deity0_name] que nous pourrons vraiment comprendre la nature de la réalité.</li>
     <li>episode(uses=1)-&gt;Nous devons reconnaître ce divin immanent en toute chose autour de nous, et respecter comme sacrée toute création au sein de [deity0_name].</li>
-    <li>episode(uses=1)-&gt;Pour vraiment comprendre la nature de [deity0_name], nous devons contempler en silence et avec respect tout ce qu'il contient.</li>
+    <li>episode(uses=1)-&gt;Pour vraiment comprendre la nature de [deity0_name], nous devons contempler en silence et avec respect tout ce qui s'y trouve.</li>
     <li>episode(uses=1)-&gt;Maîtriser [deity0_name] serait la conséquence naturelle de notre propre divinité intrinsèque.</li>
   </VME_PantheismDescription.rules.rulesStrings>
 
@@ -447,13 +447,13 @@
   <VME_AgnosticismDescription.rules.rulesStrings>
     <li>story(priority=-999)-&gt;</li>
     <li>setup-&gt;[founderName] nous a fait voir que l'existence de Dieu, du divin et du surnaturel est inconnue et inconnaissable.</li>
-    <li>setup-&gt;[founderName] fut le premier à comprendre que nous n'avions pas besoin de dieux pour expliquer l'Univers.</li>
-    <li>setup-&gt;Frappé par la nature non spirituelle du monde, [founderName] étudia l'histoire et la philosophie, et découvrit la vérité nouvelle qui nous guide.</li>
+    <li>setup-&gt;[founderName] comprit avant quiconque que nous n'avions pas besoin de dieux pour expliquer l'Univers.</li>
+    <li>setup-&gt;Devant la nature non spirituelle du monde, [founderName] étudia l'histoire et la philosophie, et découvrit la vérité nouvelle qui nous guide.</li>
     <li>setup-&gt;Pendant un rituel ancien, [founderName] commença à douter de ses anciennes croyances. Pourquoi consacrer toute sa vie à un dieu inconnaissable ?</li>
     <li>setup-&gt;Sa vie difficile avait poussé [founderName] à rejeter sa foi. Les dieux sont inconnaissables et ne devraient avoir aucune influence sur le quotidien.</li>
     <li>story(uses=1,priority=-10)-&gt;Sans les enseignements de [founderName], les [memberNamePlural] vénéreraient encore d'anciens esprits ; notre peuple se souviendra donc toujours de [founderName], [honorific].</li>
-    <li>story(uses=1,priority=-10)-&gt;Le discours de [founderName] lors d'un [ritualName] inspira beaucoup de gens à mener une vie [memeAdjective], libérée des chaînes de la pensée magique. Notre peuple se souviendra donc toujours de [founderName], [honorific].</li>
-    <li>story(uses=1,priority=-10)-&gt;Notre peuple se souviendra toujours de [founderName], [honorific] : celui qui bannit à jamais la pensée magique de nos esprits.</li>
+    <li>story(uses=1,priority=-10)-&gt;Le discours de [founderName] lors du rituel [ritualName] inspira beaucoup de gens à adopter un mode de vie [memeAdjective], libéré des chaînes de la pensée magique. Notre peuple se souviendra donc toujours de [founderName], [honorific].</li>
+    <li>story(uses=1,priority=-10)-&gt;Notre peuple se souviendra toujours de [founderName], [honorific], qui bannit à jamais la pensée magique de nos esprits.</li>
     <li>honorific-&gt;Tueur de dieux</li>
     <li>honorific-&gt;l'Athée</li>
     <li>honorific-&gt;l'Agnostique</li>
@@ -503,8 +503,8 @@
     <li>speech-&gt;allocution « Connais-toi toi-même »</li>
     <li>lessonIntro-&gt;Je le répète sans cesse : « lâcher prise est la plus difficile des postures » :</li>
     <li>lessonIntro-&gt;Il m'a fallu de longues années de méditation intense pour comprendre que</li>
-    <li>lessonIntro-&gt;Nous ne devons pas être comme les [foeLeader], qui ne se connaissent pas eux-mêmes. Les observer m'a appris une chose :</li>
-    <li>lessonIntro-&gt;En enseignant le yoga sur [place_summary] [place_name], j'ai compris que</li>
+    <li>lessonIntro-&gt;Nous ne devons pas être comme le [foeLeader], qui ne se connaît pas lui-même. L'observer m'a appris une chose :</li>
+    <li>lessonIntro-&gt;En enseignant le yoga sur [place_name], [place_summary], j'ai compris que</li>
     <li>lessonIntro-&gt;Trouvez votre centre et fixez vos intentions pour la journée en vous concentrant sur le lien entre le souffle et le corps. Vous comprendrez alors que</li>
     <li>lessonIntro-&gt;Commencez par une série d'enchaînements entre souffle et mouvement, qui dynamisent et revigorent le corps et l'esprit. Vous saurez enfin que</li>
     <li>lessonIntro-&gt;Une fleur ne pense pas à rivaliser avec la fleur d'à côté. Elle fleurit, tout simplement. Une chose deviendra alors de plus en plus claire :</li>
