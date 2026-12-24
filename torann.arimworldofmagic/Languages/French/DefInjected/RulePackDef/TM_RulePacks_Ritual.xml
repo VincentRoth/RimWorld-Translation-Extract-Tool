@@ -22,22 +22,27 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [ritNoun] [keyDeity] [chosenTheme] [memeConcept] [memeAdjective] -->
   <NamerRitualGifting.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>r_ritualName->{replace: [ritNoun] de [keyDeity]; "de le "-"du "}</li>
+    <li>r_ritualName->{replace: [ritNoun] de [chosenTheme]; "de le "-"du "}</li>
+    <li>r_ritualName->{replace: [ritNoun] de [memeConcept]; "de le "-"du "}</li>
+    <li>r_ritualName->[ritNounMasc] [memeAdjective]</li>
+    <li>ritNoun->don</li>
+    <li>ritNoun->ascension</li>
+    <li>ritNoun->devenir</li>
+    <li>ritNoun->illumination</li>
+    <li>ritNoun->passerelle</li>
+    <li>ritNoun->lien</li>
+    <li>ritNoun->fusion</li>
+    <li>ritNoun->appel</li>
+    <li>ritNoun->clarté</li>
+    <li>ritNoun->élévation</li>
+    <li>ritNoun->éveil</li>
+    <li>ritNoun->évocation</li>
+    <li>ritNounMasc->don</li>
+    <li>ritNounMasc->devenir</li>
+    <li>ritNounMasc->lien</li>
+    <li>ritNounMasc->appel</li>
+    <li>ritNounMasc->éveil</li>
   </NamerRitualGifting.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -62,23 +67,27 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [ritNoun] [keyDeity] [chosenTheme] [memeConcept] [memeAdjective] -->
   <NamerRitualMindMutilation.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>r_ritualName->{replace: [ritNoun] de [keyDeity]; "de le "-"du "}</li>
+    <li>r_ritualName->{replace: [ritNoun] de [chosenTheme]; "de le "-"du "}</li>
+    <li>r_ritualName->{replace: [ritNoun] de [memeConcept]; "de le "-"du "}</li>
+    <li>r_ritualName->[ritNounMasc] [memeAdjective]</li>
+    <li>ritNoun->mutilation de l'esprit</li>
+    <li>ritNoun->coupure de l'âme</li>
+    <li>ritNoun->lacération de l'âme</li>
+    <li>ritNoun->séparation</li>
+    <li>ritNoun->arrachement mental</li>
+    <li>ritNoun->déchirure mentale</li>
+    <li>ritNoun->mutilation de l'âme</li>
+    <li>ritNoun->gravure mentale</li>
+    <li>ritNoun->entaille de l'esprit</li>
+    <li>ritNoun->déchirement de l'âme</li>
+    <li>ritNoun->réduction au silence</li>
+    <li>ritNoun->apaisement</li>
+    <li>ritNoun->étouffement</li>
+    <li>ritNounMasc->arrachement mental</li>
+    <li>ritNounMasc->déchirement mental</li>
+    <li>ritNounMasc->apaisement</li>
+    <li>ritNounMasc->étouffement</li>
   </NamerRitualMindMutilation.rulePack.rulesStrings>
 
 </LanguageData>
