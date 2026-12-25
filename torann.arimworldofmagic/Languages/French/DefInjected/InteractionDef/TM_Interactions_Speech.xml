@@ -4,7 +4,7 @@
   <!-- EN: sever magic speech -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <TM_Speech_SeverMagic.label>TODO</TM_Speech_SeverMagic.label>
+  <TM_Speech_SeverMagic.label>discours de rupture magique</TM_Speech_SeverMagic.label>
 
   <!-- EN: 
     <li>r_logentry->[INITIATOR_nameDef] [praised] [doing] [speechtopic].</li>
@@ -37,39 +37,39 @@
    -->
   <!-- Conserver tels quels : [INITIATOR_nameDef] [praised] [doing] [speechtopic] [crazy] -->
   <TM_Speech_SeverMagic.logRulesInitiator.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [praised] [doing] [speechtopic].</li>
+    <li>r_logentry(p=0.2)-&gt;[INITIATOR_nameDef] [crazy].</li>
+    <li>speechtopic-&gt;la magie</li>
+    <li>speechtopic-&gt;la paix par la puissance</li>
+    <li>speechtopic-&gt;les mages</li>
+    <li>speechtopic-&gt;le chaos</li>
+    <li>speechtopic-&gt;la tentation du pouvoir</li>
+    <li>speechtopic-&gt;la magie et les mages</li>
+    <li>speechtopic-&gt;la séduction de la magie</li>
+    <li>speechtopic-&gt;un cancer biogénétique errant</li>
+    <li>crazy-&gt;a poussé des cris déments</li>
+    <li>crazy-&gt;a entonné un chant</li>
+    <li>crazy-&gt;a psalmodié vers les cieux</li>
+    <li>crazy-&gt;a craché dans l'œil du mage</li>
+    <li>crazy-&gt;a ricané</li>
+    <li>crazy-&gt;a brandi une lame</li>
+    <li>crazy-&gt;a marmonné la même chose en boucle</li>
+    <li>crazy-&gt;a hurlé son défi</li>
+    <li>crazy-&gt;a été pris{INITIATOR_gender ? : e} de spasmes incontrôlables</li>
+    <li>doing-&gt;le contrôle de</li>
+    <li>doing-&gt;l'équilibre de</li>
+    <li>doing-&gt;le sacrifice de</li>
+    <li>doing-&gt;la fin de la tentation de</li>
+    <li>doing-&gt;la manipulation de</li>
+    <li>doing-&gt;la libération de</li>
+    <li>doing-&gt;la résistance à</li>
+    <li>doing-&gt;le rejet de</li>
   </TM_Speech_SeverMagic.logRulesInitiator.rulesStrings>
 
   <!-- EN: bestow magic speech -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <TM_Speech_BestowMagic.label>TODO</TM_Speech_BestowMagic.label>
+  <TM_Speech_BestowMagic.label>discours du don de la magie</TM_Speech_BestowMagic.label>
 
   <!-- EN: 
     <li>r_logentry->[INITIATOR_nameDef] [praised] [doing] [speechtopic].</li>
@@ -102,39 +102,39 @@
    -->
   <!-- Conserver tels quels : [INITIATOR_nameDef] [praised] [doing] [speechtopic] [crazy] -->
   <TM_Speech_BestowMagic.logRulesInitiator.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [praised] [doing] [speechtopic].</li>
+    <li>r_logentry(p=0.2)-&gt;[INITIATOR_nameDef] [crazy].</li>
+    <li>speechtopic-&gt;la magie</li>
+    <li>speechtopic-&gt;la paix par la puissance</li>
+    <li>speechtopic-&gt;les mages</li>
+    <li>speechtopic-&gt;l'ordre</li>
+    <li>speechtopic-&gt;le pouvoir de protéger</li>
+    <li>speechtopic-&gt;la magie et les mages</li>
+    <li>speechtopic-&gt;les bienfaits de la magie</li>
+    <li>speechtopic-&gt;la prochaine étape de l'évolution humaine</li>
+    <li>crazy-&gt;a poussé un rugissement de victoire</li>
+    <li>crazy-&gt;a entonné un chant</li>
+    <li>crazy-&gt;a psalmodié vers les cieux</li>
+    <li>crazy-&gt;a posé une main rassurante sur le mage</li>
+    <li>crazy-&gt;a eu un sourire héroïque</li>
+    <li>crazy-&gt;a brandi un bâton</li>
+    <li>crazy-&gt;a murmuré un mantra</li>
+    <li>crazy-&gt;a offert une bénédiction</li>
+    <li>crazy-&gt;a tendu les bras vers les cieux</li>
+    <li>doing-&gt;la conquête de</li>
+    <li>doing-&gt;l'apprentissage de</li>
+    <li>doing-&gt;la compréhension de</li>
+    <li>doing-&gt;l'usage de</li>
+    <li>doing-&gt;la protection de</li>
+    <li>doing-&gt;la libération de</li>
+    <li>doing-&gt;le soutien à</li>
+    <li>doing-&gt;l'acquisition de</li>
   </TM_Speech_BestowMagic.logRulesInitiator.rulesStrings>
 
   <!-- EN: bestow might speech -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <TM_Speech_BestowMight.label>TODO</TM_Speech_BestowMight.label>
+  <TM_Speech_BestowMight.label>discours du don de la puissance</TM_Speech_BestowMight.label>
 
   <!-- EN: 
     <li>r_logentry->[INITIATOR_nameDef] [praised] [doing] [speechtopic].</li>
@@ -167,33 +167,33 @@
    -->
   <!-- Conserver tels quels : [INITIATOR_nameDef] [praised] [doing] [speechtopic] [crazy] -->
   <TM_Speech_BestowMight.logRulesInitiator.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [praised] [doing] [speechtopic].</li>
+    <li>r_logentry(p=0.2)-&gt;[INITIATOR_nameDef] [crazy].</li>
+    <li>speechtopic-&gt;la prouesse martiale</li>
+    <li>speechtopic-&gt;la force du corps</li>
+    <li>speechtopic-&gt;les guerriers</li>
+    <li>speechtopic-&gt;la discipline</li>
+    <li>speechtopic-&gt;la force de protéger</li>
+    <li>speechtopic-&gt;l'acier et la discipline</li>
+    <li>speechtopic-&gt;les bienfaits de la lame</li>
+    <li>speechtopic-&gt;la prochaine étape de l'évolution humaine</li>
+    <li>crazy-&gt;a poussé un rugissement de victoire</li>
+    <li>crazy-&gt;a entonné un chant de guerre</li>
+    <li>crazy-&gt;a psalmodié vers les cieux</li>
+    <li>crazy-&gt;a posé une main rassurante sur le guerrier</li>
+    <li>crazy-&gt;a eu un sourire héroïque</li>
+    <li>crazy-&gt;a brandi une lame</li>
+    <li>crazy-&gt;a murmuré un mantra</li>
+    <li>crazy-&gt;a offert une bénédiction</li>
+    <li>crazy-&gt;a tendu les bras vers les cieux</li>
+    <li>doing-&gt;la conquête de</li>
+    <li>doing-&gt;l'apprentissage de</li>
+    <li>doing-&gt;la compréhension de</li>
+    <li>doing-&gt;la maîtrise de</li>
+    <li>doing-&gt;la protection de</li>
+    <li>doing-&gt;l'entraînement de</li>
+    <li>doing-&gt;le soutien à</li>
+    <li>doing-&gt;l'acquisition de</li>
   </TM_Speech_BestowMight.logRulesInitiator.rulesStrings>
 
 </LanguageData>

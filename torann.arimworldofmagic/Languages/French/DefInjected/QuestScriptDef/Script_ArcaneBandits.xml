@@ -12,12 +12,12 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [asker_nameDef] [enemyFaction_pawnsPlural] -->
   <TM_OpportunitySite_ArcaneBandits.questNameRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questName-&gt;Les bandits arcaniques de [asker_nameDef]</li>
+    <li>questName-&gt;Le camp de bandits arcaniques : [enemyFaction_pawnsPlural]</li>
+    <li>questName-&gt;Le camp des bandits arcaniques</li>
+    <li>questName-&gt;Le camp des pillards arcaniques</li>
+    <li>questName-&gt;Détruire les bandits arcaniques</li>
+    <li>questName-&gt;Aider [asker_nameDef] à protéger des artéfacts magiques</li>
   </TM_OpportunitySite_ArcaneBandits.questNameRules.rulesStrings>
 
   <!-- EN: 
@@ -26,7 +26,7 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [asker_nameFull] [asker_faction_leaderTitle] [asker_faction_name] [siteFaction_pawnsPlural] [siteFaction_name] [asker_nameDef] [asker_label] [sitePart0_description] [allRewardsDescriptions] -->
   <TM_OpportunitySite_ArcaneBandits.questDescriptionRules.rulesStrings>
-    <li>TODO</li>
+    <li>questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] de [asker_faction_name], nous a envoyé un message. Des [siteFaction_pawnsPlural] auraient établi un avant-poste à proximité et menaceraient d'attaquer le village de [asker_faction_name] s'il ne leur remet pas ses artéfacts. Le camp est sous le contrôle de [siteFaction_name].\n\n[asker_nameDef] nous demande d'éliminer ces infâmes voyous, c'est-à-dire de les détruire ou de les chasser de leur avant-poste. Voici ce que l'on sait du camp : [sitePart0_description].\n\nEn cas de réussite, [asker_label] nous enverra une partie des artéfacts ; [allRewardsDescriptions]</li>
   </TM_OpportunitySite_ArcaneBandits.questDescriptionRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->
@@ -38,7 +38,7 @@
   <!-- EN: The arcane bandits successfully pilfered the arcane artifacts from [asker_faction_name]. [asker_label] is displeased with you. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [asker_faction_name] [asker_label] -->
-  <TM_OpportunitySite_ArcaneBandits.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>TODO</TM_OpportunitySite_ArcaneBandits.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+  <TM_OpportunitySite_ArcaneBandits.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Les bandits arcaniques ont réussi à dérober les artéfacts arcaniques de [asker_faction_name]. Votre commanditaire, [asker_label], vous en veut.</TM_OpportunitySite_ArcaneBandits.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
 
   <!-- EN: Quest failed: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
@@ -49,7 +49,7 @@
   <!-- EN: After your botched assault, the arcane bandits immediately attacked and stole several artifacts. [asker_label] is disappointed in you. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [asker_label] -->
-  <TM_OpportunitySite_ArcaneBandits.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>TODO</TM_OpportunitySite_ArcaneBandits.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
+  <TM_OpportunitySite_ArcaneBandits.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>Après votre assaut raté, les bandits arcaniques ont aussitôt attaqué et volé plusieurs artéfacts. Vous avez déçu votre commanditaire, [asker_label].</TM_OpportunitySite_ArcaneBandits.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
 
   <!-- EN: Payment arrived -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
@@ -59,6 +59,6 @@
   <!-- EN: You have defeated the arcane bandits!\n\nThe payment from [asker_faction_name] has arrived. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [asker_faction_name] -->
-  <TM_OpportunitySite_ArcaneBandits.root.nodes.siteAllEnemiesDefeated.node.customLetterText.slateRef>TODO</TM_OpportunitySite_ArcaneBandits.root.nodes.siteAllEnemiesDefeated.node.customLetterText.slateRef>
+  <TM_OpportunitySite_ArcaneBandits.root.nodes.siteAllEnemiesDefeated.node.customLetterText.slateRef>Vous avez vaincu les bandits arcaniques !\n\nLe paiement de [asker_faction_name] est arrivé.</TM_OpportunitySite_ArcaneBandits.root.nodes.siteAllEnemiesDefeated.node.customLetterText.slateRef>
 
 </LanguageData>
