@@ -1711,7 +1711,7 @@
 
   <!-- EN: {0}; choose armor material x{1} next -->
   <!-- Conserver tels quels : {0} {1} -->
-  <CT_Shuttle_UI_InstallCandidate_MaterialsWithDeferredStuff>{0} ; choisir ensuite le matériau d'armure x{1}</CT_Shuttle_UI_InstallCandidate_MaterialsWithDeferredStuff>
+  <CT_Shuttle_UI_InstallCandidate_MaterialsWithDeferredStuff>{0} ; choisir ensuite le matériau de blindage x{1}</CT_Shuttle_UI_InstallCandidate_MaterialsWithDeferredStuff>
 
   <!-- EN: Select segment -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
@@ -2795,7 +2795,7 @@
 
   <!-- EN: Provides refrigerated storage and accepts cold-sensitive cargo according to its filter. Cooling requires shuttle power; automatic routing on load requires a cargo logistics core. -->
   <!-- Contexte: Description / infobulle -->
-  <CT_Shuttle_Module_RefrigeratedCargo_Desc>Fournit un stockage réfrigéré et accepte la cargaison sensible au froid selon son filtre. Le refroidissement nécessite l'énergie de la navette ; l'acheminement automatique au chargement nécessite un noyau logistique de cargaison.</CT_Shuttle_Module_RefrigeratedCargo_Desc>
+  <CT_Shuttle_Module_RefrigeratedCargo_Desc>Fournit un stockage réfrigéré et accepte la cargaison qui craint la chaleur selon son filtre. Le refroidissement nécessite l'énergie de la navette ; l'acheminement automatique au chargement nécessite un noyau logistique de cargaison.</CT_Shuttle_Module_RefrigeratedCargo_Desc>
 
   <!-- EN: Hull plating module -->
   <CT_Shuttle_Module_HullPlating_Name>Module de blindage de coque</CT_Shuttle_Module_HullPlating_Name>
@@ -7954,34 +7954,34 @@
   <!-- EN: Armor value -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~17 car. (EN: 11) max=17 -->
-  <CT_Shuttle_Hull_MetricLabel>Valeur d'armure</CT_Shuttle_Hull_MetricLabel>
+  <CT_Shuttle_Hull_MetricLabel>Valeur de blindage</CT_Shuttle_Hull_MetricLabel>
 
   <!-- EN: Armor -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
   <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
-  <CT_Shuttle_Hull_MetricShortLabel>Armure</CT_Shuttle_Hull_MetricShortLabel>
+  <CT_Shuttle_Hull_MetricShortLabel>Blindage</CT_Shuttle_Hull_MetricShortLabel>
 
   <!-- EN: Armor value -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~17 car. (EN: 11) max=17 -->
-  <CT_Shuttle_Hull_ArmorMetricLabel>Valeur d'armure</CT_Shuttle_Hull_ArmorMetricLabel>
+  <CT_Shuttle_Hull_ArmorMetricLabel>Valeur de blindage</CT_Shuttle_Hull_ArmorMetricLabel>
 
   <!-- EN: Armor -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
   <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
-  <CT_Shuttle_Hull_ArmorMetricShortLabel>Armure</CT_Shuttle_Hull_ArmorMetricShortLabel>
+  <CT_Shuttle_Hull_ArmorMetricShortLabel>Blindage</CT_Shuttle_Hull_ArmorMetricShortLabel>
 
   <!-- EN: Armor -->
   <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
-  <CT_Shuttle_Type_Module_Armor>Armure</CT_Shuttle_Type_Module_Armor>
+  <CT_Shuttle_Type_Module_Armor>Blindage</CT_Shuttle_Type_Module_Armor>
 
   <!-- EN: Armor value: {0} / {1} ({2}%) -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <!-- Limite: ~40 car. (EN: 29) max=40 -->
-  <CT_Shuttle_Hull_IntegrityLabel>Valeur d'armure : {0} / {1} ({2} %)</CT_Shuttle_Hull_IntegrityLabel>
+  <CT_Shuttle_Hull_IntegrityLabel>Valeur de blindage : {0} / {1} ({2} %)</CT_Shuttle_Hull_IntegrityLabel>
 
   <!-- EN: Resistance score -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
@@ -8023,12 +8023,12 @@
   <CT_Shuttle_Hull_Status_Breached>Brèche</CT_Shuttle_Hull_Status_Breached>
 
   <!-- EN: Armor is severely damaged, but emergency launch is still allowed. -->
-  <CT_Shuttle_Hull_EmergencyLaunchAllowedWarning>L'armure est gravement endommagée, mais le décollage d'urgence reste autorisé.</CT_Shuttle_Hull_EmergencyLaunchAllowedWarning>
+  <CT_Shuttle_Hull_EmergencyLaunchAllowedWarning>Le blindage est gravement endommagé, mais le décollage d'urgence reste autorisé.</CT_Shuttle_Hull_EmergencyLaunchAllowedWarning>
 
   <!-- EN: Armor modules: {0}\nSharp damage multiplier: {1}%\nBlunt damage multiplier: {2}%\nHeat damage multiplier: {3}%\nExplosion damage multiplier: {4}%\nEMP damage multiplier: {5}%\nFlat damage reduction: {6} -->
   <!-- Contexte: Infobulle -->
   <!-- Conserver tels quels : {0} {1} {2} {3} {4} {5} {6} -->
-  <CT_Shuttle_Hull_ArmorTooltip>Modules d'armure : {0}\nMultiplicateur de dégâts tranchants : {1} %\nMultiplicateur de dégâts contondants : {2} %\nMultiplicateur de dégâts de chaleur : {3} %\nMultiplicateur de dégâts d'explosion : {4} %\nMultiplicateur de dégâts d'IEM : {5} %\nRéduction de dégâts fixe : {6}</CT_Shuttle_Hull_ArmorTooltip>
+  <CT_Shuttle_Hull_ArmorTooltip>Modules de blindage : {0}\nMultiplicateur de dégâts tranchants : {1} %\nMultiplicateur de dégâts contondants : {2} %\nMultiplicateur de dégâts de chaleur : {3} %\nMultiplicateur de dégâts d'explosion : {4} %\nMultiplicateur de dégâts d'IEM : {5} %\nRéduction de dégâts fixe : {6}</CT_Shuttle_Hull_ArmorTooltip>
 
   <!-- EN: Select hull armor material -->
   <CT_Shuttle_Hull_SelectArmorStuff>Sélectionner le matériau de blindage de coque</CT_Shuttle_Hull_SelectArmorStuff>
@@ -8634,7 +8634,7 @@
   <CT_Shuttle_Paint_CloseUnsavedTooltip>Les modifications de peinture non enregistrées seront perdues.</CT_Shuttle_Paint_CloseUnsavedTooltip>
 
   <!-- EN: Map-body recoloring is not connected in this phase; the scheme is saved per shuttle and shown in Shuttle Control previews. -->
-  <CT_Shuttle_Paint_MapVisualNotConnected>La recoloration du corps sur la carte n'est pas connectée à cette phase ; le schéma est enregistré par navette et affiché dans les aperçus du contrôle de navette.</CT_Shuttle_Paint_MapVisualNotConnected>
+  <CT_Shuttle_Paint_MapVisualNotConnected>La recoloration du corps sur la carte n'est pas encore active à ce stade ; le schéma est enregistré par navette et affiché dans les aperçus du contrôle de navette.</CT_Shuttle_Paint_MapVisualNotConnected>
 
   <!-- EN: The current paint scheme is also applied to the shuttle on the map. -->
   <CT_Shuttle_Paint_MapVisualConnected>Le schéma de peinture actuel est aussi appliqué à la navette sur la carte.</CT_Shuttle_Paint_MapVisualConnected>
@@ -8715,7 +8715,7 @@
 
   <!-- EN: Armor -->
   <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
-  <CT_Shuttle_CombatTuning_Category_Armor>Armure</CT_Shuttle_CombatTuning_Category_Armor>
+  <CT_Shuttle_CombatTuning_Category_Armor>Blindage</CT_Shuttle_CombatTuning_Category_Armor>
 
   <!-- EN: Fire control -->
   <CT_Shuttle_CombatTuning_Category_FireControl>Conduite de tir</CT_Shuttle_CombatTuning_Category_FireControl>
@@ -8797,7 +8797,7 @@
   <CT_Shuttle_CombatTuning_HullHitPoints>PV de la coque</CT_Shuttle_CombatTuning_HullHitPoints>
 
   <!-- EN: Armor HP bonus -->
-  <CT_Shuttle_CombatTuning_ArmorHitPointsBonus>Bonus de PV d'armure</CT_Shuttle_CombatTuning_ArmorHitPointsBonus>
+  <CT_Shuttle_CombatTuning_ArmorHitPointsBonus>Bonus de PV de blindage</CT_Shuttle_CombatTuning_ArmorHitPointsBonus>
 
   <!-- EN: Sharp damage taken -->
   <CT_Shuttle_CombatTuning_SharpDamage>Dégâts tranchants subis</CT_Shuttle_CombatTuning_SharpDamage>
@@ -8894,7 +8894,7 @@
   <CT_Shuttle_ReleaseNotes_Section_Performance_Title>Performances</CT_Shuttle_ReleaseNotes_Section_Performance_Title>
 
   <!-- EN: Reduced shuttle overhead while idle, running modules, refreshing the UI, and using weapons in test environments with around 400 mods. -->
-  <CT_Shuttle_ReleaseNotes_Performance_01>Surcharge de la navette réduite à l'arrêt, avec des modules en marche, lors de l'actualisation de l'interface et de l'utilisation des armes, dans des environnements de test d'environ 400 mods.</CT_Shuttle_ReleaseNotes_Performance_01>
+  <CT_Shuttle_ReleaseNotes_Performance_01>Coût de calcul de la navette réduit à l'arrêt, avec des modules en marche, lors de l'actualisation de l'interface et de l'utilisation des armes, dans des environnements de test d'environ 400 mods.</CT_Shuttle_ReleaseNotes_Performance_01>
 
   <!-- EN: Performance Analysis samples only while its page is open and stops after you leave. -->
   <CT_Shuttle_ReleaseNotes_Performance_02>L'analyse des performances n'échantillonne que lorsque sa page est ouverte et s'arrête dès que vous la quittez.</CT_Shuttle_ReleaseNotes_Performance_02>
@@ -8944,7 +8944,7 @@
   <CT_Shuttle_Guide_Segments_Summary>Les segments portent les modules et définissent les zones fonctionnelles disponibles.</CT_Shuttle_Guide_Segments_Summary>
 
   <!-- EN: Segments are the shuttle's structural frame. They determine which modules can be installed and what each area can support.\n\nA segment mainly provides installation space. The real capabilities come from modules installed in its slots: power, storage, medicine, weapons, defense, living space, and more. Think of segments as module bays and modules as the functional parts.\n\nThe Kunpeng-class shuttle needs cockpit, power, and cargo segments for basic operation. The cockpit provides control, the power segment provides basic power support, and the cargo segment provides basic cargo support. Additional optional segment positions can be configured for combat, transport, medicine, living space, or logistics needs. -->
-  <CT_Shuttle_Guide_Segments_Body>Les segments forment l'ossature de la navette. Ils déterminent quels modules peuvent être installés et ce que chaque zone peut prendre en charge.\n\nUn segment fournit surtout de l'espace d'installation. Les véritables capacités viennent des modules installés dans ses emplacements : énergie, stockage, médecine, armes, défense, habitat, et plus encore. Voyez les segments comme des logements de modules et les modules comme les pièces fonctionnelles.\n\nLa navette de classe Kunpeng a besoin de segments de cockpit, d'énergie et de cargaison pour fonctionner de base. Le cockpit assure le pilotage, le segment d'énergie fournit le soutien énergétique de base et le segment de cargaison le soutien de base pour la cargaison. Des emplacements de segment facultatifs supplémentaires peuvent être configurés pour des besoins de combat, de transport, de médecine, d'habitat ou de logistique.</CT_Shuttle_Guide_Segments_Body>
+  <CT_Shuttle_Guide_Segments_Body>Les segments forment l'ossature de la navette. Ils déterminent quels modules peuvent être installés et ce que chaque zone peut prendre en charge.\n\nUn segment fournit surtout de l'espace d'installation. Les véritables capacités viennent des modules installés dans ses emplacements : énergie, stockage, médecine, armes, défense, habitat, et plus encore. Voyez les segments comme des logements de modules et les modules comme les pièces fonctionnelles.\n\nLa navette de classe Kunpeng a besoin de segments de cockpit, d'énergie et de cargaison pour assurer son fonctionnement de base. Le cockpit assure le pilotage, le segment d'énergie fournit le soutien énergétique de base et le segment de cargaison le soutien de base pour la cargaison. Des emplacements de segment facultatifs supplémentaires peuvent être configurés pour des besoins de combat, de transport, de médecine, d'habitat ou de logistique.</CT_Shuttle_Guide_Segments_Body>
 
   <!-- EN: About modules -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
@@ -8966,7 +8966,7 @@
   <CT_Shuttle_Guide_Cockpit_Summary>Le cockpit gère le pilotage, la navigation et le décollage.</CT_Shuttle_Guide_Cockpit_Summary>
 
   <!-- EN: The cockpit is the shuttle's control core. It handles launch, control, navigation, and basic command processing.\n\nCockpit slots can host pilot station, control, or navigation modules. These modules usually affect operability, launch conditions, control efficiency, or system responsiveness. For the Kunpeng-class shuttle, cockpit-related modules are the foundation that keeps the craft under proper control.\n\nIf the cockpit is missing, or if key pilot station modules are not installed correctly, the shuttle may be unable to launch or may not meet certain action requirements. -->
-  <CT_Shuttle_Guide_Cockpit_Body>Le cockpit est le centre de commande de la navette. Il gère le décollage, le pilotage, la navigation et le traitement des commandes de base.\n\nLes segments de cockpit peuvent accueillir des modules de poste de pilotage, de contrôle ou de navigation. Ces modules influencent généralement la maniabilité, les conditions de décollage, l'efficacité du pilotage ou la réactivité des systèmes. Pour la navette de classe Kunpeng, les modules liés au cockpit sont la base qui permet de garder l'appareil sous contrôle.\n\nSi le cockpit est absent, ou si les modules de poste de pilotage essentiels ne sont pas installés correctement, la navette peut être incapable de décoller ou ne pas remplir certaines conditions d'action.</CT_Shuttle_Guide_Cockpit_Body>
+  <CT_Shuttle_Guide_Cockpit_Body>Le cockpit est le centre de commande de la navette. Il gère le décollage, le pilotage, la navigation et le traitement des commandes de base.\n\nLes emplacements du cockpit peuvent accueillir des modules de poste de pilotage, de contrôle ou de navigation. Ces modules influencent généralement la maniabilité, les conditions de décollage, l'efficacité du pilotage ou la réactivité des systèmes. Pour la navette de classe Kunpeng, les modules liés au cockpit sont la base qui permet de garder l'appareil sous contrôle.\n\nSi le cockpit est absent, ou si les modules de poste de pilotage essentiels ne sont pas installés correctement, la navette peut être incapable de décoller ou ne pas remplir certaines conditions d'action.</CT_Shuttle_Guide_Cockpit_Body>
 
   <!-- EN: About cargo -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
@@ -8999,7 +8999,7 @@
   <CT_Shuttle_Guide_Weapons_Summary>Les exigences des armes diffèrent ; les calibres 6mm et 40mm peuvent intercepter les projectiles entrants.</CT_Shuttle_Guide_Weapons_Summary>
 
   <!-- EN: Weapon requirements are defined per module. The 6 mm and 40 mm weapons use matching ammunition and magazines; hover their Defense-page rows for reload and fire-control actions. The particle lance draws power while enabled, uses no ammunition, and can fire automatically without a fire-control module.\n\nNative point defense does not require Combat Extended. Install fire-control radar and switch a supported 6 mm or 40 mm weapon to Point Defense mode. It then evaluates incoming explosive or overhead projectiles by speed, range, intended impact, and remaining interception time instead of choosing ordinary hostile targets. Combat Extended contributes its compatible projectile adapter only when CE is present. -->
-  <CT_Shuttle_Guide_Weapons_Body>Les exigences des armes sont définies par module. Les armes de 6mm et de 40mm utilisent des munitions et des chargeurs correspondants ; survolez leurs lignes dans la page Défense pour accéder aux actions de rechargement et de conduite de tir. La lance à particules consomme de l'énergie tant qu'elle est activée, n'utilise aucune munition et peut tirer automatiquement sans module de conduite de tir.\n\nLa défense rapprochée native ne nécessite pas Combat Extended. Installez un radar de conduite de tir et passez une arme de 6mm ou de 40mm compatible en mode défense rapprochée. Elle évalue alors les projectiles explosifs ou aériens entrants selon leur vitesse, leur portée, leur point d'impact prévu et le temps d'interception restant, au lieu de choisir des cibles hostiles ordinaires. Combat Extended n'apporte son adaptateur de projectiles compatible que lorsque CE est présent.</CT_Shuttle_Guide_Weapons_Body>
+  <CT_Shuttle_Guide_Weapons_Body>Les exigences des armes sont définies par module. Les armes de 6mm et de 40mm utilisent des munitions et des chargeurs correspondants ; survolez leurs lignes dans la page Défense pour accéder aux actions de rechargement et de conduite de tir. La lance à particules consomme de l'énergie tant qu'elle est activée, n'utilise aucune munition et peut tirer automatiquement sans module de conduite de tir.\n\nLa défense rapprochée native ne nécessite pas Combat Extended. Installez un radar de conduite de tir et passez une arme de 6mm ou de 40mm compatible en mode défense rapprochée. Elle évalue alors les projectiles entrants, explosifs ou à trajectoire en cloche, selon leur vitesse, leur portée, leur point d'impact prévu et le temps d'interception restant, au lieu de choisir des cibles hostiles ordinaires. Combat Extended n'apporte son adaptateur de projectiles compatible que lorsque CE est présent.</CT_Shuttle_Guide_Weapons_Body>
 
   <!-- EN: Surface Shield regeneration -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
@@ -9010,7 +9010,7 @@
   <CT_Shuttle_Guide_Shields_Summary>Un bouclier de surface activé et alimenté se régénère même sous le feu.</CT_Shuttle_Guide_Shields_Summary>
 
   <!-- EN: Surface Shield owns durable live strength and spends stored shuttle energy when it regenerates. If the module is enabled, the internal bus is powered, and enough energy is available, it restores strength on its configured interval even after a hit or after reaching zero.\n\nAt zero strength it cannot absorb damage until the first successful recharge restores a positive amount. Continued hits do not create a separate recharge delay. The Shield broken downtime combat setting applies only to basic projectile-interceptor shields, not Surface Shield. -->
-  <CT_Shuttle_Guide_Shields_Body>Le bouclier de surface possède une force durable propre et dépense l'énergie stockée de la navette pour se régénérer. Si le module est activé, que le bus interne est alimenté et qu'il y a assez d'énergie, il restaure sa force à l'intervalle configuré, même après un impact ou après être tombé à zéro.\n\nÀ force nulle, il ne peut plus absorber de dégâts tant que la première recharge réussie n'a pas rendu une valeur positive. Les impacts répétés ne créent pas de délai de recharge distinct. Le réglage de combat « Temps d'arrêt après rupture du bouclier » ne s'applique qu'aux boucliers intercepteurs de projectiles de base, pas au bouclier de surface.</CT_Shuttle_Guide_Shields_Body>
+  <CT_Shuttle_Guide_Shields_Body>Le bouclier de surface possède une puissance durable propre et dépense l'énergie stockée de la navette pour se régénérer. Si le module est activé, que le bus interne est alimenté et qu'il y a assez d'énergie, il restaure sa puissance à l'intervalle configuré, même après un impact ou après être tombé à zéro.\n\nÀ puissance nulle, il ne peut plus absorber de dégâts tant que la première recharge réussie n'a pas rendu une valeur positive. Les impacts répétés ne créent pas de délai de recharge distinct. Le réglage de combat « Temps d'arrêt après rupture du bouclier » ne s'applique qu'aux boucliers intercepteurs de projectiles de base, pas au bouclier de surface.</CT_Shuttle_Guide_Shields_Body>
 
   <!-- EN: Processing and launch -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
@@ -10849,10 +10849,10 @@
   <CT_Shuttle_Research_BasicShuttleIII_Description>Complète les systèmes de cargaison et de chargement, ce qui permet de construire la navette de base comme un seul projet complet.\n\nCette étape comprend :\n- Segment de cargaison standard\n- Modules de cargaison\n- Construction complète de la navette de base\n\nL'achever permet de construire des navettes de base.</CT_Shuttle_Research_BasicShuttleIII_Description>
 
   <!-- EN: Colonist use of onboard facilities is disabled at player bases in Other settings. -->
-  <CT_Shuttle_OnboardUse_ColonistsDisabledAtBase>L'utilisation des installations de bord par les colons est désactivée dans les bases du joueur, dans Autres réglages.</CT_Shuttle_OnboardUse_ColonistsDisabledAtBase>
+  <CT_Shuttle_OnboardUse_ColonistsDisabledAtBase>L'utilisation des installations de bord par les colons est désactivée dans les bases du joueur (voir Autres réglages).</CT_Shuttle_OnboardUse_ColonistsDisabledAtBase>
 
   <!-- EN: Mech use of onboard facilities is disabled at player bases in Other settings. -->
-  <CT_Shuttle_OnboardUse_MechsDisabledAtBase>L'utilisation des installations de bord par les mécanoïdes est désactivée dans les bases du joueur, dans Autres réglages.</CT_Shuttle_OnboardUse_MechsDisabledAtBase>
+  <CT_Shuttle_OnboardUse_MechsDisabledAtBase>L'utilisation des installations de bord par les mécanoïdes est désactivée dans les bases du joueur (voir Autres réglages).</CT_Shuttle_OnboardUse_MechsDisabledAtBase>
 
   <!-- EN: {0} is already assigned to this shuttle's loading plan. -->
   <!-- Conserver tels quels : {0} -->
@@ -11077,11 +11077,11 @@
 
   <!-- EN: Unload all non-pawn cargo from every regular and refrigerated bay. -->
   <!-- Contexte: Infobulle -->
-  <CT_Shuttle_Unload_AllTooltip>Décharge toute la cargaison hors colons de toutes les soutes ordinaires et réfrigérées.</CT_Shuttle_Unload_AllTooltip>
+  <CT_Shuttle_Unload_AllTooltip>Décharge toute la cargaison (hors occupants) de toutes les soutes ordinaires et réfrigérées.</CT_Shuttle_Unload_AllTooltip>
 
   <!-- EN: Unload all non-pawn cargo from every regular and refrigerated bay? -->
   <!-- Contexte: Dialogue de confirmation -->
-  <CT_Shuttle_Unload_AllConfirm>Décharger toute la cargaison hors colons de toutes les soutes ordinaires et réfrigérées ?</CT_Shuttle_Unload_AllConfirm>
+  <CT_Shuttle_Unload_AllConfirm>Décharger toute la cargaison (hors occupants) de toutes les soutes ordinaires et réfrigérées ?</CT_Shuttle_Unload_AllConfirm>
 
   <!-- EN: Begin unloading -->
   <CT_Shuttle_Unload_BeginSelected>Commencer le déchargement</CT_Shuttle_Unload_BeginSelected>

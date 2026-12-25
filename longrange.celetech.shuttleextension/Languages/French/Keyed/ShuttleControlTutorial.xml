@@ -17,7 +17,7 @@
   <!-- EN: Power shows remaining generation headroom; Stored Power shows current energy; shield text and ring both show current shield strength; cargo text shows current loaded mass while its outer ring shows remaining capacity; armor shows current integrity. -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~325 car. (EN: 248) max=325 -->
-  <CT_Shuttle_Tutorial_Main_StatusCards_Body>L'énergie indique la marge de production restante ; l'énergie stockée indique l'énergie actuelle ; le texte et l'anneau du bouclier indiquent tous deux la force actuelle du bouclier ; le texte de cargaison indique la masse chargée actuelle tandis que son anneau extérieur indique la capacité restante ; le blindage indique l'intégrité actuelle.</CT_Shuttle_Tutorial_Main_StatusCards_Body>
+  <CT_Shuttle_Tutorial_Main_StatusCards_Body>L'énergie indique la marge de production restante ; l'énergie stockée indique l'énergie actuelle ; le texte et l'anneau du bouclier indiquent tous deux la puissance actuelle du bouclier ; le texte de cargaison indique la masse chargée actuelle tandis que son anneau extérieur indique la capacité restante ; le blindage indique l'intégrité actuelle.</CT_Shuttle_Tutorial_Main_StatusCards_Body>
 
   <!-- EN: Load Cargo -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
@@ -50,7 +50,7 @@
   <CT_Shuttle_Tutorial_Main_Launch_Title>Faire décoller la navette</CT_Shuttle_Tutorial_Main_Launch_Title>
 
   <!-- EN: This button starts the launch flow. Launch availability depends on required segments, modules, power, mass, crew, and current shuttle state. If launch is unavailable, check Launch Check. On confirmation, automatic worktables with orders, active work, or staged materials are paused and remain paused until you resume them manually. -->
-  <CT_Shuttle_Tutorial_Main_Launch_Body>Ce bouton lance la procédure de décollage. La disponibilité du décollage dépend des segments, modules, de l'énergie, de la masse, de l'équipage et de l'état actuel de la navette. Si le décollage est indisponible, consultez le contrôle de décollage. À la confirmation, les établis automatiques ayant des ordres, un travail en cours ou des matériaux préparés sont mis en pause et le restent jusqu'à ce que vous les repreniez manuellement.</CT_Shuttle_Tutorial_Main_Launch_Body>
+  <CT_Shuttle_Tutorial_Main_Launch_Body>Ce bouton lance la procédure de décollage. La disponibilité du décollage dépend des segments et modules requis, de l'énergie, de la masse, de l'équipage et de l'état actuel de la navette. Si le décollage est indisponible, consultez le contrôle de décollage. À la confirmation, les établis automatiques ayant des ordres, un travail en cours ou des matériaux préparés sont mis en pause et le restent jusqu'à ce que vous les repreniez manuellement.</CT_Shuttle_Tutorial_Main_Launch_Body>
 
   <!-- EN: Segment Overview -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
@@ -610,12 +610,12 @@
   <CT_Shuttle_Tutorial_Loading_LogisticsModule_Title>Noyau logistique</CT_Shuttle_Tutorial_Loading_LogisticsModule_Title>
 
   <!-- EN: This panel shows the Cargo Logistics Core and each onboard system's connection status. When installed and enabled, food, medicine, ammunition, production, refrigerated routing, and similar systems can request, deposit, or route cargo. The core stores no items and adds no payload capacity. -->
-  <CT_Shuttle_Tutorial_Loading_LogisticsModule_Body>Ce panneau présente le noyau logistique de cargaison et l'état de connexion de chaque système embarqué. Une fois installés et activés, les systèmes de nourriture, de médicaments, de munitions, de production, d'acheminement réfrigéré et similaires peuvent demander, déposer ou acheminer de la cargaison. Le noyau ne stocke aucun objet et n'ajoute aucune capacité de charge utile.</CT_Shuttle_Tutorial_Loading_LogisticsModule_Body>
+  <CT_Shuttle_Tutorial_Loading_LogisticsModule_Body>Ce panneau présente le noyau logistique de cargaison et l'état de connexion de chaque système embarqué. Une fois le noyau installé et activé, les systèmes de nourriture, de médicaments, de munitions, de production, d'acheminement réfrigéré et similaires peuvent demander, déposer ou acheminer de la cargaison. Le noyau ne stocke aucun objet et n'ajoute aucune capacité de charge utile.</CT_Shuttle_Tutorial_Loading_LogisticsModule_Body>
 
   <!-- EN: Restrictions and Hints -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
-  <CT_Shuttle_Tutorial_Loading_Messages_Title>Restrictions et conseils</CT_Shuttle_Tutorial_Loading_Messages_Title>
+  <CT_Shuttle_Tutorial_Loading_Messages_Title>Restrictions et indications</CT_Shuttle_Tutorial_Loading_Messages_Title>
 
   <!-- EN: If cargo cannot be loaded, capacity is insufficient, jobs are not running, or requirements are missing, the reason is usually shown here. -->
   <!-- Contexte: Message affiché en haut à gauche -->
@@ -629,7 +629,7 @@
 
   <!-- EN: This window prepares a loading plan. The simulation is paused only while this guide is displayed; finishing or skipping it restores your previous time state. -->
   <!-- Contexte: Texte de dialogue -->
-  <CT_Shuttle_Tutorial_LoadDialog_Overview_Body>Cette fenêtre prépare un plan de chargement. La simulation n'est en pause que pendant l'affichage de ce guide ; le terminer ou l'ignorer rétablit votre état de temps précédent.</CT_Shuttle_Tutorial_LoadDialog_Overview_Body>
+  <CT_Shuttle_Tutorial_LoadDialog_Overview_Body>Cette fenêtre prépare un plan de chargement. La simulation n'est en pause que pendant l'affichage de ce guide ; le terminer ou le passer rétablit votre état de temps précédent.</CT_Shuttle_Tutorial_LoadDialog_Overview_Body>
 
   <!-- EN: Load Queue -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
@@ -744,7 +744,7 @@
   <CT_Shuttle_Tutorial_Defense_Shields_Title>Informations du bouclier</CT_Shuttle_Tutorial_Defense_Shields_Title>
 
   <!-- EN: You can check shield type, strength, radius, and recharge state here. An enabled Surface Shield regenerates on its interval whenever the internal bus is powered and stored energy is available; continued hits or reaching zero add no separate downtime. At zero it cannot absorb again until the first successful recharge restores positive strength. Radius and recharge speed are adjustable under Shuttle Defense. -->
-  <CT_Shuttle_Tutorial_Defense_Shields_Body>Vous pouvez consulter ici le type, la force, le rayon et l'état de recharge du bouclier. Un bouclier de surface activé se régénère à son intervalle tant que le bus interne est alimenté et que de l'énergie est stockée ; les impacts répétés ou une chute à zéro n'ajoutent aucun temps d'arrêt distinct. À zéro, il ne peut plus absorber de dégâts tant que la première recharge réussie n'a pas rendu une force positive. Le rayon et la vitesse de recharge se règlent dans « Défense de la navette ».</CT_Shuttle_Tutorial_Defense_Shields_Body>
+  <CT_Shuttle_Tutorial_Defense_Shields_Body>Vous pouvez consulter ici le type, la puissance, le rayon et l'état de recharge du bouclier. Un bouclier de surface activé se régénère à son intervalle tant que le bus interne est alimenté et que de l'énergie est stockée ; les impacts répétés ou une chute à zéro n'ajoutent aucun temps d'arrêt distinct. À zéro, il ne peut plus absorber de dégâts tant que la première recharge réussie n'a pas rendu une puissance positive. Le rayon et la vitesse de recharge se règlent dans « Défense de la navette ».</CT_Shuttle_Tutorial_Defense_Shields_Body>
 
   <!-- EN: Weapon Overview -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
@@ -776,7 +776,7 @@
   <CT_Shuttle_Tutorial_Defense_PointDefense_Title>Mode défense rapprochée</CT_Shuttle_Tutorial_Defense_PointDefense_Title>
 
   <!-- EN: The 6 mm and 40 mm weapons provide native point defense and do not require CE. Install fire-control radar, then set the weapon row's fire-control mode to Point Defense. The weapon will try to intercept incoming explosive or overhead projectiles that satisfy its speed, range, intended-impact, and time-to-impact checks instead of selecting enemies through normal auto-defense logic. -->
-  <CT_Shuttle_Tutorial_Defense_PointDefense_Body>Les armes de 6mm et de 40mm offrent une défense rapprochée native et ne nécessitent pas CE. Installez un radar de conduite de tir, puis réglez le mode de conduite de tir de la ligne d'arme sur « Défense rapprochée ». L'arme tentera d'intercepter les projectiles explosifs ou aériens entrants qui satisfont à ses contrôles de vitesse, de portée, d'impact prévu et de temps avant impact, au lieu de sélectionner des ennemis selon la logique normale de défense automatique.</CT_Shuttle_Tutorial_Defense_PointDefense_Body>
+  <CT_Shuttle_Tutorial_Defense_PointDefense_Body>Les armes de 6mm et de 40mm offrent une défense rapprochée native et ne nécessitent pas CE. Installez un radar de conduite de tir, puis réglez le mode de conduite de tir de la ligne d'arme sur « Défense rapprochée ». L'arme tentera d'intercepter les projectiles entrants, explosifs ou à trajectoire en cloche, qui satisfont à ses contrôles de vitesse, de portée, d'impact prévu et de temps avant impact, au lieu de sélectionner des ennemis selon la logique normale de défense automatique.</CT_Shuttle_Tutorial_Defense_PointDefense_Body>
 
   <!-- EN: All Weapon Controls -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
@@ -800,7 +800,7 @@
   <CT_Shuttle_Tutorial_Medical_PatientList_Title>Liste des patients</CT_Shuttle_Tutorial_Medical_PatientList_Title>
 
   <!-- EN: This area only shows patients already inside the medical bay. Select a patient to inspect details and available actions; use Admit Patient to view eligible pawns on the map. -->
-  <CT_Shuttle_Tutorial_Medical_PatientList_Body>Cette zone n'affiche que les patients déjà présents dans l'infirmerie. Sélectionnez un patient pour voir ses détails et les actions disponibles ; utilisez « Admettre un patient » pour voir les colons éligibles sur la carte.</CT_Shuttle_Tutorial_Medical_PatientList_Body>
+  <CT_Shuttle_Tutorial_Medical_PatientList_Body>Cette zone n'affiche que les patients déjà présents dans l'infirmerie. Sélectionnez un patient pour voir ses détails et les actions disponibles ; utilisez « Admettre un patient » pour voir les personnes éligibles sur la carte.</CT_Shuttle_Tutorial_Medical_PatientList_Body>
 
   <!-- EN: Admitting Patients -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
@@ -808,7 +808,7 @@
   <CT_Shuttle_Tutorial_Medical_Admission_Title>Admission des patients</CT_Shuttle_Tutorial_Medical_Admission_Title>
 
   <!-- EN: Select Admit Patient to view eligible pawns on the current map and arrange their transfer into the medical bay. If the button is unavailable, check bay capacity, module state, and restriction hints. -->
-  <CT_Shuttle_Tutorial_Medical_Admission_Body>Sélectionnez « Admettre un patient » pour voir les colons éligibles sur la carte actuelle et organiser leur transfert vers l'infirmerie. Si le bouton est indisponible, vérifiez la capacité de l'infirmerie, l'état du module et les conseils de restriction.</CT_Shuttle_Tutorial_Medical_Admission_Body>
+  <CT_Shuttle_Tutorial_Medical_Admission_Body>Sélectionnez « Admettre un patient » pour voir les personnes éligibles sur la carte actuelle et organiser leur transfert vers l'infirmerie. Si le bouton est indisponible, vérifiez la capacité de l'infirmerie, l'état du module et les indications de restriction.</CT_Shuttle_Tutorial_Medical_Admission_Body>
 
   <!-- EN: Patient Details -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
@@ -850,11 +850,11 @@
   <!-- EN: Restrictions and Hints -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
-  <CT_Shuttle_Tutorial_Medical_Messages_Title>Restrictions et conseils</CT_Shuttle_Tutorial_Medical_Messages_Title>
+  <CT_Shuttle_Tutorial_Medical_Messages_Title>Restrictions et indications</CT_Shuttle_Tutorial_Medical_Messages_Title>
 
   <!-- EN: If a patient cannot enter, treatment cannot start, or surgery requirements are missing, the reason is usually shown here. Check these hints first when something cannot continue. -->
   <!-- Contexte: Message affiché en haut à gauche -->
-  <CT_Shuttle_Tutorial_Medical_Messages_Body>Si un patient ne peut pas entrer, si un traitement ne peut pas démarrer ou s'il manque des prérequis pour une opération, la raison est généralement indiquée ici. Consultez d'abord ces conseils quand quelque chose ne peut pas continuer.</CT_Shuttle_Tutorial_Medical_Messages_Body>
+  <CT_Shuttle_Tutorial_Medical_Messages_Body>Si un patient ne peut pas entrer, si un traitement ne peut pas démarrer ou s'il manque des prérequis pour une opération, la raison est généralement indiquée ici. Consultez d'abord ces indications quand quelque chose ne peut pas continuer.</CT_Shuttle_Tutorial_Medical_Messages_Body>
 
   <!-- EN: Prison Cell Page -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
@@ -862,7 +862,7 @@
   <CT_Shuttle_Tutorial_Prison_Overview_Title>Cellule de prison</CT_Shuttle_Tutorial_Prison_Overview_Title>
 
   <!-- EN: This page manages eligible detainees and prisoners already held in the shuttle's prison cell. The installed cell module, its capacity, and pawn state affect available actions. -->
-  <CT_Shuttle_Tutorial_Prison_Overview_Body>Cette page gère les détenus et prisonniers éligibles déjà retenus dans la cellule de prison de la navette. Le module de cellule installé, sa capacité et l'état du colon influencent les actions disponibles.</CT_Shuttle_Tutorial_Prison_Overview_Body>
+  <CT_Shuttle_Tutorial_Prison_Overview_Body>Cette page gère les détenus et prisonniers éligibles déjà retenus dans la cellule de prison de la navette. Le module de cellule installé, sa capacité et l'état de la personne influencent les actions disponibles.</CT_Shuttle_Tutorial_Prison_Overview_Body>
 
   <!-- EN: Held Prisoners -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
@@ -878,7 +878,7 @@
   <CT_Shuttle_Tutorial_Prison_Admission_Title>Détenus éligibles</CT_Shuttle_Tutorial_Prison_Admission_Title>
 
   <!-- EN: This area shows pawns on the current map that may be detained. Select a target, then choose a carrier on the right and use Carry to Cell; check the card and bottom message when admission is blocked. -->
-  <CT_Shuttle_Tutorial_Prison_Admission_Body>Cette zone montre les colons de la carte actuelle qui peuvent être détenus. Sélectionnez une cible, puis choisissez un porteur à droite et utilisez « Escorter vers la cellule » ; vérifiez la carte et le message du bas quand l'admission est bloquée.</CT_Shuttle_Tutorial_Prison_Admission_Body>
+  <CT_Shuttle_Tutorial_Prison_Admission_Body>Cette zone montre les personnes de la carte actuelle qui peuvent être détenues. Sélectionnez une cible, puis choisissez un porteur à droite et utilisez « Porter vers la cellule de prison » ; vérifiez la carte et le message du bas quand l'admission est bloquée.</CT_Shuttle_Tutorial_Prison_Admission_Body>
 
   <!-- EN: Prisoner Card Information -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
@@ -886,7 +886,7 @@
   <CT_Shuttle_Tutorial_Prison_PrisonerDetail_Title>Informations du prisonnier</CT_Shuttle_Tutorial_Prison_PrisonerDetail_Title>
 
   <!-- EN: Prisoner cards show faction, food, health, and tending state. Hover a card to inspect interaction mode and additional action hints. -->
-  <CT_Shuttle_Tutorial_Prison_PrisonerDetail_Body>Les cartes de prisonniers montrent la faction, la nourriture, la santé et l'état des soins. Survolez une carte pour voir le mode d'interaction et d'autres conseils d'action.</CT_Shuttle_Tutorial_Prison_PrisonerDetail_Body>
+  <CT_Shuttle_Tutorial_Prison_PrisonerDetail_Body>Les cartes de prisonniers montrent la faction, la nourriture, la santé et l'état des soins. Survolez une carte pour voir le mode d'interaction et d'autres indications sur les actions.</CT_Shuttle_Tutorial_Prison_PrisonerDetail_Body>
 
   <!-- EN: Prisoner Operations -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
@@ -896,12 +896,12 @@
   <!-- EN: Use the right panel to switch between carry, feed, tend, and eject operations. Select the required target and worker, then use the button below; disabled-button hints explain missing requirements. -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~257 car. (EN: 196) max=257 -->
-  <CT_Shuttle_Tutorial_Prison_CellStatus_Body>Utilisez le panneau de droite pour alterner entre escorte, alimentation, soins et éjection. Sélectionnez la cible et le travailleur requis, puis utilisez le bouton du bas ; les conseils des boutons désactivés expliquent ce qui manque.</CT_Shuttle_Tutorial_Prison_CellStatus_Body>
+  <CT_Shuttle_Tutorial_Prison_CellStatus_Body>Utilisez le panneau de droite pour alterner entre escorte, alimentation, soins et éjection. Sélectionnez la cible et le travailleur requis, puis utilisez le bouton du bas ; les indications des boutons désactivés expliquent ce qui manque.</CT_Shuttle_Tutorial_Prison_CellStatus_Body>
 
   <!-- EN: Restrictions and Hints -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
-  <CT_Shuttle_Tutorial_Prison_Messages_Title>Restrictions et conseils</CT_Shuttle_Tutorial_Prison_Messages_Title>
+  <CT_Shuttle_Tutorial_Prison_Messages_Title>Restrictions et indications</CT_Shuttle_Tutorial_Prison_Messages_Title>
 
   <!-- EN: If a target cannot be detained, a prisoner cannot be fed, tended, or ejected, or the cell module is unavailable, the reason is usually shown here. -->
   <!-- Contexte: Message affiché en haut à gauche -->
