@@ -9,7 +9,7 @@
   <!-- EN: [PAWN_nameDef] possesses an unnatural, almost pristine beauty that makes [PAWN_objective] stand out among others of [PAWN_possessive] kind. -->
   <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
   <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_objective] [PAWN_possessive] -->
-  <AG_Beauty.degreeDatas.angelic_beauty.description>[PAWN_nameDef] possède une beauté surnaturelle, presque immaculée, qui [PAWN_objective] distingue des autres membres de son espèce.</AG_Beauty.degreeDatas.angelic_beauty.description>
+  <AG_Beauty.degreeDatas.angelic_beauty.description>[PAWN_nameDef] possède une beauté surnaturelle, presque immaculée, qui {PAWN_gender ? le : la} distingue des autres membres de son espèce.</AG_Beauty.degreeDatas.angelic_beauty.description>
 
   <!-- EN: repulsive -->
   <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
@@ -19,7 +19,7 @@
   <!-- EN: [PAWN_nameDef] is so unfathomably ugly and grotesque that merely looking at [PAWN_objective] is enough to make other people nauseous. -->
   <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
   <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_objective] -->
-  <AG_Beauty.degreeDatas.repulsive.description>[PAWN_nameDef] est d'une laideur et d'un grotesque si insondables que [PAWN_objective] regarder suffit à donner la nausée.</AG_Beauty.degreeDatas.repulsive.description>
+  <AG_Beauty.degreeDatas.repulsive.description>[PAWN_nameDef] est d'une laideur et d'un grotesque si insondables que {PAWN_gender ? le : la} regarder suffit à donner la nausée.</AG_Beauty.degreeDatas.repulsive.description>
 
   <!-- EN: angelic beauty -->
   <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
