@@ -22,7 +22,7 @@
   <!-- Conserver tels quels : [asker_faction_leaderTitle] [asker_nameFull] [asker_faction_name] [asker_possessive] [thirdParty] [asker_faction_pawnSingular] [adoptee_nameFull] [willSendShuttle] [asker_royalTitleInCurrentFaction] [asker_pronoun] [adoptee_nameDef] -->
   <AdoptionRequest.questDescriptionRules.rulesStrings>
     <li>questDescription(asker_factionLeader==True)-&gt;[asker_nameFull], [asker_faction_leaderTitle] de [asker_faction_name], vous contacte avec une demande d'adoption : [thirdParty], membre de sa faction, souhaite adopter [adoptee_nameFull].\n\n[willSendShuttle]</li>
-    <li>questDescription(asker_royalInCurrentFaction==True)-&gt;[asker_nameFull], [asker_royalTitleInCurrentFaction] de [asker_faction_name], vous contacte avec une demande d'adoption : [asker_pronoun] souhaite adopter [adoptee_nameFull].\n\n[willSendShuttle]</li>
+    <li>questDescription(asker_royalInCurrentFaction==True)-&gt;[asker_nameFull], [asker_royalTitleInCurrentFaction] de [asker_faction_name], vous contacte avec une demande d'adoption ; [asker_pronoun] souhaite adopter [adoptee_nameFull].\n\n[willSendShuttle]</li>
     <li>willSendShuttle-&gt;Une navette viendra chercher [adoptee_nameDef].</li>
     <li>thirdParty-&gt;un ami à {asker_gender ? lui : elle}</li>
     <li>thirdParty-&gt;un camarade à {asker_gender ? lui : elle}</li>

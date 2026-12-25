@@ -121,7 +121,7 @@
   <!-- Conserver tels quels : [adj] [arcName] [siteDetails] [siteThreat] [studyWarning] [questFailWarning] [questOutcome] [inventor_nameFull] [Number] [AnimalPlural] -->
   <VQE_AbandonedARC.questDescriptionRules.rulesStrings>
     <li>questDescription-&gt;Grâce aux données extraites de l'ancien site du prototype, nous avons localisé un complexe industriel [adj] où s'est poursuivie la construction du [arcName]. Ce vaste site grouillait autrefois d'ingénieurs et de scientifiques qui repoussaient les limites de la technologie ; il se dresse aujourd'hui dans le silence, rattrapé par le temps.\n\nLe site contient [siteDetails], mais il est désormais [siteThreat].\n\n[studyWarning] [questFailWarning]\n\nRéussir cette expédition [questOutcome].</li>
-    <li>questDescription-&gt;Les données du site du prototype ont révélé les coordonnées d'un chantier industriel [adj], où [inventor_nameFull] et son équipe ont poursuivi le développement du [arcName]. Le site s'étend sur une vaste surface, et ses charpentes rouillées et ses murs croulants rappellent sa gloire passée.\n\nLe complexe renferme [siteDetails], mais il est [siteThreat] : il faudra régler ce problème avant toute recherche sérieuse.\n\n[studyWarning] [questFailWarning]\n\nMener à bien cette tâche [questOutcome].</li>
+    <li>questDescription-&gt;Les données du site du prototype ont révélé les coordonnées d'un chantier industriel [adj], où [inventor_nameFull] et son équipe ont poursuivi le développement du [arcName]. Le site s'étend sur une vaste surface, et ses charpentes rouillées et ses murs croulants rappellent sa gloire passée.\n\nLe complexe renferme [siteDetails], mais il est [siteThreat] ; il faudra régler ce problème avant toute recherche sérieuse.\n\n[studyWarning] [questFailWarning]\n\nMener à bien cette tâche [questOutcome].</li>
     <li>questDescription-&gt;En analysant les données du prototype, nous avons repéré un chantier [adj] qui fut l'étape suivante du projet du [arcName]. Ce site, jadis phare de l'ambition industrielle, est désormais un cimetière de l'innovation, ses machines laissées à pourrir à ciel ouvert.\n\nVous y trouverez [siteDetails], mais il est [siteThreat].\n\n[studyWarning] [questFailWarning]\n\nVos efforts ici [questOutcome].</li>
     <li>questDescription-&gt;Les données récupérées sur l'ancien prototype nous ont menés à un complexe industriel [adj] qui a joué un rôle clé dans l'avancée du projet du [arcName]. Autrefois pôle florissant du développement technologique, le site est aujourd'hui en ruine, et seul le vent résonne dans ses halls.\n\nParmi les vestiges se trouvent [siteDetails], mais le complexe est devenu [siteThreat].\n\n[studyWarning] [questFailWarning]\n\nAccomplir cette mission [questOutcome].</li>
     <li>adj-&gt;oublié</li>
@@ -156,12 +156,12 @@
     <li>studyWarning-&gt;Vous devez étudier attentivement les machines anciennes et les composants de générateur.</li>
     <li>studyWarning-&gt;Pour en tirer des connaissances, il faudra examiner en détail les notes de recherche et les pièces de générateur.</li>
     <li>studyWarning-&gt;Une étude approfondie est indispensable pour récupérer des données utiles sur le site.</li>
-    <li>studyWarning-&gt;Les données de ce site pourraient être capitales : il faut tout faire pour l'étudier en profondeur.</li>
+    <li>studyWarning-&gt;Les données de ce site pourraient être capitales ; il faut tout faire pour l'étudier en profondeur.</li>
     <li>questFailWarning-&gt;Si plus de la moitié des machines et notes à étudier sont détruites, la mission échouera.</li>
     <li>questFailWarning-&gt;Trop de dégâts au complexe entraîneront l'échec de la mission.</li>
     <li>questFailWarning-&gt;Détruire trop de matériel de recherche fera échouer la mission.</li>
     <li>questFailWarning-&gt;Si vous ne préservez pas assez de composants à étudier, la mission prendra fin.</li>
-    <li>questFailWarning-&gt;Mesurez vos actes : la réussite de la mission dépend de la préservation du site.</li>
+    <li>questFailWarning-&gt;Mesurez vos actes ; la réussite de la mission dépend de la préservation du site.</li>
     <li>questOutcome-&gt;pourrait nous mener au véritable emplacement de l'ARC</li>
     <li>questOutcome-&gt;pourrait révéler le véritable site de l'ARC</li>
     <li>questOutcome-&gt;pourrait nous orienter vers le projet final de l'ARC</li>

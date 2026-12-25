@@ -15,7 +15,7 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [keysCount] -->
   <DMS_Stele.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;Grâce au décryptage par qubits, nos chercheurs peuvent désormais capter les faibles impulsions d'authentification des glyphes occultech : des plaques de chiffrement scellées que les flottes coloniales ont larguées sur ce monde. Chaque glyphe porte un fragment de la clé d'une stèle enfouie sous ce monde, et les flottes les dispersent pour qu'aucune trouvaille isolée ne permette d'en ouvrir une.\n\nRécupérez [keysCount] glyphes et rapportez-les à la colonie. La lecture d'un jeu complet révélera où se trouve la stèle et comment briser son sceau. Des sites de glyphes apparaîtront au fil du temps, et les Vestiges des pionniers qui y sont affectés montent toujours la garde.\n\nUne fois la stèle rapportée, un décodeur placé contre elle en extraira le savoir.</li>
+    <li>questDescription-&gt;Grâce au décryptage par qubits, nos chercheurs peuvent désormais capter les faibles impulsions d'authentification des glyphes occultech, des plaques de chiffrement scellées que les flottes coloniales ont larguées sur ce monde. Chaque glyphe porte un fragment de la clé d'une stèle enfouie sous ce monde, et les flottes les dispersent pour qu'aucune trouvaille isolée ne permette d'en ouvrir une.\n\nRécupérez [keysCount] glyphes et rapportez-les à la colonie. La lecture d'un jeu complet révélera où se trouve la stèle et comment briser son sceau. Des sites de glyphes apparaîtront au fil du temps, et les Vestiges des pionniers qui y sont affectés montent toujours la garde.\n\nUne fois la stèle rapportée, un décodeur placé contre elle en extraira le savoir.</li>
   </DMS_Stele.questDescriptionRules.rulesStrings>
 
   <!-- EN: 
@@ -31,7 +31,7 @@
    -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <DMS_SteleKey_ImpactSite.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;Nos récepteurs ont capté l'impulsion d'authentification d'un glyphe occultech. Les flottes livrent les glyphes aux installations pionnières par largage orbital, et cette capsule est arrivée bien trop brutalement : elle s'est disloquée au-dessus de l'installation à laquelle elle était destinée et l'a ensevelie sous les débris. Les pionniers ont extrait le glyphe des décombres et l'ont scellé dans un serveur de glyphes au fond des ruines. Les Vestiges des pionniers affectés au site le tiennent toujours.\n\nTrouvez le serveur de glyphes et piratez-le pour libérer le glyphe, puis rapportez le glyphe à la colonie. Lancer le piratage alertera toute la garnison, et si le serveur est détruit, le glyphe l'est avec lui. Si nous laissons le glyphe sur place, il sera perdu avec le site.</li>
+    <li>questDescription-&gt;Nos récepteurs ont capté l'impulsion d'authentification d'un glyphe occultech. Les flottes livrent les glyphes aux installations pionnières par largage orbital, et cette capsule est arrivée bien trop brutalement ; elle s'est disloquée au-dessus de l'installation à laquelle elle était destinée et l'a ensevelie sous les débris. Les pionniers ont extrait le glyphe des décombres et l'ont scellé dans un serveur de glyphes au fond des ruines. Les Vestiges des pionniers affectés au site le tiennent toujours.\n\nTrouvez le serveur de glyphes et piratez-le pour libérer le glyphe, puis rapportez le glyphe à la colonie. Lancer le piratage alertera toute la garnison, et si le serveur est détruit, le glyphe l'est avec lui. Si nous laissons le glyphe sur place, il sera perdu avec le site.</li>
   </DMS_SteleKey_ImpactSite.questDescriptionRules.rulesStrings>
 
   <!-- EN: 
@@ -64,9 +64,9 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [vaultInstructions] [steleMass] -->
   <DMS_SteleVault.questDescriptionRules.rulesStrings>
-    <li>questDescription(retry==False)-&gt;Nos chercheurs ont lu le jeu complet de glyphes occultech. La lecture a fait s'effondrer leurs états quantiques et les glyphes sont épuisés, mais le chiffre qu'ils renfermaient a été résolu : une stèle est enfouie dans un caveau scellé à l'emplacement indiqué, toujours gardée par les Vestiges des pionniers.\n\n[vaultInstructions]</li>
-    <li>questDescription(retry==True)-&gt;Le chiffre résolu des glyphes reste valable. La dernière stèle étant perdue, il désigne la suivante : un autre caveau scellé gardé par les Vestiges des pionniers, à l'emplacement indiqué.\n\n[vaultInstructions]</li>
-    <li>vaultInstructions-&gt;Nettoyez le caveau, revendiquez la stèle, désinstallez-la et rapportez-la à la colonie. Elle pèse [steleMass] kg : prévoyez le transport. Si nous la laissons sur place, elle sera perdue avec le site.</li>
+    <li>questDescription(retry==False)-&gt;Nos chercheurs ont lu le jeu complet de glyphes occultech. La lecture a fait s'effondrer leurs états quantiques et les glyphes sont épuisés, mais le chiffre qu'ils renfermaient a été résolu ; une stèle est enfouie dans un caveau scellé à l'emplacement indiqué, toujours gardée par les Vestiges des pionniers.\n\n[vaultInstructions]</li>
+    <li>questDescription(retry==True)-&gt;Le chiffre résolu des glyphes reste valable. La dernière stèle étant perdue, il désigne la suivante, un autre caveau scellé gardé par les Vestiges des pionniers, à l'emplacement indiqué.\n\n[vaultInstructions]</li>
+    <li>vaultInstructions-&gt;Nettoyez le caveau, revendiquez la stèle, désinstallez-la et rapportez-la à la colonie. Elle pèse [steleMass] kg ; prévoyez le transport. Si nous la laissons sur place, elle sera perdue avec le site.</li>
   </DMS_SteleVault.questDescriptionRules.rulesStrings>
 
   <!-- EN: 

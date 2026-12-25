@@ -39,7 +39,7 @@
     <li>lodgersWasWere(nobleCount&gt;=2)-&gt;étaient</li>
     <li>appreciateAppreciates(nobleCount==1)-&gt;apprécie</li>
     <li>appreciateAppreciates(nobleCount&gt;=2)-&gt;apprécient</li>
-    <li>questDescription-&gt;[stellarch_nameFull] a atteint le sommet de ce qu'[stellarch_pronoun] peut accomplir depuis la surface d'un monde périphérique. Pour progresser dans la Grande Hiérarchie et devenir le bras droit de l'Empereur [emperor_nameFull], [stellarch_nameDef] doit prendre part à une parade d'ascension traditionnelle, après laquelle [stellarch_pronoun] partira en navette rejoindre l'Empereur.\n\nUne parade d'une telle ampleur attirera forcément l'attention des déserteurs.\n\nUne fois cette quête acceptée, vous aurez 5 jours pour préparer la parade. Pensez à renforcer vos défenses et à prévoir des plans de secours, car il est difficile de savoir quel chemin prendra la parade. Vous devrez la protéger de tout danger à chaque instant.\n\nSurveillez les rivaux et les ennemis de [stellarch_nameDef] : ils pourraient juger le moment opportun pour agir et s'emparer du pouvoir.\n\nLa navette amènera les plus hauts nobles à la parade. Vous serez responsable de la sécurité de l'événement. Une fois lancée, la parade avancera lentement à travers la carte pendant 12 heures, après quoi tout le monde, [stellarch_nameDef] compris, embarquera dans la navette et partira.</li>
+    <li>questDescription-&gt;[stellarch_nameFull] a atteint le sommet de ce qu'[stellarch_pronoun] peut accomplir depuis la surface d'un monde périphérique. Pour progresser dans la Grande Hiérarchie et devenir le bras droit de l'Empereur [emperor_nameFull], [stellarch_nameDef] doit prendre part à une parade d'ascension traditionnelle, après laquelle [stellarch_pronoun] partira en navette rejoindre l'Empereur.\n\nUne parade d'une telle ampleur attirera forcément l'attention des déserteurs.\n\nUne fois cette quête acceptée, vous aurez 5 jours pour préparer la parade. Pensez à renforcer vos défenses et à prévoir des plans de secours, car il est difficile de savoir quel chemin prendra la parade. Vous devrez la protéger de tout danger à chaque instant.\n\nSurveillez les rivaux et les ennemis de [stellarch_nameDef] ; ils pourraient juger le moment opportun pour agir et s'emparer du pouvoir.\n\nLa navette amènera les plus hauts nobles à la parade. Vous serez responsable de la sécurité de l'événement. Une fois lancée, la parade avancera lentement à travers la carte pendant 12 heures, après quoi tout le monde, [stellarch_nameDef] compris, embarquera dans la navette et partira.</li>
   </VFEE_Parade.questDescriptionAndNameRules.rulesStrings>
 
   <!-- EN: 
@@ -115,22 +115,22 @@
     <li>CountdownThreatLetterLabel-&gt;Parade annulée</li>
     <li>CountdownThreatLetterText-&gt;[asker_nameFull] a attendu une journée que le danger soit écarté de la colonie, et n'y fera pas atterrir les nobles. La parade d'ascension de [stellarch_nameDef] est annulée.</li>
     <li>letterIntroArrested-&gt;Vous avez arrêté {SUBJECT_definite}, [oneOfThe].</li>
-    <li>lodgerArrestedLeaveMapLetterLabel-&gt;[lodgersLabel] arrêté : départ</li>
+    <li>lodgerArrestedLeaveMapLetterLabel-&gt;Arrestation ([lodgersLabel]) : départ</li>
     <li>lodgerArrestedLeaveMapLetterText-&gt;[letterIntroArrested]\n\n[decidedToLeave]</li>
     <li>letterIntroDeath-&gt;{SUBJECT_definite}, [oneOfThe], est mort.</li>
-    <li>lodgerDiedLeaveMapLetterLabel-&gt;[lodgersLabel] mort : départ</li>
+    <li>lodgerDiedLeaveMapLetterLabel-&gt;Décès ([lodgersLabel]) : départ</li>
     <li>lodgerDiedLeaveMapLetterText-&gt;[letterIntroDeath]\n\n[decidedToLeave]</li>
     <li>letterIntroViolated-&gt;{SUBJECT_definite}, [oneOfThe], a subi une chirurgie forcée.</li>
-    <li>lodgerSurgeryVioLeaveMapLetterLabel-&gt;[lodgersLabel] violé : départ</li>
+    <li>lodgerSurgeryVioLeaveMapLetterLabel-&gt;Atteinte à un invité ([lodgersLabel]) : départ</li>
     <li>lodgerSurgeryVioLeaveMapLetterText-&gt;[letterIntroViolated]\n\n[decidedToLeave]</li>
     <li>letterIntroKidnapped-&gt;{SUBJECT_definite}, [oneOfThe], a été enlevé{SUBJECT_gender ? : e}.</li>
-    <li>lodgerKidnappedLeaveMapLetterLabel-&gt;[lodgersLabel] enlevé : départ</li>
+    <li>lodgerKidnappedLeaveMapLetterLabel-&gt;Enlèvement ([lodgersLabel]) : départ</li>
     <li>lodgerKidnappedLeaveMapLetterText-&gt;[letterIntroKidnapped]\n\n[decidedToLeave]</li>
     <li>letterIntroBanished-&gt;{SUBJECT_definite}, [oneOfThe], a été banni{SUBJECT_gender ? : e}.</li>
-    <li>lodgerBanishedLeaveMapLetterLabel-&gt;[lodgersLabel] banni : départ</li>
+    <li>lodgerBanishedLeaveMapLetterLabel-&gt;Bannissement ([lodgersLabel]) : départ</li>
     <li>lodgerBanishedLeaveMapLetterText-&gt;[letterIntroBanished]\n\n[decidedToLeave]</li>
     <li>letterIntroPsychicRitualTarget-&gt;{SUBJECT_definite}, [oneOfThe], a été la cible d'un rituel psychique.</li>
-    <li>lodgerPsychicRitualTargetLabel-&gt;[lodgersLabel] violé : départ</li>
+    <li>lodgerPsychicRitualTargetLabel-&gt;Atteinte à un invité ([lodgersLabel]) : départ</li>
     <li>lodgerPsychicRitualTargetText-&gt;[letterIntroPsychicRitualTarget]\n\n[decidedToLeave]</li>
     <li>ShuttleDestroyedIntro-&gt;La navette a été détruite.</li>
     <li>ShuttleDestroyedLabel-&gt;Navette détruite : échec de la parade</li>

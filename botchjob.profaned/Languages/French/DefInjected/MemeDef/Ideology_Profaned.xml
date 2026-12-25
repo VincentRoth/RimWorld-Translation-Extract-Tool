@@ -93,12 +93,12 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [deity0_type] [place_summary] [place_name] [ritualName] [altarRoomLabel] [memberNamePlural] [foeLeader] [foeSoldiers] [place_job] [founderName] [foeLeader_objective] [place_personalWeapon] [foeLeader_possessive] [place_powerCenter] [founder_pronoun] [inTheEnd] -->
   <BotchJob_ProfanedMeme.descriptionMaker.rules.rulesStrings>
-    <li>creation(tag=meme_BotchJob_ProfanedMeme)-&gt;[deity0_name] alla trouver son frère et le maudit. Sa chair se mit à pourrir : ainsi naquit le premier profané parmi les dieux.</li>
+    <li>creation(tag=meme_BotchJob_ProfanedMeme)-&gt;[deity0_name] alla trouver son frère et le maudit. Sa chair se mit à pourrir ; ainsi naquit le premier profané parmi les dieux.</li>
     <li>episode(uses=1,tag=meme_BotchJob_ProfanedMeme)-&gt;[deity0_name], [deity0_type], souilla le corps de ses ennemis.</li>
     <li>intro(tag=meme_BotchJob_ProfanedMeme)-&gt;Dans ce lieu ([place_summary]) nommé [place_name] vivait un être humain du nom de [deity0_name]. À la mort de son père, [deity0_name] hérita de la malédiction et devint [deity0_type].</li>
     <li>intro(tag=meme_BotchJob_ProfanedMeme)-&gt;Dans ce lieu ([place_summary]) nommé [place_name], pendant cette cérémonie : [ritualName], [deity0_name] descendit en ce lieu sacré ([altarRoomLabel]) et maudit des humains devant les [memberNamePlural].</li>
     <li>conflict(tag=meme_BotchJob_ProfanedMeme)-&gt;Un [foeLeader] déclara que tous les porte-malédictions étaient des criminels et envoya des [foeSoldiers] persécuter les [memberNamePlural].</li>
-    <li>founderJoin(tag=meme_BotchJob_ProfanedMeme)-&gt;Des [foeSoldiers] aux ordres de le [foeLeader] attaquèrent un jour [founderName], [place_job] de son état. [founderName] tua l'ennemi avec cette arme : [place_personalWeapon], maudit son cadavre et acquit la force de [deity0_name].</li>
+    <li>founderJoin(tag=meme_BotchJob_ProfanedMeme)-&gt;Des [foeSoldiers] aux ordres de le [foeLeader] attaquèrent un jour [founderName], [place_job] de son état. [founderName] tua l'ennemi avec cette arme ([place_personalWeapon]), maudit son cadavre et acquit la force de [deity0_name].</li>
     <li>victory(tag=meme_BotchJob_ProfanedMeme)-&gt;[founderName] mena un groupe de [memberNamePlural] jusqu'au siège du pouvoir ([place_powerCenter]), tua le [foeLeader] et maudit son cadavre. [deity0_name] fit de [founderName] le nouveau [foeLeader].</li>
     <li>setup(tag=meme_BotchJob_ProfanedMeme)-&gt;[founderName] s'écrasa sur un monde lointain. Sans nourriture et parmi ses compagnons morts, [founder_pronoun] accepta la malédiction et gagna en force.</li>
     <li>story(uses=1,tag=meme_BotchJob_ProfanedMeme)-&gt;Pour consacrer leur engagement, [founderName] exigea des croyants qu'ils répandent leur malédiction à travers le royaume.</li>

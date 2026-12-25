@@ -42,7 +42,7 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [map_definite] [allSitePartsDescriptionsExceptFirst] [asker_label] [asker_faction_leaderTitle] [asker_faction_name] -->
   <Gha_AncientSite.questDescriptionRules.rulesStrings>
-    <li>questDescription(askerIsNull==true)-&gt;Nous avons intercepté un faible signal provenant d'une installation abandonnée près de [map_definite]. Son origine est incertaine, mais elle pourrait abriter des ressources précieuses ou une technologie perdue.\n\nIl semble que [allSitePartsDescriptionsExceptFirst]. Prudence : le site présente des signes de l'influence d'Horax.</li>
+    <li>questDescription(askerIsNull==true)-&gt;Nous avons intercepté un faible signal provenant d'une installation abandonnée près de [map_definite]. Son origine est incertaine, mais elle pourrait abriter des ressources précieuses ou une technologie perdue.\n\nIl semble que [allSitePartsDescriptionsExceptFirst]. Prudence, le site présente des signes de l'influence d'Horax.</li>
     <li>questDescription(asker_factionLeader==True)-&gt;[asker_label], [asker_faction_leaderTitle] de [asker_faction_name], nous a signalé une vieille installation non loin de nous. [asker_label] estime qu'elle pourrait contenir une technologie perdue ou des ressources précieuses, mais elle est sans doute dangereuse.\n\n[asker_label] prévient que [allSitePartsDescriptionsExceptFirst]. Préparez-vous aux dangers liés à l'influence d'Horax sur le site.</li>
   </Gha_AncientSite.questDescriptionRules.rulesStrings>
 

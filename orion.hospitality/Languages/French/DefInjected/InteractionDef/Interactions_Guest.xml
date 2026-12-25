@@ -28,12 +28,12 @@
   <!-- Conserver tels quels : [INITIATOR_nameDef] [RECIPIENT_nameDef] [TalkTopicLight] [subject] [complimented] [PersonalCharacteristic] [RECIPIENT_factionName] [PersonFamily] [opinion] [ConceptPositive] [ConceptNegative] [ConceptAny] -->
   <GuestDiplomacy.logRulesInitiator.rulesStrings>
     <li>r_logentry-&gt;[INITIATOR_nameDef] a eu une conversation diplomatique avec [RECIPIENT_nameDef] à propos [TalkTopicLight].</li>
-    <li>r_logentry-&gt;[INITIATOR_nameDef] a discuté avec [RECIPIENT_nameDef] de l'intérêt politique d'un sujet : [subject].</li>
-    <li>r_logentry-&gt;[INITIATOR_nameDef] [complimented] un trait de [RECIPIENT_nameDef] : [PersonalCharacteristic].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a discuté avec [RECIPIENT_nameDef] de l'intérêt politique d'un sujet ([subject]).</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [complimented] un trait de [RECIPIENT_nameDef] ([PersonalCharacteristic]).</li>
     <li>r_logentry-&gt;[INITIATOR_nameDef] [complimented] la faction de [RECIPIENT_nameDef].</li>
     <li>r_logentry-&gt;[INITIATOR_nameDef] [complimented] les relations avec [RECIPIENT_factionName].</li>
     <li>r_logentry-&gt;[INITIATOR_nameDef] a transmis ses amitiés à la famille de [RECIPIENT_nameDef] ([PersonFamily]).</li>
-    <li>r_logentry-&gt;[INITIATOR_nameDef] a tenté de se rapprocher de [RECIPIENT_nameDef] grâce à un point commun : [opinion].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a tenté de se rapprocher de [RECIPIENT_nameDef] grâce à un point commun ([opinion]).</li>
     <li>opinion-&gt;leur soutien (concept : [ConceptPositive])</li>
     <li>opinion-&gt;leur dégoût (concept : [ConceptNegative])</li>
     <li>opinion-&gt;leur peur (concept : [ConceptNegative])</li>
@@ -68,7 +68,7 @@
   <!-- Conserver tels quels : [INITIATOR_nameDef] [saidwords] [RECIPIENT_nameDef] [ConceptPositive] [INITIATOR_factionName] [adjwords] -->
   <CharmGuestAttempt.logRulesInitiator.rulesStrings>
     <li>r_logentry-&gt;[INITIATOR_nameDef] [saidwords] [RECIPIENT_nameDef].</li>
-    <li>r_logentry-&gt;[INITIATOR_nameDef] a vanté à [RECIPIENT_nameDef] les atouts de [INITIATOR_factionName] : [ConceptPositive].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a vanté à [RECIPIENT_nameDef] les atouts de [INITIATOR_factionName] ([ConceptPositive]).</li>
     <li>r_logentry-&gt;[INITIATOR_nameDef] a raconté à [RECIPIENT_nameDef] des choses [adjwords] sur un autre colon.</li>
     <li>r_logentry-&gt;[INITIATOR_nameDef] a présenté [RECIPIENT_nameDef] à un autre colon.</li>
     <li>saidwords-&gt;a dit des choses [adjwords] à</li>
