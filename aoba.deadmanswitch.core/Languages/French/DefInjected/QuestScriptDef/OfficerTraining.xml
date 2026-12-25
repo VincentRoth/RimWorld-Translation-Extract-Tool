@@ -34,8 +34,8 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [asker_nameFull] [issuerFactionName] [playerFactionName] [trainee_nameFull] [newTitle] [asker_pronoun] [trainee_nameDef] [trainingDays] [courseName] [trainee_pronoun] [questAskerReason] [questTrainee] [questExplain] [questEndExplain] [questWarning] -->
   <DMS_OfficerTraining.questDescriptionRules.rulesStrings>
-    <li>questAskerReason-&gt;[asker_nameFull], instructeur{asker_gender ? : rice} de [issuerFactionName], a transmis un avis de stage à la colonie.</li>
-    <li>questAskerReason-&gt;[asker_nameFull], l'officier{asker_gender ? : ère} chargé{asker_gender ? : e} du dossier pour [issuerFactionName], a envoyé un avis officiel sur la bande de la flotte.</li>
+    <li>questAskerReason-&gt;[asker_nameFull], instruct{asker_gender ? eur : rice} de [issuerFactionName], a transmis un avis de stage à la colonie.</li>
+    <li>questAskerReason-&gt;[asker_nameFull], l'offici{asker_gender ? er : ère} chargé{asker_gender ? : e} du dossier pour [issuerFactionName], a envoyé un avis officiel sur la bande de la flotte.</li>
     <li>questAskerReason-&gt;Le commandement de la formation militaire de [issuerFactionName] a adressé un avis officiel à [playerFactionName].</li>
     <li>questTrainee-&gt;[trainee_nameFull] a les états de service requis pour le grade de [newTitle], mais le commandement de la flotte exige que les officiers de ce grade aient suivi suffisamment d'heures de cours avant que le poste puisse leur être officiellement conféré.</li>
     <li>questTrainee-&gt;[trainee_nameFull] figure désormais au tableau d'avancement des forces de colonisation pour le grade de [newTitle]. Le règlement interdit cependant de conférer ce grade à quiconque n'a pas suivi de formation militaire officielle.</li>
@@ -44,7 +44,7 @@
     <li>questExplain-&gt;La flotte réquisitionnera un transport orbital pour emmener [trainee_nameDef] suivre [trainingDays] jours d'instruction au centre de formation qui dispense [courseName].</li>
     <li>questExplain-&gt;[trainee_nameDef] suivra une formation de [trainingDays] jours au centre, le logement étant à la charge des forces de colonisation pendant toute la durée.</li>
     <li>questEndExplain-&gt;À l'issue de la formation, [trainee_pronoun] recevra le grade de [newTitle] au centre et nous sera rendu{trainee_gender ? : e}, avec l'expérience correspondante et, très probablement, une mauvaise habitude en moins.</li>
-    <li>questEndExplain-&gt;Une fois le stage terminé, [trainee_nameDef] sera nommé{trainee_gender ? : e} officier et rendu{trainee_gender ? : e} à [playerFactionName] sain{trainee_gender ? : e} et sauf{trainee_gender ? : ve}.</li>
+    <li>questEndExplain-&gt;Une fois le stage terminé, [trainee_nameDef] sera nommé{trainee_gender ? : e} officier et rendu{trainee_gender ? : e} à [playerFactionName] sain{trainee_gender ? : e} et sau{trainee_gender ? f : ve}.</li>
     <li>questWarning-&gt;Notez que [trainee_nameDef] relève de la discipline militaire de [issuerFactionName] pendant toute la durée du stage. Si [playerFactionName] devient hostile, le stagiaire sera détenu comme le prévoit le règlement.</li>
     <li>questDescription-&gt;[questAskerReason] [questTrainee]\n\n[questExplain] [questEndExplain]\n\n[questWarning]</li>
     <li>questDescription-&gt;[questAskerReason] [questTrainee]\n\n[questExplain] [questEndExplain]\n\n[questWarning]</li>
