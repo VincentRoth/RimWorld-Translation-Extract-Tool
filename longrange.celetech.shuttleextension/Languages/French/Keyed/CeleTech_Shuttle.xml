@@ -119,7 +119,7 @@
   <CT_Shuttle_Page_Loading>Chargement</CT_Shuttle_Page_Loading>
 
   <!-- EN: Processing -->
-  <CT_Shuttle_Page_Processing>En traitement</CT_Shuttle_Page_Processing>
+  <CT_Shuttle_Page_Processing>Traitement</CT_Shuttle_Page_Processing>
 
   <!-- EN: Integration Modules -->
   <CT_Shuttle_Page_ExternalModules>Modules d'intégration</CT_Shuttle_Page_ExternalModules>
@@ -353,17 +353,17 @@
   <!-- EN: Status: enabled -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
-  <CT_Shuttle_Cargo_LogisticsStatusEnabled>Statut : activé</CT_Shuttle_Cargo_LogisticsStatusEnabled>
+  <CT_Shuttle_Cargo_LogisticsStatusEnabled>État : activé</CT_Shuttle_Cargo_LogisticsStatusEnabled>
 
   <!-- EN: Status: disabled -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
-  <CT_Shuttle_Cargo_LogisticsStatusDisabled>Statut : désactivé</CT_Shuttle_Cargo_LogisticsStatusDisabled>
+  <CT_Shuttle_Cargo_LogisticsStatusDisabled>État : désactivé</CT_Shuttle_Cargo_LogisticsStatusDisabled>
 
   <!-- EN: Status: missing -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
-  <CT_Shuttle_Cargo_LogisticsStatusMissing>Statut : absent</CT_Shuttle_Cargo_LogisticsStatusMissing>
+  <CT_Shuttle_Cargo_LogisticsStatusMissing>État : absent</CT_Shuttle_Cargo_LogisticsStatusMissing>
 
   <!-- EN: Moves items between cargo lockers and connected shuttle systems -->
   <!-- Contexte: Description / infobulle -->
@@ -672,7 +672,7 @@
   <CT_Shuttle_Medical_State_TreatmentPending>En attente de soins</CT_Shuttle_Medical_State_TreatmentPending>
 
   <!-- EN: Severe -->
-  <CT_Shuttle_Medical_Triage_Severe>Grave</CT_Shuttle_Medical_Triage_Severe>
+  <CT_Shuttle_Medical_Triage_Severe>Sévère</CT_Shuttle_Medical_Triage_Severe>
 
   <!-- EN: Observation -->
   <CT_Shuttle_Medical_Triage_Observation>Observation</CT_Shuttle_Medical_Triage_Observation>
@@ -803,7 +803,7 @@
   <!-- EN: Status -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <CT_Shuttle_Defense_Status>Statut</CT_Shuttle_Defense_Status>
+  <CT_Shuttle_Defense_Status>État</CT_Shuttle_Defense_Status>
 
   <!-- EN: Unnamed weapon -->
   <CT_Shuttle_Defense_UnnamedWeapon>Arme sans nom</CT_Shuttle_Defense_UnnamedWeapon>
@@ -938,7 +938,7 @@
   <CT_Shuttle_Defense_GroupLinkFireControlTooltip>Lie toutes les armes qui prennent en charge la conduite de tir groupée.</CT_Shuttle_Defense_GroupLinkFireControlTooltip>
 
   <!-- EN: Unlinked -->
-  <CT_Shuttle_Defense_GroupUnlinkFireControl>Déliées</CT_Shuttle_Defense_GroupUnlinkFireControl>
+  <CT_Shuttle_Defense_GroupUnlinkFireControl>Non liées</CT_Shuttle_Defense_GroupUnlinkFireControl>
 
   <!-- EN: Disconnect every weapon that supports group fire control. -->
   <!-- Contexte: Infobulle -->
@@ -1032,7 +1032,7 @@
   <CT_Shuttle_FireControlGizmo_OpenDefenseTooltip>Ouvre la page Défense de la navette (détails des armes et boucliers).</CT_Shuttle_FireControlGizmo_OpenDefenseTooltip>
 
   <!-- EN: Weapon positions -->
-  <CT_Shuttle_Defense_WeaponMap>Position des armes</CT_Shuttle_Defense_WeaponMap>
+  <CT_Shuttle_Defense_WeaponMap>Positions des armes</CT_Shuttle_Defense_WeaponMap>
 
   <!-- EN: Nose north -->
   <CT_Shuttle_Defense_WeaponMapNorthUp>Nez au nord</CT_Shuttle_Defense_WeaponMapNorthUp>
@@ -1054,7 +1054,7 @@
   <CT_Shuttle_Defense_AmmoMeterCountFormat>{0} / {1}</CT_Shuttle_Defense_AmmoMeterCountFormat>
 
   <!-- EN: Last target loss -->
-  <CT_Shuttle_Defense_LastForcedTargetFailure>Dernière cible perdue</CT_Shuttle_Defense_LastForcedTargetFailure>
+  <CT_Shuttle_Defense_LastForcedTargetFailure>Dernière perte de cible</CT_Shuttle_Defense_LastForcedTargetFailure>
 
   <!-- EN: Target -->
   <CT_Shuttle_Defense_Target>Cible</CT_Shuttle_Defense_Target>
@@ -2642,7 +2642,7 @@
   <!-- EN: Target segment module is missing. -->
   <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
   <!-- Limite: ~45 car. (EN: 33) max=45 -->
-  <CT_Shuttle_Command_SegmentModuleEnableTargetMissing>Segment cible manquant.</CT_Shuttle_Command_SegmentModuleEnableTargetMissing>
+  <CT_Shuttle_Command_SegmentModuleEnableTargetMissing>Le module du segment cible est manquant.</CT_Shuttle_Command_SegmentModuleEnableTargetMissing>
 
   <!-- EN: No eligible modules in this segment can change state. -->
   <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
@@ -2816,7 +2816,7 @@
   <CT_Shuttle_Module_BasicShield_Name>Module de bouclier de base</CT_Shuttle_Module_BasicShield_Name>
 
   <!-- EN: Legacy surface shield Mk1 -->
-  <CT_Shuttle_Module_SurfaceShieldMk1_Name>Bouclier de surface Mk1 (ancien)</CT_Shuttle_Module_SurfaceShieldMk1_Name>
+  <CT_Shuttle_Module_SurfaceShieldMk1_Name>Ancien bouclier de surface Mk1</CT_Shuttle_Module_SurfaceShieldMk1_Name>
 
   <!-- EN: Surface shield module I -->
   <CT_Shuttle_Module_SurfaceShieldI_Name>Module de bouclier de surface I</CT_Shuttle_Module_SurfaceShieldI_Name>
@@ -3586,7 +3586,7 @@
 
   <!-- EN: Manufactured -->
   <!-- Auto (mémoire de traduction, autre mod : ogre.ogrestack) : à relire -->
-  <CT_Shuttle_Cargo_Category_Manufactured>Manufacturés</CT_Shuttle_Cargo_Category_Manufactured>
+  <CT_Shuttle_Cargo_Category_Manufactured>Produits manufacturés</CT_Shuttle_Cargo_Category_Manufactured>
 
   <!-- EN: Raw resources -->
   <CT_Shuttle_Cargo_Category_RawResources>Ressources brutes</CT_Shuttle_Cargo_Category_RawResources>
@@ -3606,7 +3606,7 @@
   <CT_Shuttle_Cargo_Category_Buildings>Bâtiments</CT_Shuttle_Cargo_Category_Buildings>
 
   <!-- EN: Chunks -->
-  <CT_Shuttle_Cargo_Category_Chunks>Morceaux de roches</CT_Shuttle_Cargo_Category_Chunks>
+  <CT_Shuttle_Cargo_Category_Chunks>Morceaux</CT_Shuttle_Cargo_Category_Chunks>
 
   <!-- EN: Plants -->
   <CT_Shuttle_Cargo_Category_Plants>Plantes</CT_Shuttle_Cargo_Category_Plants>
@@ -4478,7 +4478,7 @@
   <!-- EN: Status -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <CT_ShuttleCrew_StatusSection>Statut</CT_ShuttleCrew_StatusSection>
+  <CT_ShuttleCrew_StatusSection>État</CT_ShuttleCrew_StatusSection>
 
   <!-- EN: Needs -->
   <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
@@ -4500,7 +4500,7 @@
   <CT_ShuttleCrew_Note>Note</CT_ShuttleCrew_Note>
 
   <!-- EN: No major abnormal status. -->
-  <CT_ShuttleCrew_NoMajorIssues>Aucun statut anormal majeur.</CT_ShuttleCrew_NoMajorIssues>
+  <CT_ShuttleCrew_NoMajorIssues>Aucun état anormal majeur.</CT_ShuttleCrew_NoMajorIssues>
 
   <!-- EN: No human crew is currently loaded. -->
   <CT_ShuttleCrew_NoMembersHuman>Aucun équipage humain n'est actuellement chargé.</CT_ShuttleCrew_NoMembersHuman>
@@ -5835,7 +5835,7 @@
   <CT_Shuttle_PrisonCell_Mode_Carry>Porter</CT_Shuttle_PrisonCell_Mode_Carry>
 
   <!-- EN: Feed -->
-  <CT_Shuttle_PrisonCell_Mode_Feed>Alimentation</CT_Shuttle_PrisonCell_Mode_Feed>
+  <CT_Shuttle_PrisonCell_Mode_Feed>Nourrir</CT_Shuttle_PrisonCell_Mode_Feed>
 
   <!-- EN: Tend -->
   <CT_Shuttle_PrisonCell_Mode_Tend>Soigner</CT_Shuttle_PrisonCell_Mode_Tend>
@@ -6028,7 +6028,7 @@
   <!-- EN: Unpowered -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
-  <CT_Shuttle_Logistics_StatusUnpowered>Sans énergie</CT_Shuttle_Logistics_StatusUnpowered>
+  <CT_Shuttle_Logistics_StatusUnpowered>Hors tension</CT_Shuttle_Logistics_StatusUnpowered>
 
   <!-- EN: Capability missing -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
@@ -6256,7 +6256,7 @@
 
   <!-- EN: Paused -->
   <!-- Auto (mémoire de traduction, autre mod : cruesoe.semirandompfork.continued) : à relire -->
-  <CT_Shuttle_AutoWorkTable_Paused>Suspendu</CT_Shuttle_AutoWorkTable_Paused>
+  <CT_Shuttle_AutoWorkTable_Paused>En pause</CT_Shuttle_AutoWorkTable_Paused>
 
   <!-- EN: Pause -->
   <!-- Auto (mémoire de traduction, autre mod : telefonmast.graphicssettings) : à relire -->
@@ -6293,7 +6293,7 @@
   <!-- EN: Policy status -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
-  <CT_Shuttle_AutoWorkTable_PolicyStatus>État politique</CT_Shuttle_AutoWorkTable_PolicyStatus>
+  <CT_Shuttle_AutoWorkTable_PolicyStatus>État de la politique de production</CT_Shuttle_AutoWorkTable_PolicyStatus>
 
   <!-- EN: Target product -->
   <CT_Shuttle_AutoWorkTable_TargetProduct>Produit cible</CT_Shuttle_AutoWorkTable_TargetProduct>
@@ -6509,7 +6509,7 @@
   <!-- EN: Unpowered -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
-  <CT_Shuttle_Processing_Status_Unpowered>Sans énergie</CT_Shuttle_Processing_Status_Unpowered>
+  <CT_Shuttle_Processing_Status_Unpowered>Hors tension</CT_Shuttle_Processing_Status_Unpowered>
 
   <!-- EN: Output blocked -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
@@ -6586,7 +6586,7 @@
   <CT_Shuttle_Processing_Kind_MachiningUnavailable>Usinage / indisponible</CT_Shuttle_Processing_Kind_MachiningUnavailable>
 
   <!-- EN: Drug lab / unavailable -->
-  <CT_Shuttle_Processing_Kind_DrugLabUnavailable>Laboratoire de drogue / indisponible</CT_Shuttle_Processing_Kind_DrugLabUnavailable>
+  <CT_Shuttle_Processing_Kind_DrugLabUnavailable>Laboratoire chimique / indisponible</CT_Shuttle_Processing_Kind_DrugLabUnavailable>
 
   <!-- EN: Research / unavailable -->
   <CT_Shuttle_Processing_Kind_ResearchUnavailable>Recherche / indisponible</CT_Shuttle_Processing_Kind_ResearchUnavailable>
@@ -7552,7 +7552,7 @@
   <CT_Shuttle_Medical_AdmitNoCandidates>Aucun candidat à l'admission</CT_Shuttle_Medical_AdmitNoCandidates>
 
   <!-- EN: Not receivable -->
-  <CT_Shuttle_Medical_NotReceivable>Non recevable</CT_Shuttle_Medical_NotReceivable>
+  <CT_Shuttle_Medical_NotReceivable>Admission impossible</CT_Shuttle_Medical_NotReceivable>
 
   <!-- EN: Assign carry -->
   <CT_Shuttle_Medical_AssignCarry>Assigner le portage</CT_Shuttle_Medical_AssignCarry>
@@ -7564,7 +7564,7 @@
   <CT_Shuttle_Medical_ActionAdmit>Admettre</CT_Shuttle_Medical_ActionAdmit>
 
   <!-- EN: Not receivable right now; this is a read-only reason display and will not modify game state. -->
-  <CT_Shuttle_Medical_AdmitNotReceivableReadOnly>Non recevable pour le moment ; ceci est un affichage de motif en lecture seule et ne modifiera pas l'état du jeu.</CT_Shuttle_Medical_AdmitNotReceivableReadOnly>
+  <CT_Shuttle_Medical_AdmitNotReceivableReadOnly>Admission impossible pour le moment ; ceci est un affichage de motif en lecture seule et ne modifiera pas l'état du jeu.</CT_Shuttle_Medical_AdmitNotReceivableReadOnly>
 
   <!-- EN: This patient cannot enter the medical bay on their own right now. -->
   <CT_Shuttle_Medical_AdmitSelfUnavailable>Ce patient ne peut pas entrer seul à l'infirmerie pour le moment.</CT_Shuttle_Medical_AdmitSelfUnavailable>
@@ -8031,10 +8031,10 @@
   <CT_Shuttle_Hull_ArmorTooltip>Modules d'armure : {0}\nMultiplicateur de dégâts tranchants : {1} %\nMultiplicateur de dégâts contondants : {2} %\nMultiplicateur de dégâts de chaleur : {3} %\nMultiplicateur de dégâts d'explosion : {4} %\nMultiplicateur de dégâts d'IEM : {5} %\nRéduction de dégâts fixe : {6}</CT_Shuttle_Hull_ArmorTooltip>
 
   <!-- EN: Select hull armor material -->
-  <CT_Shuttle_Hull_SelectArmorStuff>Sélectionner le matériau d'armure de coque</CT_Shuttle_Hull_SelectArmorStuff>
+  <CT_Shuttle_Hull_SelectArmorStuff>Sélectionner le matériau de blindage de coque</CT_Shuttle_Hull_SelectArmorStuff>
 
   <!-- EN: No metallic material is available for hull armor. -->
-  <CT_Shuttle_Hull_NoArmorStuffAvailable>Aucun matériau métallique n'est disponible pour l'armure de coque.</CT_Shuttle_Hull_NoArmorStuffAvailable>
+  <CT_Shuttle_Hull_NoArmorStuffAvailable>Aucun matériau métallique n'est disponible pour le blindage de coque.</CT_Shuttle_Hull_NoArmorStuffAvailable>
 
   <!-- EN: {0} hull plating -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
@@ -8677,7 +8677,7 @@
   <CT_Shuttle_Paint_ResetApplied>Peinture de la navette rétablie par défaut.</CT_Shuttle_Paint_ResetApplied>
 
   <!-- EN: Open combat tuning -->
-  <CT_Shuttle_CombatTuning_Open>Ouvrir l'ajustement de combat</CT_Shuttle_CombatTuning_Open>
+  <CT_Shuttle_CombatTuning_Open>Ouvrir le réglage du combat</CT_Shuttle_CombatTuning_Open>
 
   <!-- EN: Combat tuning -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
@@ -8938,7 +8938,7 @@
   <!-- EN: About segments -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
-  <CT_Shuttle_Guide_Segments_Title>Sur les segments</CT_Shuttle_Guide_Segments_Title>
+  <CT_Shuttle_Guide_Segments_Title>À propos des segments</CT_Shuttle_Guide_Segments_Title>
 
   <!-- EN: Segments carry modules and define available functional areas. -->
   <CT_Shuttle_Guide_Segments_Summary>Les segments portent les modules et définissent les zones fonctionnelles disponibles.</CT_Shuttle_Guide_Segments_Summary>
@@ -8971,7 +8971,7 @@
   <!-- EN: About cargo -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
   <!-- Limite: ~17 car. (EN: 11) max=17 -->
-  <CT_Shuttle_Guide_Cargo_Title>Cargaison</CT_Shuttle_Guide_Cargo_Title>
+  <CT_Shuttle_Guide_Cargo_Title>À propos de la cargaison</CT_Shuttle_Guide_Cargo_Title>
 
   <!-- EN: Cargo lockers store items; logistics modules provide internal access. -->
   <CT_Shuttle_Guide_Cargo_Summary>Les casiers de cargaison stockent les objets ; les modules de logistique donnent l'accès interne.</CT_Shuttle_Guide_Cargo_Summary>
@@ -9026,7 +9026,7 @@
   <!-- EN: About medical -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
-  <CT_Shuttle_Guide_Medical_Title>Infirmerie</CT_Shuttle_Guide_Medical_Title>
+  <CT_Shuttle_Guide_Medical_Title>À propos de l'infirmerie</CT_Shuttle_Guide_Medical_Title>
 
   <!-- EN: The medical bay needs manual patient admission and treatment orders. -->
   <CT_Shuttle_Guide_Medical_Summary>L'infirmerie exige une admission manuelle des patients et des ordres de soins.</CT_Shuttle_Guide_Medical_Summary>
@@ -9047,11 +9047,11 @@
 
   <!-- EN: Worker deconstruction for modules with partial material refunds. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <CT_Shuttle_Settings_Changelog_Deconstruction>Démontage par un ouvrier des modules avec remboursement partiel des matériaux.</CT_Shuttle_Settings_Changelog_Deconstruction>
+  <CT_Shuttle_Settings_Changelog_Deconstruction>Démantèlement par un ouvrier des modules avec remboursement partiel des matériaux.</CT_Shuttle_Settings_Changelog_Deconstruction>
 
   <!-- EN: Auto Kitchen and animal butchery support. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <CT_Shuttle_Settings_Changelog_KitchenButchery>Prise en charge de la cuisine automatique et de la boucherie d'animaux.</CT_Shuttle_Settings_Changelog_KitchenButchery>
+  <CT_Shuttle_Settings_Changelog_KitchenButchery>Prise en charge de la cuisine automatique et du dépeçage d'animaux.</CT_Shuttle_Settings_Changelog_KitchenButchery>
 
   <!-- EN: Prison Cell transport, feeding, and tending. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
@@ -9075,7 +9075,7 @@
 
   <!-- EN: Use Processing for auto worktables, cooking, disassembly, and butchery. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <CT_Shuttle_Settings_Guide_Processing>Utilisez le traitement pour les établis automatiques, la cuisine, le démontage et la boucherie.</CT_Shuttle_Settings_Guide_Processing>
+  <CT_Shuttle_Settings_Guide_Processing>Utilisez le traitement pour les établis automatiques, la cuisine, le démontage et le dépeçage.</CT_Shuttle_Settings_Guide_Processing>
 
   <!-- EN: Module removal requires a worker and refunds part of the materials. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
@@ -9263,7 +9263,7 @@
   <CT_Shuttle_ExternalRuntime_ModuleHost>Détails du module</CT_Shuttle_ExternalRuntime_ModuleHost>
 
   <!-- EN: Select an integration module to inspect its installed slot. -->
-  <CT_Shuttle_ExternalRuntime_SelectRuntime>Sélectionnez un module d'intégration pour inspecter son segment installé.</CT_Shuttle_ExternalRuntime_SelectRuntime>
+  <CT_Shuttle_ExternalRuntime_SelectRuntime>Sélectionnez un module d'intégration pour inspecter l'emplacement où il est installé.</CT_Shuttle_ExternalRuntime_SelectRuntime>
 
   <!-- EN: Module -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
@@ -9319,7 +9319,7 @@
   <!-- EN: Status -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <CT_Shuttle_ExternalRuntime_Status>Statut</CT_Shuttle_ExternalRuntime_Status>
+  <CT_Shuttle_ExternalRuntime_Status>État</CT_Shuttle_ExternalRuntime_Status>
 
   <!-- EN: Per-tick avg -->
   <CT_Shuttle_ExternalRuntime_TickAvg>Moy. par tick</CT_Shuttle_ExternalRuntime_TickAvg>
@@ -9520,7 +9520,7 @@
   <!-- EN: Status -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <CT_Shuttle_Runtime_Binding_Status>Statut</CT_Shuttle_Runtime_Binding_Status>
+  <CT_Shuttle_Runtime_Binding_Status>État</CT_Shuttle_Runtime_Binding_Status>
 
   <!-- EN: Reason -->
   <CT_Shuttle_Runtime_Binding_Reason>Raison</CT_Shuttle_Runtime_Binding_Reason>
@@ -10019,7 +10019,7 @@
   <!-- EN: Launch cooldown active -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
-  <CT_Shuttle_Issue_LaunchCooldown_Title>Temps de recharge du décollage</CT_Shuttle_Issue_LaunchCooldown_Title>
+  <CT_Shuttle_Issue_LaunchCooldown_Title>Temps de recharge du décollage en cours</CT_Shuttle_Issue_LaunchCooldown_Title>
 
   <!-- EN: The shuttle is still on launch cooldown. -->
   <CT_Shuttle_Issue_LaunchCooldown_Detail>La navette est encore en recharge après un décollage.</CT_Shuttle_Issue_LaunchCooldown_Detail>
@@ -10097,7 +10097,7 @@
   <CT_Shuttle_Issue_ShieldDown_Title>Bouclier hors service</CT_Shuttle_Issue_ShieldDown_Title>
 
   <!-- EN: An enabled shield module has no remaining shield strength. -->
-  <CT_Shuttle_Issue_ShieldDown_Detail>Un module de bouclier activé n'a plus de force de bouclier.</CT_Shuttle_Issue_ShieldDown_Detail>
+  <CT_Shuttle_Issue_ShieldDown_Detail>Un module de bouclier activé n'a plus de puissance.</CT_Shuttle_Issue_ShieldDown_Detail>
 
   <!-- EN: Shield cannot recharge right now -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
@@ -11020,7 +11020,7 @@
 
   <!-- EN: Add a whole cargo bay or item category to the unload manifest. -->
   <!-- Contexte: Infobulle -->
-  <CT_Shuttle_Unload_BatchTooltip>Ajoute une soute entière ou une catégorie d'objets au manifeste de décharge.</CT_Shuttle_Unload_BatchTooltip>
+  <CT_Shuttle_Unload_BatchTooltip>Ajoute une soute entière ou une catégorie d'objets au manifeste de déchargement.</CT_Shuttle_Unload_BatchTooltip>
 
   <!-- EN: By cargo bay -->
   <!-- Contexte: En-tête de section -->
@@ -11042,7 +11042,7 @@
 
   <!-- EN: Added all {0} to the unload manifest; {1} stacks changed. -->
   <!-- Conserver tels quels : {0} {1} -->
-  <CT_Shuttle_Unload_BatchApplied>{0} ajouté(e) en totalité au manifeste de décharge ; {1} piles modifiées.</CT_Shuttle_Unload_BatchApplied>
+  <CT_Shuttle_Unload_BatchApplied>{0} ajouté(e) en totalité au manifeste de déchargement ; {1} piles modifiées.</CT_Shuttle_Unload_BatchApplied>
 
   <!-- EN: Stored cargo {0}/{1} -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
@@ -11056,7 +11056,7 @@
   <!-- EN: Unload manifest -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
-  <CT_Shuttle_Unload_ManifestTitle>Manifeste de décharge</CT_Shuttle_Unload_ManifestTitle>
+  <CT_Shuttle_Unload_ManifestTitle>Manifeste de déchargement</CT_Shuttle_Unload_ManifestTitle>
 
   <!-- EN: {0} stacks · {1} items · {2} -->
   <!-- Conserver tels quels : {0} {1} {2} -->
@@ -11070,7 +11070,7 @@
 
   <!-- EN: Remove every stack from the current unload manifest. -->
   <!-- Contexte: Infobulle -->
-  <CT_Shuttle_Unload_ClearSelectionTooltip>Retire toutes les piles du manifeste de décharge actuel.</CT_Shuttle_Unload_ClearSelectionTooltip>
+  <CT_Shuttle_Unload_ClearSelectionTooltip>Retire toutes les piles du manifeste de déchargement actuel.</CT_Shuttle_Unload_ClearSelectionTooltip>
 
   <!-- EN: Unload all -->
   <CT_Shuttle_Unload_All>Tout décharger</CT_Shuttle_Unload_All>
@@ -11103,7 +11103,7 @@
 
   <!-- EN: Remove this stack from the unload manifest. -->
   <!-- Contexte: Infobulle -->
-  <CT_Shuttle_Unload_RemoveSelectionTooltip>Retire cette pile du manifeste de décharge.</CT_Shuttle_Unload_RemoveSelectionTooltip>
+  <CT_Shuttle_Unload_RemoveSelectionTooltip>Retire cette pile du manifeste de déchargement.</CT_Shuttle_Unload_RemoveSelectionTooltip>
 
   <!-- EN: Adjust by 1. Hold Ctrl for 10, Shift for 100, or click the count for an exact value. -->
   <!-- Contexte: Infobulle -->
@@ -11131,7 +11131,7 @@
   <CT_Shuttle_Cargo_UnloadEntryUnavailable>Une pile de cargaison sélectionnée n'est plus disponible.</CT_Shuttle_Cargo_UnloadEntryUnavailable>
 
   <!-- EN: The unload manifest contains a duplicate cargo stack. -->
-  <CT_Shuttle_Cargo_UnloadDuplicateEntry>Le manifeste de décharge contient une pile de cargaison en double.</CT_Shuttle_Cargo_UnloadDuplicateEntry>
+  <CT_Shuttle_Cargo_UnloadDuplicateEntry>Le manifeste de déchargement contient une pile de cargaison en double.</CT_Shuttle_Cargo_UnloadDuplicateEntry>
 
   <!-- EN: A cargo unloading task is already active. -->
   <CT_Shuttle_Cargo_UnloadAlreadyActive>Une tâche de déchargement de cargaison est déjà active.</CT_Shuttle_Cargo_UnloadAlreadyActive>
@@ -11465,7 +11465,7 @@
 
   <!-- EN: Power demand -->
   <!-- Auto (mémoire de traduction, autre mod : sunsetmoderteam.sunsettechnology3) : à relire -->
-  <CT_Shuttle_Performance_Phase_PowerDemand>Consommation électrique</CT_Shuttle_Performance_Phase_PowerDemand>
+  <CT_Shuttle_Performance_Phase_PowerDemand>Demande d'énergie</CT_Shuttle_Performance_Phase_PowerDemand>
 
   <!-- EN: Power Tick -->
   <CT_Shuttle_Performance_Phase_PowerTick>Tick d'énergie</CT_Shuttle_Performance_Phase_PowerTick>
