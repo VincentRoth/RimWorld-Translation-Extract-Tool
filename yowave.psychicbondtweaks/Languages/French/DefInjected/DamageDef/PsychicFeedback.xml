@@ -8,7 +8,7 @@
   <!-- EN: {0} has died from psychic feedback. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <PsychicFeedback.deathMessage>{0} est mort d'une rétroaction psychique.</PsychicFeedback.deathMessage>
+  <PsychicFeedback.deathMessage>{0} est mort{PAWN_gender ? : e} d'une rétroaction psychique.</PsychicFeedback.deathMessage>
 
   <!-- EN: psychic transfer -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -17,6 +17,6 @@
   <!-- EN: {0} has died from psychic overload. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <PsychicTransfer.deathMessage>{0} est mort d'une surcharge psychique.</PsychicTransfer.deathMessage>
+  <PsychicTransfer.deathMessage>{0} est mort{PAWN_gender ? : e} d'une surcharge psychique.</PsychicTransfer.deathMessage>
 
 </LanguageData>

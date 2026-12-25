@@ -44,7 +44,7 @@
   <!-- EN: {0} has been bitten to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <GR_DevastatingBite.deathMessage>{0} a été mordu à mort.</GR_DevastatingBite.deathMessage>
+  <GR_DevastatingBite.deathMessage>{0} a été mordu{PAWN_gender ? : e} à mort.</GR_DevastatingBite.deathMessage>
 
   <!-- EN: acidic chemfuel -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -72,7 +72,7 @@
   <!-- EN: {0} has been bitten to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <GR_VeryToxicBite.deathMessage>{0} a été mordu à mort.</GR_VeryToxicBite.deathMessage>
+  <GR_VeryToxicBite.deathMessage>{0} a été mordu{PAWN_gender ? : e} à mort.</GR_VeryToxicBite.deathMessage>
 
   <!-- EN: light toxic bite -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -81,7 +81,7 @@
   <!-- EN: {0} has been bitten to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <GR_LightToxicBite.deathMessage>{0} a été mordu à mort.</GR_LightToxicBite.deathMessage>
+  <GR_LightToxicBite.deathMessage>{0} a été mordu{PAWN_gender ? : e} à mort.</GR_LightToxicBite.deathMessage>
 
   <!-- EN: hairball -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -90,7 +90,7 @@
   <!-- EN: {0} has been bitten to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <GR_HairballProjectileDamage.deathMessage>{0} a été mordu à mort.</GR_HairballProjectileDamage.deathMessage>
+  <GR_HairballProjectileDamage.deathMessage>{0} a été mordu{PAWN_gender ? : e} à mort.</GR_HairballProjectileDamage.deathMessage>
 
   <!-- EN: suffocating attack -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -99,7 +99,7 @@
   <!-- EN: {0} has been bitten to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <GR_GreatHairballProjectileDamage.deathMessage>{0} a été mordu à mort.</GR_GreatHairballProjectileDamage.deathMessage>
+  <GR_GreatHairballProjectileDamage.deathMessage>{0} a été mordu{PAWN_gender ? : e} à mort.</GR_GreatHairballProjectileDamage.deathMessage>
 
   <!-- EN: toxic explosion -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -138,7 +138,7 @@
   <!-- EN: {0} has been bitten to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <GR_PlagueBite.deathMessage>{0} a été mordu à mort.</GR_PlagueBite.deathMessage>
+  <GR_PlagueBite.deathMessage>{0} a été mordu{PAWN_gender ? : e} à mort.</GR_PlagueBite.deathMessage>
 
   <!-- EN: bomb -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -147,7 +147,7 @@
   <!-- EN: {0} has died in an explosion. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <GR_MiniGrain.deathMessage>{0} est mort dans une explosion.</GR_MiniGrain.deathMessage>
+  <GR_MiniGrain.deathMessage>{0} est mort{PAWN_gender ? : e} dans une explosion.</GR_MiniGrain.deathMessage>
 
   <!-- EN: warping -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->

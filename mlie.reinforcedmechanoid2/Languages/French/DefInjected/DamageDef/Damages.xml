@@ -8,7 +8,7 @@
   <!-- EN: {0} has been shot to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <RM_Damage_ShardShot.deathMessage>{0} a été tué par balle.</RM_Damage_ShardShot.deathMessage>
+  <RM_Damage_ShardShot.deathMessage>{0} a été tué{PAWN_gender ? : e} par balle.</RM_Damage_ShardShot.deathMessage>
 
   <!-- EN: shard -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -17,7 +17,7 @@
   <!-- EN: {0} has been shot to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <RM_Damage_ShardLanceShot.deathMessage>{0} a été tué par balle.</RM_Damage_ShardLanceShot.deathMessage>
+  <RM_Damage_ShardLanceShot.deathMessage>{0} a été tué{PAWN_gender ? : e} par balle.</RM_Damage_ShardLanceShot.deathMessage>
 
   <!-- EN: shard -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -26,7 +26,7 @@
   <!-- EN: {0} has been shot to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <RM_Damage_ShardSwarmerShot.deathMessage>{0} a été tué par balle.</RM_Damage_ShardSwarmerShot.deathMessage>
+  <RM_Damage_ShardSwarmerShot.deathMessage>{0} a été tué{PAWN_gender ? : e} par balle.</RM_Damage_ShardSwarmerShot.deathMessage>
 
   <!-- EN: supercombine explosion -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -35,7 +35,7 @@
   <!-- EN: {0} has died in a supercombine explosion. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <RM_SupercombineExplosion.deathMessage>{0} est mort dans une explosion supercombinée.</RM_SupercombineExplosion.deathMessage>
+  <RM_SupercombineExplosion.deathMessage>{0} est mort{PAWN_gender ? : e} dans une explosion supercombinée.</RM_SupercombineExplosion.deathMessage>
 
   <!-- EN: behemoth attack -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -44,7 +44,7 @@
   <!-- EN: {0} has been smashed to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <RM_BehemothAttack.deathMessage>{0} est mort écrasé.</RM_BehemothAttack.deathMessage>
+  <RM_BehemothAttack.deathMessage>{0} est mort{PAWN_gender ? : e} écrasé{PAWN_gender ? : e}.</RM_BehemothAttack.deathMessage>
 
   <!-- EN: graviton mace attack -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -53,6 +53,6 @@
   <!-- EN: {0} has been smashed to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <RM_GravitonMaceAttack.deathMessage>{0} est mort écrasé.</RM_GravitonMaceAttack.deathMessage>
+  <RM_GravitonMaceAttack.deathMessage>{0} est mort{PAWN_gender ? : e} écrasé{PAWN_gender ? : e}.</RM_GravitonMaceAttack.deathMessage>
 
 </LanguageData>

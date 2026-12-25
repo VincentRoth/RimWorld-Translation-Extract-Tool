@@ -9,8 +9,7 @@
   <!-- EN: {0} has died in an explosion. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
-  <JAHV_Bomb.deathMessage>{0} est mort dans une explosion.</JAHV_Bomb.deathMessage>
+  <JAHV_Bomb.deathMessage>{0} est mort{PAWN_gender ? : e} dans une explosion.</JAHV_Bomb.deathMessage>
 
   <!-- EN: burn -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->

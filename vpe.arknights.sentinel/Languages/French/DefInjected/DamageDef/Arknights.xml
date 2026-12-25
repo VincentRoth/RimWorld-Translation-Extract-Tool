@@ -8,8 +8,7 @@
   <!-- EN: {0} has died in an explosion. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
-  <WisadelBasicBoomSTNL.deathMessage>{0} est mort dans une explosion.</WisadelBasicBoomSTNL.deathMessage>
+  <WisadelBasicBoomSTNL.deathMessage>{0} est mort{PAWN_gender ? : e} dans une explosion.</WisadelBasicBoomSTNL.deathMessage>
 
   <!-- EN: Explosive Dawn -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -18,8 +17,7 @@
   <!-- EN: {0} has died in an explosion. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
-  <DawnBoomSTNL.deathMessage>{0} est mort dans une explosion.</DawnBoomSTNL.deathMessage>
+  <DawnBoomSTNL.deathMessage>{0} est mort{PAWN_gender ? : e} dans une explosion.</DawnBoomSTNL.deathMessage>
 
   <!-- EN: Explosion -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -28,8 +26,7 @@
   <!-- EN: {0} has died in an explosion. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
-  <WGrenadeSTNL.deathMessage>{0} est mort dans une explosion.</WGrenadeSTNL.deathMessage>
+  <WGrenadeSTNL.deathMessage>{0} est mort{PAWN_gender ? : e} dans une explosion.</WGrenadeSTNL.deathMessage>
 
   <!-- EN: slash -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -38,7 +35,7 @@
   <!-- EN: {0} has been cut to death by true damage. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <CutTrueDMGSTNL.deathMessage>{0} a été tailladé à mort par des dégâts réels.</CutTrueDMGSTNL.deathMessage>
+  <CutTrueDMGSTNL.deathMessage>{0} a été tailladé{PAWN_gender ? : e} à mort par des dégâts réels.</CutTrueDMGSTNL.deathMessage>
 
   <!-- EN: arts -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -47,7 +44,7 @@
   <!-- EN: {0} has been cut to death by arts damage. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <ArtsDOTINESSTNL.deathMessage>{0} a été tailladé à mort par des dégâts d'Arts.</ArtsDOTINESSTNL.deathMessage>
+  <ArtsDOTINESSTNL.deathMessage>{0} a été tailladé{PAWN_gender ? : e} à mort par des dégâts d'Arts.</ArtsDOTINESSTNL.deathMessage>
 
   <!-- EN: Crush -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->

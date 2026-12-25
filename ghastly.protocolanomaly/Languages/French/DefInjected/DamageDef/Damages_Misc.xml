@@ -48,7 +48,7 @@
   <!-- EN: {0} has been beamed to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <Gha_PlasmaBeam.deathMessage>{0} a été touché à mort.</Gha_PlasmaBeam.deathMessage>
+  <Gha_PlasmaBeam.deathMessage>{0} a été touché{PAWN_gender ? : e} à mort.</Gha_PlasmaBeam.deathMessage>
 
   <!-- EN: corrupted beam -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -57,6 +57,6 @@
   <!-- EN: {0} has been beamed to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <Gha_PlasmaBeam_Void.deathMessage>{0} a été touché à mort.</Gha_PlasmaBeam_Void.deathMessage>
+  <Gha_PlasmaBeam_Void.deathMessage>{0} a été touché{PAWN_gender ? : e} à mort.</Gha_PlasmaBeam_Void.deathMessage>
 
 </LanguageData>

@@ -8,7 +8,7 @@
   <!-- EN: {0} has been shot to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <BulletInterferon_cy.deathMessage>{0} a été abattu.</BulletInterferon_cy.deathMessage>
+  <BulletInterferon_cy.deathMessage>{0} a été abattu{PAWN_gender ? : e}.</BulletInterferon_cy.deathMessage>
 
   <!-- EN: unstable bullet -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -17,7 +17,7 @@
   <!-- EN: {0} has been shot to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <UnstableBullet_GW_cy.deathMessage>{0} a été abattu.</UnstableBullet_GW_cy.deathMessage>
+  <UnstableBullet_GW_cy.deathMessage>{0} a été abattu{PAWN_gender ? : e}.</UnstableBullet_GW_cy.deathMessage>
 
   <!-- EN: scorching plasma burn -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -44,7 +44,7 @@
   <!-- EN: {0} has been beamed to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <LaserBurn_cy.deathMessage>{0} a été touché à mort.</LaserBurn_cy.deathMessage>
+  <LaserBurn_cy.deathMessage>{0} a été touché{PAWN_gender ? : e} à mort.</LaserBurn_cy.deathMessage>
 
   <!-- EN: bullet -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -53,7 +53,7 @@
   <!-- EN: {0} has been shot to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <Bullet_CY_cy.deathMessage>{0} a été abattu.</Bullet_CY_cy.deathMessage>
+  <Bullet_CY_cy.deathMessage>{0} a été abattu{PAWN_gender ? : e}.</Bullet_CY_cy.deathMessage>
 
   <!-- EN: bullet -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -62,7 +62,7 @@
   <!-- EN: {0} has been shot to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <IgnoreIncomingDamage_cy.deathMessage>{0} a été abattu.</IgnoreIncomingDamage_cy.deathMessage>
+  <IgnoreIncomingDamage_cy.deathMessage>{0} a été abattu{PAWN_gender ? : e}.</IgnoreIncomingDamage_cy.deathMessage>
 
   <!-- EN: bullet -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -71,7 +71,7 @@
   <!-- EN: {0} has been shot to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <Blunt_IgnoreIncomingDamage_cy.deathMessage>{0} a été abattu.</Blunt_IgnoreIncomingDamage_cy.deathMessage>
+  <Blunt_IgnoreIncomingDamage_cy.deathMessage>{0} a été abattu{PAWN_gender ? : e}.</Blunt_IgnoreIncomingDamage_cy.deathMessage>
 
   <!-- EN: unstable bullet -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -80,7 +80,7 @@
   <!-- EN: {0} has died in an explosion. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <ChainBlastCannon_1_cy.deathMessage>{0} est mort dans une explosion.</ChainBlastCannon_1_cy.deathMessage>
+  <ChainBlastCannon_1_cy.deathMessage>{0} est mort{PAWN_gender ? : e} dans une explosion.</ChainBlastCannon_1_cy.deathMessage>
 
   <!-- EN: unstable bullet -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -89,7 +89,7 @@
   <!-- EN: {0} has died in an explosion. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <ChainBlastCannon_2_cy.deathMessage>{0} est mort dans une explosion.</ChainBlastCannon_2_cy.deathMessage>
+  <ChainBlastCannon_2_cy.deathMessage>{0} est mort{PAWN_gender ? : e} dans une explosion.</ChainBlastCannon_2_cy.deathMessage>
 
   <!-- EN: Laser burn -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -98,6 +98,6 @@
   <!-- EN: {0} has been beamed to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <WaveLaser_cy.deathMessage>{0} a été touché à mort.</WaveLaser_cy.deathMessage>
+  <WaveLaser_cy.deathMessage>{0} a été touché{PAWN_gender ? : e} à mort.</WaveLaser_cy.deathMessage>
 
 </LanguageData>

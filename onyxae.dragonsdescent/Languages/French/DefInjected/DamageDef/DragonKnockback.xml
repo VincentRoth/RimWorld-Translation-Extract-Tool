@@ -8,7 +8,6 @@
   <!-- EN: {0} has been smashed to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : mlie.reinforcedmechanoid2) : à relire -->
-  <DD_Knockback.deathMessage>{0} est mort écrasé.</DD_Knockback.deathMessage>
+  <DD_Knockback.deathMessage>{0} est mort{PAWN_gender ? : e} écrasé{PAWN_gender ? : e}.</DD_Knockback.deathMessage>
 
 </LanguageData>
