@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: etch runecircle -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <VPER_Etch_Runecircle.label>graver un cercle runique</VPER_Etch_Runecircle.label>
+
+  <!-- EN: Draws a standard runecircle on the ground at the targeted location. While it does nothing on its own, it acts as a foci for all the non-Runecircle etching abilities of the Runesmith. Records 50% of the user's Psychic Sensitivity as Psychic Charge, which empowers future psycasts involving this Runecircle. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPER_Etch_Runecircle.description>Trace un cercle runique sur le sol à l'endroit ciblé. Il ne fait rien par lui-même, mais sert de foyer à toutes les capacités du forgeur de runes autres que la gravure de cercles. Enregistre 50 % de la sensibilité psychique du lanceur sous forme de charge psychique, qui renforce les prochains pouvoirs psychiques liés à ce cercle runique.</VPER_Etch_Runecircle.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPER_Etch_Runecircle.jobReportString>Utilise la capacité : {0}</VPER_Etch_Runecircle.jobReportString>
+
+  <!-- EN: invoke: Hagalaz -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <VPER_Invoke_Stun.label>invocation : Hagalaz</VPER_Invoke_Stun.label>
+
+  <!-- EN: Invoke a Runecircle's power, adding its Psychic Charge to the pawn's Psychic Sensitivity for the purposes of the psycast. This will force the Runecircle to recharge.\n\nEngraves the mental rune of Hagalaz in the minds of all entities within a large radius of the targeted Runecircle. Stuns all the afflicted for 5 seconds, increased by an additional second per 50% Psychic Sensitivity over 100%. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPER_Invoke_Stun.description>Invoque le pouvoir d'un cercle runique et ajoute sa charge psychique à la sensibilité psychique du lanceur pour ce pouvoir. Le cercle runique doit ensuite se recharger.\n\nGrave la rune mentale de Hagalaz dans l'esprit de tous les êtres présents dans un large rayon autour du cercle runique ciblé. Étourdit tous les êtres touchés pendant 5 secondes, plus une seconde par tranche de 50 % de sensibilité psychique au-delà de 100 %.</VPER_Invoke_Stun.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPER_Invoke_Stun.jobReportString>Utilise la capacité : {0}</VPER_Invoke_Stun.jobReportString>
+
+  <!-- EN: invoke: Ehwaz -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <VPER_Invoke_Speed.label>invocation : Ehwaz</VPER_Invoke_Speed.label>
+
+  <!-- EN: Invoke a Runecircle's power, adding its Psychic Charge to the pawn's Psychic Sensitivity for the purposes of the psycast. This will force the Runecircle to recharge.\n\nEngraves the mental rune of Ehwaz in the minds of all entities within a large radius of the targeted Runecircle. Increases the movement speed of all the afflicted for 120 seconds, increased by an additional second per 1% Psychic Sensitivity over 100%. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPER_Invoke_Speed.description>Invoque le pouvoir d'un cercle runique et ajoute sa charge psychique à la sensibilité psychique du lanceur pour ce pouvoir. Le cercle runique doit ensuite se recharger.\n\nGrave la rune mentale d'Ehwaz dans l'esprit de tous les êtres présents dans un large rayon autour du cercle runique ciblé. Augmente la vitesse de déplacement de tous les êtres touchés pendant 120 secondes, plus une seconde par tranche de 1 % de sensibilité psychique au-delà de 100 %.</VPER_Invoke_Speed.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPER_Invoke_Speed.jobReportString>Utilise la capacité : {0}</VPER_Invoke_Speed.jobReportString>
+
+  <!-- EN: invoke: Isa -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <VPER_Invoke_Turret.label>invocation : Isa</VPER_Invoke_Turret.label>
+
+  <!-- EN: Invoke a Runecircle's power, adding its Psychic Charge to the pawn's Psychic Sensitivity for the purposes of the psycast. This will force the Runecircle to recharge.\n\nEngraves the physical rune of Isa in the air, freezing its moisture and creating a defensive obelisk that blasts frost at hostiles. The obelisk will spawn on a random adjacent empty tile near the Runecircle- if there is no empty tile, this will permanently destroy the Runecircle. Grows stronger at 150%, 200%, 300%, and 400% Psychic Sensitivity. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPER_Invoke_Turret.description>Invoque le pouvoir d'un cercle runique et ajoute sa charge psychique à la sensibilité psychique du lanceur pour ce pouvoir. Le cercle runique doit ensuite se recharger.\n\nGrave la rune physique d'Isa dans l'air, dont elle gèle l'humidité pour créer un obélisque défensif qui projette du givre sur les ennemis. L'obélisque apparaît sur une case libre au hasard à côté du cercle runique ; s'il n'y en a aucune, le cercle runique est détruit définitivement. Devient plus puissant à 150 %, 200 %, 300 % et 400 % de sensibilité psychique.</VPER_Invoke_Turret.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPER_Invoke_Turret.jobReportString>Utilise la capacité : {0}</VPER_Invoke_Turret.jobReportString>
+
+  <!-- EN: invoke: Algiz -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <VPER_Invoke_Defense.label>invocation : Algiz</VPER_Invoke_Defense.label>
+
+  <!-- EN: Invoke a Runecircle's power, adding its Psychic Charge to the pawn's Psychic Sensitivity for the purposes of the psycast. This will force the Runecircle to recharge.\n\nEngraves the mental rune of Ehwaz in the minds of all entities within a large radius of the targeted Runecircle. Decreases the damage taken of all the afflicted for 120 seconds, increased by an additional second per 1% Psychic Sensitivity over 100%. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPER_Invoke_Defense.description>Invoque le pouvoir d'un cercle runique et ajoute sa charge psychique à la sensibilité psychique du lanceur pour ce pouvoir. Le cercle runique doit ensuite se recharger.\n\nGrave la rune mentale d'Algiz dans l'esprit de tous les êtres présents dans un large rayon autour du cercle runique ciblé. Réduit les dégâts subis par tous les êtres touchés pendant 120 secondes, plus une seconde par tranche de 1 % de sensibilité psychique au-delà de 100 %.</VPER_Invoke_Defense.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPER_Invoke_Defense.jobReportString>Utilise la capacité : {0}</VPER_Invoke_Defense.jobReportString>
+
+  <!-- EN: invoke: Sowilo -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <VPER_Invoke_Explosion.label>invocation : Sowilo</VPER_Invoke_Explosion.label>
+
+  <!-- EN: Invoke a Runecircle's power, adding its Psychic Charge to the pawn's Psychic Sensitivity for the purposes of the psycast. This will force the Runecircle to recharge.\n\nEngraves the physical rune of Sowilo in the air, promptly causing a large, fiery explosion. Deals 15 damage, increased by 1 per 8% Psychic Sensitivity over 100%. Notably, has a larger radius than other invocations. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPER_Invoke_Explosion.description>Invoque le pouvoir d'un cercle runique et ajoute sa charge psychique à la sensibilité psychique du lanceur pour ce pouvoir. Le cercle runique doit ensuite se recharger.\n\nGrave la rune physique de Sowilo dans l'air, ce qui provoque aussitôt une grande explosion enflammée. Inflige 15 dégâts, plus 1 par tranche de 8 % de sensibilité psychique au-delà de 100 %. Son rayon est plus grand que celui des autres invocations.</VPER_Invoke_Explosion.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPER_Invoke_Explosion.jobReportString>Utilise la capacité : {0}</VPER_Invoke_Explosion.jobReportString>
+
+  <!-- EN: invoke: Teiwaz -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <VPER_Invoke_Wrath.label>invocation : Teiwaz</VPER_Invoke_Wrath.label>
+
+  <!-- EN: Invoke a Runecircle's power, adding its Psychic Charge to the pawn's Psychic Sensitivity for the purposes of the psycast. This will force the Runecircle to recharge.\n\nEngraves the mental rune of Teiwaz in the minds of all entities within a large radius of the targeted Runecircle. Boosts the melee prowess of all the afflicted for 120 seconds, increased by an additional second per 1% Psychic Sensitivity over 100%. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPER_Invoke_Wrath.description>Invoque le pouvoir d'un cercle runique et ajoute sa charge psychique à la sensibilité psychique du lanceur pour ce pouvoir. Le cercle runique doit ensuite se recharger.\n\nGrave la rune mentale de Teiwaz dans l'esprit de tous les êtres présents dans un large rayon autour du cercle runique ciblé. Renforce les capacités de mêlée de tous les êtres touchés pendant 120 secondes, plus une seconde par tranche de 1 % de sensibilité psychique au-delà de 100 %.</VPER_Invoke_Wrath.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPER_Invoke_Wrath.jobReportString>Utilise la capacité : {0}</VPER_Invoke_Wrath.jobReportString>
+
+  <!-- EN: invoke: Mannaz -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <VPER_Invoke_Summon.label>invocation : Mannaz</VPER_Invoke_Summon.label>
+
+  <!-- EN: Invoke a Runecircle's power, adding its Psychic Charge to the pawn's Psychic Sensitivity for the purposes of the psycast. This will force the Runecircle to recharge.\n\nEngraves the physical rune of Mannaz in the air, summoning the spirits of fallen warriors to aid you in combat for a short time. Spawns one spirit, and one extra per 100% Psychic Sensitivity over 100%. Maximum of 5 Spirits per summoning. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPER_Invoke_Summon.description>Invoque le pouvoir d'un cercle runique et ajoute sa charge psychique à la sensibilité psychique du lanceur pour ce pouvoir. Le cercle runique doit ensuite se recharger.\n\nGrave la rune physique de Mannaz dans l'air, ce qui appelle les esprits de guerriers tombés pour vous aider au combat pendant un court moment. Fait apparaître un esprit, plus un par tranche de 100 % de sensibilité psychique au-delà de 100 %. Maximum de 5 esprits par invocation.</VPER_Invoke_Summon.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPER_Invoke_Summon.jobReportString>Utilise la capacité : {0}</VPER_Invoke_Summon.jobReportString>
+
+  <!-- EN: etch greater runecircle -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 23) max=22 -->
+  <VPER_Etch_Runecircle_Greater.label>graver un grand cercle runique</VPER_Etch_Runecircle_Greater.label>
+
+  <!-- EN: Draws a greater runecircle on the ground at the targeted location. While it does nothing on its own, it acts as a foci for all the non-Runecircle etching abilities of the Runesmith. Records a whopping 150% of the user's Psychic Sensitivity as Psychic Charge, which massively empowers future psycasts involving this Runecircle. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPER_Etch_Runecircle_Greater.description>Trace un grand cercle runique sur le sol à l'endroit ciblé. Il ne fait rien par lui-même, mais sert de foyer à toutes les capacités du forgeur de runes autres que la gravure de cercles. Enregistre pas moins de 150 % de la sensibilité psychique du lanceur sous forme de charge psychique, qui renforce énormément les prochains pouvoirs psychiques liés à ce cercle runique.</VPER_Etch_Runecircle_Greater.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPER_Etch_Runecircle_Greater.jobReportString>Utilise la capacité : {0}</VPER_Etch_Runecircle_Greater.jobReportString>
+
+  <!-- EN: invoke: Berkana -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <VPER_Invoke_Heal.label>invocation : Berkana</VPER_Invoke_Heal.label>
+
+  <!-- EN: Invoke a Runecircle's power, adding its Psychic Charge to the pawn's Psychic Sensitivity for the purposes of the psycast. This will force the Runecircle to recharge.\n\nEngraves the mental rune of Berkana in the bodies of all entities within a large radius of the targeted Runecircle. Restores 30 HP to each pawn in the area, increased by 1 per 10% Psychic Sensitivity over 100%.\n\nThis instant healing is strenuous, and will provide a quadrum-long minor work speed penalty. While this debuff is active, the pawn cannot be healed by this psycast. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPER_Invoke_Heal.description>Invoque le pouvoir d'un cercle runique et ajoute sa charge psychique à la sensibilité psychique du lanceur pour ce pouvoir. Le cercle runique doit ensuite se recharger.\n\nGrave la rune mentale de Berkana dans le corps de tous les êtres présents dans un large rayon autour du cercle runique ciblé. Rend 30 PV à chacun, plus 1 par tranche de 10 % de sensibilité psychique au-delà de 100 %.\n\nCette guérison instantanée est éprouvante et réduit légèrement la vitesse de travail pendant une saison. Tant que ce malus dure, la personne ne peut plus être soignée par ce pouvoir psychique.</VPER_Invoke_Heal.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPER_Invoke_Heal.jobReportString>Utilise la capacité : {0}</VPER_Invoke_Heal.jobReportString>
+
+</LanguageData>

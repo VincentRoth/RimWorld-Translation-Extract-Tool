@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: the leviathan -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Deepcaller_LeviathanHead.label>léviathan</Deepcaller_LeviathanHead.label>
+
+  <!-- EN: The deep, surfaced through a vast head, eight hunting arms, and three stilling flowers. Each organ breaches reality independently, but all open into one submerged body. Its sludge digests resistance itself, and wound any aperture and it is the whole that bleeds. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Deepcaller_LeviathanHead.description>Les Profondeurs, remontées à la surface par une tête immense, huit bras chasseurs et trois fleurs paralysantes. Chaque organe perce la réalité de son côté, mais tous s'ouvrent sur un seul corps submergé. Sa vase digère la résistance elle-même ; blessez n'importe quelle ouverture et c'est le tout qui saigne.</Deepcaller_LeviathanHead.description>
+
+  <!-- EN: maw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <Deepcaller_LeviathanHead.tools.maw.label>gueule</Deepcaller_LeviathanHead.tools.maw.label>
+
+  <!-- EN: sludge spitter -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <Deepcaller_SludgeSpitter.label>cracheur de vase</Deepcaller_SludgeSpitter.label>
+
+  <!-- EN: The leviathan's throat. Not a weapon anyone else could wield. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Deepcaller_SludgeSpitter.description>La gorge du léviathan. Pas une arme que quelqu'un d'autre pourrait manier.</Deepcaller_SludgeSpitter.description>
+
+  <!-- EN: sludge spitter -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Deepcaller_SludgeSpitter.verbs.Verb_LeviathanGlob.label>cracheur de vase</Deepcaller_SludgeSpitter.verbs.Verb_LeviathanGlob.label>
+
+  <!-- EN: sludge glob -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <Deepcaller_SludgeGlob.label>glaire de vase</Deepcaller_SludgeGlob.label>
+
+</LanguageData>

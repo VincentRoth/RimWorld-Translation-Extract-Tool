@@ -1,0 +1,635 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Automatic abyssal meditation access (default: off) -->
+  <Deepcaller_AutomaticMeditation>Accès automatique à la méditation abyssale (par défaut : désactivé)</Deepcaller_AutomaticMeditation>
+
+  <!-- EN: Give every pawn access to abyssal meditation for free. Changes take effect immediately. Turning this off preserves meditation types already purchased with psycast points. -->
+  <Deepcaller_AutomaticMeditationHelp>Donne gratuitement à tout le monde l'accès à la méditation abyssale. Les changements s'appliquent aussitôt. Désactiver cette option conserve les types de méditation déjà achetés avec des points de pouvoir psychique.</Deepcaller_AutomaticMeditationHelp>
+
+  <!-- EN: Spend one psycast point on the abyssal meditation icon in the Psycasts tab, or accept a rare epiphany from contact with the deep. Learning the Deepcaller path alone does not grant this focus.\n\nGrafted tentacles grant a 5% chance each during a sleep cycle. A summoned tentacle grants its caller a 1% chance per fight. Within 10 tiles of a tentacle eating a corpse, each pawn has a 1% chance if their ideology does not object to the offering. Eldritch cult and Esotericism followers also have a 0.5% chance during sleep, completed prayer, meditation, grave visits and rituals.\n\nEpiphanies offer a choice. Existing colonies can also restore free access with the setting above. -->
+  <Deepcaller_MeditationLearningHelp>Dépensez un point de pouvoir psychique sur l'icône de méditation abyssale de l'onglet Psychisme, ou acceptez une rare épiphanie née d'un contact avec les Profondeurs. Apprendre la voie de l'invocateur des profondeurs ne suffit pas à l'obtenir.\n\nChaque tentacule greffé donne 5 % de chances par cycle de sommeil. Un tentacule invoqué donne 1 % de chances par combat à son invocateur. À moins de 10 cases d'un tentacule qui dévore un cadavre, chaque personne a 1 % de chances si son idéologie ne s'oppose pas à l'offrande. Les adeptes du culte indicible et de l'ésotérisme ont aussi 0,5 % de chances pendant le sommeil, une prière achevée, la méditation, les visites aux tombes et les rituels.\n\nLes épiphanies laissent le choix. Les colonies existantes peuvent aussi rétablir l'accès gratuit avec le réglage ci-dessus.</Deepcaller_MeditationLearningHelp>
+
+  <!-- EN: Automatic abyssal meditation access enabled in Deepcaller settings. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <Deepcaller_MeditationEnabledBySetting>Accès automatique à la méditation abyssale activé dans les réglages de Deepcaller.</Deepcaller_MeditationEnabledBySetting>
+
+  <!-- EN: Answered the deep's invitation. -->
+  <Deepcaller_MeditationEnabledByEpiphany>A répondu à l'invitation des Profondeurs.</Deepcaller_MeditationEnabledByEpiphany>
+
+  <!-- EN: Something has noticed you -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <Deepcaller_EpiphanyTitle>Quelque chose vous a remarqué</Deepcaller_EpiphanyTitle>
+
+  <!-- EN: {PAWN_labelShort} glimpsed something beyond this world's skin. {REASON}\n\nAn intelligence waits on the other side. It offers a way to still the mind before its idol, and listen.\n\nAnswering the call permanently grants abyssal meditation to this pawn for free. It grants no psylink or psycast points. Refusing closes these invitations for this pawn; learning the focus with a psycast point remains possible. -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {REASON} -->
+  <Deepcaller_EpiphanyText>{PAWN_labelShort} a entrevu quelque chose au-delà de la peau de ce monde. {REASON}\n\nUne intelligence attend de l'autre côté. Elle offre un moyen d'apaiser l'esprit devant son idole, et d'écouter.\n\nRépondre à l'appel accorde gratuitement et définitivement la méditation abyssale à cette personne, sans lien psychique ni point de pouvoir psychique. Refuser met fin à ces invitations pour elle ; elle pourra toujours l'apprendre avec un point de pouvoir psychique.</Deepcaller_EpiphanyText>
+
+  <!-- EN: The grafted limbs moved in a dream, pointing toward a place without distance. -->
+  <Deepcaller_EpiphanyDream>Les membres greffés ont bougé en rêve, désignant un lieu sans distance.</Deepcaller_EpiphanyDream>
+
+  <!-- EN: Through a fighting tentacle, a presence briefly looked back at its caller. -->
+  <Deepcaller_EpiphanyCombat>À travers un tentacule au combat, une présence a brièvement rendu son regard à qui l'avait invoqué.</Deepcaller_EpiphanyCombat>
+
+  <!-- EN: As a tentacle swallowed an offering nearby, the opening seemed to lead somewhere much further away. -->
+  <Deepcaller_EpiphanyOffering>Alors qu'un tentacule avalait une offrande tout près, l'ouverture a semblé mener bien plus loin.</Deepcaller_EpiphanyOffering>
+
+  <!-- EN: In a moment of reflection, familiar beliefs opened onto something vast and unfamiliar. -->
+  <Deepcaller_EpiphanyReflection>Dans un moment de réflexion, des croyances familières se sont ouvertes sur quelque chose d'immense et d'inconnu.</Deepcaller_EpiphanyReflection>
+
+  <!-- EN: Answer the call — learn abyssal meditation -->
+  <Deepcaller_EpiphanyAccept>Répondre à l'appel : apprendre la méditation abyssale</Deepcaller_EpiphanyAccept>
+
+  <!-- EN: Refuse further invitations for this pawn -->
+  <Deepcaller_EpiphanyRefuse>Refuser toute autre invitation pour cette personne</Deepcaller_EpiphanyRefuse>
+
+  <!-- EN: the deep stirs -->
+  <Deepcaller_GrowthText>les Profondeurs s'agitent</Deepcaller_GrowthText>
+
+  <!-- EN: Growth: {0} / {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Deepcaller_GrowthProgress>Croissance : {0} / {1}</Deepcaller_GrowthProgress>
+
+  <!-- EN: Colossus — {0} growth earned. Meals restore wounds, shields and remaining life. -->
+  <!-- Conserver tels quels : {0} -->
+  <Deepcaller_GrowthMature>Colosse : {0} de croissance acquise. Les repas soignent les plaies, rechargent les boucliers et prolongent la vie restante.</Deepcaller_GrowthMature>
+
+  <!-- EN: torn free -->
+  <Deepcaller_GraspReleased>libération</Deepcaller_GraspReleased>
+
+  <!-- EN: the deep slumbers: requires idol devotion {0} (currently {1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Deepcaller_RiptideNeedsDevotion>les Profondeurs sommeillent : l'idole doit avoir {0} de dévotion (actuellement {1})</Deepcaller_RiptideNeedsDevotion>
+
+  <!-- EN: the deep has no mouth here: raise an idol first -->
+  <Deepcaller_ConsumeNoIdol>les Profondeurs n'ont pas de bouche ici : élevez d'abord une idole</Deepcaller_ConsumeNoIdol>
+
+  <!-- EN: no tentacles answer the call -->
+  <Deepcaller_OvergrowthNoTentacles>aucun tentacule ne répond à l'appel</Deepcaller_OvergrowthNoTentacles>
+
+  <!-- EN: the deep takes hold -->
+  <Deepcaller_SymbioteTaken>les Profondeurs prennent racine</Deepcaller_SymbioteTaken>
+
+  <!-- EN: Deep vitality: {0} / {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Deepcaller_LeviathanPool>Vitalité des Profondeurs : {0} / {1}</Deepcaller_LeviathanPool>
+
+  <!-- EN: {CASTER_labelShort} asked the deep for one graft too many. The tentacle devoured its host. -->
+  <!-- Conserver tels quels : {CASTER_labelShort} -->
+  <Deepcaller_SymbioteRejected>{CASTER_labelShort} a demandé aux Profondeurs une greffe de trop. Le tentacule a dévoré son hôte.</Deepcaller_SymbioteRejected>
+
+  <!-- EN: The deep only accepts living flesh. -->
+  <Deepcaller_ConsumeInvalidTarget>Les Profondeurs n'acceptent que la chair vivante.</Deepcaller_ConsumeInvalidTarget>
+
+  <!-- EN: {CASTER_labelShort} reached too deep. The deep reached back. -->
+  <!-- Conserver tels quels : {CASTER_labelShort} -->
+  <Deepcaller_CasterConsumed>{CASTER_labelShort} a plongé trop loin. Les Profondeurs ont tendu la main à leur tour.</Deepcaller_CasterConsumed>
+
+  <!-- EN: Bargain with the deep -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Deepcaller_BargainLabel>Marchander avec les Profondeurs</Deepcaller_BargainLabel>
+
+  <!-- EN: Ransom swallowed or salvaged goods back for silver within the idol's shadow. Devotion and hoard cultivation improve the quote; hunger worsens it. -->
+  <!-- Contexte: Description / infobulle -->
+  <Deepcaller_BargainDesc>Rachetez contre de l'argent, dans l'ombre de l'idole, les biens engloutis ou récupérés. La dévotion et la culture du trésor améliorent le prix ; la faim l'alourdit.</Deepcaller_BargainDesc>
+
+  <!-- EN: The hoard is empty. The deep has nothing to sell you. -->
+  <Deepcaller_BargainEmpty>Le trésor est vide. Les Profondeurs n'ont rien à vous vendre.</Deepcaller_BargainEmpty>
+
+  <!-- EN: No colonist is available to bargain with the deep. -->
+  <Deepcaller_BargainNoNegotiator>Aucun colon n'est disponible pour marchander avec les Profondeurs.</Deepcaller_BargainNoNegotiator>
+
+  <!-- EN: The God of the Deep -->
+  <Deepcaller_TraderName>Le Dieu des Profondeurs</Deepcaller_TraderName>
+
+  <!-- EN: The deep holds {0} item(s) in its belly. -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : {0} -->
+  <Deepcaller_HoardInspect>Les Profondeurs gardent {0} objet(s) dans leur ventre.</Deepcaller_HoardInspect>
+
+  <!-- EN: The God of the Deep is {0}, and {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Deepcaller_GodMood>Le Dieu des Profondeurs est {0}, et {1}.</Deepcaller_GodMood>
+
+  <!-- EN: disdainful -->
+  <Deepcaller_MoodDisdainful>dédaigneux</Deepcaller_MoodDisdainful>
+
+  <!-- EN: dismissive -->
+  <Deepcaller_MoodDismissive>indifférent</Deepcaller_MoodDismissive>
+
+  <!-- EN: bored -->
+  <Deepcaller_MoodBored>blasé</Deepcaller_MoodBored>
+
+  <!-- EN: curious -->
+  <Deepcaller_MoodCurious>curieux</Deepcaller_MoodCurious>
+
+  <!-- EN: pleased -->
+  <Deepcaller_MoodPleased>satisfait</Deepcaller_MoodPleased>
+
+  <!-- EN: proud -->
+  <Deepcaller_MoodProud>fier</Deepcaller_MoodProud>
+
+  <!-- EN: hungry -->
+  <Deepcaller_MoodHungry>affamé</Deepcaller_MoodHungry>
+
+  <!-- EN: sated -->
+  <Deepcaller_MoodSated>rassasié</Deepcaller_MoodSated>
+
+  <!-- EN: Tentacles eat corpses -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Deepcaller_EatCorpsesLabel>Tentacules mangeurs de cadavres</Deepcaller_EatCorpsesLabel>
+
+  <!-- EN: Tentacles eat nearby foreign flesh to grow, heal, restore active shields and extend their stay. Mature tentacles eat only when they can benefit. Lifetime extensions total at most one extra original lifespan. Corpses within an idol's shadow are reserved as offerings. This toggle is shared by all tentacles. -->
+  <!-- Contexte: Description / infobulle -->
+  <Deepcaller_EatCorpsesDesc>Les tentacules mangent la chair étrangère proche pour grandir, guérir, recharger leurs boucliers actifs et prolonger leur présence. Les tentacules adultes ne mangent que s'ils en tirent un bénéfice. Les prolongations cumulées ne dépassent pas une durée de vie d'origine supplémentaire. Les cadavres dans l'ombre d'une idole sont réservés aux offrandes. Ce réglage vaut pour tous les tentacules.</Deepcaller_EatCorpsesDesc>
+
+  <!-- EN: offering taken (+{0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <Deepcaller_OfferingTaken>offrande acceptée (+{0})</Deepcaller_OfferingTaken>
+
+  <!-- EN: Devotion: {0} — level {1} -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Deepcaller_DevotionInspect>Dévotion : {0}, niveau {1}</Deepcaller_DevotionInspect>
+
+  <!-- EN: next level at {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <Deepcaller_DevotionNext>prochain niveau à {0}</Deepcaller_DevotionNext>
+
+  <!-- EN: Create offering stockpile -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <Deepcaller_CorpseStockpileLabel>Créer une zone d'offrandes</Deepcaller_CorpseStockpileLabel>
+
+  <!-- EN: Zone the idol's shadow as a corpse stockpile so haulers deliver offerings to the deep. -->
+  <!-- Contexte: Description / infobulle -->
+  <Deepcaller_CorpseStockpileDesc>Fait de l'ombre de l'idole une zone de stockage de cadavres, pour que les transporteurs livrent les offrandes aux Profondeurs.</Deepcaller_CorpseStockpileDesc>
+
+  <!-- EN: Devotion of the deep -->
+  <Deepcaller_MeditationDevotion>Dévotion des Profondeurs</Deepcaller_MeditationDevotion>
+
+  <!-- EN: The idol sinks beneath the crust and rises anew. The deep remembers. -->
+  <Deepcaller_IdolMoved>L'idole s'enfonce sous la croûte et resurgit. Les Profondeurs se souviennent.</Deepcaller_IdolMoved>
+
+  <!-- EN: The deep has followed you across the world. The idol rises, devotion unbroken. -->
+  <Deepcaller_IdolReturned>Les Profondeurs vous ont suivi à travers le monde. L'idole s'élève, sa dévotion intacte.</Deepcaller_IdolReturned>
+
+  <!-- EN: Rejection chance ({0} grafts borne): {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Deepcaller_SymbioteOdds>Risque de rejet ({0} greffes portées) : {1}</Deepcaller_SymbioteOdds>
+
+  <!-- EN: Manipulation per graft at current devotion: +{0} (each graft starts at {1} and adapts upward) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Deepcaller_SymbioteCap>Manipulation par greffe à la dévotion actuelle : +{0} (chaque greffe commence à {1} puis s'améliore)</Deepcaller_SymbioteCap>
+
+  <!-- EN: The God of the Deep hungers -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <Deepcaller_HungryGodAlert>Le Dieu des Profondeurs a faim</Deepcaller_HungryGodAlert>
+
+  <!-- EN: The idol has not fed in {0} days. While it hungers, bargain prices carry a growing surcharge — currently {1} of market value. Purchased Riptide favors are also inactive: allies and player structures are at risk. Offer it a corpse, or a living sacrifice via Consume. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Deepcaller_HungryGodAlertDesc>L'idole n'a pas mangé depuis {0} jours. Tant qu'elle a faim, les prix de rachat subissent une majoration croissante : actuellement {1} de la valeur marchande. Les faveurs achetées pour le courant d'arrachement sont aussi inactives : vos alliés et vos constructions sont en danger. Offrez-lui un cadavre, ou un sacrifice vivant avec Engloutir.</Deepcaller_HungryGodAlertDesc>
+
+  <!-- EN: Returns to the deep in: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <Deepcaller_ReturnsToDeep>Retourne aux Profondeurs dans : {0}</Deepcaller_ReturnsToDeep>
+
+  <!-- EN: Ghost-fire: {0} damage • {1} cells/s • {2}s between shots -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Limite: ~77 car. (EN: 57) max=77 -->
+  <Deepcaller_BudStats>Feu spectral : {0} dégâts • {1} cases/s • {2} s entre les tirs</Deepcaller_BudStats>
+
+  <!-- EN: Bud cultivation — damage {0}, fire rate {1}, bolt speed {2} -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <Deepcaller_BudUpgradesInspect>Culture du bourgeon : dégâts {0}, cadence {1}, vitesse des traits {2}</Deepcaller_BudUpgradesInspect>
+
+  <!-- EN: Cultivate the deep -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Deepcaller_BudCultivationLabel>Cultiver les Profondeurs</Deepcaller_BudCultivationLabel>
+
+  <!-- EN: Spend gold within the idol's shadow on permanent brood, Riptide and Consume upgrades across all maps. Each line compounds in price while Devotion continually discounts it. Hoard upgrades have their own window. Leviathan formation parts do not receive movement upgrades. -->
+  <!-- Contexte: Description / infobulle -->
+  <Deepcaller_BudCultivationDesc>Dépensez de l'or dans l'ombre de l'idole pour améliorer définitivement la couvée, le courant d'arrachement et Engloutir sur toutes les cartes. Le prix de chaque branche se cumule, tandis que la dévotion le réduit en continu. Les améliorations du trésor ont leur propre fenêtre. Les parties du léviathan ne bénéficient pas des améliorations de déplacement.</Deepcaller_BudCultivationDesc>
+
+  <!-- EN: {0} {1} — {2} gold (have {3}; devotion price ÷{4}) -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} -->
+  <Deepcaller_BudUpgradeOption>{0} {1} : {2} d'or (vous avez {3} ; prix ÷{4} par la dévotion)</Deepcaller_BudUpgradeOption>
+
+  <!-- EN: The deep requires {0} gold within the idol's shadow. -->
+  <!-- Conserver tels quels : {0} -->
+  <Deepcaller_BudUpgradeNoGold>Les Profondeurs exigent {0} d'or dans l'ombre de l'idole.</Deepcaller_BudUpgradeNoGold>
+
+  <!-- EN: The deep cultivates {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <Deepcaller_BudUpgradeBought>Les Profondeurs cultivent : {0}.</Deepcaller_BudUpgradeBought>
+
+  <!-- EN: ghost-fire damage -->
+  <Deepcaller_BudDamage>dégâts du feu spectral</Deepcaller_BudDamage>
+
+  <!-- EN: ghost-fire fire rate -->
+  <Deepcaller_BudFireRate>cadence du feu spectral</Deepcaller_BudFireRate>
+
+  <!-- EN: ghost-fire bolt speed -->
+  <Deepcaller_BudBoltSpeed>vitesse des traits de feu spectral</Deepcaller_BudBoltSpeed>
+
+  <!-- EN: Cultivate the deep -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Deepcaller_CultivationTitle>Cultiver les Profondeurs</Deepcaller_CultivationTitle>
+
+  <!-- EN: Cultivate the hoard -->
+  <Deepcaller_HoardUpgrades>Cultiver le trésor</Deepcaller_HoardUpgrades>
+
+  <!-- EN: At effective limit -->
+  <Deepcaller_UpgradeSaturated>À la limite utile</Deepcaller_UpgradeSaturated>
+
+  <!-- EN: Consume: temper the burn -->
+  <Deepcaller_CultivationConsumeBurn>Engloutir : tempérer la brûlure</Deepcaller_CultivationConsumeBurn>
+
+  <!-- EN: Consume: widen the maw -->
+  <Deepcaller_CultivationConsumeArea>Engloutir : élargir la gueule</Deepcaller_CultivationConsumeArea>
+
+  <!-- EN: Divide Consume heat by {0} → {1}, on top of Devotion's protection. No immunity from an excessive offering. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Deepcaller_PreviewConsumeBurn>Divise l'échauffement d'Engloutir par {0} → {1}, en plus de la protection de la dévotion. Aucune immunité contre une offrande excessive.</Deepcaller_PreviewConsumeBurn>
+
+  <!-- EN: another +10% of baseline heat relief -->
+  <Deepcaller_MilestoneConsumeBurn>encore +10 % de réduction de l'échauffement de base</Deepcaller_MilestoneConsumeBurn>
+
+  <!-- EN: Consume radius: {0} → {1} tiles. This permanently widens every cast and increases its heat strain. Nearby allies are also offerings. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Deepcaller_PreviewConsumeArea>Rayon d'Engloutir : {0} → {1} cases. Élargit définitivement chaque lancer et augmente son échauffement. Les alliés proches sont aussi des offrandes.</Deepcaller_PreviewConsumeArea>
+
+  <!-- EN: Requires 2,000 Devotion. Each purchase adds exactly one tile. A five-tile feast needs far greater power; bosses can still kill the caster. -->
+  <Deepcaller_ConsumeAreaDetails>Exige 2 000 de dévotion. Chaque achat ajoute exactement une case. Un festin de cinq cases demande bien plus de puissance ; les chefs peuvent toujours tuer le lanceur.</Deepcaller_ConsumeAreaDetails>
+
+  <!-- EN: Purchased radius: {0} tiles\nDevotion: {1}; purchased heat divisor: ×{2}\nHeat is summed over every victim, with extra strain for wider casts. Gear, combat power and Isekai levels contribute to worth. Heat protection scales strongly with Devotion; it never guarantees a safe feast. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <Deepcaller_ConsumeCostInfo>Rayon acheté : {0} cases\nDévotion : {1} ; diviseur d'échauffement acheté : ×{2}\nL'échauffement s'additionne pour chaque victime, avec un surcoût pour les lancers plus larges. L'équipement, la puissance de combat et les niveaux Isekai comptent dans la valeur. La protection contre l'échauffement dépend fortement de la dévotion ; elle ne garantit jamais un festin sans danger.</Deepcaller_ConsumeCostInfo>
+
+  <!-- EN: Permanent gold purchases improve ransom prices, salvage corpse offerings and restore recovered equipment. Devotion is retained. -->
+  <!-- Contexte: Description / infobulle -->
+  <Deepcaller_HoardUpgradesDesc>Des achats définitifs en or améliorent les prix de rachat, récupèrent les biens des cadavres offerts et restaurent l'équipement récupéré. La dévotion est conservée.</Deepcaller_HoardUpgradesDesc>
+
+  <!-- EN: Hoard ransom: {0}% of market value (minimum 1 silver per item). -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : {0} -->
+  <Deepcaller_HoardPriceInspect>Rançon du trésor : {0} % de la valeur marchande (minimum 1 argent par objet).</Deepcaller_HoardPriceInspect>
+
+  <!-- EN: Current ransom: {0}% of market value. Recovery costs silver; these upgrades cost gold. -->
+  <!-- Conserver tels quels : {0} -->
+  <Deepcaller_HoardUpgradeDetails>Rançon actuelle : {0} % de la valeur marchande. La récupération coûte de l'argent ; ces améliorations coûtent de l'or.</Deepcaller_HoardUpgradeDetails>
+
+  <!-- EN: Hoard: deeper bargains -->
+  <Deepcaller_CultivationHoardBargaining>Trésor : meilleurs marchés</Deepcaller_CultivationHoardBargaining>
+
+  <!-- EN: Hoard: salvage offerings -->
+  <Deepcaller_CultivationHoardSalvage>Trésor : récupérer les offrandes</Deepcaller_CultivationHoardSalvage>
+
+  <!-- EN: Hoard: restore relics -->
+  <Deepcaller_CultivationHoardRestoration>Trésor : restaurer les reliques</Deepcaller_CultivationHoardRestoration>
+
+  <!-- EN: Hoard: wash away death -->
+  <Deepcaller_CultivationHoardCleansing>Trésor : laver la mort</Deepcaller_CultivationHoardCleansing>
+
+  <!-- EN: Ransom multiplier: {0}% → {1}% of the god's quote. Devotion above 2,000 also keeps dividing prices. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Deepcaller_PreviewHoardBargaining>Multiplicateur de rançon : {0} % → {1} % du prix du dieu. Au-delà de 2 000, la dévotion continue aussi de diviser les prix.</Deepcaller_PreviewHoardBargaining>
+
+  <!-- EN: Preserve equipment, apparel and inventory from corpses eaten by the idol. Recover the salvaged goods through silver buyback. -->
+  <Deepcaller_PreviewHoardSalvage>Préserve l'équipement, les vêtements et l'inventaire des cadavres mangés par l'idole. Rachetez-les ensuite contre de l'argent.</Deepcaller_PreviewHoardSalvage>
+
+  <!-- EN: Recovered equipment regains {2}% → {3}% of its missing durability, after its ransom is paid. -->
+  <!-- Conserver tels quels : {2} {3} -->
+  <Deepcaller_PreviewHoardRestoration>L'équipement récupéré regagne {2} % → {3} % de sa solidité perdue, une fois sa rançon payée.</Deepcaller_PreviewHoardRestoration>
+
+  <!-- EN: Recovered apparel loses its corpse-worn taint. This does not remove biocoding or change quality. -->
+  <Deepcaller_PreviewHoardCleansing>Les vêtements récupérés ne sont plus souillés par la mort de leur porteur. Ne retire pas le biocodage et ne change pas la qualité.</Deepcaller_PreviewHoardCleansing>
+
+  <!-- EN: Gold in the idol's shadow: {0} • Devotion: {1}\nCultivation prices divided by {2}. Gold buys ranks; devotion is retained. -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Limite: ~160 car. (EN: 121) max=160 -->
+  <Deepcaller_CultivationHeader>Or dans l'ombre de l'idole : {0} • Dévotion : {1}\nPrix de culture divisés par {2}. L'or achète les rangs ; la dévotion est conservée.</Deepcaller_CultivationHeader>
+
+  <!-- EN: {0} — rank {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Deepcaller_CultivationRank>{0}, rang {1}</Deepcaller_CultivationRank>
+
+  <!-- EN: Bud: ghost-fire damage -->
+  <Deepcaller_CultivationDamage>Bourgeon : dégâts du feu spectral</Deepcaller_CultivationDamage>
+
+  <!-- EN: Bud: fire rate -->
+  <Deepcaller_CultivationFireRate>Bourgeon : cadence de tir</Deepcaller_CultivationFireRate>
+
+  <!-- EN: Bud: bolt speed -->
+  <Deepcaller_CultivationBoltSpeed>Bourgeon : vitesse des traits</Deepcaller_CultivationBoltSpeed>
+
+  <!-- EN: Tentacle: feeding efficiency -->
+  <Deepcaller_CultivationFeeding>Tentacule : efficacité des repas</Deepcaller_CultivationFeeding>
+
+  <!-- EN: Tentacle: regeneration -->
+  <Deepcaller_CultivationRegeneration>Tentacule : régénération</Deepcaller_CultivationRegeneration>
+
+  <!-- EN: Tentacle: mature attacks -->
+  <Deepcaller_CultivationMaturePower>Tentacule : attaques adultes</Deepcaller_CultivationMaturePower>
+
+  <!-- EN: Tentacle: movement speed -->
+  <Deepcaller_CultivationMoveSpeed>Tentacule : vitesse de déplacement</Deepcaller_CultivationMoveSpeed>
+
+  <!-- EN: Buds shoot non-organics -->
+  <Deepcaller_CultivationNonOrganicTargets>Tir sur les non organiques</Deepcaller_CultivationNonOrganicTargets>
+
+  <!-- EN: Unlocked -->
+  <!-- Auto (mémoire de traduction, autre mod : lazyfridaystudio.uirethemed.psycasts) : à relire -->
+  <Deepcaller_CultivationUnlocked>Débloqué</Deepcaller_CultivationUnlocked>
+
+  <!-- EN: Unlock attacks on mechs, golems and hostile machines. Ghostfire strikes them with physical force. -->
+  <Deepcaller_PreviewNonOrganicLocked>Débloque l'attaque des mécanoïdes, des golems et des machines hostiles. Le feu spectral les frappe d'une force physique.</Deepcaller_PreviewNonOrganicLocked>
+
+  <!-- EN: All existing and future Buds can attack non-organic enemies with physical ghostfire. -->
+  <Deepcaller_PreviewNonOrganicUnlocked>Tous les bourgeons, présents et futurs, peuvent attaquer les ennemis non organiques avec un feu spectral physique.</Deepcaller_PreviewNonOrganicUnlocked>
+
+  <!-- EN: One permanent purchase for the whole brood. Does not make these targets edible. -->
+  <Deepcaller_NonOrganicUnlockDetails>Un seul achat définitif pour toute la couvée. Ne rend pas ces cibles comestibles.</Deepcaller_NonOrganicUnlockDetails>
+
+  <!-- EN: The brood learns to break iron and stone. Buds can now shoot non-organic enemies. -->
+  <Deepcaller_NonOrganicUnlocked>La couvée apprend à briser le fer et la pierre. Les bourgeons peuvent désormais tirer sur les ennemis non organiques.</Deepcaller_NonOrganicUnlocked>
+
+  <!-- EN: Targets organic enemies. Cultivation can unlock non-organic targets. -->
+  <Deepcaller_BudTargetsOrganic>Vise les ennemis organiques. La culture peut débloquer les cibles non organiques.</Deepcaller_BudTargetsOrganic>
+
+  <!-- EN: Targets flesh, mechs, golems and hostile machines. -->
+  <Deepcaller_BudTargetsAll>Vise la chair, les mécanoïdes, les golems et les machines hostiles.</Deepcaller_BudTargetsAll>
+
+  <!-- EN: Devotion: {0}\n70 kg projectile starting at the outer edge, against stationary rock: {1} without a run-up; {2} after 3 cells; {3} after 7 cells\nRecoil after 3 cells: {4}, before armor\nPull radius: {5} cells. Initial pull is strongest at the edge and zero at the exact center. Actual impacts depend on mass, run-up and relative speed. -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} {5} -->
+  <Deepcaller_RiptideForce>Dévotion : {0}\nProjectile de 70 kg partant du bord, contre une roche immobile : {1} sans élan ; {2} après 3 cases ; {3} après 7 cases\nRecul après 3 cases : {4}, avant armure\nRayon d'attraction : {5} cases. L'attraction initiale est maximale au bord et nulle au centre exact. Les impacts réels dépendent de la masse, de l'élan et de la vitesse relative.</Deepcaller_RiptideForce>
+
+  <!-- EN: Riptide: spare our walls -->
+  <Deepcaller_CultivationRiptideRestraint>Courant : épargner nos murs</Deepcaller_CultivationRiptideRestraint>
+
+  <!-- EN: Protect player walls and doors from impacts while the local idol is sated. No protection for people or possessions. -->
+  <Deepcaller_PreviewRiptideRestraint>Protège des impacts les murs et les portes du joueur tant que l'idole locale est rassasiée. Aucune protection pour les personnes ni les biens.</Deepcaller_PreviewRiptideRestraint>
+
+  <!-- EN: Permanent purchase. Feed the local idol within {0} days to keep its favor. -->
+  <!-- Conserver tels quels : {0} -->
+  <Deepcaller_RiptideRestraintDetails>Achat définitif. Nourrissez l'idole locale tous les {0} jours pour garder sa faveur.</Deepcaller_RiptideRestraintDetails>
+
+  <!-- EN: The deep learns restraint. Keep it fed if you value your walls. -->
+  <Deepcaller_RiptideRestraintUnlocked>Les Profondeurs apprennent la retenue. Nourrissez-les si vous tenez à vos murs.</Deepcaller_RiptideRestraintUnlocked>
+
+  <!-- EN: Wall favor active: player walls and doors stop projectiles without taking damage. -->
+  <Deepcaller_RiptideRestraintActive>Faveur des murs active : les murs et les portes du joueur arrêtent les projectiles sans subir de dégâts.</Deepcaller_RiptideRestraintActive>
+
+  <!-- EN: Wall favor inactive: player walls and doors can be smashed. -->
+  <Deepcaller_RiptideRestraintInactive>Faveur des murs inactive : les murs et les portes du joueur peuvent être fracassés.</Deepcaller_RiptideRestraintInactive>
+
+  <!-- EN: Purchased, but inactive: the hungry god can break your walls and doors. -->
+  <Deepcaller_RiptideRestraintHungry>Achetée, mais inactive : le dieu affamé peut briser vos murs et vos portes.</Deepcaller_RiptideRestraintHungry>
+
+  <!-- EN: Riptide: spare our people -->
+  <Deepcaller_CultivationRiptideDiscernment>Courant : épargner nos gens</Deepcaller_CultivationRiptideDiscernment>
+
+  <!-- EN: Pull only hostile creatures while the local idol is sated. Spared creatures can still be hit by projectiles. -->
+  <Deepcaller_PreviewRiptideDiscernment>N'attire que les créatures hostiles tant que l'idole locale est rassasiée. Les créatures épargnées peuvent toujours être touchées par les projectiles.</Deepcaller_PreviewRiptideDiscernment>
+
+  <!-- EN: Permanent purchase. Feed the local idol within {0} days to keep its favor. -->
+  <!-- Conserver tels quels : {0} -->
+  <Deepcaller_RiptideDiscernmentDetails>Achat définitif. Nourrissez l'idole locale tous les {0} jours pour garder sa faveur.</Deepcaller_RiptideDiscernmentDetails>
+
+  <!-- EN: The deep learns whom you call enemy. Keep it fed if you want it to remember. -->
+  <Deepcaller_RiptideDiscernmentUnlocked>Les Profondeurs apprennent qui vous nommez ennemi. Nourrissez-les si vous voulez qu'elles s'en souviennent.</Deepcaller_RiptideDiscernmentUnlocked>
+
+  <!-- EN: People favor active: only hostile creatures are pulled. Collisions still hurt allies and the caster. -->
+  <Deepcaller_RiptideDiscernmentActive>Faveur des gens active : seules les créatures hostiles sont attirées. Les collisions blessent toujours les alliés et le lanceur.</Deepcaller_RiptideDiscernmentActive>
+
+  <!-- EN: Discernment inactive: allies, neutrals and the caster can be caught. -->
+  <Deepcaller_RiptideDiscernmentInactive>Faveur des gens inactive : les alliés, les neutres et le lanceur peuvent être emportés.</Deepcaller_RiptideDiscernmentInactive>
+
+  <!-- EN: Purchased, but inactive: the hungry god can catch allies, neutrals and the caster. -->
+  <Deepcaller_RiptideDiscernmentHungry>Achetée, mais inactive : le dieu affamé peut emporter les alliés, les neutres et le lanceur.</Deepcaller_RiptideDiscernmentHungry>
+
+  <!-- EN: Riptide: spare our possessions -->
+  <Deepcaller_CultivationRiptidePossessions>Courant : épargner nos biens</Deepcaller_CultivationRiptidePossessions>
+
+  <!-- EN: Keep owned vehicles and stored items grounded while the idol is sated. Impacts can still damage them. -->
+  <Deepcaller_PreviewRiptidePossessions>Garde au sol les véhicules possédés et les objets stockés tant que l'idole est rassasiée. Les impacts peuvent toujours les endommager.</Deepcaller_PreviewRiptidePossessions>
+
+  <!-- EN: Feed within {0} days. Unclaimed debris still flies; a home-area mark does not claim it. -->
+  <!-- Conserver tels quels : {0} -->
+  <Deepcaller_RiptidePossessionsDetails>À nourrir tous les {0} jours. Les débris non réclamés volent toujours ; être en zone de résidence ne suffit pas à les réclamer.</Deepcaller_RiptidePossessionsDetails>
+
+  <!-- EN: The deep agrees to leave your baubles where you put them. Keep it fed. -->
+  <Deepcaller_RiptidePossessionsUnlocked>Les Profondeurs acceptent de laisser vos babioles à leur place. Nourrissez-les.</Deepcaller_RiptidePossessionsUnlocked>
+
+  <!-- EN: Possessions favor active: owned vehicles and stored items stay grounded. Chunks still fly; impacts still hurt. -->
+  <Deepcaller_RiptidePossessionsActive>Faveur des biens active : les véhicules possédés et les objets stockés restent au sol. Les blocs volent toujours ; les impacts blessent toujours.</Deepcaller_RiptidePossessionsActive>
+
+  <!-- EN: Possessions favor inactive: vehicles, corpses and loose items can be thrown. -->
+  <Deepcaller_RiptidePossessionsInactive>Faveur des biens inactive : les véhicules, les cadavres et les objets épars peuvent être projetés.</Deepcaller_RiptidePossessionsInactive>
+
+  <!-- EN: Purchased, but inactive: the hungry god can throw your possessions. -->
+  <Deepcaller_RiptidePossessionsHungry>Achetée, mais inactive : le dieu affamé peut projeter vos biens.</Deepcaller_RiptidePossessionsHungry>
+
+  <!-- EN: Riptide: acceleration -->
+  <Deepcaller_CultivationRiptideAcceleration>Courant : accélération</Deepcaller_CultivationRiptideAcceleration>
+
+  <!-- EN: Pull and impact force: ×{0} → ×{1}. Starting distance still determines the strength of the pull. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Deepcaller_PreviewRiptideAcceleration>Force d'attraction et d'impact : ×{0} → ×{1}. La distance de départ détermine toujours la force de l'attraction.</Deepcaller_PreviewRiptideAcceleration>
+
+  <!-- EN: another +10% of base acceleration -->
+  <Deepcaller_MilestoneRiptideAcceleration>encore +10 % de l'accélération de base</Deepcaller_MilestoneRiptideAcceleration>
+
+  <!-- EN: Riptide: wider calamity -->
+  <Deepcaller_CultivationRiptideArea>Courant : calamité étendue</Deepcaller_CultivationRiptideArea>
+
+  <!-- EN: Riptide: distant calamity -->
+  <Deepcaller_CultivationRiptideReach>Courant : calamité lointaine</Deepcaller_CultivationRiptideReach>
+
+  <!-- EN: Extra pull radius: {0} → {1} cells now. Each rank raises its eventual limit by {2} cells; cast distance stays the same. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <Deepcaller_PreviewRiptideArea>Rayon d'attraction supplémentaire : {0} → {1} cases pour l'instant. Chaque rang relève sa limite finale de {2} cases ; la distance de lancer ne change pas.</Deepcaller_PreviewRiptideArea>
+
+  <!-- EN: Extra cast distance: {0} → {1} cells now. Each rank raises its eventual limit by {2} cells; pull radius stays the same. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <Deepcaller_PreviewRiptideReach>Distance de lancer supplémentaire : {0} → {1} cases pour l'instant. Chaque rang relève sa limite finale de {2} cases ; le rayon d'attraction ne change pas.</Deepcaller_PreviewRiptideReach>
+
+  <!-- EN: Requires {0} devotion to buy. Growth ends at the map boundary; acceleration can keep growing. -->
+  <!-- Conserver tels quels : {0} -->
+  <Deepcaller_RiptideReachDetails>Exige {0} de dévotion à l'achat. La croissance s'arrête au bord de la carte ; l'accélération peut continuer d'augmenter.</Deepcaller_RiptideReachDetails>
+
+  <!-- EN: Needs {0} devotion -->
+  <!-- Conserver tels quels : {0} -->
+  <Deepcaller_CultivationNeedsDevotion>Exige {0} de dévotion</Deepcaller_CultivationNeedsDevotion>
+
+  <!-- EN: Covers this map -->
+  <Deepcaller_RiptideCoversMap>Couvre toute la carte</Deepcaller_RiptideCoversMap>
+
+  <!-- EN: Choose a goal to track the devotion needed to afford its next rank with your current gold. Benefits apply to existing and future summons on every map. Devotion's passive Bud bonuses require an idol on the Bud's map. -->
+  <Deepcaller_CultivationHelp>Choisissez un objectif pour suivre la dévotion nécessaire à son prochain rang avec votre or actuel. Les bénéfices valent pour les invocations présentes et futures, sur toutes les cartes. Les bonus passifs de la dévotion pour les bourgeons exigent une idole sur leur carte.</Deepcaller_CultivationHelp>
+
+  <!-- EN: Primary bolt damage: {0}. Includes current payload bonuses. -->
+  <!-- Conserver tels quels : {0} -->
+  <Deepcaller_PreviewDamage>Dégâts du trait principal : {0}. Bonus de charge actuels compris.</Deepcaller_PreviewDamage>
+
+  <!-- EN: Volley interval: {0}s; primary damage: {1}. Echo bolt: {2}% of primary. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <Deepcaller_PreviewFireRate>Intervalle entre les salves : {0} s ; dégâts principaux : {1}. Trait en écho : {2} % du principal.</Deepcaller_PreviewFireRate>
+
+  <!-- EN: Speed: {0} cells/s; damage: {1}. Excess speed strengthens impacts. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Deepcaller_PreviewBoltSpeed>Vitesse : {0} cases/s ; dégâts : {1}. L'excès de vitesse renforce les impacts.</Deepcaller_PreviewBoltSpeed>
+
+  <!-- EN: Growth and meal lifetime gains: ×{0}. Combat damage and corpse meals both feed growth. -->
+  <!-- Conserver tels quels : {0} -->
+  <Deepcaller_PreviewFeeding>Croissance et durée de vie gagnées par repas : ×{0}. Les dégâts au combat et les cadavres dévorés nourrissent tous deux la croissance.</Deepcaller_PreviewFeeding>
+
+  <!-- EN: Healing and shield energy per meal: ×{0}. Rank 5 also regrows one missing part per meal. -->
+  <!-- Conserver tels quels : {0} -->
+  <Deepcaller_PreviewRegeneration>Soins et énergie de bouclier par repas : ×{0}. Au rang 5, chaque repas fait aussi repousser une partie manquante.</Deepcaller_PreviewRegeneration>
+
+  <!-- EN: Cleave and slam damage: ×{0}. Grasper drag damage also scales. -->
+  <!-- Conserver tels quels : {0} -->
+  <Deepcaller_PreviewMaturePower>Dégâts de fente et d'écrasement : ×{0}. Les dégâts de traction de l'agrippeur augmentent aussi.</Deepcaller_PreviewMaturePower>
+
+  <!-- EN: Movement: ×{0}. Healthy Sprout: {1} cells/s. Ordinary tentacles only; stops at the 60 cells/s movement limit. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Deepcaller_PreviewMoveSpeed>Déplacement : ×{0}. Pousse en bonne santé : {1} cases/s. Tentacules ordinaires seulement ; plafonné à 60 cases/s.</Deepcaller_PreviewMoveSpeed>
+
+  <!-- EN: Rank {0}: {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Deepcaller_NextCultivationMilestone>Rang {0} : {1}</Deepcaller_NextCultivationMilestone>
+
+  <!-- EN: piercing ghost-fire; later milestones strengthen penetration hits. -->
+  <Deepcaller_MilestoneDamage>feu spectral perforant ; les paliers suivants renforcent les coups traversants.</Deepcaller_MilestoneDamage>
+
+  <!-- EN: paired volleys; later milestones strengthen the echo bolt. -->
+  <Deepcaller_MilestoneFireRate>salves doubles ; les paliers suivants renforcent le trait en écho.</Deepcaller_MilestoneFireRate>
+
+  <!-- EN: spectral trails and deeper armor penetration. -->
+  <Deepcaller_MilestoneBoltSpeed>traînées spectrales et meilleure pénétration d'armure.</Deepcaller_MilestoneBoltSpeed>
+
+  <!-- EN: another +10% of base feeding efficiency. -->
+  <Deepcaller_MilestoneFeeding>encore +10 % de l'efficacité de base des repas.</Deepcaller_MilestoneFeeding>
+
+  <!-- EN: regrow lost flesh; later milestones further improve healing. -->
+  <Deepcaller_MilestoneRegeneration>la chair perdue repousse ; les paliers suivants améliorent encore les soins.</Deepcaller_MilestoneRegeneration>
+
+  <!-- EN: another +10% of base special attack damage. -->
+  <Deepcaller_MilestoneMaturePower>encore +10 % des dégâts de base des attaques spéciales.</Deepcaller_MilestoneMaturePower>
+
+  <!-- EN: another +10% of base movement speed. -->
+  <Deepcaller_MilestoneMoveSpeed>encore +10 % de la vitesse de déplacement de base.</Deepcaller_MilestoneMoveSpeed>
+
+  <!-- EN: The deep remembers: {0} reaches rank {1}. A new brood milestone awakens. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Deepcaller_CultivationMilestone>Les Profondeurs se souviennent : {0} atteint le rang {1}. Un nouveau palier de la couvée s'éveille.</Deepcaller_CultivationMilestone>
+
+  <!-- EN: Buy — {0} gold -->
+  <!-- Conserver tels quels : {0} -->
+  <Deepcaller_BuyGold>Acheter : {0} d'or</Deepcaller_BuyGold>
+
+  <!-- EN: Feed the deep further -->
+  <Deepcaller_PriceTooHigh>Nourrissez davantage les Profondeurs</Deepcaller_PriceTooHigh>
+
+  <!-- EN: beyond measure -->
+  <Deepcaller_BeyondMeasure>au-delà de toute mesure</Deepcaller_BeyondMeasure>
+
+  <!-- EN: Track this goal -->
+  <Deepcaller_Pin>Suivre cet objectif</Deepcaller_Pin>
+
+  <!-- EN: Unpin goal -->
+  <Deepcaller_Unpin>Ne plus suivre</Deepcaller_Unpin>
+
+  <!-- EN: Place gold in the idol's shadow to calculate your goal. Every purchase requires at least one gold. -->
+  <Deepcaller_PinnedNeedsGold>Placez de l'or dans l'ombre de l'idole pour calculer votre objectif. Chaque achat exige au moins un or.</Deepcaller_PinnedNeedsGold>
+
+  <!-- EN: Goal: {0}. With {1} gold, another {2} devotion makes the next rank affordable. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <Deepcaller_PinnedGoal>Objectif : {0}. Avec {1} d'or, encore {2} de dévotion rendent le prochain rang abordable.</Deepcaller_PinnedGoal>
+
+  <!-- EN: Latest offerings: +{0} devotion. {1}: {2} → {3} gold; underlying price reduced by {4}%. -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} -->
+  <Deepcaller_OfferingReceipt>Dernières offrandes : +{0} de dévotion. {1} : {2} → {3} d'or ; prix de base réduit de {4} %.</Deepcaller_OfferingReceipt>
+
+  <!-- EN: Devotion: {0} — {1}\nNext awakening at {2} -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <Deepcaller_IdolProgress>Dévotion : {0}, {1}\nProchain éveil à {2}</Deepcaller_IdolProgress>
+
+  <!-- EN: The deep awakens: {0}. Its hunger grows. -->
+  <!-- Conserver tels quels : {0} -->
+  <Deepcaller_IdolAwakens>Les Profondeurs s'éveillent : {0}. Leur faim grandit.</Deepcaller_IdolAwakens>
+
+  <!-- EN: Slumbering -->
+  <Deepcaller_IdolTier0>Assoupie</Deepcaller_IdolTier0>
+
+  <!-- EN: Stirring -->
+  <Deepcaller_IdolTier1>Frémissante</Deepcaller_IdolTier1>
+
+  <!-- EN: Hungry -->
+  <Deepcaller_IdolTier2>Affamée</Deepcaller_IdolTier2>
+
+  <!-- EN: Reaching -->
+  <Deepcaller_IdolTier3>Tentaculaire</Deepcaller_IdolTier3>
+
+  <!-- EN: Coiling -->
+  <Deepcaller_IdolTier4>Lovée</Deepcaller_IdolTier4>
+
+  <!-- EN: Tidebound -->
+  <Deepcaller_IdolTier5>Liée aux marées</Deepcaller_IdolTier5>
+
+  <!-- EN: Abyssal -->
+  <Deepcaller_IdolTier6>Abyssale</Deepcaller_IdolTier6>
+
+  <!-- EN: Leviathan -->
+  <Deepcaller_IdolTier7>Léviathan</Deepcaller_IdolTier7>
+
+  <!-- EN: Depth {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <Deepcaller_Depth>Profondeur {0}</Deepcaller_Depth>
+
+  <!-- EN: Digests up to {0} corpses every {1} hours -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Deepcaller_Digestion>Digère jusqu'à {0} cadavres toutes les {1} heures</Deepcaller_Digestion>
+
+  <!-- EN: Payload from excess cadence: ×{0} • {1} bolt(s) per volley -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Deepcaller_BudPayload>Charge due à l'excès de cadence : ×{0} • {1} trait(s) par salve</Deepcaller_BudPayload>
+
+  <!-- EN: Payload from excess speed: ×{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <Deepcaller_BudSpeedPayload>Charge due à l'excès de vitesse : ×{0}</Deepcaller_BudSpeedPayload>
+
+  <!-- EN: flesh renewed -->
+  <Deepcaller_MealRestored>chair renouvelée</Deepcaller_MealRestored>
+
+  <!-- EN: the ground swells... -->
+  <Deepcaller_SlamWarning>le sol se gonfle...</Deepcaller_SlamWarning>
+
+  <!-- EN: Sprout: lashes enemies. Battle and meals earn the next form. -->
+  <Deepcaller_TentacleCombat0>Pousse : fouette les ennemis. Combats et repas lui valent la forme suivante.</Deepcaller_TentacleCombat0>
+
+  <!-- EN: Grasper: drags and constricts nearby prey every 8 seconds. -->
+  <Deepcaller_TentacleCombat1>Agrippeur : traîne et étrangle une proie proche toutes les 8 secondes.</Deepcaller_TentacleCombat1>
+
+  <!-- EN: Crusher: cleaves nearby hostiles every 8 seconds. -->
+  <Deepcaller_TentacleCombat2>Broyeur : fend les ennemis proches toutes les 8 secondes.</Deepcaller_TentacleCombat2>
+
+  <!-- EN: Colossus: marks the ground, then slams hostiles after a short warning. -->
+  <Deepcaller_TentacleCombat3>Colosse : marque le sol, puis écrase les ennemis après un court avertissement.</Deepcaller_TentacleCombat3>
+
+  <!-- EN: Brood cultivation (ordinary tentacles): ×{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <Deepcaller_MoveSpeedExplanation>Culture de la couvée (tentacules ordinaires) : ×{0}</Deepcaller_MoveSpeedExplanation>
+
+</LanguageData>

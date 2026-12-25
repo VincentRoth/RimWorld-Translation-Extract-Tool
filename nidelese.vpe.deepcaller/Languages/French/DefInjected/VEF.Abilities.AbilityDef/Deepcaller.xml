@@ -1,0 +1,184 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: lash -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 4) max=22 -->
+  <Deepcaller_Lash.label>fouet</Deepcaller_Lash.label>
+
+  <!-- EN: Call a tentacle up from beneath the ground. It begins as a Sprout, earning growth through damage dealt and corpse meals. Graspers drag and constrict prey, Crushers cleave nearby hostiles, and Colossi mark the ground before a crushing slam. Mature tentacles still eat to mend wounds, replenish active shields and extend their stay.\n\nGold cultivation at the idol improves feeding, regeneration, special attacks and movement across every ordinary tentacle you summon. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <Deepcaller_Lash.description>Appelle un tentacule des profondeurs du sol. Il commence comme une pousse et grandit grâce aux dégâts infligés et aux cadavres dévorés. Les agrippeurs traînent et étranglent leurs proies, les broyeurs fendent les ennemis proches et les colosses marquent le sol avant de s'y abattre de tout leur poids. Les tentacules adultes continuent de manger pour refermer leurs plaies, recharger leurs boucliers actifs et prolonger leur présence.\n\nLa culture par l'or auprès de l'idole améliore l'alimentation, la régénération, les attaques spéciales et le déplacement de tous les tentacules ordinaires que vous invoquez.</Deepcaller_Lash.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <Deepcaller_Lash.jobReportString>Utilise la capacité : {0}</Deepcaller_Lash.jobReportString>
+
+  <!-- EN: grasp -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 5) max=22 -->
+  <Deepcaller_Grasp.label>étreinte</Deepcaller_Grasp.label>
+
+  <!-- EN: A tentacle erupts from the ground beneath the target and leashes it to that spot. The victim is slowed, and if it strays it is dragged back to the eruption point. This is a physical grip: mechs, golems and other non-organic enemies can be held even if they are psychically deaf or inedible.\n\nThe deep holds harder when well fed: an Idol's devotion extends the grip's duration and makes it harder to tear free. Damage from any source, including your own tentacles, can tear the victim free early. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <Deepcaller_Grasp.description>Un tentacule jaillit du sol sous la cible et l'attache à cet endroit. La victime est ralentie et, si elle s'éloigne, ramenée au point d'éruption. La prise est physique : les mécanoïdes, les golems et les autres ennemis non organiques peuvent être retenus, même psychiquement sourds ou immangeables.\n\nLes Profondeurs serrent plus fort quand elles sont bien nourries : la dévotion d'une idole prolonge l'étreinte et la rend plus difficile à rompre. Tout dégât, y compris celui de vos propres tentacules, peut libérer la victime plus tôt.</Deepcaller_Grasp.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <Deepcaller_Grasp.jobReportString>Utilise la capacité : {0}</Deepcaller_Grasp.jobReportString>
+
+  <!-- EN: riptide -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 7) max=22 -->
+  <Deepcaller_Riptide.label>courant d'arrachement</Deepcaller_Riptide.label>
+
+  <!-- EN: The deep makes projectiles of everything loose in the area: enemies, allies, animals, vehicles, corpses and scattered possessions. The pull starts strongest at the outer edge, weakest near the center. At the exact center, it only turns you around. Objects accelerate inward and build momentum along their actual path. At the center, acceleration ends but speed remains: projectiles coast onward. Air and impacts only slow them after crossing. Before then, the god replenishes momentum losses while collisions consume HP; intact obstacles still block passage. Newly dropped loot stays outside that cast.\n\nCollisions hurt both objects. A heavy, fast projectile can excavate a mountain or smash your base; it takes recoil and may destroy itself. Slow impacts can glance off armor. Weight resists a weak current, but a well-fed god turns that mass into destructive force. Nothing is mined without a projectile hitting it. Unsupported roofs can collapse.\n\nThree independent gold favors: spare our walls, spare our people from being thrown, and spare our possessions from being thrown. Each requires its own purchase and a sated idol on this map. Spared creatures and possessions still take collision damage. Walls do not protect your baubles; people do not protect your walls. Unclaimed chunks remain dangerous projectiles.\n\nGold can increase acceleration. At 5,000 devotion, separate purchases extend the pull area and cast distance. Grasp is the precise hold. Riptide is calamity. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <Deepcaller_Riptide.description>Les Profondeurs changent en projectile tout ce qui n'est pas fixé dans la zone : ennemis, alliés, animaux, véhicules, cadavres et objets épars. L'attraction est la plus forte au bord et la plus faible près du centre. Au centre exact, elle ne fait que vous retourner. Les objets accélèrent vers l'intérieur et prennent de l'élan le long de leur trajectoire réelle. Au centre, l'accélération cesse mais la vitesse demeure : les projectiles continuent sur leur lancée. L'air et les impacts ne les ralentissent qu'après la traversée. Avant cela, le dieu compense les pertes d'élan tandis que les collisions consomment des PV ; les obstacles intacts bloquent toujours le passage. Le butin tombé pendant le lancer n'est pas emporté.\n\nLes collisions blessent les deux objets. Un projectile lourd et rapide peut creuser une montagne ou fracasser votre base ; il subit le recul et peut se détruire. Les impacts lents peuvent ricocher sur l'armure. Le poids résiste à un courant faible, mais un dieu bien nourri change cette masse en force destructrice. Rien n'est creusé sans qu'un projectile le frappe. Les toits non soutenus peuvent s'effondrer.\n\nTrois faveurs indépendantes, payées en or : épargner nos murs, éviter à nos gens d'être projetés et éviter à nos biens d'être projetés. Chacune s'achète séparément et exige une idole rassasiée sur cette carte. Les créatures et les biens épargnés subissent toujours les dégâts de collision. Les murs ne protègent pas vos babioles ; les gens ne protègent pas vos murs. Les blocs de pierre non réclamés restent des projectiles dangereux.\n\nL'or peut accroître l'accélération. À 5 000 de dévotion, des achats distincts étendent la zone d'attraction et la distance de lancer. L'étreinte est la prise précise. Le courant d'arrachement est la calamité.</Deepcaller_Riptide.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <Deepcaller_Riptide.jobReportString>Utilise la capacité : {0}</Deepcaller_Riptide.jobReportString>
+
+  <!-- EN: raise idol -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <Deepcaller_RaiseIdol.label>élever l'idole</Deepcaller_RaiseIdol.label>
+
+  <!-- EN: Raise an Idol of the Deep from the crust. Corpses left within its shadow are drawn under as offerings, building devotion. A fed god deepens its gifts: its powers reach farther and the leviathan rises stronger. Every tentacle still begins as a sprout and earns its own growth through battle.\n\nIf an idol already stands, it sinks beneath the crust and rises anew at the target — devotion, hunger and hoard intact. There is only ever one god. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <Deepcaller_RaiseIdol.description>Fait surgir de la croûte une idole des Profondeurs. Les cadavres laissés dans son ombre sont engloutis en offrande et nourrissent sa dévotion. Un dieu nourri approfondit ses dons : ses pouvoirs portent plus loin et le léviathan s'élève plus fort. Chaque tentacule commence toujours comme une pousse et gagne sa croissance au combat.\n\nSi une idole existe déjà, elle s'enfonce sous la croûte et resurgit à l'endroit ciblé, avec sa dévotion, sa faim et son trésor intacts. Il n'y a jamais qu'un seul dieu.</Deepcaller_RaiseIdol.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <Deepcaller_RaiseIdol.jobReportString>Utilise la capacité : {0}</Deepcaller_RaiseIdol.jobReportString>
+
+  <!-- EN: ink veil -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 8) max=22 -->
+  <Deepcaller_InkVeil.label>voile d'encre</Deepcaller_InkVeil.label>
+
+  <!-- EN: The deep exhales a rolling cloud of abyssal ink over the target area. Gunfire through the murk goes wild and turrets cannot find their mark. Ink coats hostile eyes and sensors alike: mechs, golems and psychically deaf enemies are not exempt. The veil disperses on the wind, as all things return to the deep.\n\nCast it over your tentacles and let them fight in the dark they were born to. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <Deepcaller_InkVeil.description>Les Profondeurs exhalent un nuage roulant d'encre abyssale sur la zone ciblée. Les tirs s'y égarent et les tourelles n'y trouvent plus leur cible. L'encre recouvre les yeux comme les capteurs ennemis : mécanoïdes, golems et ennemis psychiquement sourds n'y échappent pas. Le voile se disperse au vent, comme toute chose retourne aux Profondeurs.\n\nLancez-le sur vos tentacules et laissez-les combattre dans l'obscurité où ils sont nés.</Deepcaller_InkVeil.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <Deepcaller_InkVeil.jobReportString>Utilise la capacité : {0}</Deepcaller_InkVeil.jobReportString>
+
+  <!-- EN: consume -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 7) max=22 -->
+  <Deepcaller_Consume.label>engloutir</Deepcaller_Consume.label>
+
+  <!-- EN: The deep swallows living flesh whole. Instant death; no corpse — the flesh becomes devotion. Health, wealth and combat strength pass through the caster as neural heat. Early arrogance is fatal: exceed your remaining heat capacity and the deep eats you too.\n\nDevotion and purchased burn reduction make greater offerings survivable. Each purchased radius tile permanently widens Consume, swallowing nearby organic creatures regardless of allegiance and increasing the strain. The caster is excluded from the offering, but never from the consequences.\n\nOne powerful boss can turn an ordinary feast into a fatal cast. Wound your prey, judge its worth, and leave room for the unknown. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <Deepcaller_Consume.description>Les Profondeurs avalent la chair vivante tout entière. Mort instantanée, sans cadavre : la chair devient dévotion. La santé, la richesse et la force de combat traversent le lanceur sous forme d'échauffement neuronal. L'arrogance précoce est fatale : dépassez votre capacité d'échauffement restante et les Profondeurs vous dévorent aussi.\n\nLa dévotion et les réductions de brûlure achetées permettent de survivre à de plus grandes offrandes. Chaque case de rayon achetée élargit définitivement la capacité, qui avale les créatures organiques proches quelle que soit leur allégeance et coûte davantage. Le lanceur est exclu de l'offrande, mais jamais des conséquences.\n\nUn seul chef puissant peut changer un festin ordinaire en lancer mortel. Blessez votre proie, jugez sa valeur et gardez une marge pour l'inconnu.</Deepcaller_Consume.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <Deepcaller_Consume.jobReportString>Utilise la capacité : {0}</Deepcaller_Consume.jobReportString>
+
+  <!-- EN: bud -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 3) max=22 -->
+  <Deepcaller_Bud.label>bourgeon</Deepcaller_Bud.label>
+
+  <!-- EN: Plant a rooted bud of the deep on the target square. It cannot move, but watches a pistol's distance around itself and spits ghost-fire at hostiles for twice as long as a Sprout normally remains.\n\nA fed idol on the map strengthens its bolts. Gold cultivation permanently improves every Bud across all maps: damage, fire rate and bolt speed, with piercing fire, paired volleys and spectral trails at rank milestones. Excess cadence and speed become stronger impacts. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <Deepcaller_Bud.description>Plante un bourgeon des Profondeurs enraciné sur la case ciblée. Il ne peut pas bouger, mais surveille les alentours à portée de pistolet et crache du feu spectral sur les ennemis, deux fois plus longtemps que ne dure normalement une pousse.\n\nUne idole nourrie sur la carte renforce ses traits. La culture par l'or améliore définitivement tous les bourgeons sur toutes les cartes : dégâts, cadence et vitesse des traits, avec des tirs perforants, des salves doubles et des traînées spectrales à certains rangs. L'excès de cadence et de vitesse se change en impacts plus puissants.</Deepcaller_Bud.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <Deepcaller_Bud.jobReportString>Utilise la capacité : {0}</Deepcaller_Bud.jobReportString>
+
+  <!-- EN: Passive: Deep Hoard -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 19) max=22 -->
+  <Deepcaller_DeepHoard.label>passif : trésor des Profondeurs</Deepcaller_DeepHoard.label>
+
+  <!-- EN: Passive Skill: Unlocking this ability will automatically apply its effect.\n\nThe deep learns to keep what it cannot digest. Equipment, apparel and belongings of creatures devoured by Consume survive into the idol's belly, and can be ransomed back — for silver laid within the idol's shadow, at the deep's own generous valuation of their worth.\n\nThe deep is a god, not a charity. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <Deepcaller_DeepHoard.description>Pouvoir passif : débloquer cette capacité applique automatiquement son effet.\n\nLes Profondeurs apprennent à garder ce qu'elles ne peuvent digérer. L'équipement, les vêtements et les biens des créatures dévorées par la capacité Engloutir survivent dans le ventre de l'idole et peuvent être rachetés contre de l'argent déposé dans son ombre, selon la généreuse estimation des Profondeurs elles-mêmes.\n\nLes Profondeurs sont un dieu, pas une œuvre de charité.</Deepcaller_DeepHoard.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <Deepcaller_DeepHoard.jobReportString>Utilise la capacité : {0}</Deepcaller_DeepHoard.jobReportString>
+
+  <!-- EN: overgrowth -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <Deepcaller_Overgrowth.label>croissance débridée</Deepcaller_Overgrowth.label>
+
+  <!-- EN: The caller screams into the ground, and the deep answers all at once: every tentacle on the map surges forward one full growth stage, wounds knitting and lost flesh regrowing as it swells. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <Deepcaller_Overgrowth.description>L'invocateur hurle dans le sol et les Profondeurs répondent d'un seul coup : tous les tentacules de la carte bondissent d'un stade de croissance complet ; leurs plaies se referment et leur chair perdue repousse à mesure qu'ils enflent.</Deepcaller_Overgrowth.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <Deepcaller_Overgrowth.jobReportString>Utilise la capacité : {0}</Deepcaller_Overgrowth.jobReportString>
+
+  <!-- EN: symbiote -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 8) max=22 -->
+  <Deepcaller_Symbiote.label>symbiote</Deepcaller_Symbiote.label>
+
+  <!-- EN: Graft a living tentacle of the deep onto your own flesh. Once mastered, each graft lends dexterity scaled to the idol's devotion when it was taken — but a fresh graft is a shock the body must grow into over many days.\n\nThe deep permits the first graft freely. Each one after tempts it: fail its regard, and the tentacle devours its host. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <Deepcaller_Symbiote.description>Greffe un tentacule vivant des Profondeurs sur votre propre chair. Une fois maîtrisée, chaque greffe confère une dextérité proportionnelle à la dévotion de l'idole au moment de la greffe ; mais une greffe récente est un choc auquel le corps met de longs jours à s'habituer.\n\nLes Profondeurs accordent volontiers la première greffe. Chacune des suivantes les tente : si leur estime vous fait défaut, le tentacule dévore son hôte.</Deepcaller_Symbiote.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <Deepcaller_Symbiote.jobReportString>Utilise la capacité : {0}</Deepcaller_Symbiote.jobReportString>
+
+  <!-- EN: leviathan's wake -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <Deepcaller_LeviathansWake.label>éveil du léviathan</Deepcaller_LeviathansWake.label>
+
+  <!-- EN: Wake the deep itself. A vast head, eight hunting arms, and three stilling flowers breach through separate apertures into one submerged god. Every limb chooses prey within the body's reach while the head spits abyssal sludge that scales with the victim and leaves its defenses yielding.\n\nThe leviathan's flesh is one: wound any aperture and it is the whole that bleeds, one single enormous pool of vitality scaled by the idol's devotion. When the pool is spent — or the deep's patience — the whole god sinks at once. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <Deepcaller_LeviathansWake.description>Éveille les Profondeurs elles-mêmes. Une tête immense, huit bras chasseurs et trois fleurs paralysantes percent par des ouvertures distinctes, toutes reliées à un seul dieu submergé. Chaque membre choisit sa proie à portée du corps, tandis que la tête crache une vase abyssale qui s'adapte à la victime et fait céder ses défenses.\n\nLa chair du léviathan est une : blessez n'importe quelle ouverture et c'est le tout qui saigne, une seule et énorme réserve de vitalité qui dépend de la dévotion de l'idole. Quand la réserve est épuisée, ou la patience des Profondeurs, le dieu tout entier sombre d'un coup.</Deepcaller_LeviathansWake.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <Deepcaller_LeviathansWake.jobReportString>Utilise la capacité : {0}</Deepcaller_LeviathansWake.jobReportString>
+
+  <!-- EN: Passive: Tideguard -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 18) max=22 -->
+  <Deepcaller_Tideguard.label>passif : garde-marée</Deepcaller_Tideguard.label>
+
+  <!-- EN: Passive Skill: Unlocking this ability will automatically apply its effect.\n\nTentacles you summon rise wrapped in a skin of pressurized deep-water force — an energy shield that scales with their growth stage, from a thin film on a sprout to beyond shield-belt strength on a colossus. Like all such shields it stops projectiles, not blades, and breaks under EMP.\n\nThe leviathan's head is the deep itself. It does not hide behind shields. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <Deepcaller_Tideguard.description>Pouvoir passif : débloquer cette capacité applique automatiquement son effet.\n\nLes tentacules que vous invoquez surgissent enveloppés d'une peau d'eau profonde sous pression : un bouclier énergétique qui croît avec leur stade, d'un mince film sur une pousse à une résistance supérieure à celle d'un bouclier d'énergie sur un colosse. Comme tous les boucliers de ce genre, il arrête les projectiles, pas les lames, et cède aux IEM.\n\nLa tête du léviathan, ce sont les Profondeurs elles-mêmes. Elle ne se cache pas derrière des boucliers.</Deepcaller_Tideguard.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <Deepcaller_Tideguard.jobReportString>Utilise la capacité : {0}</Deepcaller_Tideguard.jobReportString>
+
+</LanguageData>
