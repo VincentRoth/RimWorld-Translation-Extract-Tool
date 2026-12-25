@@ -101,7 +101,7 @@
   <!-- EN: machine gun turret -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <FTC_TwinMG_Gun.label>tourelle de mitrailleuse</FTC_TwinMG_Gun.label>
+  <FTC_TwinMG_Gun.label>tourelle à mitrailleuse</FTC_TwinMG_Gun.label>
 
   <!-- EN: Twin machine gun mounted on an armoured turret. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -110,7 +110,7 @@
   <!-- EN: machine gun turret -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <FTC_TwinMG_Gun.verbs.Verb_Shoot.label>tourelle de mitrailleuse</FTC_TwinMG_Gun.verbs.Verb_Shoot.label>
+  <FTC_TwinMG_Gun.verbs.Verb_Shoot.label>tourelle à mitrailleuse</FTC_TwinMG_Gun.verbs.Verb_Shoot.label>
 
   <!-- EN: autocannon turret -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -119,7 +119,7 @@
 
   <!-- EN: a fixed autocannon gun turret mounting on a half-buried concrete box. n\n As a turret fortification, the gunner could operate the weapon internally until it was destroyed, but could not receive direct orders.\n\n This is a permanent structure, site wisely. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <FTC_Autocannon_Turret.description>Une tourelle à canon automatique fixe montée sur une boîte en béton à demi enterrée.\n\n En tant que tourelle fortifiée, le tireur peut servir l'arme de l'intérieur jusqu'à sa destruction, mais ne peut pas recevoir d'ordres directs.\n\n C'est un ouvrage permanent : choisissez bien son emplacement.</FTC_Autocannon_Turret.description>
+  <FTC_Autocannon_Turret.description>Une tourelle autocanon fixe montée sur une boîte en béton à demi enterrée.\n\n En tant que tourelle fortifiée, le tireur peut servir l'arme de l'intérieur jusqu'à sa destruction, mais ne peut pas recevoir d'ordres directs.\n\n C'est un ouvrage permanent : choisissez bien son emplacement.</FTC_Autocannon_Turret.description>
 
   <!-- EN: Shots until barrel change -->
   <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
@@ -147,6 +147,6 @@
   <!-- EN: autocannon turret -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
-  <FTC_Autocannon_Gun.verbs.Verb_Shoot.label>tourelle à canon automatique</FTC_Autocannon_Gun.verbs.Verb_Shoot.label>
+  <FTC_Autocannon_Gun.verbs.Verb_Shoot.label>tourelle autocanon</FTC_Autocannon_Gun.verbs.Verb_Shoot.label>
 
 </LanguageData>

@@ -43,16 +43,16 @@
   <!-- EN: Riot LMG -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
-  <DMS_MiniMachineGun.label>FM antiémeute</DMS_MiniMachineGun.label>
+  <DMS_MiniMachineGun.label>mitrailleuse antiémeute</DMS_MiniMachineGun.label>
 
   <!-- EN: Pistol caliber machinegun designed for colony defense. The Riot LMG can cut down unarmored enemy hordes and prisoner riots with ease. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_MiniMachineGun.description>Une mitrailleuse de calibre pistolet conçue pour la défense de la colonie. Le FM antiémeute peut faucher sans peine des hordes d'ennemis non blindés et des mutineries de prisonniers.</DMS_MiniMachineGun.description>
+  <DMS_MiniMachineGun.description>Une mitrailleuse de calibre pistolet conçue pour la défense de la colonie. La mitrailleuse antiémeute peut faucher sans peine des hordes d'ennemis non blindés et des mutineries de prisonniers.</DMS_MiniMachineGun.description>
 
   <!-- EN: Riot LMG -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
-  <DMS_MiniMachineGun.verbs.Verb_Shoot.label>FM antiémeute</DMS_MiniMachineGun.verbs.Verb_Shoot.label>
+  <DMS_MiniMachineGun.verbs.Verb_Shoot.label>mitrailleuse antiémeute</DMS_MiniMachineGun.verbs.Verb_Shoot.label>
 
   <!-- EN: small-caliber pistol bullet -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
@@ -180,7 +180,7 @@
 
   <!-- EN: A capacitor slug that discharges on impact, shorting out mechanoid systems instead of destroying them. It does nothing at all to flesh, and the heavy payload cuts the effective range short. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <DMS_RiotShotgun.comps.CompAmmoSwitch.ammos.2.description>Une balle à condensateur qui se décharge à l'impact et court-circuite les systèmes des méchanoïdes au lieu de les détruire. Elle est sans aucun effet sur la chair, et sa charge lourde réduit la portée utile.</DMS_RiotShotgun.comps.CompAmmoSwitch.ammos.2.description>
+  <DMS_RiotShotgun.comps.CompAmmoSwitch.ammos.2.description>Une balle à condensateur qui se décharge à l'impact et court-circuite les systèmes des mécanoïdes au lieu de les détruire. Elle est sans aucun effet sur la chair, et sa charge lourde réduit la portée utile.</DMS_RiotShotgun.comps.CompAmmoSwitch.ammos.2.description>
 
   <!-- EN: breaching round -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -239,7 +239,7 @@
 
   <!-- EN: A 4 gauge casing carrying a discharge capacitor in place of shot. It dumps its charge into whatever it strikes, seizing up mechanoid systems without leaving a mark on flesh. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_Bullet_RiotShotgun_EMP.description>Une douille de calibre 4 qui contient un condensateur de décharge à la place des plombs. Elle vide sa charge dans tout ce qu'elle frappe et grippe les systèmes des méchanoïdes sans laisser de marque sur la chair.</DMS_Bullet_RiotShotgun_EMP.description>
+  <DMS_Bullet_RiotShotgun_EMP.description>Une douille de calibre 4 qui contient un condensateur de décharge à la place des plombs. Elle vide sa charge dans tout ce qu'elle frappe et grippe les systèmes des mécanoïdes sans laisser de marque sur la chair.</DMS_Bullet_RiotShotgun_EMP.description>
 
   <!-- EN: 4 gauge breaching round -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -387,7 +387,7 @@
   <!-- EN: Riot LMG -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
-  <DMS_MiniMachineGun.verbs.Verb_ShootCE.label>FM antiémeute</DMS_MiniMachineGun.verbs.Verb_ShootCE.label>
+  <DMS_MiniMachineGun.verbs.Verb_ShootCE.label>mitrailleuse antiémeute</DMS_MiniMachineGun.verbs.Verb_ShootCE.label>
 
   <!-- EN: Riot Revolver -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->

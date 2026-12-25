@@ -13,7 +13,7 @@
   <!-- EN: Polyester -->
   <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
-  <Polyester.stuffProps.stuffAdjective>Polyester</Polyester.stuffProps.stuffAdjective>
+  <Polyester.stuffProps.stuffAdjective>polyester</Polyester.stuffProps.stuffAdjective>
 
   <!-- EN: Plasfiber -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
@@ -27,7 +27,7 @@
   <!-- EN: Plastic fiber -->
   <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
-  <Plasfiber.stuffProps.stuffAdjective>Fibre plastique</Plasfiber.stuffProps.stuffAdjective>
+  <Plasfiber.stuffProps.stuffAdjective>fibre plastique</Plasfiber.stuffProps.stuffAdjective>
 
   <!-- EN: Tungsteel -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -41,7 +41,7 @@
   <!-- EN: Tungsteel -->
   <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
-  <Tungsteel.stuffProps.stuffAdjective>Tungsteel</Tungsteel.stuffProps.stuffAdjective>
+  <Tungsteel.stuffProps.stuffAdjective>acier au tungstène</Tungsteel.stuffProps.stuffAdjective>
 
   <!-- EN: Ceramics -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -55,7 +55,7 @@
   <!-- EN: Ceramics -->
   <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
-  <DMS_Ceramics.stuffProps.stuffAdjective>Céramique</DMS_Ceramics.stuffProps.stuffAdjective>
+  <DMS_Ceramics.stuffProps.stuffAdjective>céramique</DMS_Ceramics.stuffProps.stuffAdjective>
 
   <!-- EN: Artificial muscle studied: {RESEARCH} unlocked -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -117,7 +117,7 @@
   <!-- EN: Wetware computer studied: {RESEARCH} unlocked -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Conserver tels quels : {RESEARCH} -->
-  <Neurocomputer.comps.CompAnalyzableUnlockResearch.completedLetterLabel>Ordinateur wetware étudié : {RESEARCH} débloqué</Neurocomputer.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
+  <Neurocomputer.comps.CompAnalyzableUnlockResearch.completedLetterLabel>Ordinateur biologique étudié : {RESEARCH} débloqué</Neurocomputer.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
 
   <!-- EN: By studying the {PARENT_label}, {STUDIER_labelShort} has acquired the insight needed for the research project(s) {RESEARCH}.\n\nYour researchers can now use research benches to begin researching how to actually use the technology. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -130,11 +130,11 @@
 
   <!-- EN: Analyze the wetware computer to work out its DNA composition and trace its molecular biology, in preparation for reverse engineering and artificial cultivation. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
-  <Neurocomputer.comps.CompAnalyzableUnlockResearch.activateDescString>Analyser l'ordinateur wetware pour déterminer la composition de son ADN et retracer sa biologie moléculaire, afin de préparer sa rétro-ingénierie et sa culture artificielle.</Neurocomputer.comps.CompAnalyzableUnlockResearch.activateDescString>
+  <Neurocomputer.comps.CompAnalyzableUnlockResearch.activateDescString>Analyser l'ordinateur biologique pour déterminer la composition de son ADN et retracer sa biologie moléculaire, afin de préparer sa rétro-ingénierie et sa culture artificielle.</Neurocomputer.comps.CompAnalyzableUnlockResearch.activateDescString>
 
   <!-- EN: Analyze the wetware computer -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <Neurocomputer.comps.CompAnalyzableUnlockResearch.jobString>Analyser l'ordinateur wetware</Neurocomputer.comps.CompAnalyzableUnlockResearch.jobString>
+  <Neurocomputer.comps.CompAnalyzableUnlockResearch.jobString>Analyser l'ordinateur biologique</Neurocomputer.comps.CompAnalyzableUnlockResearch.jobString>
 
   <!-- EN: Choose who should analyze this -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -147,7 +147,7 @@
   <!-- EN: Wetware computer -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <Neurocomputer.label>ordinateur wetware</Neurocomputer.label>
+  <Neurocomputer.label>ordinateur biologique</Neurocomputer.label>
 
   <!-- EN: An organic computer which functions as an artificial organic brain. It fills the role of a cheap computational brain for factions without access to rare metals and precision machining. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->

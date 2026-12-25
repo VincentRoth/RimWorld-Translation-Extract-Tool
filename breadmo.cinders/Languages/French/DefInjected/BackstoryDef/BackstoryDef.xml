@@ -75,7 +75,7 @@
   <!-- EN: [PAWN_nameDef] is the child of refugees struggling to survive in the cracks of war. [PAWN_pronoun] followed [PAWN_possessive] parents around, hiding until they were blown to pieces while trying to protect [PAWN_objective]. The young [PAWN_nameDef] was left with half of his body burned, collapsing in the desolate ruins.\n Eventually, hunger and severe injuries forced [PAWN_objective] to eat [PAWN_possessive] parents' bodies. This left [PAWN_objective] with deep psychological trauma. -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] [PAWN_possessive] [PAWN_objective] -->
-  <Cinder_Dying.description>[PAWN_nameDef] est l'enfant de réfugiés qui luttaient pour survivre dans les interstices de la guerre. [PAWN_pronoun] suivait ses parents partout, se cachant, jusqu'à ce qu'ils soient pulvérisés en essayant de [PAWN_objective] protéger. {PAWN_gender ? Le jeune : La jeune} [PAWN_nameDef] s'est retrouvé{PAWN_gender ? : e} avec la moitié du corps brûlée, effondré{PAWN_gender ? : e} dans les ruines désolées.\nFinalement, la faim et de graves blessures l'ont contraint{PAWN_gender ? : e} à manger les corps de ses parents. Cela lui a laissé un profond traumatisme psychologique.</Cinder_Dying.description>
+  <Cinder_Dying.description>[PAWN_nameDef] est l'enfant de réfugiés qui luttaient pour survivre dans les interstices de la guerre. [PAWN_pronoun] suivait ses parents partout, se cachant, jusqu'à ce qu'ils soient pulvérisés en essayant de {PAWN_gender ? le : la} protéger. {PAWN_gender ? Le jeune : La jeune} [PAWN_nameDef] s'est retrouvé{PAWN_gender ? : e} avec la moitié du corps brûlée, effondré{PAWN_gender ? : e} dans les ruines désolées.\nFinalement, la faim et de graves blessures l'ont contraint{PAWN_gender ? : e} à manger les corps de ses parents. Cela lui a laissé un profond traumatisme psychologique.</Cinder_Dying.description>
 
   <!-- EN: dying child -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
@@ -390,7 +390,7 @@
   <!-- EN: In [PAWN_nameDef] was a military mechanical engineer before the bunker was captured.\n After that, [PAWN_nameDef] fell into an endless hiding until [PAWN_pronoun] and [PAWN_possessive] companion robot were captured by the ghoul unit. -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] [PAWN_possessive] -->
-  <Cinder_FleeingEngineer.description>[PAWN_nameDef] était ingénieur mécanicien militaire avant la prise du bunker.\nPuis [PAWN_nameDef] a sombré dans une cachette sans fin, jusqu'à ce que [PAWN_pronoun] et son robot de compagnie soient capturés par l'unité de goules.</Cinder_FleeingEngineer.description>
+  <Cinder_FleeingEngineer.description>[PAWN_nameDef] était {PAWN_gender ? ingénieur mécanicien : ingénieure mécanicienne} militaire avant la prise du bunker.\nPuis [PAWN_nameDef] a sombré dans une cachette sans fin, jusqu'à ce que [PAWN_pronoun] et son robot de compagnie soient capturés par l'unité de goules.</Cinder_FleeingEngineer.description>
 
   <!-- EN: fleeing engineer -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
@@ -579,7 +579,7 @@
   <!-- EN: [PAWN_nameDef] was once a junior commander in the Defense Council, engaged in a prolonged battle against the inhuman legions controlled by DI. After serving as a scapegoat for a failed operation, [PAWN_pronoun] lost faith in everything and secretly joined a newly formed branch of the local cult.\n Following the blood sacrifice of the previous priest, [PAWN_pronoun] was elevated to the position of the new priest. -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] -->
-  <Cinder_Priest.description>[PAWN_nameDef] était jadis commandant subalterne du Conseil de défense, engagé dans une longue bataille contre les légions inhumaines contrôlées par DI. Après avoir servi de bouc émissaire pour une opération ratée, [PAWN_pronoun] a perdu foi en tout et rejoint en secret une branche nouvellement formée de la secte locale.\nAprès le sacrifice de sang du précédent prêtre, [PAWN_pronoun] a été élevé{PAWN_gender ? : e} au rang de {PAWN_gender ? nouveau prêtre : nouvelle prêtresse}.</Cinder_Priest.description>
+  <Cinder_Priest.description>[PAWN_nameDef] était jadis commandant subalterne du Conseil de défense, engagé{PAWN_gender ? : e} dans une longue bataille contre les légions inhumaines contrôlées par DI. Après avoir servi de bouc émissaire pour une opération ratée, [PAWN_pronoun] a perdu foi en tout et rejoint en secret une branche nouvellement formée de la secte locale.\nAprès le sacrifice de sang du précédent prêtre, [PAWN_pronoun] a été élevé{PAWN_gender ? : e} au rang de {PAWN_gender ? nouveau prêtre : nouvelle prêtresse}.</Cinder_Priest.description>
 
   <!-- EN: cult priest -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
@@ -894,7 +894,7 @@
   <!-- EN: In [PAWN_possessive] long dreams, [PAWN_nameDef] is a discus thrower, often seen throwing the discus at a target in the arena.\n\nHowever, in reality, [PAWN_nameDef] is wearing heavy armor and using a focused energy bomb for close-range throws after breaking through enemy defenses. -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Conserver tels quels : [PAWN_possessive] [PAWN_nameDef] -->
-  <Cinder_BreakthroughSoldier.description>Dans ses longs rêves, [PAWN_nameDef] est {PAWN_gender ? un lanceur : une lanceuse} de disque, souvent vu lançant le disque sur une cible dans l'arène.\n\nMais en réalité, [PAWN_nameDef] porte une lourde armure et utilise une bombe à énergie concentrée pour des lancers à courte portée après avoir percé les défenses ennemies.</Cinder_BreakthroughSoldier.description>
+  <Cinder_BreakthroughSoldier.description>Dans ses longs rêves, [PAWN_nameDef] est {PAWN_gender ? un lanceur : une lanceuse} de disque, souvent vu{PAWN_gender ? : e} lançant le disque sur une cible dans l'arène.\n\nMais en réalité, [PAWN_nameDef] porte une lourde armure et utilise une bombe à énergie concentrée pour des lancers à courte portée après avoir percé les défenses ennemies.</Cinder_BreakthroughSoldier.description>
 
   <!-- EN: breakthrough soldier -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
@@ -915,7 +915,7 @@
   <!-- EN: [PAWN_nameDef] remembers [PAWN_possessive] identity as a construction vehicle operator, needing to operate a crusher in the mine every day.\n\nHowever, in reality, [PAWN_nameDef] is assigned by data intelligence to pilot an exoskeleton for combat, injected with an overdose of addictive substances to maintain consciousness, serving as an important part of the armored torrent used to assault the enemy's land ships. -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] -->
-  <Cinder_ExoskeletonDriver.description>[PAWN_nameDef] se souvient de son identité de {PAWN_gender ? conducteur : conductrice} d'engin de chantier, qui devait manœuvrer un concasseur à la mine chaque jour.\n\nMais en réalité, [PAWN_nameDef] a été affecté{PAWN_gender ? : e} par l'intelligence des données au pilotage d'un exosquelette de combat, injecté{PAWN_gender ? : e} d'une surdose de substances addictives pour rester conscient, et constitue un élément important du torrent blindé utilisé pour assaillir les vaisseaux terrestres ennemis.</Cinder_ExoskeletonDriver.description>
+  <Cinder_ExoskeletonDriver.description>[PAWN_nameDef] se souvient de son identité de {PAWN_gender ? conducteur : conductrice} d'engin de chantier, qui devait manœuvrer un concasseur à la mine chaque jour.\n\nMais en réalité, [PAWN_nameDef] a été affecté{PAWN_gender ? : e} par l'intelligence des données au pilotage d'un exosquelette de combat, injecté{PAWN_gender ? : e} d'une surdose de substances addictives pour rester conscient{PAWN_gender ? : e}, et constitue un élément important du torrent blindé utilisé pour assaillir les vaisseaux terrestres ennemis.</Cinder_ExoskeletonDriver.description>
 
   <!-- EN: Exoskeleton driver -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
@@ -936,7 +936,7 @@
   <!-- EN: In [PAWN_possessive] long dreams, [PAWN_nameDef] is a conductor of an orchestra, always conducting the band in the concert hall.\n\nHowever, in reality, [PAWN_nameDef] controls the deployment of turret machinery, often being airdropped into the battlefield by assault ships when approaching the front lines. -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Conserver tels quels : [PAWN_possessive] [PAWN_nameDef] -->
-  <Cinder_SpecialEngineeringForces.description>Dans ses longs rêves, [PAWN_nameDef] est chef d'orchestre et dirige toujours l'orchestre dans la salle de concert.\n\nMais en réalité, [PAWN_nameDef] contrôle le déploiement de machines à tourelle, et est souvent largué sur le champ de bataille par des vaisseaux d'assaut à l'approche de la ligne de front.</Cinder_SpecialEngineeringForces.description>
+  <Cinder_SpecialEngineeringForces.description>Dans ses longs rêves, [PAWN_nameDef] est chef d'orchestre et dirige toujours l'orchestre dans la salle de concert.\n\nMais en réalité, [PAWN_nameDef] contrôle le déploiement de machines à tourelle, et est souvent largué{PAWN_gender ? : e} sur le champ de bataille par des vaisseaux d'assaut à l'approche de la ligne de front.</Cinder_SpecialEngineeringForces.description>
 
   <!-- EN: special engineering forces -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
