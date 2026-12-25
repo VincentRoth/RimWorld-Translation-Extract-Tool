@@ -14,72 +14,61 @@
   <TM_TowerSealed>La protection de la bibliothèque n'a pas été déchiffrée.</TM_TowerSealed>
 
   <!-- EN: Ward deciphered: {0} -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} -->
   <TM_TowerStudyProgress>Protection déchiffrée : {0}</TM_TowerStudyProgress>
 
   <!-- EN: Decipher the ward -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_TowerStudy>Déchiffrer la protection</TM_TowerStudy>
 
   <!-- EN: Choose a settler to work at the stairway. Takes 2,500 ticks of work, requires no particular class or materials. Progress is retained if interrupted. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_TowerStudyDesc>Choisissez un colon pour travailler à l'escalier. Demande 2 500 ticks de travail, sans classe particulière ni matériaux. La progression est gardée en cas d'interruption.</TM_TowerStudyDesc>
 
   <!-- EN: No available settler can reach the stairway. -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_TowerNoWorker>Aucun colon disponible ne peut atteindre l'escalier.</TM_TowerNoWorker>
 
   <!-- EN: The library ward is open. The stairway can now be used. -->
   <TM_TowerOpened>La protection de la bibliothèque est levée. L'escalier est utilisable.</TM_TowerOpened>
 
   <!-- EN: Read the keeper's letter -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_TowerRead>Lire la lettre du gardien</TM_TowerRead>
 
   <!-- EN: Read the surviving entry from the tower's archive. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_TowerReadDesc>Lit l'entrée qui subsiste dans les archives de la tour.</TM_TowerReadDesc>
 
   <!-- EN: The keeper's last letter -->
-  <!-- Contexte: Titre de fenêtre ou d'en-tête | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
   <!-- Limite: ~34 car. (EN: 24) max=34 -->
   <TM_TowerArchiveTitle>La dernière lettre du gardien</TM_TowerArchiveTitle>
 
   <!-- EN: To whoever holds the deed,\n\nI did not flee. The doors above are closed by my hand, and I remain on their other side. The library's ward was meant to keep my apprentices from following me. If you have broken it, you have more patience than they did.\n\nTake the books. Repair the rooms. Leave the upper seals alone until you understand what they contain. The things guarding those doors are not all guarding my treasures.\n\nIf someone arrives claiming I stole their relic, ask them what the relic was used to imprison.\n\n— The Keeper\n\nA service passage is marked on the reverse. Use Open service passage at the archive. Stone servants still guard the kitchens; prepare your party before entering. -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_TowerArchiveText>À qui détient l'acte de propriété,\n\nJe n'ai pas fui. Les portes d'en haut sont closes de ma main, et je reste de l'autre côté. La protection de la bibliothèque devait empêcher mes apprentis de me suivre. Si vous l'avez brisée, vous avez plus de patience qu'eux.\n\nPrenez les livres. Réparez les pièces. Laissez les sceaux supérieurs tranquilles tant que vous ne comprenez pas ce qu'ils renferment. Les choses qui gardent ces portes ne gardent pas toutes mes trésors.\n\nSi quelqu'un vient prétendre que j'ai volé sa relique, demandez-lui ce que cette relique servait à emprisonner.\n\nLe gardien\n\nUn passage de service est indiqué au verso. Utilisez « Ouvrir le passage de service » aux archives. Des serviteurs de pierre gardent encore les cuisines ; préparez votre groupe avant d'entrer.</TM_TowerArchiveText>
 
   <!-- EN: The keeper's letter has been read. -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <TM_TowerArchiveRead>La lettre du gardien a été lue.</TM_TowerArchiveRead>
 
   <!-- EN: A letter from the keeper remains unread. -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <TM_TowerArchiveUnread>Une lettre du gardien n'a pas été lue.</TM_TowerArchiveUnread>
 
   <!-- EN: Bring everyone out of the tower before abandoning its exterior map. -->
   <TM_TowerEvacuate>Faites sortir tout le monde de la tour avant d'abandonner sa carte extérieure.</TM_TowerEvacuate>
 
   <!-- EN: Investigate -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_TowerSearch>Enquêter</TM_TowerSearch>
 
   <!-- EN: Send a settler to examine these traces. Requires 600 ticks of work. Interrupted progress is retained. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_TowerSearchDesc>Envoie un colon examiner ces traces. Demande 600 ticks de travail. La progression interrompue est gardée.</TM_TowerSearchDesc>
 
   <!-- EN: Read the recovered notes -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_TowerReread>Lire les notes retrouvées</TM_TowerReread>
 
   <!-- EN: Investigation: {0} -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} -->
   <TM_TowerSearchProgress>Enquête : {0}</TM_TowerSearchProgress>
 
   <!-- EN: This trace has been investigated. -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <TM_TowerClueDone>Cette trace a été examinée.</TM_TowerClueDone>
 
   <!-- EN: A trace of the keeper -->
@@ -92,7 +81,6 @@
   <TM_TowerLibraryObjective>Les archives restent scellées. Examinez trois traces : le catalogue brûlé dans les rayonnages du nord-ouest, les notes d'apprenti éparses au sud-ouest et les notes de travail dans l'étude du nord-est. Chacune restaure une partie du sceau des archives.\n\nUne fois les trois retrouvées, lisez la lettre du gardien aux archives du nord pour ouvrir leur cache. D'autres étagères contiennent des livres, des parchemins, de la magicyte et de vieux vêtements. Rien ne se renouvelle à la visite suivante.</TM_TowerLibraryObjective>
 
   <!-- EN: Archive sealed. Traces investigated: {0}/3. Search the scorched catalogue, apprentice notes and keeper's working notes. -->
-  <!-- Contexte: utilisé dans : texte d'inspection, bouton de commande (gizmo) -->
   <!-- Conserver tels quels : {0} -->
   <TM_TowerArchiveLocked>Archives scellées. Traces examinées : {0}/3. Cherchez le catalogue brûlé, les notes d'apprenti et les notes de travail du gardien.</TM_TowerArchiveLocked>
 

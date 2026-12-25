@@ -27,6 +27,26 @@
   <!-- Conserver tels quels : {0} {1} -->
   <UIRethemedQuests_Settings_PartsSummary>{0} sur {1} aux couleurs du thème</UIRethemedQuests_Settings_PartsSummary>
 
+  <!-- EN: Quest list -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedQuests_Settings_List>Liste des quêtes</UIRethemedQuests_Settings_List>
+
+  <!-- EN: Double click jumps -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedQuests_Settings_ListJumps>Double-clic pour y aller</UIRethemedQuests_Settings_ListJumps>
+
+  <!-- EN: Double click off -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedQuests_Settings_ListPicks>Double-clic désactivé</UIRethemedQuests_Settings_ListPicks>
+
+  <!-- EN: Double click jumps -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedQuests_Settings_DoubleClick>Double-clic pour y aller</UIRethemedQuests_Settings_DoubleClick>
+
+  <!-- EN: Double clicking a quest in the list jumps to where it is and closes the tab. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_Settings_DoubleClickTip>Double-cliquer sur une quête de la liste mène à son lieu et ferme l'onglet.</UIRethemedQuests_Settings_DoubleClickTip>
+
   <!-- EN: Window -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <UIRethemedQuests_Settings_Window>Fenêtre</UIRethemedQuests_Settings_Window>
@@ -241,9 +261,9 @@
   <!-- Auto (mémoire de traduction, autre mod : telardo.romanceontherim) : à relire -->
   <UIRethemedQuests_Col_Quest>Quête</UIRethemedQuests_Col_Quest>
 
-  <!-- EN: The quest, in the colour of where it stands, with what it's worth, who took it on or how it ended under its name. -->
+  <!-- EN: The quest, in the colour of where it stands, with what it's worth, who took it on or how it ended under its name.\n\nRight click a quest for its menu. Ctrl or Alt click it to dismiss it or bring it back. -->
   <!-- Contexte: Infobulle -->
-  <UIRethemedQuests_Col_QuestTip>La quête, à la couleur de son état, avec sous son nom ce qu'elle vaut, qui l'a acceptée ou comment elle s'est terminée.</UIRethemedQuests_Col_QuestTip>
+  <UIRethemedQuests_Col_QuestTip>La quête, à la couleur de son état, avec sous son nom ce qu'elle vaut, qui l'a acceptée ou comment elle s'est terminée.\n\nClic droit sur une quête pour ouvrir son menu. Ctrl + clic ou Alt + clic pour l'écarter ou la faire revenir.</UIRethemedQuests_Col_QuestTip>
 
   <!-- EN: Factions -->
   <!-- Auto (mémoire de traduction, autre mod : tlupatac.vveraid) : à relire -->
@@ -262,6 +282,21 @@
 
   <!-- EN: Time -->
   <UIRethemedQuests_Col_Time>Temps</UIRethemedQuests_Col_Time>
+
+  <!-- EN: Left -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <UIRethemedQuests_Col_Left>Gauche</UIRethemedQuests_Col_Left>
+
+  <!-- EN: How long until its deadline. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_Col_LeftTip>Combien de temps avant son échéance.</UIRethemedQuests_Col_LeftTip>
+
+  <!-- EN: Taken -->
+  <UIRethemedQuests_Col_Taken>Acceptée</UIRethemedQuests_Col_Taken>
+
+  <!-- EN: How long ago you accepted it. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_Col_TakenTip>Depuis combien de temps vous l'avez acceptée.</UIRethemedQuests_Col_TakenTip>
 
   <!-- EN: How long until the offer runs out. The bar under it runs down with the time left. -->
   <UIRethemedQuests_Col_TimeTip_Available>Combien de temps avant l'expiration de l'offre. La barre en dessous se vide avec le temps restant.</UIRethemedQuests_Col_TimeTip_Available>
@@ -312,6 +347,47 @@
   <!-- Conserver tels quels : {0} -->
   <UIRethemedQuests_DeleteFinished_Confirm>Supprimer {0} quêtes terminées de l'historique ? Elles ne pourront pas être récupérées.</UIRethemedQuests_DeleteFinished_Confirm>
 
+  <!-- EN: Jump to -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <!-- Auto (mémoire de traduction, autre mod : cain.mapexpander) : à relire -->
+  <UIRethemedQuests_Menu_JumpTo>Aller à</UIRethemedQuests_Menu_JumpTo>
+
+  <!-- EN: Nowhere to jump to -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <UIRethemedQuests_Menu_Nowhere>Aucun lieu où aller</UIRethemedQuests_Menu_Nowhere>
+
+  <!-- EN: Quest -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <UIRethemedQuests_Menu_Quest>Quête</UIRethemedQuests_Menu_Quest>
+
+  <!-- EN: Dismiss -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <!-- Auto (mémoire de traduction, autre mod : telardo.romanceontherim) : à relire -->
+  <UIRethemedQuests_Menu_Dismiss>Renvoyer</UIRethemedQuests_Menu_Dismiss>
+
+  <!-- EN: Bring back -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <UIRethemedQuests_Menu_BringBack>Faire revenir</UIRethemedQuests_Menu_BringBack>
+
+  <!-- EN: Delete -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <UIRethemedQuests_Menu_Delete>Supprimer</UIRethemedQuests_Menu_Delete>
+
+  <!-- EN: Delete {0} from the history? It can't be brought back. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedQuests_Menu_DeleteConfirm>Supprimer {0} de l'historique ? Cette quête ne pourra pas être rétablie.</UIRethemedQuests_Menu_DeleteConfirm>
+
+  <!-- EN: {0} has nowhere to jump to. -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedQuests_NowhereToJump>{0} : aucun lieu où aller.</UIRethemedQuests_NowhereToJump>
+
+  <!-- EN: {0} is over, so it can't be dismissed. Right click it to delete it. -->
+  <!-- Conserver tels quels : {0} -->
+  <UIRethemedQuests_CantDismissFinished>{0} : quête terminée, impossible de l'écarter. Clic droit pour la supprimer.</UIRethemedQuests_CantDismissFinished>
+
   <!-- EN: Details -->
   <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
   <UIRethemedQuests_Details>Détails</UIRethemedQuests_Details>
@@ -346,17 +422,28 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vanillatradingexpanded) : à relire -->
   <UIRethemedQuests_Card_Reward>Récompense</UIRethemedQuests_Card_Reward>
 
-  <!-- EN: Reward option {0} -->
+  <!-- EN: Option {0} -->
   <!-- Contexte: Option / entrée de menu -->
   <!-- Conserver tels quels : {0} -->
-  <UIRethemedQuests_RewardOption>Récompense au choix {0}</UIRethemedQuests_RewardOption>
+  <UIRethemedQuests_RewardOption>Option {0}</UIRethemedQuests_RewardOption>
 
   <!-- EN: What everything in this reward is worth, in silver. -->
   <!-- Contexte: Infobulle -->
   <UIRethemedQuests_RewardValueTip>La valeur en argent de tout ce que contient cette récompense.</UIRethemedQuests_RewardValueTip>
 
-  <!-- EN: Accept for this reward -->
-  <UIRethemedQuests_AcceptForThis>Accepter pour cette récompense</UIRethemedQuests_AcceptForThis>
+  <!-- EN: Lost relic -->
+  <UIRethemedQuests_RewardLostRelic>Relique perdue</UIRethemedQuests_RewardLostRelic>
+
+  <!-- EN: The relic this led to is no longer in your ideoligion. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_RewardLostRelicTip>La relique à laquelle ceci menait ne fait plus partie de votre idéoligion.</UIRethemedQuests_RewardLostRelicTip>
+
+  <!-- EN: Unknown reward -->
+  <UIRethemedQuests_RewardUnreadable>Récompense inconnue</UIRethemedQuests_RewardUnreadable>
+
+  <!-- EN: This reward couldn't be read. The log says why. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedQuests_RewardUnreadableTip>Cette récompense n'a pas pu être lue. Le journal indique pourquoi.</UIRethemedQuests_RewardUnreadableTip>
 
   <!-- EN: Joins -->
   <UIRethemedQuests_RewardJoins>Rejoint la colonie</UIRethemedQuests_RewardJoins>
@@ -427,5 +514,7 @@
 
   <!-- EN: Not wanted -->
   <UIRethemedQuests_Rewards_NotWanted>Non souhaité</UIRethemedQuests_Rewards_NotWanted>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <UIRethemedQuests_AcceptForThis>Accepter pour cette récompense</UIRethemedQuests_AcceptForThis> EN: Accept for this reward -->
 
 </LanguageData>

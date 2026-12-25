@@ -2,7 +2,6 @@
 <LanguageData>
 
   <!-- EN: Supply: {0} -->
-  <!-- Contexte: utilisé dans : texte d'inspection, bouton de commande (gizmo) -->
   <!-- Conserver tels quels : {0} -->
   <TM_OxygenMode>Source : {0}</TM_OxygenMode>
 
@@ -13,56 +12,51 @@
   <TM_OxygenModeMagicyte>Magicyte</TM_OxygenModeMagicyte>
 
   <!-- EN: Choose mana from the local buffer or magicyte from local storage. No automatic fallback to the other resource. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_OxygenModeDesc>Choisissez le mana du tampon local ou la magicyte de la réserve locale. Aucun passage automatique de l'une à l'autre.</TM_OxygenModeDesc>
 
   <!-- EN: Mana: {0} / {1} -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_OxygenBuffer>Mana : {0} / {1}</TM_OxygenBuffer>
 
   <!-- EN: Remaining crystal charge: {0} mana -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} -->
   <TM_OxygenPaidMagicyte>Charge de cristal restante : {0} de mana</TM_OxygenPaidMagicyte>
 
   <!-- EN: Atmosphere field active -->
-  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~32 car. (EN: 23) max=32 -->
   <TM_OxygenStatusRunning>Champ atmosphérique actif</TM_OxygenStatusRunning>
 
   <!-- EN: Atmosphere field inactive -->
-  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~35 car. (EN: 25) max=35 -->
   <TM_OxygenStatusIdle>Champ atmosphérique inactif</TM_OxygenStatusIdle>
 
   <!-- EN: Selected resource depleted -->
-  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~36 car. (EN: 26) max=36 -->
   <TM_OxygenStatusEmpty>Ressource choisie épuisée</TM_OxygenStatusEmpty>
 
   <!-- EN: Switched off or broken -->
-  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
   <TM_OxygenStatusOff>Éteint ou en panne</TM_OxygenStatusOff>
 
   <!-- EN: Supported area: {0} cells; mana per second: {1} -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_OxygenCapacity>Zone prise en charge : {0} cases ; mana par seconde : {1}</TM_OxygenCapacity>
 
   <!-- EN: Atmosphere field strength: {0} -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} -->
   <TM_OxygenPressure>Force du champ atmosphérique : {0}</TM_OxygenPressure>
 
   <!-- EN: Output: {0} -->
-  <!-- Contexte: utilisé dans : texte d'inspection, bouton de commande (gizmo) -->
   <!-- Conserver tels quels : {0} -->
   <TM_OxygenOutput>Sortie : {0}</TM_OxygenOutput>
 
   <!-- EN: Choose atmosphere through mana beacons or oxygen supply to connected VGE tanks. The modes are separate. Pipe output needs an oxygen tank connected by VGE pipes; full or disconnected tanks stop consumption. Mana or magicyte is selected separately. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_OxygenOutputDesc>Choisissez l'atmosphère par balises de mana ou l'apport d'oxygène aux réservoirs VGE reliés. Les deux modes sont distincts. La sortie par tuyaux exige un réservoir d'oxygène relié par des tuyaux VGE ; un réservoir plein ou débranché arrête la consommation. Le choix entre mana et magicyte se fait à part.</TM_OxygenOutputDesc>
 
   <!-- EN: Atmosphere -->
@@ -72,11 +66,9 @@
   <TM_OxygenOutputPipe>Réseau d'oxygène VGE</TM_OxygenOutputPipe>
 
   <!-- EN: Pipe output: up to 1 oxygen/s for 0.1 mana/s. Connect a VGE oxygen tank; native pumps use the stored oxygen. -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <TM_OxygenPipeInfo>Sortie par tuyaux : jusqu'à 1 d'oxygène/s pour 0,1 de mana/s. Reliez un réservoir d'oxygène VGE ; les pompes du jeu utilisent l'oxygène stocké.</TM_OxygenPipeInfo>
 
   <!-- EN: Paid oxygen awaiting delivery: {0} -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} -->
   <TM_OxygenPipePending>Oxygène payé en attente de livraison : {0}</TM_OxygenPipePending>
 

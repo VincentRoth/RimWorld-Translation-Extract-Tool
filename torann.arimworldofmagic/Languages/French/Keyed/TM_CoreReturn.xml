@@ -2,11 +2,9 @@
 <LanguageData>
 
   <!-- EN: The bound core is unavailable, disabled or no longer yours. -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_CoreReturnUnavailable>Le noyau lié est indisponible, désactivé ou ne vous appartient plus.</TM_CoreReturnUnavailable>
 
   <!-- EN: Return marks are inactive: the core needs magofuel for upkeep. -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <TM_CoreReturnUnpaid>Marques de retour inactives : le noyau manque de magofuel pour son entretien.</TM_CoreReturnUnpaid>
 
   <!-- EN: Replace the return mark on {0} after they reach this core? -->
@@ -32,55 +30,50 @@
   <TM_CoreReturnIncludeCaravans>Inclure toute leur caravane</TM_CoreReturnIncludeCaravans>
 
   <!-- EN: Return marks: {0}\nUpkeep: {1} magofuel/day\nAvailable magofuel: {2} -->
-  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <!-- Limite: ~91 car. (EN: 68) max=91 -->
   <TM_CoreReturnStatus>Marques de retour : {0}\nEntretien : {1} magofuel/jour\nMagofuel disponible : {2}</TM_CoreReturnStatus>
 
   <!-- EN: Mark pawn -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_CoreReturnMark>Marquer une personne</TM_CoreReturnMark>
 
   <!-- EN: Choose a colonist to approach this core and receive a return mark. Each mark costs 1 magofuel per day. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_CoreReturnMarkDesc>Choisissez un colon qui s'approchera de ce noyau pour recevoir une marque de retour. Chaque marque coûte 1 magofuel par jour.</TM_CoreReturnMarkDesc>
 
   <!-- EN: Return all -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_CoreReturnAll>Tous les ramener</TM_CoreReturnAll>
 
   <!-- EN: Return bound pawns from maps and caravans. Review the roster and cost before confirming. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_CoreReturnAllDesc>Ramène les personnes liées depuis les cartes et les caravanes. Vérifiez la liste et le coût avant de confirmer.</TM_CoreReturnAllDesc>
 
   <!-- EN: Return to core -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_CoreReturnSingle>Retour au noyau</TM_CoreReturnSingle>
 
   <!-- EN: Return this pawn with their own inventory and carried items. Cost: {0} magofuel. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
   <TM_CoreReturnSingleDesc>Ramène cette personne avec son inventaire et les objets qu'elle porte. Coût : {0} magofuel.</TM_CoreReturnSingleDesc>
 
   <!-- EN: Remove return mark -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_CoreReturnUnbind>Retirer la marque de retour</TM_CoreReturnUnbind>
 
   <!-- EN: Remove this pawn’s binding and stop its upkeep. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_CoreReturnUnbindDesc>Supprime le lien de cette personne et met fin à son entretien.</TM_CoreReturnUnbindDesc>
 
   <!-- EN: Remove the return mark from {0}? -->
-  <!-- Contexte: Dialogue de confirmation | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Dialogue de confirmation -->
   <!-- Conserver tels quels : {0} -->
   <TM_CoreReturnUnbindConfirm>Retirer la marque de retour de {0} ?</TM_CoreReturnUnbindConfirm>
 
   <!-- EN: Return entire caravan -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_CoreReturnCaravan>Ramener toute la caravane</TM_CoreReturnCaravan>
 
   <!-- EN: Return all caravan members, animals, prisoners and their cargo. Cost: {0} magofuel per member. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
   <TM_CoreReturnCaravanDesc>Ramène tous les membres de la caravane, animaux, prisonniers et cargaison. Coût : {0} magofuel par membre.</TM_CoreReturnCaravanDesc>
 

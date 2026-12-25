@@ -8,20 +8,18 @@
   <TM_GolemCounterText>Contre !</TM_GolemCounterText>
 
   <!-- EN: Golem energy -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_GolemEnergyBar>Énergie du golem</TM_GolemEnergyBar>
 
   <!-- EN: Current golem energy. The white line is its rest threshold ({0}): below it the golem goes back to its workstation to recharge. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
   <TM_GolemEnergyBarDesc>Énergie actuelle du golem. La ligne blanche marque son seuil de repos ({0}) : en dessous, il retourne se recharger à sa station.</TM_GolemEnergyBarDesc>
 
   <!-- EN: Rest when idle -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_GolemRestIdle>Repos si inactif</TM_GolemRestIdle>
 
   <!-- EN: The golem sleeps in its workstation and recharges whenever nothing needs it, and never stays up to work.\n\nIt wakes when:\n- its golemancer is drafted (needs "follows master" and "only when drafted"),\n- its golemancer forms a caravan on this map (it then joins that caravan),\n- an enemy comes inside its threat range.\n\nIt goes back to sleep after 10 seconds with none of these. Turning this on also turns off "wake when charged". -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_GolemRestIdleDesc>Le golem dort dans sa station et se recharge dès que rien ne le réclame ; il ne reste jamais éveillé pour travailler.\n\nIl s'éveille quand :\n- son golémancien est mobilisé (nécessite « suivre le maître » et « si mobilisé »),\n- son golémancien forme une caravane sur cette carte (il la rejoint alors),\n- un ennemi entre dans sa portée de menace.\n\nSans cela, il se rendort après 10 secondes. Activer cette option désactive aussi « éveil une fois chargé ».</TM_GolemRestIdleDesc>
 
   <!-- EN: {0} is resting here. A sleeping golem is left behind when a caravan leaves: draft its golemancer to wake it before reforming the caravan. -->
@@ -37,7 +35,6 @@
   <TM_GolemCaravanWaitingDormant>La caravane en formation attend {0}, dormant dans sa station (énergie faible). Éveillez ce golem ou retirez-le de la caravane.</TM_GolemCaravanWaitingDormant>
 
   <!-- EN: Energy core installed: regeneration x{0}, capacity x{1} -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_EnergyCoreInstalled>Noyau d'énergie installé : régénération x{0}, capacité x{1}</TM_EnergyCoreInstalled>
 
@@ -77,7 +74,7 @@
   <TM_GolemVesselStored>En réserve : {0}</TM_GolemVesselStored>
 
   <!-- EN: Gives back {0}% of the energy the golem spends while awake. -->
-  <!-- Contexte: Infobulle | utilisé dans : infobulle -->
+  <!-- Contexte: Infobulle -->
   <!-- Conserver tels quels : {0} -->
   <TM_GolemDrawingTip>Rend {0} % de l'énergie dépensée par le golem à l'état d'éveil.</TM_GolemDrawingTip>
 
@@ -92,12 +89,10 @@
   <TM_GolemInspectTattoos>Tatouages : {0}</TM_GolemInspectTattoos>
 
   <!-- EN: Golem recharge on this map: +{0}% -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} -->
   <TM_ConcentratorActive>Recharge des golems sur cette carte : +{0} %</TM_ConcentratorActive>
 
   <!-- EN: Inactive: only {0} concentrators work on one map. -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} -->
   <TM_ConcentratorInactive>Inactif : seuls {0} concentrateurs fonctionnent sur une même carte.</TM_ConcentratorInactive>
 
@@ -106,7 +101,7 @@
   <TM_SphereAttuned>La sphère magique est désormais harmonisée : {0}.</TM_SphereAttuned>
 
   <!-- EN: Element: {0} -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} -->
   <TM_SphereElementInspect>Élément : {0}</TM_SphereElementInspect>
 
@@ -129,53 +124,46 @@
   <TM_SphereElement_Lightning>foudre</TM_SphereElement_Lightning>
 
   <!-- EN: Hold fire -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
   <TM_SphereHoldFire>Cesser le feu</TM_SphereHoldFire>
 
   <!-- EN: Stop the magic sphere from casting bolts on its own. An ice sphere still puts out fires. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_SphereHoldFireDesc>Empêche la sphère magique de lancer des traits d'elle-même. Une sphère de glace éteint toujours les feux.</TM_SphereHoldFireDesc>
 
   <!-- EN: holding fire -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <TM_SphereHoldingFire>tir suspendu</TM_SphereHoldingFire>
 
   <!-- EN: Pylon: charging golems within {0} cells (gave {1} energy last pulse) -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_CrabPylonInspect>Pylône : recharge les golems à moins de {0} cases (dernière impulsion : {1} d'énergie)</TM_CrabPylonInspect>
 
   <!-- EN: Ward: {0} per shot, strikes every {1} s, {2} cells -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <TM_WardInspect>Protection : {0} par tir, frappe toutes les {1} s, {2} cases</TM_WardInspect>
 
   <!-- EN: Shots stopped: {0} -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} -->
   <TM_WardCount>Tirs arrêtés : {0}</TM_WardCount>
 
   <!-- EN: Mana: {0}% per {1} s to each mage within {2} cells, {3} energy per 1%. Given so far: {4}% -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} {2} {3} {4} -->
   <TM_ManaSphereInspect>Mana : {0} % toutes les {1} s à chaque mage à moins de {2} cases, {3} d'énergie par 1 %. Donné jusqu'ici : {4} %</TM_ManaSphereInspect>
 
   <!-- EN: Enchant {0} with {1} -->
-  <!-- Contexte: utilisé dans : menu contextuel -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_GolemEnchantGolem>Enchanter {0} avec {1}</TM_GolemEnchantGolem>
 
   <!-- EN: golem is awake or not built yet -->
-  <!-- Contexte: utilisé dans : menu contextuel -->
   <TM_GolemEnchantNoGolem>le golem est éveillé ou pas encore construit</TM_GolemEnchantNoGolem>
 
   <!-- EN: needs at least 50% mana -->
-  <!-- Contexte: utilisé dans : menu contextuel -->
   <TM_GolemEnchantNeedMana>nécessite au moins 50 % de mana</TM_GolemEnchantNeedMana>
 
   <!-- EN: replaces {0} -->
-  <!-- Contexte: utilisé dans : menu contextuel -->
   <!-- Conserver tels quels : {0} -->
   <!-- Auto (mémoire de traduction, autre mod : lazyfridaystudio.uirethemed.inspectortabs) : à relire -->
   <TM_GolemEnchantReplaces>remplace {0}</TM_GolemEnchantReplaces>
@@ -185,7 +173,7 @@
   <TM_GolemEnchantDone>{0} est sous enchantement : {1} ({2}).</TM_GolemEnchantDone>
 
   <!-- EN: Enchanted: {0} ({1}) -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_GolemEnchantInspect>Enchantement : {0} ({1})</TM_GolemEnchantInspect>
 
@@ -236,16 +224,14 @@
   <TM_CarrierOther>Déjà dans l'escadrille d'un autre crabe.</TM_CarrierOther>
 
   <!-- EN: The wing is full ({0} spheres). -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <!-- Conserver tels quels : {0} -->
   <TM_CarrierFull>L'escadrille est complète ({0} sphères).</TM_CarrierFull>
 
   <!-- EN: Assign sphere -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_CarrierAssign>Affecter une sphère</TM_CarrierAssign>
 
   <!-- EN: Pick a sphere golem (magic, ward or mana) to join this crab's wing. Up to {0} spheres. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
   <TM_CarrierAssignDesc>Choisissez une sphère (magique, de protection ou de mana) pour l'escadrille de ce crabe. Jusqu'à {0} sphères.</TM_CarrierAssignDesc>
 
@@ -259,29 +245,26 @@
   <TM_CarrierMode_Launched>Escadrille : dehors</TM_CarrierMode_Launched>
 
   <!-- EN: Click to cycle. Auto: launch when hostiles are within 28 cells or the crab is hurt, dock after 10 calm seconds. Stay docked: never launch (unless the crab is downed). Stay out: launch now and keep them out. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_CarrierModeDesc>Cliquez pour changer. Auto : décolle si des ennemis sont à moins de 28 cases ou si le crabe est blessé, revient après 10 secondes de calme. À bord : ne décolle jamais (sauf si le crabe est à terre). Dehors : décolle maintenant et ne revient pas.</TM_CarrierModeDesc>
 
   <!-- EN: Release wing -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_CarrierRelease>Libérer l'escadrille</TM_CarrierRelease>
 
   <!-- EN: Launch all docked spheres and return the whole wing to the golemancer. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_CarrierReleaseDesc>Fait décoller toutes les sphères à bord et rend l'escadrille entière au golémancien.</TM_CarrierReleaseDesc>
 
   <!-- EN: Carrier: {0} docked, wing {1}/{2} ({3}) -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} {2} {3} -->
   <TM_CarrierInspect>Transporteur : {0} à bord, escadrille {1}/{2} ({3})</TM_CarrierInspect>
 
   <!-- EN: Wrecked spheres: {0} (rebuild: {1} stone blocks + {2} silver each) -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <TM_CarrierWrecks>Sphères détruites : {0} (reconstruction : {1} blocs de pierre + {2} d'argent chacune)</TM_CarrierWrecks>
 
   <!-- EN: Wing runes: +{0} sphere damage and attack speed -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} -->
   <TM_CarrierRunes>Runes d'ailes : +{0} aux dégâts et à la vitesse d'attaque des sphères</TM_CarrierRunes>
 
@@ -290,11 +273,10 @@
   <TM_CarrierRebuilt>Le crabe a reconstruit : {0}.</TM_CarrierRebuilt>
 
   <!-- EN: Assemble sphere -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_CarrierBuild>Assembler une sphère</TM_CarrierBuild>
 
   <!-- EN: Choose a sphere for the crab to assemble. It gathers the same materials as the art bench into its inventory; the work only advances while its golemancer stands within {0} cells and has the bench's Crafting skill. The dormant sphere appears next to the crab and joins the wing once activated. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
   <TM_CarrierBuildDesc>Choisissez une sphère que le crabe assemblera. Il réunit dans son inventaire les mêmes matériaux que la table d'art ; le travail n'avance que si son golémancien est à moins de {0} cases et a le niveau d'artisanat de la table. La sphère dormante apparaît près du crabe et rejoint l'escadrille une fois activée.</TM_CarrierBuildDesc>
 
@@ -305,11 +287,10 @@
   <TM_CarrierBuildResearch>Recherche non terminée.</TM_CarrierBuildResearch>
 
   <!-- EN: Cancel assembly -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_CarrierBuildCancel>Annuler l'assemblage</TM_CarrierBuildCancel>
 
   <!-- EN: Stop assembling the {0}. Gathered materials stay in the crab's inventory. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
   <TM_CarrierBuildCancelDesc>Arrête l'assemblage : {0}. Les matériaux réunis restent dans l'inventaire du crabe.</TM_CarrierBuildCancelDesc>
 
@@ -321,36 +302,31 @@
   <TM_CarrierBuilt>Le crabe a assemblé : {0}, avec l'aide de {1}.</TM_CarrierBuilt>
 
   <!-- EN: Assembling {0}: {1} ({2}) -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <TM_CarrierBuildInspect>Assemblage ({0}) : {1} ({2})</TM_CarrierBuildInspect>
 
   <!-- EN: needs {0} -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
   <TM_CarrierBuildNeeds>nécessite {0}</TM_CarrierBuildNeeds>
 
   <!-- EN: golemancer must be within {0} cells -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} -->
   <TM_CarrierBuildNeedMaster>le golémancien doit être à moins de {0} cases</TM_CarrierBuildNeedMaster>
 
   <!-- EN: golemancer lacks the Crafting skill -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <TM_CarrierBuildNeedSkill>le golémancien manque de compétence en artisanat</TM_CarrierBuildNeedSkill>
 
   <!-- EN: working -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <TM_CarrierBuildWorking>en cours</TM_CarrierBuildWorking>
 
   <!-- EN: Dormant spheres awaiting activation: {0} -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} -->
   <TM_CarrierPending>Sphères dormantes à activer : {0}</TM_CarrierPending>
 
   <!-- EN: Mana well: {0}% / {1}% stored, {2} cells -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <TM_ManaWellInspect>Puits de mana : {0} % / {1} % stockés, {2} cases</TM_ManaWellInspect>
 

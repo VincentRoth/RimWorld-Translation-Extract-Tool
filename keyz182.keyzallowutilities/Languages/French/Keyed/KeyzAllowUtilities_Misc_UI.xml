@@ -173,9 +173,9 @@
   <!-- Conserver tels quels : {0} -->
   <KAU_NoStorageAlert>Objets sans stockage ({0})</KAU_NoStorageAlert>
 
-  <!-- EN: No stockpile or storage on the map is allowed to take these items, so they will not be hauled. Allow them in a stockpile, or forbid them to hide this alert. -->
+  <!-- EN: No stockpile or storage on the map is allowed to take these items, so they will not be hauled. This includes anything marked Haul Urgently, such as stone chunks. Allow them in a stockpile, or forbid them to hide this alert. -->
   <!-- Contexte: Description / infobulle -->
-  <KAU_NoStorageAlertDesc>Aucune zone de stockage de la carte n'accepte ces objets : ils ne seront pas transportés. Autorisez-les dans une zone de stockage, ou interdisez-les pour masquer cette alerte.</KAU_NoStorageAlertDesc>
+  <KAU_NoStorageAlertDesc>Aucune zone de stockage de la carte n'accepte ces objets : ils ne seront pas transportés. Cela concerne aussi tout ce qui est marqué « transporter en urgence », comme les blocs de pierre brute. Autorisez-les dans une zone de stockage, ou interdisez-les pour masquer cette alerte.</KAU_NoStorageAlertDesc>
 
   <!-- EN: Remove one floor type -->
   <KAU_RemoveFloorMatching>Retirer un type de sol</KAU_RemoveFloorMatching>
@@ -194,6 +194,42 @@
 
   <!-- EN: No removable floors on this map -->
   <KAU_NoRemovableFloors>Aucun sol retirable sur cette carte</KAU_NoRemovableFloors>
+
+  <!-- EN: Right-click: mark more plants at once. -->
+  <!-- Contexte: Infobulle -->
+  <KAU_RightClickPlantsTip>Clic droit : marquer plus de plantes à la fois.</KAU_RightClickPlantsTip>
+
+  <!-- EN: Harvest selected types on screen ({0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <KAU_HarvestTypesOnScreen>Récolter les types choisis à l'écran ({0})</KAU_HarvestTypesOnScreen>
+
+  <!-- EN: Harvest selected types on map ({0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <KAU_HarvestTypesOnMap>Récolter les types choisis sur la carte ({0})</KAU_HarvestTypesOnMap>
+
+  <!-- EN: Harvest all plants on map ({0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <KAU_HarvestEverythingOnMap>Récolter toutes les plantes de la carte ({0})</KAU_HarvestEverythingOnMap>
+
+  <!-- EN: Chop selected types on screen ({0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <KAU_ChopTypesOnScreen>Couper les types d'arbres choisis à l'écran ({0})</KAU_ChopTypesOnScreen>
+
+  <!-- EN: Chop selected types on map ({0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <KAU_ChopTypesOnMap>Couper les types d'arbres choisis sur la carte ({0})</KAU_ChopTypesOnMap>
+
+  <!-- EN: Chop all trees on map ({0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <KAU_ChopEverythingOnMap>Couper tous les arbres de la carte ({0})</KAU_ChopEverythingOnMap>
+
+  <!-- EN: Cut selected types on screen ({0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <KAU_CutTypesOnScreen>Couper les types de plantes choisis à l'écran ({0})</KAU_CutTypesOnScreen>
+
+  <!-- EN: Cut selected types on map ({0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <KAU_CutTypesOnMap>Couper les types de plantes choisis sur la carte ({0})</KAU_CutTypesOnMap>
 
   <!-- EN: Shift-click: pick the matching tool to drag over an area. -->
   <!-- Contexte: Infobulle -->
@@ -271,6 +307,13 @@
 
   <!-- EN: Disable Haul Urgently -->
   <KAU_ToggleHaulUrgently>Désactiver « Transporter en urgence »</KAU_ToggleHaulUrgently>
+
+  <!-- EN: Hide Haul+ in the work tab -->
+  <KAU_HideHaulUrgentlyWorkType>Masquer Transp.+ dans l'onglet Travail</KAU_HideHaulUrgentlyWorkType>
+
+  <!-- EN: Colonists still haul items marked Haul Urgently. While the column is hidden, Haul+ is set to priority 3 for every colonist who can haul. With manual priorities on, jobs set to 1 or 2 come first. In Multiplayer the priorities are not changed. -->
+  <!-- Contexte: Infobulle -->
+  <KAU_HideHaulUrgentlyWorkType_Tip>Les colons transportent toujours les objets marqués « transporter en urgence ». Tant que la colonne est masquée, Transp.+ est réglé sur la priorité 3 pour tous les colons capables de transporter. Avec les priorités manuelles, les tâches réglées sur 1 ou 2 passent avant. En multijoueur, les priorités ne changent pas.</KAU_HideHaulUrgentlyWorkType_Tip>
 
   <!-- EN: Disable Finish Off -->
   <KAU_ToggleFinishOff>Désactiver « Achever »</KAU_ToggleFinishOff>

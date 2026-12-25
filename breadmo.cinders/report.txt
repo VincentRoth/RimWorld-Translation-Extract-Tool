@@ -1,5 +1,5 @@
 ﻿Mod : Cinders of the Embergarden [breadmo.cinders]  — version jeu 1.7
-Entrées defs : 2064, Keyed : 31
+Entrées defs : 2165, Keyed : 50
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Combat Extended, [NL] Facial Animation - WIP, Humanoid Alien Races, The Dead Man's Switch, Fortified Features Framework, Amorphous style pack, The Army Of Fetid Corpses, Dubs Bad Hygiene, Muzzle Flash, Vanilla Weapons Expanded - Heavy Weapons, Ancient amorphous threat, The Dead Man's Switch - AncientCorps, Bread Mo's Valentine's Day apparel
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 5
 Note :   touché : The Dead Man's Switch - Expedition [aoba.deadmanswitch.expedition] (4 def(s), xpath : DMSE_BallisticLaunchSite_MapGen)
@@ -8,8 +8,8 @@ Note :   touché : ReGrowth 2 [regrowth.botr.core] (1 def(s), xpath : RG_Caravan
 Note :   touché : Biotech for Gravship [als.biotechgravship] (1 def(s), patche aussi LargeMechGestator)
 Note :   touché : Fortification - Ballistic [aoba.fortification.ballistic] (1 def(s), xpath : DMSE_EarlyLaunchSite_MapGen)
 Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
-Note : Defs du mod : 2022 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 7
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 246 entrées en plus du mod seul
+Note : Defs du mod : 2123 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 7
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 262 entrées en plus du mod seul
 Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 1
 Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.7\Patches\StatPart.xml
 Note : Variante « avec Combat Extended (ceteam.combatextended) » : 1 clés au texte différent, 0 propres à cette variante -> Variantes\ceteam.combatextended
@@ -31,41 +31,41 @@ Note : Éléments de liste sans handle ajoutés par patch (index variable selon 
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-   620  ThingDef
+   644  ThingDef
    330  PawnKindDef
    270  BackstoryDef
    190  WeaponTraitDef
    142  BodyDef
-   123  RecipeDef
-    97  HediffDef
-    53  AbilityDef
+   129  RecipeDef
+   112  HediffDef
+    57  AbilityDef
+    33  TraitDef
     32  ResearchProjectDef
+    30  DamageDef
     29  GeneDef
-    28  DamageDef
     28  FactionDef
+    28  ThoughtDef
     25  HairDef
     16  ScenarioDef
     12  Embergarden.Storytelling.EmberDialogueDef
     10  BodyPartDef
-    10  ThoughtDef
      9  QuestScriptDef
      6  RulePackDef
      5  MentalStateDef
      3  ResearchTabDef
-     3  TraitDef
      3  WorkGiverDef
      3  XenotypeDef
      3  CombatExtended.AmmoCategoryDef
      2  StorytellerDef
      2  CultureDef
      2  JobDef
+     2  ThingCategoryDef
      2  TerrainDef
+     2  CombatExtended.AmmoSetDef
      1  BossgroupDef
      1  StyleItemCategoryDef
-     1  ThingCategoryDef
      1  TraderKindDef
      1  ThinkTreeDef
-     1  CombatExtended.AmmoSetDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
   Cinders of the Embergarden/BiomeDef.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/BiomeDef
@@ -919,7 +919,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Cinders of the Embergarden/Apparel_Various.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/ThingDef[defName="Cinder_Apparel_WorkwearJacket"]
   Cinders of the Embergarden/Apparel_Various.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/ThingDef[defName="Cinder_Apparel_BulletproofEquipment"]
   Cinders of the Embergarden/Buildings_Security.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  Cinders of the Embergarden/TurretWalkerCE.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/ThingDef[defName="Cinder_Mech_WalkerAutoCannon" or defName="Cinder_Mech_WalkerRocket" or defName="Cinder_Mech_WalkerSniper"]
+  Cinders of the Embergarden/TurretWalkerCE.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/ThingDef[defName="Cinder_Mech_WalkerAutoCannon" or defName="Cinder_Mech_WalkerRocket" or defName="Cinder_Mech_WalkerSniper" or defName="Cinder_Mech_WalkerHellfireATGM"]
   Cinders of the Embergarden/TurretWalkerCE.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/ThingDef[@Name="Cinder_MiniTurretWalker"]
   Cinders of the Embergarden/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Cinders of the Embergarden/Weapons_Mech.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -979,16 +979,16 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      144  SpecificApparelRequirement.requiredTag
      108  FaceAnimationDef.raceName
       96  WeaponTraitDef.exclusionTags
-      84  ProjectilePropertiesCE.casingMoteDefname
-      84  ProjectilePropertiesCE.casingFilthDefname
+      88  ProjectilePropertiesCE.casingMoteDefname
+      88  ProjectilePropertiesCE.casingFilthDefname
       72  FaceAnimationDef.targetJobs
       63  BackstoryCategoryFilter.categories
       60  FaceTypeDef.texPath
       60  FaceTypeDef.shader
       60  FaceTypeDef.raceName
       51  StockGenerator_BuyTradeTag.tag
+      45  SubSoundDef.name
       42  StorytellerCompProperties.enableIfAnyModActive
-      39  SubSoundDef.name
       30  GeneDef.exclusionTags
       16  MouthShapeDef.altShapeDef
       16  FaceTypeDef.shaderColorOverride

@@ -1,6 +1,6 @@
 ﻿Mod : Progression: Furniture [ferny.progressionfurniture]  — version jeu 1.7
-Entrées defs : 453, Keyed : 1
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Tribals, Big and Small Furniture, Medieval Overhaul, Vanilla Furniture Expanded, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded - Spacer Module, Hull Style: NANAME Walls, [DG]More Door Variants, Ponpeco Furnitures : Sci-Fi, Alpha Biomes, Alpha Crafts, Progression: Arsenal, Vanilla Furniture Expanded - Security, Alpha Props - Parks and Gardens, Ancient urban ruins, Dark Ages : Crypts and Tombs, Dune Style Pack, Erin's Decorations, Erin's Japanese Furniture, Polyamory Beds (Vanilla Edition), Gerrymon's Nautian Style, Gulden Biome (Continued), Ponpeco Furnitures : Kids' Room, Museums, More animal beds, Vanilla Furniture Expanded - Art, [MUS]太空基地家具Space Base Furniture, ReBuild: Doors and Corners, ReGrowth 2, Rimsenal Style Pack - Sophian, Rimsenal Style Pack - Techist, Signs and Comments, Steve's Doors, Steve's Walls, Vanilla Furniture Expanded Pack, Vanilla Genetics Expanded, Flooring Floors, Vanilla Furniture Expanded - Architect, Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Settlers, Vanilla Quests Expanded - Ancients, Mahjong Table, Decorations and dishes at Gorgeous banquet, Appliances Expanded, Lanterns (Continued), Vanilla Helixien Gas Expanded, [HRK] Medieval deathrest coffin, Animal Sarcophagus, Victorian decorations, Det's Xenotypes - Boglegs, Bill Doors' Simple Signs, Biomes! Fossils, Roo's Minotaur Xenotype, Roo's Painting Expansion, Progression: Education, Progression: Production, Generally More Research, Vanilla Factions Expanded - Empire, Vanilla Ideology Expanded - Sophian Style, Alpha Memes
+Entrées defs : 459, Keyed : 1
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Tribals, Big and Small Furniture, Medieval Overhaul, Vanilla Furniture Expanded, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded - Spacer Module, Hull Style: NANAME Walls, [DG]More Door Variants, Ponpeco Furnitures : Sci-Fi, Alpha Biomes, Alpha Crafts, Big and Small Furniture - More Medieval Overhaul Beds, Progression: Arsenal, Vanilla Furniture Expanded - Security, Alpha Props - Parks and Gardens, Ancient urban ruins, Dark Ages : Crypts and Tombs, Dune Style Pack, Erin's Decorations, Erin's Japanese Furniture, Polyamory Beds (Vanilla Edition), Gerrymon's Nautian Style, Gulden Biome (Continued), Ponpeco Furnitures : Kids' Room, Museums, More animal beds, Vanilla Furniture Expanded - Art, [MUS]太空基地家具Space Base Furniture, ReBuild: Doors and Corners, ReGrowth 2, Rimsenal Style Pack - Sophian, Rimsenal Style Pack - Techist, Signs and Comments, Steve's Doors, Steve's Walls, Vanilla Furniture Expanded Pack, Vanilla Genetics Expanded, Outland - More Floors, Flooring Floors, Vanilla Furniture Expanded - Architect, Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Settlers, Vanilla Quests Expanded - Ancients, Mahjong Table, Decorations and dishes at Gorgeous banquet, Lanterns (Continued), Vanilla Helixien Gas Expanded, [HRK] Medieval deathrest coffin, Animal Sarcophagus, Victorian decorations, Det's Xenotypes - Boglegs, Bill Doors' Simple Signs, Biomes! Fossils, Roo's Minotaur Xenotype, Roo's Painting Expansion, Progression: Education, Progression: Production, Generally More Research, Vanilla Factions Expanded - Empire, Vanilla Ideology Expanded - Sophian Style, Alpha Memes
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 6
 Note :   touché : Chemfuel Appliances Expanded (Continued) [huxsby.chemfuelappliances] (7 def(s), xpath : CA_Sunlamp)
 Note :   touché : Many Many Many Mods Modularized - Integrations - Buildings [danzinagri.mmmm.integrations.buildings] (6 def(s), xpath : TMM_AM_KemeticTileAurelianStone)
@@ -8,14 +8,14 @@ Note :   touché : Vanilla Ideology Expanded - Memes and Structures [vanillaexpa
 Note :   touché : Astronomy Style Pack [asp.halituisamaricanous] (5 def(s), xpath : ASP_Tile_Astronomy_Sandstone)
 Note :   touché : Ultimate Concrete Patcher [daniangione.ultimatepatcher.concrete] (2 def(s), xpath : VFEArch_BridgePC_Concrete)
 Note :   touché : ProgressionLESS: Furniture [cruesoe.progressionlessfurniture] (1 def(s), xpath : Ferny_ClothBeds)
-Note : Defs du mod : 221 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 232
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 376 entrées en plus du mod seul
+Note : Defs du mod : 221 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 238
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 382 entrées en plus du mod seul
 Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
    231  ResearchProjectDef
-   182  ThingDef
+   188  ThingDef
     36  TerrainDef
      4  StyleCategoryDef
 
@@ -62,6 +62,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
 
 == Types de def introuvables (DLL absente ?) ==
+  StuffedFloors.FloorTypeDef (mod neronix17.outland.morefloors) : type introuvable, repli sur les champs usuels
   RimBees.BeeCombinationDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
   RimBees.BeeListDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoCategoryDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
@@ -99,6 +100,53 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : LWM_DeepStorage (def ThingDef/FFE_WeaponRackBase)
   ParentName introuvable : LWM_DeepStorage (def ThingDef/FFE_WallMealRack)
   ParentName introuvable : OwlFridgeBase (def ThingDef/FFE_FridgeBase)
+  ParentName introuvable : StuffedFloorsStonePrettyBase (def StuffedFloors.FloorTypeDef/Outland_BrickRoadStuffed)
+  ParentName introuvable : StuffedFloorsStonePrettyBase (def StuffedFloors.FloorTypeDef/Outland_BrickRoadCrackedStuffed)
+  ParentName introuvable : StuffedFloorsStonePrettyBase (def StuffedFloors.FloorTypeDef/Outland_CobblestoneStuffedStuffed)
+  ParentName introuvable : StuffedFloorsStonePrettyBase (def StuffedFloors.FloorTypeDef/Outland_TilesStuffed)
+  ParentName introuvable : StuffedFloorsStonePrettyBase (def StuffedFloors.FloorTypeDef/Outland_TilesTriangleStuffed)
+  ParentName introuvable : StuffedFloorsStonePrettyBase (def StuffedFloors.FloorTypeDef/Outland_TilesMultiStuffed)
+  ParentName introuvable : StuffedFloorsStonePrettyBase (def StuffedFloors.FloorTypeDef/Outland_TilesMultiTriangleStuffed)
+  ParentName introuvable : StuffedFloorsStonePrettyBase (def StuffedFloors.FloorTypeDef/Outland_CrackedTilesStuffed)
+  ParentName introuvable : StuffedFloorsStonePrettyBase (def StuffedFloors.FloorTypeDef/Outland_CrackedPatternedTilesStuffed)
+  ParentName introuvable : StuffedFloorsStonePrettyBase (def StuffedFloors.FloorTypeDef/Outland_TinyTilesStuffed)
+  ParentName introuvable : StuffedFloorsStonePrettyBase (def StuffedFloors.FloorTypeDef/Outland_TinyTilesMultiStuffed)
+  ParentName introuvable : StuffedFloorsStonePrettyBase (def StuffedFloors.FloorTypeDef/Outland_SmallTilesStuffed)
+  ParentName introuvable : StuffedFloorsStonePrettyBase (def StuffedFloors.FloorTypeDef/Outland_SmallTilesMultiStuffed)
+  ParentName introuvable : StuffedFloorsStonePrettyBase (def StuffedFloors.FloorTypeDef/Outland_SmallTilesTriangleStuffed)
+  ParentName introuvable : StuffedFloorsStonePrettyBase (def StuffedFloors.FloorTypeDef/Outland_SmallTilesMultiTriangleStuffed)
+  ParentName introuvable : StuffedFloorsStonePrettyBase (def StuffedFloors.FloorTypeDef/Outland_WeaveStuffed)
+  ParentName introuvable : StuffedFloorsStonePrettyBase (def StuffedFloors.FloorTypeDef/Outland_WeaveMultiStuffed)
+  ParentName introuvable : StuffedFloorsStonePrettyBase (def StuffedFloors.FloorTypeDef/Outland_WeaveTriangleStuffed)
+  ParentName introuvable : StuffedFloorsStonePrettyBase (def StuffedFloors.FloorTypeDef/Outland_WeaveMultiTriangleStuffed)
+  ParentName introuvable : StuffedFloorsStonePrettyBase (def StuffedFloors.FloorTypeDef/Outland_CrazyWeaveStuffed)
+  ParentName introuvable : StuffedFloorsStonePrettyBase (def StuffedFloors.FloorTypeDef/Outland_CrazyWeaveMultiStuffed)
+  ParentName introuvable : StuffedFloorsWoodBasicBase (def StuffedFloors.FloorTypeDef/Outland_HorizontalBoardsStuffed)
+  ParentName introuvable : StuffedFloorsWoodBasicBase (def StuffedFloors.FloorTypeDef/Outland_HorizontalBoardsNeatStuffed)
+  ParentName introuvable : StuffedFloorsWoodBasicBase (def StuffedFloors.FloorTypeDef/Outland_HorizontalBoardsNeat_RuinedStuffed)
+  ParentName introuvable : StuffedFloorsWoodBasicBase (def StuffedFloors.FloorTypeDef/Outland_HorizontalBoards_RuinedStuffed)
+  ParentName introuvable : StuffedFloorsWoodBasicBase (def StuffedFloors.FloorTypeDef/Outland_BoardsStuffed)
+  ParentName introuvable : StuffedFloorsWoodBasicBase (def StuffedFloors.FloorTypeDef/Outland_BoardsCheckeredStuffed)
+  ParentName introuvable : StuffedFloorsWoodBasicBase (def StuffedFloors.FloorTypeDef/Outland_BoardsCheckered_RuinedStuffed)
+  ParentName introuvable : StuffedFloorsWoodBasicBase (def StuffedFloors.FloorTypeDef/Outland_BoardsDiagonalStuffed)
+  ParentName introuvable : StuffedFloorsWoodBasicBase (def StuffedFloors.FloorTypeDef/Outland_BoardsDiagonal_RuinedStuffed)
+  ParentName introuvable : StuffedFloorsWoodBasicBase (def StuffedFloors.FloorTypeDef/Outland_BoardsDiamondStuffed)
+  ParentName introuvable : StuffedFloorsWoodBasicBase (def StuffedFloors.FloorTypeDef/Outland_BoardsDiamond_RuinedStuffed)
+  ParentName introuvable : StuffedFloorsWoodBasicBase (def StuffedFloors.FloorTypeDef/Outland_BoardsNeatStuffed)
+  ParentName introuvable : StuffedFloorsWoodBasicBase (def StuffedFloors.FloorTypeDef/Outland_BoardsNeat_RuinedStuffed)
+  ParentName introuvable : StuffedFloorsWoodBasicBase (def StuffedFloors.FloorTypeDef/Outland_Boards_RuinedStuffed)
+  ParentName introuvable : StuffedFloorsWoodBasicBase (def StuffedFloors.FloorTypeDef/Outland_BoardsStaggeredStuffed)
+  ParentName introuvable : StuffedFloorsWoodBasicBase (def StuffedFloors.FloorTypeDef/Outland_BoardsStaggered_RuinedStuffed)
+  ParentName introuvable : StuffedFloorsWoodBasicBase (def StuffedFloors.FloorTypeDef/Outland_HorizontalWoodFloorStuffed)
+  ParentName introuvable : StuffedFloorsWoodBasicBase (def StuffedFloors.FloorTypeDef/Outland_HorizontalWoodFloorAltStuffed)
+  ParentName introuvable : StuffedFloorsWoodBasicBase (def StuffedFloors.FloorTypeDef/Outland_HorizontalWoodFloorRuinedStuffed)
+  ParentName introuvable : StuffedFloorsWoodBasicBase (def StuffedFloors.FloorTypeDef/Outland_HorizontalWoodFloorRuinedAltStuffed)
+  ParentName introuvable : StuffedFloorsWoodBasicBase (def StuffedFloors.FloorTypeDef/Outland_HorizontalWoodFloorWarpedStuffed)
+  ParentName introuvable : StuffedFloorsWoodBasicBase (def StuffedFloors.FloorTypeDef/Outland_WoodFloorStuffed)
+  ParentName introuvable : StuffedFloorsWoodBasicBase (def StuffedFloors.FloorTypeDef/Outland_WoodFloorAltStuffed)
+  ParentName introuvable : StuffedFloorsWoodBasicBase (def StuffedFloors.FloorTypeDef/Outland_WoodFloorRuinedStuffed)
+  ParentName introuvable : StuffedFloorsWoodBasicBase (def StuffedFloors.FloorTypeDef/Outland_WoodFloorRuinedAltStuffed)
+  ParentName introuvable : StuffedFloorsWoodBasicBase (def StuffedFloors.FloorTypeDef/Outland_WoodFloorWarpedStuffed)
   ParentName introuvable : GothicDimondsTile (def TerrainDef/Tile_DimondAurelian)
   ParentName introuvable : GothicRosetteTile (def TerrainDef/Tile_RosetteAurelian)
   ParentName introuvable : GothicSmallStarsTile (def TerrainDef/Tile_SmallStarsAurelian)
@@ -119,27 +167,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : TFloorBaseStoneRandom (def TerrainDef/FloorStoneRandomAurelian)
   ParentName introuvable : TFloorBaseStoneDiamond (def TerrainDef/FloorStoneDiamondAurelian)
   ParentName introuvable : TFloorBaseStoneArabesque (def TerrainDef/FloorStoneArabesqueAurelian)
-  ParentName introuvable : OutlandBrickRoadBase (def TerrainDef/Outland_BrickRoad_Aurelian)
-  ParentName introuvable : OutlandBrickRoadCrackedBase (def TerrainDef/Outland_BrickRoadCracked_Aurelian)
-  ParentName introuvable : OutlandCobblestoneBase (def TerrainDef/Outland_Cobblestone_Aurelian)
-  ParentName introuvable : OutlandCrackedPatternedTilesBase (def TerrainDef/Outland_CrackedPatternedTiles_Aurelian)
-  ParentName introuvable : OutlandCrackedTilesBase (def TerrainDef/Outland_CrackedTiles_Aurelian)
-  ParentName introuvable : OutlandCrazyWeaveBase (def TerrainDef/Outland_CrazyWeave_Aurelian)
-  ParentName introuvable : OutlandCrazyWeaveMultiBase (def TerrainDef/Outland_CrazyWeaveMulti_Aurelian)
-  ParentName introuvable : OutlandSmallTilesBase (def TerrainDef/Outland_SmallTiles_Aurelian)
-  ParentName introuvable : OutlandSmallTilesMultiBase (def TerrainDef/Outland_SmallTilesMulti_Aurelian)
-  ParentName introuvable : OutlandSmallTilesMultiTriangleBase (def TerrainDef/Outland_SmallTilesMultiTriangle_Aurelian)
-  ParentName introuvable : OutlandSmallTilesTriangleBase (def TerrainDef/Outland_SmallTilesTriangle_Aurelian)
-  ParentName introuvable : OutlandTilesBase (def TerrainDef/Outland_Tiles_Aurelian)
-  ParentName introuvable : OutlandTilesMultiBase (def TerrainDef/Outland_TilesMulti_Aurelian)
-  ParentName introuvable : OutlandTilesMultiTriangleBase (def TerrainDef/Outland_TilesMultiTriangle_Aurelian)
-  ParentName introuvable : OutlandTilesTriangleBase (def TerrainDef/Outland_TilesTriangle_Aurelian)
-  ParentName introuvable : OutlandTinyTilesBase (def TerrainDef/Outland_TinyTiles_Aurelian)
-  ParentName introuvable : OutlandTinyTilesMultiBase (def TerrainDef/Outland_TinyTilesMulti_Aurelian)
-  ParentName introuvable : OutlandWeaveBase (def TerrainDef/Outland_Weave_Aurelian)
-  ParentName introuvable : OutlandWeaveMultiBase (def TerrainDef/Outland_WeaveMulti_Aurelian)
-  ParentName introuvable : OutlandWeaveMultiTriangleBase (def TerrainDef/Outland_WeaveMultiTriangle_Aurelian)
-  ParentName introuvable : OutlandWeaveTriangleBase (def TerrainDef/Outland_WeaveTriangle_Aurelian)
   ParentName introuvable : RB_ResearchPapersBase (def ThingDef/RB_ResearchPapersBaseGenetic)
   ParentName introuvable : RB_BeeBase (def ThingDef/RB_OrganicBeeBase)
   ParentName introuvable : RB_BeeBase (def ThingDef/RB_CattleBeeBase)
@@ -189,6 +216,13 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : BlanketBase (def ThingDef/QuadRoyalBlanket)
   ParentName introuvable : BlanketBase (def ThingDef/PentaRoyalBlanket)
   Passes « toutes conditions sauf » limitées à 12 : Vanilla Furniture Expanded - Security (vanillaexpanded.vfesecurity) et les suivants non essayés
+  ParentName introuvable : DBHMosaicBase (def TerrainDef/TMM_DBH_MosaicRoseQuartz)
+  ParentName introuvable : DBHMosaicBase (def TerrainDef/TMM_DBH_MosaicCragstone)
+  ParentName introuvable : DBHMosaicBase (def TerrainDef/TMM_DBH_MosaicOnyxglass)
+  ParentName introuvable : DBHMosaicBase (def TerrainDef/TMM_DBH_MosaicMudstone)
+  ParentName introuvable : DBHMosaicBase (def TerrainDef/TMM_DBH_MosaicVacstone)
+  ParentName introuvable : DBHMosaicBase (def TerrainDef/TMM_DBH_MosaicPristineLimestone)
+  ParentName introuvable : DBHMosaicBase (def TerrainDef/TMM_DBH_MosaicAurelianStone)
   ParentName introuvable : DBHMosaicBase (def TerrainDef/DBHMosaicConcrete)
   ParentName introuvable : MF_SurfaceStonyRoofedFoundation (def TerrainDef/MF_SurfaceStonyRoofedFoundationConcrete)
   ParentName introuvable : LTS_RuralBase (def TerrainDef/LTS_RuralConcrete)

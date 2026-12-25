@@ -56,7 +56,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Cinders of the Embergarden/Apparel_Various.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/ThingDef[defName="Cinder_Apparel_WorkwearJacket"]
   Cinders of the Embergarden/Apparel_Various.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/ThingDef[defName="Cinder_Apparel_BulletproofEquipment"]
   Cinders of the Embergarden/Buildings_Security.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  Cinders of the Embergarden/TurretWalkerCE.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/ThingDef[defName="Cinder_Mech_WalkerAutoCannon" or defName="Cinder_Mech_WalkerRocket" or defName="Cinder_Mech_WalkerSniper"]
+  Cinders of the Embergarden/TurretWalkerCE.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/ThingDef[defName="Cinder_Mech_WalkerAutoCannon" or defName="Cinder_Mech_WalkerRocket" or defName="Cinder_Mech_WalkerSniper" or defName="Cinder_Mech_WalkerHellfireATGM"]
   Cinders of the Embergarden/TurretWalkerCE.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/ThingDef[@Name="Cinder_MiniTurretWalker"]
   Cinders of the Embergarden/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Cinders of the Embergarden/Weapons_Mech.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -265,6 +265,11 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : 762x54mmRBase (def ThingDef/Ammo_762x54mmR_Erosion)
   ParentName introuvable : Base762x54mmRBullet (def ThingDef/Bullet_762x54mmR_Erosion)
   ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_762x54mmR_Erosion)
+  ParentName introuvable : HeavyAmmoBase (def ThingDef/Cinder152mmM81AShellBase)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_Cinder152mmM81A_Canister)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Bullet_Cinder152mmM81A_ATGM)
+  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_Cinder152mmM81A_Canister)
+  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_Cinder152mmM81A_ATGM)
   ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunSynthreadSilk)
   ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunHyperweaveSilk)
   ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_GreaterVileSpit)

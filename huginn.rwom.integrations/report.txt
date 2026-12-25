@@ -1,11 +1,12 @@
 ﻿Mod : RWoM Integrations: Aetheric [huginn.rwom.integrations]  — version jeu 1.7
-Entrées defs : 305, Keyed : 197
+Entrées defs : 311, Keyed : 197
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Gravship Expanded - Chapter 1, Multiplayer, ISEKAI DUNGEONS ADD-ON - Isekai RPG Leveling, ISEKAI RPG LEVELING, Character Editor, Combat Extended, Jewelry, Vanilla Achievements Expanded, [LFS] UI Rethemed - Core, [LFS] UI Rethemed - Research, [LFS] UI Rethemed - Colonist Card, RimHUD, Medieval Overhaul, RimFantasy - House Doyle, MedPod, Vanilla Gravship Expanded - Chapter 2
-Note : Defs du mod : 304 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 4
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 33 entrées en plus du mod seul
+Note : Defs du mod : 304 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 10
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 36 entrées en plus du mod seul
 Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 1
-Note : Variante « avec Combat Extended (ceteam.combatextended) » : 1 clés au texte différent, 0 propres à cette variante -> Variantes\ceteam.combatextended
+Note : Variante « avec Combat Extended (ceteam.combatextended) » : 3 clés au texte différent, 0 propres à cette variante -> Variantes\ceteam.combatextended
 Note : Variante « avec Vanilla Gravship Expanded - Chapter 1 (vanillaexpanded.gravship) » (defs propres aux conditions, base = toutes conditions sauf Vanilla Gravship Expanded - Chapter 1 (vanillaexpanded.gravship)) : 3 clés -> Variantes\vanillaexpanded.gravship
+Note : Variante « avec aliza.vanillameleemodes [non installé] » (defs propres aux conditions, base = toutes conditions sauf aliza.vanillameleemodes [non installé]) : 2 clés -> Variantes\aliza.vanillameleemodes
 Note : Éléments de liste sans handle ajoutés par patch (index variable selon les mods) : 6 textes en 3 clés Keyed (DFP_TextPatch.xml), 3 opérations de patch par texte anglais (Patches\DFP_TextPatch.xml)
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
@@ -20,12 +21,15 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      8  IsekaiDungeons.DungeonKindDef
      6  PawnKindDef
      5  UIRethemed.ColonistCard.StatusLineDef
+     4  FactionDef
      2  WorldObjectDef
      2  MCE.EditorModuleDef
      1  TraderKindDef
      1  IncidentDef
-     1  FactionDef
      1  AchievementsExpanded.AchievementTabDef
+     1  ScenarioDef
+     1  HediffDef
+     1  AbilityUser.AbilityDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
   Medieval Overhaul/Chemfuel_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
@@ -516,19 +520,15 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/Xenn_Weps.xml: CombatExtended.PatchOperationMakeGunCECompatible
 
 == Types de def introuvables (DLL absente ?) ==
-  AbilityUserAI.AbilityUserAIProfileDef (mod torann.arimworldofmagic) : type introuvable, repli sur les champs usuels
-  AbilityUserAI.AbilityAIDef (mod torann.arimworldofmagic) : type introuvable, repli sur les champs usuels
-  AbilityUser.AbilityDef (mod torann.arimworldofmagic) : type introuvable, repli sur les champs usuels
-  AbilityUser.ProjectileDef_Ability (mod torann.arimworldofmagic) : type introuvable, repli sur les champs usuels
-  AbilityUser.ProjectileDef_AbilityLaser (mod torann.arimworldofmagic) : type introuvable, repli sur les champs usuels
-  HugsLib.UpdateFeatureDef (mod torann.arimworldofmagic) : type introuvable, repli sur les champs usuels
   VSE.Expertise.ExpertiseDef (mod vanillaexpanded.gravship) : type introuvable, repli sur les champs usuels
+  VanillaRacesExpandedInsector.GenelineGeneDef (mod vanillaexpanded.gravship2) : type introuvable, repli sur les champs usuels
+  VFEInsectoids.InsectWaveDef (mod vanillaexpanded.gravship2) : type introuvable, repli sur les champs usuels
+  ICE.CodexFolderDef (mod torann.arimworldofmagic) : type introuvable, repli sur les champs usuels
+  ICE.CodexCardDef (mod torann.arimworldofmagic) : type introuvable, repli sur les champs usuels
   Spaceship.WeaponDef (mod ceteam.combatextended) : type introuvable, repli sur les champs usuels
   Spaceship.AirStrikeDef (mod ceteam.combatextended) : type introuvable, repli sur les champs usuels
   ItemProcessor.CombinationDef (mod ceteam.combatextended) : type introuvable, repli sur les champs usuels
   VREAndroids.AndroidGeneDef (mod ceteam.combatextended) : type introuvable, repli sur les champs usuels
-  VanillaRacesExpandedInsector.GenelineGeneDef (mod vanillaexpanded.gravship2) : type introuvable, repli sur les champs usuels
-  VFEInsectoids.InsectWaveDef (mod vanillaexpanded.gravship2) : type introuvable, repli sur les champs usuels
   MCE.EditorModuleDef (mod huginn.rwom.integrations) : type introuvable, repli sur les champs usuels
   NekoDiscordPresence.PresenceTextDef (mod huginn.rwom.integrations) : type introuvable, repli sur les champs usuels
   DistinctNeedBars.Styles.NeedBarStyleDef (mod huginn.rwom.integrations) : type introuvable, repli sur les champs usuels
@@ -552,12 +552,19 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        1  ResearchWheelDef.colorKey
 
 == Avertissements ==
-  ParentName introuvable : BaseAbility (def AbilityUser.AbilityDef/Forge_Verb)
-  Type ignoré, DLL absente : TorannMagic.TMAbilityDef (Could not find assembly 'AbilityUser, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null'. Either explicitly load this assembly using a method such as LoadFromAssemblyPath() or use a MetadataAssemblyResolver that returns a valid assembly.)
   XPath invalide 'Defs/BodyDef[defName="AA_EyeBody]/corePart/parts/li[def="AA_JellyfishTentacle"]' (Combat Extended/Bodies_CE_Patch_Eye.xml): 'Defs/BodyDef[defName="AA_EyeBody]/corePart/parts/li[def="AA_JellyfishTentacle"]' has an invalid token.
   XPath invalide 'Defs/BodyDef[defName="AA_JellyfishBody]/corePart/parts/li[def="AA_JellyfishTentacle"]' (Combat Extended/Bodies_CE_Patch_Jellyfish.xml): 'Defs/BodyDef[defName="AA_JellyfishBody]/corePart/parts/li[def="AA_JellyfishTentacle"]' has an invalid token.
   XPath invalide 'Defs/ThingDef[defName="ROM_MiGo"]/' (Combat Extended/CH_KindsMiGo.xml): Expression must evaluate to a node-set.
   XPath invalide 'Defs/ThingDef[defName="DC-15A_Blaster_Rifle"' (Combat Extended/CE_Patch.xml): 'Defs/ThingDef[defName="DC-15A_Blaster_Rifle"' has an invalid token.
+  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_SealedExoskeleton)
+  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_MicrogravityAdapted)
+  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_AstrofuelSacks)
+  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_FloatingOrgans)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/VFEI2_VGE_ArtificialExoHive)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/VFEI2_VGE_Subcreeper)
+  ParentName introuvable : VFEI2_TurretBase (def ThingDef/VFEI2_Siegeworm)
+  ParentName introuvable : VFEI2_ThumperBase (def ThingDef/VFEI2_Thumper_Nullipede)
+  ParentName introuvable : VFEI2_PherocoreBase (def ThingDef/VFEI2_PherocoreExo)
   ParentName introuvable : DBHMosaicBase (def TerrainDef/DankPyon_DBHMosaicClay)
   ParentName introuvable : BasedWaterTower (def ThingDef/EEG_WaterTowerS)
   ParentName introuvable : BasedWaterWell (def ThingDef/EGG_AdvancedWell)
@@ -577,15 +584,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : SavageHiverBase (def PawnKindDef/HiveGrenadierS)
   ParentName introuvable : SavageHiverBase (def PawnKindDef/HiveGunnerS)
   ParentName introuvable : VREA_SubroutineBase (def VREAndroids.AndroidGeneDef/VREA_CE_Supressable)
-  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_SealedExoskeleton)
-  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_MicrogravityAdapted)
-  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_AstrofuelSacks)
-  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_FloatingOrgans)
-  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/VFEI2_VGE_ArtificialExoHive)
-  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/VFEI2_VGE_Subcreeper)
-  ParentName introuvable : VFEI2_TurretBase (def ThingDef/VFEI2_Siegeworm)
-  ParentName introuvable : VFEI2_ThumperBase (def ThingDef/VFEI2_Thumper_Nullipede)
-  ParentName introuvable : VFEI2_PherocoreBase (def ThingDef/VFEI2_PherocoreExo)
   ParentName introuvable : FineMetalTileBase (def TerrainDef/DankPyon_VFEArch_FineIronTile)
   ParentName introuvable : JDSFrontierHeadgearBase (def ThingDef/EFTHeadgearShield)
   ParentName introuvable : JDSFrontierHeadgearBase (def ThingDef/EFTHeadgearEyeShield)

@@ -2,13 +2,13 @@
 <LanguageData>
 
   <!-- EN: Purges Mana Sickness ({0} severity/day) -->
-  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : infobulle -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~53 car. (EN: 39) max=53 -->
   <TM_ImplantStat_PurgeManaSicknessOnly>Élimine le mal du mana (gravité {0}/jour)</TM_ImplantStat_PurgeManaSicknessOnly>
 
   <!-- EN: Purges Arcane Weakness (-{0} severity/day, on top of natural recovery) -->
-  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : infobulle -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~93 car. (EN: 70) max=93 -->
   <TM_ImplantStat_PurgeArcaneWeakness>Élimine la faiblesse arcanique (gravité -{0}/jour, en plus de la récupération naturelle)</TM_ImplantStat_PurgeArcaneWeakness>
@@ -46,27 +46,24 @@
   <TM_WitchfinderBrand_CannotCast>Marqué par un chasseur de sorcières : coupé de la trame du mana !</TM_WitchfinderBrand_CannotCast>
 
   <!-- EN: Stored light: {0} / {1} -->
-  <!-- Contexte: En-tête de section | utilisé dans : infobulle -->
+  <!-- Contexte: En-tête de section -->
   <!-- Conserver tels quels : {0} {1} -->
   <!-- Limite: ~32 car. (EN: 23) max=32 -->
   <TM_LightBar_TipHeader>Lumière stockée : {0} / {1}</TM_LightBar_TipHeader>
 
   <!-- EN: Light spell power: x{0} -->
-  <!-- Contexte: utilisé dans : infobulle -->
   <!-- Conserver tels quels : {0} -->
   <TM_LightBar_TipPotency>Puissance des sorts de lumière : x{0}</TM_LightBar_TipPotency>
 
   <!-- EN: Power = 2 x light / 100 (minimum x0.50): 25 light = x0.50, 50 = x1.00, 100 = x2.00. -->
-  <!-- Contexte: utilisé dans : infobulle -->
   <TM_LightBar_TipPotencyRule>Puissance = 2 x lumière / 100 (minimum x0,50) : 25 de lumière = x0,50, 50 = x1,00, 100 = x2,00.</TM_LightBar_TipPotencyRule>
 
   <!-- EN: Light spent per cast: -->
-  <!-- Contexte: En-tête de section | utilisé dans : infobulle -->
+  <!-- Contexte: En-tête de section -->
   <!-- Limite: ~30 car. (EN: 21) max=30 -->
   <TM_LightBar_TipCostsHeader>Lumière dépensée par sort :</TM_LightBar_TipCostsHeader>
 
   <!-- EN: Recharges in sunlight and bright light; weaker under roofs and at night. -->
-  <!-- Contexte: utilisé dans : infobulle -->
   <TM_LightBar_TipCharge>Se recharge au soleil et en pleine lumière ; moins sous un toit et la nuit.</TM_LightBar_TipCharge>
 
 </LanguageData>

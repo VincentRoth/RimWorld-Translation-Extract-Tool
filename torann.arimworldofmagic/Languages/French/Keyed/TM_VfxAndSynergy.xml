@@ -2,45 +2,41 @@
 <LanguageData>
 
   <!-- EN: Spell VFX & glow intensity: -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue, options du mod -->
   <TM_VfxIntensity>Intensité des effets et lueurs des sorts :</TM_VfxIntensity>
 
   <!-- EN: Controls the brightness and opacity of declarative spell compositions, dual-pass glow, warmup cast circles, and sanctuary floors. Default (85%) keeps crisp tactical clarity without eye strain. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <!-- Contexte: Description / infobulle -->
   <TM_VfxIntensityDesc>Règle la luminosité et l'opacité des effets de sorts, des lueurs, des cercles d'incantation et des sols de sanctuaire. La valeur par défaut (85 %) garde une bonne lisibilité tactique sans fatiguer les yeux.</TM_VfxIntensityDesc>
 
   <!-- EN: Show 2.5D warmup cast circles & subtle target telegraph -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue, options du mod -->
   <TM_ShowWarmupTelegraph>Afficher les cercles d'incantation 2,5D et un repère de cible discret</TM_ShowWarmupTelegraph>
 
   <!-- EN: Draws a perspective-flattened rune circle in front of the caster's hands during warmup along with a restrained landing reticle and miniature spell icon showing where and which spell is incoming. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <!-- Contexte: Description / infobulle -->
   <TM_ShowWarmupTelegraphDesc>Dessine un cercle de runes en perspective devant les mains du lanceur pendant la préparation, avec un réticule discret et une petite icône indiquant où arrive quel sort.</TM_ShowWarmupTelegraphDesc>
 
   <!-- EN: Show under-pawn sanctuary floors & Avatar body glow -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue, options du mod -->
   <TM_ShowAvatarAndGroundVfx>Afficher les sols de sanctuaire et la lueur corporelle des avatars</TM_ShowAvatarAndGroundVfx>
 
   <!-- EN: Renders sacred, harmonic, and ritual circles beneath walls and pawns (queue 2900) and form-fitting silhouette luminescence for Liches, Spirits, and Ascended mages. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <!-- Contexte: Description / infobulle -->
   <TM_ShowAvatarAndGroundVfxDesc>Dessine des cercles sacrés, harmoniques et rituels sous les murs et les personnages (file 2900) et une lueur épousant la silhouette des liches, des esprits et des mages transcendés.</TM_ShowAvatarAndGroundVfxDesc>
 
   <!-- EN: Show ability gizmo rank pips, resource cost badge & cooldown seconds -->
-  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court | utilisé dans : fenêtre/dialogue, options du mod -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
   <!-- Limite: ~91 car. (EN: 68) max=91 -->
   <TM_ShowEnhancedGizmoFrames>Afficher rangs, coûts et secondes de recharge sur les boutons</TM_ShowEnhancedGizmoFrames>
 
   <!-- EN: Adds subtle school/domain corner accents, Rank I-III pips, top-right resource cost badges (turning red when insufficient), and exact numeric cooldown timers on ability buttons. -->
-  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court | utilisé dans : options du mod -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
   <!-- Limite: ~231 car. (EN: 176) max=231 -->
   <TM_ShowEnhancedGizmoFramesDesc>Ajoute aux boutons de capacité de discrets angles colorés selon l'école, des points de rang I-III, le coût en ressource en haut à droite (rouge s'il est trop élevé) et le temps de recharge exact.</TM_ShowEnhancedGizmoFramesDesc>
 
   <!-- EN: Enable cross-elemental spell reactions (Melt, Conduct, Eclipse, Crimson Shatter, Wildfire) -->
-  <!-- Contexte: utilisé dans : options du mod -->
   <TM_EnableElementalReactions>Activer les réactions entre sorts élémentaires (fonte, conduction, éclipse, éclat pourpre, feu de forêt)</TM_EnableElementalReactions>
 
   <!-- EN: Sequential hits from complementary schools within 7s trigger tactical combo reactions with a 2s internal cooldown per target. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <!-- Contexte: Description / infobulle -->
   <TM_EnableElementalReactionsDesc>Des coups successifs d'écoles complémentaires en moins de 7 s déclenchent des réactions tactiques, avec une recharge interne de 2 s par cible.</TM_EnableElementalReactionsDesc>
 
   <!-- EN: ▶ Preview: -->
@@ -49,7 +45,7 @@
   <TM_VfxPreview_Title>▶ Aperçu :</TM_VfxPreview_Title>
 
   <!-- EN: Live preview of this ability's visual layers, warmup telegraph, and rank scaling -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_VfxPreview_Tooltip>Aperçu en direct des effets visuels, du repère de préparation et des rangs de cette capacité</TM_VfxPreview_Tooltip>
 
   <!-- EN: Rank: -->
@@ -119,19 +115,19 @@
   <TM_GolemGrimoire_NoMissingParts>Aucune partie manquante à restaurer</TM_GolemGrimoire_NoMissingParts>
 
   <!-- EN: Show "Grimoire progression ready" alert (unspent points & trials) -->
-  <!-- Contexte: Alerte (à gauche, sous l'écran) | utilisé dans : options du mod -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
   <TM_ShowGrimoireMilestoneAlert>Afficher l'alerte « Grimoire : progression prête » (points non dépensés et épreuves)</TM_ShowGrimoireMilestoneAlert>
 
   <!-- EN: Shows a right-hand HUD alert when colonists have 4+ unspent Grimoire ability points or a completed stage trial. Uncheck in large late-game colonies with many high-level mages. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <!-- Contexte: Description / infobulle -->
   <TM_ShowGrimoireMilestoneAlertDesc>Affiche une alerte à droite lorsque des colons ont au moins 4 points de grimoire non dépensés ou une épreuve de rang accomplie. Décochez dans les grandes colonies avancées comptant beaucoup de mages de haut niveau.</TM_ShowGrimoireMilestoneAlertDesc>
 
   <!-- EN: Show Golem critical condition, Undead mana deficit & Portal charge alerts -->
-  <!-- Contexte: Alerte (à gauche, sous l'écran) | utilisé dans : options du mod -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
   <TM_ShowTacticalStatusAlerts>Alertes : golem en état critique, mana des morts-vivants, charge des portails</TM_ShowTacticalStatusAlerts>
 
   <!-- EN: Toggles right-hand HUD alerts for critically damaged or drained Golems, Necromancer undead mana deficits, and low Arcane Portal charge. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <!-- Contexte: Description / infobulle -->
   <TM_ShowTacticalStatusAlertsDesc>Active ou désactive les alertes à droite pour les golems très endommagés ou vidés, le manque de mana des nécromanciens et les portails arcaniques peu chargés.</TM_ShowTacticalStatusAlertsDesc>
 
 </LanguageData>

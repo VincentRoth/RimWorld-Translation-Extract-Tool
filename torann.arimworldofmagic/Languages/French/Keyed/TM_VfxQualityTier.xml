@@ -2,11 +2,10 @@
 <LanguageData>
 
   <!-- EN: Spell & Aether VFX quality -->
-  <!-- Contexte: utilisé dans : options du mod -->
   <TM_VfxQualityTier>Qualité des effets de sorts et d'éther</TM_VfxQualityTier>
 
   <!-- EN: Switch live without restarting between three visual tiers for all RWoM abilities and Aether Flow:\n• Classic — standard RWoM sprite layers and discrete cell heatmap.\n• Enhanced — smooth anti-aliased GPU shader rings, beams, slashes, and bilinearly interpolated Aether contours.\n• Ultra — full Waylith GLSL fluid & plasma shaders, 3D vortex plumes, LoS-occluded blasts, GPU ballistic sparks, and live Aether caustics. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <!-- Contexte: Description / infobulle -->
   <TM_VfxQualityTierDesc>Passe sans redémarrer d'un des trois niveaux visuels à l'autre, pour toutes les capacités de RWoM et les flux d'éther :\n• Classique : images standard de RWoM et carte de densité par case.\n• Amélioré : anneaux, rayons et entailles lissés par shader GPU et contours d'éther interpolés.\n• Ultra : shaders de fluide et de plasma Waylith GLSL complets, panaches 3D en vortex, explosions masquées par la ligne de vue, étincelles balistiques GPU et caustiques d'éther en direct.</TM_VfxQualityTierDesc>
 
   <!-- EN: Classic (Standard Sprites) -->
@@ -19,37 +18,34 @@
   <TM_VfxQualityTier_Ultra>Ultra (shaders de fluide Waylith)</TM_VfxQualityTier_Ultra>
 
   <!-- EN: RWoM Visual Effects Upgrade (Waylith 1.7 GPU VFX) -->
-  <!-- Contexte: Titre de fenêtre ou d'en-tête | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
   <!-- Limite: ~66 car. (EN: 49) max=66 -->
   <TM_VfxStartup_Title>Nouveaux effets visuels de RWoM (GPU Waylith 1.7)</TM_VfxStartup_Title>
 
   <!-- EN: A RimWorld of Magic now includes a 3-tier GPU shader engine for spell effects and Aether Flow. Choose your preferred visual preset below (switches live without restarting): -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_VfxStartup_Intro>A RimWorld of Magic comprend désormais un moteur de shaders GPU à 3 niveaux pour les effets de sorts et les flux d'éther. Choisissez votre préréglage ci-dessous (changement sans redémarrer) :</TM_VfxStartup_Intro>
 
   <!-- EN: Recommended -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Auto (mémoire de traduction, autre mod : telefonmast.graphicssettings) : à relire -->
   <TM_VfxStartup_Recommended>Recommandé</TM_VfxStartup_Recommended>
 
   <!-- EN: Full Waylith GLSL fluid & plasma shaders, 3D vortex plumes, forked lightning, bespoke per-spell hit geometries, wall LoS occlusion, and live Aether caustics. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Description / infobulle -->
   <TM_VfxStartup_UltraDesc>Shaders de fluide et de plasma Waylith GLSL complets, panaches 3D en vortex, éclairs ramifiés, impacts propres à chaque sort, masquage par les murs et caustiques d'éther en direct.</TM_VfxStartup_UltraDesc>
 
   <!-- EN: Smooth anti-aliased GPU shader rings, beams, slashes, and interpolated Aether Flow contours with minimal GPU overhead. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Description / infobulle -->
   <TM_VfxStartup_EnhancedDesc>Anneaux, rayons et entailles lissés par shader GPU et contours des flux d'éther interpolés, avec une charge GPU minime.</TM_VfxStartup_EnhancedDesc>
 
   <!-- EN: Original classic RWoM sprite textures and discrete cell heatmap (identical to previous versions). -->
-  <!-- Contexte: Description / infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Description / infobulle -->
   <TM_VfxStartup_ClassicDesc>Images classiques d'origine de RWoM et carte de densité par case (identique aux versions précédentes).</TM_VfxStartup_ClassicDesc>
 
   <!-- EN: Where to change anytime later: Options -> Mod Settings -> A RimWorld of Magic -> "Display & Visuals" tab.\nThere you can also adjust Spell VFX & Glow Intensity, 2.5D Cast Circles, Class Auras, and Ability Icon Style (New / Old-style). -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_VfxStartup_WhereToChange>Pour changer plus tard : Options -&gt; Options des mods -&gt; A RimWorld of Magic -&gt; onglet « Affichage ».\nVous pouvez aussi y régler l'intensité des effets et lueurs, les cercles d'incantation 2,5D, les auras de classe et le style des icônes de capacité (nouveau / ancien).</TM_VfxStartup_WhereToChange>
 
   <!-- EN: Open "Display & Visuals" Settings... -->
-  <!-- Contexte: Option dans la fenêtre des paramètres du mod | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <TM_VfxStartup_OpenSettings>Ouvrir les options d'affichage...</TM_VfxStartup_OpenSettings>
 
   <!-- EN: Select -->

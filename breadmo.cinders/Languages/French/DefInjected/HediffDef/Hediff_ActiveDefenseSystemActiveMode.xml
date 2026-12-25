@@ -6,13 +6,27 @@
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
   <Cinder_ActiveDefenseSystemActiveMode.label>APS : mode actif</Cinder_ActiveDefenseSystemActiveMode.label>
 
-  <!-- EN: The active defense system is in active mode, intercepting almost all incoming projectiles. -->
+  <!-- EN: APS is in active mode, greatly lowering the interception threshold and granting all friendly units within range the same protection it has. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <Cinder_ActiveDefenseSystemActiveMode.description>Le système de défense active est en mode actif et intercepte presque tous les projectiles entrants.</Cinder_ActiveDefenseSystemActiveMode.description>
+  <Cinder_ActiveDefenseSystemActiveMode.description>L'APS est en mode actif : son seuil d'interception est fortement abaissé et toutes les unités alliées à portée bénéficient de la même protection.</Cinder_ActiveDefenseSystemActiveMode.description>
 
   <!-- EN: APS active mode -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
   <Cinder_ActiveDefenseSystemActiveMode.labelNoun>APS : mode actif</Cinder_ActiveDefenseSystemActiveMode.labelNoun>
+
+  <!-- EN: APS protection -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Cinder_ActiveDefenseSystemAuraBuff.label>protection APS</Cinder_ActiveDefenseSystemAuraBuff.label>
+
+  <!-- EN: Within this unit's APS protection range, any projectile or energy beam reaching or exceeding the damage threshold will be intercepted. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <Cinder_ActiveDefenseSystemAuraBuff.description>Dans le rayon de protection de l'APS de cette unité, tout projectile ou faisceau d'énergie atteignant ou dépassant le seuil de dégâts est intercepté.</Cinder_ActiveDefenseSystemAuraBuff.description>
+
+  <!-- EN: APS protection -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Cinder_ActiveDefenseSystemAuraBuff.labelNoun>protection APS</Cinder_ActiveDefenseSystemAuraBuff.labelNoun>
 
 </LanguageData>

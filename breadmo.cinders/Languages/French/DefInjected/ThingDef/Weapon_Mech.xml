@@ -96,6 +96,44 @@
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
   <CinderBullet_Twin2A42A.label>obus de canon jumelé 2A42A</CinderBullet_Twin2A42A.label>
 
+  <!-- EN: M81A “Oak” -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <Cinder_MechGun_M81A.label>M81A « Chêne »</Cinder_MechGun_M81A.label>
+
+  <!-- EN: A 152mm short-barreled gun-launcher mounted on the stilt crossbow. Fires heavy large-bore canister shells capable of devastating both infantry and armored targets in a single blast. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Cinder_MechGun_M81A.description>Un canon lance-missiles de 152 mm à tube court monté sur l'arbalète sur échasses. Tire de lourds obus à mitraille de gros calibre, capables de dévaster l'infanterie comme les cibles blindées d'un seul coup.</Cinder_MechGun_M81A.description>
+
+  <!-- EN: M81A “Oak” -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Cinder_MechGun_M81A.verbs.Verb_Shoot.label>M81A « Chêne »</Cinder_MechGun_M81A.verbs.Verb_Shoot.label>
+
+  <!-- EN: M81A 152mm canister blast -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <CinderBullet_M81A.label>mitraille 152 mm M81A</CinderBullet_M81A.label>
+
+  <!-- EN: 2A90A “Derivatsiya” -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <Cinder_MechGun_2A90A.label>2A90A « Derivatsiya »</Cinder_MechGun_2A90A.label>
+
+  <!-- EN: A high-velocity 57mm autocannon mounted on the stilt crossbow. Fires armor-piercing fin-stabilized discarding sabot rounds with exceptional accuracy and penetration. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Cinder_MechGun_2A90A.description>Un canon automatique de 57 mm à grande vitesse initiale monté sur l'arbalète sur échasses. Tire des obus-flèches perforants, d'une précision et d'une pénétration exceptionnelles.</Cinder_MechGun_2A90A.description>
+
+  <!-- EN: 2A90A “Derivatsiya” -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <Cinder_MechGun_2A90A.verbs.Verb_Shoot.label>2A90A « Derivatsiya »</Cinder_MechGun_2A90A.verbs.Verb_Shoot.label>
+
+  <!-- EN: 2A90A 57mm APFSDS -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <CinderBullet_2A90A.label>obus-flèche 57 mm 2A90A</CinderBullet_2A90A.label>
+
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->

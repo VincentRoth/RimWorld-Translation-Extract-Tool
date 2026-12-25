@@ -1,17 +1,28 @@
 ﻿Mod : [LFS] UI Rethemed - Quests [lazyfridaystudio.uirethemed.quests]  — version jeu 1.7
-Entrées defs : 33, Keyed : 112
-Note : Defs du mod : 33 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Entrées defs : 32, Keyed : 133
+Note : Defs du mod : 32 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 1 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-    33  UIRethemed.Core.ModThemeDef
+    31  UIRethemed.Core.ModThemeDef
+     1  UIRethemed.Quests.QuestNoteDef
 
 == Champs texte non marqués ignorés (top 40) ==
       20  ModThemeColor.key
       20  ModThemeColor.color
       10  ModThemeColor.group
-       6  ModThemePattern.key
-       6  ModThemePattern.group
+       4  ModThemePattern.key
+       4  ModThemePattern.group
        2  ModThemeDef.mod
        2  ModThemeDef.icon
+       1  QuestNoteDef.labelKey
+       1  ModHookDef.iconPath
+       1  ModHookDef.showWhen
+       1  QuestNoteDef.secretWhen
+       1  QuestNoteDef.revealedWhen
+       1  QuestNoteDef.value
+       1  QuestNoteDef.yesKey
+       1  QuestNoteDef.noKey
+       1  QuestNoteDef.yesColor
+       1  QuestNoteDef.noColor

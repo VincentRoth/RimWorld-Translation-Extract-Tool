@@ -2,45 +2,42 @@
 <LanguageData>
 
   <!-- EN: Enable Mana Currents, Aether Engineering & Crystals update (Aether Flow) -->
-  <!-- Contexte: utilisé dans : options du mod -->
   <TM_EnableAetherFlow>Activer la mise à jour Courants de mana, ingénierie de l'éther et cristaux (flux d'éther)</TM_EnableAetherFlow>
 
   <!-- EN: Master switch for the Mana Currents & Aether Engineering update. Turning this off completely disables planetary leylines, local 1:1 mana & miasma currents, sculpture mana emission, aether walls, pumps, conduits, reservoirs, crystallizers, the Mana Crucible, mortar shells, and hides their research and build/crafting menus. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <!-- Contexte: Description / infobulle -->
   <TM_EnableAetherFlowDesc>Interrupteur général de la mise à jour Courants de mana et ingénierie de l'éther. Le désactiver supprime entièrement les lignes telluriques planétaires, les courants locaux de mana et de miasme (1:1), l'émission de mana des sculptures, les murs d'éther, pompes, conduits, réservoirs, cristalliseurs, le creuset de mana et les obus de mortier, et masque leurs recherches et leurs menus de construction et de fabrication.</TM_EnableAetherFlowDesc>
 
   <!-- EN: Physical 1:1 Cell Mana Depletion (mages consume ambient room mana when regenerating) -->
-  <!-- Contexte: utilisé dans : options du mod -->
   <TM_HardcoreAetherConservation>Épuisement physique du mana par case, 1:1 (les mages consomment le mana ambiant de la pièce en se régénérant)</TM_HardcoreAetherConservation>
 
   <!-- EN: Standalone mana physics toggle (independent from AI Hard Mode). When off (default), room aether density scales mana regen smoothly without being consumed. When on, regenerating mana physically drains aether from the room down to 0% vacuum unless replenished by open air, Arcane Ducts, Aether Grates, Reservoirs, or magical sculptures. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <!-- Contexte: Description / infobulle -->
   <TM_HardcoreAetherConservationDesc>Réglage indépendant de la physique du mana (sans lien avec le mode difficile de l'IA). Désactivé (par défaut), la densité d'éther de la pièce module en douceur la régénération de mana sans être consommée. Activé, la régénération draine physiquement l'éther de la pièce jusqu'au vide (0 %), sauf s'il est renouvelé par l'air libre, des gaines arcaniques, des grilles d'éther, des réservoirs ou des sculptures magiques.</TM_HardcoreAetherConservationDesc>
 
   <!-- EN: Local Aether viscosity (syrupy resistance): -->
-  <!-- Contexte: utilisé dans : options du mod -->
   <TM_AetherViscosity>Viscosité locale de l'éther (résistance sirupeuse) :</TM_AetherViscosity>
 
   <!-- EN: Controls how thick and syrupy ambient mana currents feel. Higher viscosity makes mana move more slowly and linger longer inside rooms and vortexes. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <!-- Contexte: Description / infobulle -->
   <TM_AetherViscosityDesc>Règle l'épaisseur des courants de mana ambiants. Une viscosité élevée ralentit le mana et le fait stagner plus longtemps dans les pièces et les tourbillons.</TM_AetherViscosityDesc>
 
   <!-- EN: Local Aether density: {0}% (×{1} mana recovery) -->
-  <!-- Contexte: Infobulle | utilisé dans : infobulle -->
+  <!-- Contexte: Infobulle -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_AetherManaTooltipLine>Densité locale d'éther : {0} % (×{1} récupération de mana)</TM_AetherManaTooltipLine>
 
   <!-- EN: Local Aether flow: {0}% (×{1} arcane efficiency) -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_AetherStructureInspect>Flux local d'éther : {0} % (×{1} efficacité arcanique)</TM_AetherStructureInspect>
 
   <!-- EN: Toggle Mana Flow & Aether Impurity overlay.\n\nDisplays live 1:1 viscous mana density, animated currents, dissolved miasmas, and arcane duct/wall shielding. -->
-  <!-- Contexte: Infobulle | utilisé dans : options du mod -->
+  <!-- Contexte: Infobulle -->
   <TM_ToggleLocalManaFlowTooltip>Afficher ou masquer le flux de mana et les impuretés de l'éther.\n\nAffiche en direct la densité visqueuse du mana (1:1), les courants animés, les miasmes dissous et l'isolation des gaines et murs arcaniques.</TM_ToggleLocalManaFlowTooltip>
 
   <!-- EN: Toggle Planetary Leylines & Aether Fronts overlay.\n\nDisplays planetary Leyline rivers, Confluence nodes, and moving Mana Surge, Drain, and Storm fronts (with 72h forecast if an Aether Astrolabe is active). -->
-  <!-- Contexte: Infobulle | utilisé dans : options du mod -->
+  <!-- Contexte: Infobulle -->
   <TM_ToggleWorldManaFlowTooltip>Afficher ou masquer les lignes telluriques et les fronts d'éther de la planète.\n\nAffiche les fleuves de lignes telluriques, les confluences et les fronts mobiles de déferlement, de drain et de tempête de mana (avec prévisions à 72 h si un astrolabe d'éther est actif).</TM_ToggleWorldManaFlowTooltip>
 
   <!-- EN: stagnant -->
@@ -182,85 +179,76 @@
   <TM_AetherSculptureInspectWithGrace>Résonance de l'éther : +{0} %/s de mana ambiant et +{1} %/s de grâce anima purificatrice</TM_AetherSculptureInspectWithGrace>
 
   <!-- EN: Aether Valve Open -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_AetherGrate_ToggleOpen>Vanne d'éther ouverte</TM_AetherGrate_ToggleOpen>
 
   <!-- EN: Open or seal the Aether Filter Grate. When sealed, blocks 100% of mana and miasma currents just like an insulated anti-magic wall. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_AetherGrate_ToggleOpenDesc>Ouvrir ou sceller la grille filtrante d'éther. Scellée, elle bloque 100 % des courants de mana et de miasme, comme un mur antimagique isolé.</TM_AetherGrate_ToggleOpenDesc>
 
   <!-- EN: Purify Harmful Miasmas -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_AetherGrate_ToggleFilter>Purifier les miasmes nocifs</TM_AetherGrate_ToggleFilter>
 
   <!-- EN: When enabled, crystalline wards block Necrotic Miasma, Wild Aether, and Void Haze while allowing pure mana and Anima Grace to flow into your sanctum. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_AetherGrate_ToggleFilterDesc>Activé, des protections cristallines bloquent le miasme nécrotique, l'éther sauvage et la brume du néant tout en laissant le mana pur et la grâce anima entrer dans votre sanctuaire.</TM_AetherGrate_ToggleFilterDesc>
 
   <!-- EN: Valve: Open -->
-  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~17 car. (EN: 11) max=17 -->
   <!-- Auto (mémoire de traduction, autre mod : dubwise.rimatomics) : à relire -->
   <TM_AetherGrate_StatusOpen>Vanne : ouverte</TM_AetherGrate_StatusOpen>
 
   <!-- EN: Valve: Sealed (0%) -->
-  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
   <TM_AetherGrate_StatusClosed>Vanne : scellée (0 %)</TM_AetherGrate_StatusClosed>
 
   <!-- EN: Miasma Filter: Active -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <TM_AetherGrate_FilterOn>Filtre à miasmes : actif</TM_AetherGrate_FilterOn>
 
   <!-- EN: Miasma Filter: Bypassed -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <TM_AetherGrate_FilterOff>Filtre à miasmes : contourné</TM_AetherGrate_FilterOff>
 
   <!-- EN: Mode: Pressurize Forward -->
-  <!-- Contexte: utilisé dans : texte d'inspection, bouton de commande (gizmo) -->
   <TM_AetherPump_ModePressurize>Mode : pression vers l'avant</TM_AetherPump_ModePressurize>
 
   <!-- EN: Mode: Anti-Magic Vacuum -->
-  <!-- Contexte: utilisé dans : texte d'inspection, bouton de commande (gizmo) -->
   <TM_AetherPump_ModeVacuum>Mode : vide antimagique</TM_AetherPump_ModeVacuum>
 
   <!-- EN: Switch between Pressurize Forward (pumping dense mana into a sanctum or Arcane Duct up to 245%) and Anti-Magic Vacuum (evacuating all mana behind the pump down to 0% silence). -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_AetherPump_ModeDesc>Bascule entre la pression vers l'avant (pompe du mana dense dans un sanctuaire ou une gaine arcanique, jusqu'à 245 %) et le vide antimagique (évacue tout le mana derrière la pompe, jusqu'au silence total à 0 %).</TM_AetherPump_ModeDesc>
 
   <!-- EN: {0} · Intake: {1}% -> Output: {2}% -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <TM_AetherPump_Inspect>{0} · Entrée : {1}% -&gt; Sortie : {2} %</TM_AetherPump_Inspect>
 
   <!-- EN: Mode: Auto-Buffer -->
-  <!-- Contexte: utilisé dans : texte d'inspection, bouton de commande (gizmo) -->
   <TM_AetherReservoir_ModeBuffer>Mode : tampon automatique</TM_AetherReservoir_ModeBuffer>
 
   <!-- EN: Mode: Siphon & Capture -->
-  <!-- Contexte: utilisé dans : texte d'inspection, bouton de commande (gizmo) -->
   <TM_AetherReservoir_ModeSiphon>Mode : siphon et capture</TM_AetherReservoir_ModeSiphon>
 
   <!-- EN: Mode: Vent & Release -->
-  <!-- Contexte: utilisé dans : texte d'inspection, bouton de commande (gizmo) -->
   <TM_AetherReservoir_ModeVent>Mode : évacuation</TM_AetherReservoir_ModeVent>
 
   <!-- EN: Cycle reservoir mode:\n• Auto-Buffer: stores surplus mana during Surges (>130%) and releases it during Drains (<88%).\n• Siphon & Capture: actively draws ambient mana and captures dissolved miasmas.\n• Vent & Release: floods surrounding cells with stored mana and captured miasma. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_AetherReservoir_ModeDesc>Changer le mode du réservoir :\n• Tampon automatique : stocke le mana excédentaire pendant les déferlements (&gt;130 %) et le libère pendant les drains (&lt;88 %).\n• Siphon et capture : puise activement le mana ambiant et capture les miasmes dissous.\n• Évacuation : inonde les cases voisines du mana stocké et du miasme capturé.</TM_AetherReservoir_ModeDesc>
 
   <!-- EN: Stored Aether: {0} / {1} ({2}%) · {3} -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} {2} {3} -->
   <TM_AetherReservoir_Inspect>Éther stocké : {0} / {1} ({2} %) · {3}</TM_AetherReservoir_Inspect>
 
   <!-- EN: Captured essence: {0} ({1} u) -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_AetherReservoir_ImpurityInspect>Essence capturée : {0} ({1} u)</TM_AetherReservoir_ImpurityInspect>
 
   <!-- EN: Ambient Aether: {0}% · +24h: {1}% ({2}) · +48h: {3}% ({4}) -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} {2} {3} {4} -->
   <TM_AetherAstrolabe_Inspect>Éther ambiant : {0} % · +24 h : {1} % ({2}) · +48 h : {3} % ({4})</TM_AetherAstrolabe_Inspect>
 
@@ -286,92 +274,86 @@
   <TM_AetherFilter_Void>Brume du néant</TM_AetherFilter_Void>
 
   <!-- EN: Pure Mana -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <TM_AetherFluid_PureMana>Mana pur</TM_AetherFluid_PureMana>
 
   <!-- EN: Intake: {0} -->
-  <!-- Contexte: Texte de bouton - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Texte de bouton - très court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~17 car. (EN: 11) max=17 -->
   <TM_AetherPump_FilterBtn>Entrée : {0}</TM_AetherPump_FilterBtn>
 
   <!-- EN: Choose which mana or miasma fraction this pump extracts from the surrounding air and pushes into connected Aether Conduits. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_AetherPump_FilterDesc>Choisissez la fraction de mana ou de miasme que cette pompe extrait de l'air ambiant et pousse dans les conduits d'éther reliés.</TM_AetherPump_FilterDesc>
 
   <!-- EN: Intake: {0} · Flow: {1}/s ({2} pipe nodes) -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <TM_AetherPump_PipedInspect>Entrée : {0} · Débit : {1}/s ({2} nœuds de conduit)</TM_AetherPump_PipedInspect>
 
   <!-- EN: Selected fraction: {0} -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} -->
   <TM_AetherPump_FilterLine>Fraction choisie : {0}</TM_AetherPump_FilterLine>
 
   <!-- EN: Valve closed -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
   <TM_AetherOutlet_Closed>Vanne fermée</TM_AetherOutlet_Closed>
 
   <!-- EN: Valve open · Discharging: {0} ({1}/s) -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_AetherOutlet_Active>Vanne ouverte · Évacue : {0} ({1}/s)</TM_AetherOutlet_Active>
 
   <!-- EN: Valve open · Connected to conduit (idle) -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <TM_AetherOutlet_IdleConnected>Vanne ouverte · Reliée à un conduit (au repos)</TM_AetherOutlet_IdleConnected>
 
   <!-- EN: Not connected to an Aether Conduit -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <TM_AetherOutlet_NoPipe>Non relié à un conduit d'éther</TM_AetherOutlet_NoPipe>
 
   <!-- EN: Restrict which mana or miasma fraction this reservoir accepts from connected Aether Conduits. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_AetherReservoir_FilterDesc>Limite la fraction de mana ou de miasme que ce réservoir accepte des conduits d'éther reliés.</TM_AetherReservoir_FilterDesc>
 
   <!-- EN: Flush tank -->
-  <!-- Contexte: Texte de bouton - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Texte de bouton - très court -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <TM_AetherReservoir_PurgeBtn>Purger la cuve</TM_AetherReservoir_PurgeBtn>
 
   <!-- EN: Discard stored fluid so the reservoir can accept a different mana or miasma fraction. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_AetherReservoir_PurgeDesc>Jette le fluide stocké pour que le réservoir puisse accepter une autre fraction de mana ou de miasme.</TM_AetherReservoir_PurgeDesc>
 
   <!-- EN: Filter: {0} -->
-  <!-- Contexte: Texte de bouton - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Texte de bouton - très court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~17 car. (EN: 11) max=17 -->
   <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
   <TM_AetherCrystallizer_FilterBtn>Filtre : {0}</TM_AetherCrystallizer_FilterBtn>
 
   <!-- EN: Choose which incoming mana or miasma fraction this crystallizer condenses into solid crystals. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_AetherCrystallizer_FilterDesc>Choisissez la fraction de mana ou de miasme entrante que ce cristalliseur condense en cristaux solides.</TM_AetherCrystallizer_FilterDesc>
 
   <!-- EN: Reset chamber -->
-  <!-- Contexte: Texte de bouton - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Texte de bouton - très court -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
   <TM_AetherCrystallizer_PurgeBtn>Vider la chambre</TM_AetherCrystallizer_PurgeBtn>
 
   <!-- EN: Clear the partial condensation batch so another fluid type can enter. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_AetherCrystallizer_PurgeDesc>Élimine le lot en cours de condensation pour laisser entrer un autre type de fluide.</TM_AetherCrystallizer_PurgeDesc>
 
   <!-- EN: Awaiting fluid from conduit · Filter: {0} -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} -->
   <TM_AetherCrystallizer_InspectEmpty>En attente de fluide du conduit · Filtre : {0}</TM_AetherCrystallizer_InspectEmpty>
 
   <!-- EN: Condensing {0}: {1}% ({2}/{3}) · Filter: {4} -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} {2} {3} {4} -->
   <TM_AetherCrystallizer_InspectProgress>Condensation de {0} : {1} % ({2}/{3}) · Filtre : {4}</TM_AetherCrystallizer_InspectProgress>
 
   <!-- EN: Forming {0} crystal: {1}% ({2}h left) · Filter: {3} -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} {2} {3} -->
   <TM_AetherCrystallizer_InspectForming>Formation d'un cristal ({0}) : {1} % (encore {2} h) · Filtre : {3}</TM_AetherCrystallizer_InspectForming>
 
@@ -391,32 +373,31 @@
   <TM_CrucibleFuel_Void>Cristal du néant (+300 % et cercles)</TM_CrucibleFuel_Void>
 
   <!-- EN: Fuel: {0} -->
-  <!-- Contexte: Texte de bouton - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Texte de bouton - très court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
   <TM_ManaCrucible_FuelBtn>Carburant : {0}</TM_ManaCrucible_FuelBtn>
 
   <!-- EN: Select which crystal type colonists load into this Mana Crucible. Switching fuel safely ejects any whole mismatched crystals. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_ManaCrucible_FuelDesc>Choisissez le type de cristal que les colons chargent dans ce creuset de mana. Changer de combustible éjecte sans perte les cristaux entiers qui ne correspondent plus.</TM_ManaCrucible_FuelDesc>
 
   <!-- EN: Out of crystal fuel · Selected: {0} -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} -->
   <TM_ManaCrucible_InspectIdle>Plus de cristaux · Choix : {0}</TM_ManaCrucible_InspectIdle>
 
   <!-- EN: Active: {0} · Work speed: +{1}% · Remaining: {2} d -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <TM_ManaCrucible_InspectActive>Actif : {0} · Vitesse de travail : +{1} % · Reste : {2} j</TM_ManaCrucible_InspectActive>
 
   <!-- EN: Combat ability cooldown multiplier: -->
-  <!-- Contexte: utilisé dans : options du mod -->
   <TM_CombatCooldown>Multiplicateur du temps de recharge des capacités de combat :</TM_CombatCooldown>
 
   <!-- EN: Scales cooldowns of all active combat spells and martial maneuvers (and synchronizes enemy AI combat casting cadence) without altering strategic rituals, crafting, global travel, or toggle stances. Default: 50%. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <!-- Contexte: Description / infobulle -->
   <TM_CombatCooldownDesc>Modifie le temps de recharge de tous les sorts de combat et de toutes les manœuvres martiales activables (et adapte le rythme d'incantation de l'IA ennemie), sans toucher aux rituels stratégiques, à la fabrication, aux voyages mondiaux ni aux postures. Par défaut : 50 %.</TM_CombatCooldownDesc>
 
   <!-- EN: Silenced by disruptive Aether Resonance — cannot weave spells! -->
@@ -434,50 +415,48 @@
   <TM_Mote_AetherSilenced>Silence d'éther !</TM_Mote_AetherSilenced>
 
   <!-- EN: Aether Belt -->
-  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
   <!-- Limite: ~17 car. (EN: 11) max=17 -->
   <TM_AetherBelt_GizmoTitle>Ceinture d'éther</TM_AetherBelt_GizmoTitle>
 
   <!-- EN: Active crystal module: {0} ({1} charges left).\n\nClick to switch or load another Mana/Miasma Crystal (Pure = 110-HP shooting barrier, Wild = weapon overclock & pocket detonation, Necrotic/Void = Inquisitor mana-burn & spell silence on hit, Anima = field bio-regenerator).\n\nExclusively usable by non-gifted combatants (no magic/might class). -->
-  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
   <!-- Conserver tels quels : {0} {1} -->
   <!-- Limite: ~448 car. (EN: 343) max=448 -->
   <TM_AetherBelt_GizmoDesc>Module de cristal actif : {0} (encore {1} charges).\n\nCliquez pour changer ou charger un autre cristal de mana ou de miasme (pur = barrière de tir de 110 PV, sauvage = surrégime d'arme et détonation de poche, nécrotique ou du néant = brûlure de mana d'inquisiteur et silence des sorts à l'impact, anima = biorégénérateur de terrain).\n\nRéservée aux combattants sans don (sans classe magique ni martiale).</TM_AetherBelt_GizmoDesc>
 
   <!-- EN: Load crystal mode: {0} -->
-  <!-- Contexte: Option / entrée de menu | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Option / entrée de menu -->
   <!-- Conserver tels quels : {0} -->
   <TM_AetherBelt_LoadModeOption>Charger un cristal : {0}</TM_AetherBelt_LoadModeOption>
 
   <!-- EN: Aura interference (non-gifted pawns only) -->
-  <!-- Contexte: utilisé dans : texte d'inspection, bouton de commande (gizmo) -->
   <TM_AetherBelt_BlockedGifted>Interférence d'aura (personnes sans don seulement)</TM_AetherBelt_BlockedGifted>
 
   <!-- EN: Module: {0} · Crystal charge: {1} · Barrier: {2}% -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <TM_AetherBelt_Inspect>Module : {0} · Charge du cristal : {1} · Barrière : {2} %</TM_AetherBelt_Inspect>
 
   <!-- EN: Anti-magic dome offline (unpowered) -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <TM_AetherSuppressor_InspectOffline>Dôme antimagique hors ligne (non alimenté)</TM_AetherSuppressor_InspectOffline>
 
   <!-- EN: Anti-magic vacuum dome active ({0}m) · Draining {1} aether/step -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_AetherSuppressor_InspectActive>Dôme de vide antimagique actif ({0} m) · Draine {1} d'éther par étape</TM_AetherSuppressor_InspectActive>
 
   <!-- EN: Beam feed: {0} · Pressurized buffer: {1} / {2} -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <TM_AetherTurret_Inspect>Alimentation du rayon : {0} · Réserve sous pression : {1} / {2}</TM_AetherTurret_Inspect>
 
   <!-- EN: Auto-show Mana Flow overlay while building Aether structures -->
-  <!-- Contexte: utilisé dans : options du mod -->
   <TM_AutoShowAetherOnBuild>Afficher le flux de mana lors de la construction de structures d'éther</TM_AutoShowAetherOnBuild>
 
   <!-- EN: Automatically previews Mana Flow when placing Aether walls, pipes, and structures. You can still toggle the overlay off or on mid-construction using the bottom-right Mana Flow icon, the overlay hotkey, or the [Hide Flow] button on the top-right legend card. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : [Hide Flow] -->
   <TM_AutoShowAetherOnBuildDesc>Affiche automatiquement le flux de mana lorsque vous placez des murs, conduits et structures d'éther. Vous pouvez toujours l'activer ou le désactiver en cours de construction avec l'icône en bas à droite, le raccourci ou le bouton [Masquer] de la légende en haut à droite.</TM_AutoShowAetherOnBuildDesc>
 
@@ -488,11 +467,10 @@
   <TM_AetherBuild_ShowFlow>Afficher le flux de mana</TM_AetherBuild_ShowFlow>
 
   <!-- EN: Colorblind-safe Aether Flow palette & hazard patterns -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue, options du mod -->
   <TM_AetherColorblindPalette>Palette du flux d'éther et motifs de danger adaptés au daltonisme</TM_AetherColorblindPalette>
 
   <!-- EN: Switches both Planetary and Local Mana Flow overlays to a high-contrast Cividis / Okabe-Ito colorblind-safe ramp (Deep Navy -> Sky Blue -> Ivory Yellow) with dashed streamline pulses and diagonal/cross-hatched shader patterns for harmful miasmas. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : fenêtre/dialogue, options du mod -->
+  <!-- Contexte: Description / infobulle -->
   <TM_AetherColorblindPaletteDesc>Passe les affichages planétaire et local du flux de mana à un dégradé Cividis / Okabe-Ito à fort contraste adapté au daltonisme (bleu marine -&gt; bleu ciel -&gt; jaune ivoire), avec des lignes de courant pointillées et des hachures diagonales ou croisées pour les miasmes nocifs.</TM_AetherColorblindPaletteDesc>
 
   <!-- EN: CB -->
@@ -536,50 +514,47 @@
   <TM_AetherWorld_PureEssence>Essence : mana pur (propre)</TM_AetherWorld_PureEssence>
 
   <!-- EN: Automation -->
-  <!-- Contexte: Texte de bouton - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Texte de bouton - très court -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <TM_AetherAuto_Btn>Automatisation</TM_AetherAuto_Btn>
 
   <!-- EN: {0} — Automation Thresholds -->
-  <!-- Contexte: Titre de fenêtre ou d'en-tête | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~38 car. (EN: 27) max=38 -->
   <TM_AetherAuto_Title>{0} : seuils d'automatisation</TM_AetherAuto_Title>
 
   <!-- EN: Copy threshold and automation settings from this Aether device. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_AetherAuto_CopyDesc>Copie les seuils et réglages d'automatisation de cet appareil à éther.</TM_AetherAuto_CopyDesc>
 
   <!-- EN: Paste copied threshold and automation settings onto this Aether device. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_AetherAuto_PasteDesc>Colle les seuils et réglages d'automatisation copiés sur cet appareil à éther.</TM_AetherAuto_PasteDesc>
 
   <!-- EN: Safe Presets (200% / 20%) -->
-  <!-- Contexte: Texte de bouton - très court | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Texte de bouton - très court -->
   <!-- Limite: ~35 car. (EN: 25) max=35 -->
   <TM_AetherAuto_SafePresetsBtn>Réglages sûrs (200 % / 20 %)</TM_AetherAuto_SafePresetsBtn>
 
   <!-- EN: Disable All Limits -->
-  <!-- Contexte: Texte de bouton - très court | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Texte de bouton - très court -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
   <TM_AetherAuto_DisableAllBtn>Tout désactiver</TM_AetherAuto_DisableAllBtn>
 
   <!-- EN: STANDBY / PAUSED -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_AetherAuto_BadgeStandby>EN VEILLE / EN PAUSE</TM_AetherAuto_BadgeStandby>
 
   <!-- EN: ACTIVE -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Auto (mémoire de traduction, autre mod : chibi.shipholoai) : à relire -->
   <TM_AetherAuto_BadgeActive>ACTIF</TM_AetherAuto_BadgeActive>
 
   <!-- EN: Local sensor — Density: {0}% · Impurities: {1}% -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_AetherAuto_SensorLine>Capteur local : densité {0} % · impuretés {1} %</TM_AetherAuto_SensorLine>
 
   <!-- EN: Configure start/stop thresholds for impurity scrubbing (10% standby power), minimum intake mana reserve, and maximum output density. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_AetherPump_AutoDesc>Règle les seuils de marche et d'arrêt de l'épuration (veille à 10 % de puissance), la réserve minimale de mana à l'entrée et la densité maximale à la sortie.</TM_AetherPump_AutoDesc>
 
   <!-- EN: Standby (10% power): impurities {0}% < trigger {1}% -->
@@ -598,140 +573,119 @@
   <TM_AetherPump_StandbyDownstream>Veille (10 % de puissance) : réseau en aval plein ou plafonné</TM_AetherPump_StandbyDownstream>
 
   <!-- EN: Smart impurity scrubber sensor (10% standby wattage) -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_AetherPump_AutoImpToggle>Capteur d'épuration intelligent (veille à 10 % de puissance)</TM_AetherPump_AutoImpToggle>
 
   <!-- EN: Automatically turns the pump on when room impurities reach the trigger threshold and drops to 10% sensor power once scrubbed clean. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_AetherPump_AutoImpToggleTip>Met la pompe en marche lorsque les impuretés de la pièce atteignent le seuil, puis la ramène à 10 % de puissance une fois l'air épuré.</TM_AetherPump_AutoImpToggleTip>
 
   <!-- EN: Start scrubbing when impurities reach: >= {0}% -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Conserver tels quels : {0} -->
   <TM_AetherPump_ImpStartSlider>Commencer l'épuration à partir de : &gt;= {0} % d'impuretés</TM_AetherPump_ImpStartSlider>
 
   <!-- EN: Enter 10% power standby when scrubbed below: <= {0}% -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Conserver tels quels : {0} -->
   <TM_AetherPump_ImpStopSlider>Passer en veille à 10 % de puissance sous : &lt;= {0} %</TM_AetherPump_ImpStopSlider>
 
   <!-- EN: Minimum pure mana reserve on intake: Off (0%) -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_AetherPump_IntakeReserveOff>Réserve minimale de mana pur à l'entrée : aucune (0 %)</TM_AetherPump_IntakeReserveOff>
 
   <!-- EN: Do not drain room pure mana below: {0}% (resumes at {1}%) -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_AetherPump_IntakeReserveSlider>Ne pas drainer le mana pur de la pièce sous : {0} % (reprise à {1} %)</TM_AetherPump_IntakeReserveSlider>
 
   <!-- EN: Limit maximum pure mana density on output -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_AetherPump_OutCapToggle>Limiter la densité de mana pur à la sortie</TM_AetherPump_OutCapToggle>
 
   <!-- EN: Stops pressurizing the target room before causing Arcane Overload (215%). -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_AetherPump_OutCapToggleTip>Cesse de mettre la pièce sous pression avant de provoquer une surcharge arcanique (215 %).</TM_AetherPump_OutCapToggleTip>
 
   <!-- EN: Stop pumping output above: {0}% (resumes at <= {1}%) -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_AetherPump_OutCapSlider>Arrêter le pompage au-dessus de : {0} % (reprise à &lt;= {1} %)</TM_AetherPump_OutCapSlider>
 
   <!-- EN: Configure maximum room mana pressure and impurity concentration limits for this Pump Outlet. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_AetherOutlet_AutoDesc>Règle la pression maximale de mana et la concentration maximale d'impuretés de la pièce pour cette sortie de pompe.</TM_AetherOutlet_AutoDesc>
 
   <!-- EN: Pressure cutoff holding: room >= {0}% (resumes at <= {1}%) -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_AetherOutlet_PausedDensity>Coupure de pression : pièce &gt;= {0} % (reprise à &lt;= {1} %)</TM_AetherOutlet_PausedDensity>
 
   <!-- EN: Impurity cutoff holding: room >= {0}% (resumes at <= {1}%) -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_AetherOutlet_PausedImpurity>Coupure d'impuretés : pièce &gt;= {0} % (reprise à &lt;= {1} %)</TM_AetherOutlet_PausedImpurity>
 
   <!-- EN: Limit room pure mana density (prevents Arcane Overload) -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_AetherOutlet_RhoCapToggle>Limiter la densité de mana pur de la pièce (évite la surcharge arcanique)</TM_AetherOutlet_RhoCapToggle>
 
   <!-- EN: Automatically throttles pure mana discharge when the room reaches the target density. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_AetherOutlet_RhoCapToggleTip>Réduit automatiquement l'évacuation de mana pur lorsque la pièce atteint la densité visée.</TM_AetherOutlet_RhoCapToggleTip>
 
   <!-- EN: Max room mana density: {0}% (resumes at <= {1}%) -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_AetherOutlet_RhoCapSlider>Densité maximale de mana de la pièce : {0} % (reprise à &lt;= {1} %)</TM_AetherOutlet_RhoCapSlider>
 
   <!-- EN: Limit discharged impurity concentration -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_AetherOutlet_ImpCapToggle>Limiter la concentration d'impuretés évacuées</TM_AetherOutlet_ImpCapToggle>
 
   <!-- EN: Leave off for outdoor exhaust chimneys; enable to maintain a fixed concentration inside enclosed chambers. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_AetherOutlet_ImpCapToggleTip>À laisser désactivé pour les cheminées extérieures ; à activer pour garder une concentration fixe dans une chambre close.</TM_AetherOutlet_ImpCapToggleTip>
 
   <!-- EN: Max room impurity concentration: {0}% (resumes at <= {1}%) -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_AetherOutlet_ImpCapSlider>Concentration maximale d'impuretés de la pièce : {0} % (reprise à &lt;= {1} %)</TM_AetherOutlet_ImpCapSlider>
 
   <!-- EN: Eco: active craft -->
-  <!-- Contexte: Texte de bouton - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Texte de bouton - très court -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
   <TM_ManaCrucible_EcoBtn>Éco : si fabrication</TM_ManaCrucible_EcoBtn>
 
   <!-- EN: Eco mode: burn crystal only while colonists craft nearby -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_ManaCrucible_EcoToggle>Mode éco : ne brûle du cristal que si des colons fabriquent à proximité</TM_ManaCrucible_EcoToggle>
 
   <!-- EN: Automatically pauses crystal fuel consumption and miasma exhaust whenever no crafter is actively working at any linked workbench within radius. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : fenêtre/dialogue, bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_ManaCrucible_EcoDesc>Suspend automatiquement la consommation de cristaux et l'évacuation de miasme lorsque personne ne travaille à un établi relié dans le rayon d'action.</TM_ManaCrucible_EcoDesc>
 
   <!-- EN: Configure safety auto-pause cutoffs for workshop miasma buildup, total mana density, and active-crafter eco mode. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_ManaCrucible_AutoDesc>Règle les arrêts de sécurité en cas d'accumulation de miasme ou de mana dans l'atelier, ainsi que le mode éco.</TM_ManaCrucible_AutoDesc>
 
   <!-- EN: Auto-paused (miasma >= {0}%, resumes <= {1}%) · Fuel: {2} d -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <TM_ManaCrucible_PausedImpurity>Pause automatique (miasme &gt;= {0} %, reprise &lt;= {1} %) · Combustible : {2} j</TM_ManaCrucible_PausedImpurity>
 
   <!-- EN: Auto-paused (density >= {0}%, resumes <= {1}%) · Fuel: {2} d -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <TM_ManaCrucible_PausedDensity>Pause automatique (densité &gt;= {0} %, reprise &lt;= {1} %) · Combustible : {2} j</TM_ManaCrucible_PausedDensity>
 
   <!-- EN: Eco standby ({0}, +{1}% ready) · Fuel preserved: {2} d -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <TM_ManaCrucible_WaitingCrafter>Veille éco ({0}, +{1} % prêts) · Combustible préservé : {2} j</TM_ManaCrucible_WaitingCrafter>
 
   <!-- EN: Auto-pause before harmful workshop miasma overload -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_ManaCrucible_ImpCutoffToggle>Pause automatique avant une surcharge de miasme nocif dans l'atelier</TM_ManaCrucible_ImpCutoffToggle>
 
   <!-- EN: Freezes crystal consumption and exhaust when Wild Aether, Necrotic Miasma, or Void Haze reaches the limit, resuming once pumps ventilate by 5%. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_ManaCrucible_ImpCutoffToggleTip>Suspend la consommation de cristaux et l'évacuation lorsque l'éther sauvage, le miasme nécrotique ou la brume du néant atteint la limite ; reprend une fois que les pompes l'ont abaissé de 5 %.</TM_ManaCrucible_ImpCutoffToggleTip>
 
   <!-- EN: Pause combustion at miasma: >= {0}% (resumes <= {1}%) -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_ManaCrucible_ImpCutoffSlider>Suspendre la combustion à partir de : &gt;= {0} % de miasme (reprise &lt;= {1} %)</TM_ManaCrucible_ImpCutoffSlider>
 
   <!-- EN: Auto-pause before room mana density overload -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_ManaCrucible_RhoCutoffToggle>Pause automatique avant une surcharge de mana dans la pièce</TM_ManaCrucible_RhoCutoffToggle>
 
   <!-- EN: Freezes crystal consumption before ambient room density exceeds 215% (Arcane Overload). -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_ManaCrucible_RhoCutoffToggleTip>Suspend la consommation de cristaux avant que la densité ambiante de la pièce dépasse 215 % (surcharge arcanique).</TM_ManaCrucible_RhoCutoffToggleTip>
 
   <!-- EN: Pause combustion at density: >= {0}% (resumes <= {1}%) -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_ManaCrucible_RhoCutoffSlider>Suspendre la combustion à partir de : &gt;= {0} % de densité (reprise &lt;= {1} %)</TM_ManaCrucible_RhoCutoffSlider>
 
@@ -792,92 +746,76 @@
   <TM_AmbientHd_ShortProtected>Protégé</TM_AmbientHd_ShortProtected>
 
   <!-- EN: Local cell mana: {0}% · Flow: {1} c/s ({2}) -->
-  <!-- Contexte: En-tête de section | utilisé dans : infobulle -->
+  <!-- Contexte: En-tête de section -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <!-- Limite: ~58 car. (EN: 43) max=58 -->
   <TM_AmbientHd_TipCellHeader>Mana de la case : {0} % · Flux : {1} c/s ({2})</TM_AmbientHd_TipCellHeader>
 
   <!-- EN: Dissolved mana essences: -->
-  <!-- Contexte: En-tête de section | utilisé dans : infobulle -->
+  <!-- Contexte: En-tête de section -->
   <!-- Limite: ~34 car. (EN: 24) max=34 -->
   <TM_AmbientHd_TipEssencesHeader>Essences de mana dissoutes :</TM_AmbientHd_TipEssencesHeader>
 
   <!-- EN: Dissolved essences: Pure Mana (no impurities) -->
-  <!-- Contexte: utilisé dans : infobulle -->
   <TM_AmbientHd_TipPureOnly>Essences dissoutes : mana pur (aucune impureté)</TM_AmbientHd_TipPureOnly>
 
   <!-- EN: Current influence on this pawn: -->
-  <!-- Contexte: En-tête de section | utilisé dans : infobulle -->
+  <!-- Contexte: En-tête de section -->
   <!-- Limite: ~43 car. (EN: 31) max=43 -->
   <TM_AmbientHd_TipEffectsHeader>Influence actuelle sur cette personne :</TM_AmbientHd_TipEffectsHeader>
 
   <!-- EN: Mana recovery: x{0} ({1}{2}%) -->
-  <!-- Contexte: utilisé dans : infobulle -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <TM_AmbientHd_EffManaRegen>Récupération de mana : x{0} ({1}{2} %)</TM_AmbientHd_EffManaRegen>
 
   <!-- EN: Spell power: +{0}% -->
-  <!-- Contexte: utilisé dans : infobulle -->
   <!-- Conserver tels quels : {0} -->
   <TM_AmbientHd_EffSpellPower>Puissance des sorts : +{0} %</TM_AmbientHd_EffSpellPower>
 
   <!-- EN: Spell mana cost: {0} · Cast time: {1} -->
-  <!-- Contexte: utilisé dans : infobulle -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_AmbientHd_EffCastCostWarmup>Coût en mana des sorts : {0} · Temps d'incantation : {1}</TM_AmbientHd_EffCastCostWarmup>
 
   <!-- EN: Necrotic wound mending: +{0} HP / 3s -->
-  <!-- Contexte: utilisé dans : infobulle -->
   <!-- Conserver tels quels : {0} -->
   <TM_AmbientHd_EffUndeadHeal>Réparation nécrotique des blessures : +{0} PV / 3 s</TM_AmbientHd_EffUndeadHeal>
 
   <!-- EN: Global work speed: {0} -->
-  <!-- Contexte: utilisé dans : infobulle -->
   <!-- Conserver tels quels : {0} -->
   <TM_AmbientHd_EffWorkSpeed>Vitesse générale de travail : {0}</TM_AmbientHd_EffWorkSpeed>
 
   <!-- EN: Natural healing: +{0}% · Immunity gain: +{1}% -->
-  <!-- Contexte: utilisé dans : infobulle -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_AmbientHd_EffAnimaHealing>Guérison naturelle : +{0} % · Gain d'immunité : +{1} %</TM_AmbientHd_EffAnimaHealing>
 
   <!-- EN: Mental break threshold: {0} -->
-  <!-- Contexte: utilisé dans : infobulle -->
   <!-- Conserver tels quels : {0} -->
   <TM_AmbientHd_EffMentalBreak>Seuil de crise mentale : {0}</TM_AmbientHd_EffMentalBreak>
 
   <!-- EN: Anti-magic vacuum (<20%): grants Antimagic Clarity -->
-  <!-- Contexte: utilisé dans : infobulle -->
   <TM_AmbientHd_EffVacuumClarity>Vide antimagique (&lt;20 %) : accorde la clarté antimagique</TM_AmbientHd_EffVacuumClarity>
 
   <!-- EN: Anti-magic sanctuary (<18%): soothes Mana Allergy -->
-  <!-- Contexte: utilisé dans : infobulle -->
   <TM_AmbientHd_EffAllergyRelief>Sanctuaire antimagique (&lt;18 %) : apaise l'allergie au mana</TM_AmbientHd_EffAllergyRelief>
 
   <!-- EN: Balanced ambient pressure (no active strain or penalty) -->
-  <!-- Contexte: utilisé dans : infobulle -->
   <TM_AmbientHd_EffNeutral>Pression ambiante équilibrée (aucune gêne ni pénalité)</TM_AmbientHd_EffNeutral>
 
   <!-- EN: Anima Belt -->
-  <!-- Contexte: utilisé dans : infobulle -->
   <TM_AmbientHd_ProtBelt>Ceinture anima</TM_AmbientHd_ProtBelt>
 
   <!-- EN: Antimagic Clarity -->
-  <!-- Contexte: utilisé dans : infobulle -->
   <TM_AmbientHd_ProtClarity>Clarté antimagique</TM_AmbientHd_ProtClarity>
 
   <!-- EN: Runes (-{0}% overload) -->
-  <!-- Contexte: utilisé dans : infobulle -->
   <!-- Conserver tels quels : {0} -->
   <TM_AmbientHd_ProtRunes>Runes (-{0} % de surcharge)</TM_AmbientHd_ProtRunes>
 
   <!-- EN: Active protection: {0} -->
-  <!-- Contexte: utilisé dans : infobulle -->
   <!-- Conserver tels quels : {0} -->
   <TM_AmbientHd_ProtLine>Protection active : {0}</TM_AmbientHd_ProtLine>
 
   <!-- EN: Overload thresholds — Density: >{0}% · Wild Aether: >25% -->
-  <!-- Contexte: utilisé dans : infobulle -->
   <!-- Conserver tels quels : {0} -->
   <TM_AmbientHd_TipSafetyLimits>Seuils de surcharge : densité &gt;{0} % · éther sauvage &gt;25 %</TM_AmbientHd_TipSafetyLimits>
 
@@ -887,81 +825,76 @@
   <TM_AmbientHd_StatPartLabel>Flux d'éther ambiant</TM_AmbientHd_StatPartLabel>
 
   <!-- EN: Mana dissipation (poor mana <50%): -{0}% of base recovery -->
-  <!-- Contexte: utilisé dans : infobulle -->
   <!-- Conserver tels quels : {0} -->
   <TM_AetherEco_ManaDrain>Dissipation du mana (mana pauvre &lt;50 %) : -{0} % de la récupération de base</TM_AetherEco_ManaDrain>
 
   <!-- EN: Void contamination: absorbing mana inflicts Aether Silence! -->
-  <!-- Contexte: utilisé dans : infobulle -->
   <TM_AetherEco_VoidMuteWarn>Contamination du néant : absorber du mana inflige le silence d'éther !</TM_AetherEco_VoidMuteWarn>
 
   <!-- EN: Ambient Aether siphon ({0}% mana): covers {1}% of movement upkeep (125%+ sustains perpetual activity) -->
-  <!-- Contexte: Infobulle | utilisé dans : infobulle -->
+  <!-- Contexte: Infobulle -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_AetherEco_GolemSiphonTip>Siphon d'éther ambiant (mana à {0} %) : couvre {1} % de l'entretien des déplacements (activité perpétuelle à partir de 125 %)</TM_AetherEco_GolemSiphonTip>
 
   <!-- EN: Harvest crystals (lossy) -->
-  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~34 car. (EN: 24) max=34 -->
   <TM_WildManaBloom_HarvestLabel>Récolter les cristaux (avec pertes)</TM_WildManaBloom_HarvestLabel>
 
   <!-- EN: Order a colonist to crack and harvest this crystal bloom by hand. Once grown to Stage 2+ (15%+), recovers condensed Wild and Impurity Mana Crystals (up to 6 at Stage 5), while ~{0}% of stored energy and any uncondensed remainder vent back into the surrounding air. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
   <TM_WildManaBloom_HarvestDesc>Ordonne à un colon de briser et de récolter cette floraison de cristaux à la main. À partir du stade 2 (15 %), on récupère des cristaux condensés de mana sauvage et d'impureté (jusqu'à 6 au stade 5) ; environ {0} % de l'énergie stockée et le reste non condensé retournent dans l'air ambiant.</TM_WildManaBloom_HarvestDesc>
 
   <!-- EN: Stored aether: {0} / {1} u ({2} · Stage {3}/5) -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} {2} {3} -->
   <TM_WildManaBloom_InspectCharge>Éther stocké : {0} / {1} u ({2} · stade {3}/5)</TM_WildManaBloom_InspectCharge>
 
   <!-- EN: Outer crust: {0} · Core: Wild Aether ({1} u) -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_WildManaBloom_InspectLayered>Croûte externe : {0} · Cœur : éther sauvage ({1} u)</TM_WildManaBloom_InspectLayered>
 
   <!-- EN: Core: Pure Wild Aether ({0} u · no impurity crust) -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} -->
   <TM_WildManaBloom_InspectPureWild>Cœur : éther sauvage pur ({0} u · sans croûte d'impuretés)</TM_WildManaBloom_InspectPureWild>
 
   <!-- EN: Void Haze ({0} u) -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} -->
   <TM_WildManaBloom_CrustVoid>brume du néant ({0} u)</TM_WildManaBloom_CrustVoid>
 
   <!-- EN: Necrotic Miasma ({0} u) -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} -->
   <TM_WildManaBloom_CrustNecrotic>miasme nécrotique ({0} u)</TM_WildManaBloom_CrustNecrotic>
 
   <!-- EN: Anima Grace ({0} u) -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} -->
   <TM_WildManaBloom_CrustAnima>grâce anima ({0} u)</TM_WildManaBloom_CrustAnima>
 
   <!-- EN: Crystallizing (ambient > 200%): absorbing excess mana & impurities -->
-  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~88 car. (EN: 66) max=88 -->
   <TM_WildManaBloom_StateGrowing>Cristallisation (ambiant &gt; 200 %) : absorbe l'excès de mana et les impuretés</TM_WildManaBloom_StateGrowing>
 
   <!-- EN: Stable equilibrium (ambient 50%–200%) -->
-  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~51 car. (EN: 37) max=51 -->
   <TM_WildManaBloom_StateDormant>Équilibre stable (ambiant 50 %–200 %)</TM_WildManaBloom_StateDormant>
 
   <!-- EN: Sublimating (< 50%): releasing outer unpleasant impurity crust first -->
-  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~91 car. (EN: 68) max=91 -->
   <TM_WildManaBloom_StateDissolvingCrust>Sublimation (&lt; 50 %) : libère d'abord la croûte externe d'impuretés nocives</TM_WildManaBloom_StateDissolvingCrust>
 
   <!-- EN: Sublimating (< 50%): releasing outer Anima crust -->
-  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~65 car. (EN: 48) max=65 -->
   <TM_WildManaBloom_StateDissolvingAnima>Sublimation (&lt; 50 %) : libère la croûte externe anima</TM_WildManaBloom_StateDissolvingAnima>
 
   <!-- EN: Sublimating (< 50%): returning inner Wild Aether core to field -->
-  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~83 car. (EN: 62) max=83 -->
   <TM_WildManaBloom_StateDissolvingWild>Sublimation (&lt; 50 %) : rend à l'air le cœur d'éther sauvage</TM_WildManaBloom_StateDissolvingWild>
 
@@ -1134,77 +1067,73 @@
   <TM_AetherSource_CrystalDesc>Condensé à partir de 100 unités de conduit dans un cristalliseur d'éther (ou récolté sur des floraisons de mana sauvage). Brûlé dans un creuset de mana, il accorde +{0} % de vitesse aux établis et rejette {1} d'éther et {2} de {3}.</TM_AetherSource_CrystalDesc>
 
   <!-- EN: Current: {0}% Aether · Drift {1} c/s ({2}) · {3} -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} {2} {3} -->
   <TM_AetherWeathervane_InspectLocal>Courant : {0} % d'éther · Dérive {1} c/s ({2}) · {3}</TM_AetherWeathervane_InspectLocal>
 
   <!-- EN: Rising ↑ -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <TM_AetherWeathervane_TrendRising>En hausse ↑</TM_AetherWeathervane_TrendRising>
 
   <!-- EN: Falling ↓ -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <TM_AetherWeathervane_TrendFalling>En baisse ↓</TM_AetherWeathervane_TrendFalling>
 
   <!-- EN: Steady → -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <TM_AetherWeathervane_TrendSteady>Stable →</TM_AetherWeathervane_TrendSteady>
 
   <!-- EN: 12h home barometer: {0} ({1}% -> {2}%) -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <TM_AetherWeathervane_InspectBarometer>Baromètre sur 12 h : {0} ({1}% -&gt; {2} %)</TM_AetherWeathervane_InspectBarometer>
 
   <!-- EN: Unlit · Draft direction: {0} -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} -->
   <TM_AetherDraftBrazier_InspectUnlit>Éteint · Direction du tirage : {0}</TM_AetherDraftBrazier_InspectUnlit>
 
   <!-- EN:  +0.8%/s Anima Grace -->
   <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <TM_AetherDraftBrazier_WoodBonus> +0,8 %/s de grâce anima</TM_AetherDraftBrazier_WoodBonus>
 
   <!-- EN: Pushing Aether draft ({0}, {1} tiles) · +4.0%/s Pure Aether (up to 115%){2} -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <TM_AetherDraftBrazier_InspectLit>Pousse l'éther ({0}, {1} cases) · +4,0 %/s d'éther pur (jusqu'à 115 %){2}</TM_AetherDraftBrazier_InspectLit>
 
   <!-- EN: Direction: {0} -->
-  <!-- Contexte: Texte de bouton - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Texte de bouton - très court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
   <TM_AetherBreeze_RotateBtn>Direction : {0}</TM_AetherBreeze_RotateBtn>
 
   <!-- EN: Rotate the direction in which this Aether Breeze node propels ambient mana currents. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_AetherBreeze_RotateDesc>Tourne la direction dans laquelle ce nœud de brise d'éther pousse les courants de mana ambiants.</TM_AetherBreeze_RotateDesc>
 
   <!-- EN: Dismiss Aether Breeze -->
-  <!-- Contexte: Texte de bouton - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Texte de bouton - très court -->
   <!-- Limite: ~30 car. (EN: 21) max=30 -->
   <TM_AetherBreeze_DismissBtn>Dissiper la brise d'éther</TM_AetherBreeze_DismissBtn>
 
   <!-- EN: Dispel this summoned Aether Breeze node and release its reserved mana upkeep. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_AetherBreeze_DismissDesc>Dissipe ce nœud de brise d'éther et libère le mana réservé à son entretien.</TM_AetherBreeze_DismissDesc>
 
   <!-- EN: Circulating Aether ({0}, {1} tiles) · Sustained by {2} -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <TM_AetherBreeze_InspectWithCaster>Fait circuler l'éther ({0}, {1} cases) · Maintenu par {2}</TM_AetherBreeze_InspectWithCaster>
 
   <!-- EN: Circulating Aether ({0}, {1} tiles) · +2.4%/s pocket stabilization -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_AetherBreeze_Inspect>Fait circuler l'éther ({0}, {1} cases) · +2,4 %/s de stabilisation des poches</TM_AetherBreeze_Inspect>
 
   <!-- EN: Dormant: requires Overhead Mountain roof or underground basement level -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <TM_GeomanticLeyTap_InspectExposed>Dormant : nécessite un toit de montagne ou un étage souterrain</TM_GeomanticLeyTap_InspectExposed>
 
   <!-- EN: Earth ley-vein active ({0}% / 135%) · +18%/s subterranean Pure Aether & radial flow -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} -->
   <TM_GeomanticLeyTap_InspectActive>Veine tellurique active ({0} % / 135 %) · +18 %/s d'éther pur souterrain et flux radial</TM_GeomanticLeyTap_InspectActive>
 
@@ -1216,45 +1145,45 @@
   <TM_GeomanticLeyTap_TooClose>Trop proche d'un autre cœur de la montagne (écart minimal : {0} cases).</TM_GeomanticLeyTap_TooClose>
 
   <!-- EN: Rotor becalmed (drift {0} c/s, {1}% Aether) — place in moving Aether stream or draft -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_AetherWindmill_InspectBecalmed>Rotor immobile (dérive {0} c/s, éther {1} %) : à placer dans un courant ou un tirage d'éther</TM_AetherWindmill_InspectBecalmed>
 
   <!-- EN: Rotor spinning ({0} c/s, {1}% RPM) · Nearby workbenches: +{2}% speed -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <TM_AetherWindmill_InspectSpinning>Rotor en rotation ({0} c/s, {1} % du régime) · Établis proches : +{2} % de vitesse</TM_AetherWindmill_InspectSpinning>
 
   <!-- EN: Aether trap offline (no power or switched off) -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <TM_AetherTrap_InspectOffline>Piège à éther hors ligne (non alimenté ou éteint)</TM_AetherTrap_InspectOffline>
 
   <!-- EN: Aether trap inactive (needs raw magicyte) -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <TM_AetherTrap_InspectNoFuel>Piège à éther inactif (magicyte brute requise)</TM_AetherTrap_InspectNoFuel>
 
   <!-- EN: Holding aether: radius {0} · avg density {1}% · wind retention {2}% -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <TM_AetherTrap_InspectActive>Retient l'éther : rayon {0} · densité moyenne {1} % · rétention au vent {2} %</TM_AetherTrap_InspectActive>
 
   <!-- EN: Crystal: {0} -->
-  <!-- Contexte: Texte de bouton - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Texte de bouton - très court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
   <TM_AetherSuppressor_CrystalBtn>Cristal : {0}</TM_AetherSuppressor_CrystalBtn>
 
   <!-- EN: Select which Mana Crystal type to load into the bell dampener (up to 4 crystals; switching ejects loaded crystals). Each crystal type tunes effectiveness: Void 1.35x (+1.0r), Necrotic 1.15x (+0.5r), Pure 1.00x, Wild 0.85x (+0.5r), Anima 0.70x. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_AetherSuppressor_CrystalDesc>Choisissez le type de cristal de mana à charger dans la cloche d'amortissement (4 cristaux au maximum ; en changer éjecte les cristaux chargés). Chaque type modifie l'efficacité : néant 1,35x (+1,0 de rayon), nécrotique 1,15x (+0,5), pur 1,00x, sauvage 0,85x (+0,5), anima 0,70x.</TM_AetherSuppressor_CrystalDesc>
 
   <!-- EN: Awaiting crystals (0/4 loaded · target: {0}) -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} -->
   <TM_AetherSuppressor_InspectNoCrystal>En attente de cristaux (0/4 chargés · choix : {0})</TM_AetherSuppressor_InspectNoCrystal>
 
   <!-- EN: Suppressing ({0} {1}/{2} · {3}% power · radius {4}): harvesting {5}/step -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} {2} {3} {4} {5} -->
   <TM_AetherSuppressor_InspectCrystalActive>Suppression ({0} {1}/{2} · {3} % de puissance · rayon {4}) : récolte {5}/étape</TM_AetherSuppressor_InspectCrystalActive>
 
@@ -1264,26 +1193,23 @@
   <TM_AetherSource_PomanaPlantDesc>Buisson arcanique cultivé (selon la croissance ; valeurs à 100 % de maturité). Diffuse en douceur jusqu'à {0} d'éther ambiant (densité plafonnée à {1} %) et {2} de {3}, qui purifie l'air.</TM_AetherSource_PomanaPlantDesc>
 
   <!-- EN: Unbound -->
-  <!-- Contexte: utilisé dans : texte d'inspection, bouton de commande (gizmo) -->
   <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
   <TM_NecroObelisk_Unbound>Non lié</TM_NecroObelisk_Unbound>
 
   <!-- EN: Bind: {0} -->
-  <!-- Contexte: Texte de bouton - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Texte de bouton - très court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
   <TM_NecroObelisk_BindBtn>Lier : {0}</TM_NecroObelisk_BindBtn>
 
   <!-- EN: Bind this Necromantic Control Obelisk to a Necromancer on this map (max 4 obelisks per Necromancer). While linked to a Heart of the Colony within 8.9 tiles and fueled with Necrotic Mana Crystals (1 per 2 days), it raises the Necromancer's safe undead control limit by +5 slots. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_NecroObelisk_BindDesc>Lie cet obélisque de contrôle nécromantique à un nécromancien de cette carte (4 obélisques au maximum par nécromancien). Relié à un cœur de la colonie dans un rayon de 8,9 cases et alimenté en cristaux de mana nécrotiques (1 tous les 2 jours), il augmente de +5 emplacements le nombre de morts-vivants que le nécromancien peut contrôler sans risque.</TM_NecroObelisk_BindDesc>
 
   <!-- EN: No colonists with magic found on this map -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_NecroObelisk_NoCandidates>Aucun colon doué de magie sur cette carte</TM_NecroObelisk_NoCandidates>
 
   <!-- EN: Clear binding -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_NecroObelisk_ClearOwner>Supprimer le lien</TM_NecroObelisk_ClearOwner>
 
   <!-- EN: {0} already has {1}/{2} bound control obelisks on this map. -->
@@ -1291,46 +1217,66 @@
   <TM_NecroObelisk_CapReached>{0} a déjà {1}/{2} obélisques de contrôle liés sur cette carte.</TM_NecroObelisk_CapReached>
 
   <!-- EN: Bound to: {0} -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} -->
   <!-- Auto (mémoire de traduction, autre mod : lemore.loadoutcabinet) : à relire -->
   <TM_NecroObelisk_InspectOwner>Lié à : {0}</TM_NecroObelisk_InspectOwner>
 
   <!-- EN: Heart of the Colony: Linked -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <TM_NecroObelisk_InspectHeartLinked>Cœur de la colonie : relié</TM_NecroObelisk_InspectHeartLinked>
 
   <!-- EN: Heart of the Colony: Out of range (8.9 tiles) -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <TM_NecroObelisk_InspectHeartMissing>Cœur de la colonie : hors de portée (8,9 cases)</TM_NecroObelisk_InspectHeartMissing>
 
   <!-- EN: Active: +{0} undead control slots -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} -->
   <TM_NecroObelisk_InspectActive>Actif : +{0} emplacements de contrôle de morts-vivants</TM_NecroObelisk_InspectActive>
 
   <!-- EN: Inactive: needs Necrotic Mana Crystal -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <TM_NecroObelisk_InspectNoFuel>Inactif : cristal de mana nécrotique requis</TM_NecroObelisk_InspectNoFuel>
 
   <!-- EN: Inactive: switched off -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <TM_NecroObelisk_InspectOffline>Inactif : éteint</TM_NecroObelisk_InspectOffline>
 
   <!-- EN: Inactive: bind a Necromancer -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <TM_NecroObelisk_InspectNeedsOwner>Inactif : nécromancien à lier</TM_NecroObelisk_InspectNeedsOwner>
 
   <!-- EN: Inactive: bound Necromancer is off this map -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <TM_NecroObelisk_InspectOffMap>Inactif : le nécromancien lié n'est pas sur cette carte</TM_NecroObelisk_InspectOffMap>
 
   <!-- EN: Medieval-friendly Colony Atlas recipes -->
-  <!-- Contexte: utilisé dans : options du mod -->
   <TM_MedievalAtlasRecipes>Recettes de l'atlas de la colonie adaptées au médiéval</TM_MedievalAtlasRecipes>
 
   <!-- EN: Replaces Plasteel and Industrial/Spacer Components in Heart of the Colony and Atlas Sub-Core construction costs with extra Steel (or Iron Ingots with Medieval Overhaul), Gold, Wood of Knowledge, Raw Magicyte, and Pure Mana Crystals. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <!-- Contexte: Description / infobulle -->
   <TM_MedievalAtlasRecipesDesc>Remplace le plastacier et les composants industriels ou spatiaux dans le coût de construction du cœur de la colonie et du sous-noyau d'atlas par davantage d'acier (ou des lingots de fer avec Medieval Overhaul), de l'or, du bois de la connaissance, de la magicyte brute et des cristaux de mana purs.</TM_MedievalAtlasRecipesDesc>
+
+  <!-- EN: Max Wild Mana Blooms per map: -->
+  <TM_WildManaBloomMaxPerMap>Floraisons de mana sauvage max. par carte :</TM_WildManaBloomMaxPerMap>
+
+  <!-- EN: Maximum number of natural Wild Mana Crystal Blooms that can exist on a map at once before auto-nucleation stops. Setting this to 0 disables new wild spawns without removing existing blooms. Default: 8. -->
+  <!-- Contexte: Description / infobulle -->
+  <TM_WildManaBloomMaxPerMapDesc>Nombre maximal de floraisons de cristaux de mana sauvage naturelles présentes en même temps sur une carte ; au-delà, il ne s'en forme plus. Sur 0, plus aucune n'apparaît, mais celles déjà présentes restent. Par défaut : 8.</TM_WildManaBloomMaxPerMapDesc>
+
+  <!-- EN: Min Wild Mana Bloom spacing (growing): -->
+  <TM_WildManaBloomMinSpacing>Espacement min. des floraisons (en croissance) :</TM_WildManaBloomMinSpacing>
+
+  <!-- EN: Minimum distance in tiles between a newly forming Wild Mana Crystal Bloom and any still-growing bloom. Default: 14. -->
+  <!-- Contexte: Description / infobulle -->
+  <TM_WildManaBloomMinSpacingDesc>Distance minimale, en cases, entre une nouvelle floraison de cristaux de mana sauvage et toute floraison encore en croissance. Par défaut : 14.</TM_WildManaBloomMinSpacingDesc>
+
+  <!-- EN: Min Wild Mana Bloom spacing (full): -->
+  <TM_WildManaBloomMinFullSpacing>Espacement min. des floraisons (pleines) :</TM_WildManaBloomMinFullSpacing>
+
+  <!-- EN: Minimum distance in tiles between a newly forming Wild Mana Crystal Bloom and a full bloom (300 stored Aether). Automatically capped to the growing spacing. Default: 11. -->
+  <!-- Contexte: Description / infobulle -->
+  <TM_WildManaBloomMinFullSpacingDesc>Distance minimale, en cases, entre une nouvelle floraison de cristaux de mana sauvage et une floraison pleine (300 d'éther stocké). Plafonnée automatiquement à l'espacement en croissance. Par défaut : 11.</TM_WildManaBloomMinFullSpacingDesc>
 
 </LanguageData>

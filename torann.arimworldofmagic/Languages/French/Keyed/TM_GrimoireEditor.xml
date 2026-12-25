@@ -2,7 +2,7 @@
 <LanguageData>
 
   <!-- EN: Grimoire editor -->
-  <!-- Contexte: Titre de fenêtre ou d'en-tête | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
   <TM_EditorTitle>Éditeur de grimoire</TM_EditorTitle>
 
@@ -10,130 +10,110 @@
   <TM_EditorOpen>Ouvrir l'éditeur de grimoire</TM_EditorOpen>
 
   <!-- EN: Edit this pawn's RWoM class and progression. The editor stays bound to the pawn named in its header. -->
-  <!-- Contexte: Infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorOpenTip>Modifie la classe RWoM et la progression de cette personne. L'éditeur reste lié à la personne nommée dans son en-tête.</TM_EditorOpenTip>
 
   <!-- EN: DEV: Grimoire editor -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_EditorDev>DEV : éditeur de grimoire</TM_EditorDev>
 
   <!-- EN: No class -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorNoClass>Aucune classe</TM_EditorNoClass>
 
   <!-- EN: Class and progression -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorClassTab>Classe et progression</TM_EditorClassTab>
 
   <!-- EN: Levels and points -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorProgressTab>Niveaux et points</TM_EditorProgressTab>
 
   <!-- EN: Spells and techniques -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorSkillsTab>Sorts et techniques</TM_EditorSkillsTab>
 
   <!-- EN: Magic level -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorMagicLevel>Niveau de magie</TM_EditorMagicLevel>
 
   <!-- EN: Might level -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorMightLevel>Niveau de combat</TM_EditorMightLevel>
 
   <!-- EN: Learned skills: {0} -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Conserver tels quels : {0} -->
   <TM_EditorLearnedCount>Compétences apprises : {0}</TM_EditorLearnedCount>
 
   <!-- EN: Counts distinct learned spell and technique families, including passives. Higher tiers and repeated entries do not count as extra skills. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorCountTip>Compte les familles distinctes de sorts et de techniques apprises, passives comprises. Les rangs supérieurs et les doublons ne comptent pas.</TM_EditorCountTip>
 
   <!-- EN: The current RWoM class, base vocation and progression rank. Mage, Warrior and Warrior-Mage are base branches; they do not grant a specialization or free levels. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorClassTip>Classe RWoM actuelle, vocation de base et rang de progression. Mage, guerrier et guerrier-mage sont des branches de base ; elles ne donnent ni spécialisation ni niveaux gratuits.</TM_EditorClassTip>
 
   <!-- EN: Beta class progression -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorBeta>Progression de classe (bêta)</TM_EditorBeta>
 
   <!-- EN: Choose the progression system for the next class assignment. Beta must be enabled in RWoM settings. Changing this checkbox alone does not alter the pawn. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorModeTip>Choisit le système de progression pour la prochaine classe attribuée. La bêta doit être activée dans les options de RWoM. Cocher cette case ne change rien en soi.</TM_EditorModeTip>
 
   <!-- EN: Filter classes by name or internal identifier. Select an entry, then apply the class change. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorSearchClassTip>Filtre les classes par nom ou identifiant interne. Choisissez une entrée, puis appliquez le changement.</TM_EditorSearchClassTip>
 
   <!-- EN: Search spells and techniques by name. Hover over a card to read the ability description. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorSearchSkillTip>Cherche les sorts et techniques par nom. Survolez une carte pour lire la description.</TM_EditorSearchSkillTip>
 
   <!-- EN: Changing class resets skill investments. Review the reset rules before applying. -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorClassResetHint>Changer de classe réinitialise les compétences investies. Consultez les règles avant d'appliquer.</TM_EditorClassResetHint>
 
   <!-- EN: Classic class changes reset experience, levels and upgrades. Beta changes retain experience and levels only in shared magic/might branches, resetting upgrades and recalculating free points. A new branch starts at zero. Independently learned scroll spells are retained. Spirit transformations and gene-owned classes require their own supported actions. Changing class discards unapplied drafts in all editor sections. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorClassResetTip>Le changement de classe classique réinitialise l'expérience, les niveaux et les améliorations. Celui de la bêta ne garde l'expérience et les niveaux que dans les branches magie/combat communes, réinitialise les améliorations et recalcule les points libres. Une nouvelle branche part de zéro. Les sorts appris par parchemin sont gardés. Les transformations en esprit et les classes données par un gène ont leurs propres actions. Changer de classe abandonne les modifications non appliquées de toutes les sections.</TM_EditorClassResetTip>
 
   <!-- EN: Apply class change -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorApplyClass>Appliquer le changement</TM_EditorApplyClass>
 
   <!-- EN: Total experience -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorXP>Expérience totale</TM_EditorXP>
 
   <!-- EN: Unspent points -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorPoints>Points non dépensés</TM_EditorPoints>
 
   <!-- EN: Set the level within this class's supported limit. Total experience is adjusted to the selected level's interval when necessary. Free points are edited separately. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorLevelTip>Fixe le niveau dans la limite de cette classe. L'expérience totale est ajustée au besoin à l'intervalle du niveau choisi. Les points libres se modifient à part.</TM_EditorLevelTip>
 
   <!-- EN: Total accumulated experience. On application it is limited to the selected level's interval so the next game tick does not undo the chosen level. No learning items or resources are consumed. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorXPTip>Expérience totale accumulée. À l'application, elle est limitée à l'intervalle du niveau choisi pour que le jeu ne l'annule pas. Aucun objet d'apprentissage ni aucune ressource n'est consommé.</TM_EditorXPTip>
 
   <!-- EN: Unspent upgrade points. Changing this value does not buy or remove any skill upgrades. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorPointsTip>Points d'amélioration non dépensés. Changer cette valeur n'achète ni ne retire aucune amélioration.</TM_EditorPointsTip>
 
   <!-- EN: Apply changes -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorApply>Appliquer</TM_EditorApply>
 
   <!-- EN: Discard and reload -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorDiscard>Abandonner et recharger</TM_EditorDiscard>
 
   <!-- EN: Changes applied. -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorApplied>Modifications appliquées.</TM_EditorApplied>
 
   <!-- EN: Edits stay in the draft until applied. Closing discards unapplied changes. -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorDraftHint>Les modifications restent en brouillon jusqu'à leur application. Fermer les abandonne.</TM_EditorDraftHint>
 
   <!-- EN: Another pawn's grimoire editor is open. Discard its unapplied changes and open the selected pawn? -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorDiscardSwitch>L'éditeur de grimoire d'un autre personnage est ouvert. Abandonner ses modifications non appliquées et ouvrir le personnage choisi ?</TM_EditorDiscardSwitch>
 
   <!-- EN: This pawn cannot be edited now. Finish any active transformation or possession first. -->
   <TM_EditorUnavailable>Ce personnage n'est pas modifiable pour l'instant. Terminez d'abord toute transformation ou possession en cours.</TM_EditorUnavailable>
 
   <!-- EN: The pawn's progression changed while this draft was open. Reload its current values before applying. -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorStale>La progression du personnage a changé pendant l'édition. Rechargez ses valeurs actuelles avant d'appliquer.</TM_EditorStale>
 
   <!-- EN: A value is outside its supported range. Levels and points cannot be negative. -->
   <TM_EditorRange>Une valeur est hors limites. Les niveaux et points ne peuvent pas être négatifs.</TM_EditorRange>
 
   <!-- EN: Assign a matching magic or might class before editing this progression branch. -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorMissingBranch>Attribuez une classe de magie ou de combat correspondante avant de modifier cette branche.</TM_EditorMissingBranch>
 
   <!-- EN: Enable beta progression in RWoM settings before assigning a beta class. -->
@@ -143,146 +123,127 @@
   <TM_EditorUnsupportedClass>L'éditeur ne peut pas attribuer cette classe ou transformation.</TM_EditorUnsupportedClass>
 
   <!-- EN: Learned -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Auto (mémoire de traduction, autre mod : lazyfridaystudio.uirethemed.inspectortabs) : à relire -->
   <TM_EditorSkillLearned>Appris</TM_EditorSkillLearned>
 
   <!-- EN: Grant or forget this skill when you apply. Forgetting resets its tier and upgrades. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorSkillLearnedTip>Accorde ou fait oublier cette compétence à l'application. L'oubli réinitialise son rang et ses améliorations.</TM_EditorSkillLearnedTip>
 
   <!-- EN: Advanced editing -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorAdvanced>Édition avancée</TM_EditorAdvanced>
 
   <!-- EN: Bypass class learning-stage requirements. A matching magic or might branch is still required. This does not enable developer mode. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorAdvancedTip>Ignore les étapes d'apprentissage de la classe. Une branche de magie ou de combat correspondante reste nécessaire. N'active pas le mode développeur.</TM_EditorAdvancedTip>
 
   <!-- EN: Skill tier -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorSkillTier>Rang de la compétence</TM_EditorSkillTier>
 
   <!-- EN: Select the ability variant within this skill family. Zero is the first tier; the existing cooldown is preserved. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorSkillTierTip>Choisit la variante de capacité dans cette famille. Zéro est le premier rang ; le temps de recharge en cours est conservé.</TM_EditorSkillTierTip>
 
   <!-- EN: Power -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
   <TM_EditorSkillPower>Puissance</TM_EditorSkillPower>
 
   <!-- EN: Efficiency -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Auto (mémoire de traduction, autre mod : mrhydralisk.voeadditionaloutposts) : à relire -->
   <TM_EditorSkillEfficiency>Efficacité</TM_EditorSkillEfficiency>
 
   <!-- EN: Versatility -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorSkillVersatility>Polyvalence</TM_EditorSkillVersatility>
 
   <!-- EN: Set the upgrade rank within the skill's supported range. A maximum of zero means this upgrade is unavailable. Editor changes do not spend or refund skill points. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorSkillRankTip>Fixe le rang d'amélioration dans les limites de la compétence. Un maximum de zéro signifie que l'amélioration est indisponible. L'éditeur ne dépense ni ne rembourse de points.</TM_EditorSkillRankTip>
 
   <!-- EN: Autocast preference -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorSkillAutocast>Usage automatique</TM_EditorSkillAutocast>
 
   <!-- EN: Save the autocast preference for this skill. Only abilities with autocast support can use it. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorSkillAutocastTip>Enregistre la préférence d'usage automatique de cette compétence. Seules les capacités compatibles peuvent s'en servir.</TM_EditorSkillAutocastTip>
 
   <!-- EN: Apply this skill's pending edits to the pawn, grimoire and ability buttons. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorSkillApplyTip>Applique les modifications en attente de cette compétence au personnage, au grimoire et aux boutons.</TM_EditorSkillApplyTip>
 
   <!-- EN: Back to skills -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorSkillBack>Retour aux compétences</TM_EditorSkillBack>
 
   <!-- EN: Return to the list and discard unapplied changes to this skill. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorSkillBackTip>Revient à la liste et abandonne les modifications non appliquées de cette compétence.</TM_EditorSkillBackTip>
 
   <!-- EN: This skill is locked by the current class progression. -->
   <TM_EditorSkillLocked>La progression de classe actuelle verrouille cette compétence.</TM_EditorSkillLocked>
 
   <!-- EN: Global upgrades -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorGlobalTab>Améliorations globales</TM_EditorGlobalTab>
 
   <!-- EN: Apply all pending global upgrades. Skill points are not spent or refunded. Current mana and stamina are not refilled. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorGlobalApplyTip>Applique toutes les améliorations globales en attente. Aucun point n'est dépensé ni remboursé. Le mana et l'endurance actuels ne sont pas remplis.</TM_EditorGlobalApplyTip>
 
   <!-- EN: Discard pending global upgrades and reload the pawn's current values. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorGlobalDiscardTip>Abandonne les améliorations globales en attente et recharge les valeurs actuelles.</TM_EditorGlobalDiscardTip>
 
   <!-- EN: Resources -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Auto (mémoire de traduction, autre mod : wcb.landingzone) : à relire -->
   <TM_EditorResourceTab>Ressources</TM_EditorResourceTab>
 
   <!-- EN: Mana -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorMana>Mana</TM_EditorMana>
 
   <!-- EN: Stamina -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorStamina>Endurance</TM_EditorStamina>
 
   <!-- EN: Fill -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Auto (mémoire de traduction, autre mod : mlie.kvimpassablemapmaker) : à relire -->
   <TM_EditorFill>Remplir</TM_EditorFill>
 
   <!-- EN: Edit the current resource amount in the same units as the grimoire (100 = one base pool). Fill stages the current normal maximum; press Apply to commit. Existing overcharged mana is preserved if left unchanged. This does not change the maximum or regeneration. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorResourceTip>Modifie la quantité actuelle dans les unités du grimoire (100 = une réserve de base). Remplir prépare le maximum normal ; cliquez sur Appliquer pour valider. Un mana en surcharge est conservé s'il n'est pas modifié. Ne change ni le maximum ni la régénération.</TM_EditorResourceTip>
 
   <!-- EN: Discard pending resource edits and read the pawn's current amounts. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorResourceDiscardTip>Abandonne les modifications de ressources en attente et relit les quantités actuelles.</TM_EditorResourceDiscardTip>
 
   <!-- EN: This pawn has no mana or stamina need yet. Assign a class and let RWoM initialize its resources first. -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorMissingResources>Ce personnage n'a pas encore de mana ni d'endurance. Attribuez une classe et laissez RWoM initialiser ses ressources.</TM_EditorMissingResources>
 
   <!-- EN: Reset RWoM ability cooldowns on Apply -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorResetCooldowns>Réinitialiser les temps de recharge RWoM à l'application</TM_EditorResetCooldowns>
 
   <!-- EN: Clear current and saved RWoM magic and might cooldowns. Learned skills and their upgrades remain unchanged. Takes effect only when you press Apply. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorResetCooldownsTip>Efface les temps de recharge actuels et enregistrés de la magie et du combat de RWoM. Les compétences et leurs améliorations ne changent pas. Prend effet seulement avec Appliquer.</TM_EditorResetCooldownsTip>
 
   <!-- EN: This stage requires a dedicated advancement or transformation action. -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorStageSeparateAction>Cette étape exige une action d'avancement ou de transformation dédiée.</TM_EditorStageSeparateAction>
 
   <!-- EN: Complete this stage's trial first, or explicitly use advanced editing to bypass it. -->
   <TM_EditorTrialRequired>Accomplissez d'abord l'épreuve de cette étape, ou utilisez l'édition avancée pour l'ignorer.</TM_EditorTrialRequired>
 
   <!-- EN: Class stages -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorStages>Étapes de classe</TM_EditorStages>
 
   <!-- EN: Inspect beta disciplines, their current stage and recorded trials. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorStagesTip>Consulte les disciplines bêta, leur étape actuelle et les épreuves enregistrées.</TM_EditorStagesTip>
 
   <!-- EN: No beta discipline has been chosen. Select a class first. -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorNoDiscipline>Aucune discipline bêta choisie. Choisissez d'abord une classe.</TM_EditorNoDiscipline>
 
   <!-- EN: Advance one stage -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorAdvanceStage>Avancer d'une étape</TM_EditorAdvanceStage>
 
   <!-- EN: Advance this magic discipline to Adept or Master and grant its stage skills without consuming a book, XP or points. Normal editing requires the trial; advanced editing also marks it complete. This action applies immediately after confirmation. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorStageAdvanceTip>Fait passer cette discipline de magie au rang d'adepte ou de maître et accorde ses compétences sans consommer de livre, d'expérience ni de points. L'édition normale exige l'épreuve ; l'édition avancée la marque aussi comme accomplie. S'applique dès la confirmation.</TM_EditorStageAdvanceTip>
 
   <!-- EN: Foundation -->
@@ -300,19 +261,17 @@
   <TM_EditorStageAscended>Transcendé</TM_EditorStageAscended>
 
   <!-- EN: Grant ascension -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorAscend>Accorder l'ascension</TM_EditorAscend>
 
   <!-- EN: Grant this discipline's ascended stage and ultimate ability without consuming a ritual offering. Advanced mode also records the ascension trial. Only one eligible magic discipline may ascend. This grants the ability; it does not cast it or transform the pawn into a lich. Applies after confirmation. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorAscendTip>Accorde le rang transcendé de cette discipline et sa capacité ultime sans consommer d'offrande. Le mode avancé enregistre aussi l'épreuve d'ascension. Une seule discipline de magie peut faire l'ascension. Accorde la capacité sans la lancer ni transformer le personnage en liche. S'applique après confirmation.</TM_EditorAscendTip>
 
   <!-- EN: Choose advancement -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorMartialChoose>Choisir l'avancement</TM_EditorMartialChoose>
 
   <!-- EN: Choose the next warrior stage and its specialization through the class's normal grant logic. Advanced mode can complete the trial. Level 30 is still required for ascension; edit the level separately if needed. XP and skill points are preserved. Applies after confirmation. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorMartialTip>Choisit la prochaine étape du guerrier et sa spécialisation selon les règles normales de la classe. Le mode avancé peut valider l'épreuve. Le niveau 30 reste exigé pour l'ascension ; modifiez-le à part au besoin. L'expérience et les points sont conservés. S'applique après confirmation.</TM_EditorMartialTip>
 
   <!-- EN: Warrior level 30 is required for this advancement. Change it in Levels and points if desired. -->
@@ -328,16 +287,15 @@
   <TM_EditorCoverAlly>Couvrir un allié</TM_EditorCoverAlly>
 
   <!-- EN: Choose the super soldier's weapon school. This grants its specialization without changing level, experience or progression stage. The school is chosen once for this discipline. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorSchoolTip>Choisit l'école d'arme du super-soldat. Accorde sa spécialisation sans changer le niveau, l'expérience ni l'étape. L'école ne se choisit qu'une fois pour cette discipline.</TM_EditorSchoolTip>
 
   <!-- EN: Not learned -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Auto (mémoire de traduction, autre mod : lazyfridaystudio.uirethemed.inspectortabs) : à relire -->
   <TM_EditorSkillUnlearned>Non appris</TM_EditorSkillUnlearned>
 
   <!-- EN: Forgetting this spell also cancels the current time mark and discards its saved destination, health and needs snapshot. Your pawn's current health and needs are not changed. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorRecallForgetTip>Oublier ce sort annule aussi la marque temporelle en cours et efface la destination, la santé et les besoins enregistrés. La santé et les besoins actuels ne changent pas.</TM_EditorRecallForgetTip>
 
   <!-- EN: The ability could not be updated. The editor restored the previous skill data and ability commands; your draft remains open. -->
@@ -347,57 +305,47 @@
   <TM_EditorStageFailed>Les capacités de l'étape n'ont pas pu être accordées. L'étape, les épreuves et les compétences précédentes ont été rétablies. Vous pouvez réessayer.</TM_EditorStageFailed>
 
   <!-- EN: Apply the levels, experience and available points in this section. Pending edits in other tabs are kept. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorProgressApplyTip>Applique les niveaux, l'expérience et les points de cette section. Les modifications des autres onglets sont gardées.</TM_EditorProgressApplyTip>
 
   <!-- EN: Discard pending levels, experience and points in this section and reload the pawn's current values. Pending edits in other tabs are kept. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorProgressDiscardTip>Abandonne les modifications de niveaux, d'expérience et de points de cette section et recharge les valeurs actuelles. Celles des autres onglets sont gardées.</TM_EditorProgressDiscardTip>
 
   <!-- EN: Close the editor and discard all unapplied changes. Changes already applied remain on the pawn. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <TM_EditorCloseTip>Ferme l'éditeur et abandonne toutes les modifications non appliquées. Celles déjà appliquées restent.</TM_EditorCloseTip>
 
   <!-- EN: Lineage -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorLineage>Lignée</TM_EditorLineage>
 
   <!-- EN: Magic generation -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorLineageMagic>Génération de magie</TM_EditorLineageMagic>
 
   <!-- EN: Martial generation -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorLineageMight>Génération de combat</TM_EditorLineageMight>
 
   <!-- EN: Back to levels -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorLineageBack>Retour aux niveaux</TM_EditorLineageBack>
 
   <!-- EN: Enter each generation separately. Use 0 to clear inherited lineage, then click Apply. -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorLineageHint>Saisissez chaque génération à part. 0 efface la lignée héritée ; cliquez ensuite sur Appliquer.</TM_EditorLineageHint>
 
   <!-- EN: Clear -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
   <TM_EditorLineageClear>Effacer</TM_EditorLineageClear>
 
   <!-- EN: Enter a non-negative whole number. -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorLineageInvalid>Saisissez un nombre entier positif ou nul.</TM_EditorLineageInvalid>
 
   <!-- EN: No inherited lineage. -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_EditorLineageNone>Aucune lignée héritée.</TM_EditorLineageNone>
 
   <!-- EN: Generation {0}. Ability damage +{1}. Resource recovery +{2}. -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <TM_EditorLineageActivePreview>Génération {0}. Dégâts des capacités +{1}. Récupération des ressources +{2}.</TM_EditorLineageActivePreview>
 
   <!-- EN: Generation {0} (dormant). When active, ability damage +{1} and resource recovery +{2}. -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <TM_EditorLineageDormantPreview>Génération {0} (dormante). Une fois active : dégâts des capacités +{1}, récupération des ressources +{2}.</TM_EditorLineageDormantPreview>
 

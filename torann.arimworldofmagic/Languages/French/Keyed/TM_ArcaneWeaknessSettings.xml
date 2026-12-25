@@ -2,44 +2,40 @@
 <LanguageData>
 
   <!-- EN: Enable Arcane Weakness from daily mana overexertion -->
-  <!-- Contexte: utilisé dans : options du mod -->
   <TM_EnableArcaneWeakness>Activer la faiblesse arcanique due à l'excès de mana dépensé par jour</TM_EnableArcaneWeakness>
 
   <!-- EN: When enabled, mages can safely spend up to the daily mana threshold over a rolling 24-hour period before accumulating Arcane Weakness. Unchecking disables Arcane Weakness buildup and clears any existing Arcane Weakness on standard mages. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <!-- Contexte: Description / infobulle -->
   <TM_EnableArcaneWeaknessDesc>Activé, les mages peuvent dépenser sans risque jusqu'au seuil quotidien de mana sur 24 heures glissantes avant d'accumuler de la faiblesse arcanique. Décocher cette option supprime cette accumulation et retire la faiblesse arcanique déjà présente chez les mages ordinaires.</TM_EnableArcaneWeaknessDesc>
 
   <!-- EN: Daily safe mana expenditure before Arcane Weakness: -->
-  <!-- Contexte: utilisé dans : options du mod -->
   <TM_ArcaneWeaknessDailyLimit>Mana dépensable par jour sans faiblesse arcanique :</TM_ArcaneWeaknessDailyLimit>
 
   <!-- EN: Amount of mana a mage can spend over one in-game day (rolling 24 hours) without incurring any Arcane Weakness. Default: 300. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <!-- Contexte: Description / infobulle -->
   <TM_ArcaneWeaknessDailyLimitDesc>Quantité de mana qu'un mage peut dépenser en un jour de jeu (24 heures glissantes) sans subir de faiblesse arcanique. Par défaut : 300.</TM_ArcaneWeaknessDailyLimitDesc>
 
   <!-- EN: Daily mana expenditure: {0} / {1} (Arcane Weakness threshold) -->
-  <!-- Contexte: Infobulle | utilisé dans : infobulle -->
+  <!-- Contexte: Infobulle -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_DailyManaStrainTooltipLine>Mana dépensé aujourd'hui : {0} / {1} (seuil de faiblesse arcanique)</TM_DailyManaStrainTooltipLine>
 
   <!-- EN: Respect daily Arcane Weakness mana limit for autocast -->
-  <!-- Contexte: utilisé dans : options du mod -->
   <TM_AutocastRespectDailyManaLimit>Le lancement automatique respecte la limite quotidienne de mana</TM_AutocastRespectDailyManaLimit>
 
   <!-- EN: Prevents automatic casting (such as Blink, Mentor Magic, Spell Mending, or addon training spells) from pushing a mage past their daily safe mana limit into Arcane Weakness. Drafted combat autocast can still spend the reserved buffer up to the safe limit, while manual casting remains unrestricted. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <!-- Contexte: Description / infobulle -->
   <TM_AutocastRespectDailyManaLimitDesc>Empêche le lancement automatique (clignement, enseigner la magie, réparation magique ou sorts d'entraînement d'extensions) de pousser un mage au-delà de sa limite quotidienne et vers la faiblesse arcanique. Mobilisé, il peut encore puiser dans la réserve jusqu'à la limite ; le lancement manuel reste libre.</TM_AutocastRespectDailyManaLimitDesc>
 
   <!-- EN: Autocast daily safe mana reserve (saved for combat / manual casts): -->
-  <!-- Contexte: utilisé dans : options du mod -->
   <TM_AutocastDailyManaReserve>Réserve quotidienne de mana du lancement automatique (gardée pour le combat et les sorts manuels) :</TM_AutocastDailyManaReserve>
 
   <!-- EN: Amount of safe daily mana kept in reserve when undrafted. Routine undrafted autocasts pause once rolling daily mana expenditure would enter this reserve, preserving safe mana for emergencies and drafted combat. Set to 0 to let undrafted autocast use up to 100% of the safe daily limit. Default: 60. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <!-- Contexte: Description / infobulle -->
   <TM_AutocastDailyManaReserveDesc>Quantité de mana quotidien gardée en réserve lorsque le mage n'est pas mobilisé. Les lancements automatiques de routine s'arrêtent lorsque la dépense quotidienne entamerait cette réserve, afin de la garder pour les urgences et le combat. Réglez sur 0 pour autoriser jusqu'à 100 % de la limite quotidienne. Par défaut : 60.</TM_AutocastDailyManaReserveDesc>
 
   <!-- EN: Undrafted autocast daily cap: {0} / {1} ({2} reserved) -->
-  <!-- Contexte: Infobulle | utilisé dans : infobulle -->
+  <!-- Contexte: Infobulle -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <TM_DailyManaAutocastCapTooltipLine>Plafond quotidien du lancement automatique hors mobilisation : {0} / {1} ({2} en réserve)</TM_DailyManaAutocastCapTooltipLine>
 

@@ -1,6 +1,6 @@
 ﻿Mod : Progression: Attire [ferny.progressionattire]  — version jeu 1.7
-Entrées defs : 212, Keyed : 0
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Medieval Overhaul, Vanilla Factions Expanded - Medieval 2, Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Tribals, Vanilla Factions Expanded - Empire, Vanilla Factions Expanded - Pirates, Vanilla Factions Expanded - Settlers, Vanilla Apparel Expanded, Vanilla Armour Expanded, Vanilla Quests Expanded - The Generator, Vanilla Quests Expanded - Cryptoforge, Vanilla Quests Expanded - Ancients, Vanilla Quests Expanded - Deadlife, Vanilla Races Expanded - Fungoid, Vanilla Gravship Expanded - Chapter 1, Vanilla Anomaly Expanded - Insanity, Vanilla Psycasts Expanded, Vanilla Genetics Expanded, Vanilla Ideology Expanded - Hats and Rags, Vanilla Furniture Expanded - Art, Det's Xenotypes - Boglegs, Det's Xenotypes - Half-foot, Det's Xenotypes - Brawnum, Det's Xenotypes - Venators, Det's Xenotypes - Avaloi, Spacer Arsenal, Alpha Genes, Altered Carbon 2: ReSleeved, [TW1.6]幻彩林地 Rainbow forest, Gravship Captain Set, Roo's Painting Expansion, Prisoner Jumpsuits, Stylized Slave Collars and Headgears, Ancient urban ruins, T's Samurai Faction, Biomes! Fossils, Roo's Satyr and Faun Xenotypes Expanded, More Hunter Drones, Ushankas Biological Warfare, Cat's Boots and Gloves, River's Tribal Shoes, Bread Mo's Valentine's Day apparel, Ponpeco Accessories, Dresses in the Rim, Ancient amorphous threat, Decorations and dishes at Gorgeous banquet, ReSplice: Charmweavers, Imperial Attires, Divine Order, River's Tribal Mittens, Progression: Furniture
+Entrées defs : 217, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Medieval Overhaul, Medieval Overhaul: House Roxmont, Vanilla Factions Expanded - Medieval 2, Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Tribals, Vanilla Factions Expanded - Empire, Vanilla Factions Expanded - Pirates, Vanilla Factions Expanded - Settlers, Vanilla Apparel Expanded, Vanilla Armour Expanded, Vanilla Quests Expanded - The Generator, Vanilla Quests Expanded - Cryptoforge, Vanilla Quests Expanded - Ancients, Vanilla Quests Expanded - Deadlife, Vanilla Races Expanded - Fungoid, Vanilla Gravship Expanded - Chapter 1, Vanilla Anomaly Expanded - Insanity, Vanilla Psycasts Expanded, Vanilla Genetics Expanded, Vanilla Ideology Expanded - Hats and Rags, Vanilla Furniture Expanded - Art, Det's Xenotypes - Boglegs, Det's Xenotypes - Half-foot, Det's Xenotypes - Brawnum, Det's Xenotypes - Venators, Det's Xenotypes - Avaloi, Alpha Genes, Altered Carbon 2: ReSleeved, [TW1.6]幻彩林地 Rainbow forest, Gravship Captain Set, Roo's Painting Expansion, Prisoner Jumpsuits, Stylized Slave Collars and Headgears, Ancient urban ruins, T's Samurai Faction, Biomes! Fossils, Roo's Satyr and Faun Xenotypes Expanded, More Hunter Drones, Ushankas Biological Warfare, Cat's Boots and Gloves, River's Tribal Shoes, Bread Mo's Valentine's Day apparel, Ponpeco Accessories, Dresses in the Rim, Ancient amorphous threat, Decorations and dishes at Gorgeous banquet, ReSplice: Charmweavers, Imperial Attires, Divine Order, River's Tribal Mittens, Progression: Furniture
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 10
 Note :   touché : Alpha Mechs [sarg.alphamechs] (10 def(s), xpath : AM_MechCommanderHelm)
 Note :   touché : Slave Outfits [1.7] [usgiyi.slaveoutfits] (4 def(s), xpath : Apparel_SOU_Bandana)
@@ -12,14 +12,14 @@ Note :   touché : Medieval Coastal Outfits [gerrymon.mco] (4 def(s), xpath : MC
 Note :   touché : Vanilla Prestige Specialist Armours Reworked [prestigespecialistarmours.final] (3 def(s), xpath : Apparel_ArmorPhoenixPrestige)
 Note :   touché : ProgressionLESS: Attire [cruesoe.progressionlessattire] (2 def(s), xpath : LemonSkin_RusticClothing)
 Note :   touché : MendAndRecycle [notfood.mendandrecycle] (1 def(s), xpath : DoBillsMakeApparel)
-Note : Defs du mod : 91 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 121
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 151 entrées en plus du mod seul
+Note : Defs du mod : 91 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 126
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 156 entrées en plus du mod seul
 Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-   124  ThingDef
+   129  ThingDef
     48  ThingCategoryDef
     39  ResearchProjectDef
      1  LetterDef
@@ -102,7 +102,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   MuzzleFlash.MuzzleFlashDef (mod tot.celetech.mkiii) : type introuvable, repli sur les champs usuels
 
 == Avertissements ==
-  Mods actifs touchés par les patchs : 19, seuls les 10 plus touchés sont chargés (xpath trop général ?)
+  Mods actifs touchés par les patchs : 20, seuls les 10 plus touchés sont chargés (xpath trop général ?)
   ParentName introuvable : DBHMosaicBase (def TerrainDef/DankPyon_DBHMosaicClay)
   ParentName introuvable : BasedWaterTower (def ThingDef/EEG_WaterTowerS)
   ParentName introuvable : BasedWaterWell (def ThingDef/EGG_AdvancedWell)

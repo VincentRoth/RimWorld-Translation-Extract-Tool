@@ -2,54 +2,49 @@
 <LanguageData>
 
   <!-- EN: Stored mana: {0} / {1} -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_ReservoirCharge>Mana stocké : {0} / {1}</TM_ReservoirCharge>
 
   <!-- EN: Personal mana reserve: {0} -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
   <!-- Conserver tels quels : {0} -->
   <TM_ReservoirReserve>Réserve de mana personnelle : {0}</TM_ReservoirReserve>
 
   <!-- EN: Convert magofuel -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_ReservoirConvert>Convertir le magofuel</TM_ReservoirConvert>
 
   <!-- EN: Convert up to {0} stored mana from magofuel. Fuel is consumed only for accepted charge. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
   <TM_ReservoirConvertDesc>Convertit jusqu'à {0} de mana stocké à partir de magofuel. Le carburant n'est consommé que pour la charge acceptée.</TM_ReservoirConvertDesc>
 
   <!-- EN: Mana reserve: {0} -->
-  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
   <TM_ReservoirReserveLabel>Réserve de mana : {0}</TM_ReservoirReserveLabel>
 
   <!-- EN: Choose the minimum personal mana percentage a mage keeps while charging this reservoir. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_ReservoirReserveDesc>Choisissez le pourcentage minimal de mana personnel qu'un mage garde en chargeant ce réservoir.</TM_ReservoirReserveDesc>
 
   <!-- EN: Charge reservoir with mana -->
-  <!-- Contexte: utilisé dans : menu contextuel -->
   <TM_ReservoirChargeJob>Charger le réservoir en mana</TM_ReservoirChargeJob>
 
   <!-- EN: Requires an available allied mage with mana above the personal reserve. -->
-  <!-- Contexte: utilisé dans : menu contextuel -->
   <TM_ReservoirUnavailable>Nécessite un mage allié disponible dont le mana dépasse la réserve personnelle.</TM_ReservoirUnavailable>
 
   <!-- EN: Protected magofuel: {0} -->
-  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~32 car. (EN: 23) max=32 -->
   <TM_ReservoirFuelReserveLabel>Magofuel protégé : {0}</TM_ReservoirFuelReserveLabel>
 
   <!-- EN: Protect a fixed quantity of fuel from ordinary consumers, conversion and rituals. Flight and life support may spend it. Life support can empty this reserve, so it does not guarantee a return trip. Mana produced by permitted life-support conversion is shared normally. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_ReservoirFuelReserveDesc>Protège une quantité fixe de carburant des consommateurs ordinaires, de la conversion et des rituels. Le vol et le support de vie peuvent la dépenser. Le support de vie peut vider cette réserve : elle ne garantit donc pas le retour. Le mana produit par la conversion autorisée au support de vie est partagé normalement.</TM_ReservoirFuelReserveDesc>
 
   <!-- EN: Protected magofuel: {0}; ordinary spending: {1}\nFlight and life support can use the reserve; return fuel is not guaranteed. -->
-  <!-- Contexte: Texte d'inspection (panneau d'info du bas) | utilisé dans : texte d'inspection -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_ReservoirFuelReserveInspect>Magofuel protégé : {0} ; dépense ordinaire : {1}\nLe vol et le support de vie peuvent utiliser la réserve ; le carburant du retour n'est pas garanti.</TM_ReservoirFuelReserveInspect>
 

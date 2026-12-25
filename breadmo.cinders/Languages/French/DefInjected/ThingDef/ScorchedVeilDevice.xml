@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Scorched Veil device -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <Cinder_ScorchedVeilDevice.label>dispositif Voile calciné</Cinder_ScorchedVeilDevice.label>
+
+  <!-- EN: An active Scorched Veil active defense device. It fires interceptor rounds that exploit the reality-distorting properties of amorphous matter, intercepting all projectiles, energy beams, and explosions above the threshold. Interception threshold: {Cinder_ScorchedVeilThreshold}. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Conserver tels quels : {Cinder_ScorchedVeilThreshold} -->
+  <Cinder_ScorchedVeilDevice.description>Un dispositif de défense active Voile calciné en fonctionnement. Il tire des munitions d'interception qui exploitent la capacité de la matière amorphe à distordre la réalité, et intercepte tous les projectiles, faisceaux d'énergie et explosions au-dessus du seuil. Seuil d'interception : {Cinder_ScorchedVeilThreshold}.</Cinder_ScorchedVeilDevice.description>
+
+  <!-- EN: Scorched Veil deployment shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <Cinder_ProjScorchedVeil.label>obus de déploiement du Voile calciné</Cinder_ProjScorchedVeil.label>
+
+  <!-- EN: A Scorched Veil active defense device in transit to its deployment point. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Cinder_ProjScorchedVeil.description>Un dispositif de défense active Voile calciné en route vers son point de déploiement.</Cinder_ProjScorchedVeil.description>
+
+</LanguageData>

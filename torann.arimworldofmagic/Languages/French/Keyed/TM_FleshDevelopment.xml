@@ -30,70 +30,58 @@
   <TM_Flesh_HealthCapacity>Soif maximale : +{0} (total : {1})</TM_Flesh_HealthCapacity>
 
   <!-- EN: Flesh Development -->
-  <!-- Contexte: Titre de fenêtre ou d'en-tête | utilisé dans : onglet, fenêtre/dialogue, bouton de commande (gizmo) -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
   <TM_Flesh_Title>Développement de la chair</TM_Flesh_Title>
 
   <!-- EN: Open this raised undead's permanent flesh progression. -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_Flesh_Open>Ouvre la progression permanente de la chair de ce mort-vivant.</TM_Flesh_Open>
 
   <!-- EN: Level {0}   •   Experience {1}/{2}   •   Skill points: {3} -->
-  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : infobulle, fenêtre/dialogue -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Conserver tels quels : {0} {1} {2} {3} -->
   <!-- Limite: ~78 car. (EN: 58) max=78 -->
   <TM_Flesh_Stats>Niveau {0}   •   Expérience {1}/{2}   •   Points de compétence : {3}</TM_Flesh_Stats>
 
   <!-- EN: Experience -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Auto (mémoire de traduction, autre mod : lazyfridaystudio.uirethemed.psycasts) : à relire -->
   <TM_Flesh_Experience>Expérience</TM_Flesh_Experience>
 
   <!-- EN: Thirst: {0}/{1} -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_Flesh_Thirst>Soif : {0}/{1}</TM_Flesh_Thirst>
 
   <!-- EN: Stop this undead's Feast -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_Flesh_Stop>Arrêter le festin de ce mort-vivant</TM_Flesh_Stop>
 
   <!-- EN: Stop all owned Feasts -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_Flesh_StopAll>Arrêter tous vos festins</TM_Flesh_StopAll>
 
   <!-- EN: The owner stops Feast freely; thirst and cooldown remain. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Description / infobulle -->
   <TM_Flesh_StopDesc>Le propriétaire arrête le festin librement ; la soif et le temps de recharge restent.</TM_Flesh_StopDesc>
 
   <!-- EN: Feast rage: bites continue until 20% thirst or the owner's stop command. -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_Flesh_Rage>Rage du festin : les morsures continuent jusqu'à 20 % de soif ou l'ordre d'arrêt du propriétaire.</TM_Flesh_Rage>
 
   <!-- EN: Feast unlock requirements — maximize every skill below: -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_Flesh_Gate>Conditions du festin : portez toutes les compétences ci-dessous au maximum.</TM_Flesh_Gate>
 
   <!-- EN: Upgrade (1 point) -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_Flesh_Upgrade>Améliorer (1 point)</TM_Flesh_Upgrade>
 
   <!-- EN: Use -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
   <TM_Flesh_Use>Utiliser</TM_Flesh_Use>
 
   <!-- EN: Ready in {0} seconds -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Conserver tels quels : {0} -->
   <TM_Flesh_Cooldown>Prêt dans {0} secondes</TM_Flesh_Cooldown>
 
   <!-- EN: Ready -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_Flesh_Ready>Prêt</TM_Flesh_Ready>
 
   <!-- EN: Active: {0} seconds -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Conserver tels quels : {0} -->
   <TM_Flesh_Active>Actif : {0} secondes</TM_Flesh_Active>
 
@@ -190,17 +178,16 @@
   <TM_Flesh_MaxRank>Rang maximal</TM_Flesh_MaxRank>
 
   <!-- EN: Thirst -->
-  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.themingformodpack) : à relire -->
   <TM_Flesh_ThirstLabel>Soif</TM_Flesh_ThirstLabel>
 
   <!-- EN: Accumulated hunger: +10 per day. Eating flesh reduces Thirst. At 80%: -10% movement/work; at maximum: -20%. -->
-  <!-- Contexte: Infobulle | utilisé dans : infobulle, bouton de commande (gizmo) -->
+  <!-- Contexte: Infobulle -->
   <TM_Flesh_ThirstTip>Faim accumulée : +10 par jour. Manger de la chair réduit la soif. À 80 % : déplacement et travail -10 % ; au maximum : -20 %.</TM_Flesh_ThirstTip>
 
   <!-- EN: +1 level -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_Flesh_DebugLevelUp>+1 niveau</TM_Flesh_DebugLevelUp>
 
   <!-- EN: Combined flesh multiplier: {0} -->
@@ -229,47 +216,41 @@
   <TM_Flesh_HealthFeast>Festin en cours. Soif actuelle : {1}/{2}. La rage dure jusqu'à ce que la soif tombe à 20 % ou que le propriétaire l'arrête.</TM_Flesh_HealthFeast>
 
   <!-- EN: Undead melee attacks outside Feast have a 10% chance to become critical bites (+50% damage). Successful bites add 1% toxic buildup, reduced by toxic resistance. -->
-  <!-- Contexte: utilisé dans : infobulle -->
   <TM_Flesh_BiteRules>Hors festin, les attaques de mêlée des morts-vivants ont 10 % de chances de devenir des morsures critiques (+50 % de dégâts). Les morsures réussies ajoutent 1 % d'intoxication, réduite par la résistance toxique.</TM_Flesh_BiteRules>
 
   <!-- EN: Auto-devour corpses -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_Flesh_AutoDevour>Dévorer les cadavres (auto)</TM_Flesh_AutoDevour>
 
   <!-- EN: Automatically use Devour Flesh on eligible nearby corpses at 50% Thirst or higher. You can still order it manually when ready. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_Flesh_AutoDevourDesc>Utilise d'office « dévorer la chair » sur les cadavres proches adaptés à partir de 50 % de soif. L'ordre manuel reste possible.</TM_Flesh_AutoDevourDesc>
 
   <!-- EN: Auto-equip weapons -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_Flesh_AutoEquip>S'équiper d'armes (auto)</TM_Flesh_AutoEquip>
 
   <!-- EN: Automatically pick up and equip a suitable nearby weapon when unarmed. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_Flesh_AutoEquipDesc>À mains nues, ramasse et équipe d'office une arme proche adaptée.</TM_Flesh_AutoEquipDesc>
 
   <!-- EN: Auto-devour corpses (all) -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_Flesh_OwnerAutoDevour>Dévorer les cadavres (tous)</TM_Flesh_OwnerAutoDevour>
 
   <!-- EN: Master toggle for all raised undead controlled by this necromancer. When turned off, owned undead stop eating corpses automatically and any ongoing automatic feeding is interrupted. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_Flesh_OwnerAutoDevourDesc>Interrupteur général pour tous les morts-vivants de ce nécromancien. Désactivé, ils cessent de manger des cadavres d'eux-mêmes et tout repas automatique en cours s'interrompt.</TM_Flesh_OwnerAutoDevourDesc>
 
   <!-- EN: Protect valuable corpses -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_Flesh_ProtectValuable>Protéger les cadavres de valeur</TM_Flesh_ProtectValuable>
 
   <!-- EN: Prevent automatic Devour Flesh from consuming high-value or trophy corpses (such as Thrumbos, elephants, rare pelts, or special butcher yields), fresh animal corpses stored in colony stockpiles/freezers, and corpses marked for hauling or stripping. Manual Devour Flesh orders still work. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_Flesh_ProtectValuableDesc>Empêche « dévorer la chair » de consommer d'office les cadavres de grande valeur ou les trophées (thrumbos, éléphants, fourrures rares, produits de dépeçage spéciaux), les cadavres frais d'animaux gardés dans les réserves et congélateurs de la colonie, et ceux à transporter ou à dépouiller. Les ordres manuels fonctionnent toujours.</TM_Flesh_ProtectValuableDesc>
 
   <!-- EN: Immediately end active Feast of Flesh and interrupt ongoing automatic corpse feeding on all owned undead. Use "Auto-devour corpses (all)" to keep automatic corpse eating turned off. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_Flesh_StopAllDesc>Met fin aussitôt au festin de chair et aux repas automatiques en cours de tous vos morts-vivants. Utilisez « Dévorer les cadavres (tous) » pour les garder désactivés.</TM_Flesh_StopAllDesc>
 
   <!-- EN: No owned undead is currently in Feast of Flesh or automatically devouring a corpse. -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_Flesh_NoActiveFeast>Aucun de vos morts-vivants n'est en festin de chair ni en train de dévorer un cadavre.</TM_Flesh_NoActiveFeast>
 
   <!-- EN: Controlled undead: {0} ({1} humanoid, {2} animal; {3} feeding or in Feast) -->
@@ -286,5 +267,93 @@
   <!-- EN: Mana upkeep: {0} (net regen: {1}) — over sustainable regen by ~{2} humanoid undead (mana is draining). -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <TM_Flesh_SummaryOverload>Entretien en mana : {0} (régénération nette : {1}), dépasse la régénération de ~{2} morts-vivants humanoïdes (le mana s'épuise).</TM_Flesh_SummaryOverload>
+
+  <!-- EN: Plan levels -->
+  <TM_Flesh_PlanMode>Plan de niveaux</TM_Flesh_PlanMode>
+
+  <!-- EN: Plan levels [{0}] -->
+  <!-- Conserver tels quels : [{0}] -->
+  <TM_Flesh_PlanModeCount>Plan de niveaux [{0}]</TM_Flesh_PlanModeCount>
+
+  <!-- EN: +1 to plan -->
+  <TM_Flesh_PlanAdd>+1 au plan</TM_Flesh_PlanAdd>
+
+  <!-- EN: -1 -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillafactionsexpanded.core) : à relire -->
+  <TM_Flesh_PlanRemove>-1</TM_Flesh_PlanRemove>
+
+  <!-- EN: +{0} planned ({1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_Flesh_PlanCardBadge>+{0} prévus ({1})</TM_Flesh_PlanCardBadge>
+
+  <!-- EN: Apply now -->
+  <TM_Flesh_PlanApplyNow>Appliquer</TM_Flesh_PlanApplyNow>
+
+  <!-- EN: Apply plan to all -->
+  <TM_Flesh_PlanApplyAll>Appliquer le plan à tous</TM_Flesh_PlanApplyAll>
+
+  <!-- EN: Copy this undead's queued level plan to every raised undead owned by the same necromancer, clamping to each undead's remaining rank caps and spending any available skill points. -->
+  <!-- Contexte: Description / infobulle -->
+  <TM_Flesh_PlanApplyAllDesc>Copie le plan de niveaux de ce mort-vivant vers tous les morts-vivants réanimés par le même nécromancien, dans la limite des rangs qui restent à chacun, et dépense les points de compétence disponibles.</TM_Flesh_PlanApplyAllDesc>
+
+  <!-- EN: Level plan applied to {0} undead. -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_Flesh_PlanAppliedAll>Plan de niveaux appliqué à {0} morts-vivants.</TM_Flesh_PlanAppliedAll>
+
+  <!-- EN: Clear plan -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <TM_Flesh_PlanClear>Effacer le plan</TM_Flesh_PlanClear>
+
+  <!-- EN: Queued steps are spent automatically in order whenever this undead levels up. Feast waits until all other skills reach max rank. -->
+  <TM_Flesh_PlanHint>Les étapes prévues sont dépensées automatiquement, dans l'ordre, à chaque montée de niveau de ce mort-vivant. Le festin attend que toutes les autres compétences soient au rang maximal.</TM_Flesh_PlanHint>
+
+  <!-- EN: Plan -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <TM_Flesh_PlanRowButton>Plan</TM_Flesh_PlanRowButton>
+
+  <!-- EN: Plan [{0}] -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Conserver tels quels : [{0}] -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <TM_Flesh_PlanRowButtonCount>Plan [{0}]</TM_Flesh_PlanRowButtonCount>
+
+  <!-- EN: Copy {0}'s level plan ({1} steps) to all undead owned by this necromancer and spend any available skill points. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_Flesh_PlanBulkDesc>Copie le plan de niveaux de {0} ({1} étapes) vers tous les morts-vivants de ce nécromancien et dépense les points de compétence disponibles.</TM_Flesh_PlanBulkDesc>
+
+  <!-- EN: Corpse filter -->
+  <TM_Flesh_CorpseFilter>Filtre de cadavres</TM_Flesh_CorpseFilter>
+
+  <!-- EN: Corpse filter ● -->
+  <TM_Flesh_CorpseFilterActive>Filtre de cadavres ●</TM_Flesh_CorpseFilterActive>
+
+  <!-- EN: Auto-devour corpse filter — {0} -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <TM_Flesh_CorpseFilterTitle>Filtre de cadavres de la dévoration automatique : {0}</TM_Flesh_CorpseFilterTitle>
+
+  <!-- EN: Choose which corpses auto-devour may consume. Works on top of safety rules (colonists, prisoners, quest pawns, stockpiles/designations, and Protect valuable corpses still block auto-devour). Manual Devour Flesh orders ignore this filter. -->
+  <!-- Contexte: Description / infobulle -->
+  <TM_Flesh_CorpseFilterDesc>Choisissez les cadavres que la dévoration automatique peut consommer. Ce filtre s'ajoute aux règles de sécurité : les colons, prisonniers, personnes liées à une quête, zones de stockage, désignations et l'option de protection des cadavres de valeur bloquent toujours la dévoration automatique. Les ordres manuels de dévorer la chair ignorent ce filtre.</TM_Flesh_CorpseFilterDesc>
+
+  <!-- EN: Apply to all -->
+  <TM_Flesh_CorpseFilterApplyAll>Appliquer à tous</TM_Flesh_CorpseFilterApplyAll>
+
+  <!-- EN: Corpse filter applied to {0} undead. -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_Flesh_CorpseFilterAppliedAll>Filtre de cadavres appliqué à {0} morts-vivants.</TM_Flesh_CorpseFilterAppliedAll>
+
+  <!-- EN: Reset (allow all) -->
+  <TM_Flesh_CorpseFilterReset>Réinitialiser (tout autoriser)</TM_Flesh_CorpseFilterReset>
+
+  <!-- EN: Corpse filter reset to all eligible organic corpses. -->
+  <TM_Flesh_CorpseFilterResetDone>Filtre de cadavres réinitialisé : tous les cadavres organiques admissibles.</TM_Flesh_CorpseFilterResetDone>
+
+  <!-- EN: Save -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <TM_Flesh_CorpseFilterSave>Enregistrer</TM_Flesh_CorpseFilterSave>
 
 </LanguageData>

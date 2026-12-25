@@ -2,107 +2,92 @@
 <LanguageData>
 
   <!-- EN: Mod Factions Tech Level -->
-  <!-- Contexte: Option / entrée de menu | utilisé dans : fenêtre/dialogue, options du mod -->
+  <!-- Contexte: Option / entrée de menu -->
   <TM_ModFactionOptions>Niveau technologique des factions</TM_ModFactionOptions>
 
   <!-- EN: Choose the technology level for A RimWorld of Magic factions (useful for medieval runs or World Tech Level). -->
-  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <!-- Contexte: Description / infobulle -->
   <TM_ModFactionOptionsDesc>Choisissez le niveau technologique des factions d'A RimWorld of Magic (utile pour les parties médiévales ou World Tech Level).</TM_ModFactionOptionsDesc>
 
   <!-- EN: Override the technology level of A RimWorld of Magic factions. Lowering a faction below Industrial automatically adapts its firearms, flak armor, helmets, sniper classes (Sniper -> Ranger), trader stocks, and raid loot to Medieval or Neolithic gear. -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_ModFactionTechInfo>Remplace le niveau technologique des factions d'A RimWorld of Magic. Sous l'ère industrielle, leurs armes à feu, armures pare-éclats, casques, classes de tireur (tireur d'élite -&gt; rôdeur), stocks de commerçants et butins de raid deviennent médiévaux ou néolithiques.</TM_ModFactionTechInfo>
 
   <!-- EN: Default ({0}) -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Conserver tels quels : {0} -->
   <!-- Auto (mémoire de traduction, autre mod : lazyfridaystudio.uirethemed.core) : à relire -->
   <TM_ModFactionTechDefault>Par défaut ({0})</TM_ModFactionTechDefault>
 
   <!-- EN: Auto ({0}) -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Conserver tels quels : {0} -->
   <TM_ModFactionTechAutoBadge>Auto ({0})</TM_ModFactionTechAutoBadge>
 
   <!-- EN: Auto-adapt factions & gear when World Tech Level is below Industrial -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_ModFactionTechAutoWorld>Adapter les factions et l'équipement si World Tech Level est sous l'ère industrielle</TM_ModFactionTechAutoWorld>
 
   <!-- EN: When enabled, if a world tech-limiter mod (such as World Tech Level) lowers the planet below Industrial, RWoM's Industrial factions automatically step down to that era with medieval/neolithic bows, armor, Ranger stalkers, and low-tech trade goods so they still spawn naturally. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Description / infobulle -->
   <TM_ModFactionTechAutoWorldDesc>Activé, si un mod limitant la technologie (comme World Tech Level) fait passer la planète sous l'ère industrielle, les factions industrielles de RWoM s'y adaptent avec des arcs, armures, rôdeurs et marchandises médiévaux ou néolithiques, et apparaissent donc normalement.</TM_ModFactionTechAutoWorldDesc>
 
   <!-- EN: Set All Visible to Medieval -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_ModFactionTechAllMedieval>Tout passer au médiéval</TM_ModFactionTechAllMedieval>
 
   <!-- EN: Set All Visible to Neolithic -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_ModFactionTechAllNeolithic>Tout passer au néolithique</TM_ModFactionTechAllNeolithic>
 
   <!-- EN: Hidden -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_ModFactionTechHidden>Masquée</TM_ModFactionTechHidden>
 
   <!-- EN: Adjust overall Mage/Fighter frequency per faction, or click "Classes..." to set relative spawn weights for specific classes within each faction. -->
-  <!-- Contexte: Titre de fenêtre ou d'en-tête | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
   <!-- Limite: ~190 car. (EN: 144) max=190 -->
   <TM_FactionOptionsWeightsSubtitle>Réglez la fréquence des mages et combattants par faction, ou cliquez sur « Classes... » pour régler les probabilités relatives de chaque classe dans chaque faction.</TM_FactionOptionsWeightsSubtitle>
 
   <!-- EN: Show hidden factions -->
-  <!-- Contexte: Option / entrée de menu | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Option / entrée de menu -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
   <TM_FactionOptionsShowHidden>Afficher les factions cachées</TM_FactionOptionsShowHidden>
 
   <!-- EN: Classes... -->
-  <!-- Contexte: Texte de bouton - très court | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Texte de bouton - très court -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <TM_FactionClassWeightsBtn>Classes...</TM_FactionClassWeightsBtn>
 
   <!-- EN: Classes ({0}) -->
-  <!-- Contexte: Texte de bouton - très court | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Texte de bouton - très court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
   <TM_FactionClassWeightsBtnCount>Classes ({0})</TM_FactionClassWeightsBtnCount>
 
   <!-- EN: Auto-Preset Classes by Tech -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_FactionClassWeightsAutoTechAll>Préréglage des classes selon la technologie</TM_FactionClassWeightsAutoTechAll>
 
   <!-- EN: Reset Class Weights -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_FactionClassWeightsResetAll>Réinitialiser les poids des classes</TM_FactionClassWeightsResetAll>
 
   <!-- EN: Class Weights: {0} -->
-  <!-- Contexte: Titre de fenêtre ou d'en-tête | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
   <TM_FactionClassWeightsTitle>Poids des classes : {0}</TM_FactionClassWeightsTitle>
 
   <!-- EN: Adjust relative spawn weights for individual classes in this faction (0.0x = never spawns here, 1.0x = normal weight, up to 5.0x). Classes disabled globally in Class Options stay disabled. -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_FactionClassWeightsInfo>Réglez les probabilités relatives de chaque classe dans cette faction (0.0x = jamais, 1.0x = normal, jusqu'à 5.0x). Les classes désactivées dans les options de classe le restent.</TM_FactionClassWeightsInfo>
 
   <!-- EN: All 1.0x (Default) -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_FactionClassWeightsAll100>Tout à 1.0x (défaut)</TM_FactionClassWeightsAll100>
 
   <!-- EN: All 0.0x (Clear) -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_FactionClassWeightsAll0>Tout à 0.0x (vider)</TM_FactionClassWeightsAll0>
 
   <!-- EN: Tech Preset ({0}) -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Conserver tels quels : {0} -->
   <TM_FactionClassWeightsTechPreset>Préréglage technologique ({0})</TM_FactionClassWeightsTechPreset>
 
   <!-- EN: Copy -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Auto (mémoire de traduction, autre mod : kopp.chooseyourmedicine) : à relire -->
   <TM_FactionClassWeightsCopy>Copier</TM_FactionClassWeightsCopy>
 
   <!-- EN: Paste -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Auto (mémoire de traduction, autre mod : kopp.chooseyourmedicine) : à relire -->
   <TM_FactionClassWeightsPaste>Coller</TM_FactionClassWeightsPaste>
 

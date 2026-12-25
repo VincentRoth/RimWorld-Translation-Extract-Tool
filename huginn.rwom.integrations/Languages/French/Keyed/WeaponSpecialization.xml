@@ -2,101 +2,89 @@
 <LanguageData>
 
   <!-- EN: Super Soldier: weapon specializations -->
-  <!-- Contexte: Titre de fenêtre ou d'en-tête | utilisé dans : fenêtre/dialogue, options du mod -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
   <!-- Limite: ~51 car. (EN: 37) max=51 -->
   <RWOMI_WeaponTitle>Super-soldat : spécialisations d'arme</RWOMI_WeaponTitle>
 
   <!-- EN: Choose specialization compatibility for individual ranged weapons and compare definition-based enhancements. No weapon mod or Gizmo Finder is required. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : fenêtre/dialogue, options du mod -->
+  <!-- Contexte: Description / infobulle -->
   <RWOMI_WeaponSettingsDescription>Choisissez la compatibilité de chaque arme à distance avec les spécialisations et comparez les améliorations d'après les définitions. Aucun mod d'armes ni Gizmo Finder n'est nécessaire.</RWOMI_WeaponSettingsDescription>
 
   <!-- EN: Weapon compatibility and enhancement simulator -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue, options du mod -->
   <RWOMI_WeaponOpen>Compatibilité des armes et simulateur</RWOMI_WeaponOpen>
 
   <!-- EN: Open the searchable weapon catalog, category overrides and read-only enhancement simulator. Category edits save immediately to mod settings; they do not edit XML or grant skills. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue, options du mod -->
+  <!-- Contexte: Infobulle -->
   <RWOMI_WeaponOpenTip>Ouvre le catalogue d'armes avec recherche, les catégories imposées et le simulateur d'améliorations en lecture seule. Les changements de catégorie sont enregistrés aussitôt dans les options du mod ; ils ne modifient pas le XML et n'accordent aucune compétence.</RWOMI_WeaponOpenTip>
 
   <!-- EN: Choose a weapon on the left. Category overrides save immediately; school, Power and attack selection are simulation only. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Description / infobulle -->
   <RWOMI_WeaponWindowDescription>Choisissez une arme à gauche. Les catégories imposées sont enregistrées aussitôt ; l'école, la puissance et l'attaque choisies ne servent qu'à la simulation.</RWOMI_WeaponWindowDescription>
 
   <!-- EN: Close this window. Actual category changes have already been saved; simulation choices do not change pawns or items. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <RWOMI_WeaponCloseTip>Ferme cette fenêtre. Les vrais changements de catégorie sont déjà enregistrés ; les choix de simulation ne modifient ni personnes ni objets.</RWOMI_WeaponCloseTip>
 
   <!-- EN: Search weapons -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <RWOMI_WeaponSearch>Rechercher des armes</RWOMI_WeaponSearch>
 
   <!-- EN: Search by translated weapon name, internal defName, mod name or package ID. Combine with the mod filter below. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <RWOMI_WeaponSearchTip>Recherche par nom d'arme traduit, defName interne, nom de mod ou identifiant de mod (package ID). Se combine avec le filtre de mod ci-dessous.</RWOMI_WeaponSearchTip>
 
   <!-- EN: All mods -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Auto (mémoire de traduction, autre mod : nuanki.adaptivestorageglobalsettings) : à relire -->
   <RWOMI_WeaponAllMods>Tous les mods</RWOMI_WeaponAllMods>
 
   <!-- EN: Mod -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Auto (mémoire de traduction, autre mod : astryl.psycasts) : à relire -->
   <RWOMI_WeaponMod>Mod</RWOMI_WeaponMod>
 
   <!-- EN: Limit the catalog to one originating mod. All mods removes this filter without clearing your search. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <RWOMI_WeaponModTip>Limite le catalogue à un mod d'origine. « Tous les mods » retire ce filtre sans effacer votre recherche.</RWOMI_WeaponModTip>
 
   <!-- EN: Weapons found: {0} -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Conserver tels quels : {0} -->
   <RWOMI_WeaponCount>Armes trouvées : {0}</RWOMI_WeaponCount>
 
   <!-- EN: Scroll through the matching ranged weapons. Select one to view its category and forecast. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <RWOMI_WeaponListTip>Faites défiler les armes à distance correspondantes. Sélectionnez-en une pour voir sa catégorie et sa prévision.</RWOMI_WeaponListTip>
 
   <!-- EN: No matching weapons. Clear the search or choose All mods. -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <RWOMI_WeaponNoResults>Aucune arme correspondante. Effacez la recherche ou choisissez « Tous les mods ».</RWOMI_WeaponNoResults>
 
   <!-- EN: Select this definition. No item is created or equipped. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <RWOMI_WeaponSelectTip>Sélectionne cette définition. Aucun objet n'est créé ni équipé.</RWOMI_WeaponSelectTip>
 
   <!-- EN: Select a ranged weapon from the list. If the list is empty, clear the search or mod filter. -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <RWOMI_WeaponNoSelection>Sélectionnez une arme à distance dans la liste. Si la liste est vide, effacez la recherche ou le filtre de mod.</RWOMI_WeaponNoSelection>
 
   <!-- EN: Scroll to see category settings, simulation controls, all comparison rows and forecast limitations. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <RWOMI_WeaponDetailsTip>Faites défiler pour voir la catégorie, les commandes de simulation, toutes les lignes de comparaison et les limites de la prévision.</RWOMI_WeaponDetailsTip>
 
   <!-- EN: Multiplayer session: category and reset edits are locked; browsing and simulation remain available. All peers must use the same overrides before starting. These settings are not automatically synchronized. -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <RWOMI_WeaponMultiplayerLocked>Partie multijoueur : la modification et la réinitialisation des catégories sont verrouillées ; la consultation et la simulation restent disponibles. Tous les joueurs doivent avoir les mêmes catégories imposées avant de commencer. Ces réglages ne sont pas synchronisés automatiquement.</RWOMI_WeaponMultiplayerLocked>
 
   <!-- EN: Multiplayer: set identical overrides on all peers before starting a session. These settings are not automatically synchronized; category edits are locked during a session. -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <RWOMI_WeaponMultiplayerNote>Multijoueur : réglez les mêmes catégories imposées chez tous les joueurs avant de commencer une partie. Ces réglages ne sont pas synchronisés automatiquement ; les catégories sont verrouillées pendant une partie.</RWOMI_WeaponMultiplayerNote>
 
   <!-- EN: Specialization category -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <RWOMI_WeaponCategory>Catégorie de spécialisation</RWOMI_WeaponCategory>
 
   <!-- EN: Currently compatible schools: {0} -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Conserver tels quels : {0} -->
   <RWOMI_WeaponRecognized>Écoles actuellement compatibles : {0}</RWOMI_WeaponRecognized>
 
   <!-- EN: none -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
   <RWOMI_WeaponUnrecognized>aucun</RWOMI_WeaponUnrecognized>
 
   <!-- EN: Changes only this weapon's specialization compatibility and saves immediately. Auto uses the existing name/XML/wildcard rules; an explicit category is exclusive. Disabled leaves the weapon available but excludes these specialization bonuses. No school or Power rank is granted. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <RWOMI_WeaponCategoryTip>Ne change que la compatibilité de cette arme avec les spécialisations, et l'enregistre aussitôt. « Auto » suit les règles existantes (nom, XML, caractères génériques) ; une catégorie choisie est exclusive. « Désactivé » laisse l'arme disponible, mais l'exclut de ces bonus de spécialisation. Aucune école ni aucun rang de puissance n'est accordé.</RWOMI_WeaponCategoryTip>
 
   <!-- EN: Auto (existing rules) -->
@@ -132,35 +120,31 @@
   <RWOMI_WeaponCategoryTip_Shotgun>Traite cette arme exclusivement comme un fusil à pompe pour la compatibilité des spécialisations, avant les règles existantes de nom et de XML.</RWOMI_WeaponCategoryTip_Shotgun>
 
   <!-- EN: Reset selected weapon to Auto -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <RWOMI_WeaponResetSelected>Remettre l'arme choisie sur Auto</RWOMI_WeaponResetSelected>
 
   <!-- EN: Remove only the selected weapon's override and save immediately. Existing default matching is restored. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <RWOMI_WeaponResetSelectedTip>Retire seulement la catégorie imposée à l'arme choisie et enregistre aussitôt. La correspondance par défaut est rétablie.</RWOMI_WeaponResetSelectedTip>
 
   <!-- EN: Reset all weapon overrides… -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <RWOMI_WeaponResetAll>Réinitialiser toutes les armes...</RWOMI_WeaponResetAll>
 
   <!-- EN: Ask for confirmation, then remove every saved weapon override, including entries from currently absent mods. Search and simulation choices are not settings. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <RWOMI_WeaponResetAllTip>Demande confirmation, puis retire toutes les catégories imposées enregistrées, y compris celles de mods actuellement absents. La recherche et les choix de simulation ne sont pas des réglages.</RWOMI_WeaponResetAllTip>
 
   <!-- EN: Reset ALL weapon specialization overrides to Auto? This includes weapons hidden by the filters and entries from currently absent mods. Existing default matching will be restored. No skills or ranks will be changed. -->
-  <!-- Contexte: Dialogue de confirmation | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Dialogue de confirmation -->
   <RWOMI_WeaponResetAllConfirm>Remettre TOUTES les catégories de spécialisation imposées sur Auto ? Cela comprend les armes masquées par les filtres et celles de mods actuellement absents. La correspondance par défaut sera rétablie. Aucune compétence ni aucun rang ne changera.</RWOMI_WeaponResetAllConfirm>
 
   <!-- EN: Enhancement simulator -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <RWOMI_WeaponSimulator>Simulateur d'améliorations</RWOMI_WeaponSimulator>
 
   <!-- EN: Simulated school -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <RWOMI_WeaponSchool>École simulée</RWOMI_WeaponSchool>
 
   <!-- EN: Choose the school for this forecast only. A real wielder still needs the matching learned specialization and its Power rank. This does not teach or switch a pawn's school. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <RWOMI_WeaponSchoolTip>Choisissez l'école pour cette prévision seulement. Dans le jeu, la personne qui manie l'arme doit toujours avoir appris la spécialisation correspondante et son rang de puissance. Ce choix n'enseigne ni ne change l'école de personne.</RWOMI_WeaponSchoolTip>
 
   <!-- EN: Pistol specialization -->
@@ -173,29 +157,25 @@
   <RWOMI_WeaponSchool_TM_ShotgunSpec>Spécialisation : fusil à pompe</RWOMI_WeaponSchool_TM_ShotgunSpec>
 
   <!-- EN: Simulated Power: {0} / {1} -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Conserver tels quels : {0} {1} -->
   <RWOMI_WeaponPower>Puissance simulée : {0} / {1}</RWOMI_WeaponPower>
 
   <!-- EN: Slide from zero to the selected school's actual maximum Power rank. Zero has no enhancement. This is a forecast, not a change to a pawn or learned rank. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <RWOMI_WeaponPowerTip>De zéro au rang de puissance maximal réel de l'école choisie. Zéro : aucune amélioration. C'est une prévision, pas un changement de personne ni de rang appris.</RWOMI_WeaponPowerTip>
 
   <!-- EN: No ranged attack definition -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <RWOMI_WeaponNoVerb>Aucune attaque à distance définie</RWOMI_WeaponNoVerb>
 
   <!-- EN: Attack {0}: {1} -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Conserver tels quels : {0} {1} -->
   <RWOMI_WeaponVerbName>Attaque {0} : {1}</RWOMI_WeaponVerbName>
 
   <!-- EN: Select which ranged attack definition supplies the forecast. Attack numbers retain their original definition indices. Only one attack is compared at a time; no firing is simulated. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <RWOMI_WeaponVerbTip>Choisit la définition d'attaque à distance qui sert à la prévision. Les numéros d'attaque gardent leur indice d'origine. Une seule attaque est comparée à la fois ; aucun tir n'est simulé.</RWOMI_WeaponVerbTip>
 
   <!-- EN: No supported enhancement forecast is available for this selection. -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <RWOMI_WeaponReason_None>Aucune prévision d'amélioration prise en charge pour cette sélection.</RWOMI_WeaponReason_None>
 
   <!-- EN: This weapon's specialization compatibility is Disabled. These specialization bonuses do not apply; values stay unchanged. -->
@@ -208,57 +188,52 @@
   <RWOMI_WeaponReason_RankZero>La puissance est à zéro. Aucune amélioration ; les valeurs restent inchangées.</RWOMI_WeaponReason_RankZero>
 
   <!-- EN: Forecast unavailable for custom or unsupported attack mechanics. A dash means unknown, not zero bonus: actual live stat bonuses may still apply. Check the weapon mod's behavior in play. -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <RWOMI_WeaponReason_Unsupported>Prévision indisponible pour un mécanisme d'attaque personnalisé ou non pris en charge. Un tiret signifie « inconnu », pas « aucun bonus » : des bonus réels peuvent s'appliquer en jeu. Vérifiez le comportement du mod d'armes en jouant.</RWOMI_WeaponReason_Unsupported>
 
   <!-- EN: Compatible with the simulated school. Enhanced values assume a real wielder has this matching specialization learned at the selected Power rank; settings do not grant it. -->
   <RWOMI_WeaponReason_Eligible>Compatible avec l'école simulée. Les valeurs améliorées supposent qu'une personne a réellement appris cette spécialisation au rang de puissance choisi ; ces réglages ne l'accordent pas.</RWOMI_WeaponReason_Eligible>
 
   <!-- EN: Parameter -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <RWOMI_WeaponParameter>Paramètre</RWOMI_WeaponParameter>
 
   <!-- EN: Baseline -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Auto (mémoire de traduction, autre mod : ilyvion.loadingprogress) : à relire -->
   <RWOMI_WeaponBaseline>Référence</RWOMI_WeaponBaseline>
 
   <!-- EN: Enhanced -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <RWOMI_WeaponEnhanced>Amélioré</RWOMI_WeaponEnhanced>
 
   <!-- EN: Change -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Auto (mémoire de traduction, autre mod : sandy.rpgstyleinventory.avilmask.revamped) : à relire -->
   <RWOMI_WeaponDelta>Modifier</RWOMI_WeaponDelta>
 
   <!-- EN: Damage multiplier (×) -->
-  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~30 car. (EN: 21) max=30 -->
   <RWOMI_WeaponStat_Damage>Multiplicateur de dégâts (×)</RWOMI_WeaponStat_Damage>
 
   <!-- EN: Cooldown (s; lower is better) -->
-  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~40 car. (EN: 29) max=40 -->
   <RWOMI_WeaponStat_Cooldown>Délai de refroidissement (s ; plus bas = mieux)</RWOMI_WeaponStat_Cooldown>
 
   <!-- EN: Touch accuracy (%) -->
-  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
   <RWOMI_WeaponStat_Touch>Précision au contact (%)</RWOMI_WeaponStat_Touch>
 
   <!-- EN: Short accuracy (%) -->
-  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
   <RWOMI_WeaponStat_Short>Précision à courte distance (%)</RWOMI_WeaponStat_Short>
 
   <!-- EN: Medium accuracy (%) -->
-  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
   <RWOMI_WeaponStat_Medium>Précision à moyenne distance (%)</RWOMI_WeaponStat_Medium>
 
   <!-- EN: Long accuracy (%) -->
-  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
   <RWOMI_WeaponStat_Long>Précision à longue distance (%)</RWOMI_WeaponStat_Long>
 
@@ -268,7 +243,7 @@
   <RWOMI_WeaponStat_Range>Portée (cases)</RWOMI_WeaponStat_Range>
 
   <!-- EN: Warmup (s; lower is better) -->
-  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~38 car. (EN: 27) max=38 -->
   <RWOMI_WeaponStat_Warmup>Délai d'échauffement (s ; plus bas = mieux)</RWOMI_WeaponStat_Warmup>
 
@@ -279,62 +254,53 @@
   <RWOMI_WeaponStat_Burst>Tirs par rafale</RWOMI_WeaponStat_Burst>
 
   <!-- EN: Burst interval (ticks; lower is better) -->
-  <!-- Contexte: Statistique affichée avec une valeur - court | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~53 car. (EN: 39) max=53 -->
   <RWOMI_WeaponStat_Interval>Intervalle de rafale (ticks ; plus bas = mieux)</RWOMI_WeaponStat_Interval>
 
   <!-- EN: Lower is better. A negative change is a shorter delay. -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <RWOMI_WeaponLowerBetter>Plus bas = mieux. Un changement négatif correspond à un délai plus court.</RWOMI_WeaponLowerBetter>
 
   <!-- EN: Higher values mean more of this parameter. Actual combat results depend on the weapon and situation. -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <RWOMI_WeaponHigherBetter>Une valeur plus haute signifie davantage de ce paramètre. Les résultats réels au combat dépendent de l'arme et de la situation.</RWOMI_WeaponHigherBetter>
 
   <!-- EN: Definition baseline / shared-formula enhancement / enhanced minus baseline. Display values are rounded; the calculation uses the underlying values. Unknown custom forecasts show dashes, not proof that a bonus is absent. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue -->
+  <!-- Contexte: Infobulle -->
   <RWOMI_WeaponComparisonTip>Valeur de base de la définition / amélioration selon la formule commune / valeur améliorée moins valeur de base. Les valeurs affichées sont arrondies ; le calcul utilise les valeurs exactes. Les prévisions personnalisées inconnues affichent des tirets, ce qui ne prouve pas l'absence de bonus.</RWOMI_WeaponComparisonTip>
 
   <!-- EN: Time: seconds for warmup/cooldown, ticks for burst interval (60 ticks = 1 s). Range: cells. Accuracy changes: percentage points (pp). Damage is a multiplier, not projectile damage. -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <RWOMI_WeaponUnitsNote>Temps : secondes pour l'échauffement et le refroidissement, ticks pour l'intervalle de rafale (60 ticks = 1 s). Portée : cases. Écarts de précision : points de pourcentage (pp). Les dégâts sont un multiplicateur, pas les dégâts du projectile.</RWOMI_WeaponUnitsNote>
 
   <!-- EN:  pp -->
   <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <RWOMI_WeaponUnit_PercentagePoints> pp</RWOMI_WeaponUnit_PercentagePoints>
 
   <!-- EN: % -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <RWOMI_WeaponUnit_Percent>%</RWOMI_WeaponUnit_Percent>
 
   <!-- EN: × -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <!-- Auto (mémoire de traduction, autre mod : orion.cashregister) : à relire -->
   <RWOMI_WeaponUnit_Multiplier>×</RWOMI_WeaponUnit_Multiplier>
 
   <!-- EN: The calculated burst change rounds to the same whole number of shots at this rank. -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <RWOMI_WeaponRoundedBurst>À ce rang, le nombre de tirs par rafale calculé s'arrondit à la même valeur entière.</RWOMI_WeaponRoundedBurst>
 
   <!-- EN: The calculated burst-interval change rounds to the same whole number of ticks at this rank. -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <RWOMI_WeaponRoundedInterval>À ce rang, l'intervalle de rafale calculé s'arrondit au même nombre entier de ticks.</RWOMI_WeaponRoundedInterval>
 
   <!-- EN: Definition-only forecast, not a particular pawn's combat damage. It uses the same enhancement formula as live specialization, without creating or firing a weapon. Quality, material, pawn/target effects, other modifiers and third-party custom mechanics are not guaranteed by this comparison. No pawn, item, resource, random state or save data is changed by simulation. -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <RWOMI_WeaponForecast>Prévision d'après les définitions seulement, et non les dégâts d'une personne précise au combat. Elle utilise la même formule d'amélioration que la spécialisation en jeu, sans créer d'arme ni tirer. La qualité, le matériau, les effets sur la personne ou la cible, les autres modificateurs et les mécanismes propres à d'autres mods ne sont pas garantis par cette comparaison. La simulation ne modifie ni personne, ni objet, ni ressource, ni tirage aléatoire, ni sauvegarde.</RWOMI_WeaponForecast>
 
   <!-- EN: Choose how existing RWoM spell buttons are displayed. Their original names remain searchable; no ability is granted. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue, options du mod -->
+  <!-- Contexte: Infobulle -->
   <RWOMI_FinderLabelTip>Choisissez l'affichage des boutons de sort RWoM existants. Leurs noms d'origine restent accessibles à la recherche ; aucune capacité n'est accordée.</RWOMI_FinderLabelTip>
 
   <!-- EN: Allow Gizmo Finder to match the spell's translated name in addition to the original/displayed button name. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue, options du mod -->
+  <!-- Contexte: Infobulle -->
   <RWOMI_FinderSpellNamesTip>Permet à Gizmo Finder de chercher dans le nom traduit du sort, en plus du nom d'origine ou affiché du bouton.</RWOMI_FinderSpellNamesTip>
 
   <!-- EN: Allow Gizmo Finder to match the spell's internal defName, useful for identifying definitions and mods. -->
-  <!-- Contexte: Infobulle | utilisé dans : fenêtre/dialogue, options du mod -->
+  <!-- Contexte: Infobulle -->
   <RWOMI_FinderDefNamesTip>Permet à Gizmo Finder de chercher dans le defName interne du sort, utile pour identifier les définitions et les mods.</RWOMI_FinderDefNamesTip>
 
 </LanguageData>

@@ -2,27 +2,24 @@
 <LanguageData>
 
   <!-- EN: Max classes per pawn (Multi-class limit): -->
-  <!-- Contexte: utilisé dans : options du mod -->
   <TM_MaxClassesPerPawn>Classes max par personne (limite multiclasse) :</TM_MaxClassesPerPawn>
 
   <!-- EN: Maximum number of distinct magic or martial classes a single pawn can awaken (1 = single class only; default: 2, max: 6). Additional classes can be awakened via a Magic Circle ritual (at Adept stage or Level 10+) or cross-domain Gemstones of Insight. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <!-- Contexte: Description / infobulle -->
   <TM_MaxClassesPerPawnDesc>Nombre maximal de classes de magie ou de combat distinctes qu'une même personne peut éveiller (1 = classe unique ; par défaut : 2, max : 6). Les classes supplémentaires s'éveillent par un rituel du cercle magique (rang d'adepte ou niveau 10+) ou par une gemme de perspicacité de l'autre domaine.</TM_MaxClassesPerPawnDesc>
 
   <!-- EN: Ignore colony progression cap for enemy raiders -->
-  <!-- Contexte: utilisé dans : options du mod -->
   <TM_IgnoreColonyStageCapForEnemies>Ignorer le plafond de progression de la colonie pour les pillards</TM_IgnoreColonyStageCapForEnemies>
 
   <!-- EN: When enabled, newly generated non-player Class Progression 2.0 raiders can scale up to Master or Ascended based on their combat power, even if your colony has not progressed past Foundation stage. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <!-- Contexte: Description / infobulle -->
   <TM_IgnoreColonyStageCapForEnemiesDesc>Activé, les nouveaux pillards à progression de classe 2.0 peuvent atteindre le rang de maître ou transcendé selon leur puissance de combat, même si votre colonie n'a pas dépassé le rang de novice.</TM_IgnoreColonyStageCapForEnemiesDesc>
 
   <!-- EN: Allow gene-matched multi-class enemy raiders -->
-  <!-- Contexte: utilisé dans : options du mod -->
   <TM_EnemyRaidMulticlass>Autoriser les pillards multiclasses selon leurs gènes</TM_EnemyRaidMulticlass>
 
   <!-- EN: When enabled, newly generated Master and Ascended enemy raiders may awaken additional classes (respecting the max classes per pawn limit) strictly from domains unlocked by their active Biotech genes (or gift traits if Biotech is disabled). Secondary disciplines advance up to Master. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : options du mod -->
+  <!-- Contexte: Description / infobulle -->
   <TM_EnemyRaidMulticlassDesc>Activé, les nouveaux pillards maîtres et transcendés peuvent éveiller des classes supplémentaires (dans la limite par personne), seulement dans les domaines ouverts par leurs gènes Biotech actifs (ou leurs traits de don si Biotech est désactivé). Les disciplines secondaires vont jusqu'au rang de maître.</TM_EnemyRaidMulticlassDesc>
 
   <!-- EN: {0} is already awakened in this path. Perform a Multi-Class Awakening Ritual at a Magic Circle to learn an additional class. -->
@@ -68,7 +65,6 @@
   <TM_Multiclass_AwakenedMsg>{0} a éveillé une classe supplémentaire par le cercle magique : {1} !</TM_Multiclass_AwakenedMsg>
 
   <!-- EN: Multi-Class Ascension limit: 1 Ascended ultimate active; secondary disciplines progress up to Master. -->
-  <!-- Contexte: utilisé dans : fenêtre/dialogue -->
   <TM_Multiclass_AscensionCapHint>Limite d'ascension multiclasse : 1 capacité ultime active ; les disciplines secondaires vont jusqu'au rang de maître.</TM_Multiclass_AscensionCapHint>
 
 </LanguageData>

@@ -1,13 +1,14 @@
 ﻿Mod : Node Research [ferny.noderesearch]  — version jeu 1.7
 Entrées defs : 22, Keyed : 178
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Tribals, Vanilla Factions Expanded - Classical, Progression: Production, Medieval Overhaul, Altered Carbon 2: ReSleeved, Progression: Kitchen, Progression: Furniture, Progression: Arsenal, Progression: Vehicles, Progression: Attire, Progression: Education, Dubs Bad Hygiene, Progression: Water, Progression: Warrants, As above, So below II, Roo's Satyr and Faun Xenotypes Expanded
-Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 6
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Tribals, Vanilla Factions Expanded - Classical, Progression: Production, Medieval Overhaul, Altered Carbon 2: ReSleeved, Progression: Kitchen, Progression: Furniture, Progression: Arsenal, Progression: Storage, Progression: Vehicles, Progression: Attire, Progression: Education, Dubs Bad Hygiene, Progression: Water, Progression: Warrants, As above, So below II, [LFS] UI Rethemed - Core, Roo's Satyr and Faun Xenotypes Expanded
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 7
 Note :   touché : ProgressionLESS: Production [cruesoe.progressionlessproduction] (4 def(s), xpath : Ferny_ResearchBench)
 Note :   touché : ProgressionLESS: Attire [cruesoe.progressionlessattire] (2 def(s), xpath : LemonSkin_RusticClothing)
+Note :   touché : ProgressionLESS: Water [cruesoe.progressionlesswater] (2 def(s), xpath : Ferny_Latrine)
+Note :   touché : ProgressionLESS: Storage [cruesoe.progressionlessstorage] (2 def(s), xpath : Ferny_Shelves)
 Note :   touché : ProgressionLESS: Kitchen [cruesoe.progressionlesskitchen] (2 def(s), xpath : Ferny_FueledStove)
 Note :   touché : ProgressionLESS: Education [cruesoe.progressionlesseducation] (1 def(s), xpath : Ferny_NeolithicEducation)
 Note :   touché : ProgressionLESS: Furniture [cruesoe.progressionlessfurniture] (1 def(s), xpath : Ferny_Tables)
-Note :   touché : ProgressionLESS: Water [cruesoe.progressionlesswater] (1 def(s), xpath : Ferny_Latrine)
 Note : Defs du mod : 22 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 8 entrées en plus du mod seul
 Note :   aucune clé modifiée sur les defs des mods touchés
@@ -42,14 +43,16 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_EditStack
 
 == Types de def introuvables (DLL absente ?) ==
+  VFEProps.PropDef (mod ferny.progressionstorage) : type introuvable, repli sur les champs usuels
   VREAndroids.AndroidGeneDef (mod hlx.ultratechalteredcarbon) : type introuvable, repli sur les champs usuels
-  UIRethemed.Core.ModThemeDef (mod ferny.noderesearch) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
       26  ResearchClusterDef.seeds
       18  ResearchClusterDef.seedMods
        6  SubSoundDef.name
        4  GroupNodeDef.texPath
+       1  ModThemeDef.mod
+       1  ModThemeDef.icon
 
 == Avertissements ==
   ParentName introuvable : VFEArch_WoodenParquetBase (def TerrainDef/DankPyon_VFEArch_WoodenParquetDarkWood)

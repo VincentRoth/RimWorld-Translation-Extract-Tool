@@ -1,23 +1,66 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- EN: Simple meal target ({0}) -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
+  <!-- EN: Recipe: {0} -->
   <!-- Conserver tels quels : {0} -->
-  <TM_ArcaneStoveMealLimit>Objectif de repas simples ({0})</TM_ArcaneStoveMealLimit>
+  <TM_ArcaneStoveRecipe>Recette : {0}</TM_ArcaneStoveRecipe>
 
-  <!-- EN: Set the number of simple meals the stove should keep on this map. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
-  <TM_ArcaneStoveMealLimitDesc>Règle le nombre de repas simples que le fourneau doit maintenir sur cette carte.</TM_ArcaneStoveMealLimitDesc>
+  <!-- EN: Choose what the arcane stove cooks or brews automatically. Switching recipes drops any currently loaded ingredients. -->
+  <!-- Contexte: Description / infobulle -->
+  <TM_ArcaneStoveRecipeDesc>Choisissez ce que le fourneau arcanique cuisine ou brasse automatiquement. Changer de recette fait tomber les ingrédients déjà chargés.</TM_ArcaneStoveRecipeDesc>
 
-  <!-- EN: {0} simple meals -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
+  <!-- EN: Target stock ({0}) -->
   <!-- Conserver tels quels : {0} -->
-  <TM_ArcaneStoveMealCount>{0} repas simples</TM_ArcaneStoveMealCount>
+  <TM_ArcaneStoveMealLimit>Objectif de stock ({0})</TM_ArcaneStoveMealLimit>
 
-  <!-- EN: Simple meals on this map: {0}/{1} -->
-  <!-- Contexte: utilisé dans : texte d'inspection -->
+  <!-- EN: Set how many finished items of the selected recipe the stove should keep on this map. -->
+  <!-- Contexte: Description / infobulle -->
+  <TM_ArcaneStoveMealLimitDesc>Règle le nombre d'objets terminés de la recette choisie que le fourneau doit maintenir sur cette carte.</TM_ArcaneStoveMealLimitDesc>
+
+  <!-- EN: {0} items -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_ArcaneStoveMealCount>{0} objets</TM_ArcaneStoveMealCount>
+
+  <!-- EN: Unlimited -->
+  <!-- Auto (mémoire de traduction, autre mod : shunter.bettertradersguild) : à relire -->
+  <TM_ArcaneStoveUnlimited>Illimité</TM_ArcaneStoveUnlimited>
+
+  <!-- EN: Eject ingredients -->
+  <TM_ArcaneStoveEject>Retirer les ingrédients</TM_ArcaneStoveEject>
+
+  <!-- EN: Drop all ingredients currently loaded inside the arcane stove. -->
+  <!-- Contexte: Description / infobulle -->
+  <TM_ArcaneStoveEjectDesc>Dépose au sol tous les ingrédients actuellement chargés dans le fourneau arcanique.</TM_ArcaneStoveEjectDesc>
+
+  <!-- EN: {0} — stock: {1}/{2} -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <TM_ArcaneStoveInspectHeader>{0}, stock : {1}/{2}</TM_ArcaneStoveInspectHeader>
+
+  <!-- EN: Paused: target stock reached. -->
+  <TM_ArcaneStovePausedStock>En pause : objectif de stock atteint.</TM_ArcaneStovePausedStock>
+
+  <!-- EN: Simmering: {0}% ({1} left) -->
   <!-- Conserver tels quels : {0} {1} -->
-  <TM_ArcaneStoveStock>Repas simples sur cette carte : {0}/{1}</TM_ArcaneStoveStock>
+  <TM_ArcaneStoveProgress>Mijote : {0} % (reste {1})</TM_ArcaneStoveProgress>
+
+  <!-- EN: Missing: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <TM_ArcaneStoveWaitingIngredients>Manquant : {0}</TM_ArcaneStoveWaitingIngredients>
+
+  <!-- EN: Loaded: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.rimatomics) : à relire -->
+  <TM_ArcaneStoveLoaded>Chargé : {0}</TM_ArcaneStoveLoaded>
+
+  <!-- EN: Sweepable filth in {1}-cell radius: {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {1} {0} -->
+  <!-- Limite: ~53 car. (EN: 39) max=53 -->
+  <TM_EnchantedBroomStandStatus>Saletés à balayer dans un rayon de {1} cases : {0}</TM_EnchantedBroomStandStatus>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <TM_ArcaneStoveStock>Repas simples sur cette carte : {0}/{1}</TM_ArcaneStoveStock> EN: Simple meals on this map: {0}/{1} -->
 
 </LanguageData>

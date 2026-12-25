@@ -56,9 +56,24 @@
   <!-- Contexte: Infobulle -->
   <UIRethemedPsycasts_TreeViewOnTip>Affiche toutes les voies en un seul arbre autour des points du psycho-sensible.</UIRethemedPsycasts_TreeViewOnTip>
 
-  <!-- EN: Shows the paths as cards, a page for each tab. -->
+  <!-- EN: Shows the paths as cards. -->
   <!-- Contexte: Infobulle -->
-  <UIRethemedPsycasts_TreeViewOffTip>Affiche les voies en cartes, une page par onglet.</UIRethemedPsycasts_TreeViewOffTip>
+  <UIRethemedPsycasts_TreeViewOffTip>Affiche les voies en cartes.</UIRethemedPsycasts_TreeViewOffTip>
+
+  <!-- EN: Path tabs -->
+  <UIRethemedPsycasts_PathTabs>Onglets de voies</UIRethemedPsycasts_PathTabs>
+
+  <!-- EN: Splits the paths into tabs. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedPsycasts_PathTabsOnTip>Répartit les voies en onglets.</UIRethemedPsycasts_PathTabsOnTip>
+
+  <!-- EN: Puts every path together with no tabs. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedPsycasts_PathTabsOffTip>Réunit toutes les voies, sans onglets.</UIRethemedPsycasts_PathTabsOffTip>
+
+  <!-- EN: Card size -->
+  <!-- Auto (mémoire de traduction, autre mod : lazyfridaystudio.uirethemed.colonistcard) : à relire -->
+  <UIRethemedPsycasts_CardSize>Taille des cartes</UIRethemedPsycasts_CardSize>
 
   <!-- EN: Card art -->
   <UIRethemedPsycasts_CardArt>Illustration des cartes</UIRethemedPsycasts_CardArt>
@@ -370,8 +385,8 @@
   <!-- EN: Every path sits round their points in the middle. Click a gate or a psycast to go to its path. Once there, click a lit gate to unlock the path, then its psycasts in order. The buttons on this bar go to each path too. Drag to move round the tree and scroll to zoom. Click the middle to see the whole tree again. -->
   <UIRethemedPsycasts_TreeHelp>Toutes les voies entourent ses points, au milieu. Cliquez sur une porte ou un pouvoir pour aller à sa voie. Une fois là, cliquez sur une porte allumée pour débloquer la voie, puis ses pouvoirs dans l'ordre. Les boutons de cette barre mènent aussi à chaque voie. Faites glisser pour vous déplacer et tournez la molette pour zoomer. Cliquez au milieu pour revoir l'arbre entier.</UIRethemedPsycasts_TreeHelp>
 
-  <!-- EN: Each path is a set of psycasts. A point unlocks a path, then its psycasts are learned in order. -->
-  <UIRethemedPsycasts_PathsHelp>Chaque voie est un ensemble de pouvoirs psychiques. Un point débloque une voie, puis ses pouvoirs s'apprennent dans l'ordre.</UIRethemedPsycasts_PathsHelp>
+  <!-- EN: Each path is a set of psycasts. A point unlocks a path, then its psycasts are learned in order. Hold ctrl and turn the mouse wheel to size the cards. -->
+  <UIRethemedPsycasts_PathsHelp>Chaque voie est un ensemble de pouvoirs psychiques. Un point débloque une voie, puis ses pouvoirs s'apprennent dans l'ordre. Maintenez Ctrl et tournez la molette pour régler la taille des cartes.</UIRethemedPsycasts_PathsHelp>
 
   <!-- EN: The psycasts in this psyset. Drag a learned psycast here from their paths. Click one to take it out. -->
   <UIRethemedPsycasts_ContentsHelp>Les pouvoirs de cet ensemble. Faites glisser ici un pouvoir appris depuis ses voies. Cliquez sur l'un d'eux pour le retirer.</UIRethemedPsycasts_ContentsHelp>
@@ -462,6 +477,14 @@
   <!-- EN: Shows every path as one tree, each shaped after its emblem. The button on its title bar switches it too. -->
   <!-- Contexte: Infobulle -->
   <UIRethemedPsycasts_Settings_TreeViewTip>Affiche toutes les voies en un seul arbre, chacune ayant la forme de son emblème. Le bouton de sa barre de titre le change aussi.</UIRethemedPsycasts_Settings_TreeViewTip>
+
+  <!-- EN: Splits the path cards into tabs when mods add their own. Off, they're all together. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedPsycasts_Settings_PathTabsTip>Répartit les cartes de voies en onglets quand des mods ajoutent les leurs. Désactivé, elles sont toutes réunies.</UIRethemedPsycasts_Settings_PathTabsTip>
+
+  <!-- EN: Sets how big the path cards are. Ctrl and the mouse wheel over them does it too. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedPsycasts_Settings_CardSizeTip>Règle la taille des cartes de voies. Ctrl + molette au-dessus d'elles fait la même chose.</UIRethemedPsycasts_Settings_CardSizeTip>
 
   <!-- EN: Puts every path the same distance from the centre, in one circle. The button on its title bar switches it too. -->
   <!-- Contexte: Infobulle -->

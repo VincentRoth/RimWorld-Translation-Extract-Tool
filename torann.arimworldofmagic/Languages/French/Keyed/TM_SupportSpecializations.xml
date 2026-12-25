@@ -10,7 +10,6 @@
   <TM_SupportNotEnoughMana>Pas assez de mana ({0} nécessaires).</TM_SupportNotEnoughMana>
 
   <!-- EN: Not enough stamina (requires {0}). -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <!-- Conserver tels quels : {0} -->
   <TM_SupportNotEnoughStamina>Pas assez d'endurance ({0} nécessaires).</TM_SupportNotEnoughStamina>
 
@@ -19,13 +18,13 @@
   <TM_SupportNotEnoughMood>Humeur trop basse (au moins {0} % nécessaires).</TM_SupportNotEnoughMood>
 
   <!-- EN: Repertoire: {0} -->
-  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
   <TM_BardRepertoireLabel>Répertoire : {0}</TM_BardRepertoireLabel>
 
   <!-- EN: Choose the active musical motif for Entertain and Battle Hymn with zero mana cost or cooldown.\n\nCurrent motif: {0} -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
   <TM_BardRepertoireDesc>Choisissez le motif musical actif du divertissement et de l'hymne de bataille, sans coût en mana ni recharge.\n\nMotif actuel : {0}</TM_BardRepertoireDesc>
 
@@ -58,16 +57,15 @@
   <TM_BardRepertoireChanged>{0} a changé de répertoire : {1}.</TM_BardRepertoireChanged>
 
   <!-- EN: Crescendo Finale -->
-  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
   <TM_BardFinaleLabel>Crescendo final</TM_BardFinaleLabel>
 
   <!-- EN: Discharge accumulated Battle Hymn verses into a thunderous finale (20 mana, 45s cooldown): clears panic and stuns on nearby allies, grants Crescendo Resolve, and stuns nearby enemies. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_BardFinaleDesc>Libère les vers accumulés de l'hymne de bataille en un final tonitruant (20 de mana, recharge 45 s) : dissipe la panique et l'étourdissement des alliés proches, leur accorde la résolution du crescendo et étourdit les ennemis proches.</TM_BardFinaleDesc>
 
   <!-- EN: Requires active Battle Hymn or nearby allies with Battle Hymn verses. -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_BardFinaleNeedHymn>Nécessite un hymne de bataille actif ou des alliés proches portant ses vers.</TM_BardFinaleNeedHymn>
 
   <!-- EN: {0} unleashed a Crescendo Finale ({1} allies bolstered, {2} enemies stunned)! -->
@@ -75,12 +73,12 @@
   <TM_BardFinaleCast>{0} a déchaîné un crescendo final ({1} alliés galvanisés, {2} ennemis étourdis) !</TM_BardFinaleCast>
 
   <!-- EN: Diplomatic Performance -->
-  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
   <TM_BardConcertLabel>Représentation diplomatique</TM_BardConcertLabel>
 
   <!-- EN: Perform for a visiting guest/trader or a colony prisoner (25 mana, 120s cooldown). Grants Silver-Tongued Envoy (+trade & negotiation) and faction goodwill (+2..+4 once per day) with visitors, or calms prisoners and lowers recruitment resistance. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_BardConcertDesc>Joue pour un invité, un commerçant ou un prisonnier de la colonie (25 de mana, recharge 120 s). Avec les visiteurs, accorde « envoyé à la langue d'argent » (+commerce et négociation) et des relations avec la faction (+2..+4 une fois par jour) ; calme les prisonniers et réduit leur résistance au recrutement.</TM_BardConcertDesc>
 
   <!-- EN: Select a visiting guest/trader or a colony prisoner within range. -->
@@ -95,13 +93,13 @@
   <TM_BardConcertPrisonerDone>{0} a apaisé son auditoire : {1} (résistance réduite de {2}).</TM_BardConcertPrisonerDone>
 
   <!-- EN: Ward Seal: {0} ({1}/{2}) -->
-  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <!-- Limite: ~34 car. (EN: 24) max=34 -->
   <TM_PriestWardModeLabel>Sceau de protection : {0} ({1}/{2})</TM_PriestWardModeLabel>
 
   <!-- EN: Select which proactive Sacred Ward to bestow, or dismiss active wards.\n\n• Life: accelerates healing and intercepts a severe/life-threatening blow, sealing bleeding.\n• Purity: fortifies immunity (+18..+35%) and toxin resistance (+30..+60%).\nActive wards: {1}/{2}. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {1} {2} -->
   <TM_PriestWardModeDesc>Choisissez la protection sacrée à accorder, ou dissipez les protections actives.\n\n• Vie : accélère la guérison, intercepte un coup grave ou mortel et arrête l'hémorragie.\n• Pureté : renforce l'immunité (+18..+35 %) et la résistance aux toxines (+30..+60 %).\nProtections actives : {1}/{2}.</TM_PriestWardModeDesc>
 
@@ -112,13 +110,13 @@
   <TM_PriestWardType_Purity>Protection de pureté</TM_PriestWardType_Purity>
 
   <!-- EN: Bestow {0} -->
-  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <TM_PriestWardCastLabel>Accorder : {0}</TM_PriestWardCastLabel>
 
   <!-- EN: Place a proactive {0} on an ally for 24 hours (15 mana, light hourly mana upkeep, up to {1} active wards). -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} {1} -->
   <TM_PriestWardCastDesc>Place une protection ({0}) sur un allié pendant 24 heures (15 de mana, léger entretien horaire, jusqu'à {1} protections actives).</TM_PriestWardCastDesc>
 
@@ -131,21 +129,19 @@
   <TM_PriestWardTriggered>La protection sacrée de vie a préservé {0} d'un coup grave et arrêté l'hémorragie !</TM_PriestWardTriggered>
 
   <!-- EN: Dismiss ward on {0} -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <!-- Conserver tels quels : {0} -->
   <TM_PriestWardDismissOne>Dissiper la protection de {0}</TM_PriestWardDismissOne>
 
   <!-- EN: Dismiss all active wards -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <TM_PriestWardDismissAll>Dissiper toutes les protections</TM_PriestWardDismissAll>
 
   <!-- EN: Prayer of Relief -->
-  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
   <TM_PriestPrayerLabel>Prière de soulagement</TM_PriestPrayerLabel>
 
   <!-- EN: Offer a swift restorative prayer over an ally (22 mana, 35s cooldown): clears food poisoning, eases chemical withdrawal, and grants Merciful Relief (+20..+35% immunity gain, -15..25% pain) for 12 hours. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_PriestPrayerDesc>Offre à un allié une prière rapide et réparatrice (22 de mana, recharge 35 s) : guérit l'intoxication alimentaire, atténue le sevrage et accorde un soulagement miséricordieux (+20..+35 % de gain d'immunité, -15..25 % de douleur) pendant 12 heures.</TM_PriestPrayerDesc>
 
   <!-- EN: {0}'s prayer brought merciful relief to {1}. -->
@@ -153,12 +149,12 @@
   <TM_PriestPrayerApplied>La prière de {0} a apporté un soulagement miséricordieux à {1}.</TM_PriestPrayerApplied>
 
   <!-- EN: Calm Break -->
-  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <TM_EmpathCalmLabel>Apaiser la crise</TM_EmpathCalmLabel>
 
   <!-- EN: Absorb emotional turmoil to immediately end a non-hostile pawn's active mental break (costs {0}% mood, 60s cooldown) and leave them with soothing clarity. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
   <TM_EmpathCalmDesc>Absorbe la tourmente émotionnelle d'une personne non hostile pour mettre fin aussitôt à sa crise mentale (coûte {0} % d'humeur, recharge 60 s) et lui laisse une clarté apaisante.</TM_EmpathCalmDesc>
 
@@ -170,12 +166,12 @@
   <TM_EmpathCalmSuccess>{0} a absorbé la tempête émotionnelle de {1} et mis fin à sa crise mentale.</TM_EmpathCalmSuccess>
 
   <!-- EN: Share Burden -->
-  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
   <TM_EmpathBurdenLabel>Partager le fardeau</TM_EmpathBurdenLabel>
 
   <!-- EN: Draw the heaviest negative memory from a troubled ally onto the empath in softened form (costs 12% mood, 90s cooldown), granting the ally deep emotional relief. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_EmpathBurdenDesc>Transfère à l'empathe, sous une forme adoucie, le souvenir le plus lourd d'un allié (coûte 12 % d'humeur, recharge 90 s), qui en ressent un profond soulagement.</TM_EmpathBurdenDesc>
 
   <!-- EN: {0} has no heavy sorrow to lift right now. -->
@@ -187,12 +183,12 @@
   <TM_EmpathBurdenSuccess>{0} a soulagé {1} de ce poids : « {2} ».</TM_EmpathBurdenSuccess>
 
   <!-- EN: Kindle Passion -->
-  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
   <TM_EmpathKindleLabel>Attiser la passion</TM_EmpathKindleLabel>
 
   <!-- EN: Mentor an ally without sacrificing an inspiration (costs 22% mood, 24h cooldown): choose a skill to elevate by +1 passion tier and grant Kindled Passion (+25..+50% learning speed) for 3 days. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_EmpathKindleDesc>Guide un allié sans sacrifier d'inspiration (coûte 22 % d'humeur, recharge 24 h) : choisissez une compétence dont la passion augmente d'un rang, avec une passion attisée (+25..+50 % de vitesse d'apprentissage) pendant 3 jours.</TM_EmpathKindleDesc>
 
   <!-- EN: {0} kindled {1}'s passion for {2} for 3 days! -->
@@ -200,12 +196,12 @@
   <TM_EmpathKindleSuccess>{0} a attisé la passion de {1} pendant 3 jours : {2} !</TM_EmpathKindleSuccess>
 
   <!-- EN: Symbiotic Surge -->
-  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
   <TM_SymbiosisSurgeLabel>Élan symbiotique</TM_SymbiosisSurgeLabel>
 
   <!-- EN: Project a surge of mental clarity from the linked empath (10% empath mood, 30s cooldown): clears stun/stagger and grants +15% consciousness, -50% pain, and +0.35 move speed for 12s. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_SymbiosisSurgeDesc>Projette un élan de clarté mentale depuis l'empathe lié (10 % de son humeur, recharge 30 s) : dissipe étourdissement et chancellement et accorde +15 % de conscience, -50 % de douleur et +0,35 de vitesse pendant 12 s.</TM_SymbiosisSurgeDesc>
 
   <!-- EN: {0} channeled a Symbiotic Surge into {1}! -->
@@ -213,12 +209,12 @@
   <TM_SymbiosisSurgeApplied>{0} a canalisé un élan symbiotique vers {1} !</TM_SymbiosisSurgeApplied>
 
   <!-- EN: Sever Symbiosis -->
-  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
   <TM_SymbiosisSeverLabel>Rompre la symbiose</TM_SymbiosisSeverLabel>
 
   <!-- EN: Safely sever the symbiotic link at any distance, waking the empath without fatal feedback. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_SymbiosisSeverDesc>Rompt sans danger le lien symbiotique à toute distance et réveille l'empathe sans contrecoup mortel.</TM_SymbiosisSeverDesc>
 
   <!-- EN: {0} survived fatal symbiotic feedback with psychic backlash! -->
@@ -226,13 +222,13 @@
   <TM_SymbiosisBacklashSaved>{0} a survécu à un contrecoup symbiotique mortel, au prix d'un choc psychique !</TM_SymbiosisBacklashSaved>
 
   <!-- EN: Rune: {0} -->
-  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
   <TM_EnchanterRuneLabel>Rune : {0}</TM_EnchanterRuneLabel>
 
   <!-- EN: Choose the rune imbued by Enchant Weapon (supports melee & ranged weapons, persists across sidearm swaps, and offers Aegis Armor runes), or selectively dispel individual stones and enchantments. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_EnchanterRuneDesc>Choisissez la rune de l'enchantement d'arme (armes de mêlée et à distance, conservée au changement d'arme, avec des runes d'égide pour l'armure), ou dissipez une à une les pierres et les enchantements.</TM_EnchanterRuneDesc>
 
   <!-- EN: Random Elemental -->
@@ -262,27 +258,24 @@
   <TM_EnchanterNoWeaponToEnchant>{0} doit avoir une arme équipée pour les runes élémentaires (ou choisissez la rune d'égide).</TM_EnchanterNoWeaponToEnchant>
 
   <!-- EN: Dismiss stone: {0} -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <!-- Conserver tels quels : {0} -->
   <TM_EnchanterDispelStoneItem>Dissiper la pierre : {0}</TM_EnchanterDispelStoneItem>
 
   <!-- EN: Dispel rune on {0} -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <!-- Conserver tels quels : {0} -->
   <TM_EnchanterDispelPawnItem>Dissiper la rune de {0}</TM_EnchanterDispelPawnItem>
 
   <!-- EN: Unbind bench: {0} -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <!-- Conserver tels quels : {0} -->
   <TM_EnchanterDispelBenchItem>Délier l'établi : {0}</TM_EnchanterDispelBenchItem>
 
   <!-- EN: Arcane Artifice -->
-  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
   <TM_EnchanterArtificeLabel>Artifice arcanique</TM_EnchanterArtificeLabel>
 
   <!-- EN: Inscribe sustained arcane runes onto a workbench or research bench (25 mana, 30s cooldown, up to {0} active benches). Grants +18..+32% work/research speed to its user and a 20..35% chance to upgrade crafted item quality by +1 tier. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
   <TM_EnchanterArtificeDesc>Inscrit des runes arcaniques entretenues sur un établi de travail ou de recherche (25 de mana, recharge 30 s, jusqu'à {0} établis actifs). Accorde +18..+32 % de vitesse de travail ou de recherche à son utilisateur et 20..35 % de chances d'augmenter d'un rang la qualité des objets fabriqués.</TM_EnchanterArtificeDesc>
 
@@ -298,12 +291,12 @@
   <TM_EnchanterArtificeQualityUp>Artifice arcanique : la qualité augmente ({0}, {1}) !</TM_EnchanterArtificeQualityUp>
 
   <!-- EN: Focus Fire -->
-  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <TM_CommanderFocusLabel>Tir concentré</TM_CommanderFocusLabel>
 
   <!-- EN: Designate a hostile priority target in line of sight (15 stamina, 25s cooldown): marks the target for 15s (+15..+25% incoming damage, -5..-8 dodge) and grants nearby allied shooters +3 accuracy and -15% aiming delay. -->
-  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
   <!-- Limite: ~283 car. (EN: 216) max=283 -->
   <TM_CommanderFocusDesc>Désigne une cible hostile prioritaire en vue (15 d'endurance, recharge 25 s) : elle est marquée pendant 15 s (+15..+25 % de dégâts subis, -5..-8 d'esquive) et les tireurs alliés proches gagnent +3 de précision et -15 % de délai de visée.</TM_CommanderFocusDesc>
 
@@ -319,16 +312,15 @@
   <TM_CommanderFocusApplied>{0} a ordonné un tir concentré sur {1} !</TM_CommanderFocusApplied>
 
   <!-- EN: Preventive Infusion -->
-  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
   <TM_ApothecaryBrewLabel>Infusion préventive</TM_ApothecaryBrewLabel>
 
   <!-- EN: Brew and share a warm herbal infusion with nearby allies (costs 20 herb stock & 15 stamina, 12h cooldown): grants +15..+26% immunity gain, wider temperature comfort (-5..-10°C / +4..+8°C), +20..+35% toxin resistance, and +4 mood for 24 hours. -->
-  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <!-- Contexte: Description / infobulle -->
   <TM_ApothecaryBrewDesc>Prépare et partage une infusion chaude d'herbes avec les alliés proches (20 d'herbes et 15 d'endurance, recharge 12 h) : +15..+26 % de gain d'immunité, température de confort élargie (-5..-10°C / +4..+8°C), +20..+35 % de résistance aux toxines et +4 d'humeur pendant 24 heures.</TM_ApothecaryBrewDesc>
 
   <!-- EN: Requires at least 20 herb stock (current: {0}). -->
-  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
   <!-- Conserver tels quels : {0} -->
   <TM_ApothecaryBrewLowHerbs>Nécessite au moins 20 d'herbes (actuellement : {0}).</TM_ApothecaryBrewLowHerbs>
 
