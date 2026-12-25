@@ -26,11 +26,11 @@
 
   <!-- EN: {DEVIANT_nameFull} has kept {DEVIANT_possessive} word and handed over the restored encrypted files:\n\n{GRANTED}\n\nAt the same moment, {FLEET} has come to regard us as harboring a defector, and has turned hostile.\n\nThe fleet will not let it go. As long as {DEVIANT_nameDef} stays with the colony, hunting parties will keep coming. -->
   <!-- Conserver tels quels : {DEVIANT_nameFull} {DEVIANT_possessive} {GRANTED} {FLEET} {DEVIANT_nameDef} -->
-  <DMS_DeviantRefuge_HandoverText>{DEVIANT_nameFull} a tenu parole et nous a remis les dossiers chiffrés restaurés :\n\n{GRANTED}\n\nAu même moment, {FLEET} nous a jugés coupables d'abriter un transfuge et est devenue hostile.\n\nLa flotte n'en restera pas là. Tant que {DEVIANT_nameDef} restera dans la colonie, des groupes de traque continueront de venir.</DMS_DeviantRefuge_HandoverText>
+  <DMS_DeviantRefuge_HandoverText>{DEVIANT_nameFull} a tenu parole et nous a remis les dossiers chiffrés restaurés :\n\n{GRANTED}\n\nAu même moment, {FLEET} nous a jugés coupables d'abriter un transfuge et est devenue hostile.\n\nLa flotte n'en restera pas là. Tant que {DEVIANT_nameDef} restera dans la colonie, des groupes de chasseurs continueront de venir.</DMS_DeviantRefuge_HandoverText>
 
   <!-- EN: {DEVIANT_nameFull} has kept {DEVIANT_possessive} word and handed over the restored encrypted files:\n\n{GRANTED}\n\n{FLEET} has learned that we are sheltering {DEVIANT_nameDef}, but a court-martial is still in session and the fleet is holding its guns during the truce. The moment the trial ends, relations will turn hostile, and the hunting parties will follow. -->
   <!-- Conserver tels quels : {DEVIANT_nameFull} {DEVIANT_possessive} {GRANTED} {FLEET} {DEVIANT_nameDef} -->
-  <DMS_DeviantRefuge_HandoverTextDeferred>{DEVIANT_nameFull} a tenu parole et nous a remis les dossiers chiffrés restaurés :\n\n{GRANTED}\n\n{FLEET} a appris que nous abritons {DEVIANT_nameDef}, mais une cour martiale siège encore et la flotte retient ses tirs pendant la trêve. Dès la fin du procès, les relations deviendront hostiles, et les groupes de traque suivront.</DMS_DeviantRefuge_HandoverTextDeferred>
+  <DMS_DeviantRefuge_HandoverTextDeferred>{DEVIANT_nameFull} a tenu parole et nous a remis les dossiers chiffrés restaurés :\n\n{GRANTED}\n\n{FLEET} a appris que nous abritons {DEVIANT_nameDef}, mais une cour martiale siège encore et la flotte retient ses tirs pendant la trêve. Dès la fin du procès, les relations deviendront hostiles, et les groupes de chasseurs suivront.</DMS_DeviantRefuge_HandoverTextDeferred>
 
   <!-- EN: Hostility takes effect once the court-martial ends -->
   <DMS_DeviantRefuge_DeferredInfo>L'hostilité prendra effet à la fin de la cour martiale</DMS_DeviantRefuge_DeferredInfo>
@@ -42,7 +42,7 @@
 
   <!-- EN: The court-martial is over, and the truce with it. {FLEET} has turned hostile, citing our harboring of a defector.\n\nThe fleet will not let it go. As long as {DEVIANT_nameDef} stays with the colony, hunting parties will keep coming. -->
   <!-- Conserver tels quels : {FLEET} {DEVIANT_nameDef} -->
-  <DMS_DeviantRefuge_HostilityText>La cour martiale est terminée, et la trêve avec elle. {FLEET} est devenue hostile, au motif que nous abritons un transfuge.\n\nLa flotte n'en restera pas là. Tant que {DEVIANT_nameDef} restera dans la colonie, des groupes de traque continueront de venir.</DMS_DeviantRefuge_HostilityText>
+  <DMS_DeviantRefuge_HostilityText>La cour martiale est terminée, et la trêve avec elle. {FLEET} est devenue hostile, au motif que nous abritons un transfuge.\n\nLa flotte n'en restera pas là. Tant que {DEVIANT_nameDef} restera dans la colonie, des groupes de chasseurs continueront de venir.</DMS_DeviantRefuge_HostilityText>
 
   <!-- EN: Extradition demand: {DEVIANT_nameDef} -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
@@ -201,7 +201,7 @@
 
   <!-- EN: {DEVIANT_nameFull} is no longer in the colony's hands. {FLEET} has stopped sending hunters after us for now, but the defector has not been struck from its rolls: alive, {DEVIANT_pronoun} is still wanted.\n\nShould {DEVIANT_nameDef} return to the colony, the hunt resumes. Once {DEVIANT_pronoun} leaves the map, the fleet will take {DEVIANT_objective} off-map. -->
   <!-- Conserver tels quels : {DEVIANT_nameFull} {FLEET} {DEVIANT_pronoun} {DEVIANT_nameDef} {DEVIANT_objective} -->
-  <DMS_DeviantHunt_AwayText>{DEVIANT_nameFull} n'est plus entre les mains de la colonie. {FLEET} a cessé de nous envoyer des chasseurs pour l'instant, mais le transfuge n'a pas été rayé de ses registres : {DEVIANT_pronoun} est toujours recherché{DEVIANT_gender ? : e} vivant{DEVIANT_gender ? : e}.\n\nSi {DEVIANT_nameDef} revient dans la colonie, la traque reprendra. Dès qu'{DEVIANT_pronoun} quittera la carte, la flotte s'en chargera hors carte.</DMS_DeviantHunt_AwayText>
+  <DMS_DeviantHunt_AwayText>{DEVIANT_nameFull} n'est plus entre les mains de la colonie. {FLEET} a cessé de nous envoyer des chasseurs pour l'instant, mais le transfuge n'a pas été rayé de ses registres : tant que {DEVIANT_nameDef} est en vie, les recherches continuent.\n\nSi {DEVIANT_nameDef} revient dans la colonie, la traque reprendra. Dès qu'{DEVIANT_pronoun} quittera la carte, la flotte s'en chargera hors carte.</DMS_DeviantHunt_AwayText>
 
   <!-- EN: Hunt resumed: {DEVIANT_nameDef} -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
