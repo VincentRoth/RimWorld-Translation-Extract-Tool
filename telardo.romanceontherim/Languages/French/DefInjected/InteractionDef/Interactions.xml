@@ -55,14 +55,14 @@
    -->
   <!-- Conserver tels quels : [INITIATOR_nameDef] [argueVerb] [RECIPIENT_nameDef] [argumentTopic] [argumentIntensity] [emotionalReaction] -->
   <RotR_Argument.logRulesInitiator.rulesStrings>
-    <li>r_logentry-&gt;[INITIATOR_nameDef] a [argueVerb] [RECIPIENT_nameDef] au sujet de [argumentTopic].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [argueVerb] [RECIPIENT_nameDef] au sujet de [argumentTopic].</li>
     <li>r_logentry-&gt;[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont eu [argumentIntensity] au sujet de [argumentTopic]. [RECIPIENT_nameDef] [emotionalReaction].</li>
-    <li>argueVerb-&gt;disputé avec</li>
-    <li>argueVerb-&gt;chamaillé avec</li>
-    <li>argueVerb-&gt;fait des reproches à</li>
-    <li>argueVerb-&gt;rembarré</li>
-    <li>argueVerb-&gt;raillé</li>
-    <li>argueVerb-&gt;critiqué</li>
+    <li>argueVerb-&gt;s'est disputé{INITIATOR_gender ? : e} avec</li>
+    <li>argueVerb-&gt;s'est chamaillé{INITIATOR_gender ? : e} avec</li>
+    <li>argueVerb-&gt;a fait des reproches à</li>
+    <li>argueVerb-&gt;a rembarré</li>
+    <li>argueVerb-&gt;a raillé</li>
+    <li>argueVerb-&gt;a critiqué</li>
     <li>argumentIntensity-&gt;une dispute animée</li>
     <li>argumentIntensity-&gt;une brève prise de bec</li>
     <li>argumentIntensity-&gt;un long différend</li>

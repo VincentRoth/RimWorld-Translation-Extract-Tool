@@ -21,7 +21,7 @@
   <!-- Conserver tels quels : {slave_nameFull} {lover_nameFull} {lover_nameDef} {lover_possessive} {slave_nameDef} {boy_nameFull} {girl_nameFull} {initiator_nameFull} {initiator_objective} {other_nameFull} {other_possessive} {initiator_nameDef} {other_nameDef} {initiator_pronoun} {trader_nameFull} {trader_pronoun} {child_nameFull} {child_possessive} {father_nameDef} {mother_nameDef} {partner_nameFull} {colonist_nameFull} {partner_possessive} {partner_pronoun} -->
   <RotR_Rule_Quests.rulePack.rulesStrings>
     <li>title_bondoffreedom-&gt;Le lien de la liberté</li>
-    <li>desc_bondoffreedom-&gt;{slave_nameFull} et {lover_nameFull} s'aiment. Mû par une profonde compassion, {lover_nameDef} est déterminé à libérer l'être aimé des chaînes de l'esclavage. \n\nUne fois affranchi, {slave_nameDef} rejoindra la colonie comme colon.\n\nMais cet acte de clémence pourrait mécontenter vos autres colons et troubler l'harmonie de vos rangs.\n\nChoisissez avec sagesse.</li>
+    <li>desc_bondoffreedom-&gt;{slave_nameFull} et {lover_nameFull} s'aiment. Mû{lover_gender ? : e} par une profonde compassion, {lover_nameDef} est déterminé{lover_gender ? : e} à libérer l'être aimé des chaînes de l'esclavage. \n\nUne fois affranchi{slave_gender ? : e}, {slave_nameDef} rejoindra la colonie comme colon.\n\nMais cet acte de clémence pourrait mécontenter vos autres colons et troubler l'harmonie de vos rangs.\n\nChoisissez avec sagesse.</li>
     <li>title_orphanlover-&gt;Amoureux orphelins</li>
     <li>desc_orphanlover-&gt;Deux jeunes vagabonds, {boy_nameFull} et {girl_nameFull}, sont arrivés aux portes de notre colonie.\n\nUnis non par le sang mais par une histoire commune de pertes et de survie, ils ont traversé des contrées périlleuses en échappant aux dangers humains et naturels, à la recherche d'un refuge.\n\nLeur offrirons-nous notre compassion et nos ressources, ou ferons-nous passer la sécurité et la stabilité de la colonie en premier en les renvoyant ?</li>
     <li>title_crush-&gt;Coup de cœur</li>
@@ -29,11 +29,11 @@
     <li>title_secretadmirer-&gt;Admirateur secret</li>
     <li>desc_secretadmirer-&gt;Dans le quotidien de la colonie, {initiator_nameFull} commence à soupçonner que {other_nameFull} nourrit des sentiments secrets à son égard.\n\nCe soupçon vient d'une série d'échanges subtils et d'indices peut-être involontaires laissés par {other_nameDef}, qui suscitent chez {initiator_nameDef} un mélange d'émotions, de la curiosité flattée à une hésitation prudente.\n\n{initiator_nameDef} se trouve à la croisée des chemins et doit interpréter le comportement de {other_nameDef} et décider comment y répondre.</li>
     <li>title_kidneytrade-&gt;Trafic de reins</li>
-    <li>desc_kidneytrade-&gt;{trader_nameFull} est arrivé à votre colonie, peut-être avec quelque chose à échanger.</li>
+    <li>desc_kidneytrade-&gt;{trader_nameFull} est arrivé{trader_gender ? : e} à votre colonie, peut-être avec quelque chose à échanger.</li>
     <li>title_adoptchance-&gt;Une chance d'adopter</li>
     <li>desc_adoptchance-&gt;Sauvé et bien soigné, l'enfant {child_nameFull} a grandi sous le regard attentif et le cœur bienveillant de ceux qui veillent sur lui.\n\nAujourd'hui, à son anniversaire, ce jeune être exprime le profond désir d'officialiser ce lien, que {father_nameDef} et {mother_nameDef} deviennent officiellement ses parents.\n\nComment répondrez-vous à cette demande sincère ?</li>
     <li>title_aheartsreturn-&gt;Le retour d'un cœur</li>
-    <li>desc_aheartsreturn-&gt;Porté par l'amour et la détermination, {partner_nameFull}, amour perdu de vue depuis longtemps de votre colon {colonist_nameFull}, est arrivé à la colonie au terme d'un long voyage.\n\nÀ votre porte, {partner_nameDef} demande une place dans la colonie et une chance de raviver leur relation passée.\n\nDécidez de leur sort.</li>
+    <li>desc_aheartsreturn-&gt;Porté{partner_gender ? : e} par l'amour et la détermination, {partner_nameFull}, amour perdu de vue depuis longtemps de votre colon {colonist_nameFull}, est arrivé{partner_gender ? : e} à la colonie au terme d'un long voyage.\n\nÀ votre porte, {partner_nameDef} demande une place dans la colonie et une chance de raviver leur relation passée.\n\nDécidez de leur sort.</li>
   </RotR_Rule_Quests.rulePack.rulesStrings>
 
 </LanguageData>
