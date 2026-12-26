@@ -69,11 +69,11 @@
   <MOF_TanningLiquorNone>Le tannage n'exige aucune liqueur.</MOF_TanningLiquorNone>
 
   <!-- EN: Rawhide rack dries by warmth instead of sunlight -->
-  <MOF_RawhideWarmth>Le séchoir à peaux sèche à la chaleur, et non au soleil</MOF_RawhideWarmth>
+  <MOF_RawhideWarmth>Le séchoir à peaux brutes sèche à la chaleur, et non au soleil</MOF_RawhideWarmth>
 
   <!-- EN: By default the rawhide rack runs at half speed without sunlight and stops entirely in rain or snow. This trades that for a dependency on temperature, which you control by building and heating. The framework reads the temperature at the building, so a heated room stays ideal even in a blizzard. Nothing is ever ruined by cold. Off by default. -->
   <!-- Contexte: Description / infobulle -->
-  <MOF_RawhideWarmthDesc>Par défaut, le séchoir à peaux fonctionne à mi-vitesse sans soleil et s'arrête sous la pluie ou la neige. Cette option le fait dépendre de la température, que vous maîtrisez en construisant et en chauffant. Le framework lit la température au niveau du bâtiment : une pièce chauffée reste donc idéale même en plein blizzard. Le froid n'abîme jamais rien. Désactivé par défaut.</MOF_RawhideWarmthDesc>
+  <MOF_RawhideWarmthDesc>Par défaut, le séchoir à peaux brutes fonctionne à mi-vitesse sans soleil et s'arrête sous la pluie ou la neige. Cette option le fait dépendre de la température, que vous maîtrisez en construisant et en chauffant. Le framework lit la température au niveau du bâtiment : une pièce chauffée reste donc idéale même en plein blizzard. Le froid n'abîme jamais rien. Désactivé par défaut.</MOF_RawhideWarmthDesc>
 
   <!-- EN: Full speed from {0}, dropping to {2} at {1} and staying there below. -->
   <!-- Conserver tels quels : {0} {2} {1} -->
@@ -133,7 +133,7 @@
 
   <!-- EN: Stop hauling ingredients here once you have enough of the product, or hold off until enough raw material is in store. Both are off when set to zero. Copy settings carries them to other buildings. -->
   <!-- Contexte: Description / infobulle -->
-  <MOF_LimitsDesc>Arrête d'apporter des ingrédients ici quand vous avez assez du produit, ou attend qu'il y ait assez de matière première en stock. À zéro, chaque limite est désactivée. « Copier les réglages » les transmet à d'autres bâtiments.</MOF_LimitsDesc>
+  <MOF_LimitsDesc>Arrête d'apporter des ingrédients ici quand vous avez assez du produit, ou attend qu'il y ait assez de matière première en stock. À zéro, chaque limite est désactivée. « Copier les paramètres » les transmet à d'autres bâtiments.</MOF_LimitsDesc>
 
   <!-- EN: Stop filling once the colony has this much of the product. Zero means no limit. -->
   <MOF_LimitProduct>Arrête le remplissage quand la colonie possède cette quantité du produit. Zéro : aucune limite.</MOF_LimitProduct>
