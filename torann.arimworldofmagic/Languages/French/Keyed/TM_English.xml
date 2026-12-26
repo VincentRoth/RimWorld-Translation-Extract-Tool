@@ -106,7 +106,7 @@
   <TM_ProgressionNecromancerDeathMarkTrial>Épreuve de la marque de mort : vainquez un ennemi portant votre propre marque de mort active. Un allié peut porter le coup fatal. Les alliés et les prisonniers ne comptent pas.</TM_ProgressionNecromancerDeathMarkTrial>
 
   <!-- EN: Requires a Master necromancer, a large magic circle and a Lich Form learning scroll. The ritual takes one game hour. The scroll is consumed only at completion; interruption preserves it. Ascension unlocks the Lich Form transformation. Passions and timetable are retained. -->
-  <TM_ProgressionNecromancerAscensionRequirements>Nécessite un nécromancien maître, un grand cercle magique et un parchemin d'apprentissage de forme de liche. Le rituel dure une heure de jeu. Le parchemin n'est consommé qu'à la fin ; une interruption le préserve. La transcendance débloque la transformation en liche. Les passions et l'emploi du temps sont conservés.</TM_ProgressionNecromancerAscensionRequirements>
+  <TM_ProgressionNecromancerAscensionRequirements>Nécessite un nécromancien maître, un grand cercle magique et un parchemin d'apprentissage de forme de liche. Le rituel dure une heure de jeu. Le parchemin n'est consommé qu'à la fin ; une interruption le préserve. L'ascension débloque la transformation en liche. Les passions et l'emploi du temps sont conservés.</TM_ProgressionNecromancerAscensionRequirements>
 
   <!-- EN: Firebolt trial: deal 100 actual Firebolt damage to hostile creatures. Allies, prisoners and buildings do not count. -->
   <TM_ProgressionFireboltTrial>Épreuve du trait de feu : infligez 100 points de dégâts réels à des créatures hostiles avec le trait de feu. Les alliés, prisonniers et bâtiments ne comptent pas.</TM_ProgressionFireboltTrial>
@@ -119,7 +119,7 @@
   <TM_ProgressionFireclawTrial>Blessez deux créatures hostiles différentes avec une seule griffe de feu. Les alliés, prisonniers et bâtiments ne comptent pas.</TM_ProgressionFireclawTrial>
 
   <!-- EN: Requires a Master fire mage, a large magic circle and a Firestorm learning scroll. The ritual takes one game hour. The scroll is consumed only at completion; interruption preserves it. Ascension unlocks Firestorm. -->
-  <TM_ProgressionFireAscensionRequirements>Nécessite un mage de feu maître, un grand cercle magique et un parchemin d'apprentissage de tempête de feu. Le rituel dure une heure de jeu. Le parchemin n'est consommé qu'à la fin ; une interruption le préserve. La transcendance débloque la tempête de feu.</TM_ProgressionFireAscensionRequirements>
+  <TM_ProgressionFireAscensionRequirements>Nécessite un mage de feu maître, un grand cercle magique et un parchemin d'apprentissage de tempête de feu. Le rituel dure une heure de jeu. Le parchemin n'est consommé qu'à la fin ; une interruption le préserve. L'ascension débloque la tempête de feu.</TM_ProgressionFireAscensionRequirements>
 
   <!-- EN: Deal 20 actual Icebolt damage to hostile creatures, or apply your Soothe aura to an ally other than yourself. -->
   <TM_ProgressionIceFoundationTrial>Infligez 20 points de dégâts réels à des créatures hostiles avec le trait de glace, ou appliquez votre aura apaisante à un autre allié.</TM_ProgressionIceFoundationTrial>
@@ -738,7 +738,7 @@
   <TM_WarlockEmpathyDesc>Je ressens les émotions de ceux qui m'entourent.</TM_WarlockEmpathyDesc>
 
   <!-- EN: The emotions of those around me are overwhelming, I need to get away from all these people or find a way to mute these emotions. -->
-  <TM_WarlockEmpathyOverwhelmed>Les émotions de ceux qui m'entourent me submergent. Je dois m'éloigner de tous ces gens ou trouver un moyen de les faire taire.</TM_WarlockEmpathyOverwhelmed>
+  <TM_WarlockEmpathyOverwhelmed>Les émotions de ceux qui m'entourent me submergent. Je dois m'éloigner de tous ces gens ou trouver un moyen de faire taire ces émotions.</TM_WarlockEmpathyOverwhelmed>
 
   <!-- EN: Animated Undead -->
   <TM_Icon_Undead>Mort-vivant réanimé</TM_Icon_Undead>
@@ -985,7 +985,7 @@
 
   <!-- EN: {0} is terrified, {1} feels sure something disastrous is about to happen... -->
   <!-- Conserver tels quels : {0} {1} -->
-  <TM_PredictionTerrified>{0} est en proie à la terreur : {1} est certain qu'un désastre est sur le point d'arriver...</TM_PredictionTerrified>
+  <TM_PredictionTerrified>{0} est en proie à la terreur : {1} a la certitude qu'un désastre est sur le point d'arriver...</TM_PredictionTerrified>
 
   <!-- EN: Undead: No Value -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
@@ -2402,7 +2402,7 @@
 
   <!-- EN: Study of diseases allows the druid to cure more advanced maladies.\nLevel 0: Flu and Wound Infections\nLevel 1: Gut Worms, Food Poisoning, and Malaria\nLevel 2: Sleeping Sickness, Muscle Parasites and Scaria\nLevel 3: The Plague and Blood Rot -->
   <!-- Contexte: Description / infobulle -->
-  <TM_CureDisease_ver_desc>L'étude des maladies permet au druide de guérir des affections plus avancées.\nNiveau 0 : grippe et infections des blessures\nNiveau 1 : vers intestinaux, intoxication alimentaire et paludisme\nNiveau 2 : maladie du sommeil, parasites musculaires et scaria\nNiveau 3 : peste et pourriture du sang</TM_CureDisease_ver_desc>
+  <TM_CureDisease_ver_desc>L'étude des maladies permet au druide de guérir des affections plus avancées.\nNiveau 0 : grippe et infections des blessures\nNiveau 1 : vers intestinaux, intoxication alimentaire et malaria\nNiveau 2 : maladie du sommeil, parasites musculaires et scaria\nNiveau 3 : peste et gangrène</TM_CureDisease_ver_desc>
 
   <!-- EN: Reduces the mana required to regrow limbs (surgery) by 6% per skill level.  Regrowth is unaffected by global mana cost reductions. -->
   <!-- Contexte: Description / infobulle -->
@@ -2581,7 +2581,7 @@
 
   <!-- EN: Increases number of ailments that can be cured per use. Skill increase expands the types of ailments that can be purified:\nLevel 0: \nPhysical - Cataracts, Hearing Loss, Toxic buildup\nDrug Addictions - Smokeleaf, Alcohol\nLevel 1:\nPhysical - Blindness, Asthma, Cirrhosis, Moderate chemical damage\nDrug Addictions - Go-Juice, WakeUp\nLevel 2:\nPhysical - Frailty, Bad back, Carcinoma, Severe chemical damage \nDrug - Psychite\nLevel 3:\nPhysical - brain, heart and paralysis conditions\nDrug - Any addiction including Luciferium -->
   <!-- Contexte: Description / infobulle -->
-  <TM_Purify_ver_desc>Augmente le nombre d'affections guéries par usage. Chaque niveau étend les types d'affections purifiables :\nNiveau 0 : \nPhysique : cataracte, perte d'audition, accumulation toxique\nAddictions : fumeherbe, alcool\nNiveau 1 :\nPhysique : cécité, asthme, cirrhose, dommages chimiques modérés\nAddictions : Go-Juice, Wake-up\nNiveau 2 :\nPhysique : fragilité, lumbago, carcinome, dommages chimiques graves \nAddiction : psychite\nNiveau 3 :\nPhysique : affections du cerveau et du cœur, paralysie\nAddiction : toutes, y compris le luciferium</TM_Purify_ver_desc>
+  <TM_Purify_ver_desc>Augmente le nombre d'affections guéries par usage. Chaque niveau étend les types d'affections purifiables :\nNiveau 0 : \nPhysique : cataracte, perte d'audition, accumulation toxique\nAddictions : smokeleaf, alcool\nNiveau 1 :\nPhysique : cécité, asthme, cirrhose, lésions chimiques moyennes\nAddictions : Go-Juice, Wake-up\nNiveau 2 :\nPhysique : fragilité, lumbago, carcinome, lésions chimiques sévères \nAddiction : psychoïde\nNiveau 3 :\nPhysique : affections du cerveau et du cœur, paralysie\nAddiction : toutes, y compris le luciferium</TM_Purify_ver_desc>
 
   <!-- EN: Increases effectiveness of Purify.\nScars are healed by 2 points + 2x skill level; Brain injuries require a skill level of 1 or greater and heals 1 point per skill level.\n\n\nPhysical conditions such as blindness or carcinoma are healed or reduced, depending on skill level. If the power of purify is not enough to cure the condition outright, multiple uses of purify can be used to reduce, then cure the condition.\n\n\nEach skill point increases the effectiveness in overcoming a drug addiction; may require multiple uses to completely overcome an addiction. -->
   <!-- Contexte: Description / infobulle -->
@@ -3279,7 +3279,7 @@
 
   <!-- EN: Decreases the amount of value lost by 5% per skill level when performing a transmutation on resources. Base conversion value is 70%.\nWhen transmuting equipment made from stuff, the converted stuff can be from 10% to 300% of the value of the original stuff, each level improves this range.\nTransmuting equipment will degrade the equipment:\nLevel 0: -20% HP, 10% -> 300% value\nLevel 1: -10% HP, 20% -> 330% value\nLevel 2: no degradation, 20% -> 360% value\nLevel 3: +10% HP, 40% -> 390% value\n\nEquipment will disintegrate if it degrades below 0 durability. Equipment transmutations will always remove 'tainted.' -->
   <!-- Contexte: Description / infobulle -->
-  <TM_Transmutate_pwr_desc>Réduit la valeur perdue de 5% par niveau lors de la transmutation de ressources. La valeur de conversion de base est de 70%.\nLorsqu'un équipement est transmuté, son nouveau matériau peut valoir de 10% à 300% de l'original ; chaque niveau améliore cette plage.\nLa transmutation dégrade l'équipement :\nNiveau 0 : -20% PV, valeur 10% -&gt; 300 %\nNiveau 1 : -10 % PV, valeur 20 % -&gt; 330 %\nNiveau 2 : aucune dégradation, valeur 20 % -&gt; 360 %\nNiveau 3 : +10 % PV, valeur 40 % -&gt; 390 %\n\nL'équipement se désintègre s'il tombe sous 0 de durabilité. La transmutation d'un équipement supprime toujours la mention « souillé ».</TM_Transmutate_pwr_desc>
+  <TM_Transmutate_pwr_desc>Réduit la valeur perdue de 5 % par niveau lors de la transmutation de ressources. La valeur de conversion de base est de 70 %.\nLorsqu'un équipement est transmuté, son nouveau matériau peut valoir de 10 % à 300 % de l'original ; chaque niveau améliore cette plage.\nLa transmutation dégrade l'équipement :\nNiveau 0 : -20 % PV, valeur 10 % -&gt; 300 %\nNiveau 1 : -10 % PV, valeur 20 % -&gt; 330 %\nNiveau 2 : aucune dégradation, valeur 20 % -&gt; 360 %\nNiveau 3 : +10 % PV, valeur 40 % -&gt; 390 %\n\nL'équipement se désintègre s'il tombe sous 0 de durabilité. La transmutation d'un équipement supprime toujours la mention « souillé ».</TM_Transmutate_pwr_desc>
 
   <!-- EN: Reduces the mana cost required to use Transmutate by 12% per skill level. -->
   <!-- Contexte: Description / infobulle -->
