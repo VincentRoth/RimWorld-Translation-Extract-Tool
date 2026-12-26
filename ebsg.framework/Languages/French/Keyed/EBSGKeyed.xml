@@ -324,7 +324,7 @@
   <EBSG_CorrectGenes>a les bons gènes</EBSG_CorrectGenes>
 
   <!-- EN: has correct hediffs -->
-  <EBSG_CorrectHediffs>a les bons hediffs</EBSG_CorrectHediffs>
+  <EBSG_CorrectHediffs>a les bons états de santé</EBSG_CorrectHediffs>
 
   <!-- EN: light level between {0} and {1} -->
   <!-- Conserver tels quels : {0} {1} -->
@@ -379,7 +379,7 @@
 
   <!-- EN: is {0} -->
   <!-- Conserver tels quels : {0} -->
-  <EBSG_SeasonOne>est {0}</EBSG_SeasonOne>
+  <EBSG_SeasonOne>c'est {0}</EBSG_SeasonOne>
 
   <!-- EN: valid season -->
   <EBSG_Season>saison valide</EBSG_Season>
@@ -547,7 +547,7 @@
   <!-- EN: Others' Settings -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
-  <EBSG_SettingMenuLabel_FlexSettings>Réglages des autres</EBSG_SettingMenuLabel_FlexSettings>
+  <EBSG_SettingMenuLabel_FlexSettings>Réglages des autres mods</EBSG_SettingMenuLabel_FlexSettings>
 
   <!-- EN: Reset -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.starjack) : à relire -->
@@ -562,7 +562,7 @@
 
   <!-- EN:     Customizable Asexual Hediffs -->
   <!-- Espaces à conserver : 4 espaces au début (texte assemblé par le code) -->
-  <EBSG_CustomizableAsexualHediffs> Hediffs asexués personnalisables</EBSG_CustomizableAsexualHediffs>
+  <EBSG_CustomizableAsexualHediffs> États de santé asexués personnalisables</EBSG_CustomizableAsexualHediffs>
 
   <!-- EN: Expanded Biotech Style Genes -->
   <EBSGAiO_ModName>Expanded Biotech Style Genes</EBSGAiO_ModName>
@@ -587,7 +587,7 @@
 
   <!-- EN:     Psychic Insulation removes Psychic Bond mood bonuses and penalties. -->
   <!-- Espaces à conserver : 4 espaces au début (texte assemblé par le code) -->
-  <PsychicInsulationMood> L'isolation psychique supprime les bonus et pénalités de moral du lien psychique.</PsychicInsulationMood>
+  <PsychicInsulationMood> L'isolation psychique supprime les bonus et pénalités d'humeur du lien psychique.</PsychicInsulationMood>
 
   <!-- EN:     Psychic Insulation removes the Psychic Bond opinion bonus. -->
   <!-- Espaces à conserver : 4 espaces au début (texte assemblé par le code) -->
@@ -606,7 +606,7 @@
 
   <!-- EN:         No innate remotes prereq on mechanitor genes. -->
   <!-- Espaces à conserver : 8 espaces au début (texte assemblé par le code) -->
-  <NoInnateRemotePrereq> Pas de prérequis de télécommandes innées sur les gènes de méchanitor.</NoInnateRemotePrereq>
+  <NoInnateRemotePrereq> Pas de prérequis de capacités innées à distance pour les gènes de méchanitor.</NoInnateRemotePrereq>
 
   <!-- EN: Expands no innate mechlink to include the innate remote shielder and repairer genes. This makes it even easier to create unbalanced xenotypes if you add negative mechanitor genes on a pawn without the related innate gene. -->
   <!-- Contexte: Description / infobulle -->
@@ -720,7 +720,7 @@
   <AbilityTargetXenotypeOne>La cible n'est pas un {0}</AbilityTargetXenotypeOne>
 
   <!-- EN: Target is not a valid pawn kind -->
-  <AbilityPawnKind>La cible n'est pas un type de colon valide</AbilityPawnKind>
+  <AbilityPawnKind>La cible n'est pas un type de personnage valide</AbilityPawnKind>
 
   <!-- EN: {0_labelShort} is awake. -->
   <!-- Conserver tels quels : {0_labelShort} -->
@@ -728,17 +728,17 @@
 
   <!-- EN: Target must have the {0} hediff -->
   <!-- Conserver tels quels : {0} -->
-  <AbilityNoTargetHediffOne>La cible doit avoir l'hediff {0}</AbilityNoTargetHediffOne>
+  <AbilityNoTargetHediffOne>La cible doit avoir l'état de santé {0}</AbilityNoTargetHediffOne>
 
   <!-- EN: Target is missing a required hediff -->
-  <AbilityNoTargetHediff>Il manque un hediff requis à la cible</AbilityNoTargetHediff>
+  <AbilityNoTargetHediff>Il manque un état de santé requis à la cible</AbilityNoTargetHediff>
 
   <!-- EN: Target has the {0} hediff -->
   <!-- Conserver tels quels : {0} -->
-  <AbilityTargetHediffOne>La cible a l'hediff {0}</AbilityTargetHediffOne>
+  <AbilityTargetHediffOne>La cible a l'état de santé {0}</AbilityTargetHediffOne>
 
   <!-- EN: Target has certain hediff(s) -->
-  <AbilityTargetHediff>La cible a certains hediffs</AbilityTargetHediff>
+  <AbilityTargetHediff>La cible a certains états de santé</AbilityTargetHediff>
 
   <!-- EN: Target not in the right faction -->
   <AbilityTargetFaction>La cible n'est pas dans la bonne faction</AbilityTargetFaction>
@@ -764,17 +764,17 @@
 
   <!-- EN: Caster must have the hediff {0} -->
   <!-- Conserver tels quels : {0} -->
-  <AbilityNoCasterHediffOne>Le lanceur doit avoir l'hediff {0}</AbilityNoCasterHediffOne>
+  <AbilityNoCasterHediffOne>Le lanceur doit avoir l'état de santé {0}</AbilityNoCasterHediffOne>
 
   <!-- EN: Caster is missing a required hediff -->
-  <AbilityNoCasterHediff>Il manque un hediff requis au lanceur</AbilityNoCasterHediff>
+  <AbilityNoCasterHediff>Il manque un état de santé requis au lanceur</AbilityNoCasterHediff>
 
   <!-- EN: Caster has the {0} hediff -->
   <!-- Conserver tels quels : {0} -->
-  <AbilityCasterHediffOne>Le lanceur a l'hediff {0}</AbilityCasterHediffOne>
+  <AbilityCasterHediffOne>Le lanceur a l'état de santé {0}</AbilityCasterHediffOne>
 
   <!-- EN: Caster has certain hediff(s) -->
-  <AbilityCasterHediff>Le lanceur a certains hediffs</AbilityCasterHediff>
+  <AbilityCasterHediff>Le lanceur a certains états de santé</AbilityCasterHediff>
 
   <!-- EN: Caster not in the right faction -->
   <AbilityCasterFaction>Le lanceur n'est pas dans la bonne faction</AbilityCasterFaction>
@@ -933,7 +933,7 @@
   <AbilityCasterAgeNotBetween>Le lanceur ne peut pas avoir entre {0} et {1} ans</AbilityCasterAgeNotBetween>
 
   <!-- EN: Target must be a pawn -->
-  <AbilityTargetMustBePawn>La cible doit être un colon</AbilityTargetMustBePawn>
+  <AbilityTargetMustBePawn>La cible doit être un personnage ou une créature</AbilityTargetMustBePawn>
 
   <!-- EN: Target must be in your faction -->
   <AbilityTargetPlayer>La cible doit être dans votre faction</AbilityTargetPlayer>
@@ -1041,10 +1041,10 @@
   <EBSG_TraitRestrictedEquipment_AnyOne>N'a aucun des traits requis</EBSG_TraitRestrictedEquipment_AnyOne>
 
   <!-- EN: Missing at least one required hediff -->
-  <EBSG_HediffRestrictedEquipment_All>Il manque au moins un hediff requis</EBSG_HediffRestrictedEquipment_All>
+  <EBSG_HediffRestrictedEquipment_All>Il manque au moins un état de santé requis</EBSG_HediffRestrictedEquipment_All>
 
   <!-- EN: Has none of required hediffs -->
-  <EBSG_HediffRestrictedEquipment_AnyOne>N'a aucun des hediffs requis</EBSG_HediffRestrictedEquipment_AnyOne>
+  <EBSG_HediffRestrictedEquipment_AnyOne>N'a aucun des états de santé requis</EBSG_HediffRestrictedEquipment_AnyOne>
 
   <!-- EN: Has {0} -->
   <!-- Conserver tels quels : {0} -->
