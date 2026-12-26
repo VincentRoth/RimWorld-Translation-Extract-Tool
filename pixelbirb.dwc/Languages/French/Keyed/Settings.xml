@@ -9,25 +9,25 @@
 
   <!-- EN: Ranged Cooldown Patch -->
   <!-- Auto (mémoire de traduction, autre mod : danzinagri.configurabledynamiccooldown) : à relire -->
-  <ConfigurableDynamicCooldown.RangedCooldownFactor>Patch du délai à distance</ConfigurableDynamicCooldown.RangedCooldownFactor>
+  <ConfigurableDynamicCooldown.RangedCooldownFactor>Patch du temps de recharge à distance</ConfigurableDynamicCooldown.RangedCooldownFactor>
 
   <!-- EN: If enabled, ranged cooldown is modified by manipulation. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Auto (mémoire de traduction, autre mod : danzinagri.configurabledynamiccooldown) : à relire -->
-  <ConfigurableDynamicCooldown.RangedCooldownFactor.Desc>Activé, le délai entre deux tirs dépend de la manipulation.</ConfigurableDynamicCooldown.RangedCooldownFactor.Desc>
+  <ConfigurableDynamicCooldown.RangedCooldownFactor.Desc>Activé, le temps de recharge entre deux tirs dépend de la manipulation.</ConfigurableDynamicCooldown.RangedCooldownFactor.Desc>
 
   <!-- EN: Melee Cooldown Patch -->
   <!-- Auto (mémoire de traduction, autre mod : danzinagri.configurabledynamiccooldown) : à relire -->
-  <ConfigurableDynamicCooldown.MeleeeCooldownFactor>Patch du délai au corps à corps</ConfigurableDynamicCooldown.MeleeeCooldownFactor>
+  <ConfigurableDynamicCooldown.MeleeeCooldownFactor>Patch du temps de recharge au corps à corps</ConfigurableDynamicCooldown.MeleeeCooldownFactor>
 
   <!-- EN: If enabled, melee cooldown is modified by manipulation. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Auto (mémoire de traduction, autre mod : danzinagri.configurabledynamiccooldown) : à relire -->
-  <ConfigurableDynamicCooldown.MeleeeCooldownFactor.Desc>Activé, le délai entre deux coups au corps à corps dépend de la manipulation.</ConfigurableDynamicCooldown.MeleeeCooldownFactor.Desc>
+  <ConfigurableDynamicCooldown.MeleeeCooldownFactor.Desc>Activé, le temps de recharge entre deux coups au corps à corps dépend de la manipulation.</ConfigurableDynamicCooldown.MeleeeCooldownFactor.Desc>
 
   <!-- EN: Cooldown Scale -->
   <!-- Auto (mémoire de traduction, autre mod : danzinagri.configurabledynamiccooldown) : à relire -->
-  <ConfigurableDynamicCooldown.Scale>Échelle du délai</ConfigurableDynamicCooldown.Scale>
+  <ConfigurableDynamicCooldown.Scale>Échelle du temps de recharge</ConfigurableDynamicCooldown.Scale>
 
   <!-- EN: Diminishing Returns -->
   <!-- Auto (mémoire de traduction, autre mod : danzinagri.configurabledynamiccooldown) : à relire -->
@@ -48,7 +48,7 @@
 
   <!-- EN: Curve Mode (how manipulation maps to cooldown): -->
   <!-- Auto (mémoire de traduction, autre mod : danzinagri.configurabledynamiccooldown) : à relire -->
-  <ConfigurableDynamicCooldown.CurveMode>Mode de courbe (effet de la manipulation sur le délai) :</ConfigurableDynamicCooldown.CurveMode>
+  <ConfigurableDynamicCooldown.CurveMode>Mode de courbe (effet de la manipulation sur le temps de recharge) :</ConfigurableDynamicCooldown.CurveMode>
 
   <!-- EN: Diminishing Returns (default) -->
   <!-- Auto (mémoire de traduction, autre mod : danzinagri.configurabledynamiccooldown) : à relire -->
@@ -56,7 +56,7 @@
 
   <!-- EN: Inverse Manipulation (cooldown = 1 / manipulation^strength) -->
   <!-- Auto (mémoire de traduction, autre mod : danzinagri.configurabledynamiccooldown) : à relire -->
-  <ConfigurableDynamicCooldown.CurveMode.Inverse>Manipulation inverse (délai = 1 / manipulation^force)</ConfigurableDynamicCooldown.CurveMode.Inverse>
+  <ConfigurableDynamicCooldown.CurveMode.Inverse>Manipulation inverse (temps de recharge = 1 / manipulation^force)</ConfigurableDynamicCooldown.CurveMode.Inverse>
 
   <!-- EN: Linear (no curve) -->
   <!-- Auto (mémoire de traduction, autre mod : danzinagri.configurabledynamiccooldown) : à relire -->
@@ -64,7 +64,7 @@
 
   <!-- EN: Cooldown multiplier = Manipulation^(-strength). At strength 1.0: 100% manipulation = 100% cooldown, 200% = 50%, 500% = 20%, 1000% = 10%. Higher strength rewards manipulation more aggressively. -->
   <!-- Auto (mémoire de traduction, autre mod : danzinagri.configurabledynamiccooldown) : à relire -->
-  <ConfigurableDynamicCooldown.InverseInfo>Multiplicateur de délai = manipulation^(-force). À force 1,0 : 100 % de manipulation = 100 % de délai, 200 % = 50 %, 500 % = 20 %, 1 000 % = 10 %. Une force plus élevée récompense davantage la manipulation.</ConfigurableDynamicCooldown.InverseInfo>
+  <ConfigurableDynamicCooldown.InverseInfo>Multiplicateur du temps de recharge = manipulation^(-force). À force 1,0 : 100 % de manipulation = 100 % de temps de recharge, 200 % = 50 %, 500 % = 20 %, 1 000 % = 10 %. Une force plus élevée récompense davantage la manipulation.</ConfigurableDynamicCooldown.InverseInfo>
 
   <!-- EN: Ranged Inverse Strength -->
   <!-- Auto (mémoire de traduction, autre mod : danzinagri.configurabledynamiccooldown) : à relire -->

@@ -18,11 +18,11 @@
   <!-- EN: Disable Gravship Cooldown -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~35 car. (EN: 25) max=35 -->
-  <Tweak_Gravship_DisableCooldown.label>Désactiver le délai du vaisseau</Tweak_Gravship_DisableCooldown.label>
+  <Tweak_Gravship_DisableCooldown.label>Désactiver le temps de recharge du vaisseau</Tweak_Gravship_DisableCooldown.label>
 
   <!-- EN: If enabled, this tweak will disable the cooldown after moving the gravship before you are allowed to launch again. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
-  <Tweak_Gravship_DisableCooldown.description>Si activé, cet ajustement supprime le délai à attendre après le déplacement du vaisseau avant de pouvoir décoller à nouveau.</Tweak_Gravship_DisableCooldown.description>
+  <Tweak_Gravship_DisableCooldown.description>Si activé, cet ajustement supprime le temps de recharge après le déplacement du vaisseau avant de pouvoir décoller à nouveau.</Tweak_Gravship_DisableCooldown.description>
 
   <!-- EN: Gravship Hull Conduits -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
@@ -36,16 +36,16 @@
   <!-- EN: Gravship Landing Outcomes -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~35 car. (EN: 25) max=35 -->
-  <TweakSubSection_GravshipLandingOutcome.label>Résultats d'atterrissage du vaisseau</TweakSubSection_GravshipLandingOutcome.label>
+  <TweakSubSection_GravshipLandingOutcome.label>Issues d'atterrissage du vaisseau</TweakSubSection_GravshipLandingOutcome.label>
 
   <!-- EN: Tweaks specific to the gravship landing outcome events. If all are disabled this may cause issues when it tries to run one. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
-  <TweakSubSection_GravshipLandingOutcome.description>Ajustements propres aux événements de résultat d'atterrissage du vaisseau. Si tous sont désactivés, cela peut poser problème au moment d'en lancer un.</TweakSubSection_GravshipLandingOutcome.description>
+  <TweakSubSection_GravshipLandingOutcome.description>Ajustements propres aux événements d'issue d'atterrissage du vaisseau. Si tous sont désactivés, cela peut poser problème au moment d'en lancer un.</TweakSubSection_GravshipLandingOutcome.description>
 
   <!-- EN: Disable Landing Outcome: Grav Nausea -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~49 car. (EN: 36) max=49 -->
-  <Tweak_GravshipLandingOutcome_GravNausea.label>Désactiver l'atterrissage : nausée gravitationnelle</Tweak_GravshipLandingOutcome_GravNausea.label>
+  <Tweak_GravshipLandingOutcome_GravNausea.label>Désactiver l'issue d'atterrissage : nausée gravitationnelle</Tweak_GravshipLandingOutcome_GravNausea.label>
 
   <!-- EN: If enabled, this tweak will disable landing event that gives pawns grav nausea. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
@@ -54,7 +54,7 @@
   <!-- EN: Disable Landing Outcome: Minor Gravship Crash -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~61 car. (EN: 45) max=61 -->
-  <Tweak_GravshipLandingOutcome_MinorGravshipCrash.label>Désactiver l'atterrissage : petit accident du vaisseau</Tweak_GravshipLandingOutcome_MinorGravshipCrash.label>
+  <Tweak_GravshipLandingOutcome_MinorGravshipCrash.label>Désactiver l'issue d'atterrissage : petit accident du vaisseau</Tweak_GravshipLandingOutcome_MinorGravshipCrash.label>
 
   <!-- EN: If enabled, this tweak will disable landing event where the gravship has a minor crash damaging parts of it. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
@@ -63,16 +63,16 @@
   <!-- EN: Disable Landing Outcome: Overheated Grav Engine -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~64 car. (EN: 47) max=64 -->
-  <Tweak_GravshipLandingOutcome_OverheatedGravEngine.label>Désactiver l'atterrissage : moteur à graviton en surchauffe</Tweak_GravshipLandingOutcome_OverheatedGravEngine.label>
+  <Tweak_GravshipLandingOutcome_OverheatedGravEngine.label>Désactiver l'issue d'atterrissage : moteur à graviton en surchauffe</Tweak_GravshipLandingOutcome_OverheatedGravEngine.label>
 
   <!-- EN: If enabled, this tweak will disable landing event that excessively increases the cooldown before next launch. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
-  <Tweak_GravshipLandingOutcome_OverheatedGravEngine.description>Si activé, cet ajustement désactive l'événement d'atterrissage qui allonge excessivement le délai avant le prochain décollage.</Tweak_GravshipLandingOutcome_OverheatedGravEngine.description>
+  <Tweak_GravshipLandingOutcome_OverheatedGravEngine.description>Si activé, cet ajustement désactive l'événement d'atterrissage qui allonge excessivement le temps de recharge avant le prochain décollage.</Tweak_GravshipLandingOutcome_OverheatedGravEngine.description>
 
   <!-- EN: Disable Landing Outcome: Thruster Breakdown -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~58 car. (EN: 43) max=58 -->
-  <Tweak_GravshipLandingOutcome_ThrusterBreakdown.label>Désactiver l'atterrissage : panne de propulseur</Tweak_GravshipLandingOutcome_ThrusterBreakdown.label>
+  <Tweak_GravshipLandingOutcome_ThrusterBreakdown.label>Désactiver l'issue d'atterrissage : panne de propulseur</Tweak_GravshipLandingOutcome_ThrusterBreakdown.label>
 
   <!-- EN: If enabled, this tweak will disable landing event that causes an immediate breakdown in thrusters. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
