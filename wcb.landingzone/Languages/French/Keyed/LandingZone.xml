@@ -1127,11 +1127,11 @@
 
   <!-- EN: Match: ANY of the selected {0} -->
   <!-- Conserver tels quels : {0} -->
-  <LandingZone_OperatorAny>Correspondance : N'IMPORTE LEQUEL des {0} choisis</LandingZone_OperatorAny>
+  <LandingZone_OperatorAny>Correspondance : N'IMPORTE LEQUEL des éléments choisis ({0})</LandingZone_OperatorAny>
 
   <!-- EN: Match: ALL of the selected {0} -->
   <!-- Conserver tels quels : {0} -->
-  <LandingZone_OperatorAll>Correspondance : TOUS les {0} choisis</LandingZone_OperatorAll>
+  <LandingZone_OperatorAll>Correspondance : TOUS les éléments choisis ({0})</LandingZone_OperatorAll>
 
   <!-- EN: OR operator: Tiles need AT LEAST ONE of the {0} selected {1}.\n\nMore flexible - typically produces more results. -->
   <!-- Contexte: Infobulle -->
@@ -1195,7 +1195,7 @@
   <LandingZone_FilterCoastal>Côtier</LandingZone_FilterCoastal>
 
   <!-- EN: Coastal Lake -->
-  <LandingZone_FilterCoastalLake>Lac côtier</LandingZone_FilterCoastalLake>
+  <LandingZone_FilterCoastalLake>Bord de lac</LandingZone_FilterCoastalLake>
 
   <!-- EN: World Feature -->
   <LandingZone_FilterFeature>Curiosité du monde</LandingZone_FilterFeature>
@@ -1454,7 +1454,7 @@
   <LandingZone_Preset_bayou_Description>Marais chauds, humides et malsains : marécages, boue, terrain difficile, végétation envahissante. Survie horrifique dans les marais.</LandingZone_Preset_bayou_Description>
 
   <!-- EN: Swampy | Hot+Wet | Muddy | Overgrown -->
-  <LandingZone_Preset_bayou_FilterSummary>Marécageux | Chaud et humide | Boueux | Envahi</LandingZone_Preset_bayou_FilterSummary>
+  <LandingZone_Preset_bayou_FilterSummary>Marécageux | Chaud et humide | Boueux | Végétation envahissante</LandingZone_Preset_bayou_FilterSummary>
 
   <!-- EN: Savannah -->
   <LandingZone_Preset_savannah_Name>Savane</LandingZone_Preset_savannah_Name>
@@ -1763,11 +1763,11 @@
   <LandingZone_ImportanceState_Priority>Priorité</LandingZone_ImportanceState_Priority>
 
   <!-- EN: Bucket View -->
-  <LandingZone_Workspace_BucketView>Vue par cases</LandingZone_Workspace_BucketView>
+  <LandingZone_Workspace_BucketView>Vue par compartiments</LandingZone_Workspace_BucketView>
 
   <!-- EN: Visual bucket-based filter configuration with drag-and-drop and OR grouping -->
   <!-- Contexte: Infobulle -->
-  <LandingZone_Workspace_BucketViewTooltip>Configuration visuelle des filtres par cases, avec glisser-déposer et groupes OU</LandingZone_Workspace_BucketViewTooltip>
+  <LandingZone_Workspace_BucketViewTooltip>Configuration visuelle des filtres par compartiments, avec glisser-déposer et groupes OU</LandingZone_Workspace_BucketViewTooltip>
 
   <!-- EN: Classic View -->
   <LandingZone_Workspace_ClassicView>Vue classique</LandingZone_Workspace_ClassicView>
@@ -1782,7 +1782,7 @@
   <LandingZone_Workspace_PaletteHeader>Palette de filtres</LandingZone_Workspace_PaletteHeader>
 
   <!-- EN: Click 'Add' to place a filter in a bucket -->
-  <LandingZone_Workspace_PaletteHint>Cliquez sur « Ajouter » pour placer un filtre dans une case</LandingZone_Workspace_PaletteHint>
+  <LandingZone_Workspace_PaletteHint>Cliquez sur « Ajouter » pour placer un filtre dans un compartiment</LandingZone_Workspace_PaletteHint>
 
   <!-- EN: Search filters... -->
   <LandingZone_Workspace_SearchPlaceholder>Chercher des filtres...</LandingZone_Workspace_SearchPlaceholder>
@@ -1848,7 +1848,7 @@
   <LandingZone_Workspace_LegendLine1>Obligatoire = doit être rempli | Exclu = disqualifie la case | Prioritaire/Préféré = influe sur le classement</LandingZone_Workspace_LegendLine1>
 
   <!-- EN: OR groups: 'any of' | Chips within bucket: AND together -->
-  <LandingZone_Workspace_LegendLine2>Groupes OU : « l'un de » | Éléments d'une même case : combinés par ET</LandingZone_Workspace_LegendLine2>
+  <LandingZone_Workspace_LegendLine2>Groupes OU : « l'un de » | Éléments d'un même compartiment : combinés par ET</LandingZone_Workspace_LegendLine2>
 
   <!-- EN: Require: {0} -->
   <!-- Conserver tels quels : {0} -->
@@ -1897,7 +1897,7 @@
   <!-- EN: {0}\nDrag to move between buckets | Ctrl/Cmd+Click to multi-select | Right-click to remove -->
   <!-- Contexte: Infobulle -->
   <!-- Conserver tels quels : {0} -->
-  <LandingZone_Workspace_ChipDragTooltip>{0}\nGlisser pour changer de case | Ctrl/Cmd + clic pour une sélection multiple | Clic droit pour retirer</LandingZone_Workspace_ChipDragTooltip>
+  <LandingZone_Workspace_ChipDragTooltip>{0}\nGlisser pour changer de compartiment | Ctrl/Cmd + clic pour une sélection multiple | Clic droit pour retirer</LandingZone_Workspace_ChipDragTooltip>
 
   <!-- EN: [Heavy filter - may affect performance] -->
   <!-- Conserver tels quels : [Heavy filter - may affect performance] -->
@@ -1945,11 +1945,11 @@
 
   <!-- EN: Reset all buckets to empty -->
   <!-- Contexte: Infobulle -->
-  <LandingZone_Workspace_ClearAllTooltip>Vider toutes les cases</LandingZone_Workspace_ClearAllTooltip>
+  <LandingZone_Workspace_ClearAllTooltip>Vider tous les compartiments</LandingZone_Workspace_ClearAllTooltip>
 
   <!-- EN: Are you sure you want to clear all filters from all buckets? -->
   <!-- Contexte: Dialogue de confirmation -->
-  <LandingZone_Workspace_ClearAllConfirm>Voulez-vous vraiment effacer tous les filtres de toutes les cases ?</LandingZone_Workspace_ClearAllConfirm>
+  <LandingZone_Workspace_ClearAllConfirm>Voulez-vous vraiment effacer tous les filtres de tous les compartiments ?</LandingZone_Workspace_ClearAllConfirm>
 
   <!-- EN: All filters cleared. -->
   <LandingZone_Workspace_Cleared>Tous les filtres ont été effacés.</LandingZone_Workspace_Cleared>
@@ -2136,7 +2136,7 @@
 
   <!-- EN: World map landmark features (ruins, structures).\n\nProvides interesting exploration opportunities and potential loot. -->
   <!-- Contexte: Infobulle -->
-  <LandingZone_Tooltip_Landmark>Curiosités de la carte du monde (ruines, structures).\n\nOffrent des occasions d'exploration intéressantes et du butin possible.</LandingZone_Tooltip_Landmark>
+  <LandingZone_Tooltip_Landmark>Points de repère de la carte du monde (ruines, structures).\n\nOffrent des occasions d'exploration intéressantes et du butin possible.</LandingZone_Tooltip_Landmark>
 
   <!-- EN: View top {0} matches -->
   <!-- Conserver tels quels : {0} -->
