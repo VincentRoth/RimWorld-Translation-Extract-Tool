@@ -21,7 +21,7 @@
     <li>threat-&gt;Menace</li>
     <li>threat-&gt;Incursion</li>
     <li>cult-&gt;le culte d'Horax</li>
-    <li>cult-&gt;les fidèles</li>
+    <li>cult-&gt;les cultistes</li>
     <li>cult-&gt;les fanatiques</li>
     <li>cult-&gt;la secte</li>
     <li>cult-&gt;les zélotes</li>
@@ -33,7 +33,7 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [asker_nameFull] [asker_faction_leaderTitle] [asker_faction_name] [asker_label] -->
   <Gha_ExterminateCult.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] de [asker_faction_name], nous a envoyé un message. Un culte d'Horax nouvellement formé a été repéré non loin, et ses activités menacent gravement la région.\n\n[asker_label] nous demande d'éliminer les fidèles et de démanteler leurs activités avant qu'ils ne s'étendent davantage.</li>
+    <li>questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] de [asker_faction_name], nous a envoyé un message. Un culte d'Horax nouvellement formé a été repéré non loin, et ses activités menacent gravement la région.\n\n[asker_label] nous demande d'éliminer les cultistes et de démanteler leurs activités avant qu'ils ne s'étendent davantage.</li>
   </Gha_ExterminateCult.questDescriptionRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->
@@ -44,7 +44,7 @@
   <!-- EN: the gathering of cultists have dissapeared. The quest [resolvedQuestName] has expired. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <Gha_ExterminateCult.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Le rassemblement de fidèles a disparu. La quête [resolvedQuestName] a expiré.</Gha_ExterminateCult.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+  <Gha_ExterminateCult.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Le rassemblement de cultistes a disparu. La quête [resolvedQuestName] a expiré.</Gha_ExterminateCult.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
 
   <!-- EN: Quest failed: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
@@ -55,7 +55,7 @@
   <!-- EN: After being discovered, the the gathering of cultists have dissapeared. The quest [resolvedQuestName] has ended. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <Gha_ExterminateCult.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>Une fois découvert, le rassemblement de fidèles a disparu. La quête [resolvedQuestName] est terminée.</Gha_ExterminateCult.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
+  <Gha_ExterminateCult.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>Une fois découvert, le rassemblement de cultistes a disparu. La quête [resolvedQuestName] est terminée.</Gha_ExterminateCult.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
 
   <!-- EN: Payment arrived -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->

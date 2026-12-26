@@ -41,7 +41,7 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [map_definite] [asker_nameFull] -->
   <Gha_CultRitual.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;Les services de renseignement du syndicat ont repéré un temple du culte d'Horax près de [map_definite]. Un rituel de grande ampleur est en cours et, s'il s'achève, les conséquences pourraient être catastrophiques.\n\nLe syndicat veut que nous éliminions les fidèles avant la fin du rituel. La zone est lourdement gardée et le temps presse, prévient [asker_nameFull].</li>
+    <li>questDescription-&gt;Les services de renseignement du syndicat ont repéré un temple du culte d'Horax près de [map_definite]. Un rituel de grande ampleur est en cours et, s'il s'achève, les conséquences pourraient être catastrophiques.\n\nLe syndicat veut que nous éliminions les cultistes avant la fin du rituel. La zone est lourdement gardée et le temps presse, prévient [asker_nameFull].</li>
   </Gha_CultRitual.questDescriptionRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->
@@ -52,7 +52,7 @@
   <!-- EN: The gathering of the gathering of cultists have dissapeared and the ritual was a success. The quest [resolvedQuestName] has expired. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <Gha_CultRitual.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Le rassemblement de fidèles a disparu et le rituel a réussi. La quête [resolvedQuestName] a expiré.</Gha_CultRitual.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+  <Gha_CultRitual.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Le rassemblement de cultistes a disparu et le rituel a réussi. La quête [resolvedQuestName] a expiré.</Gha_CultRitual.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
 
   <!-- EN: Quest failed: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
@@ -63,7 +63,7 @@
   <!-- EN: After being discovered, the gathering of cultists have dissapeared and the ritual was a success. The quest [resolvedQuestName] has ended. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <Gha_CultRitual.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>Une fois découvert, le rassemblement de fidèles a disparu et le rituel a réussi. La quête [resolvedQuestName] est terminée.</Gha_CultRitual.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
+  <Gha_CultRitual.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>Une fois découvert, le rassemblement de cultistes a disparu et le rituel a réussi. La quête [resolvedQuestName] est terminée.</Gha_CultRitual.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
 
   <!-- EN: Payment arrived -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
@@ -73,7 +73,7 @@
   <!-- EN: You have defeated the cultists!\n\nThe payment from [asker_faction_name] has arrived. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [asker_faction_name] -->
-  <Gha_CultRitual.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>Vous avez vaincu les fidèles !\n\nLe paiement de [asker_faction_name] est arrivé.</Gha_CultRitual.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>
+  <Gha_CultRitual.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>Vous avez vaincu les cultistes !\n\nLe paiement de [asker_faction_name] est arrivé.</Gha_CultRitual.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>
 
   <!-- EN: [asker_faction_royalFavorLabel] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->

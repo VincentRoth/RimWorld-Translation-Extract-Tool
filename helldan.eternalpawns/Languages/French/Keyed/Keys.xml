@@ -10,7 +10,7 @@
 
   <!-- EN: If enabled, new pawns will not be saved once the limit is reached. Returning veterans are always saved regardless of the limit. -->
   <!-- Contexte: Infobulle -->
-  <FP_EnableFactionLimitTooltip>Si activé, les nouveaux colons ne sont plus sauvegardés une fois la limite atteinte. Les vétérans de retour sont toujours sauvegardés, quelle que soit la limite.</FP_EnableFactionLimitTooltip>
+  <FP_EnableFactionLimitTooltip>Si activé, les nouveaux personnages ne sont plus sauvegardés une fois la limite atteinte. Les vétérans de retour sont toujours sauvegardés, quelle que soit la limite.</FP_EnableFactionLimitTooltip>
 
   <!-- EN: Veteran Limit per Faction: {0} -->
   <!-- Conserver tels quels : {0} -->
@@ -28,7 +28,7 @@
   <!-- EN: Displays the 'Memory' button in the Social tab. Allows you to manually save any NPC to the veteran database (bypassing limits and filters) and write personal notes for specific pawns. -->
   <!-- Contexte: Texte de bouton - TRÈS court -->
   <!-- Limite: ~240 car. (EN: 183) max=240 -->
-  <FP_ShowVIPButtonTooltip>Affiche le bouton « Mémoire » dans l'onglet Social. Permet de sauvegarder manuellement n'importe quel PNJ dans la base de données des vétérans (en ignorant les limites et les filtres) et d'écrire des notes personnelles sur certains colons.</FP_ShowVIPButtonTooltip>
+  <FP_ShowVIPButtonTooltip>Affiche le bouton « Mémoire » dans l'onglet Social. Permet de sauvegarder manuellement n'importe quel PNJ dans la base de données des vétérans (en ignorant les limites et les filtres) et d'écrire des notes personnelles sur certains personnages.</FP_ShowVIPButtonTooltip>
 
   <!-- EN: Rest Days After Return: {0} -->
   <!-- Conserver tels quels : {0} -->
@@ -44,7 +44,7 @@
 
   <!-- EN: Number of rest days before 'hibernating' a pawn for optimization purposes. -->
   <!-- Contexte: Infobulle -->
-  <FP_ForcedFreezeDaysTooltip>Nombre de jours de repos avant de « mettre en hibernation » un colon à des fins d'optimisation.</FP_ForcedFreezeDaysTooltip>
+  <FP_ForcedFreezeDaysTooltip>Nombre de jours de repos avant de « mettre en hibernation » un personnage à des fins d'optimisation.</FP_ForcedFreezeDaysTooltip>
 
   <!-- EN: Veteran Recall Chance: {0}% -->
   <!-- Conserver tels quels : {0} -->
@@ -52,7 +52,7 @@
 
   <!-- EN: Probability of using an existing veteran instead of generating a new pawn for world events. -->
   <!-- Contexte: Infobulle -->
-  <FP_VeteranRecallChanceTooltip>Probabilité d'utiliser un vétéran existant plutôt que de générer un nouveau colon pour les événements du monde.</FP_VeteranRecallChanceTooltip>
+  <FP_VeteranRecallChanceTooltip>Probabilité d'utiliser un vétéran existant plutôt que de générer un nouveau personnage pour les événements du monde.</FP_VeteranRecallChanceTooltip>
 
   <!-- EN: Old Age Mortality Multiplier: {0}% -->
   <!-- Conserver tels quels : {0} -->
@@ -68,7 +68,7 @@
 
   <!-- EN: Probability of a veteran dying each year from unknown circumstances (accidents, diseases, conflicts). This applies to pawns of ANY age. -->
   <!-- Contexte: Description / infobulle -->
-  <FP_RandomDeathDesc>Probabilité qu'un vétéran meure chaque année dans des circonstances inconnues (accidents, maladies, conflits). S'applique aux colons de TOUT âge.</FP_RandomDeathDesc>
+  <FP_RandomDeathDesc>Probabilité qu'un vétéran meure chaque année dans des circonstances inconnues (accidents, maladies, conflits). S'applique aux personnages de TOUT âge.</FP_RandomDeathDesc>
 
   <!-- EN: Annual Disease Chance Multiplier: {0}% -->
   <!-- Conserver tels quels : {0} -->
@@ -157,7 +157,7 @@
   <!-- EN: Display the 'Memory' button in the bottom action bar when a pawn is selected. -->
   <!-- Contexte: Texte de bouton - TRÈS court -->
   <!-- Limite: ~103 car. (EN: 77) max=103 -->
-  <FP_ShowGizmoButtonTooltip>Affiche le bouton « Mémoire » dans la barre d'actions du bas lorsqu'un colon est sélectionné.</FP_ShowGizmoButtonTooltip>
+  <FP_ShowGizmoButtonTooltip>Affiche le bouton « Mémoire » dans la barre d'actions du bas lorsqu'un personnage est sélectionné.</FP_ShowGizmoButtonTooltip>
 
   <!-- EN: Automatically Save Wanderers -->
   <FP_AutoSaveWanderers>Sauvegarder automatiquement les vagabonds</FP_AutoSaveWanderers>
@@ -182,12 +182,12 @@
 
   <!-- EN: Open memory panel to manage this pawn's status and notes. -->
   <!-- Contexte: Description / infobulle -->
-  <FP_OpenPawnMemoryPanelDesc>Ouvre le panneau de mémoire pour gérer le statut et les notes de ce colon.</FP_OpenPawnMemoryPanelDesc>
+  <FP_OpenPawnMemoryPanelDesc>Ouvre le panneau de mémoire pour gérer le statut et les notes de ce personnage.</FP_OpenPawnMemoryPanelDesc>
 
   <!-- EN: Acquaintance\nI've met them before. They have their own path in the world, and who knows when we'll meet again. -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~147 car. (EN: 111) max=147 -->
-  <FP_StatusVeteran>Connaissance\nJe les ai déjà rencontrés. Ils ont leur propre chemin dans le monde, et qui sait quand nous nous reverrons.</FP_StatusVeteran>
+  <FP_StatusVeteran>Connaissance\nNos chemins se sont déjà croisés. Cette personne suit sa propre route dans le monde, et qui sait quand nous nous reverrons.</FP_StatusVeteran>
 
   <!-- EN: I'll Remember You\nYou've marked this character. If they leave these lands alive, their story will continue. -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
@@ -230,7 +230,7 @@
 
   <!-- EN: Allows the mod to 'put to sleep' inactive pawns to improve performance. Disable if using other aggressive optimization mods. -->
   <!-- Contexte: Infobulle -->
-  <FP_EnableMothballTooltip>Permet au mod de « mettre en sommeil » les colons inactifs pour améliorer les performances. À désactiver si vous utilisez d'autres mods d'optimisation agressive.</FP_EnableMothballTooltip>
+  <FP_EnableMothballTooltip>Permet au mod de « mettre en sommeil » les personnages inactifs pour améliorer les performances. À désactiver si vous utilisez d'autres mods d'optimisation agressive.</FP_EnableMothballTooltip>
 
   <!-- EN: Enable Hair Graying -->
   <FP_EnableAgingVisuals>Activer le blanchiment des cheveux</FP_EnableAgingVisuals>
