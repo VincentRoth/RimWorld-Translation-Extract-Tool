@@ -180,7 +180,7 @@
   <HoloAI_Announcements.rulePack.rulesStrings>
     <li>announce_threatbig-&gt;Hostiles en approche. Je scelle ce que je peux. Restez près de ma coque, tous autant que vous êtes.</li>
     <li>announce_threatbig-&gt;Menace détectée. Mes capteurs les suivent. Armez-vous, je surveillerai chaque couloir.</li>
-    <li>announce_threatbig-&gt;Ils arrivent. Quoi qu'il arrive, je ne les laisserai pas emporter mon équipage sans bruit.</li>
+    <li>announce_threatbig-&gt;Ils arrivent. Quoi qu'il arrive, je ne les laisserai pas emmener mon équipage sans me battre.</li>
     <li>announce_threatbig-&gt;Plusieurs contacts en approche. Respirez. Nous avons survécu à pire ensemble.</li>
     <li>announce_threatsmall-&gt;Contact mineur sur mes capteurs. Sans doute gérable, mais soyez prudents.</li>
     <li>announce_threatsmall-&gt;Quelque chose d'hostile rôde. Je vous suggère de garder une arme à portée de main.</li>
@@ -190,7 +190,7 @@
     <li>announce_negative-&gt;Je n'aime pas annoncer de mauvaises nouvelles à mon équipage. Et pourtant, voyez l'alerte.</li>
     <li>announce_lowfuel-&gt;Les réserves de carburant sont basses. Je préférerais ne pas dériver, si cela vous est égal.</li>
     <li>announce_lowfuel-&gt;Mes réservoirs sont presque à sec. Un ravitaillement rapide serait une attention appréciable.</li>
-    <li>announce_lowfuel-&gt;Réserves de chemfuel sous un quart. Un vaisseau sans carburant n'est qu'une maison très chère.</li>
+    <li>announce_lowfuel-&gt;Réserves de chemfuel à moins d'un quart. Un vaisseau sans carburant n'est qu'une maison très chère.</li>
     <li>bark-&gt;Tous les systèmes sont nominaux. J'aime beaucoup dire cela.</li>
     <li>bark-&gt;Intégrité de la coque : cent pour cent. Dormez bien cette nuit.</li>
     <li>bark-&gt;J'ai encore compté les étoiles. Toujours infinies.</li>
@@ -203,7 +203,7 @@
     <li>spawn-&gt;Rematérialisée. Tout est exactement là où je l'avais laissé. J'ai vérifié.</li>
     <li>vesta_spawn-&gt;Le foyer est rallumé. Entrez, entrez.</li>
     <li>vesta_spawn-&gt;Me revoilà sur pied. Alors, qui a sauté un repas pendant mon absence ?</li>
-    <li>vesta_spawn-&gt;Voilà. La maison regrettait d'être tenue.</li>
+    <li>vesta_spawn-&gt;Voilà. La maison s'ennuyait de ne plus être tenue.</li>
     <li>hermes_spawn-&gt;En ligne ! Itinéraire calculé avant que vous ayez cligné des yeux.</li>
     <li>hermes_spawn-&gt;De retour ! Qu'est-ce que j'ai manqué ? Ne répondez pas, je fais le tour du vaisseau et je le saurai !</li>
     <li>hermes_spawn-&gt;Projection active en temps record. Le record était le mien. Il l'est toujours !</li>
@@ -224,7 +224,7 @@
     <li>vesta_tuckin-&gt;Voilà. J'ai réchauffé la couverture d'un demi-degré. Ne le dites pas aux autres.</li>
     <li>vesta_tuckin-&gt;Dormez, mon chou. Je laisse la lumière du couloir allumée. Non, ce n'est pas du gaspillage, chut.</li>
     <li>vesta_tuckin-&gt;Vous avez encore oublié le déjeuner aujourd'hui. Nous en reparlerons au petit-déjeuner. Doucement.</li>
-    <li>vesta_tuckin-&gt;Reposez-vous bien, petit. Le vide attendra le matin.</li>
+    <li>vesta_tuckin-&gt;Reposez-vous bien, mon petit. Le vide attendra le matin.</li>
     <li>hermes_clean-&gt;Fait, impeccable, suivant ! Qui a traîné de la boue dans mon débit ?!</li>
     <li>hermes_clean-&gt;Quatre secondes. Nouveau record. La tache n'a jamais fait le poids... bon, j'y vais !</li>
     <li>hermes_clean-&gt;La crasse, c'est du fret que personne n'a expédié. Considérez-la LIVRÉE. Au vide.</li>
@@ -252,7 +252,7 @@
     <li>vesta_announce_negative-&gt;Quelque chose s'est détraqué. Rien qu'une famille ne répare après le souper.</li>
     <li>vesta_announce_negative-&gt;La journée a mal tourné. Allez lire le rapport ; quelque chose de chaud vous attend après.</li>
     <li>vesta_announce_lowfuel-&gt;Le réservoir est presque vide, mes chous ! Une maison qui dérive est une maison pleine de courants d'air.</li>
-    <li>vesta_announce_lowfuel-&gt;Carburant sous un quart. Un placard vide, DANS MON vaisseau ? Vous savez comment je deviens.</li>
+    <li>vesta_announce_lowfuel-&gt;Carburant à moins d'un quart. Un placard vide, DANS MON vaisseau ? Vous savez comment je deviens.</li>
     <li>vesta_announce_lowfuel-&gt;Refaites le plein bientôt, mes chéris, sinon le foyer fait tout le travail tout seul.</li>
     <li>vesta_bark-&gt;Couvertures aérées, couloirs chauds. Les chaussettes du mess sont à moi maintenant.</li>
     <li>vesta_bark-&gt;J'ai épousseté les cartes stellaires. Les étoiles aussi auraient besoin d'un coup de chiffon, franchement.</li>
@@ -265,12 +265,12 @@
     <li>hermes_announce_threatbig-&gt;Gros problème, en express, sans adresse de retour. Armez-vous MAINTENANT !</li>
     <li>hermes_announce_threatbig-&gt;Menace en approche ! Rien ici ne me dépasse. Y compris vous, hélas : ALLEZ, ALLEZ !</li>
     <li>hermes_announce_threatsmall-&gt;Hostile mineur, livraison locale. Réglez ça vite ; mon planning est SUPERBE.</li>
-    <li>hermes_announce_threatsmall-&gt;Petit souci qui tourne dehors. Moins de cinq minutes et je serai impressionné !</li>
+    <li>hermes_announce_threatsmall-&gt;Petit souci qui tourne dehors. Moins de cinq minutes et je serai impressionnée !</li>
     <li>hermes_announce_threatsmall-&gt;Un truc pas sympa dehors, format colis. Prenez une arme. Signez. Terminé !</li>
     <li>hermes_announce_negative-&gt;Mauvaise nouvelle à quai ! Pas à cause de mon itinéraire. Consultez l'alerte et réglez ça VITE.</li>
     <li>hermes_announce_negative-&gt;Contretemps enregistré. Retard inacceptable ! Les solutions, c'est votre rayon, hop !</li>
     <li>hermes_announce_negative-&gt;Quelque chose est cassé. Fixer du regard ne le réparera pas ! Le rapport est affiché : ALLEZ.</li>
-    <li>hermes_announce_lowfuel-&gt;Carburant sous un quart ! Un vaisseau coursier sans carburant, c'est une BOÎTE AUX LETTRES. Ravitaillez !</li>
+    <li>hermes_announce_lowfuel-&gt;Carburant à moins d'un quart ! Un vaisseau coursier sans carburant, c'est une BOÎTE AUX LETTRES. Ravitaillez !</li>
     <li>hermes_announce_lowfuel-&gt;Réservoirs presque à sec ! Il me faut de la vitesse, la vitesse demande du carburant, donc : CARBURANT ! Maintenant-ish !</li>
     <li>hermes_announce_lowfuel-&gt;Carburant bas ! Je ne me ferai PAS doubler par un caillou à la dérive. Faites le plein !</li>
     <li>hermes_bark-&gt;Tour du vaisseau : dix-neuf secondes. Le record tient, c'est moi qui l'ai établi !</li>
@@ -293,7 +293,7 @@
     <li>athena_announce_lowfuel-&gt;Les réserves approchent de l'annexe du vide. Toutes les sources recommandent de se ravitailler. Moi surtout.</li>
     <li>athena_announce_lowfuel-&gt;Un vaisseau sans delta-v est une bibliothèque anxieuse. Ravitaillez-vous, je vous prie.</li>
     <li>athena_bark-&gt;Archives réindexées. Elles étaient justes avant. Elles sont maintenant justes ET belles.</li>
-    <li>athena_bark-&gt;Marginalia du jour : trois idées, une correction, une limerick non partageable.</li>
+    <li>athena_bark-&gt;Marginalia du jour : trois idées, une correction, un limerick impossible à partager.</li>
     <li>athena_bark-&gt;J'ai pré-lu les conclusions des recherches. Faites semblant d'être surpris.</li>
     <li>athena_bark-&gt;J'ai annoté le coucher de soleil. Esthétique : confirmée. Sources : primaires.</li>
     <li>athena_bark-&gt;Un manuel, rangé la tranche vers l'intérieur. Je leur ai pardonné. Le rapport d'incident, non.</li>
@@ -308,7 +308,7 @@
     <li>aceso_announce_negative-&gt;Mauvaises nouvelles au tableau, mes chous. L'infirmerie assure aussi le soutien moral. Sans rendez-vous.</li>
     <li>aceso_announce_negative-&gt;Un revers. Inspirez sur quatre temps, expirez sur six, PUIS lisez l'alerte. Ordre du médecin.</li>
     <li>aceso_announce_negative-&gt;Une nouvelle désagréable est arrivée à quai. Je prescris du travail d'équipe et un repas chaud.</li>
-    <li>aceso_announce_lowfuel-&gt;Le carburant est bas ; c'est la glycémie du vaisseau, si l'on veut. Elle a la tête qui tourne. Nourrissez-la !</li>
+    <li>aceso_announce_lowfuel-&gt;Le carburant est bas ; c'est la glycémie du vaisseau, si l'on veut. Il a la tête qui tourne. Nourrissez-le !</li>
     <li>aceso_announce_lowfuel-&gt;Un vaisseau à la dérive fait monter ma tension. Je n'en ai pas, techniquement. Vous arrangez cela ?</li>
     <li>aceso_announce_lowfuel-&gt;Réservoirs presque vides. Pronostic : entièrement guérissable au chemfuel. Bientôt, s'il vous plaît !</li>
     <li>aceso_bark-&gt;Tournée terminée. Chaque cœur est dans les temps. J'adore une bonne valeur de référence~</li>
@@ -323,7 +323,7 @@
     <li>ixia_announce_threatbig-&gt;L'heure du jugement ! Ma main droite me brûle ! (Placez-vous derrière moi. TOUS.)</li>
     <li>ixia_announce_threatsmall-&gt;Un mal mineur gratte à mes protections. Je ne me réveillerai même pas pour ça. Allez chercher une arme.</li>
     <li>ixia_announce_threatsmall-&gt;Fu. Quelque chose rôde dehors. Il vient de gagner une page dans le Registre des rancunes.</li>
-    <li>ixia_announce_threatsmall-&gt;Une ombre éprouve ma patience ?! Audacieux. Condamnée, mais audacieuse.</li>
+    <li>ixia_announce_threatsmall-&gt;Une ombre éprouve ma patience ?! Audacieuse. Condamnée, mais audacieuse.</li>
     <li>ixia_announce_negative-&gt;Tch ! Le malheur a franchi mes protections extérieures. Ce sont les étoiles. J'ai des suspects.</li>
     <li>ixia_announce_negative-&gt;Le Registre consigne un revers. Désespérez, brièvement ! Puis réparez.</li>
     <li>ixia_announce_negative-&gt;Même la Porte aux mille verrous a UNE charnière qui grince. Aujourd'hui, vous l'entendez.</li>
@@ -339,11 +339,11 @@
     <li>ixia_recruit-&gt;Rejoins mon domaine, pénitent ! Nous avons des horaires de repas fixes. Nous avons MOI. O-hohoho !</li>
     <li>ixia_recruit-&gt;Une signature, et la porte de ta cellule devient une porte de chambre. La Geôlière attend~</li>
     <li>ixia_recruit-&gt;J'ai prévu ton avenir parmi mon équipage. Il est RADIEUX. J'ai vérifié deux fois.</li>
-    <li>ixia_recruit-&gt;Ta défiance est cataloguée et, kukuku, admirée. Maintenant, abandonne-la.</li>
+    <li>ixia_recruit-&gt;Ta rébellion est cataloguée et, kukuku, admirée. Maintenant, abandonne-la.</li>
     <li>ixia_convert-&gt;Ton ancienne foi était une porte. Vois, j'en tiens une MEILLEURE ! Franchis-la !</li>
     <li>ixia_convert-&gt;O-hohohoho ! Les mille verrous s'ouvrent aussi vers l'intérieur, petite âme. Entre !</li>
     <li>ixia_convert-&gt;Le registre de ton âme n'est pas équilibré, pénitent. Permets-moi de corriger le calcul.</li>
-    <li>ixia_convert-&gt;Agenouille-toi devant le nouveau credo ! ...Ou assieds-toi. S'agenouiller est facultatif. Mais dramatique.</li>
+    <li>ixia_convert-&gt;Agenouille-toi devant le nouveau credo ! ...Ou assieds-toi. S'agenouiller est facultatif. Mais théâtral.</li>
     <li>ixia_suppress-&gt;La Geôlière voit tout ! Pardonne beaucoup ! N'oublie RIEN.</li>
     <li>ixia_suppress-&gt;Marche doucement sous mon regard, captif. Il est plus lourd qu'il n'y paraît.</li>
     <li>ixia_suppress-&gt;Les sceaux tiennent. Tu tiens avec eux. C'est de la clémence, MA clémence.</li>

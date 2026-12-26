@@ -179,44 +179,49 @@
     <li>r_name(p=0.01)-&gt;La tempête lupine</li>
     <li>r_name(p=2)-&gt;[narrative_name]</li>
     <li>r_name(p=1)-&gt;[ship_word] [narrative_name]</li>
-    <li>r_name(p=0.5)-&gt;[ship_prefix] [ship_word] [Color]</li>
-    <li>r_name(p=0.5)-&gt;[ship_prefix] [ship_word] [AdjectiveBadass]</li>
-    <li>r_name(p=0.5)-&gt;[ship_prefix] [bird] [AdjectiveBadass]</li>
+    <li>r_name(p=0.5)-&gt;[ship_prefix] [ship_m] [Color]</li>
+    <li>r_name(p=0.5)-&gt;[ship_prefix] [ship_m] [AdjectiveBadass]</li>
+    <li>r_name(p=0.5)-&gt;[ship_prefix] [bird_m] [AdjectiveBadass]</li>
     <li>r_name(p=0.5)-&gt;[ship_prefix] [AnimalBadass] [flying_adjective]</li>
     <li>r_name(p=0.5)-&gt;[storyname]</li>
     <li>r_name(p=0.2)-&gt;[greekmyth_noun] [Color]</li>
     <li>r_name(p=0.2)-&gt;[ship_prefix] [greekmyth_noun]</li>
-    <li>r_name(p=1.5)-&gt;[ship_word] [pirate_adjective]</li>
+    <li>r_name(p=1.3)-&gt;[ship_m] [pirate_adjective_m]</li>
+    <li>r_name(p=0.2)-&gt;[ship_f] [pirate_adjective_f]</li>
     <li>r_name(p=1)-&gt;[pirate_concept] de [subject]</li>
     <li>r_name(p=1)-&gt;[ship_word] de [pirate_concept]</li>
-    <li>r_name(p=0.5)-&gt;[bird] [pirate_adjective]</li>
+    <li>r_name(p=0.4)-&gt;[bird_m] [pirate_adjective_m]</li>
+    <li>r_name(p=0.1)-&gt;[bird_f] [pirate_adjective_f]</li>
     <li>ship_prefix(p=2)-&gt;</li>
     <li>ship_prefix(p=2)-&gt;</li>
-    <li>narrative_name-&gt;[thing_badass] [AdjectiveNatural]</li>
-    <li>narrative_name-&gt;[thing_badass] [AdjectiveLarge]</li>
+    <li>narrative_name-&gt;[thing_m] [AdjectiveNatural]</li>
+    <li>narrative_name-&gt;[thing_m] [AdjectiveLarge]</li>
     <li>narrative_name-&gt;[thing_badass] [Direction]</li>
     <li>narrative_name-&gt;[thing_badass]</li>
-    <li>narrative_name(p=2)-&gt;[thing_badass] [pirate_adjective]</li>
-    <li>thing_badass-&gt;[AnimalBadass]</li>
-    <li>thing_badass-&gt;[AnimalBadass] chasseur</li>
-    <li>thing_badass-&gt;triomphe</li>
-    <li>thing_badass-&gt;victoire</li>
-    <li>thing_badass-&gt;revanche</li>
-    <li>thing_badass-&gt;agonie</li>
-    <li>thing_badass-&gt;tourment</li>
-    <li>thing_badass-&gt;vengeance</li>
-    <li>thing_badass-&gt;angoisse</li>
-    <li>thing_badass-&gt;misère</li>
-    <li>thing_badass-&gt;tyrannie</li>
-    <li>thing_badass-&gt;terreur</li>
-    <li>thing_badass-&gt;chaos</li>
-    <li>thing_badass-&gt;anarchie</li>
-    <li>thing_badass-&gt;pillage</li>
-    <li>thing_badass-&gt;mutinerie</li>
-    <li>thing_badass-&gt;ruine</li>
-    <li>thing_badass-&gt;malveillance</li>
-    <li>thing_badass-&gt;racaille</li>
-    <li>thing_badass-&gt;crâne</li>
+    <li>narrative_name-&gt;[thing_m] [pirate_adjective_m]</li>
+    <li>narrative_name-&gt;[thing_f] [pirate_adjective_f]</li>
+    <li>thing_badass(p=7)-&gt;[thing_m]</li>
+    <li>thing_badass(p=13)-&gt;[thing_f]</li>
+    <li>thing_m-&gt;[AnimalBadass]</li>
+    <li>thing_m-&gt;chasseur de [AnimalBadass]</li>
+    <li>thing_m-&gt;triomphe</li>
+    <li>thing_f-&gt;victoire</li>
+    <li>thing_f-&gt;revanche</li>
+    <li>thing_f-&gt;agonie</li>
+    <li>thing_m-&gt;tourment</li>
+    <li>thing_f-&gt;vengeance</li>
+    <li>thing_f-&gt;angoisse</li>
+    <li>thing_f-&gt;misère</li>
+    <li>thing_f-&gt;tyrannie</li>
+    <li>thing_f-&gt;terreur</li>
+    <li>thing_m-&gt;chaos</li>
+    <li>thing_f-&gt;anarchie</li>
+    <li>thing_m-&gt;pillage</li>
+    <li>thing_f-&gt;mutinerie</li>
+    <li>thing_f-&gt;ruine</li>
+    <li>thing_f-&gt;malveillance</li>
+    <li>thing_f-&gt;racaille</li>
+    <li>thing_m-&gt;crâne</li>
     <li>storyname(p=50)-&gt;[story_result] de [subject]</li>
     <li>storyname(p=2)-&gt;[BodyPart] de [subject]</li>
     <li>storyname-&gt;[Gore] de [subject]</li>
@@ -265,52 +270,63 @@
     <li>greekmyth_noun-&gt;Tartare</li>
     <li>greekmyth_noun-&gt;Cerbère</li>
     <li>greekmyth_noun-&gt;Charon</li>
-    <li>bird-&gt;faucon</li>
-    <li>bird-&gt;aigle</li>
-    <li>bird-&gt;épervier</li>
-    <li>bird-&gt;crécerelle</li>
-    <li>bird-&gt;vautour</li>
-    <li>bird-&gt;corbeau</li>
-    <li>bird-&gt;corneille</li>
-    <li>bird-&gt;busard</li>
+    <li>bird_m-&gt;faucon</li>
+    <li>bird_m-&gt;aigle</li>
+    <li>bird_m-&gt;épervier</li>
+    <li>bird_f-&gt;crécerelle</li>
+    <li>bird_m-&gt;vautour</li>
+    <li>bird_m-&gt;corbeau</li>
+    <li>bird_f-&gt;corneille</li>
+    <li>bird_m-&gt;busard</li>
     <li>flying_adjective(p=2)-&gt;volant</li>
     <li>flying_adjective-&gt;aéroporté</li>
     <li>flying_adjective-&gt;flottant</li>
     <li>flying_adjective-&gt;ailé</li>
     <li>flying_adjective-&gt;tombant</li>
     <li>flying_adjective-&gt;planant</li>
-    <li>ship_word(p=5)-&gt;vaisseau</li>
-    <li>ship_word(p=5)-&gt;vaisseau gravitationnel</li>
-    <li>ship_word(p=2)-&gt;vaisseau [AdjectiveNatural]</li>
-    <li>ship_word-&gt;navire de guerre</li>
-    <li>ship_word-&gt;frégate</li>
-    <li>ship_word-&gt;bâtiment</li>
-    <li>ship_word-&gt;navette</li>
-    <li>ship_word-&gt;croiseur</li>
-    <li>ship_word-&gt;transport</li>
-    <li>ship_word-&gt;galère</li>
-    <li>ship_word-&gt;galion</li>
-    <li>ship_word-&gt;drakkar</li>
-    <li>ship_word-&gt;cargo</li>
-    <li>ship_word-&gt;rafiot</li>
-    <li>ship_word-&gt;trirème</li>
-    <li>ship_word-&gt;zéphyr</li>
-    <li>ship_word(p=3)-&gt;pillard</li>
-    <li>ship_word(p=3)-&gt;écumeur</li>
-    <li>ship_word(p=2)-&gt;corsaire</li>
-    <li>ship_word(p=2)-&gt;maraudeur</li>
-    <li>ship_word-&gt;cuirassé</li>
-    <li>ship_word-&gt;intercepteur</li>
-    <li>ship_word-&gt;destroyer</li>
-    <li>pirate_adjective-&gt;sanglant</li>
-    <li>pirate_adjective-&gt;noir</li>
-    <li>pirate_adjective-&gt;maudit</li>
-    <li>pirate_adjective-&gt;rouillé</li>
-    <li>pirate_adjective-&gt;cramoisi</li>
-    <li>pirate_adjective-&gt;renégat</li>
-    <li>pirate_adjective-&gt;de fer</li>
-    <li>pirate_adjective-&gt;brisé</li>
-    <li>pirate_adjective-&gt;maléfique</li>
+    <li>ship_word(p=9)-&gt;[ship_m]</li>
+    <li>ship_word-&gt;[ship_f]</li>
+    <li>ship_m(p=5)-&gt;vaisseau</li>
+    <li>ship_m(p=5)-&gt;vaisseau gravitationnel</li>
+    <li>ship_m(p=2)-&gt;vaisseau [AdjectiveNatural]</li>
+    <li>ship_m-&gt;navire de guerre</li>
+    <li>ship_f-&gt;frégate</li>
+    <li>ship_m-&gt;bâtiment</li>
+    <li>ship_f-&gt;navette</li>
+    <li>ship_m-&gt;croiseur</li>
+    <li>ship_m-&gt;transport</li>
+    <li>ship_f-&gt;galère</li>
+    <li>ship_m-&gt;galion</li>
+    <li>ship_m-&gt;drakkar</li>
+    <li>ship_m-&gt;cargo</li>
+    <li>ship_m-&gt;rafiot</li>
+    <li>ship_f-&gt;trirème</li>
+    <li>ship_m-&gt;zéphyr</li>
+    <li>ship_m(p=3)-&gt;pillard</li>
+    <li>ship_m(p=3)-&gt;écumeur</li>
+    <li>ship_m(p=2)-&gt;corsaire</li>
+    <li>ship_m(p=2)-&gt;maraudeur</li>
+    <li>ship_m-&gt;cuirassé</li>
+    <li>ship_m-&gt;intercepteur</li>
+    <li>ship_m-&gt;destroyer</li>
+    <li>pirate_adjective_m-&gt;sanglant</li>
+    <li>pirate_adjective_m-&gt;noir</li>
+    <li>pirate_adjective_m-&gt;maudit</li>
+    <li>pirate_adjective_m-&gt;rouillé</li>
+    <li>pirate_adjective_m-&gt;cramoisi</li>
+    <li>pirate_adjective_m-&gt;renégat</li>
+    <li>pirate_adjective_m-&gt;de fer</li>
+    <li>pirate_adjective_m-&gt;brisé</li>
+    <li>pirate_adjective_m-&gt;maléfique</li>
+    <li>pirate_adjective_f-&gt;sanglante</li>
+    <li>pirate_adjective_f-&gt;noire</li>
+    <li>pirate_adjective_f-&gt;maudite</li>
+    <li>pirate_adjective_f-&gt;rouillée</li>
+    <li>pirate_adjective_f-&gt;cramoisie</li>
+    <li>pirate_adjective_f-&gt;renégate</li>
+    <li>pirate_adjective_f-&gt;de fer</li>
+    <li>pirate_adjective_f-&gt;brisée</li>
+    <li>pirate_adjective_f-&gt;maléfique</li>
     <li>pirate_concept-&gt;mutinerie</li>
     <li>pirate_concept-&gt;pillage</li>
     <li>pirate_concept-&gt;rançon</li>

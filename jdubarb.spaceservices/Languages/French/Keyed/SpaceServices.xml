@@ -44,7 +44,7 @@
 
   <!-- EN: Write extra shared lifecycle, shuttle, cleanup, and service pawn diagnostics. Does not enable Hospital or Hospitality logs. -->
   <!-- Contexte: Description / infobulle -->
-  <JDB_SpaceServices_Settings_VerboseCoreLoggingDesc>Écrit des diagnostics supplémentaires sur le cycle de vie partagé, les navettes, le nettoyage et les colons de service. N'active pas les journaux de Hospital ni de Hospitality.</JDB_SpaceServices_Settings_VerboseCoreLoggingDesc>
+  <JDB_SpaceServices_Settings_VerboseCoreLoggingDesc>Écrit des diagnostics supplémentaires sur le cycle de vie partagé, les navettes, le nettoyage et les personnages de service. N'active pas les journaux de Hospital ni de Hospitality.</JDB_SpaceServices_Settings_VerboseCoreLoggingDesc>
 
   <!-- EN: Hospital verbose logging -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
@@ -60,7 +60,7 @@
 
   <!-- EN: Write extra Hospitality guest arrival, bed, lord, and departure diagnostics. -->
   <!-- Contexte: Description / infobulle -->
-  <JDB_SpaceServices_Settings_VerboseHospitalityLoggingDesc>Écrit des diagnostics supplémentaires sur l'arrivée des invités de Hospitality, leurs lits, leur seigneur et leur départ.</JDB_SpaceServices_Settings_VerboseHospitalityLoggingDesc>
+  <JDB_SpaceServices_Settings_VerboseHospitalityLoggingDesc>Écrit des diagnostics supplémentaires sur l'arrivée des invités de Hospitality, leurs lits, leur comportement de groupe et leur départ.</JDB_SpaceServices_Settings_VerboseHospitalityLoggingDesc>
 
   <!-- EN: Auto-extract fallback -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
@@ -281,7 +281,7 @@
 
   <!-- EN: MedPod service-pawn bridge -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <JDB_SpaceServices_Settings_MedPodBridge>Passerelle MedPod pour colons de service</JDB_SpaceServices_Settings_MedPodBridge>
+  <JDB_SpaceServices_Settings_MedPodBridge>Passerelle MedPod pour personnages de service</JDB_SpaceServices_Settings_MedPodBridge>
 
   <!-- EN: Experimental and TPS-heavy. Lets MedPod accept active Hospital patients and Hospitality guests on service maps even when their hidden medical-care level is below MedPod's normal threshold. Occupied MedPods can heavily reduce TPS; this is not recommended for normal colony or service use unless you accept that cost. -->
   <!-- Contexte: Description / infobulle -->
@@ -304,7 +304,7 @@
 
   <!-- EN: Experimental. Hides Hospital's early wound filth and mote effects while mass-casualty pawns are being packed into drop pods, before the pods visibly land. Requires a restart to take effect. -->
   <!-- Contexte: Description / infobulle -->
-  <JDB_SpaceServices_Settings_SuppressMassCasualtyPreDropEffectsDesc>Expérimental. Masque les saletés de blessures et les effets de particules précoces de Hospital pendant que les colons d'un afflux massif de blessés sont emballés dans des nacelles de largage, avant que les nacelles ne se posent visiblement. Nécessite un redémarrage pour prendre effet.</JDB_SpaceServices_Settings_SuppressMassCasualtyPreDropEffectsDesc>
+  <JDB_SpaceServices_Settings_SuppressMassCasualtyPreDropEffectsDesc>Expérimental. Masque les saletés de blessures et les effets de particules précoces de Hospital pendant que les personnages d'un afflux massif de blessés sont emballés dans des capsules de largage, avant que les capsules ne se posent visiblement. Nécessite un redémarrage pour prendre effet.</JDB_SpaceServices_Settings_SuppressMassCasualtyPreDropEffectsDesc>
 
   <!-- EN: Space Services: for Hospitality guests in space, set Hospitality's map settings accommodation/visitor area to a sealed, safe guest area near your service pad. -->
   <!-- Contexte: Infobulle -->
@@ -407,7 +407,7 @@
   <!-- EN: Simulate Hospital dropping this tracked surgery patient after a failed operation, while leaving the pawn spawned for Space Services departure testing. -->
   <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
   <!-- Limite: ~197 car. (EN: 150) max=197 -->
-  <JDB_SpaceServices_Gizmo_DebugForceSurgeryFailureDesc>Simule le fait qu'Hospital abandonne ce patient suivi après une opération ratée, tout en laissant le colon présent sur la carte pour tester le départ via Space Services.</JDB_SpaceServices_Gizmo_DebugForceSurgeryFailureDesc>
+  <JDB_SpaceServices_Gizmo_DebugForceSurgeryFailureDesc>Simule le fait que Hospital abandonne ce patient suivi après une opération ratée, tout en laissant le personnage présent sur la carte pour tester le départ via Space Services.</JDB_SpaceServices_Gizmo_DebugForceSurgeryFailureDesc>
 
   <!-- EN: Space Services -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
@@ -469,7 +469,7 @@
 
   <!-- EN: Debug-only cap for tracked Hospitality guest pawns. Minimum blocks new guests; maximum removes the cap. -->
   <!-- Contexte: Description / infobulle -->
-  <JDB_SpaceServices_Panel_HospitalityPawnLimitDesc>Plafond de débogage pour les colons invités Hospitality suivis. Le minimum bloque les nouveaux invités ; le maximum supprime le plafond.</JDB_SpaceServices_Panel_HospitalityPawnLimitDesc>
+  <JDB_SpaceServices_Panel_HospitalityPawnLimitDesc>Plafond de débogage pour les invités de Hospitality suivis. Le minimum bloque les nouveaux invités ; le maximum supprime le plafond.</JDB_SpaceServices_Panel_HospitalityPawnLimitDesc>
 
   <!-- EN: Debug recovery -->
   <JDB_SpaceServices_Panel_DebugActions>Récupération (débogage)</JDB_SpaceServices_Panel_DebugActions>

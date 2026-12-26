@@ -15,11 +15,11 @@
   <!-- EN: Fire {0} at target location. The gravship bombardment targeter will enter a brief cooldown period before it can be used to fire again. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
-  <VGE_FireBombardmentTargeterDesc>Tire avec {0} sur la position visée. Le pointeur de bombardement du vaisseau entre brièvement en refroidissement avant de pouvoir tirer de nouveau.</VGE_FireBombardmentTargeterDesc>
+  <VGE_FireBombardmentTargeterDesc>Tire avec {0} sur la position visée. Le cibleur de bombardement du vaisseau doit ensuite se recharger brièvement avant de pouvoir servir de nouveau.</VGE_FireBombardmentTargeterDesc>
 
   <!-- EN: Cooldown: {0} -->
   <!-- Conserver tels quels : {0} -->
-  <VGE_TargeterOnCooldown>Refroidissement : {0}</VGE_TargeterOnCooldown>
+  <VGE_TargeterOnCooldown>Temps de recharge : {0}</VGE_TargeterOnCooldown>
 
   <!-- EN: Can't fire: No ammo. -->
   <VGE_TargeterNoAmmo>Tir impossible : pas de munitions.</VGE_TargeterNoAmmo>
@@ -47,7 +47,7 @@
 
   <!-- EN: Select a turret to link with. This orbital targeter will be used to operate that turret. -->
   <!-- Contexte: Description / infobulle -->
-  <VGE_LinkWithTurretTargeterDesc>Sélectionnez une tourelle à lier. Ce pointeur orbital servira à commander cette tourelle.</VGE_LinkWithTurretTargeterDesc>
+  <VGE_LinkWithTurretTargeterDesc>Sélectionnez une tourelle à lier. Ce cibleur orbital servira à commander cette tourelle.</VGE_LinkWithTurretTargeterDesc>
 
   <!-- EN: Break the current link to a turret, allowing you to link with a different turret. -->
   <!-- Contexte: Description / infobulle -->
@@ -58,14 +58,14 @@
   <VGE_SelectLinkedTurretTargeterDesc>Affiche la tourelle liée.</VGE_SelectLinkedTurretTargeterDesc>
 
   <!-- EN: Launch warpod -->
-  <VGE_LaunchWarpod>Lancer la nacelle de guerre</VGE_LaunchWarpod>
+  <VGE_LaunchWarpod>Lancer la capsule de guerre</VGE_LaunchWarpod>
 
   <!-- EN: Launch this sub-orbital warpod towards a precise target destination. -->
   <!-- Contexte: Description / infobulle -->
-  <VGE_LaunchWarpodDesc>Lance cette nacelle de guerre suborbitale vers une destination précise.</VGE_LaunchWarpodDesc>
+  <VGE_LaunchWarpodDesc>Lance cette capsule de guerre suborbitale vers une destination précise.</VGE_LaunchWarpodDesc>
 
   <!-- EN: Can't launch warpods here: location needs to be revealed. -->
-  <VGE_WarpodLocationNeedRevealed>Impossible de lancer des nacelles de guerre ici : le lieu doit être révélé.</VGE_WarpodLocationNeedRevealed>
+  <VGE_WarpodLocationNeedRevealed>Impossible de lancer des capsules de guerre ici : le lieu doit être révélé.</VGE_WarpodLocationNeedRevealed>
 
   <!-- EN: Must be placed in space. -->
   <VGE_MustBePlacedInSpace>Doit être placé dans l'espace.</VGE_MustBePlacedInSpace>
@@ -143,7 +143,7 @@
   <VGE_EmergencyGenerator_RemainingPowerOutput>puissance restante : {0} Wd ({1})</VGE_EmergencyGenerator_RemainingPowerOutput>
 
   <!-- EN: inactive -->
-  <VGE_EmergencyGenerator_Inactive>inactive</VGE_EmergencyGenerator_Inactive>
+  <VGE_EmergencyGenerator_Inactive>inactif</VGE_EmergencyGenerator_Inactive>
 
   <!-- EN: another generator is active -->
   <VGE_EmergencyGenerator_AnotherActive>un autre générateur est actif</VGE_EmergencyGenerator_AnotherActive>
@@ -175,7 +175,7 @@
   <VGE_DestinationJammedDropPod>Impossible de lancer des capsules de largage : la destination est protégée par un brouilleur de signal.</VGE_DestinationJammedDropPod>
 
   <!-- EN: Unable to launch war pods as the destination is protected by a signal jammer. -->
-  <VGE_DestinationJammedWarpod>Impossible de lancer des nacelles de guerre : la destination est protégée par un brouilleur de signal.</VGE_DestinationJammedWarpod>
+  <VGE_DestinationJammedWarpod>Impossible de lancer des capsules de guerre : la destination est protégée par un brouilleur de signal.</VGE_DestinationJammedWarpod>
 
   <!-- EN: Others are becoming aware of your gravship. Consider laying low for a while, or construct a signal jammer. -->
   <VGE_Visibility400k>Des tiers prennent conscience de l'existence de votre vaisseau. Songez à vous faire discret quelque temps, ou construisez un brouilleur de signal.</VGE_Visibility400k>
@@ -192,11 +192,11 @@
   <VGE_NoArmamentsPresent>Aucun armement de vaisseau présent. Envisagez de construire des tourelles de défense ponctuelle et des générateurs de bouclier, ainsi que de l'artillerie de vaisseau.</VGE_NoArmamentsPresent>
 
   <!-- EN: warpods -->
-  <VGE_Warpods>nacelles de guerre</VGE_Warpods>
+  <VGE_Warpods>capsules de guerre</VGE_Warpods>
 
   <!-- EN: Signal jammer is on cooldown for: {0} -->
   <!-- Conserver tels quels : {0} -->
-  <VGE_SignalJammerCooldown>Le brouilleur de signal est en refroidissement : {0}</VGE_SignalJammerCooldown>
+  <VGE_SignalJammerCooldown>Temps de recharge du brouilleur de signal : {0}</VGE_SignalJammerCooldown>
 
   <!-- EN: Signal jammer activated: Enemy gravship artillery stunned for 12 hours. -->
   <VGE_SignalJammerStunnedArtillery>Brouilleur de signal activé : l'artillerie des vaisseaux ennemis est neutralisée pendant 12 heures.</VGE_SignalJammerStunnedArtillery>
@@ -224,7 +224,7 @@
   <VGE_AncientSignalJammerShuttleBlocked>Lancement impossible : un ancien brouilleur de signal empêche le décollage. Trouvez-le et détruisez-le pour lancer la navette.</VGE_AncientSignalJammerShuttleBlocked>
 
   <!-- EN: Can't launch: Ancient signal jammer is preventing launch. Find and destroy it in order to launch the warpod. -->
-  <VGE_AncientSignalJammerWarpodBlocked>Lancement impossible : un ancien brouilleur de signal empêche le décollage. Trouvez-le et détruisez-le pour lancer la nacelle de guerre.</VGE_AncientSignalJammerWarpodBlocked>
+  <VGE_AncientSignalJammerWarpodBlocked>Lancement impossible : un ancien brouilleur de signal empêche le décollage. Trouvez-le et détruisez-le pour lancer la capsule de guerre.</VGE_AncientSignalJammerWarpodBlocked>
 
   <!-- EN: Active signal jammer prevents communication. -->
   <VGE_AncientSignalJammerCommsBlocked>Un brouilleur de signal actif empêche les communications.</VGE_AncientSignalJammerCommsBlocked>
@@ -265,7 +265,7 @@
 
   <!-- EN: You have detected the energy signature of a gravcore. The signal is coming from an abandoned orbital station infested with exoinsectoids. Scans reveal numerous hives on board. You must navigate the infested ruins, defeat the exoinsectoid defenders, and destroy the infested gravlock tether which will continue spawning new exoinsectoids throughout the platform. Once destroyed, you will be able to obtain the gravcore.\n\nBe careful, orbital locations are extremely dangerous. Equip your colonists with vacsuits. Plan your return trip, as living in orbit for long periods is very difficult. -->
   <!-- Contexte: Lettre (alerte à droite de l'écran) -->
-  <VGE_InfestedInstallationLetterText>Vous avez détecté la signature énergétique d'un cœur à graviton. Le signal provient d'une station orbitale abandonnée, infestée d'exoinsectoïdes. Les scans révèlent de nombreuses ruches à bord. Vous devrez traverser les ruines infestées, vaincre les exoinsectoïdes qui les défendent et détruire l'attache de verrou gravitationnel infestée, qui continuera de faire apparaître de nouveaux exoinsectoïdes dans toute la plateforme. Une fois détruite, vous pourrez obtenir le cœur à graviton.\n\nPrudence : les lieux orbitaux sont extrêmement dangereux. Équipez vos colons de combinaisons pressurisées. Planifiez votre trajet de retour, car vivre longtemps en orbite est très difficile.</VGE_InfestedInstallationLetterText>
+  <VGE_InfestedInstallationLetterText>Vous avez détecté la signature énergétique d'un cœur à graviton. Le signal provient d'une station orbitale abandonnée, infestée d'exoinsectoïdes. Les scans révèlent de nombreuses ruches à bord. Vous devrez traverser les ruines infestées, vaincre les exoinsectoïdes qui les défendent et détruire l'attache de verrou gravitationnel infestée, qui continuera de faire apparaître de nouveaux exoinsectoïdes dans toute la plateforme. Une fois l'attache détruite, vous pourrez obtenir le cœur à graviton.\n\nPrudence : les lieux orbitaux sont extrêmement dangereux. Équipez vos colons de combinaisons pressurisées. Planifiez votre trajet de retour, car vivre longtemps en orbite est très difficile.</VGE_InfestedInstallationLetterText>
 
   <!-- EN: Pay tribute to {0}: {1} silver -->
   <!-- Conserver tels quels : {0} {1} -->
@@ -395,7 +395,7 @@
 
   <!-- EN: Your gravship engine is off-cooldown. You can now perform a gravship launch. -->
   <!-- Contexte: Description / infobulle -->
-  <VGE_GravshipEngineReadyDesc>Le refroidissement du moteur de votre vaisseau est terminé. Vous pouvez maintenant effectuer un lancement.</VGE_GravshipEngineReadyDesc>
+  <VGE_GravshipEngineReadyDesc>Le temps de recharge du moteur de votre vaisseau est écoulé. Vous pouvez maintenant effectuer un lancement.</VGE_GravshipEngineReadyDesc>
 
   <!-- EN: Gravcore detected: Salvager stronghold -->
   <!-- Contexte: Lettre (alerte à droite de l'écran) -->
