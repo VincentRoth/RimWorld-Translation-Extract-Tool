@@ -90,7 +90,7 @@
 
   <!-- EN: Consume a corpse at melee range: XP depends on remaining meat and freshness. Every 5 meat reduces thirst by 1. Living organic targets: 4/6/8 damage by rank, no XP. Cooldown: 5 seconds. Successful bites on living targets also add 1% toxic buildup, reduced by toxic resistance. -->
   <!-- Contexte: Description / infobulle -->
-  <TM_Flesh_DevourDesc>Consomme un cadavre au corps à corps : l'expérience dépend de la viande restante et de sa fraîcheur. 5 viandes réduisent la soif de 1. Cibles organiques vivantes : 4/6/8 dégâts selon le rang, sans expérience. Temps de recharge : 5 secondes. Les morsures réussies sur des cibles vivantes ajoutent aussi 1 % d'intoxication, réduite par la résistance à la toxicité.</TM_Flesh_DevourDesc>
+  <TM_Flesh_DevourDesc>Consomme un cadavre au corps à corps : l'expérience dépend de la viande restante et de sa fraîcheur. 5 viandes réduisent la soif de 1. Cibles organiques vivantes : 4/6/8 dégâts selon le rang, sans expérience. Temps de recharge : 5 secondes. Les morsures réussies sur des cibles vivantes ajoutent aussi 1 % d'accumulation toxique, réduite par la résistance à la toxicité.</TM_Flesh_DevourDesc>
 
   <!-- EN: Restore Flesh -->
   <TM_Flesh_Restore>Restaurer la chair</TM_Flesh_Restore>
@@ -111,14 +111,14 @@
 
   <!-- EN: Preparation: 2 seconds; interruption costs nothing. Sharp and blunt armor: +20/35/50 percentage points by rank. Cost: +15 thirst. Duration and cooldown: 300 seconds. On expiry the torso suffers damage equal to half its maximum health. -->
   <!-- Contexte: Description / infobulle -->
-  <TM_Flesh_HardenDesc>Préparation : 2 secondes ; une interruption ne coûte rien. Armure tranchante et contondante : +20/35/50 points de pourcentage selon le rang. Coût : +15 de soif. Durée et recharge : 300 secondes. À la fin, le torse subit des dégâts égaux à la moitié de sa santé maximale.</TM_Flesh_HardenDesc>
+  <TM_Flesh_HardenDesc>Préparation : 2 secondes ; une interruption ne coûte rien. Armure (tranchant et contondant) : +20/35/50 points de pourcentage selon le rang. Coût : +15 de soif. Durée et recharge : 300 secondes. À la fin, le torse subit des dégâts égaux à la moitié de sa santé maximale.</TM_Flesh_HardenDesc>
 
   <!-- EN: Feast of Flesh -->
   <TM_Flesh_Feast>Festin de chair</TM_Flesh_Feast>
 
   <!-- EN: Preparation: 5 seconds; interruption costs nothing. One rank. Requires all other skills maximized. Sets thirst to 50%; +1 thirst/second for 60 seconds. Successful melee hits: 20% chance to consume an organic part, including vital organs. Maximum thirst triggers rage; 0 thirst ends Feast. Cooldown: 1000 seconds. During Feast every melee attack is a bite; successful bites have a separate 30% chance to infect a surviving organic wound. Misses and fully absorbed hits do not trigger these effects. Successful bites on living targets also add 1% toxic buildup, reduced by toxic resistance. -->
   <!-- Contexte: Description / infobulle -->
-  <TM_Flesh_FeastDesc>Préparation : 5 secondes ; une interruption ne coûte rien. Un seul rang. Toutes les autres compétences doivent être au maximum. Fixe la soif à 50 % ; +1 de soif/seconde pendant 60 secondes. Coups de mêlée réussis : 20 % de chances de consommer une partie organique, organes vitaux compris. La soif maximale déclenche la rage ; à 0, le festin prend fin. Temps de recharge : 1000 secondes. Pendant le festin, toute attaque de mêlée est une morsure ; une morsure réussie a en plus 30 % de chances d'infecter une blessure organique restante. Les coups manqués ou entièrement absorbés n'ont pas ces effets. Les morsures réussies sur des cibles vivantes ajoutent aussi 1 % d'intoxication, réduite par la résistance à la toxicité.</TM_Flesh_FeastDesc>
+  <TM_Flesh_FeastDesc>Préparation : 5 secondes ; une interruption ne coûte rien. Un seul rang. Toutes les autres compétences doivent être au maximum. Fixe la soif à 50 % ; +1 de soif/seconde pendant 60 secondes. Coups de mêlée réussis : 20 % de chances de consommer une partie organique, organes vitaux compris. La soif maximale déclenche la rage ; à 0, le festin prend fin. Temps de recharge : 1000 secondes. Pendant le festin, toute attaque de mêlée est une morsure ; une morsure réussie a en plus 30 % de chances d'infecter une blessure organique restante. Les coups manqués ou entièrement absorbés n'ont pas ces effets. Les morsures réussies sur des cibles vivantes ajoutent aussi 1 % d'accumulation toxique, réduite par la résistance à la toxicité.</TM_Flesh_FeastDesc>
 
   <!-- EN: Mobile Flesh -->
   <TM_Flesh_Mobility>Chair agile</TM_Flesh_Mobility>
@@ -209,14 +209,14 @@
 
   <!-- EN: Sharp and blunt armor: +{0} percentage points. -->
   <!-- Conserver tels quels : {0} -->
-  <TM_Flesh_HealthHarden>Armure tranchante et contondante : +{0} points de pourcentage.</TM_Flesh_HealthHarden>
+  <TM_Flesh_HealthHarden>Armure (tranchant et contondant) : +{0} points de pourcentage.</TM_Flesh_HealthHarden>
 
   <!-- EN: Feast is active. Current Thirst: {1}/{2}. Rage persists until Thirst falls to 20% or the owner stops it. -->
   <!-- Conserver tels quels : {1} {2} -->
   <TM_Flesh_HealthFeast>Festin en cours. Soif actuelle : {1}/{2}. La rage dure jusqu'à ce que la soif tombe à 20 % ou que le propriétaire l'arrête.</TM_Flesh_HealthFeast>
 
   <!-- EN: Undead melee attacks outside Feast have a 10% chance to become critical bites (+50% damage). Successful bites add 1% toxic buildup, reduced by toxic resistance. -->
-  <TM_Flesh_BiteRules>Hors festin, les attaques de mêlée des morts-vivants ont 10 % de chances de devenir des morsures critiques (+50 % de dégâts). Les morsures réussies ajoutent 1 % d'intoxication, réduite par la résistance à la toxicité.</TM_Flesh_BiteRules>
+  <TM_Flesh_BiteRules>Hors festin, les attaques de mêlée des morts-vivants ont 10 % de chances de devenir des morsures critiques (+50 % de dégâts). Les morsures réussies ajoutent 1 % d'accumulation toxique, réduite par la résistance à la toxicité.</TM_Flesh_BiteRules>
 
   <!-- EN: Auto-devour corpses -->
   <TM_Flesh_AutoDevour>Dévorer les cadavres (auto)</TM_Flesh_AutoDevour>
