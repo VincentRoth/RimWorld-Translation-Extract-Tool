@@ -1,0 +1,422 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Public Warrants -->
+  <SW.PublicWarrants>Primes publiques</SW.PublicWarrants>
+
+  <!-- EN: Related Warrants -->
+  <SW.RelatedWarrants>Primes vous concernant</SW.RelatedWarrants>
+
+  <!-- EN: Age {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <SW.Age>{0} ans</SW.Age>
+
+  <!-- EN: Decline -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <SW.Decline>Refuser</SW.Decline>
+
+  <!-- EN: WANTED -->
+  <SW.Wanted>RECHERCHÉ</SW.Wanted>
+
+  <!-- EN: for {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <SW.WantedFor>pour {0}</SW.WantedFor>
+
+  <!-- EN: Placed by {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <SW.PostedBy>Émise par {0}</SW.PostedBy>
+
+  <!-- EN: [Hunt] -->
+  <!-- Conserver tels quels : [Hunt] -->
+  <SW.Hunt>[Chasser]</SW.Hunt>
+
+  <!-- EN: [Tame] -->
+  <!-- Conserver tels quels : [Tame] -->
+  <SW.Tame>[Apprivoiser]</SW.Tame>
+
+  <!-- EN: Warrants issued: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <SW.CaravanRequestInfo>Primes émises : {0}</SW.CaravanRequestInfo>
+
+  <!-- EN: Fulfill warrant -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <SW.CommandFulfillWarrant>Honorer la prime</SW.CommandFulfillWarrant>
+
+  <!-- EN: Hand over the items, people or animals requested by this faction. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~87 car. (EN: 65) max=87 -->
+  <SW.CommandFulfillWarrantDesc>Remettre les objets, les personnes ou les animaux demandés par cette faction.</SW.CommandFulfillWarrantDesc>
+
+  <!-- EN: No reward -->
+  <SW.NoReward>Aucune récompense</SW.NoReward>
+
+  <!-- EN: Create Warrant -->
+  <SW.CreateWarrant>Créer une prime</SW.CreateWarrant>
+
+  <!-- EN: Warrant Subject -->
+  <SW.WarrantSubject>Cible de la prime</SW.WarrantSubject>
+
+  <!-- EN: Human -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <SW.Pawn>Humain</SW.Pawn>
+
+  <!-- EN: Artifact -->
+  <SW.Artifact>Artefact</SW.Artifact>
+
+  <!-- EN: Select -->
+  <!-- Auto (mémoire de traduction, autre mod : zal.morearchotechgarbage) : à relire -->
+  <SW.Select>Sélectionner</SW.Select>
+
+  <!-- EN: Reason: -->
+  <SW.Reason>Motif :</SW.Reason>
+
+  <!-- EN: Capture Payment:  -->
+  <!-- Espaces à conserver : une espace à la fin (texte assemblé par le code) -->
+  <SW.CapturePayment>Prime de capture : </SW.CapturePayment>
+
+  <!-- EN: Death Payment:  -->
+  <!-- Espaces à conserver : une espace à la fin (texte assemblé par le code) -->
+  <SW.DeathPayment>Prime de mort : </SW.DeathPayment>
+
+  <!-- EN: Reward Payment:  -->
+  <!-- Espaces à conserver : une espace à la fin (texte assemblé par le code) -->
+  <SW.RewardPayment>Récompense : </SW.RewardPayment>
+
+  <!-- EN: {FACTION_name} has accepted your warrant on {1}, and is actively completing it. -->
+  <!-- Conserver tels quels : {FACTION_name} {1} -->
+  <SW.FactionTookYourWarrant>{FACTION_name} a accepté votre prime sur {1} et s'emploie à la remplir.</SW.FactionTookYourWarrant>
+
+  <!-- EN: {FACTION_name} has completed your warrant. -->
+  <!-- Conserver tels quels : {FACTION_name} -->
+  <SW.FactionCompletedWarrant>{FACTION_name} a rempli votre prime.</SW.FactionCompletedWarrant>
+
+  <!-- EN: Members of {FACTION_name} are outside of your base with your completed warrant on {1}. They are demanding payment of {2} silver before drop off. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {FACTION_name} {1} {2} -->
+  <SW.FactionCompletedWarrantDesc>Des membres de {FACTION_name} attendent à l'extérieur de votre base avec la cible de votre prime : {1}. Ils exigent {2} pièces d'argent avant de la livrer.</SW.FactionCompletedWarrantDesc>
+
+  <!-- EN: Postpone payment for 24 hours. -->
+  <SW.PostponePayment>Reporter le paiement de 24 heures.</SW.PostponePayment>
+
+  <!-- EN: Pay {0} silver -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship2) : à relire -->
+  <SW.Pay>Payer {0} argent</SW.Pay>
+
+  <!-- EN: not enough silver -->
+  <SW.NotEnoughSilver>pas assez d'argent</SW.NotEnoughSilver>
+
+  <!-- EN: Refuse -->
+  <SW.Refuse>Refuser</SW.Refuse>
+
+  <!-- EN: {FACTION_name} has failed to complete your warrant on {1} -->
+  <!-- Conserver tels quels : {FACTION_name} {1} -->
+  <SW.FactionFailedWarrant>{FACTION_name} n'a pas réussi à remplir votre prime sur {1}</SW.FactionFailedWarrant>
+
+  <!-- EN: Warrant on a colonist: {PAWN_nameDef} -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <SW.WarrantOnYourColonist>Prime sur un colon : {PAWN_nameDef}</SW.WarrantOnYourColonist>
+
+  <!-- EN: Warrant on a colonist: {PAWN_nameDef}. Reason: {1} -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {1} -->
+  <SW.WarrantOnYourColonistReason>Prime sur un colon : {PAWN_nameDef}. Motif : {1}</SW.WarrantOnYourColonistReason>
+
+  <!-- EN: A warrant was placed on a colonist which increases raid chance until the warrant is paid off. Player can choose to pay the warrant amount to void the warrant. Or leave the warrant and wait until it expires. -->
+  <!-- Contexte: Description / infobulle -->
+  <SW.WarrantOnYourColonistDesc>Une prime a été émise sur un colon, ce qui augmente le risque de raid tant qu'elle n'est pas rachetée. Vous pouvez payer son montant pour l'annuler, ou la laisser courir jusqu'à son expiration.</SW.WarrantOnYourColonistDesc>
+
+  <!-- EN: Compensate -->
+  <SW.Compensate>Racheter</SW.Compensate>
+
+  <!-- EN: You don't have {0} silver to compensate this warrant -->
+  <!-- Conserver tels quels : {0} -->
+  <SW.NoEnoughMoneyToCompensate>Vous n'avez pas les {0} pièces d'argent nécessaires pour racheter cette prime</SW.NoEnoughMoneyToCompensate>
+
+  <!-- EN: There are no public warrants available. Check again later. -->
+  <SW.NoPublicWarrantsAvailable>Aucune prime publique n'est disponible. Revenez plus tard.</SW.NoPublicWarrantsAvailable>
+
+  <!-- EN: There are no related warrants currently posted. -->
+  <SW.NoRelatedWarrantsAvailable>Aucune prime ne vous concerne actuellement.</SW.NoRelatedWarrantsAvailable>
+
+  <!-- EN: Remove -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.aquariums) : à relire -->
+  <SW.RemoveWarrant>Retirer</SW.RemoveWarrant>
+
+  <!-- EN: Your caravan must have {0} to finish this warrant.\nFor tame animal warrants, the animal must be tame and uninjured. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~153 car. (EN: 116) max=153 -->
+  <SW.CommandFulfillWarrantFailInsufficient>Votre caravane doit avoir ceci pour honorer cette prime : {0}.\nPour les primes d'apprivoisement, l'animal doit être apprivoisé et indemne.</SW.CommandFulfillWarrantFailInsufficient>
+
+  <!-- EN: Will expire in {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <SW.WillExpireIn>Expire dans {0}</SW.WillExpireIn>
+
+  <!-- EN: Approximated completion date: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <SW.ApproximateComplectionDate>Date d'achèvement approximative : {0}</SW.ApproximateComplectionDate>
+
+  <!-- EN: Approximated acception date: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <SW.ApproximateAcceptionDate>Date d'acceptation approximative : {0}</SW.ApproximateAcceptionDate>
+
+  <!-- EN: Chance of warrant being made on colonist -->
+  <SW.ChanceOfWarrantsMadeOnColonist>Probabilité d'une prime sur un colon</SW.ChanceOfWarrantsMadeOnColonist>
+
+  <!-- EN: When new warrants are posted, this is the chance of a bounty being placed on one of your colonists. -->
+  <!-- Contexte: Description / infobulle -->
+  <SW.ChanceOfWarrantsMadeOnColonist.Desc>Quand de nouvelles primes sont émises, probabilité que l'une d'elles vise l'un de vos colons.</SW.ChanceOfWarrantsMadeOnColonist.Desc>
+
+  <!-- EN: Enable animal hunting warrants -->
+  <SW.EnableWarrantsOnAnimals>Activer les primes de chasse aux animaux</SW.EnableWarrantsOnAnimals>
+
+  <!-- EN: Enable animal taming warrants -->
+  <SW.EnableTamingWarrants>Activer les primes d'apprivoisement</SW.EnableTamingWarrants>
+
+  <!-- EN: Enable warrants being made on artifacts -->
+  <SW.EnableWarrantsOnArtifact>Activer les primes sur des artefacts</SW.EnableWarrantsOnArtifact>
+
+  <!-- EN: Enable warrants being made on colonists -->
+  <SW.EnableWarrantsOnColonists>Activer les primes sur des colons</SW.EnableWarrantsOnColonists>
+
+  <!-- EN: Relationship damage for failed warrant (player-made) -->
+  <SW.FailedPlayerWarrantRelationshipDamage>Dégradation des relations pour une prime non remplie (émise par le joueur)</SW.FailedPlayerWarrantRelationshipDamage>
+
+  <!-- EN: This is the relationship damage caused when a faction who accepts a player-made warrant fails to complete the warrant.\nSet to zero to disable. -->
+  <!-- Contexte: Description / infobulle -->
+  <SW.FailedPlayerWarrantRelationshipDamage.Desc>Dégradation des relations quand une faction qui a accepté une prime du joueur ne parvient pas à la remplir.\nMettez zéro pour désactiver.</SW.FailedPlayerWarrantRelationshipDamage.Desc>
+
+  <!-- EN: Relationship damage for failed warrant (player-accepted) -->
+  <SW.FailedAIWarrantRelationshipDamage>Dégradation des relations pour une prime non remplie (acceptée par le joueur)</SW.FailedAIWarrantRelationshipDamage>
+
+  <!-- EN: This is the relationship damage caused when the player accepts a warrant but fails to complete it on time.\nSet to zero to disable. -->
+  <!-- Contexte: Description / infobulle -->
+  <SW.FailedAIWarrantRelationshipDamage.Desc>Dégradation des relations quand le joueur accepte une prime mais ne la remplit pas à temps.\nMettez zéro pour désactiver.</SW.FailedAIWarrantRelationshipDamage.Desc>
+
+  <!-- EN: Maximum warrant reward percentage -->
+  <SW.WarrantRewardMax>Pourcentage maximal de la récompense</SW.WarrantRewardMax>
+
+  <!-- EN: You will not recieve warrants if their reward value exceeds this percentage of your colony wealth.\nFor example, if your colony wealth is 100$ and this is set to 5%, you will never get warrants worth more than 5$.\n\nSet to 100% to disable. -->
+  <!-- Contexte: Description / infobulle -->
+  <SW.WarrantRewardMax.Desc>Vous ne recevrez pas de prime dont la récompense dépasse ce pourcentage de la richesse de votre colonie.\nPar exemple, si votre colonie vaut 100 $ et que ce réglage est à 5 %, vous n'aurez jamais de prime de plus de 5 $.\n\nMettez 100 % pour désactiver.</SW.WarrantRewardMax.Desc>
+
+  <!-- EN: Enable warrant reward scaling -->
+  <SW.warrantRewardScaling>Adapter les récompenses à la richesse</SW.warrantRewardScaling>
+
+  <!-- EN: If enabled, warrant rewards will scale with colony wealth. -->
+  <!-- Contexte: Description / infobulle -->
+  <SW.warrantRewardScaling.Desc>Si cette option est activée, les récompenses des primes augmentent avec la richesse de la colonie.</SW.warrantRewardScaling.Desc>
+
+  <!-- EN: Bounty hunter raid scale -->
+  <SW.BountyHunterRaidScale>Puissance des raids de chasseurs de primes</SW.BountyHunterRaidScale>
+
+  <!-- EN: If there is a warrant out on one of your colonists, you will be raided by bounty hunters.\nThis value controls the power of those raiding parties. Lower values make the raid weaker, higher values make it stronger. -->
+  <!-- Contexte: Description / infobulle -->
+  <SW.BountyHunterRaidScale.Desc>Si l'un de vos colons fait l'objet d'une prime, des chasseurs de primes lanceront des raids contre vous.\nCette valeur détermine la puissance de ces groupes. Plus elle est basse, plus le raid est faible ; plus elle est haute, plus il est fort.</SW.BountyHunterRaidScale.Desc>
+
+  <!-- EN: Average warrant generation interval -->
+  <SW.WarrantGenMTB>Intervalle moyen entre les primes</SW.WarrantGenMTB>
+
+  <!-- EN: The average time, in days, between new warrants being posted. -->
+  <!-- Contexte: Description / infobulle -->
+  <SW.WarrantGenMTB.Desc>Temps moyen, en jours, entre l'émission de nouvelles primes.</SW.WarrantGenMTB.Desc>
+
+  <!-- EN: Average raid interval -->
+  <SW.BountyRaidGenMTB>Intervalle moyen entre les raids</SW.BountyRaidGenMTB>
+
+  <!-- EN: The average interval, in days, between bounty hunter raids. -->
+  <!-- Contexte: Description / infobulle -->
+  <SW.BountyRaidGenMTB.Desc>Intervalle moyen, en jours, entre les raids de chasseurs de primes.</SW.BountyRaidGenMTB.Desc>
+
+  <!-- EN: Enable severity scaling -->
+  <SW.EnableSeverityScaling>Tenir compte de la gravité du crime</SW.EnableSeverityScaling>
+
+  <!-- EN: If enabled, the strength of bounty hunter raids is scaled by the severity of the crime.\nFor example, a poaching warrant results in much weaker raids than a murder warrant.\nIf disabled, all raids arrive at full strength. -->
+  <!-- Contexte: Description / infobulle -->
+  <SW.EnableSeverityScaling.Desc>Si cette option est activée, la puissance des raids de chasseurs de primes dépend de la gravité du crime.\nPar exemple, une prime pour braconnage entraîne des raids bien plus faibles qu'une prime pour meurtre.\nSi elle est désactivée, tous les raids arrivent à pleine puissance.</SW.EnableSeverityScaling.Desc>
+
+  <!-- EN: Rewards -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.deserters) : à relire -->
+  <SW.Rewards>Récompenses</SW.Rewards>
+
+  <!-- EN: General -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.aquariums) : à relire -->
+  <SW.General>Général</SW.General>
+
+  <!-- EN: Raids -->
+  <!-- Auto (mémoire de traduction, autre mod : astryl.modernnotifications) : à relire -->
+  <SW.Raids>Raids</SW.Raids>
+
+  <!-- EN: Faction distance weight -->
+  <SW.DistanceWeight>Influence de la distance des factions</SW.DistanceWeight>
+
+  <!-- EN: Controls how strongly a faction's proximity to your colony influences its chance of posting warrants.\n\nAt 0% (default), all factions have an equal chance regardless of distance.\nAt 100%, nearby factions are heavily preferred and distant factions rarely post warrants.\nValues in between give a soft preference toward closer factions. -->
+  <!-- Contexte: Description / infobulle -->
+  <SW.DistanceWeight.Desc>Détermine à quel point la proximité d'une faction avec votre colonie influe sur sa probabilité d'émettre des primes.\n\nÀ 0 % (par défaut), toutes les factions ont la même probabilité, quelle que soit la distance.\nÀ 100 %, les factions proches sont fortement favorisées et les factions éloignées émettent rarement des primes.\nLes valeurs intermédiaires favorisent légèrement les factions les plus proches.</SW.DistanceWeight.Desc>
+
+  <!-- EN: Search -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaprefabs) : à relire -->
+  <SW.Search>Rechercher</SW.Search>
+
+  <!-- EN: Enable warrant reward threshold (minimum 5% from player's wealth) -->
+  <SW.EnableWarrantRewardScaling>Activer le seuil de récompense (au moins 5 % de la richesse du joueur)</SW.EnableWarrantRewardScaling>
+
+  <!-- EN: You have selected a non-hostile pawn for your warrant. Are you sure you would like to continue? This will damage relations with {FACTION_name}. -->
+  <!-- Conserver tels quels : {FACTION_name} -->
+  <SW.WarrantOnNonHostileWarning>Vous avez choisi un personnage non hostile comme cible de votre prime. Voulez-vous vraiment continuer ? Cela dégradera vos relations avec {FACTION_name}.</SW.WarrantOnNonHostileWarning>
+
+  <!-- EN: You must fill in the amount for the dead reward. -->
+  <SW.YouMustFillAmountForDeadReward>Vous devez indiquer le montant de la prime de mort.</SW.YouMustFillAmountForDeadReward>
+
+  <!-- EN: You must fill in the amount for the capture reward. -->
+  <SW.YouMustFillAmountForCaptureReward>Vous devez indiquer le montant de la prime de capture.</SW.YouMustFillAmountForCaptureReward>
+
+  <!-- EN: You must fill in the amount for the reward. -->
+  <SW.YouMustFillAmountForReward>Vous devez indiquer le montant de la récompense.</SW.YouMustFillAmountForReward>
+
+  <!-- EN: This warrant has automatically been flagged for insufficient rewards. This will increase chances of failure and extend the time until completion. Consider raising your reward in a new warrant to increase the chances of success. -->
+  <SW.InsufficientReward>La récompense de cette prime a été automatiquement jugée insuffisante. Le risque d'échec augmente et le délai d'exécution s'allonge. Envisagez d'offrir une récompense plus élevée dans une nouvelle prime pour améliorer les chances de réussite.</SW.InsufficientReward>
+
+  <!-- EN: Animal -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <SW.Animal>Animal</SW.Animal>
+
+  <!-- EN: {FACTION_name} has dropped your warrant on {1} because they are enemies now. -->
+  <!-- Conserver tels quels : {FACTION_name} {1} -->
+  <SW.FactionDroppedWarrant>{FACTION_name} a abandonné votre prime sur {1}, car cette faction est désormais votre ennemie.</SW.FactionDroppedWarrant>
+
+  <!-- EN: You have already posted the maximum number of simultaneous warrants ({0}).\nWait for them to be completed or remove them before making a new one. -->
+  <!-- Conserver tels quels : {0} -->
+  <SW.TooManyPlayerWarrants>Vous avez déjà émis le nombre maximal de primes simultanées ({0}).\nAttendez qu'elles soient remplies ou retirez-en avant d'en créer une nouvelle.</SW.TooManyPlayerWarrants>
+
+  <!-- EN: {0} cannot find any faction able to host a camp for this warrant, so it cannot be accepted right now. The warrant remains available. -->
+  <!-- Conserver tels quels : {0} -->
+  <SW.WarrantSiteUnresolved>{0} ne trouve aucune faction capable d'accueillir un camp pour cette prime ; elle ne peut donc pas être acceptée pour l'instant. La prime reste disponible.</SW.WarrantSiteUnresolved>
+
+  <!-- EN: Torture -->
+  <SW.Torture>Torture</SW.Torture>
+
+  <!-- EN: Poaching -->
+  <SW.Poaching>Braconnage</SW.Poaching>
+
+  <!-- EN: Assault -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <SW.Assault>Assaut</SW.Assault>
+
+  <!-- EN: Fraud -->
+  <SW.Fraud>Fraude</SW.Fraud>
+
+  <!-- EN: They are looking to kill or capture {PAWN_nameDef} due to {1}. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {1} -->
+  <SW.RaidReasonKillCapture>Ils cherchent à tuer ou à capturer {PAWN_nameDef}. Motif : {1}.</SW.RaidReasonKillCapture>
+
+  <!-- EN: They are looking to capture {PAWN_nameDef} due to {1}. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {1} -->
+  <SW.RaidReasonCapture>Ils cherchent à capturer {PAWN_nameDef}. Motif : {1}.</SW.RaidReasonCapture>
+
+  <!-- EN: They are looking to kill {PAWN_nameDef} due to {1}. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {1} -->
+  <SW.RaidReasonKill>Ils cherchent à tuer {PAWN_nameDef}. Motif : {1}.</SW.RaidReasonKill>
+
+  <!-- EN: Postpone for 24 hours -->
+  <SW.Delay24Hours>Reporter de 24 heures</SW.Delay24Hours>
+
+  <!-- EN: Faction Filter: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <SW.FactionFilter>Filtre de faction : {0}</SW.FactionFilter>
+
+  <!-- EN: Xenotype Filter: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <SW.XenotypeFilter>Filtre de xénotype : {0}</SW.XenotypeFilter>
+
+  <!-- EN: Are you sure you want to place a warrant on {PAWN_nameDef}?\n\nThis will negatively impact relations with {1}! -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {1} -->
+  <SW.ConfirmationPrompt>Voulez-vous vraiment émettre une prime sur {PAWN_nameDef} ?\n\nCela dégradera vos relations avec {1} !</SW.ConfirmationPrompt>
+
+  <!-- EN: {0} has sent the reward via transport pods for the completed warrant. -->
+  <!-- Conserver tels quels : {0} -->
+  <SW.WarrantCompletedByPods>{0} a envoyé la récompense de la prime remplie par capsules de transport.</SW.WarrantCompletedByPods>
+
+  <!-- EN: The completed warrant has been delivered via transport pods. -->
+  <SW.WarrantDeliveredByPods>La cible de la prime remplie a été livrée par capsules de transport.</SW.WarrantDeliveredByPods>
+
+  <!-- EN: Return warrant via transport pods ({0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <SW.ReturnWarrantViaTransportPods>Livrer la prime par capsules de transport ({0})</SW.ReturnWarrantViaTransportPods>
+
+  <!-- EN: Enable warrants on poaching -->
+  <SW.EnableWarrantsOnPoaching>Activer les primes pour braconnage</SW.EnableWarrantsOnPoaching>
+
+  <!-- EN: Enable warrants on fraud -->
+  <SW.EnableWarrantsOnFraud>Activer les primes pour fraude</SW.EnableWarrantsOnFraud>
+
+  <!-- EN: Enable warrants on assault -->
+  <SW.EnableWarrantsOnAssault>Activer les primes pour agression</SW.EnableWarrantsOnAssault>
+
+  <!-- EN: Enable warrants on torture -->
+  <SW.EnableWarrantsOnTorture>Activer les primes pour torture</SW.EnableWarrantsOnTorture>
+
+  <!-- EN: Warrant details -->
+  <SW.WarrantDetails>Détails de la prime</SW.WarrantDetails>
+
+  <!-- EN: {0} Points -->
+  <!-- Conserver tels quels : {0} -->
+  <SW.ThreatLevelPoints>{0} points</SW.ThreatLevelPoints>
+
+  <!-- EN: NAME: {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <SW.NameLabel>NOM : {0}</SW.NameLabel>
+
+  <!-- EN: RACE: {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <SW.RaceLabel>RACE : {0}</SW.RaceLabel>
+
+  <!-- EN: AGE: {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <SW.AgeLabel>ÂGE : {0}</SW.AgeLabel>
+
+  <!-- EN: ALLIANCE: {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <SW.AllianceLabel>ALLÉGEANCE : {0}</SW.AllianceLabel>
+
+  <!-- EN: Message From {0} -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <SW.MessageFromFaction>Message de {0}</SW.MessageFromFaction>
+
+  <!-- EN: Messages -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Auto (mémoire de traduction, autre mod : astryl.modernnotifications) : à relire -->
+  <SW.Messages>Messages</SW.Messages>
+
+  <!-- EN: Estimated Threat Level -->
+  <SW.EstimatedThreatLevel>Niveau de menace estimé</SW.EstimatedThreatLevel>
+
+  <!-- EN: Message -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Auto (mémoire de traduction, autre mod : astryl.modernnotifications) : à relire -->
+  <SW.Message>Message</SW.Message>
+
+  <!-- EN: for Retrieval -->
+  <SW.ForRetrieval>à récupérer</SW.ForRetrieval>
+
+  <!-- EN: for Taming -->
+  <SW.ForTaming>à apprivoiser</SW.ForTaming>
+
+  <!-- EN: Warrant -->
+  <SW.Warrant>Prime</SW.Warrant>
+
+  <!-- EN: Hunt -->
+  <SW.HuntReason>Chasse</SW.HuntReason>
+
+</LanguageData>

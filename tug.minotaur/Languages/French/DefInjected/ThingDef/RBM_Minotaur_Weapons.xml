@@ -1,0 +1,193 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: epsilon axe -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : neronix17.outland.motzcoalition) : à relire -->
+  <RBME_EpsilonAxe.label>hache epsilon</RBME_EpsilonAxe.label>
+
+  <!-- EN: A skullshattering axe widely used by minotaur savages. Though it's burdened with a long cooldown and poor accuracy, it can cut its victims' heads clean off in a single swing. \n\nIt is so large that, even though a regular baseliner may indeed be able to pick it up, only pawns with the Herculean gene are strong enough to swing it in battle. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RBME_EpsilonAxe.description>Une hache à fendre les crânes, très répandue chez les minotaures sauvages. Malgré son long temps de recharge et sa faible précision, elle peut trancher net la tête d'une victime en un seul coup. \n\nElle est si grande que, même si un humain ordinaire peut la ramasser, seuls les personnages porteurs du gène Herculéen ont la force de la manier au combat.</RBME_EpsilonAxe.description>
+
+  <!-- EN: handle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <RBME_EpsilonAxe.tools.handle.label>manche</RBME_EpsilonAxe.tools.handle.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <RBME_EpsilonAxe.tools.head.label>tête</RBME_EpsilonAxe.tools.head.label>
+
+  <!-- EN: bullslinger -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <RBM_Bullslinger.label>arc taurin</RBM_Bullslinger.label>
+
+  <!-- EN: An ancient, obsidian bow of unknown origin, passed down by countless generations of minotaurs. It fires blisteringly cold arrows, accurate enough to trim the nosehair of a pigskin from five acres away. \n\nOnly pawns with the Herculean gene can equip it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RBM_Bullslinger.description>Un arc ancien en obsidienne, d'origine inconnue, transmis par d'innombrables générations de minotaures. Il tire des flèches d'un froid mordant, assez précises pour tailler les poils de nez d'un homme-cochon à deux hectares de là. \n\nSeuls les personnages porteurs du gène Herculéen peuvent l'équiper.</RBM_Bullslinger.description>
+
+  <!-- EN: limb -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <RBM_Bullslinger.tools.limb.label>branche</RBM_Bullslinger.tools.limb.label>
+
+  <!-- EN: bullslinger -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <RBM_Bullslinger.verbs.Verb_Shoot.label>arc taurin</RBM_Bullslinger.verbs.Verb_Shoot.label>
+
+  <!-- EN: obsidian arrow -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : neronix17.outland.core) : à relire -->
+  <Proj_ObsidianArrow.label>flèche en obsidienne</Proj_ObsidianArrow.label>
+
+  <!-- EN: taurail gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <RBM_TaurailGun.label>canon taurail</RBM_TaurailGun.label>
+
+  <!-- EN: An ancient obsidian railgun powered by a glowing gemstone. Little is known about this fabled weapon, other than that victims of its blast seldom live to tell the tale. Those unfortunate enough to be in its impact zone and still survive will become terrified and flee the area. \n\nThis railgun so massive that only pawns with the Herculean gene can equip it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RBM_TaurailGun.description>Un ancien canon électromagnétique en obsidienne, alimenté par une gemme luisante. On sait peu de choses de cette arme légendaire, sinon que les victimes de son tir survivent rarement pour en parler. Les malheureux qui survivent dans la zone d'impact sont terrifiés et prennent la fuite. \n\nCe canon est si massif que seuls les personnages porteurs du gène Herculéen peuvent l'équiper.</RBM_TaurailGun.description>
+
+  <!-- EN: rail -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : mlie.reinforcedmechanoid2) : à relire -->
+  <RBM_TaurailGun.tools.rail.label>rail</RBM_TaurailGun.tools.rail.label>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <RBM_TaurailGun.tools.stock.label>crosse</RBM_TaurailGun.tools.stock.label>
+
+  <!-- EN: taurail gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <RBM_TaurailGun.verbs.Verb_Shoot.label>canon taurail</RBM_TaurailGun.verbs.Verb_Shoot.label>
+
+  <!-- EN: obsidian bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <Proj_ObsidianBullet.label>balle en obsidienne</Proj_ObsidianBullet.label>
+
+  <!-- EN: labrys -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <RBM_Labrys.label>labrys</RBM_Labrys.label>
+
+  <!-- EN: An oversized obsidian axe that is seen as a symbol of minotaur culture. Its immense weight burdens it with an immense cooldown, but it can tear through its victims' necks like they were little more than parchment. \n\nOnly pawns with the Herculean gene are strong enough to equip it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RBM_Labrys.description>Une hache démesurée en obsidienne, considérée comme un symbole de la culture minotaure. Son poids immense lui impose un très long temps de recharge, mais elle tranche le cou de ses victimes comme du parchemin. \n\nSeuls les personnages porteurs du gène Herculéen sont assez forts pour l'équiper.</RBM_Labrys.description>
+
+  <!-- EN: handle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <RBM_Labrys.tools.handle.label>manche</RBM_Labrys.tools.handle.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <RBM_Labrys.tools.head.label>tête</RBM_Labrys.tools.head.label>
+
+  <!-- EN: damocles -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <RBM_Damocles.label>damoclès</RBM_Damocles.label>
+
+  <!-- EN: A heavy, obsidian sword with many tales surrounding it in certain cultures. In exchange for its blinding attack speed and chance to land a critical hit during battle, holding it imparts an incredibly anxious feeling onto the wielder. \n\nOnly pawns with the Herculean gene can equip it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RBM_Damocles.description>Une lourde épée en obsidienne, sujet de bien des récits dans certaines cultures. En échange de sa vitesse d'attaque fulgurante et de ses chances de coup critique au combat, elle inspire à son porteur une angoisse terrible. \n\nSeuls les personnages porteurs du gène Herculéen peuvent l'équiper.</RBM_Damocles.description>
+
+  <!-- EN: handle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <RBM_Damocles.tools.handle.label>manche</RBM_Damocles.tools.handle.label>
+
+  <!-- EN: point -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <RBM_Damocles.tools.point.label>pointe</RBM_Damocles.tools.point.label>
+
+  <!-- EN: edge -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <RBM_Damocles.tools.edge.label>tranchant</RBM_Damocles.tools.edge.label>
+
+  <!-- EN: critical hit -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <RBM_Damocles.tools.critical_hit.label>coup critique</RBM_Damocles.tools.critical_hit.label>
+
+  <!-- EN: oxenammer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <RBM_Oxenammer.label>marteau taurin</RBM_Oxenammer.label>
+
+  <!-- EN: A tyrannical hammer, impossible for a baseliner to wield in battle. Its immense weight makes it impossible to dodge incoming attacks.\n\nIt's also exhausting to carry around, drastically reducing a pawn's ability to stay awake. However, it can crush bones into stardust in just one swing. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RBM_Oxenammer.description>Un marteau tyrannique, impossible à manier au combat pour un humain ordinaire. Son poids immense empêche d'esquiver les attaques.\n\nIl est aussi épuisant à porter, ce qui réduit fortement la capacité du personnage à rester éveillé. En revanche, il réduit les os en poussière d'étoiles d'un seul coup.</RBM_Oxenammer.description>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <RBM_Oxenammer.tools.head.label>tête</RBM_Oxenammer.tools.head.label>
+
+  <!-- EN: tunbell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <RBM_Tunbell.label>diapason</RBM_Tunbell.label>
+
+  <!-- EN: An elusive, obsidian staff that resembles a large tuning fork. The shrill sound it makes upon impact is enough to make enemy pawns deaf. \n\nThis otherworldly weapon is so heavy that only pawns with the Herculean trait can equip it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RBM_Tunbell.description>Un bâton insaisissable en obsidienne, qui ressemble à un grand diapason. Le son strident qu'il émet à l'impact suffit à rendre sourds les ennemis. \n\nCette arme d'un autre monde est si lourde que seuls les personnages dotés du trait Herculéen peuvent l'équiper.</RBM_Tunbell.description>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <RBM_Tunbell.tools.head.label>tête</RBM_Tunbell.tools.head.label>
+
+  <!-- EN: butt -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : mortis.apexmechanoids) : à relire -->
+  <RBM_Tunbell.tools.butt.label>crosse</RBM_Tunbell.tools.butt.label>
+
+  <!-- EN: midaspear -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <RBM_Midaspear.label>lance de Midas</RBM_Midaspear.label>
+
+  <!-- EN: An obsidian weapon with a gold-encrusted spearhead. If this weapon lands the killing blow to a pawn, there is a high chance that it will turn their bloodied corpse into gold. This only works on humanlikes though. \n\nThis weapon is so long and heavy that only a Herculean pawn can equip it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RBM_Midaspear.description>Une arme en obsidienne, à la pointe incrustée d'or. Si elle porte le coup fatal à un personnage, elle a de fortes chances de changer son cadavre ensanglanté en or. Cela ne marche que sur les humanoïdes. \n\nCette arme est si longue et si lourde que seul un personnage herculéen peut l'équiper.</RBM_Midaspear.description>
+
+  <!-- EN: shaft -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <RBM_Midaspear.tools.shaft.label>hampe</RBM_Midaspear.tools.shaft.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <RBM_Midaspear.tools.head.label>tête</RBM_Midaspear.tools.head.label>
+
+</LanguageData>

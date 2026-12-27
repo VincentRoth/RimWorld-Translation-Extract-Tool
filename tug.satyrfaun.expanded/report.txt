@@ -1,0 +1,205 @@
+﻿Mod : Roo's Satyr and Faun Xenotypes Expanded [tug.satyrfaun.expanded]  — version jeu 1.7
+Entrées defs : 429, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Ideology Expanded - Memes and Structures, Alpha Memes, Roo's Minotaur Xenotype, [LTS]Xenotech, Elves of the Rim, Erin's Fenrisúlfr, Biotech Expansion - Mammalia, Goji's Fantasy Race: Merren, Alpha Animals, Alpha Mythology, Gulden Biome (Continued), Vanilla Animals Expanded, Medieval Overhaul, Vanilla Brewing Expanded, Vanilla Plants Expanded, Vanilla Expanded Framework, Vanilla Plants Expanded - Mushrooms, Vanilla Plants Expanded - More Plants, Alpha Biomes, Vanilla Cooking Expanded, Vanilla Apparel Expanded, Vanilla Weapons Expanded - Non-Lethal, Biomes! Islands, Roo's Minotaur Xenotype Expanded, Vanilla Traits Expanded
+Note : Defs du mod : 429 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Fichiers de mots (Strings) : 3 fichiers, 140 lignes, 0 traductions reprises
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   140  BackstoryDef
+   120  PawnKindDef
+    58  ThingDef
+    28  FactionDef
+    24  ScenarioDef
+    19  HairDef
+    12  RulePackDef
+    11  HediffDef
+     8  DamageDef
+     2  CultureDef
+     2  ResearchProjectDef
+     2  ThingCategoryDef
+     2  ThoughtDef
+     1  WeaponClassDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Gulden Biome (Continued)/BerryFungusPatch.xml: GuldenBiome.FungusIsFungus  xpath=Defs/ThingDef[defName="GuldenRawFungus"]/ingestible/foodType
+  Gulden Biome (Continued)/LockAurelianStonePatch.xml: GuldenBiome.LockAurelianPatch  xpath=Defs/ThingDef[defName="AurelianStone"]/building
+  Gulden Biome (Continued)/LockAurelianStonePatch.xml: GuldenBiome.LockAurelianPatch  xpath=Defs/BiomeDef[defName="TemperateGuldenForest"]/extraRockTypes
+  Medieval Overhaul/Chemfuel_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Component_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ChemfuelMilkable.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ClothChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_LeatherChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MealRetexture.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MetalChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_NoFuelForTorches.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveExostrider.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveHornets.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveJunk.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_SlopDispenser.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_VanillaMineables.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_WoodChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/SetName_Ideology_Buildings.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Schematics.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+
+== Types de def introuvables (DLL absente ?) ==
+  KCSG.SettlementLayoutDef (mod tug.satyrfaun.expanded) : type introuvable, repli sur les champs usuels
+  KCSG.StructureLayoutDef (mod tug.satyrfaun.expanded) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod tug.minotaur) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  VanillaPsycastsExpanded.PsycasterPathDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VFEInsectoids.InsectGenelineDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VFEInsectoids.InsectWaveDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_MapIncident (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VSEWW.RewardDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VFECore.ExpandableProjectileDef (mod sarg.magicalmenagerie) : type introuvable, repli sur les champs usuels
+  GeneticRim.ExtractableAnimalsList (mod pphhyy.guldennew) : type introuvable, repli sur les champs usuels
+  VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+      58  StructureLayoutDef.tags
+      56  BackstoryCategoryFilter.categoriesChildhood
+      56  BackstoryCategoryFilter.categoriesAdulthood
+      50  StructureLayoutDef.terrainGrid
+      28  BackstoryCategoryFilter.categories
+      25  StructureLayoutDef.modRequirements
+      14  SubSoundDef.name
+      12  ScenPart_PlanetLayer.tag
+       4  Rule.keyword
+       4  StructOption.tag
+       2  CultureDef.iconPath
+       2  FactionDef.dialogFactionGreetingHostile
+       2  FactionDef.dialogFactionGreetingHostileAppreciative
+       2  FactionDef.dialogFactionGreetingWary
+       2  FactionDef.dialogFactionGreetingWarm
+       2  FactionDef.dialogMilitaryAidSent
+
+== Avertissements ==
+  ParentName introuvable : StoneBridgeBase (def TerrainDef/VFEArch_BridgeCoral)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/VFEArch_CobblestoneFloorCoral)
+  ParentName introuvable : StoneSlabsBase (def TerrainDef/VFEArch_SlabsCoral)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/VFEArch_PolishedStoneFloorCoral)
+  ParentName introuvable : VFEC_MosaicsStoneBase (def TerrainDef/VFEC_MosaicsCoral)
+  ParentName introuvable : StoneBridgeBase (def TerrainDef/SBridgeDeepCoral)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_VenomSpit)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackScarab)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackSpelopede)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_StrengthenInsect)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackSpider)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonMammothWorm)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackQueen)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonHive)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonEyeling)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_OcularSprout)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_StrikeEyes)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_EyeEruption)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonOcularOriginator)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonEyelingHorde)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_GreaterOcularSprout)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Slice)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_ClawFrenzy)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_DisablingStrike)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Skewer)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Charge)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_ChargeAndSkewer)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_EmpBlow)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SpinCut)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_LegSkip)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_KO)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_FatalBlow)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_ChemfuelNodules)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Hover)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_FungalSkin)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_WebSlinging)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_LightSustenance)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_AcidSpit)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Laser)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Electrify)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Regeneration)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/VFEI2_AA_BlackHive)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/VFEI2_AA_ArtificialBlackHive)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/VFEI2_BlackInsectoidCocoon)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_DarkLargeGlowPod)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_DarkGlowPodFormation)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_BlackJellyMorpher)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_FreezePod)
+  ParentName introuvable : VFEI2_TurretBase (def ThingDef/AA_BlackDefiler)
+  ParentName introuvable : VFEI2_InsectoidWallBase (def ThingDef/AA_BlackJellyWall)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_FoamBelcher)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_BioMechDisruptor)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_BlackCreeper)
+  ParentName introuvable : VFEI2_ThumperBase (def ThingDef/VFEI2_Thumper_BlackEmpress)
+  ParentName introuvable : VFEI2_PherocoreBase (def ThingDef/VFEI2_PherocoreBlack)
+  ParentName introuvable : VFEI2_BaseInsect (def ThingDef/VFEI2_BlackEmpress)
+  ParentName introuvable : VFEI2_BaseInsect (def ThingDef/VFEI2_BlackQueen)
+  ParentName introuvable : VFEI2_BaseInsect (def ThingDef/VFEI2_BlackSwarmling)
+  ParentName introuvable : GothicDimondsTile (def TerrainDef/Tile_DimondAurelian)
+  ParentName introuvable : GothicRosetteTile (def TerrainDef/Tile_RosetteAurelian)
+  ParentName introuvable : GothicSmallStarsTile (def TerrainDef/Tile_SmallStarsAurelian)
+  ParentName introuvable : GothicStarsTile (def TerrainDef/Tile_StarsAurelian)
+  ParentName introuvable : BloodyGothicDimondsTile (def TerrainDef/Tile_bloodyDimondAurelian)
+  ParentName introuvable : BloodyGothicRosetteTile (def TerrainDef/Tile_BloodyRosetteAurelian)
+  ParentName introuvable : BloodyGothicSmallStarsTile (def TerrainDef/Tile_BloodySmallStarsAurelian)
+  ParentName introuvable : BloodyGothicStarsTile (def TerrainDef/Tile_BloodyStarsAurelian)
+  ParentName introuvable : TFloorBaseStoneSlabs (def TerrainDef/FloorStoneSlabsAurelian)
+  ParentName introuvable : TFloorBaseStoneStaggered (def TerrainDef/FloorStoneStaggeredAurelian)
+  ParentName introuvable : TFloorBaseStoneRough (def TerrainDef/FloorStoneRoughAurelian)
+  ParentName introuvable : TFloorBaseStoneAlternating (def TerrainDef/FloorStoneAlternatingAurelian)
+  ParentName introuvable : TFloorBaseStoneChequeredSingle (def TerrainDef/FloorStoneChequeredAurelian)
+  ParentName introuvable : TFloorBaseStoneHerringbone (def TerrainDef/FloorStoneHerringboneAurelian)
+  ParentName introuvable : TFloorBaseStoneHex (def TerrainDef/FloorStoneHexAurelian)
+  ParentName introuvable : TFloorBaseStoneDigital (def TerrainDef/FloorStoneDigitalAurelian)
+  ParentName introuvable : TFloorBaseStoneMosaic (def TerrainDef/FloorStoneMosaicAurelian)
+  ParentName introuvable : TFloorBaseStoneRandom (def TerrainDef/FloorStoneRandomAurelian)
+  ParentName introuvable : TFloorBaseStoneDiamond (def TerrainDef/FloorStoneDiamondAurelian)
+  ParentName introuvable : TFloorBaseStoneArabesque (def TerrainDef/FloorStoneArabesqueAurelian)
+  ParentName introuvable : OutlandBrickRoadBase (def TerrainDef/Outland_BrickRoad_Aurelian)
+  ParentName introuvable : OutlandBrickRoadCrackedBase (def TerrainDef/Outland_BrickRoadCracked_Aurelian)
+  ParentName introuvable : OutlandCobblestoneBase (def TerrainDef/Outland_Cobblestone_Aurelian)
+  ParentName introuvable : OutlandCrackedPatternedTilesBase (def TerrainDef/Outland_CrackedPatternedTiles_Aurelian)
+  ParentName introuvable : OutlandCrackedTilesBase (def TerrainDef/Outland_CrackedTiles_Aurelian)
+  ParentName introuvable : OutlandCrazyWeaveBase (def TerrainDef/Outland_CrazyWeave_Aurelian)
+  ParentName introuvable : OutlandCrazyWeaveMultiBase (def TerrainDef/Outland_CrazyWeaveMulti_Aurelian)
+  ParentName introuvable : OutlandSmallTilesBase (def TerrainDef/Outland_SmallTiles_Aurelian)
+  ParentName introuvable : OutlandSmallTilesMultiBase (def TerrainDef/Outland_SmallTilesMulti_Aurelian)
+  ParentName introuvable : OutlandSmallTilesMultiTriangleBase (def TerrainDef/Outland_SmallTilesMultiTriangle_Aurelian)
+  ParentName introuvable : OutlandSmallTilesTriangleBase (def TerrainDef/Outland_SmallTilesTriangle_Aurelian)
+  ParentName introuvable : OutlandTilesBase (def TerrainDef/Outland_Tiles_Aurelian)
+  ParentName introuvable : OutlandTilesMultiBase (def TerrainDef/Outland_TilesMulti_Aurelian)
+  ParentName introuvable : OutlandTilesMultiTriangleBase (def TerrainDef/Outland_TilesMultiTriangle_Aurelian)
+  ParentName introuvable : OutlandTilesTriangleBase (def TerrainDef/Outland_TilesTriangle_Aurelian)
+  ParentName introuvable : OutlandTinyTilesBase (def TerrainDef/Outland_TinyTiles_Aurelian)
+  ParentName introuvable : OutlandTinyTilesMultiBase (def TerrainDef/Outland_TinyTilesMulti_Aurelian)
+  ParentName introuvable : OutlandWeaveBase (def TerrainDef/Outland_Weave_Aurelian)
+  ParentName introuvable : OutlandWeaveMultiBase (def TerrainDef/Outland_WeaveMulti_Aurelian)
+  ParentName introuvable : OutlandWeaveMultiTriangleBase (def TerrainDef/Outland_WeaveMultiTriangle_Aurelian)
+  ParentName introuvable : OutlandWeaveTriangleBase (def TerrainDef/Outland_WeaveTriangle_Aurelian)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/GU_VFEArch_CobblestoneFloorAurelian)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/GU_VFEArch_PolishedStoneFloorAurelian)
+  ParentName introuvable : StoneSlabsBase (def TerrainDef/GU_VFEArch_SlabsAurelian)
+  ParentName introuvable : StoneBridgeBase (def TerrainDef/VFEArch_BridgeAurelian)
+  ParentName introuvable : RG_BoulderRockMediumBase (def ThingDef/RG_BoulderRockMediumAurelianStone)
+  ParentName introuvable : RG_BoulderRockLargeBase (def ThingDef/RG_BoulderRockLargeAurelianStone)
+  ParentName introuvable : DBHMosaicBase (def TerrainDef/DankPyon_DBHMosaicClay)
+  ParentName introuvable : BasedWaterTower (def ThingDef/EEG_WaterTowerS)
+  ParentName introuvable : BasedWaterWell (def ThingDef/EGG_AdvancedWell)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_LogBoiler)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_HotWaterTank)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_BurnPit)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_SewageSepticTank)
+  ParentName introuvable : VFEArch_WoodenParquetBase (def TerrainDef/DankPyon_VFEArch_WoodenParquetDarkWood)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/VFEArch_CobblestoneFloorMarble)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/DankPyon_VFEArch_PolishedStoneFloorClay)
+  ParentName introuvable : StoneSlabsBase (def TerrainDef/DankPyon_VFEArch_SlabsClay)
+  ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunSynthreadSilk)
+  ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunHyperweaveSilk)
+  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_GreaterVileSpit)
+  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_MechanoidRendingClaws)
+  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_EcholocativeFeedbackLoop)
+  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_PhotosensitiveExoskeleton)
+  ParentName introuvable : FineMetalTileBase (def TerrainDef/DankPyon_VFEArch_FineIronTile)

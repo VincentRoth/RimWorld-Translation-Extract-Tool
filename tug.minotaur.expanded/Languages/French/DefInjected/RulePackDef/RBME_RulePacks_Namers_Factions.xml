@@ -1,0 +1,265 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>MinoPre->WordParts/Misc/HellenicPrefix</li>
+    <li>MinoTribeSuf->WordParts/Factions/MinotaurTribeSuffix</li>
+    <li>MinoOutlander->Names/Factions/MinotaurOutlanderNames</li>
+    <li>MinoTribeLocSuf->WordParts/Locations/LocationTribalSuffix_Minotaur</li>
+    <li>MinoOutlanderLocPre->WordParts/Locations/LocationColonyPrefix_Minotaur</li>
+    <li>MinoOutlanderLocSuf->WordParts/Locations/LocationColonySuffix_Minotaur</li>
+    <li>MinoTribePawnFemSuf->WordParts/Pawn/MinotaurTribe/ForenamesTribeFemaleSuffix_Minotaur</li>
+    <li>MinoTribePawnMascSuf->WordParts/Pawn/MinotaurTribe/ForenamesTribeMaleSuffix_Minotaur</li>
+    <li>MinoTribeUnisex->Names/Pawn/ForenamesTribeUnisex_Minotaur</li>
+    <li>MinoIdeoSuf->WordParts/Ideology/MinotaurIdeologySuffix</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerMinotaurBaseExpanded.rulePack.rulesFiles>
+    <li>MinoPre->WordParts/Misc/HellenicPrefix</li>
+    <li>MinoTribeSuf->WordParts/Factions/MinotaurTribeSuffix</li>
+    <li>MinoOutlander->Names/Factions/MinotaurOutlanderNames</li>
+    <li>MinoTribeLocSuf->WordParts/Locations/LocationTribalSuffix_Minotaur</li>
+    <li>MinoOutlanderLocPre->WordParts/Locations/LocationColonyPrefix_Minotaur</li>
+    <li>MinoOutlanderLocSuf->WordParts/Locations/LocationColonySuffix_Minotaur</li>
+    <li>MinoTribePawnFemSuf->WordParts/Pawn/MinotaurTribe/ForenamesTribeFemaleSuffix_Minotaur</li>
+    <li>MinoTribePawnMascSuf->WordParts/Pawn/MinotaurTribe/ForenamesTribeMaleSuffix_Minotaur</li>
+    <li>MinoTribeUnisex->Names/Pawn/ForenamesTribeUnisex_Minotaur</li>
+    <li>MinoIdeoSuf->WordParts/Ideology/MinotaurIdeologySuffix</li>
+  </NamerMinotaurBaseExpanded.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>r_name(p=7)->[MinoPre][MinoTribeSuf]</li>
+    <li>r_name(p=3)->[SylB][MinoTribeSuf]</li>
+    <li>r_name(p=1)->Noxia</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [MinoPre] [MinoTribeSuf] [SylB] -->
+  <NamerFactionMinotaurTribe.rulePack.rulesStrings>
+    <li>r_name(p=7)->[MinoPre][MinoTribeSuf]</li>
+    <li>r_name(p=3)->[SylB][MinoTribeSuf]</li>
+    <li>r_name(p=1)->Noxia</li>
+  </NamerFactionMinotaurTribe.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_name(p=3)->[MinoPre][MinoTribeLocSuf]</li>
+    <li>r_name(p=1)->[SylB][MinoTribeLocSuf]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [MinoPre] [MinoTribeLocSuf] [SylB] -->
+  <NamerSettlementMinotaurTribe.rulePack.rulesStrings>
+    <li>r_name(p=3)->[MinoPre][MinoTribeLocSuf]</li>
+    <li>r_name(p=1)->[SylB][MinoTribeLocSuf]</li>
+  </NamerSettlementMinotaurTribe.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_name->[MinoPre][MinoTribePawnMascSuf] [MinoTribeUnisex]</li>
+    <li>r_name->[MinoTribeUnisex] [MinoPre][MinoTribePawnMascSuf]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [MinoPre] [MinoTribePawnMascSuf] [MinoTribeUnisex] -->
+  <NamerHellenic_Male.rulePack.rulesStrings>
+    <li>r_name->[MinoPre][MinoTribePawnMascSuf] [MinoTribeUnisex]</li>
+    <li>r_name->[MinoTribeUnisex] [MinoPre][MinoTribePawnMascSuf]</li>
+  </NamerHellenic_Male.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_name->[MinoPre][MinoTribePawnFemSuf] [MinoTribeUnisex]</li>
+    <li>r_name->[MinoTribeUnisex] [MinoPre][MinoTribePawnFemSuf]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [MinoPre] [MinoTribePawnFemSuf] [MinoTribeUnisex] -->
+  <NamerHellenic_Female.rulePack.rulesStrings>
+    <li>r_name->[MinoPre][MinoTribePawnFemSuf] [MinoTribeUnisex]</li>
+    <li>r_name->[MinoTribeUnisex] [MinoPre][MinoTribePawnFemSuf]</li>
+  </NamerHellenic_Female.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_ideoName(p=30)->[MinoPre][MinoIdeoSuf]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [MinoPre] [MinoIdeoSuf] -->
+  <NamerHellenic_Ideo.rulePack.rulesStrings>
+    <li>r_ideoName(p=30)->[MinoPre][MinoIdeoSuf]</li>
+  </NamerHellenic_Ideo.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_deityName(p=3)->[MinoDeity]</li>
+    <li>r_deityName(p=1)->[MinoPre][MinoTribePawnFemSuf]</li>
+    <li>r_deityName(p=1)->[MinoPre][MinoTribePawnMascSuf]</li>
+    <li>r_deityName(p=1)->[MinoTribeUnisex]</li>
+    <li>MinoDeity->Hades</li>
+    <li>MinoDeity->Minos</li>
+    <li>MinoDeity->Poseidon</li>
+    <li>MinoDeity->Theseus</li>
+    <li>MinoDeity->Daedalus</li>
+    <li>MinoDeity->Asterion</li>
+    <li>MinoDeity->Hera</li>
+    <li>MinoDeity->Hestia</li>
+    <li>MinoDeity->Eros</li>
+    <li>MinoDeity->Apollo</li>
+    <li>MinoDeity->Artemis</li>
+    <li>MinoDeity->Hermes</li>
+    <li>MinoDeity->Athena</li>
+    <li>MinoDeity->Ares</li>
+    <li>MinoDeity->Aphrodite</li>
+    <li>MinoDeity->Dionysus</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [MinoDeity] [MinoPre] [MinoTribePawnFemSuf] [MinoTribePawnMascSuf] [MinoTribeUnisex] -->
+  <NamerHellenic_Deity.rulePack.rulesStrings>
+    <li>r_deityName(p=3)->[MinoDeity]</li>
+    <li>r_deityName(p=1)->[MinoPre][MinoTribePawnFemSuf]</li>
+    <li>r_deityName(p=1)->[MinoPre][MinoTribePawnMascSuf]</li>
+    <li>r_deityName(p=1)->[MinoTribeUnisex]</li>
+    <li>MinoDeity->Hadès</li>
+    <li>MinoDeity->Minos</li>
+    <li>MinoDeity->Poséidon</li>
+    <li>MinoDeity->Thésée</li>
+    <li>MinoDeity->Dédale</li>
+    <li>MinoDeity->Astérion</li>
+    <li>MinoDeity->Héra</li>
+    <li>MinoDeity->Hestia</li>
+    <li>MinoDeity->Éros</li>
+    <li>MinoDeity->Apollon</li>
+    <li>MinoDeity->Artémis</li>
+    <li>MinoDeity->Hermès</li>
+    <li>MinoDeity->Athéna</li>
+    <li>MinoDeity->Arès</li>
+    <li>MinoDeity->Aphrodite</li>
+    <li>MinoDeity->Dionysos</li>
+  </NamerHellenic_Deity.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_deityType->[MinoGod]</li>
+    <li>MinoGod->God</li>
+    <li>MinoGod->Titan</li>
+    <li>MinoGod->Primordial Deity</li>
+    <li>MinoGod->Giant</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [MinoGod] -->
+  <NamerHellenic_DeityType.rulePack.rulesStrings>
+    <li>r_deityType->[MinoGod]</li>
+    <li>MinoGod->dieu</li>
+    <li>MinoGod->titan</li>
+    <li>MinoGod->divinité primordiale</li>
+    <li>MinoGod->géant</li>
+  </NamerHellenic_DeityType.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_leaderTitle(p=30)->[MinoLeader]</li>
+    <li>MinoLeader->Olympian</li>
+    <li>MinoLeader->Oracle</li>
+    <li>MinoLeader->Messenger to the Gods</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [MinoLeader] -->
+  <NamerHellenic_Leader.rulePack.rulesStrings>
+    <li>r_leaderTitle(p=30)->[MinoLeader]</li>
+    <li>MinoLeader->olympien</li>
+    <li>MinoLeader->oracle</li>
+    <li>MinoLeader->messager des dieux</li>
+  </NamerHellenic_Leader.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_name(p=5)->[MinoOutlander]</li>
+    <li>r_name(p=4)->The [MinoOutlander]s</li>
+    <li>r_name(p=3)->The [MinoOutlander] [Community]</li>
+    <li>r_name(p=3)->The [MinoPre][MinoIdeoSuf] [Community]</li>
+    <li>r_name(p=1)->[MinoPre][MinoTribeSuf]</li>
+    <li>r_name(p=1)->Padova</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [MinoOutlander] [Community] [MinoPre] [MinoIdeoSuf] [MinoTribeSuf] -->
+  <NamerFactionMinotaurOutlander.rulePack.rulesStrings>
+    <li>r_name(p=5)->[MinoOutlander]</li>
+    <li>r_name(p=4)->les [MinoOutlander]s</li>
+    <li>r_name(p=3)->[Community] de [MinoOutlander]</li>
+    <li>r_name(p=3)->[Community] de [MinoPre][MinoIdeoSuf]</li>
+    <li>r_name(p=1)->[MinoPre][MinoTribeSuf]</li>
+    <li>r_name(p=1)->Padova</li>
+  </NamerFactionMinotaurOutlander.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_name(p=5)->[MinoOutlanderLocPre] [MinoOutlanderLocSuf]</li>
+    <li>r_name(p=2)->[townname_combo]</li>
+    <li>r_name(p=1)->[MinoPre][MinoTribeLocSuf]</li>
+    <li>r_name(p=1)->[MinoOutlander]</li>
+    <li>topicalnoun->[Vegetable]</li>
+    <li>topicalnoun->[Game]</li>
+    <li>topicalnoun->[BodyPart]</li>
+    <li>townname_combo->[topicalnoun] [TerrainFeature]</li>
+    <li>townname_combo->[topicalnoun] [Community]</li>
+    <li>townname_combo->[topicalnoun]'s [TerrainFeature]</li>
+    <li>townname_combo->[topicalnoun]'s [Community]</li>
+    <li>townname_combo(p=2)->[concept_positive]'s [TerrainFeature]</li>
+    <li>townname_combo(p=2)->[concept_positive] [TerrainFeature]</li>
+    <li>townname_combo(p=2)->[concept_positive] [Community]</li>
+    <li>townname_combo(p=3)->[Character]'s [TerrainFeature]</li>
+    <li>townname_combo(p=3)->[Character]'s [Community]</li>
+    <li>townname_near->[nearnameinitial]-at-the-[TerrainFeature]</li>
+    <li>townname_near->[nearnameinitial]-by-the-[TerrainFeature]</li>
+    <li>townname_near->[nearnameinitial]-on-the-[TerrainFeature]</li>
+    <li>nearnameinitial->[townname_wordgen]</li>
+    <li>nearnameinitial->[Community]</li>
+    <li>townname_wordgen(p=2)->[SylE][SylE]</li>
+    <li>townname_wordgen(p=2)->[SylE][SylE][SylE]</li>
+    <li>townname_wordgen(p=2)->[SylE][MinoTribeLocSuf]</li>
+    <li>townname_wordgen(p=2)->[SylE][SylE][MinoTribeLocSuf]</li>
+    <li>townname_wordgen->[TerrainFeature][MinoTribeLocSuf]</li>
+    <li>townname_wordgen->[topicalnoun][MinoTribeLocSuf]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [MinoOutlanderLocPre] [MinoOutlanderLocSuf] [townname_combo] [MinoPre] [MinoTribeLocSuf] [MinoOutlander] [Vegetable] [Game] [BodyPart] [topicalnoun] [TerrainFeature] [Community] [concept_positive] [Character] [nearnameinitial] [townname_wordgen] [SylE] -->
+  <NamerSettlementMinotaurOutlander.rulePack.rulesStrings>
+    <li>r_name(p=5)->[MinoOutlanderLocSuf] de [MinoOutlanderLocPre]</li>
+    <li>r_name(p=2)->[townname_combo]</li>
+    <li>r_name(p=1)->[MinoPre][MinoTribeLocSuf]</li>
+    <li>r_name(p=1)->[MinoOutlander]</li>
+    <li>topicalnoun->[Vegetable]</li>
+    <li>topicalnoun->[Game]</li>
+    <li>topicalnoun->[BodyPart]</li>
+    <li>townname_combo->[TerrainFeature] de le [topicalnoun]</li>
+    <li>townname_combo->[Community] de le [topicalnoun]</li>
+    <li>townname_combo->[TerrainFeature] de le [topicalnoun]</li>
+    <li>townname_combo->[Community] de le [topicalnoun]</li>
+    <li>townname_combo(p=2)->[TerrainFeature] de le [concept_positive]</li>
+    <li>townname_combo(p=2)->[TerrainFeature] de le [concept_positive]</li>
+    <li>townname_combo(p=2)->[Community] de le [concept_positive]</li>
+    <li>townname_combo(p=3)->[TerrainFeature] de le [Character]</li>
+    <li>townname_combo(p=3)->[Community] de le [Character]</li>
+    <li>townname_near->[nearnameinitial]-lès-[TerrainFeature]</li>
+    <li>townname_near->[nearnameinitial]-sous-[TerrainFeature]</li>
+    <li>townname_near->[nearnameinitial]-sur-[TerrainFeature]</li>
+    <li>nearnameinitial->[townname_wordgen]</li>
+    <li>nearnameinitial->[Community]</li>
+    <li>townname_wordgen(p=2)->[SylE][SylE]</li>
+    <li>townname_wordgen(p=2)->[SylE][SylE][SylE]</li>
+    <li>townname_wordgen(p=2)->[SylE][MinoTribeLocSuf]</li>
+    <li>townname_wordgen(p=2)->[SylE][SylE][MinoTribeLocSuf]</li>
+    <li>townname_wordgen->[TerrainFeature][MinoTribeLocSuf]</li>
+    <li>townname_wordgen->[topicalnoun][MinoTribeLocSuf]</li>
+  </NamerSettlementMinotaurOutlander.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>townname_fixed->Names/OutlanderTown</li>
+    <li>concept_positive->Words/Nouns/Concepts_Positive</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerSettlementMinotaurOutlander.rulePack.rulesFiles>
+    <li>townname_fixed->Names/OutlanderTown</li>
+    <li>concept_positive->Words/Nouns/Concepts_Positive</li>
+  </NamerSettlementMinotaurOutlander.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>r_leaderTitle->[MinoLeader]</li>
+    <li>MinoLeader->Ringleader</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [MinoLeader] -->
+  <NamerBovine_Leader.rulePack.rulesStrings>
+    <li>r_leaderTitle->[MinoLeader]</li>
+    <li>MinoLeader->meneur</li>
+  </NamerBovine_Leader.rulePack.rulesStrings>
+
+</LanguageData>

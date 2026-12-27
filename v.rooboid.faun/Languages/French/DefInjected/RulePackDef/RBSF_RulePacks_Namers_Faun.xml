@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_name(p=5)->[firstName] [FaunPre][FaunSuf]</li>
+    <li>r_name(p=4)->[firstName] [FaunSurname]</li>
+    <li>r_name(p=2)->[FaunUni] [FaunSurname]</li>
+    <li>r_name(p=2)->[FaunUni] [FaunPre][FaunSuf]</li>
+    <li>r_name->[FaunFixedName]</li>
+    <li>r_name->[FaunPre][FaunSuf] [FaunPre][FaunSuf]</li>
+    <li>firstName(p=10)->[SatyrFaunMasc]</li>
+    <li>FaunFixedName->[FaunFixedMasc]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [firstName] [FaunPre] [FaunSuf] [FaunSurname] [FaunUni] [FaunFixedName] [SatyrFaunMasc] [FaunFixedMasc] -->
+  <NamerPersonFaun_Male.rulePack.rulesStrings>
+    <li>r_name(p=5)->[firstName] [FaunPre][FaunSuf]</li>
+    <li>r_name(p=4)->[firstName] [FaunSurname]</li>
+    <li>r_name(p=2)->[FaunUni] [FaunSurname]</li>
+    <li>r_name(p=2)->[FaunUni] [FaunPre][FaunSuf]</li>
+    <li>r_name->[FaunFixedName]</li>
+    <li>r_name->[FaunPre][FaunSuf] [FaunPre][FaunSuf]</li>
+    <li>firstName(p=10)->[SatyrFaunMasc]</li>
+    <li>FaunFixedName->[FaunFixedMasc]</li>
+  </NamerPersonFaun_Male.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>FaunSurname->Names/Faun/Surnames_Faun</li>
+    <li>FaunUni->Names/ForenamesUnisex_SatyrandFaun</li>
+    <li>FaunPre->Names/Faun/Prefix_Faun</li>
+    <li>FaunSuf->Names/Faun/Suffix_Faun</li>
+    <li>SatyrFaunMasc->Names/ForenamesMale_SatyrandFaun</li>
+    <li>FaunFixedMasc->Names/Faun/FixedNamesMale_Faun</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerPersonFaun_Male.rulePack.rulesFiles>
+    <li>FaunSurname->Names/Faun/Surnames_Faun</li>
+    <li>FaunUni->Names/ForenamesUnisex_SatyrandFaun</li>
+    <li>FaunPre->Names/Faun/Prefix_Faun</li>
+    <li>FaunSuf->Names/Faun/Suffix_Faun</li>
+    <li>SatyrFaunMasc->Names/ForenamesMale_SatyrandFaun</li>
+    <li>FaunFixedMasc->Names/Faun/FixedNamesMale_Faun</li>
+  </NamerPersonFaun_Male.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>r_name(p=5)->[firstName] [FaunPre][FaunSuf]</li>
+    <li>r_name(p=4)->[firstName] [FaunSurname]</li>
+    <li>r_name(p=2)->[FaunUni] [FaunSurname]</li>
+    <li>r_name(p=2)->[FaunUni] [FaunPre][FaunSuf]</li>
+    <li>r_name->[FaunFixedName]</li>
+    <li>r_name->[FaunPre][FaunSuf] [FaunPre][FaunSuf]</li>
+    <li>firstName(p=10)->[SatyrFaunFem]</li>
+    <li>FaunFixedName->[FaunFixedFem]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [firstName] [FaunPre] [FaunSuf] [FaunSurname] [FaunUni] [FaunFixedName] [SatyrFaunFem] [FaunFixedFem] -->
+  <NamerPersonFaun_Female.rulePack.rulesStrings>
+    <li>r_name(p=5)->[firstName] [FaunPre][FaunSuf]</li>
+    <li>r_name(p=4)->[firstName] [FaunSurname]</li>
+    <li>r_name(p=2)->[FaunUni] [FaunSurname]</li>
+    <li>r_name(p=2)->[FaunUni] [FaunPre][FaunSuf]</li>
+    <li>r_name->[FaunFixedName]</li>
+    <li>r_name->[FaunPre][FaunSuf] [FaunPre][FaunSuf]</li>
+    <li>firstName(p=10)->[SatyrFaunFem]</li>
+    <li>FaunFixedName->[FaunFixedFem]</li>
+  </NamerPersonFaun_Female.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>FaunSurname->Names/Faun/Surnames_Faun</li>
+    <li>FaunUni->Names/ForenamesUnisex_SatyrandFaun</li>
+    <li>FaunPre->Names/Faun/Prefix_Faun</li>
+    <li>FaunSuf->Names/Faun/Suffix_Faun</li>
+    <li>SatyrFaunFem->Names/ForenamesFemale_SatyrandFaun</li>
+    <li>FaunFixedFem->Names/Faun/FixedNamesFemale_Faun</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerPersonFaun_Female.rulePack.rulesFiles>
+    <li>FaunSurname->Names/Faun/Surnames_Faun</li>
+    <li>FaunUni->Names/ForenamesUnisex_SatyrandFaun</li>
+    <li>FaunPre->Names/Faun/Prefix_Faun</li>
+    <li>FaunSuf->Names/Faun/Suffix_Faun</li>
+    <li>SatyrFaunFem->Names/ForenamesFemale_SatyrandFaun</li>
+    <li>FaunFixedFem->Names/Faun/FixedNamesFemale_Faun</li>
+  </NamerPersonFaun_Female.rulePack.rulesFiles>
+
+</LanguageData>

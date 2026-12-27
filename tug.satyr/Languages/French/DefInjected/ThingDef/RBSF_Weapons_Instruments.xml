@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: lute -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : amegakull.amelutereplacer) : à relire -->
+  <RBSF_Lute.label>luth</RBSF_Lute.label>
+
+  <!-- EN: A light, plucked instrument favoured by entertainers. Though not ideal, it can be used in melee combat as a last resort. It passively increases the wielder's artistic skill. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RBSF_Lute.description>Un instrument léger à cordes pincées, apprécié des saltimbanques. Ce n'est pas l'idéal, mais il peut servir au combat de mêlée en dernier recours. Augmente passivement la compétence artistique du porteur.</RBSF_Lute.description>
+
+  <!-- EN: body -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <RBSF_Lute.tools.body.label>corps</RBSF_Lute.tools.body.label>
+
+  <!-- EN: lyre -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : anthitei.athsstylenorse.style) : à relire -->
+  <RBSF_Lyre.label>lyre</RBSF_Lyre.label>
+
+  <!-- EN: A beautiful string instrument usually played to accompany the recital of poetry. It's pretty much useless in battle, but it passively increases the wielder's artistic skill. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RBSF_Lyre.description>Un bel instrument à cordes qui accompagne d'ordinaire la récitation de poésie. Il est à peu près inutile au combat, mais augmente passivement la compétence artistique du porteur.</RBSF_Lyre.description>
+
+  <!-- EN: body -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <RBSF_Lyre.tools.body.label>corps</RBSF_Lyre.tools.body.label>
+
+  <!-- EN: reed flute -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <RBSF_ReedFlute.label>flûte de roseau</RBSF_ReedFlute.label>
+
+  <!-- EN: A traditional woodwind instrument as old as time. It passively increases the wielder's artistic skill, in exchange for being an incredibly useless weapon. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RBSF_ReedFlute.description>Un instrument à vent traditionnel vieux comme le monde. Augmente passivement la compétence artistique du porteur, mais fait une arme parfaitement inutile.</RBSF_ReedFlute.description>
+
+  <!-- EN: body -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <RBSF_ReedFlute.tools.body.label>corps</RBSF_ReedFlute.tools.body.label>
+
+  <!-- EN: bodhrán -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <RBSF_Bodhran.label>bodhrán</RBSF_Bodhran.label>
+
+  <!-- EN: A traditional drum that passively increases the wielder's artistic skill. Throwing it at an enemy will cause it to smash and break. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RBSF_Bodhran.description>Un tambour traditionnel qui augmente passivement la compétence artistique du porteur. Il se brise si on le lance sur un ennemi.</RBSF_Bodhran.description>
+
+  <!-- EN: bodhrán -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <RBSF_Bodhran.tools.bodhrn.label>bodhrán</RBSF_Bodhran.tools.bodhrn.label>
+
+  <!-- EN: bodhrán -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <RBSF_Bodhran.verbs.Verb_ShootOneUse.label>bodhrán</RBSF_Bodhran.verbs.Verb_ShootOneUse.label>
+
+  <!-- EN: bodhrán -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <RBSF_Bullet_Bodhran.label>bodhrán</RBSF_Bullet_Bodhran.label>
+
+</LanguageData>

@@ -1,0 +1,504 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_name->[firstName] [MinoSurPre][MinoSurSuf]</li>
+    <li>r_name->[MinoUni] [MinoSurPre][MinoSurSuf]</li>
+    <li>r_name->[firstName] [MinoSurSpe]</li>
+    <li>r_name->[firstName] [MinoSurPre][MinoSyl]</li>
+    <li>r_name->[MinoSurPre][MinoSyl] [MinoSurSpe]</li>
+    <li>MinoSyl->tau</li>
+    <li>MinoSyl->tus</li>
+    <li>MinoSyl->nus</li>
+    <li>MinoSyl->llo</li>
+    <li>MinoSyl->se</li>
+    <li>MinoSyl->neus</li>
+    <li>MinoSyl->teus</li>
+    <li>MinoSyl->deus</li>
+    <li>MinoSyl->mes</li>
+    <li>MinoSyl->nes</li>
+    <li>MinoSyl->ra</li>
+    <li>MinoSyl->ty</li>
+    <li>MinoSyl->cek</li>
+    <li>MinoSyl->lev</li>
+    <li>MinoSyl->ly</li>
+    <li>MinoSyl->sky</li>
+    <li>MinoSyl->haus</li>
+    <li>MinoSyl->des</li>
+    <li>MinoSyl->ox</li>
+    <li>MinoSyl->yd</li>
+    <li>MinoSyl->dam</li>
+    <li>MinoSyl->mo</li>
+    <li>MinoSyl->nik</li>
+    <li>MinoSyl->rus</li>
+    <li>MinoSyl->nor</li>
+    <li>MinoSyl->mus</li>
+    <li>MinoSyl->fell</li>
+    <li>MinoSyl->or</li>
+    <li>MinoSyl->thos</li>
+    <li>firstName->[MinoMasc]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [firstName] [MinoSurPre] [MinoSurSuf] [MinoUni] [MinoSurSpe] [MinoSyl] [MinoMasc] -->
+  <NamerPersonMinotaur_Male.rulePack.rulesStrings>
+    <li>r_name-&gt;[firstName] [MinoSurPre][MinoSurSuf]</li>
+    <li>r_name-&gt;[MinoUni] [MinoSurPre][MinoSurSuf]</li>
+    <li>r_name-&gt;[firstName] [MinoSurSpe]</li>
+    <li>r_name-&gt;[firstName] [MinoSurPre][MinoSyl]</li>
+    <li>r_name-&gt;[MinoSurPre][MinoSyl] [MinoSurSpe]</li>
+    <li>MinoSyl-&gt;tau</li>
+    <li>MinoSyl-&gt;tus</li>
+    <li>MinoSyl-&gt;nus</li>
+    <li>MinoSyl-&gt;llo</li>
+    <li>MinoSyl-&gt;se</li>
+    <li>MinoSyl-&gt;neus</li>
+    <li>MinoSyl-&gt;teus</li>
+    <li>MinoSyl-&gt;deus</li>
+    <li>MinoSyl-&gt;mes</li>
+    <li>MinoSyl-&gt;nes</li>
+    <li>MinoSyl-&gt;ra</li>
+    <li>MinoSyl-&gt;ty</li>
+    <li>MinoSyl-&gt;cek</li>
+    <li>MinoSyl-&gt;lev</li>
+    <li>MinoSyl-&gt;ly</li>
+    <li>MinoSyl-&gt;sky</li>
+    <li>MinoSyl-&gt;haus</li>
+    <li>MinoSyl-&gt;des</li>
+    <li>MinoSyl-&gt;ox</li>
+    <li>MinoSyl-&gt;yd</li>
+    <li>MinoSyl-&gt;dam</li>
+    <li>MinoSyl-&gt;mo</li>
+    <li>MinoSyl-&gt;nik</li>
+    <li>MinoSyl-&gt;rus</li>
+    <li>MinoSyl-&gt;nor</li>
+    <li>MinoSyl-&gt;mus</li>
+    <li>MinoSyl-&gt;fell</li>
+    <li>MinoSyl-&gt;or</li>
+    <li>MinoSyl-&gt;thos</li>
+    <li>firstName-&gt;[MinoMasc]</li>
+  </NamerPersonMinotaur_Male.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>MinoSurPre->Names/SurnamesPrefix_Minotaur</li>
+    <li>MinoSurSuf->Names/SurnamesSuffix_Minotaur</li>
+    <li>MinoSurSpe->Names/SurnamesSpecial_Minotaur</li>
+    <li>MinoUni->Names/ForenamesUnisex_Minotaur</li>
+    <li>MinoMasc->Names/ForenamesMale_Minotaur</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerPersonMinotaur_Male.rulePack.rulesFiles>
+    <li>MinoSurPre-&gt;Names/SurnamesPrefix_Minotaur</li>
+    <li>MinoSurSuf-&gt;Names/SurnamesSuffix_Minotaur</li>
+    <li>MinoSurSpe-&gt;Names/SurnamesSpecial_Minotaur</li>
+    <li>MinoUni-&gt;Names/ForenamesUnisex_Minotaur</li>
+    <li>MinoMasc-&gt;Names/ForenamesMale_Minotaur</li>
+  </NamerPersonMinotaur_Male.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>r_name->[firstName] [MinoSurPre][MinoSurSuf]</li>
+    <li>r_name->[MinoUni] [MinoSurPre][MinoSurSuf]</li>
+    <li>r_name->[firstName] [MinoSurSpe]</li>
+    <li>r_name->[firstName] [MinoSurPre][MinoSyl]</li>
+    <li>r_name->[MinoSurPre][MinoSyl] [MinoSurSpe]</li>
+    <li>MinoSyl->tau</li>
+    <li>MinoSyl->tus</li>
+    <li>MinoSyl->nus</li>
+    <li>MinoSyl->llo</li>
+    <li>MinoSyl->se</li>
+    <li>MinoSyl->neus</li>
+    <li>MinoSyl->teus</li>
+    <li>MinoSyl->deus</li>
+    <li>MinoSyl->mes</li>
+    <li>MinoSyl->nes</li>
+    <li>MinoSyl->ra</li>
+    <li>MinoSyl->ty</li>
+    <li>MinoSyl->cek</li>
+    <li>MinoSyl->lev</li>
+    <li>MinoSyl->ly</li>
+    <li>MinoSyl->sky</li>
+    <li>MinoSyl->haus</li>
+    <li>MinoSyl->des</li>
+    <li>MinoSyl->ox</li>
+    <li>MinoSyl->yd</li>
+    <li>MinoSyl->dam</li>
+    <li>MinoSyl->mo</li>
+    <li>MinoSyl->nik</li>
+    <li>MinoSyl->rus</li>
+    <li>MinoSyl->nor</li>
+    <li>MinoSyl->mus</li>
+    <li>MinoSyl->fell</li>
+    <li>MinoSyl->or</li>
+    <li>MinoSyl->thos</li>
+    <li>firstName->[MinoFem]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [firstName] [MinoSurPre] [MinoSurSuf] [MinoUni] [MinoSurSpe] [MinoSyl] [MinoFem] -->
+  <NamerPersonMinotaur_Female.rulePack.rulesStrings>
+    <li>r_name-&gt;[firstName] [MinoSurPre][MinoSurSuf]</li>
+    <li>r_name-&gt;[MinoUni] [MinoSurPre][MinoSurSuf]</li>
+    <li>r_name-&gt;[firstName] [MinoSurSpe]</li>
+    <li>r_name-&gt;[firstName] [MinoSurPre][MinoSyl]</li>
+    <li>r_name-&gt;[MinoSurPre][MinoSyl] [MinoSurSpe]</li>
+    <li>MinoSyl-&gt;tau</li>
+    <li>MinoSyl-&gt;tus</li>
+    <li>MinoSyl-&gt;nus</li>
+    <li>MinoSyl-&gt;llo</li>
+    <li>MinoSyl-&gt;se</li>
+    <li>MinoSyl-&gt;neus</li>
+    <li>MinoSyl-&gt;teus</li>
+    <li>MinoSyl-&gt;deus</li>
+    <li>MinoSyl-&gt;mes</li>
+    <li>MinoSyl-&gt;nes</li>
+    <li>MinoSyl-&gt;ra</li>
+    <li>MinoSyl-&gt;ty</li>
+    <li>MinoSyl-&gt;cek</li>
+    <li>MinoSyl-&gt;lev</li>
+    <li>MinoSyl-&gt;ly</li>
+    <li>MinoSyl-&gt;sky</li>
+    <li>MinoSyl-&gt;haus</li>
+    <li>MinoSyl-&gt;des</li>
+    <li>MinoSyl-&gt;ox</li>
+    <li>MinoSyl-&gt;yd</li>
+    <li>MinoSyl-&gt;dam</li>
+    <li>MinoSyl-&gt;mo</li>
+    <li>MinoSyl-&gt;nik</li>
+    <li>MinoSyl-&gt;rus</li>
+    <li>MinoSyl-&gt;nor</li>
+    <li>MinoSyl-&gt;mus</li>
+    <li>MinoSyl-&gt;fell</li>
+    <li>MinoSyl-&gt;or</li>
+    <li>MinoSyl-&gt;thos</li>
+    <li>firstName-&gt;[MinoFem]</li>
+  </NamerPersonMinotaur_Female.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>MinoSurPre->Names/SurnamesPrefix_Minotaur</li>
+    <li>MinoSurSuf->Names/SurnamesSuffix_Minotaur</li>
+    <li>MinoSurSpe->Names/SurnamesSpecial_Minotaur</li>
+    <li>MinoUni->Names/ForenamesUnisex_Minotaur</li>
+    <li>MinoFem->Names/ForenamesFemale_Minotaur</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerPersonMinotaur_Female.rulePack.rulesFiles>
+    <li>MinoSurPre-&gt;Names/SurnamesPrefix_Minotaur</li>
+    <li>MinoSurSuf-&gt;Names/SurnamesSuffix_Minotaur</li>
+    <li>MinoSurSpe-&gt;Names/SurnamesSpecial_Minotaur</li>
+    <li>MinoUni-&gt;Names/ForenamesUnisex_Minotaur</li>
+    <li>MinoFem-&gt;Names/ForenamesFemale_Minotaur</li>
+  </NamerPersonMinotaur_Female.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>r_art_name->[MinoGod]'s [ConceptBadass]</li>
+    <li>r_art_name->[MinoGod]'s [MinoThing]</li>
+    <li>r_art_name->[MinoGod] in [ColorBadass]</li>
+    <li>r_art_name->[MinoThing] of [MinoGod]</li>
+    <li>r_art_name->[MinoUni]: The [MinoTitle]</li>
+    <li>MinoGod->Zeus</li>
+    <li>MinoGod->Poseidon</li>
+    <li>MinoGod->Hera</li>
+    <li>MinoGod->Hestia</li>
+    <li>MinoGod->Demeter</li>
+    <li>MinoGod->Hades</li>
+    <li>MinoGod->Apollo</li>
+    <li>MinoGod->Hemera</li>
+    <li>MinoGod->Aether</li>
+    <li>MinoGod->Athena</li>
+    <li>MinoGod->Nyx</li>
+    <li>MinoGod->Aphrodite</li>
+    <li>MinoGod->Hyperion</li>
+    <li>MinoGod->Rhea</li>
+    <li>MinoGod->Titan</li>
+    <li>MinoGod->Orion</li>
+    <li>MinoGod->Echo</li>
+    <li>MinoGod->Kore</li>
+    <li>MinoGod->Euthymia</li>
+    <li>MinoGod->Minotaur</li>
+    <li>MinoGod->Horae</li>
+    <li>MinoGod->Endymion</li>
+    <li>MinoGod->Ganymede</li>
+    <li>MinoGod->Troy</li>
+    <li>MinoThing->Blessing</li>
+    <li>MinoThing->Curse</li>
+    <li>MinoThing->Wrath</li>
+    <li>MinoThing->Charity</li>
+    <li>MinoThing->Grace</li>
+    <li>MinoThing->Fury</li>
+    <li>MinoThing->Ire</li>
+    <li>MinoThing->Force</li>
+    <li>MinoThing->Aegis</li>
+    <li>MinoThing->Guard</li>
+    <li>MinoThing->Last Resort</li>
+    <li>MinoThing->Final Hour</li>
+    <li>MinoThing->Recourse</li>
+    <li>MinoThing->Secret</li>
+    <li>MinoThing->Treasure</li>
+    <li>MinoThing->Paragon</li>
+    <li>MinoThing->Lover</li>
+    <li>MinoThing->Horns</li>
+    <li>MinoThing->Punishment</li>
+    <li>MinoThing->Blight</li>
+    <li>MinoThing->Aid</li>
+    <li>MinoThing->Favour</li>
+    <li>MinoThing->Luck</li>
+    <li>MinoThing->Birth</li>
+    <li>MinoThing->Resolve</li>
+    <li>MinoThing->Bane</li>
+    <li>MinoThing->Oath</li>
+    <li>MinoThing->Torment</li>
+    <li>MinoThing->Tirade</li>
+    <li>MinoThing->Calamity</li>
+    <li>MinoThing->Woe</li>
+    <li>MinoThing->Victory</li>
+    <li>MinoTitle->Boundless</li>
+    <li>MinoTitle->Able</li>
+    <li>MinoTitle->Fearless</li>
+    <li>MinoTitle->Heinous</li>
+    <li>MinoTitle->Foul</li>
+    <li>MinoTitle->Moral</li>
+    <li>MinoTitle->Gentle</li>
+    <li>MinoTitle->Corrupt</li>
+    <li>MinoTitle->Destroyer</li>
+    <li>MinoTitle->Cataclysm</li>
+    <li>MinoTitle->Calamity</li>
+    <li>MinoTitle->Deadly</li>
+    <li>MinoTitle->Fatal</li>
+    <li>MinoTitle->Skeletal</li>
+    <li>MinoTitle->Undead</li>
+    <li>MinoTitle->Exalted</li>
+    <li>MinoTitle->Majestic</li>
+    <li>MinoTitle->Bearded</li>
+    <li>MinoTitle->Grand</li>
+    <li>MinoTitle->Fortunate</li>
+    <li>MinoTitle->Dreamer</li>
+    <li>MinoTitle->Lucky</li>
+    <li>MinoTitle->Majestic</li>
+    <li>MinoTitle->Resilient</li>
+    <li>MinoTitle->Effervescent</li>
+    <li>MinoTitle->Bold</li>
+    <li>MinoTitle->Cunning</li>
+    <li>MinoTitle->Vast</li>
+    <li>MinoTitle->Agile</li>
+    <li>MinoTitle->Angry</li>
+    <li>MinoTitle->Loving</li>
+    <li>MinoTitle->Fatherly</li>
+    <li>MinoTitle->Motherly</li>
+    <li>MinoTitle->King</li>
+    <li>MinoTitle->Queen</li>
+    <li>MinoTitle->Great</li>
+    <li>MinoTitle->Accursed</li>
+    <li>MinoTitle->Chaste</li>
+    <li>MinoTitle->Fair</li>
+    <li>MinoTitle->Merciful</li>
+    <li>MinoTitle->Holy</li>
+    <li>MinoTitle->Proud</li>
+    <li>MinoTitle->Elder</li>
+    <li>MinoTitle->One-Eyed</li>
+    <li>MinoTitle->Mad</li>
+    <li>MinoTitle->Brave</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [MinoGod] [ConceptBadass] [MinoThing] [ColorBadass] [MinoUni] [MinoTitle] -->
+  <NamerMinotaurArt.rulePack.rulesStrings>
+    <li>r_art_name-&gt;[ConceptBadass] de [MinoGod]</li>
+    <li>r_art_name-&gt;[MinoThing] de [MinoGod]</li>
+    <li>r_art_name-&gt;[MinoGod] en [ColorBadass]</li>
+    <li>r_art_name-&gt;[MinoThing] de [MinoGod]</li>
+    <li>r_art_name-&gt;[MinoUni], [MinoTitle]</li>
+    <li>MinoGod-&gt;Zeus</li>
+    <li>MinoGod-&gt;Poséidon</li>
+    <li>MinoGod-&gt;Héra</li>
+    <li>MinoGod-&gt;Hestia</li>
+    <li>MinoGod-&gt;Déméter</li>
+    <li>MinoGod-&gt;Hadès</li>
+    <li>MinoGod-&gt;Apollon</li>
+    <li>MinoGod-&gt;Héméra</li>
+    <li>MinoGod-&gt;Éther</li>
+    <li>MinoGod-&gt;Athéna</li>
+    <li>MinoGod-&gt;Nyx</li>
+    <li>MinoGod-&gt;Aphrodite</li>
+    <li>MinoGod-&gt;Hypérion</li>
+    <li>MinoGod-&gt;Rhéa</li>
+    <li>MinoGod-&gt;Titan</li>
+    <li>MinoGod-&gt;Orion</li>
+    <li>MinoGod-&gt;Écho</li>
+    <li>MinoGod-&gt;Coré</li>
+    <li>MinoGod-&gt;Euthymie</li>
+    <li>MinoGod-&gt;Minotaure</li>
+    <li>MinoGod-&gt;Horaé</li>
+    <li>MinoGod-&gt;Endymion</li>
+    <li>MinoGod-&gt;Ganymède</li>
+    <li>MinoGod-&gt;Troie</li>
+    <li>MinoThing-&gt;bénédiction</li>
+    <li>MinoThing-&gt;malédiction</li>
+    <li>MinoThing-&gt;courroux</li>
+    <li>MinoThing-&gt;charité</li>
+    <li>MinoThing-&gt;grâce</li>
+    <li>MinoThing-&gt;fureur</li>
+    <li>MinoThing-&gt;ire</li>
+    <li>MinoThing-&gt;force</li>
+    <li>MinoThing-&gt;égide</li>
+    <li>MinoThing-&gt;garde</li>
+    <li>MinoThing-&gt;dernier recours</li>
+    <li>MinoThing-&gt;dernière heure</li>
+    <li>MinoThing-&gt;recours</li>
+    <li>MinoThing-&gt;secret</li>
+    <li>MinoThing-&gt;trésor</li>
+    <li>MinoThing-&gt;parangon</li>
+    <li>MinoThing-&gt;amant</li>
+    <li>MinoThing-&gt;cornes</li>
+    <li>MinoThing-&gt;châtiment</li>
+    <li>MinoThing-&gt;fléau</li>
+    <li>MinoThing-&gt;secours</li>
+    <li>MinoThing-&gt;faveur</li>
+    <li>MinoThing-&gt;chance</li>
+    <li>MinoThing-&gt;naissance</li>
+    <li>MinoThing-&gt;détermination</li>
+    <li>MinoThing-&gt;plaie</li>
+    <li>MinoThing-&gt;serment</li>
+    <li>MinoThing-&gt;tourment</li>
+    <li>MinoThing-&gt;diatribe</li>
+    <li>MinoThing-&gt;calamité</li>
+    <li>MinoThing-&gt;malheur</li>
+    <li>MinoThing-&gt;victoire</li>
+    <li>MinoTitle-&gt;l'Infini</li>
+    <li>MinoTitle-&gt;le Capable</li>
+    <li>MinoTitle-&gt;l'Intrépide</li>
+    <li>MinoTitle-&gt;l'Odieux</li>
+    <li>MinoTitle-&gt;l'Infâme</li>
+    <li>MinoTitle-&gt;le Vertueux</li>
+    <li>MinoTitle-&gt;le Doux</li>
+    <li>MinoTitle-&gt;le Corrompu</li>
+    <li>MinoTitle-&gt;le Destructeur</li>
+    <li>MinoTitle-&gt;le Cataclysme</li>
+    <li>MinoTitle-&gt;la Calamité</li>
+    <li>MinoTitle-&gt;le Mortel</li>
+    <li>MinoTitle-&gt;le Fatal</li>
+    <li>MinoTitle-&gt;le Squelettique</li>
+    <li>MinoTitle-&gt;le Mort-vivant</li>
+    <li>MinoTitle-&gt;l'Exalté</li>
+    <li>MinoTitle-&gt;le Majestueux</li>
+    <li>MinoTitle-&gt;le Barbu</li>
+    <li>MinoTitle-&gt;le Grandiose</li>
+    <li>MinoTitle-&gt;le Fortuné</li>
+    <li>MinoTitle-&gt;le Rêveur</li>
+    <li>MinoTitle-&gt;le Chanceux</li>
+    <li>MinoTitle-&gt;le Majestueux</li>
+    <li>MinoTitle-&gt;le Résilient</li>
+    <li>MinoTitle-&gt;l'Effervescent</li>
+    <li>MinoTitle-&gt;l'Audacieux</li>
+    <li>MinoTitle-&gt;le Rusé</li>
+    <li>MinoTitle-&gt;l'Immense</li>
+    <li>MinoTitle-&gt;l'Agile</li>
+    <li>MinoTitle-&gt;le Colérique</li>
+    <li>MinoTitle-&gt;l'Aimant</li>
+    <li>MinoTitle-&gt;le Paternel</li>
+    <li>MinoTitle-&gt;le Maternel</li>
+    <li>MinoTitle-&gt;le Roi</li>
+    <li>MinoTitle-&gt;la Reine</li>
+    <li>MinoTitle-&gt;le Grand</li>
+    <li>MinoTitle-&gt;le Maudit</li>
+    <li>MinoTitle-&gt;le Chaste</li>
+    <li>MinoTitle-&gt;le Juste</li>
+    <li>MinoTitle-&gt;le Miséricordieux</li>
+    <li>MinoTitle-&gt;le Saint</li>
+    <li>MinoTitle-&gt;le Fier</li>
+    <li>MinoTitle-&gt;l'Ancien</li>
+    <li>MinoTitle-&gt;le Borgne</li>
+    <li>MinoTitle-&gt;le Fou</li>
+    <li>MinoTitle-&gt;le Brave</li>
+  </NamerMinotaurArt.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>MinoUni->Names/ForenamesUnisex_Minotaur</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerMinotaurArt.rulePack.rulesFiles>
+    <li>MinoUni-&gt;Names/ForenamesUnisex_Minotaur</li>
+  </NamerMinotaurArt.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>physical_description_root-> This [MinoAdjective] weapon is inscribed with [MinoInscription].</li>
+    <li>MinoAdjective->beautiful</li>
+    <li>MinoAdjective->breathtaking</li>
+    <li>MinoAdjective->formidable</li>
+    <li>MinoAdjective->magnificent</li>
+    <li>MinoAdjective->fabled</li>
+    <li>MinoAdjective->elegant</li>
+    <li>MinoAdjective->massive</li>
+    <li>MinoAdjective->immense</li>
+    <li>MinoAdjective->almighty</li>
+    <li>MinoAdjective->megalithic</li>
+    <li>MinoAdjective->ancient</li>
+    <li>MinoAdjective->imposing</li>
+    <li>MinoAdjective->majestic</li>
+    <li>MinoAdjective->jaw-dropping</li>
+    <li>MinoAdjective->astounding</li>
+    <li>MinoAdjective->incredible</li>
+    <li>MinoAdjective->bloodthirsty</li>
+    <li>MinoAdjective->savage</li>
+    <li>MinoAdjective->outlandish</li>
+    <li>MinoInscription->a muscular rendition of a minotaur</li>
+    <li>MinoInscription->the many names of its victims. The list wraps around the weapon several times</li>
+    <li>MinoInscription->multiple carvings of Olympian gods</li>
+    <li>MinoInscription->some ancient, indecipherable handwriting</li>
+    <li>MinoInscription->a diagram of a minotaur's body</li>
+    <li>MinoInscription->a portrait of what appears to resemble [Character]</li>
+    <li>MinoInscription->a winding, intricate meander pattern, envelopping the entirity of the weapon</li>
+    <li>MinoInscription->an uncountable amount of claw marks</li>
+    <li>MinoInscription->an erotic depiction of an unidentifiable xenotype</li>
+    <li>MinoInscription->what appears to be a map. The land it depicts seems to be a far-away world</li>
+    <li>MinoInscription->a tally chart, presumably the weapons fatalities</li>
+    <li>MinoInscription->the words 'The sins we often regret are the sins we never commit'</li>
+    <li>MinoInscription->the words 'Grab the bull by the horns'</li>
+    <li>MinoInscription->endless, winding patterns of grape vines- each grape stained with blood</li>
+    <li>MinoInscription->the image of a trojan horse</li>
+    <li>MinoInscription->the words 'The meaning of life is'... The rest of the etching has been scratched and lost to time</li>
+    <li>MinoInscription->an image of a young minotaur</li>
+    <li>MinoInscription->ancient glowing symbols</li>
+    <li>MinoInscription->an image of a minotaur smashing up what seems to be an archotech machine</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [MinoAdjective] [MinoInscription] [Character] -->
+  <ArtDescription_MinotaurWeapon.rulePack.rulesStrings>
+    <li>physical_description_root-&gt; Cette arme [MinoAdjective] porte [MinoInscription].</li>
+    <li>MinoAdjective-&gt;superbe</li>
+    <li>MinoAdjective-&gt;époustouflante</li>
+    <li>MinoAdjective-&gt;redoutable</li>
+    <li>MinoAdjective-&gt;magnifique</li>
+    <li>MinoAdjective-&gt;légendaire</li>
+    <li>MinoAdjective-&gt;élégante</li>
+    <li>MinoAdjective-&gt;massive</li>
+    <li>MinoAdjective-&gt;immense</li>
+    <li>MinoAdjective-&gt;toute-puissante</li>
+    <li>MinoAdjective-&gt;mégalithique</li>
+    <li>MinoAdjective-&gt;ancienne</li>
+    <li>MinoAdjective-&gt;imposante</li>
+    <li>MinoAdjective-&gt;majestueuse</li>
+    <li>MinoAdjective-&gt;sidérante</li>
+    <li>MinoAdjective-&gt;stupéfiante</li>
+    <li>MinoAdjective-&gt;incroyable</li>
+    <li>MinoAdjective-&gt;assoiffée de sang</li>
+    <li>MinoAdjective-&gt;sauvage</li>
+    <li>MinoAdjective-&gt;extravagante</li>
+    <li>MinoInscription-&gt;la gravure d'un minotaure tout en muscles</li>
+    <li>MinoInscription-&gt;les noms de ses nombreuses victimes. La liste fait plusieurs fois le tour de l'arme</li>
+    <li>MinoInscription-&gt;plusieurs gravures de dieux de l'Olympe</li>
+    <li>MinoInscription-&gt;une écriture ancienne et indéchiffrable</li>
+    <li>MinoInscription-&gt;le schéma du corps d'un minotaure</li>
+    <li>MinoInscription-&gt;un portrait qui semble représenter un personnage ([Character])</li>
+    <li>MinoInscription-&gt;un motif de méandres sinueux et complexe, qui enveloppe toute l'arme</li>
+    <li>MinoInscription-&gt;d'innombrables traces de griffes</li>
+    <li>MinoInscription-&gt;la représentation érotique d'un xénotype impossible à identifier</li>
+    <li>MinoInscription-&gt;ce qui semble être une carte. Les terres représentées paraissent appartenir à un monde lointain</li>
+    <li>MinoInscription-&gt;des bâtons de comptage, sans doute le nombre de ses victimes</li>
+    <li>MinoInscription-&gt;les mots « Les péchés que l'on regrette sont souvent ceux que l'on n'a pas commis »</li>
+    <li>MinoInscription-&gt;les mots « Prends le taureau par les cornes »</li>
+    <li>MinoInscription-&gt;d'interminables motifs de vigne sinueux, dont chaque grain de raisin est taché de sang</li>
+    <li>MinoInscription-&gt;l'image d'un cheval de Troie</li>
+    <li>MinoInscription-&gt;les mots « Le sens de la vie est »... Le reste de la gravure, rayé, s'est perdu avec le temps</li>
+    <li>MinoInscription-&gt;l'image d'un jeune minotaure</li>
+    <li>MinoInscription-&gt;d'anciens symboles lumineux</li>
+    <li>MinoInscription-&gt;l'image d'un minotaure en train de fracasser ce qui semble être une machine archotech</li>
+  </ArtDescription_MinotaurWeapon.rulePack.rulesStrings>
+
+</LanguageData>

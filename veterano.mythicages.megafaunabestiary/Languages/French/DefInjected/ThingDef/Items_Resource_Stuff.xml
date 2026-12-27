@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Megabone -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <MA_MegaBone.label>méga-os</MA_MegaBone.label>
+
+  <!-- EN: A heavy osteomineral bone taken from creatures of the mythic ages. Neither fully organic nor fully mineral, its dense structure blends mineral matter with living tissue in a way science cannot explain. Colonies prize it as a rare crafting material for durable tools, weapons, and advanced constructions. It can also serve as a prime ingredient for forging a hard and valuable metal. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_MegaBone.description>Un os ostéominéral lourd, tiré de créatures des âges mythiques. Ni tout à fait organique, ni tout à fait minéral, sa structure dense mêle matière minérale et tissu vivant d'une façon que la science n'explique pas. Les colonies le prisent comme matériau rare pour des outils, des armes et des constructions avancées et durables. Il peut aussi être l'ingrédient de choix pour forger un métal dur et précieux.</MA_MegaBone.description>
+
+  <!-- EN: Megabone -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <MA_MegaBone.stuffProps.stuffAdjective>méga-os</MA_MegaBone.stuffProps.stuffAdjective>
+
+  <!-- EN: steelbone -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <MA_Steelbone.label>os-acier</MA_Steelbone.label>
+
+  <!-- EN: A hybrid metal forged from steel and refined megabone. Steelbone is dense, resilient, and highly valued for crafting powerful weapons, armor, and advanced constructions. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_Steelbone.description>Un métal hybride forgé à partir d'acier et de méga-os raffiné. Dense et résistant, l'os-acier est très prisé pour fabriquer des armes puissantes, des armures et des constructions avancées.</MA_Steelbone.description>
+
+  <!-- EN: steelbone -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <MA_Steelbone.stuffProps.stuffAdjective>os-acier</MA_Steelbone.stuffProps.stuffAdjective>
+
+  <!-- EN: plastite -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <MA_Plastite.label>plastite</MA_Plastite.label>
+
+  <!-- EN: A bioconstructed metallic crystal formed within the body of a Plastemmoth.\n\nPlastite grows along the creature’s spinal column, where microscopic metal-plastite structures slowly accumulate and crystallize under immense biological stress and pressure. These nano-scale formations bind organic matter and metal into an unstable biometallic lattice.\n\nWhile unsuitable for direct use, plastite crystals can be refined with industrial steel to produce plasteel. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_Plastite.description>Un cristal métallique bioconstruit, formé dans le corps d'un plastammouth.\n\nLa plastite croît le long de la colonne vertébrale de la créature, où des structures microscopiques de métal et de plastite s'accumulent lentement et cristallisent sous un stress biologique et une pression immenses. Ces formations nanométriques lient la matière organique et le métal en un réseau biométallique instable.\n\nImpropres à un usage direct, les cristaux de plastite peuvent être raffinés avec de l'acier industriel pour produire du plastacier.</MA_Plastite.description>
+
+</LanguageData>

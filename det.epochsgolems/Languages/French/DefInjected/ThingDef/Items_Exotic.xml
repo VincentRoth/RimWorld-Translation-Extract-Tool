@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: anima doll -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <DV_Exotic_AnimaDoll.label>poupée anima</DV_Exotic_AnimaDoll.label>
+
+  <!-- EN: An intricately engraved anima wood statuette, holding a myriad of psychic microorganisms. It is inert without a body, but it can be placed inside of a clay vessel to give it life. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Exotic_AnimaDoll.description>Une statuette en bois d'anima finement gravée, qui abrite une myriade de micro-organismes psychiques. Elle est inerte sans corps, mais on peut la placer dans un réceptacle d'argile pour lui donner vie.</DV_Exotic_AnimaDoll.description>
+
+  <!-- EN: Glowing seed studied: {RESEARCH} unlocked -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {RESEARCH} -->
+  <DV_Seed_AnimaSprout.comps.CompAnalyzableUnlockResearch.completedLetterLabel>Graine lumineuse étudiée : {RESEARCH} débloqué</DV_Seed_AnimaSprout.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
+
+  <!-- EN: By studying the glowing seed, {PAWN_labelShort} has acquired the insight needed for the research project(s) {RESEARCH}.\n\nYour researchers can now use research benches to begin researching how to actually use the technology. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {RESEARCH} -->
+  <DV_Seed_AnimaSprout.comps.CompAnalyzableUnlockResearch.completedLetter>En étudiant la graine lumineuse, {PAWN_labelShort} a acquis les connaissances nécessaires aux projets de recherche suivants : {RESEARCH}.\n\nVos chercheurs peuvent désormais utiliser des établis de recherche pour apprendre à se servir de cette technologie.</DV_Seed_AnimaSprout.comps.CompAnalyzableUnlockResearch.completedLetter>
+
+  <!-- EN: Analyze... -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Seed_AnimaSprout.comps.CompAnalyzableUnlockResearch.activateLabelString>Analyser...</DV_Seed_AnimaSprout.comps.CompAnalyzableUnlockResearch.activateLabelString>
+
+  <!-- EN: Analyze the glowing seed. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DV_Seed_AnimaSprout.comps.CompAnalyzableUnlockResearch.activateDescString>Analyser la graine lumineuse.</DV_Seed_AnimaSprout.comps.CompAnalyzableUnlockResearch.activateDescString>
+
+  <!-- EN: Analyze glowing seed -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DV_Seed_AnimaSprout.comps.CompAnalyzableUnlockResearch.jobString>Analyser la graine lumineuse</DV_Seed_AnimaSprout.comps.CompAnalyzableUnlockResearch.jobString>
+
+  <!-- EN: Choose who should analyze this -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <DV_Seed_AnimaSprout.comps.CompAnalyzableUnlockResearch.guiLabelString>Choisissez qui doit l'analyser.</DV_Seed_AnimaSprout.comps.CompAnalyzableUnlockResearch.guiLabelString>
+
+  <!-- EN: Can be analyzed by a colonist. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <DV_Seed_AnimaSprout.comps.CompAnalyzableUnlockResearch.inspectString>Peut être analysé par un colon.</DV_Seed_AnimaSprout.comps.CompAnalyzableUnlockResearch.inspectString>
+
+  <!-- EN: glowing seed -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <DV_Seed_AnimaSprout.label>graine lumineuse</DV_Seed_AnimaSprout.label>
+
+  <!-- EN: The strange seed of an anima tree. It can be studied to discover more about anima flora. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Seed_AnimaSprout.description>L'étrange graine d'un arbre anima. On peut l'étudier pour en apprendre plus sur la flore anima.</DV_Seed_AnimaSprout.description>
+
+</LanguageData>

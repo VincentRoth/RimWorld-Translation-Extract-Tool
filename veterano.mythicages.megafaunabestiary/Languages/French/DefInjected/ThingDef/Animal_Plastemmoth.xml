@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Plastemmoths are colossal biometallic beasts that roam frozen and temperate regions. Their strength, resilience and body mass make them one of the most dangerous hunts on the frontier, especially when encountered moving with other members of the herd.\n\nOver a lifetime, plastite formations slowly grow within the body, shaped by biological processes and extreme environmental pressure. These unstable crystals are valuable because they can be refined with industrial steel to produce plasteel, turning each carcass into a mixture of prize, risk and logistical disaster.\n\nPerhaps the Plastemmoth was an attempt to turn entire ecosystems into slow factories of strategic material. Today, however, it is less a living machine than a migrating mountain carrying mineral wealth inside its bones. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_Plastemmoth.description>Les plastammouths sont de colossales bêtes biométalliques qui parcourent les régions gelées et tempérées. Leur force, leur résistance et leur masse en font l'une des chasses les plus dangereuses de la frontière, surtout quand on les croise en troupeau.\n\nAu cours de leur vie, des formations de plastite croissent lentement dans leur corps, façonnées par des processus biologiques et une pression environnementale extrême. Ces cristaux instables sont précieux, car on peut les raffiner avec de l'acier industriel pour produire du plastacier, ce qui fait de chaque carcasse un mélange de trophée, de risque et de désastre logistique.\n\nPeut-être le plastammouth était-il une tentative de changer des écosystèmes entiers en lentes usines de matériaux stratégiques. Aujourd'hui, pourtant, c'est moins une machine vivante qu'une montagne en migration, qui porte une richesse minérale dans ses os.</MA_Plastemmoth.description>
+
+  <!-- EN: Plastemmoth -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <MA_Plastemmoth.label>plastammouth</MA_Plastemmoth.label>
+
+  <!-- EN: tusk -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <MA_Plastemmoth.tools.tusk.label>défense</MA_Plastemmoth.tools.tusk.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <MA_Plastemmoth.tools.head.label>tête</MA_Plastemmoth.tools.head.label>
+
+  <!-- EN: trampling stomp -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MA_Plastemmoth.tools.trampling_stomp.label>piétinement écrasant</MA_Plastemmoth.tools.trampling_stomp.label>
+
+  <!-- EN: trampling stomp -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MA_Plastemmoth.tools.trampling_stomp.labelNoLocation>piétinement écrasant</MA_Plastemmoth.tools.trampling_stomp.labelNoLocation>
+
+</LanguageData>

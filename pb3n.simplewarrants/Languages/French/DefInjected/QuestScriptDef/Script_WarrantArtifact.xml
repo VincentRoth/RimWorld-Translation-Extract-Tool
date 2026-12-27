@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->A warrant on [artifactLabel]</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [artifactLabel] -->
+  <SW_Warrant_Artifact.questNameRules.rulesStrings>
+    <li>questName-&gt;Prime sur [artifactLabel]</li>
+  </SW_Warrant_Artifact.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->[asker_nameFull] from [asker_faction_name] issued a warrant on [artifactLabel]. [reward] reward for delivering.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_nameFull] [asker_faction_name] [artifactLabel] [reward] -->
+  <SW_Warrant_Artifact.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[asker_nameFull], de [asker_faction_name], a émis une prime sur [artifactLabel]. Récompense à la livraison : [reward].</li>
+  </SW_Warrant_Artifact.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : arquebus.morepersonatraits) : à relire -->
+  <SW_Warrant_Artifact.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</SW_Warrant_Artifact.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The warrant was expired. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <SW_Warrant_Artifact.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>La prime a expiré. La quête [resolvedQuestName] a expiré.</SW_Warrant_Artifact.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Quest failed: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : shunter.bettertradersguild) : à relire -->
+  <SW_Warrant_Artifact.root.nodes.WarrantRequestTimeout.node.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</SW_Warrant_Artifact.root.nodes.WarrantRequestTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The warrant was expired. The quest [resolvedQuestName] has ended. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <SW_Warrant_Artifact.root.nodes.WarrantRequestTimeout.node.nodes.Letter.text.slateRef>La prime a expiré. La quête [resolvedQuestName] est terminée.</SW_Warrant_Artifact.root.nodes.WarrantRequestTimeout.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

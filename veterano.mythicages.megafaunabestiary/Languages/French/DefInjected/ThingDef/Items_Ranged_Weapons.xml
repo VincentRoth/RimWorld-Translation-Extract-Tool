@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Verdant Bow -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <MA_VerdantBow.label>arc verdoyant</MA_VerdantBow.label>
+
+  <!-- EN: A masterwork bow crafted from the sacred wood of Deermoss and reinforced with Megabone and horns. Said to draw the breath of the forest into its string, each arrow hums with living vitality. The bow's horn tips make it a capable melee weapon against any approaching threat. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_VerdantBow.description>Un arc de maître, fabriqué dans le bois sacré du cerf moussu et renforcé de méga-os et de cornes. On dit que sa corde aspire le souffle de la forêt, et chaque flèche bourdonne d'une vitalité bien réelle. Ses pointes en corne en font aussi une bonne arme de mêlée contre toute menace qui approche.</MA_VerdantBow.description>
+
+  <!-- EN: Bow horn tip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MA_VerdantBow.tools.Bow_horn_tip.label>pointe d'arc en corne</MA_VerdantBow.tools.Bow_horn_tip.label>
+
+  <!-- EN: Verdant Bow -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MA_VerdantBow.verbs.Verb_Shoot.label>arc verdoyant</MA_VerdantBow.verbs.Verb_Shoot.label>
+
+  <!-- EN: unfinished verdant bow -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <Unfinished_VerdantBow.label>arc verdoyant inachevé</Unfinished_VerdantBow.label>
+
+  <!-- EN: Capryak Scatterbow -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <MA_CapryakScatterbow.label>arc à salves en capryak</MA_CapryakScatterbow.label>
+
+  <!-- EN: A rapid-firing bow crafted from the split horn of a Capryak and bound with Megabone fittings. Its flexible frame allows arrows to be loosed in quick succession, though its hurried shots rarely fly true at longer distances. Favored by tribal skirmishers and hunters who trust in speed over precision, it fills the air with horn-backed volleys before prey can react. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_CapryakScatterbow.description>Un arc à tir rapide, fabriqué dans la corne fendue d'un capryak et assemblé avec des ferrures de méga-os. Son armature souple permet d'enchaîner les flèches, mais ses tirs hâtifs volent rarement droit à longue distance. Prisé des tirailleurs et des chasseurs tribaux qui misent sur la vitesse plutôt que sur la précision, il emplit l'air de volées de flèches avant que la proie puisse réagir.</MA_CapryakScatterbow.description>
+
+  <!-- EN: split horn tip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MA_CapryakScatterbow.tools.split_horn_tip.label>pointe en corne fendue</MA_CapryakScatterbow.tools.split_horn_tip.label>
+
+  <!-- EN: Capryak Scatterbow -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MA_CapryakScatterbow.verbs.Verb_Shoot.label>arc à salves en capryak</MA_CapryakScatterbow.verbs.Verb_Shoot.label>
+
+  <!-- EN: unfinished capryak scatterbow -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <Unfinished_CapryakScatterbow.label>arc à salves en capryak inachevé</Unfinished_CapryakScatterbow.label>
+
+</LanguageData>

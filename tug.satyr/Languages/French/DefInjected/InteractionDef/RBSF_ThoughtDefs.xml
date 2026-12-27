@@ -1,0 +1,105 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: vulgarity -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <RBSF_Vulgarity.label>grossièreté</RBSF_Vulgarity.label>
+
+  <!-- EN: 
+    <li>r_logentry(p=2)->[INITIATOR_nameDef] [uncouthabout] [TalkTopicLight] to [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[uncouthfixed]</li>
+    <li>uncouthabout(p=4)->told a dirty joke about</li>
+    <li>uncouthabout(p=3)->asked an inappropriate question about</li>
+    <li>uncouthabout(p=3)->said something inappropriate about</li>
+    <li>uncouthabout->made a contemptuous remark about</li>
+    <li>uncouthabout->made an offensive joke about</li>
+    <li>uncouthabout->made a rude joke about</li>
+    <li>uncouthabout->sang a profane limerick about</li>
+    <li>uncouthabout->implied something gross about</li>
+    <li>uncouthabout->sang a distasteful rhyme about</li>
+    <li>uncouthabout->invented an inappropriate rumour about</li>
+    <li>uncouthfixed->[INITIATOR_nameDef] performed an inappropriate impression of a [Animal] for [RECIPIENT_nameDef]. [RECIPIENT_nameDef] tried to look away, but couldn't.</li>
+    <li>uncouthfixed->[INITIATOR_nameDef] asked [RECIPIENT_nameDef] how many past lovers [RECIPIENT_pronoun] had. [RECIPIENT_nameDef] avoided the question.</li>
+    <li>uncouthfixed->[INITIATOR_nameDef] attempted to tickle [RECIPIENT_nameDef].</li>
+    <li>uncouthfixed->[INITIATOR_nameDef] tried to impress [RECIPIENT_nameDef] by licking [INSTIGATOR_possessive] elbow. This impressed nobody.</li>
+    <li>uncouthfixed->[RECIPIENT_nameDef] caught [INITIATOR_nameDef] scratching [INSTIGATOR_possessive] groin.</li>
+    <li>uncouthfixed->[INITIATOR_nameDef] invited [RECIPIENT_nameDef] to play “kiss, marry, avoid”. [RECIPIENT_nameDef] pretended to not hear this request.</li>
+    <li>uncouthfixed->[INITIATOR_nameDef] laughed at the size of [RECIPIENT_nameDef]’s [BodyPart].</li>
+    <li>uncouthfixed->[INITIATOR_nameDef] tried to distract [RECIPIENT_nameDef] by shaking [INITIATOR_possessive] backside.</li>
+    <li>uncouthfixed->[RECIPIENT_nameDef] caught [INITIATOR_nameDef] picking [INSTIGATOR_possessive] nose.</li>
+    <li>uncouthfixed->[INITIATOR_nameDef] told [RECIPIENT_nameDef] that the word 'gullible' was written on the ceiling. [RECIPIENT_nameDef] looked up to check.</li>
+    <li>uncouthfixed->[INITIATOR_nameDef] asked if [RECIPIENT_nameDef] had recently gained weight.</li>
+    <li>uncouthfixed->[INITIATOR_nameDef] playfully compared [RECIPIENT_nameDef]'s face to a [Vegetable].</li>
+    <li>uncouthfixed->[INITIATOR_nameDef] pretended to sneeze on [RECIPIENT_nameDef].</li>
+    <li>uncouthfixed->[INITIATOR_nameDef] pestered [RECIPIENT_nameDef] for a hug. The request was ignored.</li>
+    <li>uncouthfixed->[INITIATOR_nameDef] wolfwhistled [RECIPIENT_nameDef] and blamed it on someone else.</li>
+    <li>uncouthfixed->[INITIATOR_nameDef] pulled a playful prank on [RECIPIENT_nameDef].</li>
+    <li>uncouthfixed->[INITIATOR_nameDef] asked [RECIPIENT_nameDef] where babies come from.</li>
+    <li>uncouthfixed->[INITIATOR_nameDef] tried to convince [RECIPIENT_nameDef] to believe a notorious conspiracy theory.</li>
+    <li>uncouthfixed->[INITIATOR_nameDef] told [RECIPIENT_nameDef] that [RECIPIENT_pronoun]'d look better if [RECIPIENT_pronoun] smiled more.</li>
+    <li>uncouthfixed->[RECIPIENT_nameDef] caught [INITIATOR_nameDef] glancing at [RECIPIENT_possessive] backside.</li>
+    <li>uncouthfixed->[INITIATOR_nameDef] told a story about "updog" to [RECIPIENT_nameDef].</li>
+    <li>uncouthfixed->[INITIATOR_nameDef] dared [RECIPIENT_nameDef] to eat a [Animal]'s [Gore].</li>
+    <li>uncouthfixed->[RECIPIENT_nameDef] caught [INITIATOR_nameDef] biting [INITIATOR_possessive] nails.</li>
+    <li>uncouthfixed->[RECIPIENT_nameDef] started to talk to [INITIATOR_nameDef] about [TalkTopicLight]. [INITIATOR_nameDef] yawned loudly.</li>
+    <li>uncouthfixed->During a casual conversation about [TalkTopicLight], [INITIATOR_nameDef] continued to speak over and interrupt [RECIPIENT_nameDef].</li>
+    <li>uncouthfixed->[INITIATOR_nameDef] offered [RECIPIENT_nameDef] a breath mint.</li>
+    <li>uncouthfixed->[INITIATOR_nameDef] boasted to [RECIPIENT_nameDef] about [INITIATOR_possessive] sexual prowess. In an uncomfortable amount of detail.</li>
+    <li>uncouthfixed->[INITIATOR_nameDef] asked [RECIPIENT_nameDef] to pull [INITIATOR_possessive] finger.</li>
+    <li>uncouthfixed->[INITIATOR_nameDef] facetiously asked [RECIPIENT_nameDef] when [RECIPIENT_possessive] baby is due.</li>
+    <li>uncouthfixed->[INITIATOR_nameDef] muttered something vulgar in [RECIPIENT_nameDef]'s ear.</li>
+    <li>uncouthfixed->[INITIATOR_nameDef] pretended to snore while [RECIPIENT_nameDef] was talking.</li>
+    <li>uncouthfixed->[INITIATOR_nameDef] playfully mocked [RECIPIENT_nameDef]'s accent.</li>
+    <li>uncouthfixed->[INITIATOR_nameDef] tried to convince [RECIPIENT_nameDef] that the planet is flat.</li>
+   -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] [uncouthabout] [TalkTopicLight] [RECIPIENT_nameDef] [uncouthfixed] [Animal] [RECIPIENT_pronoun] [INSTIGATOR_possessive] [BodyPart] [INITIATOR_possessive] [Vegetable] [RECIPIENT_possessive] [Gore] -->
+  <RBSF_Vulgarity.logRulesInitiator.rulesStrings>
+    <li>r_logentry(p=2)-&gt;[INITIATOR_nameDef] [uncouthabout] au sujet [TalkTopicLight] à [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[uncouthfixed]</li>
+    <li>uncouthabout(p=4)-&gt;a raconté une blague cochonne</li>
+    <li>uncouthabout(p=3)-&gt;a posé une question déplacée</li>
+    <li>uncouthabout(p=3)-&gt;a dit quelque chose de déplacé</li>
+    <li>uncouthabout-&gt;a fait une remarque méprisante</li>
+    <li>uncouthabout-&gt;a fait une plaisanterie blessante</li>
+    <li>uncouthabout-&gt;a fait une blague grossière</li>
+    <li>uncouthabout-&gt;a chanté une chansonnette obscène</li>
+    <li>uncouthabout-&gt;a fait une allusion dégoûtante</li>
+    <li>uncouthabout-&gt;a chanté une comptine de mauvais goût</li>
+    <li>uncouthabout-&gt;a inventé une rumeur déplacée</li>
+    <li>uncouthfixed-&gt;[INITIATOR_nameDef] a fait une imitation déplacée d'un animal ([Animal]) devant [RECIPIENT_nameDef]. [RECIPIENT_nameDef] n'a pas réussi à détourner le regard.</li>
+    <li>uncouthfixed-&gt;[INITIATOR_nameDef] a demandé à [RECIPIENT_nameDef] combien d'amants [RECIPIENT_pronoun] avait eus. [RECIPIENT_nameDef] a esquivé la question.</li>
+    <li>uncouthfixed-&gt;[INITIATOR_nameDef] a tenté de chatouiller [RECIPIENT_nameDef].</li>
+    <li>uncouthfixed-&gt;[INITIATOR_nameDef] a tenté d'impressionner [RECIPIENT_nameDef] en se léchant le coude. Cela n'a impressionné personne.</li>
+    <li>uncouthfixed-&gt;[RECIPIENT_nameDef] a surpris [INITIATOR_nameDef] en train de se gratter l'entrejambe.</li>
+    <li>uncouthfixed-&gt;[INITIATOR_nameDef] a proposé à [RECIPIENT_nameDef] de jouer à « embrasser, épouser, éviter ». [RECIPIENT_nameDef] a fait semblant de ne pas entendre.</li>
+    <li>uncouthfixed-&gt;[INITIATOR_nameDef] s'est moqué{INITIATOR_gender ? : e} de la taille d'une partie du corps de [RECIPIENT_nameDef] ([BodyPart]).</li>
+    <li>uncouthfixed-&gt;[INITIATOR_nameDef] a tenté de distraire [RECIPIENT_nameDef] en remuant du derrière.</li>
+    <li>uncouthfixed-&gt;[RECIPIENT_nameDef] a surpris [INITIATOR_nameDef] en train de se curer le nez.</li>
+    <li>uncouthfixed-&gt;[INITIATOR_nameDef] a dit à [RECIPIENT_nameDef] que le mot « naïf » était écrit au plafond. [RECIPIENT_nameDef] a levé les yeux pour vérifier.</li>
+    <li>uncouthfixed-&gt;[INITIATOR_nameDef] a demandé à [RECIPIENT_nameDef] si [RECIPIENT_pronoun] avait pris du poids récemment.</li>
+    <li>uncouthfixed-&gt;[INITIATOR_nameDef] a comparé pour rire le visage de [RECIPIENT_nameDef] à un légume ([Vegetable]).</li>
+    <li>uncouthfixed-&gt;[INITIATOR_nameDef] a fait semblant d'éternuer sur [RECIPIENT_nameDef].</li>
+    <li>uncouthfixed-&gt;[INITIATOR_nameDef] a harcelé [RECIPIENT_nameDef] pour obtenir un câlin. La demande a été ignorée.</li>
+    <li>uncouthfixed-&gt;[INITIATOR_nameDef] a sifflé [RECIPIENT_nameDef], puis accusé quelqu'un d'autre.</li>
+    <li>uncouthfixed-&gt;[INITIATOR_nameDef] a joué un tour à [RECIPIENT_nameDef].</li>
+    <li>uncouthfixed-&gt;[INITIATOR_nameDef] a demandé à [RECIPIENT_nameDef] comment on fait les bébés.</li>
+    <li>uncouthfixed-&gt;[INITIATOR_nameDef] a tenté de convertir [RECIPIENT_nameDef] à une théorie du complot bien connue.</li>
+    <li>uncouthfixed-&gt;[INITIATOR_nameDef] a dit à [RECIPIENT_nameDef] qu'un sourire lui irait mieux.</li>
+    <li>uncouthfixed-&gt;[RECIPIENT_nameDef] a surpris [INITIATOR_nameDef] en train de lorgner son derrière.</li>
+    <li>uncouthfixed-&gt;[INITIATOR_nameDef] a raconté à [RECIPIENT_nameDef] l'histoire de Monsieur et Madame, qui ont un fils.</li>
+    <li>uncouthfixed-&gt;[INITIATOR_nameDef] a mis [RECIPIENT_nameDef] au défi de manger les entrailles d'un animal ([Animal]).</li>
+    <li>uncouthfixed-&gt;[RECIPIENT_nameDef] a surpris [INITIATOR_nameDef] en train de se ronger les ongles.</li>
+    <li>uncouthfixed-&gt;[RECIPIENT_nameDef] a commencé à parler [TalkTopicLight] à [INITIATOR_nameDef]. [INITIATOR_nameDef] a bâillé bruyamment.</li>
+    <li>uncouthfixed-&gt;Lors d'une conversation banale au sujet [TalkTopicLight], [INITIATOR_nameDef] n'a cessé d'interrompre [RECIPIENT_nameDef] et de parler plus fort.</li>
+    <li>uncouthfixed-&gt;[INITIATOR_nameDef] a offert une pastille à la menthe à [RECIPIENT_nameDef] pour son haleine.</li>
+    <li>uncouthfixed-&gt;[INITIATOR_nameDef] s'est vanté{INITIATOR_gender ? : e} de ses prouesses sexuelles auprès de [RECIPIENT_nameDef], avec un luxe de détails gênant.</li>
+    <li>uncouthfixed-&gt;[INITIATOR_nameDef] a demandé à [RECIPIENT_nameDef] de lui tirer le doigt.</li>
+    <li>uncouthfixed-&gt;[INITIATOR_nameDef] a demandé avec malice à [RECIPIENT_nameDef] pour quand était prévu le bébé.</li>
+    <li>uncouthfixed-&gt;[INITIATOR_nameDef] a murmuré quelque chose de vulgaire à l'oreille de [RECIPIENT_nameDef].</li>
+    <li>uncouthfixed-&gt;[INITIATOR_nameDef] a fait semblant de ronfler pendant que [RECIPIENT_nameDef] parlait.</li>
+    <li>uncouthfixed-&gt;[INITIATOR_nameDef] s'est moqué{INITIATOR_gender ? : e} gentiment de l'accent de [RECIPIENT_nameDef].</li>
+    <li>uncouthfixed-&gt;[INITIATOR_nameDef] a tenté de convaincre [RECIPIENT_nameDef] que la planète est plate.</li>
+  </RBSF_Vulgarity.logRulesInitiator.rulesStrings>
+
+</LanguageData>

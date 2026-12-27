@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: <color=#ff6666>traumatic collapse</color> -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Conserver tels quels : <color=#ff6666> </color> -->
+  <!-- Limite: ~56 car. (EN: 41) max=56 -->
+  <MA_WoundedManehoundRecovery.label>&lt;color=#ff6666>effondrement traumatique&lt;/color></MA_WoundedManehoundRecovery.label>
+
+  <!-- EN: This manehound's body is shutting down after severe trauma. It needs food, shelter and infection control before it can recover. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MA_WoundedManehoundRecovery.description>Le corps de ce molosse à crinière s'éteint à la suite d'un grave traumatisme. Il lui faut de la nourriture, un abri et une infection maîtrisée avant de pouvoir se rétablir.</MA_WoundedManehoundRecovery.description>
+
+  <!-- EN: staggering -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MA_WoundedManehoundRecovery.stages.staggering.label>chancelant</MA_WoundedManehoundRecovery.stages.staggering.label>
+
+  <!-- EN: collapsed -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <MA_WoundedManehoundRecovery.stages.collapsed.label>effondré</MA_WoundedManehoundRecovery.stages.collapsed.label>
+
+  <!-- EN: stabilizing -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : onofre150.me.vaccines) : à relire -->
+  <MA_WoundedManehoundRecovery.stages.stabilizing.label>en stabilisation</MA_WoundedManehoundRecovery.stages.stabilizing.label>
+
+  <!-- EN: <color=#ff6666>traumatic collapse</color> -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Conserver tels quels : <color=#ff6666> </color> -->
+  <!-- Limite: ~56 car. (EN: 41) max=56 -->
+  <MA_WoundedManehoundRecovery.labelNoun>&lt;color=#ff6666>un effondrement traumatique&lt;/color></MA_WoundedManehoundRecovery.labelNoun>
+
+</LanguageData>

@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Herculean -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <RBM_Herculean_Trait.degreeDatas.Herculean.label>herculéen</RBM_Herculean_Trait.degreeDatas.Herculean.label>
+
+  <!-- EN: {PAWN_nameDef} is Herculean, and can use heavy weapons that baseliners cannot. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <RBM_Herculean_Trait.degreeDatas.Herculean.description>{PAWN_nameDef} est herculéen{PAWN_gender ? : ne} et peut manier des armes lourdes que les humains ordinaires ne peuvent pas utiliser.</RBM_Herculean_Trait.degreeDatas.Herculean.description>
+
+  <!-- EN: Herculean -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <RBM_Herculean_Trait.degreeDatas.Herculean.labelFemale>herculéenne</RBM_Herculean_Trait.degreeDatas.Herculean.labelFemale>
+
+</LanguageData>

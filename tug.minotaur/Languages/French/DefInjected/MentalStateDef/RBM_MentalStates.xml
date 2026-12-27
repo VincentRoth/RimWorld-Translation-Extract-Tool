@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: terrified -->
+  <!-- Contexte: MentalStateDef : texte d'état mental (barre d'info, journal) -->
+  <RBM_TerrifiedFlee.label>terrifié</RBM_TerrifiedFlee.label>
+
+  <!-- EN: Terrified. -->
+  <!-- Contexte: MentalStateDef : texte d'état mental (barre d'info, journal) -->
+  <RBM_TerrifiedFlee.baseInspectLine>Terreur.</RBM_TerrifiedFlee.baseInspectLine>
+
+  <!-- EN: terrified -->
+  <!-- Contexte: MentalStateDef : lettre d'état mental (conserver les placeholders) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <RBM_TerrifiedFlee.beginLetterLabel>terreur</RBM_TerrifiedFlee.beginLetterLabel>
+
+  <!-- EN: berserk -->
+  <!-- Contexte: MentalStateDef : texte d'état mental (barre d'info, journal) -->
+  <!-- Auto (officiel) : à relire -->
+  <RBM_Berserk.label>folie furieuse</RBM_Berserk.label>
+
+  <!-- EN: {0} has erupted into a monstrous rage.\n\n[PAWN_pronoun] will destroy anyone in [PAWN_possessive] way until they exhaust themselves or drop dead. -->
+  <!-- Contexte: MentalStateDef : lettre d'état mental (conserver les placeholders) -->
+  <!-- Conserver tels quels : {0} [PAWN_pronoun] [PAWN_possessive] -->
+  <RBM_Berserk.beginLetter>{0} est entré{0_gender ? : e} dans une rage monstrueuse.\n\n[PAWN_pronoun] détruira quiconque se trouve sur son chemin, jusqu'à l'épuisement ou la mort.</RBM_Berserk.beginLetter>
+
+  <!-- EN: {0}'s monstrous rage has come to an end. -->
+  <!-- Contexte: MentalStateDef : texte d'état mental (barre d'info, journal) -->
+  <!-- Conserver tels quels : {0} -->
+  <RBM_Berserk.recoveryMessage>La rage monstrueuse de {0} est retombée.</RBM_Berserk.recoveryMessage>
+
+  <!-- EN: Mental state: Berserk -->
+  <!-- Contexte: MentalStateDef : texte d'état mental (barre d'info, journal) -->
+  <!-- Auto (mémoire de traduction, autre mod : torann.arimworldofmagic) : à relire -->
+  <RBM_Berserk.baseInspectLine>État mental : folie furieuse</RBM_Berserk.baseInspectLine>
+
+  <!-- EN: berserk -->
+  <!-- Contexte: MentalStateDef : lettre d'état mental (conserver les placeholders) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Auto (mémoire de traduction, autre mod : torann.arimworldofmagic) : à relire -->
+  <RBM_Berserk.beginLetterLabel>folie furieuse</RBM_Berserk.beginLetterLabel>
+
+</LanguageData>

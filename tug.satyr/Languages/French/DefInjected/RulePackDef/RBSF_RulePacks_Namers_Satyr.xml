@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_name(p=9)->[firstName] [SatyrSurname]</li>
+    <li>r_name(p=4)->[firstName] [SatyrPre][SatyrSuf]</li>
+    <li>r_name(p=3)->[SatyrUni] [SatyrSurname]</li>
+    <li>r_name->[SatyrFixedName]</li>
+    <li>r_name->[firstName] [SatyrSurname]</li>
+    <li>firstName(p=10)->[SatyrMasc]</li>
+    <li>firstName->[SatyrPre][SatyrSuf]</li>
+    <li>SatyrFixedName->[SatyrFixedMasc]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [firstName] [SatyrSurname] [SatyrPre] [SatyrSuf] [SatyrUni] [SatyrFixedName] [SatyrMasc] [SatyrFixedMasc] -->
+  <NamerPersonSatyr_Male.rulePack.rulesStrings>
+    <li>r_name(p=9)->[firstName] [SatyrSurname]</li>
+    <li>r_name(p=4)->[firstName] [SatyrPre][SatyrSuf]</li>
+    <li>r_name(p=3)->[SatyrUni] [SatyrSurname]</li>
+    <li>r_name->[SatyrFixedName]</li>
+    <li>r_name->[firstName] [SatyrSurname]</li>
+    <li>firstName(p=10)->[SatyrMasc]</li>
+    <li>firstName->[SatyrPre][SatyrSuf]</li>
+    <li>SatyrFixedName->[SatyrFixedMasc]</li>
+  </NamerPersonSatyr_Male.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>SatyrSurname->Names/Satyr/Surnames_Satyr</li>
+    <li>SatyrPre->Names/Satyr/Prefix_Satyr</li>
+    <li>SatyrSuf->Names/Satyr/Suffix_Satyr</li>
+    <li>SatyrMasc->Names/Satyr/ForenamesMale_Satyr</li>
+    <li>SatyrFixedMasc->Names/Satyr/FixedNamesMale_Satyr</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerPersonSatyr_Male.rulePack.rulesFiles>
+    <li>SatyrSurname->Names/Satyr/Surnames_Satyr</li>
+    <li>SatyrPre->Names/Satyr/Prefix_Satyr</li>
+    <li>SatyrSuf->Names/Satyr/Suffix_Satyr</li>
+    <li>SatyrMasc->Names/Satyr/ForenamesMale_Satyr</li>
+    <li>SatyrFixedMasc->Names/Satyr/FixedNamesMale_Satyr</li>
+  </NamerPersonSatyr_Male.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>r_name(p=9)->[firstName] [SatyrSurname]</li>
+    <li>r_name(p=4)->[firstName] [SatyrPre][SatyrSuf]</li>
+    <li>r_name(p=3)->[SatyrUni] [SatyrSurname]</li>
+    <li>r_name->[SatyrFixedName]</li>
+    <li>r_name->[firstName] [SatyrSurname]</li>
+    <li>firstName(p=10)->[SatyrFem]</li>
+    <li>firstName->[SatyrPre][SatyrSuf]</li>
+    <li>SatyrFixedName->[SatyrFixedFem]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [firstName] [SatyrSurname] [SatyrPre] [SatyrSuf] [SatyrUni] [SatyrFixedName] [SatyrFem] [SatyrFixedFem] -->
+  <NamerPersonSatyr_Female.rulePack.rulesStrings>
+    <li>r_name(p=9)->[firstName] [SatyrSurname]</li>
+    <li>r_name(p=4)->[firstName] [SatyrPre][SatyrSuf]</li>
+    <li>r_name(p=3)->[SatyrUni] [SatyrSurname]</li>
+    <li>r_name->[SatyrFixedName]</li>
+    <li>r_name->[firstName] [SatyrSurname]</li>
+    <li>firstName(p=10)->[SatyrFem]</li>
+    <li>firstName->[SatyrPre][SatyrSuf]</li>
+    <li>SatyrFixedName->[SatyrFixedFem]</li>
+  </NamerPersonSatyr_Female.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>SatyrSurname->Names/Satyr/Surnames_Satyr</li>
+    <li>SatyrPre->Names/Satyr/Prefix_Satyr</li>
+    <li>SatyrSuf->Names/Satyr/Suffix_Satyr</li>
+    <li>SatyrFem->Names/Satyr/ForenamesFemale_Satyr</li>
+    <li>SatyrFixedFem->Names/Satyr/FixedNamesFemale_Satyr</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerPersonSatyr_Female.rulePack.rulesFiles>
+    <li>SatyrSurname->Names/Satyr/Surnames_Satyr</li>
+    <li>SatyrPre->Names/Satyr/Prefix_Satyr</li>
+    <li>SatyrSuf->Names/Satyr/Suffix_Satyr</li>
+    <li>SatyrFem->Names/Satyr/ForenamesFemale_Satyr</li>
+    <li>SatyrFixedFem->Names/Satyr/FixedNamesFemale_Satyr</li>
+  </NamerPersonSatyr_Female.rulePack.rulesFiles>
+
+</LanguageData>

@@ -1,0 +1,36 @@
+﻿Mod : Epochs - Golems [det.epochsgolems]  — version jeu 1.7
+Entrées defs : 312, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Epochs - Pyrinth, Save Our Ship 2
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 1
+Note :   touché : Vanilla Ranching Expanded [vanillaexpanded.ranching] (1 def(s), xpath : Caravan_Outlander_Exotic)
+Note : Defs du mod : 310 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 2
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 9 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    88  ThingDef
+    84  PawnKindDef
+    45  RecipeDef
+    24  HediffDef
+    23  BodyDef
+    15  BodyPartDef
+    10  BackstoryDef
+    10  ResearchProjectDef
+     3  ResearchTabDef
+     3  WorkGiverDef
+     2  StatDef
+     2  ThingCategoryDef
+     1  ApparelLayerDef
+     1  LifeStageDef
+     1  RulePackDef
+
+== Types de def introuvables (DLL absente ?) ==
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
+  AlphaMemes.RanchAnimalsDef (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
+  GeneticRim.ExtractableAnimalsList (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+      14  CompProperties_Automaton.workDisableTerm

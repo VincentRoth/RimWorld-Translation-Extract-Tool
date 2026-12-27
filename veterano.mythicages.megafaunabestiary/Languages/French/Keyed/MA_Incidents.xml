@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Wounded manehound -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MA_WoundedManehound_Label>Molosse à crinière blessé</MA_WoundedManehound_Label>
+
+  <!-- EN: A wounded manehound has appeared near the edge of the map.\n\nThe creature is hungry, unstable and covered in old bruises and cracked bones. It has one fresh bleeding wound, but it has not become infected yet. It is not attacking, though a beast this powerful may still be dangerous if threatened.\n\nIf your colonists rescue it, keep it fed and control the infection after it collapses, it may come to accept the colony as its new pack. -->
+  <MA_WoundedManehound_Text>Un molosse à crinière blessé est apparu près du bord de la carte.\n\nLa créature est affamée, instable, couverte de vieilles contusions et d'os fêlés. Elle a une plaie fraîche qui saigne, mais qui n'est pas encore infectée. Elle n'attaque pas, mais une bête aussi puissante peut rester dangereuse si on la menace.\n\nSi vos colons la secourent, la nourrissent et maîtrisent l'infection après son effondrement, elle pourrait finir par voir la colonie comme sa nouvelle meute.</MA_WoundedManehound_Text>
+
+  <!-- EN: {0} has collapsed. One wound has become infected. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <MA_WoundedManehound_CollapsedMessage>{0} s'est effondré{0_gender ? : e}. Une plaie s'est infectée.</MA_WoundedManehound_CollapsedMessage>
+
+  <!-- EN: {0}'s condition has stabilized. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <MA_WoundedManehound_StabilizedMessage>L'état de {0} s'est stabilisé.</MA_WoundedManehound_StabilizedMessage>
+
+  <!-- EN: {0} joins -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <MA_WoundedManehound_JoinedLabel>{0} vous rejoint</MA_WoundedManehound_JoinedLabel>
+
+  <!-- EN: After days of care, food and shelter, {0} has recovered enough to stand again.\n\nThe manehound no longer watches your colonists as strangers. It has accepted the colony as its pack. -->
+  <!-- Conserver tels quels : {0} -->
+  <MA_WoundedManehound_JoinedText>Après des jours de soins, de nourriture et d'abri, {0} s'est assez remis{0_gender ? : e} pour tenir à nouveau debout.\n\nLe molosse à crinière ne regarde plus vos colons comme des étrangers. Il a accepté la colonie comme sa meute.</MA_WoundedManehound_JoinedText>
+
+  <!-- EN: The manehound recovers -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MA_WoundedManehound_LeftLabel>Le molosse à crinière se rétablit</MA_WoundedManehound_LeftLabel>
+
+  <!-- EN: {0} has recovered enough to move again, but never formed a bond with the colony. It will try to leave the area soon. -->
+  <!-- Conserver tels quels : {0} -->
+  <MA_WoundedManehound_LeftText>{0} s'est assez remis{0_gender ? : e} pour se déplacer à nouveau, mais n'a jamais noué de lien avec la colonie. L'animal tentera bientôt de quitter les environs.</MA_WoundedManehound_LeftText>
+
+  <!-- EN: staggering -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <MA_WoundedManehound_ArrivingInspect>chancelant</MA_WoundedManehound_ArrivingInspect>
+
+  <!-- EN: collapsed: {0}; cared for: {1} -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MA_WoundedManehound_CollapseInspect>effondré : {0} ; soigné : {1}</MA_WoundedManehound_CollapseInspect>
+
+  <!-- EN: stabilizing: {0}; cared for: {1} -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MA_WoundedManehound_HealingInspect>en cours de stabilisation : {0} ; soigné : {1}</MA_WoundedManehound_HealingInspect>
+
+</LanguageData>

@@ -1,0 +1,326 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: The dense metallic hide of a plastemmoth. Interwoven with natural steel-like fibers, this pelt offers substantial insulation and moderate armor resistance, making it highly prized among arctic survivalists and heavy armor crafters. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_Leather_Plastehide.description>Le cuir métallique et dense d'un plastammouth. Entremêlé de fibres naturelles semblables à l'acier, il offre une isolation importante et une résistance modérée, ce qui le rend très prisé des survivalistes de l'Arctique et des fabricants d'armures lourdes.</MA_Leather_Plastehide.description>
+
+  <!-- EN: plastehide -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <MA_Leather_Plastehide.label>plastécuir</MA_Leather_Plastehide.label>
+
+  <!-- EN: plastehide -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MA_Leather_Plastehide.stuffProps.stuffAdjective>plastécuir</MA_Leather_Plastehide.stuffProps.stuffAdjective>
+
+  <!-- EN: This moss-soaked leather seems to retain a faint breath of life, as if the fibers were still breathing. Naturally insulating and slow to decompose, pieces made from it are said to almost regenerate over time. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_Leather_Deermoss.description>Ce cuir imprégné de mousse semble garder un faible souffle de vie, comme si ses fibres respiraient encore. Naturellement isolant et lent à se décomposer, il donne des pièces qui, dit-on, se régénèrent presque avec le temps.</MA_Leather_Deermoss.description>
+
+  <!-- EN: deermoss hide -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <MA_Leather_Deermoss.label>cuir de cerf moussu</MA_Leather_Deermoss.label>
+
+  <!-- EN: deermoss hide -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MA_Leather_Deermoss.stuffProps.stuffAdjective>cuir de cerf moussu</MA_Leather_Deermoss.stuffProps.stuffAdjective>
+
+  <!-- EN: This dense, scarred hide stripped from a Scarodon bears streaks of deep orange fur woven into thick, rugged leather. Its hypnotic natural patterns and warm luster mark it as a rare luxury item. Its appearance is widely regarded as beautiful and imposing, making it a true rarity on the market./n/n, notoriously difficult to obtain due to the deadly nature of the beast it comes from. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_Leather_Scarodon.description>Ce cuir dense et balafré, prélevé sur un scarodon, porte des traînées de fourrure orange foncé prises dans un cuir épais et robuste. Ses motifs naturels hypnotiques et son lustre chaud en font un article de luxe rare. Son apparence, jugée belle et imposante, en fait une vraie rareté sur le marché.\n\nIl est notoirement difficile à obtenir, vu la nature mortelle de la bête dont il provient.</MA_Leather_Scarodon.description>
+
+  <!-- EN: scarodon hide -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <MA_Leather_Scarodon.label>cuir de scarodon</MA_Leather_Scarodon.label>
+
+  <!-- EN: scarodon hide -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MA_Leather_Scarodon.stuffProps.stuffAdjective>cuir de scarodon</MA_Leather_Scarodon.stuffProps.stuffAdjective>
+
+  <!-- EN: A thick, dark red leather, taken from the striking hide of the duskhorn. Its deep hue and layered texture make it both beautiful and functional, offering excellent protection against the cold. Although heavy and rough, it remains a prized material in tribal cultures for cloaks, bedding, and winter garments due to its unique color -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_Leather_Duskhorn.description>Un cuir épais, rouge foncé, tiré de la peau saisissante du crépuscorne. Sa teinte profonde et sa texture en couches le rendent à la fois beau et fonctionnel, avec une excellente protection contre le froid. Bien que lourd et rêche, il reste un matériau prisé des cultures tribales pour les capes, la literie et les vêtements d'hiver, grâce à sa couleur unique.</MA_Leather_Duskhorn.description>
+
+  <!-- EN: duskhorn leather -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <MA_Leather_Duskhorn.label>cuir de crépuscorne</MA_Leather_Duskhorn.label>
+
+  <!-- EN: duskhorn leather -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MA_Leather_Duskhorn.stuffProps.stuffAdjective>cuir de crépuscorne</MA_Leather_Duskhorn.stuffProps.stuffAdjective>
+
+  <!-- EN: dusk wool -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <MA_DuskWool.label>laine crépusculaire</MA_DuskWool.label>
+
+  <!-- EN: The coarse, twilight-colored wool of the duskhorn. Warm, rugged, and valued in tribal craftsmanship. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_DuskWool.description>La laine rêche, couleur de crépuscule, du crépuscorne. Chaude et robuste, elle est appréciée dans l'artisanat tribal.</MA_DuskWool.description>
+
+  <!-- EN: dusk wool -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <MA_DuskWool.stuffProps.stuffAdjective>laine crépusculaire</MA_DuskWool.stuffProps.stuffAdjective>
+
+  <!-- EN: worhin wool -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <MA_WorhinWool.label>laine de rhinolaine</MA_WorhinWool.label>
+
+  <!-- EN: The golden-ashen wool of the worhin. Exceptionally warm and resilient, it is highly prized for its beauty and strength in crafting. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_WorhinWool.description>La laine cendre dorée de la rhinolaine. Exceptionnellement chaude et résistante, elle est très prisée dans l'artisanat pour sa beauté et sa solidité.</MA_WorhinWool.description>
+
+  <!-- EN: worhin wool -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MA_WorhinWool.stuffProps.stuffAdjective>laine de rhinolaine</MA_WorhinWool.stuffProps.stuffAdjective>
+
+  <!-- EN: A thick, heavy, and durable hide, taken from the enormous Furpotamus, formed from layers of dense skin and coarse fur. Exceptionally resistant to impacts and tears, it offers moderate thermal protection and is valued for its durability over comfort. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_Leather_Furpotamus.description>Un cuir épais, lourd et durable, tiré de l'énorme fourrupotame et formé de couches de peau dense et de fourrure rêche. Exceptionnellement résistant aux chocs et aux déchirures, il offre une protection thermique modérée et est apprécié pour sa durabilité plus que pour son confort.</MA_Leather_Furpotamus.description>
+
+  <!-- EN: furpotamus leather -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <MA_Leather_Furpotamus.label>cuir de fourrupotame</MA_Leather_Furpotamus.label>
+
+  <!-- EN: furpotamus leather -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MA_Leather_Furpotamus.stuffProps.stuffAdjective>cuir de fourrupotame</MA_Leather_Furpotamus.stuffProps.stuffAdjective>
+
+  <!-- EN: A dusky blue pelt stripped from the storm-hued feathers of a Raptorkhan, shaped by relentless movement and life beneath open, turbulent skies./n/nLighter and less insulating than bulkier hides, it offers agile protection and flexible resistance, often used for cloaks and light armor -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_Leather_Raptorkhan.description>Une peau bleu sombre, aux teintes d'orage comme les plumes du raptorkhan dont elle provient, façonnée par un mouvement incessant et une vie sous des ciels ouverts et agités.\n\nPlus légère et moins isolante que des cuirs plus épais, elle offre une protection agile et une résistance souple, et sert souvent à faire des capes et des armures légères.</MA_Leather_Raptorkhan.description>
+
+  <!-- EN: raptorkhan leather -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <MA_Leather_Raptorkhan.label>cuir de raptorkhan</MA_Leather_Raptorkhan.label>
+
+  <!-- EN: raptorkhan leather -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MA_Leather_Raptorkhan.stuffProps.stuffAdjective>cuir de raptorkhan</MA_Leather_Raptorkhan.stuffProps.stuffAdjective>
+
+  <!-- EN: A dense, smooth pelt taken from the Hellboar, hardened by a life of constant aggression and brutal encounters./n/nWhile offering little thermal insulation, its tough surface provides solid protection, making it well suited for armor and heavy-duty gear. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_Leather_Hellboar.description>Une peau dense et lisse tirée du sanglier infernal, durcie par une vie d'agression constante et de rencontres brutales.\n\nElle isole peu, mais sa surface robuste offre une protection solide, ce qui la rend bien adaptée aux armures et aux équipements renforcés.</MA_Leather_Hellboar.description>
+
+  <!-- EN: Hellboar pelt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <MA_Leather_Hellboar.label>peau de sanglier infernal</MA_Leather_Hellboar.label>
+
+  <!-- EN: Hellboar pelt -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MA_Leather_Hellboar.stuffProps.stuffAdjective>peau de sanglier infernal</MA_Leather_Hellboar.stuffProps.stuffAdjective>
+
+  <!-- EN: Luxurious leather taken from the majestic Harpeagle, featuring a unique blend of soft down and resilient hide. Its rich amber hue and smooth finish make it prized for elegant yet durable garments, often worn by chieftains and sky hunters. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_Leather_Harpeagle.description>Un cuir luxueux tiré du majestueux harpaigle, mélange unique de duvet doux et de peau résistante. Sa riche teinte ambrée et son fini lisse le rendent prisé pour des vêtements élégants mais durables, souvent portés par les chefs et les chasseurs du ciel.</MA_Leather_Harpeagle.description>
+
+  <!-- EN: Harpeagle leather -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <MA_Leather_Harpeagle.label>cuir d'harpaigle</MA_Leather_Harpeagle.label>
+
+  <!-- EN: Harpeagle leather -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MA_Leather_Harpeagle.stuffProps.stuffAdjective>cuir d'harpaigle</MA_Leather_Harpeagle.stuffProps.stuffAdjective>
+
+  <!-- EN: A colossal hide taken from the Worhin, woven with golden-ashen fibers that shine with a subtle metallic sheen. Strong, heavy, and enduring, it is revered both as armor material and as a luxury fabric, symbolizing power and resilience. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_Leather_Worhin.description>Un cuir colossal tiré de la rhinolaine, tissé de fibres cendre dorée qui brillent d'un subtil éclat métallique. Solide, lourd et endurant, il est vénéré à la fois comme matériau d'armure et comme étoffe de luxe, symbole de puissance et de résistance.</MA_Leather_Worhin.description>
+
+  <!-- EN: worhin hide -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <MA_Leather_Worhin.label>cuir de rhinolaine</MA_Leather_Worhin.label>
+
+  <!-- EN: worhin hide -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MA_Leather_Worhin.stuffProps.stuffAdjective>cuir de rhinolaine</MA_Leather_Worhin.stuffProps.stuffAdjective>
+
+  <!-- EN: A modest, workaday hide taken from the gnaut. Not especially tough, but reliable for simple clothing and light gear. Its muted, earthy tone blends well with rough textiles. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_Leather_Gnaut.description>Un cuir modeste et ordinaire, tiré du gnaurochs. Il n'est pas particulièrement solide, mais fiable pour des vêtements simples et de l'équipement léger. Son ton terreux et discret se marie bien aux textiles rêches.</MA_Leather_Gnaut.description>
+
+  <!-- EN: gnaut hide -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <MA_Leather_Gnaut.label>cuir de gnaurochs</MA_Leather_Gnaut.label>
+
+  <!-- EN: gnaut hide -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MA_Leather_Gnaut.stuffProps.stuffAdjective>cuir de gnaurochs</MA_Leather_Gnaut.stuffProps.stuffAdjective>
+
+  <!-- EN: A damp, mold-reeking hide stripped from the Sporemole. Its surface is thick and uneven, mottled with fungal scars. Though unpleasant to handle, it provides reliable warmth and moderate protection. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_Leather_Sporemole.description>Un cuir humide, qui empeste le moisi, tiré de la taupe sporifère. Sa surface est épaisse et irrégulière, tachetée de cicatrices fongiques. Désagréable à manipuler, il offre pourtant une chaleur fiable et une protection modérée.</MA_Leather_Sporemole.description>
+
+  <!-- EN: sporemole hide -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <MA_Leather_Sporemole.label>cuir de taupe sporifère</MA_Leather_Sporemole.label>
+
+  <!-- EN: sporemole hide -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MA_Leather_Sporemole.stuffProps.stuffAdjective>cuir de taupe sporifère</MA_Leather_Sporemole.stuffProps.stuffAdjective>
+
+  <!-- EN: A thick, layered hide taken from a Direhorse, shaped by life across harsh plains where scorching days give way to freezing nights./n/nIts naturally balanced structure provides reliable insulation in both heat and cold, making it a dependable choice for gear meant to endure a wide range of environments. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_Leather_Direhorse.description>Un cuir épais et stratifié tiré d'un cheval géant, façonné par une vie dans de rudes plaines où des nuits glaciales succèdent à des jours brûlants.\n\nSa structure naturellement équilibrée isole bien de la chaleur comme du froid, ce qui en fait un choix fiable pour un équipement destiné à toutes sortes d'environnements.</MA_Leather_Direhorse.description>
+
+  <!-- EN: direhorse hide -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <MA_Leather_Direhorse.label>cuir de cheval géant</MA_Leather_Direhorse.label>
+
+  <!-- EN: direhorse hide -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MA_Leather_Direhorse.stuffProps.stuffAdjective>cuir de cheval géant</MA_Leather_Direhorse.stuffProps.stuffAdjective>
+
+  <!-- EN: direhorse wool -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <MA_DirehorseWool.label>laine de cheval géant</MA_DirehorseWool.label>
+
+  <!-- EN: The coarse undercoat of the Direhorse. Thick, layered fibers that grow beneath its hide, warmer than common wool though less abundant. Valued for winter clothing, cloaks, and bedding. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_DirehorseWool.description>Le sous-poil rêche du cheval géant. Des fibres épaisses et superposées qui poussent sous son pelage, plus chaudes que la laine ordinaire, mais moins abondantes. Appréciée pour les vêtements d'hiver, les capes et la literie.</MA_DirehorseWool.description>
+
+  <!-- EN: direhorse wool -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MA_DirehorseWool.stuffProps.stuffAdjective>laine de cheval géant</MA_DirehorseWool.stuffProps.stuffAdjective>
+
+  <!-- EN: A thick, luxurious hide taken from the colossal Dunbear. Its deep brown tones shimmer with warm undertones of gold and copper, reflecting the beast’s unmatched endurance and the heat it carries within even in the coldest lands. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_Leather_Dunbear.description>Un cuir épais et luxueux tiré du colossal dunours. Ses tons brun foncé chatoient de reflets chauds d'or et de cuivre, à l'image de l'endurance inégalée de la bête et de la chaleur qu'elle porte en elle jusque dans les terres les plus froides.</MA_Leather_Dunbear.description>
+
+  <!-- EN: dunbear hide -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <MA_Leather_Dunbear.label>cuir de dunours</MA_Leather_Dunbear.label>
+
+  <!-- EN: dunbear hide -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MA_Leather_Dunbear.stuffProps.stuffAdjective>cuir de dunours</MA_Leather_Dunbear.stuffProps.stuffAdjective>
+
+  <!-- EN: A thick, rugged hide taken from a Sivatherium, shaped by life in open, sun-scorched lands and constant exposure to heat./n/nIts dense structure offers reliable protection and effective insulation against harsh climates, making it well suited for warm regions and frontier gear. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_Leather_Sivatherium.description>Un cuir épais et robuste tiré d'un sivathérium, façonné par une vie dans des terres ouvertes et brûlées par le soleil et par une exposition constante à la chaleur.\n\nSa structure dense offre une protection fiable et une isolation efficace contre les climats rudes, ce qui le rend bien adapté aux régions chaudes et à l'équipement de la frontière.</MA_Leather_Sivatherium.description>
+
+  <!-- EN: sivatherium hide -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <MA_Leather_Sivatherium.label>cuir de sivathérium</MA_Leather_Sivatherium.label>
+
+  <!-- EN: sivatherium hide -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MA_Leather_Sivatherium.stuffProps.stuffAdjective>cuir de sivathérium</MA_Leather_Sivatherium.stuffProps.stuffAdjective>
+
+  <!-- EN: The Simbakub’s hide is formed by dense fur naturally adapted to savanna environments, creating an effective barrier against intense heat./n/nResilient and flexible, this leather is widely used by tribal cultures for crafting durable armor and garments, valued for its reliability in combat and survival. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_Leather_Simbakub.description>La peau du simbakub est formée d'une fourrure dense, naturellement adaptée à la savane, qui fait barrière aux chaleurs intenses.\n\nRésistante et souple, elle est très utilisée par les cultures tribales pour fabriquer des armures et des vêtements durables, et appréciée pour sa fiabilité au combat et dans la survie.</MA_Leather_Simbakub.description>
+
+  <!-- EN: simbakub pelt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <MA_Leather_Simbakub.label>fourrure de simbakub</MA_Leather_Simbakub.label>
+
+  <!-- EN: simbakub pelt -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MA_Leather_Simbakub.stuffProps.stuffAdjective>fourrure de simbakub</MA_Leather_Simbakub.stuffProps.stuffAdjective>
+
+  <!-- EN: The hide of a Simbakub Alpha is thicker and darker than that of its kin, shaped by age, dominance, and countless battles under the savanna sun./n/nHighly valued among tribal cultures, it is prized for its resilience, heat resistance, and the prestige carried by those who wear it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_Leather_SimbakubAlpha.description>La peau d'un simbakub alpha est plus épaisse et plus sombre que celle des siens, façonnée par l'âge, la domination et d'innombrables combats sous le soleil de la savane.\n\nTrès estimée des cultures tribales, elle est prisée pour sa solidité, sa résistance à la chaleur et le prestige de ceux qui la portent.</MA_Leather_SimbakubAlpha.description>
+
+  <!-- EN: simbakub alpha pelt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <MA_Leather_SimbakubAlpha.label>fourrure de simbakub alpha</MA_Leather_SimbakubAlpha.label>
+
+  <!-- EN: simbakub alpha pelt -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MA_Leather_SimbakubAlpha.stuffProps.stuffAdjective>fourrure de simbakub alpha</MA_Leather_SimbakubAlpha.stuffProps.stuffAdjective>
+
+  <!-- EN: The pelt of the Aminox is thick, resilient, and naturally suited for life in extreme cold.\n\nDescended from ancient muskox stock, its hide combines dense insulating fibers with a tough inner leather, making it especially useful for rugged frontier clothing and cold-weather gear.\n\nIts dark muted coloration and sturdy texture make it both practical and visually distinctive, valued by colonies that endure the harshest climates. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_Leather_Aminox.description>La fourrure de l'aminox est épaisse, résistante et naturellement adaptée à la vie par grand froid.\n\nHéritée d'une ancienne souche de bœufs musqués, elle allie des fibres isolantes denses à un cuir intérieur solide, ce qui la rend particulièrement utile pour les vêtements robustes de la frontière et l'équipement de grand froid.\n\nSa couleur sombre et discrète et sa texture solide la rendent à la fois pratique et reconnaissable, appréciée des colonies qui endurent les climats les plus rudes.</MA_Leather_Aminox.description>
+
+  <!-- EN: aminox pelt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <MA_Leather_Aminox.label>fourrure d'aminox</MA_Leather_Aminox.label>
+
+  <!-- EN: aminox pelt -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MA_Leather_Aminox.stuffProps.stuffAdjective>fourrure d'aminox</MA_Leather_Aminox.stuffProps.stuffAdjective>
+
+  <!-- EN: aminox wool -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <MA_AminoxWool.label>laine d'aminox</MA_AminoxWool.label>
+
+  <!-- EN: Thick, coarse wool sheared from the Aminox.\n\nIts fibers are dense and naturally insulated, shaped by generations of adaptation to freezing climates. The material carries a dark, muted tone and retains heat exceptionally well.\n\nHighly valued in cold regions, it is commonly used to produce durable clothing designed for survival in harsh environments. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_AminoxWool.description>Une laine épaisse et rêche, tondue sur l'aminox.\n\nSes fibres sont denses et naturellement isolantes, façonnées par des générations d'adaptation à des climats glacials. La matière a un ton sombre et discret et retient exceptionnellement bien la chaleur.\n\nTrès prisée dans les régions froides, elle sert couramment à produire des vêtements durables, conçus pour survivre dans des environnements rudes.</MA_AminoxWool.description>
+
+  <!-- EN: aminox wool -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MA_AminoxWool.stuffProps.stuffAdjective>laine d'aminox</MA_AminoxWool.stuffProps.stuffAdjective>
+
+  <!-- EN: The pelt of the Capryak is thick, rugged, and built to endure brutal cold.\n\nTaken from a stubborn beast shaped by frozen lands, its hide carries the marks of wind, ice, and constant resistance. In younger animals, it appears almost pure white, while older individuals develop warmer, yellowed tones.\n\nA dense outer layer of coarse hair provides natural insulation, making it especially suited for protection against extreme climates.\n\nRough, heavy, and resilient, it is widely used for crafting cold-weather gear and durable frontier equipment. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_Leather_Capryak.description>La fourrure du capryak est épaisse, robuste et faite pour endurer un froid brutal.\n\nTirée d'une bête têtue façonnée par les terres gelées, elle porte les marques du vent, de la glace et d'une résistance constante. Chez les jeunes animaux, elle paraît presque d'un blanc pur, tandis que les plus âgés prennent des tons jaunis plus chauds.\n\nUne dense couche extérieure de poils rêches fournit une isolation naturelle, ce qui la rend particulièrement adaptée aux climats extrêmes.\n\nRêche, lourde et résistante, elle sert beaucoup à fabriquer des vêtements de grand froid et de l'équipement durable pour la frontière.</MA_Leather_Capryak.description>
+
+  <!-- EN: Capryak pelt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <MA_Leather_Capryak.label>fourrure de capryak</MA_Leather_Capryak.label>
+
+  <!-- EN: Capryak pelt -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MA_Leather_Capryak.stuffProps.stuffAdjective>fourrure de capryak</MA_Leather_Capryak.stuffProps.stuffAdjective>
+
+  <!-- EN: Capryak wool -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <MA_CapryakWool.label>laine de capryak</MA_CapryakWool.label>
+
+  <!-- EN: The wool of the Capryak represents the densest portion of its insulating coat.\n\nTaken from the inner layer that shields this stubborn beast from freezing winds, the fibers are thick and highly effective at retaining warmth.\n\nIts coloration ranges from near-white to pale yellow depending on the animal's age.\n\nHighly valued for garments designed for extreme cold. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_CapryakWool.description>La laine du capryak est la partie la plus dense de sa toison isolante.\n\nTirées de la couche intérieure qui protège cette bête têtue des vents glacials, ses fibres sont épaisses et retiennent très bien la chaleur.\n\nSa couleur va du presque blanc au jaune pâle, selon l'âge de l'animal.\n\nTrès prisée pour les vêtements conçus pour le froid extrême.</MA_CapryakWool.description>
+
+  <!-- EN: Capryak wool -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MA_CapryakWool.stuffProps.stuffAdjective>laine de capryak</MA_CapryakWool.stuffProps.stuffAdjective>
+
+</LanguageData>

@@ -1,0 +1,74 @@
+﻿Mod : Roo's Minotaur Xenotype Expanded [tug.minotaur.expanded]  — version jeu 1.7
+Entrées defs : 404, Keyed : 5
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Roo's Minotaur Xenotype, Vanilla Expanded Framework, Goji's Fantasy Race: Merren, Medieval Overhaul, Vanilla Animals Expanded, Vanilla Apparel Expanded, Vanilla Ideology Expanded - Memes and Structures, Vanilla Weapons Expanded - Laser, Vanilla Traits Expanded, Vanilla Weapons Expanded - Makeshift
+Note : Defs du mod : 404 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 8 entrées en plus du mod seul
+Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 1
+Note : Variante « avec rooboid.gorgon [non installé] » : 1 clés au texte différent, 0 propres à cette variante -> Variantes\rooboid.gorgon
+Note : Fichiers de mots (Strings) : 11 fichiers, 1614 lignes, 0 traductions reprises
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   190  BackstoryDef
+    84  PawnKindDef
+    28  FactionDef
+    26  ScenarioDef
+    24  HairDef
+    23  ThingDef
+    16  RulePackDef
+     8  AchievementsExpanded.AchievementDef
+     4  CultureDef
+     1  ThingCategoryDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Medieval Overhaul/Chemfuel_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Component_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ChemfuelMilkable.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ClothChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_LeatherChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MealRetexture.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MetalChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_NoFuelForTorches.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveExostrider.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveHornets.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveJunk.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_SlopDispenser.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_VanillaMineables.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_WoodChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/SetName_Ideology_Buildings.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Schematics.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+
+== Types de def introuvables (DLL absente ?) ==
+  KCSG.SymbolDef (mod tug.minotaur.expanded) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod tug.minotaur) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+      60  BackstoryCategoryFilter.categories
+      12  TagChance.tag
+      12  ScenPart_PlanetLayer.tag
+       4  CultureDef.iconPath
+       4  FactionDef.dialogFactionGreetingHostile
+       4  FactionDef.dialogFactionGreetingHostileAppreciative
+       4  FactionDef.dialogFactionGreetingWary
+       4  FactionDef.dialogFactionGreetingWarm
+       4  FactionDef.dialogMilitaryAidSent
+       4  Rule.keyword
+       1  StructureLayoutDef.terrainGrid
+       1  StructureLayoutDef.tags
+       1  StructureLayoutDef.modRequirements
+       1  SymbolDef.pawnKindDef
+
+== Avertissements ==
+  ParentName introuvable : DBHMosaicBase (def TerrainDef/DankPyon_DBHMosaicClay)
+  ParentName introuvable : BasedWaterTower (def ThingDef/EEG_WaterTowerS)
+  ParentName introuvable : BasedWaterWell (def ThingDef/EGG_AdvancedWell)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_LogBoiler)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_HotWaterTank)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_BurnPit)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_SewageSepticTank)
+  ParentName introuvable : VFEArch_WoodenParquetBase (def TerrainDef/DankPyon_VFEArch_WoodenParquetDarkWood)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/VFEArch_CobblestoneFloorMarble)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/DankPyon_VFEArch_PolishedStoneFloorClay)
+  ParentName introuvable : StoneSlabsBase (def TerrainDef/DankPyon_VFEArch_SlabsClay)
+  ParentName introuvable : FineMetalTileBase (def TerrainDef/DankPyon_VFEArch_FineIronTile)

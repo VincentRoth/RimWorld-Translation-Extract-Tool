@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: deermoss -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <MA_Deermoss.label>cerf moussu</MA_Deermoss.label>
+
+  <!-- EN: Deermoss are large forest herbivores covered in dense fur and symbiotic moss. They move silently through old woodlands and, though generally peaceful, their heavy frames and imposing antlers make them dangerous when threatened.\n\nTheir coats host medicinal vegetal fibers that can be harvested by careful handlers. They also produce a green, bitter and nutritious milk, but raising Deermoss is expensive: their appetite is enormous, and an unprepared colony can lose entire food stores trying to keep them alive.\n\nTheir original purpose seems less tied to isolated seeds and more to plant biodiversity as a whole: mosses, microflora, useful fibers and symbiotic organisms carried on the body itself. Some outlived their creators, naturalized, and came to be seen by tribes as signs of ancient forests returning. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_Deermoss.description>Les cerfs moussus sont de grands herbivores des forêts, couverts d'une fourrure dense et de mousse symbiotique. Ils se déplacent en silence dans les vieux bois et, bien que généralement paisibles, leur corps massif et leurs bois imposants les rendent dangereux quand on les menace.\n\nLeur toison abrite des fibres végétales médicinales, que des soigneurs prudents peuvent récolter. Ils produisent aussi un lait vert, amer et nourrissant, mais les élever coûte cher : leur appétit est énorme, et une colonie mal préparée peut perdre des réserves entières de nourriture à tenter de les garder en vie.\n\nLeur but d'origine semble moins lié à des graines isolées qu'à la biodiversité végétale dans son ensemble : mousses, microflore, fibres utiles et organismes symbiotiques portés à même le corps. Certains ont survécu à leurs créateurs, se sont naturalisés et ont fini par passer, aux yeux des tribus, pour le signe du retour des forêts anciennes.</MA_Deermoss.description>
+
+  <!-- EN: horn -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <MA_Deermoss.tools.horn.label>corne</MA_Deermoss.tools.horn.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <MA_Deermoss.tools.head.label>tête</MA_Deermoss.tools.head.label>
+
+  <!-- EN: Apply {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : van.beasts) : à relire -->
+  <MA_HealmossFiber.ingestible.ingestCommandString>Appliquer {0}</MA_HealmossFiber.ingestible.ingestCommandString>
+
+  <!-- EN: Applying {0} to wounds. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <MA_HealmossFiber.ingestible.ingestReportString>Applique {0} sur des blessures.</MA_HealmossFiber.ingestible.ingestReportString>
+
+  <!-- EN: healmoss fiber -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <MA_HealmossFiber.label>fibre de mousse curative</MA_HealmossFiber.label>
+
+  <!-- EN: Dense, moss-covered vegetal fibers harvested from the back of a Deermoss. When properly processed, they accelerate natural healing and enhance disease resistance. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MA_HealmossFiber.description>Des fibres végétales denses et couvertes de mousse, récoltées sur le dos d'un cerf moussu. Bien traitées, elles accélèrent la guérison naturelle et renforcent la résistance aux maladies.</MA_HealmossFiber.description>
+
+</LanguageData>

@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->A warrant on [victim_nameFull]</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [victim_nameFull] -->
+  <SW_Warrant_Pawn.questNameRules.rulesStrings>
+    <li>questName-&gt;Prime sur [victim_nameFull]</li>
+  </SW_Warrant_Pawn.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->[asker_nameFull] from [asker_faction_name] has issued a warrant on [victim_nameFull] for the crime of [reason]. They are offering [rewardForLiving]$ if captured alive, [rewardForDead]$ if returned dead.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_nameFull] [asker_faction_name] [victim_nameFull] [reason] [rewardForLiving] [rewardForDead] -->
+  <SW_Warrant_Pawn.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[asker_nameFull], de [asker_faction_name], a émis une prime sur [victim_nameFull] pour le crime suivant : [reason]. La récompense est de [rewardForLiving] $ pour une capture en vie, ou de [rewardForDead] $ pour un cadavre.</li>
+  </SW_Warrant_Pawn.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : arquebus.morepersonatraits) : à relire -->
+  <SW_Warrant_Pawn.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</SW_Warrant_Pawn.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The warrant was expired: The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <SW_Warrant_Pawn.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>La prime a expiré : la quête [resolvedQuestName] a expiré.</SW_Warrant_Pawn.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Quest failed: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : shunter.bettertradersguild) : à relire -->
+  <SW_Warrant_Pawn.root.nodes.WarrantRequestTimeout.node.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</SW_Warrant_Pawn.root.nodes.WarrantRequestTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The warrant was expired: The quest [resolvedQuestName] has ended. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <SW_Warrant_Pawn.root.nodes.WarrantRequestTimeout.node.nodes.Letter.text.slateRef>La prime a expiré : la quête [resolvedQuestName] est terminée.</SW_Warrant_Pawn.root.nodes.WarrantRequestTimeout.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

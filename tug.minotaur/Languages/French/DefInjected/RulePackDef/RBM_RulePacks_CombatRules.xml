@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>damaged_past->terrified</li>
+    <li>damaged_past->petrified</li>
+    <li>damaged_past->horrified</li>
+    <li>damaged_past->intimidated</li>
+    <li>damaged_past->mentally-scarred</li>
+    <li>damaged_past->traumatised</li>
+    <li>damaged_present->terrifies</li>
+    <li>damaged_present->horrifies</li>
+    <li>damaged_present->traumatises</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <Damage_Terrify.rulePack.rulesStrings>
+    <li>damaged_past->terrifié</li>
+    <li>damaged_past->pétrifié</li>
+    <li>damaged_past->horrifié</li>
+    <li>damaged_past->intimidé</li>
+    <li>damaged_past->marqué mentalement</li>
+    <li>damaged_past->traumatisé</li>
+    <li>damaged_present->terrifiant</li>
+    <li>damaged_present->horrifiant</li>
+    <li>damaged_present->traumatisant</li>
+  </Damage_Terrify.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_logentry->[INITIATOR_definite] [crit_past] [RECIPIENT_definite] with a critical hit.</li>
+    <li>damage_source->a critical hit [crit_past]</li>
+    <li>damage_source->a masterfully landed critical hit [crit_past]</li>
+    <li>damage_source->[INITIATOR_definite] landed a critical hit on</li>
+    <li>crit_past->sliced</li>
+    <li>crit_past->ambushed</li>
+    <li>crit_past->rushed</li>
+    <li>crit_past->assaulted</li>
+    <li>crit_past->pierced</li>
+    <li>crit_past->tore</li>
+    <li>crit_past->wounded</li>
+    <li>crit_past->impaled</li>
+    <li>crit_past->punctured</li>
+    <li>crit_past->surprised</li>
+    <li>crit_past->astonished</li>
+    <li>damaged_present->perforating</li>
+    <li>damaged_present->assaulting</li>
+    <li>damaged_present->hacking</li>
+    <li>damaged_present->shaving</li>
+    <li>destroyed_present->slicing off</li>
+    <li>destroyed_present->tearing</li>
+    <li>destroyed_present->split</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [INITIATOR_definite] [crit_past] [RECIPIENT_definite] -->
+  <Damage_Crit.rulePack.rulesStrings>
+    <li>r_logentry->[INITIATOR_definite] a [crit_past] [RECIPIENT_definite] d'un coup critique.</li>
+    <li>damage_source->un coup critique a [crit_past]</li>
+    <li>damage_source->un coup critique porté de main de maître a [crit_past]</li>
+    <li>damage_source->[INITIATOR_definite] a touché d'un coup critique</li>
+    <li>crit_past->tranché</li>
+    <li>crit_past->pris en embuscade</li>
+    <li>crit_past->bousculé</li>
+    <li>crit_past->assailli</li>
+    <li>crit_past->transpercé</li>
+    <li>crit_past->déchiré</li>
+    <li>crit_past->blessé</li>
+    <li>crit_past->empalé</li>
+    <li>crit_past->perforé</li>
+    <li>crit_past->surpris</li>
+    <li>crit_past->stupéfié</li>
+    <li>damaged_present->perforant</li>
+    <li>damaged_present->assaillant</li>
+    <li>damaged_present->tailladant</li>
+    <li>damaged_present->rognant</li>
+    <li>destroyed_present->sectionnant</li>
+    <li>destroyed_present->déchirant</li>
+    <li>destroyed_present->fendant</li>
+  </Damage_Crit.rulePack.rulesStrings>
+
+</LanguageData>

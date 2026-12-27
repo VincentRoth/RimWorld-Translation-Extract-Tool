@@ -1,0 +1,175 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: natural connection -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <RBSF_NatureConnectionOffset.label>lien avec la nature</RBSF_NatureConnectionOffset.label>
+
+  <!-- EN: natural connection -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <RBSF_NatureConnectionOffset.labelNoun>un lien avec la nature</RBSF_NatureConnectionOffset.labelNoun>
+
+  <!-- EN: This pawn's Nature Connection stat is increased depending on how much nature is around them. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <RBSF_NatureConnectionOffset.description>La stat Lien avec la nature de ce personnage augmente selon la quantité de nature autour de lui.</RBSF_NatureConnectionOffset.description>
+
+  <!-- EN: inactive -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vanillatraitsexpanded) : à relire -->
+  <RBSF_NatureConnectionOffset.stages.inactive.label>inactif</RBSF_NatureConnectionOffset.stages.inactive.label>
+
+  <!-- EN: weak -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : mlie.psreconditioningpod) : à relire -->
+  <RBSF_NatureConnectionOffset.stages.weak.label>faible</RBSF_NatureConnectionOffset.stages.weak.label>
+
+  <!-- EN: moderate -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <RBSF_NatureConnectionOffset.stages.moderate.label>modéré</RBSF_NatureConnectionOffset.stages.moderate.label>
+
+  <!-- EN: strong -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <RBSF_NatureConnectionOffset.stages.strong.label>fort</RBSF_NatureConnectionOffset.stages.strong.label>
+
+  <!-- EN: flourishing -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <RBSF_NatureConnectionOffset.stages.flourishing.label>florissant</RBSF_NatureConnectionOffset.stages.flourishing.label>
+
+  <!-- EN: myotonic -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <RBSF_TinyCatatonicBreakdown.label>myotonique</RBSF_TinyCatatonicBreakdown.label>
+
+  <!-- EN: Myotonia -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <RBSF_TinyCatatonicBreakdown.labelNoun>une myotonie</RBSF_TinyCatatonicBreakdown.labelNoun>
+
+  <!-- EN: A state of paralytic shock caused by genetic myotonia. \n\nTriggers of myotonia include being near fire, manhunting animals and enemies. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <RBSF_TinyCatatonicBreakdown.description>Un état de choc paralysant causé par une myotonie génétique. \n\nLa myotonie est déclenchée notamment par la proximité du feu, d'animaux en chasse à l'homme et d'ennemis.</RBSF_TinyCatatonicBreakdown.description>
+
+  <!-- EN: {0} has fainted due to genetic mytonia. -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Conserver tels quels : {0} -->
+  <RBSF_TinyCatatonicBreakdown.comps.HediffComp_MessageAfterTicks.message>{0} s'est évanoui{0_gender ? : e} à cause d'une myotonie génétique.</RBSF_TinyCatatonicBreakdown.comps.HediffComp_MessageAfterTicks.message>
+
+  <!-- EN: frozen in fear -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <RBSF_MinorCatatonicBreakdown.label>figé de peur</RBSF_MinorCatatonicBreakdown.label>
+
+  <!-- EN: fear frozen -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <RBSF_MinorCatatonicBreakdown.labelNoun>une paralysie de peur</RBSF_MinorCatatonicBreakdown.labelNoun>
+
+  <!-- EN: A state of mental shock caused by a genetic fear of something, causing the pawn to pass out. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <RBSF_MinorCatatonicBreakdown.description>Un état de choc mental causé par une peur génétique, qui fait perdre connaissance au personnage.</RBSF_MinorCatatonicBreakdown.description>
+
+  <!-- EN: {0} has fainted due to genetic mechaphobia. -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Conserver tels quels : {0} -->
+  <RBSF_MinorCatatonicBreakdown.comps.HediffComp_MessageAfterTicks.message>{0} s'est évanoui{0_gender ? : e} à cause d'une mécaphobie génétique.</RBSF_MinorCatatonicBreakdown.comps.HediffComp_MessageAfterTicks.message>
+
+  <!-- EN: spore cloud high -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <RBSF_BadTripHediff.label>trip au nuage de spores</RBSF_BadTripHediff.label>
+
+  <!-- EN: bad trip -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <RBSF_BadTripHediff.labelNoun>un mauvais trip</RBSF_BadTripHediff.labelNoun>
+
+  <!-- EN: A debilitatingly bad trip due to being exposed to an enemy spore cloud. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <RBSF_BadTripHediff.description>Un mauvais trip très éprouvant, dû à l'exposition au nuage de spores d'un ennemi.</RBSF_BadTripHediff.description>
+
+  <!-- EN: destroyed -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : torann.arimworldofmagic) : à relire -->
+  <RBSF_BadTripHediff.injuryProps.destroyedLabel>Détruit(e)</RBSF_BadTripHediff.injuryProps.destroyedLabel>
+
+  <!-- EN: destroyed -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : torann.arimworldofmagic) : à relire -->
+  <RBSF_BadTripHediff.injuryProps.destroyedOutLabel>Détruit(e)</RBSF_BadTripHediff.injuryProps.destroyedOutLabel>
+
+  <!-- EN: fading trip -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <RBSF_BadTripHediff.stages.fading_trip.label>trip qui se dissipe</RBSF_BadTripHediff.stages.fading_trip.label>
+
+  <!-- EN: bad trip -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <RBSF_BadTripHediff.stages.bad_trip.label>mauvais trip</RBSF_BadTripHediff.stages.bad_trip.label>
+
+  <!-- EN: spore cloud high -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <RBSF_GoodTripHediff.label>trip au nuage de spores</RBSF_GoodTripHediff.label>
+
+  <!-- EN: good trip -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <RBSF_GoodTripHediff.labelNoun>un bon trip</RBSF_GoodTripHediff.labelNoun>
+
+  <!-- EN: A fluffy and psychadelic trip caused by being exposed to an ally's spore cloud. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <RBSF_GoodTripHediff.description>Un trip psychédélique et cotonneux, dû à l'exposition au nuage de spores d'un allié.</RBSF_GoodTripHediff.description>
+
+  <!-- EN: destroyed -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : torann.arimworldofmagic) : à relire -->
+  <RBSF_GoodTripHediff.injuryProps.destroyedLabel>Détruit(e)</RBSF_GoodTripHediff.injuryProps.destroyedLabel>
+
+  <!-- EN: destroyed -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : torann.arimworldofmagic) : à relire -->
+  <RBSF_GoodTripHediff.injuryProps.destroyedOutLabel>Détruit(e)</RBSF_GoodTripHediff.injuryProps.destroyedOutLabel>
+
+  <!-- EN: good trip -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <RBSF_GoodTripHediff.stages.good_trip.label>bon trip</RBSF_GoodTripHediff.stages.good_trip.label>
+
+  <!-- EN: constricted -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <RBSF_VineWrapHeDiffLong.label>enlacé</RBSF_VineWrapHeDiffLong.label>
+
+  <!-- EN: constriction -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <RBSF_VineWrapHeDiffLong.labelNoun>une constriction</RBSF_VineWrapHeDiffLong.labelNoun>
+
+  <!-- EN: The pawn is being constricted and is unable to move or use their weapon effectively. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <RBSF_VineWrapHeDiffLong.description>Le personnage est enlacé par des lianes : il ne peut ni bouger ni se servir correctement de son arme.</RBSF_VineWrapHeDiffLong.description>
+
+  <!-- EN: constricted -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <RBSF_VineWrapHeDiffLong.injuryProps.destroyedLabel>enlacé</RBSF_VineWrapHeDiffLong.injuryProps.destroyedLabel>
+
+  <!-- EN: destroyed -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : torann.arimworldofmagic) : à relire -->
+  <RBSF_VineWrapHeDiffLong.injuryProps.destroyedOutLabel>Détruit(e)</RBSF_VineWrapHeDiffLong.injuryProps.destroyedOutLabel>
+
+  <!-- EN: wrapped in vines -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <RBSF_VineWrapHeDiffLong.stages.wrapped_in_vines.label>pris dans les lianes</RBSF_VineWrapHeDiffLong.stages.wrapped_in_vines.label>
+
+</LanguageData>

@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Pelekys -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <RBME_Pelekys.label>pélékys</RBME_Pelekys.label>
+
+  <!-- EN: A double-bitted axe that can be used in hand-to-hand combat or thrown like a projectile. It's tough to aim, but hits like a hydra's claw.\n\n Throwing the palekys uses the pawn's shooting skill. Using it in hand-to-hand combat uses the pawn's melee skill. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RBME_Pelekys.description>Une hache à double tranchant, utilisable au corps à corps ou lancée comme un projectile. Elle est difficile à ajuster, mais frappe comme une griffe d'hydre.\n\n Le lancer de la pélékys utilise la compétence de tir du personnage. Son usage au corps à corps utilise sa compétence de mêlée.</RBME_Pelekys.description>
+
+  <!-- EN: handle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <RBME_Pelekys.tools.handle.label>manche</RBME_Pelekys.tools.handle.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <RBME_Pelekys.tools.head.label>tête</RBME_Pelekys.tools.head.label>
+
+  <!-- EN: Pelekys -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <RBME_Pelekys.verbs.Verb_Shoot.label>pélékys</RBME_Pelekys.verbs.Verb_Shoot.label>
+
+  <!-- EN: pelekys -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <Proj_Pelekys.label>pélékys</Proj_Pelekys.label>
+
+  <!-- EN: sling -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vwetb) : à relire -->
+  <RBME_Sling.label>fronde</RBME_Sling.label>
+
+  <!-- EN: A timeless weapon comprised of a fibre pouch and a retention cord. \nAmmunition, such as small stones and lead bullets, can be lobbed at a great force with this weapon, dealing massive damage. However, it takes a long time to manually reload. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RBME_Sling.description>Une arme intemporelle composée d'une poche en fibres et d'une cordelette. \nElle projette avec une grande force des munitions comme des petites pierres et des balles de plomb, et inflige d'énormes dégâts. Elle est en revanche très longue à recharger à la main.</RBME_Sling.description>
+
+  <!-- EN: rock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vwe) : à relire -->
+  <RBME_Sling.tools.rock.label>pierre</RBME_Sling.tools.rock.label>
+
+  <!-- EN: sling -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vwetb) : à relire -->
+  <RBME_Sling.verbs.Verb_Shoot.label>fronde</RBME_Sling.verbs.Verb_Shoot.label>
+
+  <!-- EN: rock -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <Proj_Sling.label>pierre</Proj_Sling.label>
+
+</LanguageData>
