@@ -98,13 +98,13 @@
     <li>oneOfThe-&gt;l'un des nobles invités au grand bal</li>
     <li>questOver-&gt;La quête « [resolvedQuestName] » est terminée.</li>
     <li>CeremonyFailedLetterLabel-&gt;Échec du grand bal</li>
-    <li>CeremonyFailedLetterText-&gt;[asker_nameFull] est déçu par votre incapacité à offrir un bal agréable. [asker_pronoun] repart avec ses invités.</li>
+    <li>CeremonyFailedLetterText-&gt;[asker_nameFull] est déçu{asker_gender ? : e} par votre incapacité à offrir un bal agréable. [asker_pronoun] repart avec ses invités.</li>
     <li>CeremonyTimeoutLetterLabel-&gt;Échec du grand bal</li>
-    <li>CeremonyTimeoutLetterText-&gt;[asker_nameFull] s'est lassé d'attendre que vous commenciez le bal. [asker_pronoun] repart avec ses invités.</li>
+    <li>CeremonyTimeoutLetterText-&gt;[asker_nameFull] s'est lassé{asker_gender ? : e} d'attendre que vous commenciez le bal. [asker_pronoun] repart avec ses invités.</li>
     <li>letterIntroArrested-&gt;Vous avez arrêté {SUBJECT_definite}, [oneOfThe].</li>
     <li>lodgerArrestedLeaveMapLetterLabel-&gt;Arrestation ([lodgersLabel]) : départ</li>
     <li>lodgerArrestedLeaveMapLetterText-&gt;[letterIntroArrested]\n\n[decidedToLeave]</li>
-    <li>letterIntroDeath-&gt;{SUBJECT_definite}, [oneOfThe], est mort.</li>
+    <li>letterIntroDeath-&gt;{SUBJECT_definite}, [oneOfThe], est mort{SUBJECT_gender ? : e}.</li>
     <li>lodgerDiedLeaveMapLetterLabel-&gt;Décès ([lodgersLabel]) : départ</li>
     <li>lodgerDiedLeaveMapLetterText-&gt;[letterIntroDeath]\n\n[decidedToLeave]</li>
     <li>letterIntroViolated-&gt;{SUBJECT_definite}, [oneOfThe], a subi une chirurgie forcée.</li>
@@ -122,7 +122,7 @@
     <li>ShuttleDestroyedIntro-&gt;La navette a été détruite.</li>
     <li>ShuttleDestroyedLabel-&gt;Navette détruite : bal annulé</li>
     <li>ShuttleDestroyedText-&gt;[ShuttleDestroyedIntro]\n\n[decidedToLeave]</li>
-    <li>raidArrivedLetterLabel-&gt;Tentative d'assassinat des déserteurs</li>
+    <li>raidArrivedLetterLabel-&gt;Tentative d'assassinat par des déserteurs</li>
     <li>raidArrivedLetterText-&gt;Un groupe de déserteurs est arrivé pour tenter de perturber le grand bal et d'assassiner les membres de la royauté.\n\n[asker_nameFull] se moque de la menace et exige que le bal continue ! [asker_pronoun] veut que vous assuriez leur sécurité et que vous régliez son compte à cette « racaille ».</li>
     <li>BallSuccessLetterLetterLabel-&gt;Grand bal réussi</li>
     <li>BallSuccessLetterText-&gt;La navette est partie avec [asker_nameFull] et ses invités. Dans l'ensemble, l'événement a été un succès et tout le monde est rentré sain et sauf.</li>

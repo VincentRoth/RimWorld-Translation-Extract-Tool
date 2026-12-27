@@ -101,9 +101,9 @@
     <li>oneOfThe-&gt;l'un des nobles venus pour la parade</li>
     <li>questOver-&gt;La quête « [resolvedQuestName] » est terminée.</li>
     <li>CeremonyFailedLetterLabel-&gt;Échec de la parade</li>
-    <li>CeremonyFailedLetterText-&gt;[asker_nameFull] est déçu par votre incapacité à offrir une parade agréable. [asker_pronoun] repart avec ses invités.</li>
+    <li>CeremonyFailedLetterText-&gt;[asker_nameFull] est déçu{asker_gender ? : e} par votre incapacité à offrir une parade agréable. [asker_pronoun] repart avec ses invités.</li>
     <li>CeremonyTimeoutLetterLabel-&gt;Échec de la parade</li>
-    <li>CeremonyTimeoutLetterText-&gt;[asker_nameFull] s'est lassé d'attendre que vous commenciez la parade. [asker_pronoun] repart avec ses invités.</li>
+    <li>CeremonyTimeoutLetterText-&gt;[asker_nameFull] s'est lassé{asker_gender ? : e} d'attendre que vous commenciez la parade. [asker_pronoun] repart avec ses invités.</li>
     <li>NoblesArriveLetterLabel-&gt;Arrivée des nobles de la parade</li>
     <li>NoblesArriveLetterText-&gt;[asker_nameFull] et les nobles venus pour la parade d'ascension de [stellarch_nameDef] atterrissent. Une fois qu'ils seront rassemblés, sélectionnez [asker_nameDef] pour lancer la parade. Ils n'attendront pas longtemps.</li>
     <li>CountdownHostileLetterLabel-&gt;Parade annulée</li>
@@ -117,7 +117,7 @@
     <li>letterIntroArrested-&gt;Vous avez arrêté {SUBJECT_definite}, [oneOfThe].</li>
     <li>lodgerArrestedLeaveMapLetterLabel-&gt;Arrestation ([lodgersLabel]) : départ</li>
     <li>lodgerArrestedLeaveMapLetterText-&gt;[letterIntroArrested]\n\n[decidedToLeave]</li>
-    <li>letterIntroDeath-&gt;{SUBJECT_definite}, [oneOfThe], est mort.</li>
+    <li>letterIntroDeath-&gt;{SUBJECT_definite}, [oneOfThe], est mort{SUBJECT_gender ? : e}.</li>
     <li>lodgerDiedLeaveMapLetterLabel-&gt;Décès ([lodgersLabel]) : départ</li>
     <li>lodgerDiedLeaveMapLetterText-&gt;[letterIntroDeath]\n\n[decidedToLeave]</li>
     <li>letterIntroViolated-&gt;{SUBJECT_definite}, [oneOfThe], a subi une chirurgie forcée.</li>
@@ -135,7 +135,7 @@
     <li>ShuttleDestroyedIntro-&gt;La navette a été détruite.</li>
     <li>ShuttleDestroyedLabel-&gt;Navette détruite : échec de la parade</li>
     <li>ShuttleDestroyedText-&gt;[ShuttleDestroyedIntro]\n\n[decidedToLeave]</li>
-    <li>raidArrivedLetterLabel-&gt;Tentative d'assassinat des déserteurs</li>
+    <li>raidArrivedLetterLabel-&gt;Tentative d'assassinat par des déserteurs</li>
     <li>raidArrivedLetterText-&gt;Un groupe de déserteurs est arrivé pour tenter de perturber la parade et d'assassiner [stellarch_nameDef].\n\nLa parade ne doit être interrompue sous aucun prétexte !</li>
     <li>ParadeSuccessLetterLetterLabel-&gt;Parade réussie</li>
     <li>ParadeSuccessLetterText-&gt;La navette est prête à partir avec tous ceux qui accompagnent [stellarch_nameDef] dans son ascension. Elle partira sur votre ordre !</li>

@@ -21,7 +21,7 @@
   <!-- EN: {0} has put up a bounty for {PAWN_nameDef}, a most vile criminal with many atrocities under {PAWN_possessive} name. {PAWN_nameDef} from {1} is wanted for {2} silver if delivered dead, double if delivered alive to one of {0}'s settlements. -->
   <!-- Contexte: Texte de dialogue -->
   <!-- Conserver tels quels : {0} {PAWN_nameDef} {PAWN_possessive} {1} {2} -->
-  <WantedDialogue>{0} a mis à prix la tête de {PAWN_nameDef}, un criminel des plus ignobles, aux nombreuses atrocités à son actif. {PAWN_nameDef}, de {1}, est recherché{PAWN_gender ? : e} : {2} d'argent s'il est livré mort, le double s'il est livré vivant dans une des colonies de {0}.</WantedDialogue>
+  <WantedDialogue>{0} a mis à prix la tête de {PAWN_nameDef}, {PAWN_gender ? un criminel : une criminelle} des plus ignobles, aux nombreuses atrocités à son actif. {PAWN_nameDef}, de {1}, est recherché{PAWN_gender ? : e} : {2} d'argent {PAWN_gender ? s'il est livré mort : si elle est livrée morte}, le double {PAWN_gender ? s'il est livré vivant : si elle est livrée vivante} dans une des colonies de {0}.</WantedDialogue>
 
   <!-- EN: Turn in {PAWN_nameDef} -->
   <!-- Conserver tels quels : {PAWN_nameDef} -->
@@ -35,7 +35,7 @@
   <!-- EN: Turn in the criminal {PAWN_nameDef} for a reward. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {PAWN_nameDef} -->
-  <WantedTurnInDescAlive>Livrer le criminel {PAWN_nameDef} contre une récompense.</WantedTurnInDescAlive>
+  <WantedTurnInDescAlive>Livrer {PAWN_gender ? le criminel : la criminelle} {PAWN_nameDef} contre une récompense.</WantedTurnInDescAlive>
 
   <!-- EN: Turned in {PAWN_nameDef}. -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->

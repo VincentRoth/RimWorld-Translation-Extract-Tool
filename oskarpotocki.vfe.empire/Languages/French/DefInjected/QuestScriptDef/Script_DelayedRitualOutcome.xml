@@ -25,7 +25,7 @@
   <!-- Conserver tels quels : [rewardGiver_nameDef] [rewardDelayTicks_duration] [outcome] [rewardGiver_objective] [rewardGiver_pronoun] [listOfRewards] -->
   <VFEE_DelayedGrandBallOutcome.questContentRules.rulesStrings>
     <li>rewardLetterLabel-&gt;Cadeau d'un noble</li>
-    <li>rewardLetterText-&gt;[rewardGiver_nameDef] vous a contacté. Il y a [rewardDelayTicks_duration], vous avez organisé pour [rewardGiver_objective] un grand bal [outcome].\n\nDepuis, [rewardGiver_pronoun] est bien rentré chez [rewardGiver_objective] et vous en est si reconnaissant qu'[rewardGiver_pronoun] souhaite vous faire un cadeau personnel. [rewardGiver_pronoun] vous envoie ceci par capsule de largage :\n\n[listOfRewards]</li>
+    <li>rewardLetterText-&gt;[rewardGiver_nameDef] vous a contacté. Il y a [rewardDelayTicks_duration], vous avez organisé pour [rewardGiver_objective] un grand bal [outcome].\n\nDepuis, [rewardGiver_pronoun] est bien rentré{rewardGiver_gender ? : e} chez [rewardGiver_objective] et vous en est si reconnaissant{rewardGiver_gender ? : e} qu'[rewardGiver_pronoun] souhaite vous faire un cadeau personnel. [rewardGiver_pronoun] vous envoie ceci par capsule de largage :\n\n[listOfRewards]</li>
   </VFEE_DelayedGrandBallOutcome.questContentRules.rulesStrings>
 
   <!-- EN: 
@@ -52,7 +52,7 @@
   <!-- Conserver tels quels : [rewardGiver_nameDef] [rewardDelayTicks_duration] [outcome] [rewardGiver_objective] [rewardGiver_pronoun] [listOfRewards] -->
   <VFEE_DelayedArtExhibitOutcome.questContentRules.rulesStrings>
     <li>rewardLetterLabel-&gt;Cadeau d'un noble</li>
-    <li>rewardLetterText-&gt;[rewardGiver_nameDef] vous a contacté. Il y a [rewardDelayTicks_duration], vous avez organisé pour [rewardGiver_objective] une exposition d'art [outcome].\n\nDepuis, [rewardGiver_pronoun] est bien rentré chez [rewardGiver_objective] et vous en est si reconnaissant qu'[rewardGiver_pronoun] souhaite vous faire un cadeau personnel. [rewardGiver_pronoun] vous envoie ceci par capsule de largage :\n\n[listOfRewards]</li>
+    <li>rewardLetterText-&gt;[rewardGiver_nameDef] vous a contacté. Il y a [rewardDelayTicks_duration], vous avez organisé pour [rewardGiver_objective] une exposition d'art [outcome].\n\nDepuis, [rewardGiver_pronoun] est bien rentré{rewardGiver_gender ? : e} chez [rewardGiver_objective] et vous en est si reconnaissant{rewardGiver_gender ? : e} qu'[rewardGiver_pronoun] souhaite vous faire un cadeau personnel. [rewardGiver_pronoun] vous envoie ceci par capsule de largage :\n\n[listOfRewards]</li>
   </VFEE_DelayedArtExhibitOutcome.questContentRules.rulesStrings>
 
 </LanguageData>
