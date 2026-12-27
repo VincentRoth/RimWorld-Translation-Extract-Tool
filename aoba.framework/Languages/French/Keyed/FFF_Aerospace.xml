@@ -86,9 +86,9 @@
   <!-- EN: Remove platform -->
   <FFF.Platform.Remove>Retirer la plateforme</FFF.Platform.Remove>
 
-  <!-- EN: Remove space platforms or vacstone ground, leaving open space and recovering some materials. -->
+  <!-- EN: Remove space platforms or vacstone ground and recover some of the materials. -->
   <!-- Contexte: Description / infobulle -->
-  <FFF.Platform.RemoveDesc>Retirer des plateformes spatiales ou du sol de vaccolithe, en laissant l'espace vide et en récupérant une partie des matériaux.</FFF.Platform.RemoveDesc>
+  <FFF.Platform.RemoveDesc>Retirer des plateformes spatiales ou du sol de vaccolithe et récupérer une partie des matériaux.</FFF.Platform.RemoveDesc>
 
   <!-- EN: Remove the floor first. -->
   <FFF.Platform.FloorOnTop>Retirez d'abord le sol.</FFF.Platform.FloorOnTop>
@@ -293,9 +293,9 @@
   <!-- EN: Begin launch -->
   <FFF.Transfer.Console.Launch>Lancer le départ</FFF.Transfer.Console.Launch>
 
-  <!-- EN: Begin the launch sequence. Once a colonist operates this console, the ship counts down and departs. -->
+  <!-- EN: Begin the launch sequence. Once a colonist completes the final launch procedure at the navigation console, the ship counts down and departs. -->
   <!-- Contexte: Description / infobulle -->
-  <FFF.Transfer.Console.LaunchDesc>Commencer la séquence de lancement. Dès qu'un colon utilise cette console, le vaisseau lance le compte à rebours et part.</FFF.Transfer.Console.LaunchDesc>
+  <FFF.Transfer.Console.LaunchDesc>Commencer la séquence de lancement. Dès qu'un colon termine la procédure finale de lancement à la console de navigation, le vaisseau lance le compte à rebours et part.</FFF.Transfer.Console.LaunchDesc>
 
   <!-- EN: Launch sequence started. Waiting for an operator. -->
   <!-- Contexte: Message affiché en haut à gauche -->
@@ -403,6 +403,27 @@
 
   <!-- EN: There are still colonists on board. -->
   <FFF.Transfer.Ship.AbandonHasColonists>Il reste des colons à bord.</FFF.Transfer.Ship.AbandonHasColonists>
+
+  <!-- EN: Abandon site -->
+  <FFF.Transfer.Site.Abandon>Abandonner le site</FFF.Transfer.Site.Abandon>
+
+  <!-- EN: Abandon this site and everything left on it. The map is removed and you cannot return to it. -->
+  <!-- Contexte: Description / infobulle -->
+  <FFF.Transfer.Site.AbandonDesc>Abandonner ce site et tout ce qui y reste. La carte est supprimée et vous ne pourrez pas y revenir.</FFF.Transfer.Site.AbandonDesc>
+
+  <!-- EN: Transport pods, a shuttle or a gravship are on their way here or landing. -->
+  <FFF.Transfer.Site.AbandonIncoming>Des capsules de transport, une navette ou un vaisseau gravitationnel sont en route vers ici ou en train d'atterrir.</FFF.Transfer.Site.AbandonIncoming>
+
+  <!-- EN: Abandon {0}? The map and everything left on it will be lost. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.Transfer.Site.AbandonConfirm>Abandonner {0} ? La carte et tout ce qui y reste seront perdus.</FFF.Transfer.Site.AbandonConfirm>
+
+  <!-- EN: Ongoing quests tied to this site, which may end or fail: -->
+  <FFF.Transfer.Site.AbandonQuests>Quêtes en cours liées à ce site, qui peuvent prendre fin ou échouer :</FFF.Transfer.Site.AbandonQuests>
+
+  <!-- EN: Ships planning to land here, which will have to stop nearby instead: -->
+  <FFF.Transfer.Site.AbandonShips>Vaisseaux qui prévoient d'atterrir ici et devront s'arrêter à proximité :</FFF.Transfer.Site.AbandonShips>
 
   <!-- EN: People outside departing ship -->
   <!-- Contexte: Alerte (à gauche, sous l'écran) -->
@@ -1063,8 +1084,8 @@
   <!-- EN: The chosen spot was blocked, so it landed at the nearest open spot. -->
   <FFF.Transfer.Land.Moved>L'emplacement choisi était bloqué : le vaisseau s'est posé sur l'emplacement libre le plus proche.</FFF.Transfer.Land.Moved>
 
-  <!-- EN: Launching procedure in {0} -->
+  <!-- EN: Thruster ignition in: {0} -->
   <!-- Conserver tels quels : {0} -->
-  <DMSE_ShipWarmUpCountdown>Procédure de lancement dans {0}</DMSE_ShipWarmUpCountdown>
+  <DMSE_ShipWarmUpCountdown>Allumage des propulseurs dans : {0}</DMSE_ShipWarmUpCountdown>
 
 </LanguageData>

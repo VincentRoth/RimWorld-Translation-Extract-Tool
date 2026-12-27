@@ -6,9 +6,9 @@
   <!-- Limite: ~22 car. (EN: 14) max=22 -->
   <VPE_DeadlifesacksSTNL.label>poches de résurrection</VPE_DeadlifesacksSTNL.label>
 
-  <!-- EN: Alter yourself or your target to obtain the ability to spew out deadlife dust. -->
+  <!-- EN: Partially mutate the target creature to form unnatural glands within the target. These glands allow production and expulsion of deadlife dust through the pores of the skin.\n\nDeadlife dust resurrects nearby fallen creatures as mindless shamblers, who will fight for the user's faction. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <VPE_DeadlifesacksSTNL.description>Modifie votre corps ou celui de la cible pour obtenir la capacité de cracher de la poussière de résurrection.</VPE_DeadlifesacksSTNL.description>
+  <VPE_DeadlifesacksSTNL.description>Fait muter en partie la créature ciblée pour former en elle des glandes contre nature. Ces glandes lui permettent de produire de la poussière de résurrection et de l'expulser par les pores de la peau.\n\nLa poussière de résurrection ressuscite les créatures tombées à proximité en zombies sans esprit, qui combattent pour la faction du lanceur.</VPE_DeadlifesacksSTNL.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -21,9 +21,9 @@
   <!-- Limite: ~22 car. (EN: 19) max=22 -->
   <VPE_ShamblerWipeSTNL.label>extinction des zombies</VPE_ShamblerWipeSTNL.label>
 
-  <!-- EN: Dispel all deadlife archites present within allied shamblers in the region, effectively killing them once more. -->
+  <!-- EN: Dispel all deadlife archites present within allied shamblers in the region, instantly kills any affected creatures. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <VPE_ShamblerWipeSTNL.description>Dissipe les archites de résurrection qui animent les zombies alliés de la région, ce qui les tue une fois de plus.</VPE_ShamblerWipeSTNL.description>
+  <VPE_ShamblerWipeSTNL.description>Dissipe tous les archites de résurrection présents dans les zombies alliés de la région, ce qui tue sur-le-champ les créatures touchées.</VPE_ShamblerWipeSTNL.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -31,29 +31,14 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_ShamblerWipeSTNL.jobReportString>Utilise la capacité : {0}</VPE_ShamblerWipeSTNL.jobReportString>
 
-  <!-- EN: Deadlife harvest -->
-  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 16) max=22 -->
-  <VPE_CorpseEmergenceSTNL.label>récolte de résurrection</VPE_CorpseEmergenceSTNL.label>
-
-  <!-- EN: Transform the targeted corpse into deadlife dust and absorb it to obtain increased pain tolerance and regenerative capabilities. -->
-  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <VPE_CorpseEmergenceSTNL.description>Transforme le cadavre ciblé en poussière de résurrection et l'absorbe pour gagner en tolérance à la douleur et en capacité de régénération.</VPE_CorpseEmergenceSTNL.description>
-
-  <!-- EN: Using ability: {0} -->
-  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
-  <VPE_CorpseEmergenceSTNL.jobReportString>Utilise la capacité : {0}</VPE_CorpseEmergenceSTNL.jobReportString>
-
   <!-- EN: Corpse skip -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 11) max=22 -->
   <VPE_CorpseAOESTNL.label>téléportation de cadavres</VPE_CorpseAOESTNL.label>
 
-  <!-- EN: Skip 9 corpses from distant burial grounds to the selected area. -->
+  <!-- EN: Locate and displace up to nine human corpses from unknown burial grounds to the target area, these corpses may be consumed by cannibals, or converted into shamblers to serve as undead forces. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <VPE_CorpseAOESTNL.description>Téléporte 9 cadavres de lointains cimetières jusqu'à la zone choisie.</VPE_CorpseAOESTNL.description>
+  <VPE_CorpseAOESTNL.description>Localise jusqu'à neuf cadavres humains dans des cimetières inconnus et les déplace jusqu'à la zone visée. Ces cadavres peuvent être mangés par des cannibales ou convertis en zombies pour servir de forces mortes-vivantes.</VPE_CorpseAOESTNL.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -111,9 +96,9 @@
   <!-- Limite: ~22 car. (EN: 14) max=22 -->
   <VPE_DeadlifecloudSTNL.label>nuage de résurrection</VPE_DeadlifecloudSTNL.label>
 
-  <!-- EN: Manifest a leaking deadlife shell to resurrect fallen creatures at range. -->
+  <!-- EN: Manifest a leaking deadlife shell to resurrect fallen creatures at range, creatures reanimated by this phenomenon will fight for the caster's faction. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <VPE_DeadlifecloudSTNL.description>Matérialise un obus de résurrection qui fuit, pour relever à distance des créatures tombées.</VPE_DeadlifecloudSTNL.description>
+  <VPE_DeadlifecloudSTNL.description>Matérialise un obus de résurrection qui fuit, pour relever à distance des créatures tombées. Les créatures réanimées par ce phénomène combattent pour la faction du lanceur.</VPE_DeadlifecloudSTNL.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -151,21 +136,6 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_ResurrectSTNL.jobReportString>Utilise la capacité : {0}</VPE_ResurrectSTNL.jobReportString>
 
-  <!-- EN: Crimson deadlife storm -->
-  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 22) max=22 -->
-  <VPE_CrimsonStormSTNL.label>tempête de résurrection écarlate</VPE_CrimsonStormSTNL.label>
-
-  <!-- EN: Hack a distant engine of unknown origins to corrupt and induce it to cause a deadlife storm in the area.\n\nThe shamblers raised by this condition will join the caster's faction. -->
-  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <VPE_CrimsonStormSTNL.description>Pirate un lointain moteur d'origine inconnue pour le corrompre et provoquer une tempête de résurrection dans la zone.\n\nLes zombies relevés par cette condition rejoignent la faction du lanceur.</VPE_CrimsonStormSTNL.description>
-
-  <!-- EN: Using ability: {0} -->
-  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
-  <VPE_CrimsonStormSTNL.jobReportString>Utilise la capacité : {0}</VPE_CrimsonStormSTNL.jobReportString>
-
   <!-- EN: Mass resurrection -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 17) max=22 -->
@@ -181,14 +151,44 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_ResurrectAOESTNL.jobReportString>Utilise la capacité : {0}</VPE_ResurrectAOESTNL.jobReportString>
 
+  <!-- EN: Crimson deadlife storm -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 22) max=22 -->
+  <VPE_CrimsonStormSTNL.label>tempête de résurrection écarlate</VPE_CrimsonStormSTNL.label>
+
+  <!-- EN: Hack a distant engine of unknown origins to corrupt and induce it to cause a deadlife storm in the area.\n\nThe shamblers raised by this condition will serve the caster's faction until they expire. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_CrimsonStormSTNL.description>Pirate un lointain moteur d'origine inconnue pour le corrompre et provoquer une tempête de résurrection dans la zone.\n\nLes zombies relevés par cette condition servent la faction du lanceur jusqu'à leur expiration.</VPE_CrimsonStormSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_CrimsonStormSTNL.jobReportString>Utilise la capacité : {0}</VPE_CrimsonStormSTNL.jobReportString>
+
+  <!-- EN: Deadlife harvest -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <VPE_CorpseEmergenceSTNL.label>récolte de résurrection</VPE_CorpseEmergenceSTNL.label>
+
+  <!-- EN: Consume the target corpse to obtain permanent bonuses to the caster's survivability, these boons will be temporarily invigorated after consuming a new corpse, and become stronger as more corpses are consumed.\n\nThis ability may also be used on shamblers and undead mutants.\n\nEvolution: Deadlich\nEvolution requirement: Deadlife harvest reaches 100%.\nEvolution effect: While invigorated:\n-Psyfocus automatically regenerates over time.\n-Food and sleep needs are disabled.\n-Death consumes the invigoration to resurrect the caster. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_CorpseEmergenceSTNL.description>Consomme le cadavre ciblé pour obtenir des bonus permanents à la capacité de survie du lanceur. Ces bienfaits sont temporairement revigorés après la consommation d'un nouveau cadavre et se renforcent à mesure que d'autres sont consommés.\n\nCette capacité peut aussi être utilisée sur les zombies et les mutants morts-vivants.\n\nÉvolution : liche de résurrection\nCondition d'évolution : la récolte de résurrection atteint 100 %.\nEffet d'évolution, pendant la revigoration :\n- La concentration psychique se régénère d'elle-même avec le temps.\n- Les besoins de nourriture et de sommeil sont désactivés.\n- La mort consomme la revigoration pour ressusciter le lanceur.</VPE_CorpseEmergenceSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_CorpseEmergenceSTNL.jobReportString>Utilise la capacité : {0}</VPE_CorpseEmergenceSTNL.jobReportString>
+
   <!-- EN: Deadlife servant -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 16) max=22 -->
   <VPE_Deadlife_WorkerShamblerConversion_STNL.label>serviteur de résurrection</VPE_Deadlife_WorkerShamblerConversion_STNL.label>
 
-  <!-- EN: Resurrect and convert a dead humanlike creature into a deadlife servant.\n\nThe work speed of deadlife servants depends on their master's psychic sensitivity.\n\nShould their master die, their servants will become inanimate once more. -->
+  <!-- EN: Resurrect and convert a dead humanlike creature into a deadlife servant. A kind of shambler able to complete most work and equip most weapons.\n\nThe work speed of deadlife servants depends on their master's psychic sensitivity.\n\nShould their master die, their servants will become inanimate once more. Servants will stay loyal to their master's faction and ideology. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <VPE_Deadlife_WorkerShamblerConversion_STNL.description>Ressuscite une créature humanoïde morte et la convertit en serviteur de résurrection.\n\nLa vitesse de travail des serviteurs de résurrection dépend de la sensibilité psychique de leur maître.\n\nSi leur maître meurt, ses serviteurs redeviennent inanimés.</VPE_Deadlife_WorkerShamblerConversion_STNL.description>
+  <VPE_Deadlife_WorkerShamblerConversion_STNL.description>Ressuscite une créature humanoïde morte et la convertit en serviteur de résurrection, une sorte de zombie capable d'effectuer la plupart des travaux et de porter la plupart des armes.\n\nLa vitesse de travail des serviteurs de résurrection dépend de la sensibilité psychique de leur maître.\n\nSi leur maître meurt, ses serviteurs redeviennent inanimés. Les serviteurs restent fidèles à la faction et à l'idéologie de leur maître.</VPE_Deadlife_WorkerShamblerConversion_STNL.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->

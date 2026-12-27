@@ -10,7 +10,7 @@ Note :   touché : Vanilla Races Expanded - Insector [vanillaracesexpanded.insec
 Note :   touché : Vanilla Races Expanded - Phytokin [vanillaracesexpanded.phytokin] (3 def(s), xpath : VRE_HairColor_Anima)
 Note :   touché : Vanilla Races Expanded - Pigskin [vanillaracesexpanded.pigskin] (3 def(s), xpath : VRE_ChocolateSkin)
 Note :   touché : The Gilded Spiral - Spiralborn Xenotype [addie.spiralbornxenotype] (2 def(s), xpath : Addie_Hair_Violet)
-Note :   touché : Archotech Genetics [neronix17.archotech.genetics] (2 def(s), xpath : ArchoGenes_Skin_Archotech)
+Note :   touché : ReSplice: Core [resplice.xotr.core] (2 def(s), xpath : RS_Hair_OrangeReddish)
 Note : Defs du mod : 248 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 27
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
 Note :   aucune clé modifiée sur les defs des mods touchés
@@ -39,12 +39,13 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Cinders of the Embergarden/Apparel_Various.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/ThingDef[defName="Cinder_Apparel_WorkwearJacket"]
   Cinders of the Embergarden/Apparel_Various.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/ThingDef[defName="Cinder_Apparel_BulletproofEquipment"]
   Cinders of the Embergarden/Buildings_Security.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  Cinders of the Embergarden/TurretWalkerCE.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/ThingDef[defName="Cinder_Mech_WalkerAutoCannon" or defName="Cinder_Mech_WalkerRocket" or defName="Cinder_Mech_WalkerSniper"]
+  Cinders of the Embergarden/TurretWalkerCE.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/ThingDef[defName="Cinder_Mech_WalkerAutoCannon" or defName="Cinder_Mech_WalkerRocket" or defName="Cinder_Mech_WalkerSniper" or defName="Cinder_Mech_WalkerHellfireATGM"]
   Cinders of the Embergarden/TurretWalkerCE.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/ThingDef[@Name="Cinder_MiniTurretWalker"]
   Cinders of the Embergarden/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Cinders of the Embergarden/Weapons_Mech.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Cinders of the Embergarden/Weapons_Mounted.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  Archotech Genetics/SettingPatches.xml: ArchoGenes.PatchOperation_SettingActive
+  ReSplice: Core/Slider-Patches_Biotech.xml: ModSettingsFramework.PatchOperationSliderInt  xpath=Defs/GeneDef[defName="ArchiteMetabolism"]/biostatMet
+  ReSplice: Core/Slider-Patches_Biotech.xml: ModSettingsFramework.PatchOperationSliderInt  xpath=Defs/GeneDef[defName="ArchiteMetabolism"]/biostatArc
 
 == Types de def introuvables (DLL absente ?) ==
   VREAndroids.AndroidConvertableGenesDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
@@ -169,6 +170,11 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : 762x54mmRBase (def ThingDef/Ammo_762x54mmR_Erosion)
   ParentName introuvable : Base762x54mmRBullet (def ThingDef/Bullet_762x54mmR_Erosion)
   ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_762x54mmR_Erosion)
+  ParentName introuvable : HeavyAmmoBase (def ThingDef/Cinder152mmM81AShellBase)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_Cinder152mmM81A_Canister)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Bullet_Cinder152mmM81A_ATGM)
+  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_Cinder152mmM81A_Canister)
+  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_Cinder152mmM81A_ATGM)
   Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\StatDef\Patches_Stats_Pawns_WorkGeneral.xml
   Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\StatDef\Patches_Stats_Apparel.xml
   Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\StatDef\Patches_Stats_Pawns_Combat.xml

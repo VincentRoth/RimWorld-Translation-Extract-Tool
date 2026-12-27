@@ -1,12 +1,12 @@
 ﻿Mod : Progression: Agriculture [ferny.progressionagriculture]  — version jeu 1.7
-Entrées defs : 28, Keyed : 27
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Plants Expanded - More Plants, Vanilla Cooking Expanded, ReGrowth 2, Medieval Overhaul, Vanilla Furniture Expanded - Farming, Biomes! Core, Vanilla Races Expanded - Insector, Vanilla Factions Expanded - Settlers, Vanilla Factions Expanded - Pirates, Vanilla Factions Expanded - Mechanoids, Vanilla Factions Expanded - Insectoids 2, Vanilla Factions Expanded - Empire, Vanilla Factions Expanded - Deserters, Vanilla Factions Expanded - Classical, Save Our Ship 2, Alpha Genes, Vanilla Plants Expanded - Mushrooms, Gulden Biome (Continued), Vanilla Factions Expanded - Tribals, Plant genetics, Vanilla Plants Expanded - Succulents, Project RimFactory Revived, Ancient hydroponic farm facilities, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded, Alpha Biomes, Big and Small - Framework, Ancient urban ruins, Dragons Descent, Rimsenal Faction Pack - Spacer, New Anomaly Threats, Big and Small - Races, Big and Small - Lamias and other Snake-People, Vanilla Gravship Expanded - Chapter 1, Vanilla Plants Expanded - Flowers, Vanilla Outposts Expanded, Progression: Furniture, Vanilla Plants Expanded, Alpha Memes, Vanilla Brewing Expanded - Coffees and Teas, Forsaken Faction For Alpha Genes, Progression: Scenarios
-Note : Defs du mod : 18 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 10
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 11 entrées en plus du mod seul
+Entrées defs : 30, Keyed : 27
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Plants Expanded - More Plants, Vanilla Cooking Expanded, ReGrowth 2, Medieval Overhaul, Vanilla Furniture Expanded - Farming, Biomes! Core, Vanilla Races Expanded - Insector, Vanilla Factions Expanded - Settlers, Vanilla Factions Expanded - Pirates, Vanilla Factions Expanded - Mechanoids, Vanilla Factions Expanded - Insectoids 2, Vanilla Factions Expanded - Empire, Vanilla Factions Expanded - Deserters, Vanilla Factions Expanded - Classical, Save Our Ship 2, Alpha Genes, Vanilla Plants Expanded - Mushrooms, Gulden Biome (Continued), Vanilla Factions Expanded - Tribals, Vanilla Plants Expanded - Succulents, Project RimFactory Revived, Ancient hydroponic farm facilities, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded, Alpha Biomes, Big and Small - Framework, Ancient urban ruins, Dragons Descent, Rimsenal Faction Pack - Spacer, New Anomaly Threats, Big and Small - Races, Big and Small - Lamias and other Snake-People, Epochs - Golems, Vanilla Gravship Expanded - Chapter 1, Vanilla Plants Expanded - Flowers, Vanilla Outposts Expanded, Simple Immersion - VBE Coffees and Teas, Progression: Furniture, Vanilla Plants Expanded, Alpha Memes, Vanilla Brewing Expanded - Coffees and Teas, Forsaken Faction For Alpha Genes, Progression: Scenarios
+Note : Defs du mod : 20 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 10
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 13 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-    10  ResearchProjectDef
+    12  ResearchProjectDef
      7  ThingDef
      3  ScenPartDef
      3  WorkGiverDef
@@ -157,6 +157,9 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : 556x45mmNATOBase (def ThingDef/Ammo_556x45mmNATO_SSAAP)
   ParentName introuvable : Base556x45mmNATOBullet (def ThingDef/Bullet_556x45mmNATO_SSAAP)
   ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_556x45mmNATO_SSAAP)
+  ParentName introuvable : SimpleAnimalGear_Base (def ThingDef/SimpleAnimalGear_BaseSmithable)
+  ParentName introuvable : SimpleAnimalGear_Base (def ThingDef/SimpleAnimalGear_Glittertech)
+  ParentName introuvable : SimpleAnimalGear_BaseTailorable (def ThingDef/DD_DragonSaddle)
   ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/BS_AndroidHardware)
   ParentName introuvable : VREA_SubroutineBase (def VREAndroids.AndroidGeneDef/BS_UnarmedOnly_Android)
   ParentName introuvable : VREA_SubroutineBase (def VREAndroids.AndroidGeneDef/BS_Unarmed_Strong_Android)

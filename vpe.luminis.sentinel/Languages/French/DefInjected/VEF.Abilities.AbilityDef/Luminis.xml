@@ -51,7 +51,7 @@
   <!-- Limite: ~22 car. (EN: 12) max=22 -->
   <VPE_SavingLightSTNL.label>lumière salvatrice</VPE_SavingLightSTNL.label>
 
-  <!-- EN: Tends the wound of the wounded by sealing them with photophagic mechanites. Who will prevent bleeding for the affected wound. -->
+  <!-- EN: Tends the wound of the wounded by sealing them with photophagic mechanites. which will prevent bleeding for the affected wound. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <VPE_SavingLightSTNL.description>Soigne les plaies du blessé en les scellant avec des mécanites photophages, qui empêchent la plaie de saigner.</VPE_SavingLightSTNL.description>
 
@@ -186,9 +186,9 @@
   <!-- Limite: ~22 car. (EN: 8) max=22 -->
   <VPE_AeternaLuminisSTNL.label>rayonnement</VPE_AeternaLuminisSTNL.label>
 
-  <!-- EN: Ability augment: Radiant beacon now emits maximum light around the user while active, additionally grants the benefits of Light surge to nearby allies. Light surge will be lost once Radiant beacon ends.\n\nAbility augment: Saving light now treats missing limbs if every wound in the target has been tended to. Doing so will put the target into a short regeneration coma, the duration of the coma scales inversely with the amount of light at the target's position. -->
+  <!-- EN: Ability augment: Radiant beacon now emits maximum light around the user while active, additionally grants the benefits of Light surge to nearby allies. Light surge will be lost once Radiant beacon ends.\n\nAbility augment: Saving light now treats most negative conditions if every wound in the target has been tended to. Doing so will put the target into a short regeneration coma, the duration of the coma scales inversely with the amount of light at the target's position. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <VPE_AeternaLuminisSTNL.description>Renforcement de capacité : quand elle est active, la balise radieuse émet une lumière maximale autour du lanceur et accorde aussi les effets d'afflux de lumière aux alliés proches. Ils perdent l'afflux de lumière quand la balise radieuse prend fin.\n\nRenforcement de capacité : lumière salvatrice soigne maintenant les membres manquants si toutes les plaies de la cible ont été soignées. La cible tombe alors dans un court coma de régénération, d'autant plus court qu'il y a de lumière à sa position.</VPE_AeternaLuminisSTNL.description>
+  <VPE_AeternaLuminisSTNL.description>Renforcement de capacité : quand elle est active, la balise radieuse émet une lumière maximale autour du lanceur et accorde aussi les effets d'afflux de lumière aux alliés proches. Ils perdent l'afflux de lumière quand la balise radieuse prend fin.\n\nRenforcement de capacité : lumière salvatrice soigne maintenant la plupart des états négatifs si toutes les plaies de la cible ont été soignées. La cible tombe alors dans un court coma de régénération, d'autant plus court qu'il y a de lumière à sa position.</VPE_AeternaLuminisSTNL.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->

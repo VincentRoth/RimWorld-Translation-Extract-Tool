@@ -110,10 +110,10 @@
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
   <FFF.AirAlert.NeutralInterceptLabel>Défense aérienne neutre</FFF.AirAlert.NeutralInterceptLabel>
 
-  <!-- EN: {1} ({0}) will intercept non-allied missiles in its airspace, including yours. -->
+  <!-- EN: {1} ({0}) will intercept non-allied missiles in its airspace. -->
   <!-- Contexte: Alerte (à gauche, sous l'écran) -->
   <!-- Conserver tels quels : {1} {0} -->
-  <FFF.AirAlert.NeutralInterceptText>{1} ({0}) interceptera les missiles non alliés dans son espace aérien, y compris les vôtres.</FFF.AirAlert.NeutralInterceptText>
+  <FFF.AirAlert.NeutralInterceptText>{1} ({0}) interceptera les missiles non alliés dans son espace aérien.</FFF.AirAlert.NeutralInterceptText>
 
   <!-- EN: Interceptor disarmed: {0} is allied. -->
   <!-- Contexte: Alerte (à gauche, sous l'écran) -->
@@ -133,27 +133,27 @@
   <!-- EN: Configure assembly -->
   <FFF.Bench.Open>Configurer l'assemblage</FFF.Bench.Open>
 
-  <!-- EN: Choose a missile body and its parts, name the design and place an order. Colonists bring the materials and assemble the missiles here. -->
+  <!-- EN: Choose a missile body and its parts, and name the design. Colonists haul the materials and assemble the missiles. -->
   <!-- Contexte: Description / infobulle -->
-  <FFF.Bench.OpenDesc>Choisir un corps de missile et ses pièces, nommer le modèle et passer commande. Les colons apportent les matériaux et assemblent les missiles ici.</FFF.Bench.OpenDesc>
+  <FFF.Bench.OpenDesc>Choisir un corps de missile et ses pièces, et nommer le modèle. Les colons transportent les matériaux et assemblent les missiles.</FFF.Bench.OpenDesc>
 
   <!-- EN: Cancel order -->
   <FFF.Bench.CancelOrder>Annuler la commande</FFF.Bench.CancelOrder>
 
-  <!-- EN: Cancel the current order. Materials already delivered are returned next to the bench. -->
+  <!-- EN: Cancel the current order. Materials already delivered are returned in full. -->
   <!-- Contexte: Description / infobulle -->
-  <FFF.Bench.CancelOrderDesc>Annuler la commande en cours. Les matériaux déjà livrés sont rendus à côté de l'établi.</FFF.Bench.CancelOrderDesc>
+  <FFF.Bench.CancelOrderDesc>Annuler la commande en cours. Les matériaux déjà livrés sont entièrement rendus.</FFF.Bench.CancelOrderDesc>
 
-  <!-- EN: Cancel this order? Materials already delivered will be returned next to the bench. -->
+  <!-- EN: Cancel this order? Materials already delivered will be returned in full. -->
   <!-- Contexte: Dialogue de confirmation -->
-  <FFF.Bench.CancelOrderConfirm>Annuler cette commande ? Les matériaux déjà livrés seront rendus à côté de l'établi.</FFF.Bench.CancelOrderConfirm>
+  <FFF.Bench.CancelOrderConfirm>Annuler cette commande ? Les matériaux déjà livrés seront entièrement rendus.</FFF.Bench.CancelOrderConfirm>
 
   <!-- EN: Missile order finished: {0}. -->
   <!-- Conserver tels quels : {0} -->
   <FFF.Bench.OrderDone>Commande de missiles terminée : {0}.</FFF.Bench.OrderDone>
 
-  <!-- EN: Output rack full: move finished missiles off the bench. -->
-  <FFF.Bench.OutputFull>Support de sortie plein : retirez les missiles terminés de l'établi.</FFF.Bench.OutputFull>
+  <!-- EN: Output storage full: move the finished missiles off the bench first. -->
+  <FFF.Bench.OutputFull>Stockage de sortie plein : retirez d'abord les missiles terminés de l'établi.</FFF.Bench.OutputFull>
 
   <!-- EN: Order: {0} ({1} left) -->
   <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
@@ -413,10 +413,10 @@
   <!-- Contexte: Lettre (alerte à droite de l'écran) -->
   <FFF.BVR.World.DetectedLetter>Missile en approche détecté</FFF.BVR.World.DetectedLetter>
 
-  <!-- EN: Radar has detected {0} approaching {1}.\n\nEstimated arrival: {2}. World air defense is attempting to engage; any surviving missile will face local terminal defenses. -->
+  <!-- EN: Radar has detected {0} approaching {1}.\n\nEstimated arrival: {2}. Medium- and long-range air defense is attempting to engage; any surviving missile will face local terminal defenses. -->
   <!-- Contexte: Lettre (alerte à droite de l'écran) -->
   <!-- Conserver tels quels : {0} {1} {2} -->
-  <FFF.BVR.World.DetectedLetterText>Le radar a détecté {0} en approche de {1}.\n\nArrivée estimée : {2}. La défense aérienne mondiale tente de l'intercepter ; tout missile qui survivra devra affronter les défenses terminales locales.</FFF.BVR.World.DetectedLetterText>
+  <FFF.BVR.World.DetectedLetterText>Le radar a détecté {0} en approche de {1}.\n\nArrivée estimée : {2}. La défense aérienne à moyenne et longue portée tente de l'intercepter ; tout missile qui survivra devra affronter les défenses terminales locales.</FFF.BVR.World.DetectedLetterText>
 
   <!-- EN: {0} was intercepted by {1}. -->
   <!-- Conserver tels quels : {0} {1} -->
@@ -448,7 +448,7 @@
   <!-- Conserver tels quels : {0} {1} {2} {3} -->
   <FFF.BVR.World.AbstractInspect>Défense aérienne : {0}/{1} intercepteurs\nRayon de veille : {2} cases ; canaux de conduite de tir : {3}</FFF.BVR.World.AbstractInspect>
 
-  <!-- EN: Detected incoming missiles -->
+  <!-- EN: Incoming missiles detected -->
   <!-- Contexte: Alerte (à gauche, sous l'écran) -->
   <FFF.BVR.World.IncomingAlert>Missiles entrants détectés</FFF.BVR.World.IncomingAlert>
 
@@ -458,8 +458,30 @@
   <!-- Limite: ~39 car. (EN: 28) max=39 -->
   <FFF.BVR.World.IncomingLabel>Missiles entrants : {0} ({1})</FFF.BVR.World.IncomingLabel>
 
-  <!-- EN: Left/right click to cycle between world missile tracks. -->
-  <FFF.BVR.World.ClickHint>Clic gauche/droit pour passer d'une trace de missile à l'autre sur la carte du monde.</FFF.BVR.World.ClickHint>
+  <!-- EN: Left/right click to cycle through vacant posts and incoming missiles. -->
+  <FFF.BVR.World.ClickHint>Clic gauche/droit pour passer d'un poste vacant ou d'un missile entrant à l'autre.</FFF.BVR.World.ClickHint>
+
+  <!-- EN: Incoming artillery detected -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <FFF.BVR.World.ShellLetter>Tir d'artillerie entrant détecté</FFF.BVR.World.ShellLetter>
+
+  <!-- EN: Radar shows {0} under artillery fire. The shells ({2}) come from {1}.\n\nThe first one lands in {3}. Medium-range air-defense systems cannot intercept shells. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {2} {1} {3} -->
+  <FFF.BVR.World.ShellLetterText>Le radar montre un tir d'artillerie sur {0}. Les obus ({2}) viennent de {1}.\n\nLe premier tombe dans {3}. Les systèmes de défense aérienne à moyenne portée ne peuvent pas intercepter les obus.</FFF.BVR.World.ShellLetterText>
+
+  <!-- EN: Incoming shells: {0} ({1}) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <FFF.BVR.World.IncomingShellLabel>Obus entrants : {0} ({1})</FFF.BVR.World.IncomingShellLabel>
+
+  <!-- EN: {0} → {1}\nLands in: {2} -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <FFF.BVR.World.ShellEntry>{0} → {1}\nImpact dans : {2}</FFF.BVR.World.ShellEntry>
+
+  <!-- EN: Left/right click to cycle through incoming shells. -->
+  <FFF.BVR.World.ShellClickHint>Clic gauche/droit pour passer d'un obus entrant à l'autre.</FFF.BVR.World.ShellClickHint>
 
   <!-- EN: Show air-defense coverage -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
@@ -548,9 +570,9 @@
   <!-- Conserver tels quels : {0} {1} -->
   <FFF.Mirv.Releasing>Libération : {0}/{1}</FFF.Mirv.Releasing>
 
-  <!-- EN: Decoy identified: {0} is not a real warhead. Our air defense will ignore it. -->
+  <!-- EN: Decoy identified: {0} is a decoy warhead and is now ignored. -->
   <!-- Conserver tels quels : {0} -->
-  <FFF.BVR.World.DecoyIdentified>Leurre identifié : {0} n'est pas une vraie ogive. Notre défense aérienne va l'ignorer.</FFF.BVR.World.DecoyIdentified>
+  <FFF.BVR.World.DecoyIdentified>Leurre identifié : {0} est une ogive leurre, désormais ignorée.</FFF.BVR.World.DecoyIdentified>
 
   <!-- EN: Identified as a decoy -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
@@ -560,6 +582,26 @@
   <!-- EN: Decoy recognition: {0} -->
   <!-- Conserver tels quels : {0} -->
   <FFF.BVR.FireControlDecoy>Reconnaissance des leurres : {0}</FFF.BVR.FireControlDecoy>
+
+  <!-- EN: {0}: the built-in battery is empty. -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.BVR.Battery.Depleted>{0} : la batterie intégrée est vide.</FFF.BVR.Battery.Depleted>
+
+  <!-- EN: Battery: {0} ({1} h of use) -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FFF.BVR.Battery.Inspect>Batterie : {0} ({1} h d'utilisation)</FFF.BVR.Battery.Inspect>
+
+  <!-- EN: charging -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <FFF.BVR.Battery.Charging>en charge</FFF.BVR.Battery.Charging>
+
+  <!-- EN: on battery -->
+  <FFF.BVR.Battery.OnBattery>sur batterie</FFF.BVR.Battery.OnBattery>
+
+  <!-- EN: empty -->
+  <!-- Auto (mémoire de traduction, autre mod : akaired.rimworldcourier) : à relire -->
+  <FFF.BVR.Battery.Empty>vide</FFF.BVR.Battery.Empty>
 
   <!-- EN: {0} warheads -->
   <!-- Conserver tels quels : {0} -->
@@ -604,8 +646,8 @@
   <!-- EN: The missile itself keeps flying as the real warhead. -->
   <FFF.Mirv.Detail.BusContinues>Le missile lui-même poursuit son vol en tant que véritable ogive.</FFF.Mirv.Detail.BusContinues>
 
-  <!-- EN: All warheads strike the same target. Decoys look like the warhead on radar until a fire control radar recognises them. -->
-  <FFF.Mirv.Detail.SameTarget>Toutes les ogives frappent la même cible. Les leurres ressemblent à l'ogive sur le radar jusqu'à ce qu'un radar de conduite de tir les reconnaisse.</FFF.Mirv.Detail.SameTarget>
+  <!-- EN: All warheads strike the same target. Until a fire-control radar identifies them, decoys have a radar signature very similar to a real warhead's. -->
+  <FFF.Mirv.Detail.SameTarget>Toutes les ogives frappent la même cible. Tant qu'un radar de conduite de tir ne les a pas identifiés, les leurres ont une signature radar très proche de celle d'une vraie ogive.</FFF.Mirv.Detail.SameTarget>
 
   <!-- EN: MIRV group #{0}: {1} tracks ({2} warheads, {3} decoys), arriving in {4}–{5} -->
   <!-- Contexte: Alerte (à gauche, sous l'écran) -->
@@ -949,9 +991,9 @@
   <!-- EN: Tilt or vertical -->
   <FFF.Card.LaunchMode.Both>Oblique ou vertical</FFF.Card.LaunchMode.Both>
 
-  <!-- EN: Determines which launch platforms can load this missile. Tilt launchers can rotate and can be built on gravships. Vertical launchers have one facing and cannot be built on gravships. Launch mode does not change flight stats. -->
+  <!-- EN: Determines which launch platforms can load this missile. Launch mode does not affect flight performance. -->
   <!-- Contexte: Description / infobulle -->
-  <FFF.Card.LaunchModeDesc>Détermine les plateformes de lancement qui peuvent charger ce missile. Les lanceurs obliques peuvent pivoter et être construits sur un vaisseau gravitationnel. Les lanceurs verticaux ont une seule orientation et ne peuvent pas être construits sur un vaisseau gravitationnel. Le mode de lancement ne change pas les statistiques de vol.</FFF.Card.LaunchModeDesc>
+  <FFF.Card.LaunchModeDesc>Détermine les plateformes de lancement qui peuvent charger ce missile. Le mode de lancement ne change pas les performances de vol.</FFF.Card.LaunchModeDesc>
 
   <!-- EN: Launch platforms -->
   <FFF.Card.Platforms>Plateformes de lancement</FFF.Card.Platforms>
@@ -1545,17 +1587,17 @@
   <!-- Conserver tels quels : {0} {1} {2} -->
   <FFF.Strike.Msg.Completed>{0} terminée : {1} lancés, {2} ignorés.</FFF.Strike.Msg.Completed>
 
-  <!-- EN: {0} cancelled; missiles not yet launched are released. -->
+  <!-- EN: {0} canceled; missiles not yet launched are released. -->
   <!-- Contexte: Message affiché en haut à gauche -->
   <!-- Conserver tels quels : {0} -->
   <FFF.Strike.Msg.Cancelled>{0} annulée ; les missiles pas encore lancés sont libérés.</FFF.Strike.Msg.Cancelled>
 
-  <!-- EN: {0} cancelled: the target is gone. -->
+  <!-- EN: {0} canceled: the target is gone. -->
   <!-- Contexte: Message affiché en haut à gauche -->
   <!-- Conserver tels quels : {0} -->
   <FFF.Strike.Msg.TargetLost>{0} annulée : la cible a disparu.</FFF.Strike.Msg.TargetLost>
 
-  <!-- EN: {0} cancelled: its strike command center was removed. -->
+  <!-- EN: {0} canceled: its strike command center was removed. -->
   <!-- Contexte: Message affiché en haut à gauche -->
   <!-- Conserver tels quels : {0} -->
   <FFF.Strike.Msg.ConsoleLost>{0} annulée : son centre de commandement de frappe a été retiré.</FFF.Strike.Msg.ConsoleLost>
@@ -1956,6 +1998,14 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
   <FFF.MissileBase.RelocationIn>Déplacement de la position dans : {0}</FFF.MissileBase.RelocationIn>
 
+  <!-- EN: {0} has located your guns and is preparing a missile counterstrike on {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FFF.MissileBase.RetaliationPreparing>{0} a localisé vos pièces d'artillerie et prépare une riposte par missiles contre {1}.</FFF.MissileBase.RetaliationPreparing>
+
+  <!-- EN: Missile counterstrike in: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.MissileBase.RetaliationIn>Riposte par missiles dans : {0}</FFF.MissileBase.RetaliationIn>
+
   <!-- EN: Missile position relocated -->
   <FFF.MissileBase.Relocated>Position de missiles déplacée</FFF.MissileBase.Relocated>
 
@@ -1993,9 +2043,9 @@
   <!-- Conserver tels quels : {0} -->
   <FFF.MissileBase.ObjectivesAlertDesc>Détruisez tous les radars de conduite de tir pour neutraliser cette position ({0} restants). Les lanceurs et les radars de veille n'ont pas besoin d'être détruits.\n\nSi vous vous retirez alors qu'un radar de conduite de tir est encore debout, l'ennemi se regroupe : la position reste sur la carte du monde et continue de tirer, votre retour est bloqué pendant un temps, et elle est entièrement reconstruite à votre prochaine visite.\n\nCliquez pour passer d'une cible restante à l'autre.</FFF.MissileBase.ObjectivesAlertDesc>
 
-  <!-- EN: Your pawns have arrived at a missile launch position. The enemy has deployed fire control radars and launch vehicles here, continuously striking nearby colonies. Destroy every fire-control radar to neutralize the position; if you withdraw while a fire-control radar still stands, the enemy regroups and blocks your return for a while. -->
+  <!-- EN: Your pawns have arrived at a missile launch position. The enemy has deployed fire-control radars and missile launchers here, continuously striking nearby colonies. Destroy every fire-control radar to neutralize the position; if you withdraw while a fire-control radar still stands, the enemy regroups and blocks your return for a while. -->
   <!-- Contexte: Lettre (alerte à droite de l'écran) -->
-  <FFF.MissileBase.ArrivedLetter>Vos colons sont arrivés sur une position de lancement de missiles. L'ennemi y a déployé des radars de conduite de tir et des véhicules lanceurs qui frappent sans relâche les colonies voisines. Détruisez tous les radars de conduite de tir pour neutraliser la position ; si vous vous retirez alors qu'un radar de conduite de tir est encore debout, l'ennemi se regroupe et vous empêche d'y revenir pendant un temps.</FFF.MissileBase.ArrivedLetter>
+  <FFF.MissileBase.ArrivedLetter>Vos colons sont arrivés sur une position de lancement de missiles. L'ennemi y a déployé des radars de conduite de tir et des lance-missiles qui frappent sans relâche les colonies voisines. Détruisez tous les radars de conduite de tir pour neutraliser la position ; si vous vous retirez alors qu'un radar de conduite de tir est encore debout, l'ennemi se regroupe et vous empêche d'y revenir pendant un temps.</FFF.MissileBase.ArrivedLetter>
 
   <!-- EN: Enemy supply drop: {0} ×{1} -->
   <!-- Conserver tels quels : {0} {1} -->
@@ -2009,7 +2059,7 @@
   <!-- Conserver tels quels : {1} {0} -->
   <FFF.MissileBase.TurretAmmoDrop>Largage de munitions ennemi : {1} ×{0}</FFF.MissileBase.TurretAmmoDrop>
 
-  <!-- EN: Your pawns have arrived at an enemy field launch position. A search radar sits at its centre, with launch positions, ammunition carriers and crew shelters spread around it. Supply pods keep the garrison fed while any radar is operational. Destroy every fire-control radar to neutralize the position; if you withdraw while a fire-control radar still stands, the enemy regroups and blocks your return for a while. -->
+  <!-- EN: Your pawns have arrived at an enemy field launch position. A search radar sits at its center, with launch positions, ammunition carriers and crew shelters spread around it. Supply pods keep the garrison fed while any radar is operational. Destroy every fire-control radar to neutralize the position; if you withdraw while a fire-control radar still stands, the enemy regroups and blocks your return for a while. -->
   <!-- Contexte: Lettre (alerte à droite de l'écran) -->
   <FFF.FieldLaunchSite.ArrivedLetter>Vos colons sont arrivés sur une position de lancement de campagne ennemie. Un radar de veille se dresse en son centre, entouré de positions de lancement, de porte-munitions et d'abris pour l'équipage. Des capsules de ravitaillement nourrissent la garnison tant qu'un radar fonctionne. Détruisez tous les radars de conduite de tir pour neutraliser la position ; si vous vous retirez alors qu'un radar de conduite de tir est encore debout, l'ennemi se regroupe et vous empêche d'y revenir pendant un temps.</FFF.FieldLaunchSite.ArrivedLetter>
 
@@ -2084,7 +2134,7 @@
   <!-- Conserver tels quels : {0} {1} {2} {3} [{4}] -->
   <FFF.Alert.BVRStatus.SearchRadar.Line> · {0}  portée {1}, anti-furtivité {2}, puissance {3}  [{4}]</FFF.Alert.BVRStatus.SearchRadar.Line>
 
-  <!-- EN: Fire control radars: -->
+  <!-- EN: Fire-control radars: -->
   <!-- Contexte: Alerte (à gauche, sous l'écran) -->
   <FFF.Alert.BVRStatus.FireControlRadars>Radars de conduite de tir :</FFF.Alert.BVRStatus.FireControlRadars>
 
@@ -2358,9 +2408,9 @@
   <!-- Conserver tels quels : {0} -->
   <FFF.Missile.SeekerLocked>{0} a verrouillé une cible. Le missile pique sur elle.</FFF.Missile.SeekerLocked>
 
-  <!-- EN: The seeker found no target: the missile is loitering overhead and will wait {0} before falling back to inertial guidance. -->
+  <!-- EN: The seeker found no target: the missile is loitering overhead and will wait up to {0} before falling back to inertial guidance. -->
   <!-- Conserver tels quels : {0} -->
-  <FFF.Missile.Loitering>L'autodirecteur n'a trouvé aucune cible : le missile rôde au-dessus de la zone et attendra {0} avant de se rabattre sur le guidage inertiel.</FFF.Missile.Loitering>
+  <FFF.Missile.Loitering>L'autodirecteur n'a trouvé aucune cible : le missile rôde au-dessus de la zone et attendra jusqu'à {0} avant de se rabattre sur le guidage inertiel.</FFF.Missile.Loitering>
 
   <!-- EN: inertial guidance -->
   <FFF.Guidance.Inertial>guidage inertiel</FFF.Guidance.Inertial>
@@ -2514,8 +2564,8 @@
   <!-- EN: Ballistic missile: awaiting assembly by colonists -->
   <FFF.MissileLauncher.Ballistic.AwaitingAssembly>Missile balistique : en attente d'assemblage par les colons</FFF.MissileLauncher.Ballistic.AwaitingAssembly>
 
-  <!-- EN: Ballistic missile silo: unloaded, configure in Assembly tab -->
-  <FFF.MissileLauncher.Ballistic.Unloaded>Silo de missile balistique : vide, configurez-le dans l'onglet Assemblage</FFF.MissileLauncher.Ballistic.Unloaded>
+  <!-- EN: Ballistic missile silo: no missile assembled -->
+  <FFF.MissileLauncher.Ballistic.Unloaded>Silo de missile balistique : aucun missile assemblé</FFF.MissileLauncher.Ballistic.Unloaded>
 
   <!-- EN: Fire Artillery -->
   <FFF.Artillery.Fire>Tir d'artillerie</FFF.Artillery.Fire>
@@ -2538,13 +2588,17 @@
   <!-- EN: Fire mode: Fire for effect -->
   <FFF.Artillery.ModeEffect>Mode de tir : tir d'efficacité</FFF.Artillery.ModeEffect>
 
-  <!-- EN: Switch fire mode. Ranging: scatter around the centre of the target map; every impact is logged as that map's fire-for-effect point. Fire for effect: scatter around the last logged ranging impact on that map, shared by every gun of the same faction shelling it; each shot tightens the scatter by a quarter of the base scatter and radar guidance is not used. -->
+  <!-- EN: Switch fire mode. Ranging: scatter around the center of the target map; every impact is logged as that map's fire-for-effect point. Fire for effect: scatter around the last logged ranging impact on that map, shared by every gun of the same faction shelling it; each shot tightens the scatter by a quarter of the base scatter and no radar channel is used. -->
   <!-- Contexte: Description / infobulle -->
-  <FFF.Artillery.ModeDesc>Changer de mode de tir. Réglage : dispersion autour du centre de la carte visée ; chaque impact est enregistré comme point de tir d'efficacité de cette carte. Tir d'efficacité : dispersion autour du dernier impact de réglage enregistré sur cette carte, partagé par toutes les pièces de la même faction qui la pilonnent ; chaque tir réduit la dispersion d'un quart de la dispersion de base et le guidage radar n'est pas utilisé.</FFF.Artillery.ModeDesc>
+  <FFF.Artillery.ModeDesc>Changer de mode de tir. Réglage : dispersion autour du centre de la carte visée ; chaque impact est enregistré comme point de tir d'efficacité de cette carte. Tir d'efficacité : dispersion autour du dernier impact de réglage enregistré sur cette carte, partagé par toutes les pièces de la même faction qui la pilonnent ; chaque tir réduit la dispersion d'un quart de la dispersion de base et aucun canal radar n'est utilisé.</FFF.Artillery.ModeDesc>
 
   <!-- EN: Impact point ({0}, {1}), next shot scatters {2} cells -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <FFF.Artillery.EffectPoint>Point d'impact ({0}, {1}), dispersion du prochain tir : {2} cases</FFF.Artillery.EffectPoint>
+
+  <!-- EN: Artillery mark ({0}, {1}), next shot scatters {2} cells -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <FFF.Artillery.MarkPoint>Repère d'artillerie ({0}, {1}), dispersion du prochain tir : {2} cases</FFF.Artillery.MarkPoint>
 
   <!-- EN: No shell loaded: sustained fire halted. -->
   <FFF.Artillery.NoAmmo>Aucun obus chargé : tir soutenu interrompu.</FFF.Artillery.NoAmmo>
@@ -2568,6 +2622,17 @@
   <!-- EN: The target map is not loaded. Artillery can only shell a map that is currently active. -->
   <FFF.Artillery.MapNotSpawned>La carte visée n'est pas chargée. L'artillerie ne peut pilonner qu'une carte actuellement active.</FFF.Artillery.MapNotSpawned>
 
+  <!-- EN: There is no site here that can be shelled. -->
+  <FFF.Artillery.NothingToShell>Il n'y a ici aucun site à pilonner.</FFF.Artillery.NothingToShell>
+
+  <!-- EN: Target destroyed or gone: sustained fire halted. -->
+  <FFF.Artillery.TargetGone>Cible détruite ou disparue : tir soutenu interrompu.</FFF.Artillery.TargetGone>
+
+  <!-- EN: {0} belongs to {1}, which is not hostile to you. Shelling it will ruin relations and may provoke retaliation. Open fire anyway? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FFF.Artillery.ConfirmNonHostile>{0} appartient à {1}, qui ne vous est pas hostile. Pilonner ce site ruinera vos relations et peut provoquer des représailles. Ouvrir le feu quand même ?</FFF.Artillery.ConfirmNonHostile>
+
   <!-- EN: Needs a gunner: right-click the mortar and order a pawn to man it; the gunner loads shells automatically. -->
   <FFF.Artillery.NoCrew>Nécessite un servant : clic droit sur le mortier et ordonnez à un personnage de le servir ; le servant charge les obus automatiquement.</FFF.Artillery.NoCrew>
 
@@ -2589,8 +2654,8 @@
   <!-- EN: Hold fire: the world fire mission is paused and resumes when hold fire is lifted. -->
   <FFF.Artillery.HoldFirePaused>Cesser le feu : la mission de tir sur la carte du monde est en pause et reprendra à la levée de l'ordre.</FFF.Artillery.HoldFirePaused>
 
-  <!-- EN: No ranging impact has been logged on this map: fire a ranging shot first. -->
-  <FFF.Artillery.NoRegistration>Aucun impact de réglage enregistré sur cette carte : tirez d'abord un coup de réglage.</FFF.Artillery.NoRegistration>
+  <!-- EN: No ranging impact has been logged on this map, so fire for effect is unavailable: fire a ranging shot first. -->
+  <FFF.Artillery.NoRegistration>Aucun impact de réglage n'est enregistré sur cette carte, le tir d'efficacité est donc indisponible : tirez d'abord un coup de réglage.</FFF.Artillery.NoRegistration>
 
   <!-- EN: {0} of {1} selected guns can fire at this target. Others: {2} -->
   <!-- Conserver tels quels : {0} {1} {2} -->
@@ -2620,9 +2685,9 @@
   <!-- Conserver tels quels : {0} -->
   <FFF.Artillery.GuidanceOnline>Guidage radar : disponible (dispersion {0} cases)</FFF.Artillery.GuidanceOnline>
 
-  <!-- EN: Radar guidance: no free fire-control channel (unguided, scatter {0} cells) -->
+  <!-- EN: Radar guidance: unavailable (scatter {0} cells) -->
   <!-- Conserver tels quels : {0} -->
-  <FFF.Artillery.GuidanceOffline>Guidage radar : aucun canal de conduite de tir libre (non guidé, dispersion {0} cases)</FFF.Artillery.GuidanceOffline>
+  <FFF.Artillery.GuidanceOffline>Guidage radar : indisponible (dispersion {0} cases)</FFF.Artillery.GuidanceOffline>
 
   <!-- EN: Previous missile in rack -->
   <FFF.Missile.PreviousMissile>Missile précédent du râtelier</FFF.Missile.PreviousMissile>
@@ -2827,5 +2892,240 @@
   <!-- EN: Aiming: {0} -->
   <!-- Conserver tels quels : {0} -->
   <FFF.MissileLauncher.Aiming>Visée : {0}</FFF.MissileLauncher.Aiming>
+
+  <!-- EN: Start research -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.semirandompfork.continued) : à relire -->
+  <FFF.ResearchNotice.Start>Lancer la recherche</FFF.ResearchNotice.Start>
+
+  <!-- EN: Not now -->
+  <!-- Auto (mémoire de traduction, autre mod : lazyfridaystudio.uirethemed.factions) : à relire -->
+  <FFF.ResearchNotice.NotNow>Pas maintenant</FFF.ResearchNotice.NotNow>
+
+  <!-- EN: Air defense: {0}/{1} -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FFF.BVR.Guide.Alert>Défense aérienne : {0}/{1}</FFF.BVR.Guide.Alert>
+
+  <!-- EN: Click to open the air defense guide and see what to do next. -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <FFF.BVR.Guide.AlertHint>Cliquez pour ouvrir le guide de défense aérienne et voir quoi faire ensuite.</FFF.BVR.Guide.AlertHint>
+
+  <!-- EN: Air defense: {0}/{1} -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <FFF.BVR.Guide.Title>Défense aérienne : {0}/{1}</FFF.BVR.Guide.Title>
+
+  <!-- EN: Air defense guide -->
+  <FFF.BVR.Guide.Open>Guide de défense aérienne</FFF.BVR.Guide.Open>
+
+  <!-- EN: See which parts of this colony's air defense are missing and how to add them. -->
+  <!-- Contexte: Description / infobulle -->
+  <FFF.BVR.Guide.OpenDesc>Voir quels éléments manquent à la défense aérienne de cette colonie et comment les ajouter.</FFF.BVR.Guide.OpenDesc>
+
+  <!-- EN: Stopping a missile takes a whole chain: detect it, lock it with fire control, launch an interceptor, and let terminal defense deal with whatever leaks through. If any link is missing, missiles are more likely to land. The steps can be done in any order. -->
+  <FFF.BVR.Guide.Intro>Arrêter un missile demande toute une chaîne : le détecter, le verrouiller avec la conduite de tir, lancer un intercepteur et laisser la défense terminale s'occuper de ce qui passe à travers. S'il manque un maillon, les missiles ont plus de chances de toucher. Les étapes peuvent se faire dans n'importe quel ordre.</FFF.BVR.Guide.Intro>
+
+  <!-- EN: Stop reminding me in this save -->
+  <FFF.BVR.Guide.Hide>Ne plus me le rappeler dans cette partie</FFF.BVR.Guide.Hide>
+
+  <!-- EN: Your first air defense system is ready. If a link breaks later, the BVR System alert on the right says which one. -->
+  <FFF.BVR.Guide.Completed>Votre premier système de défense aérienne est prêt. Si un maillon cède plus tard, l'alerte Système BVR, à droite, indique lequel.</FFF.BVR.Guide.Completed>
+
+  <!-- EN: Terminal defense -->
+  <FFF.BVR.Guide.Terminal>Défense terminale</FFF.BVR.Guide.Terminal>
+
+  <!-- EN: The last line of defense. It needs no radar, but it only fires as a missile closes in, so its window is short and some missiles will get through. -->
+  <!-- Contexte: Description / infobulle -->
+  <FFF.BVR.Guide.TerminalDesc>La dernière ligne de défense. Elle n'a pas besoin de radar, mais ne tire que lorsqu'un missile arrive tout près : elle a donc peu de temps, et certains missiles passeront.</FFF.BVR.Guide.TerminalDesc>
+
+  <!-- EN: Early warning -->
+  <FFF.BVR.Guide.Warning>Alerte précoce</FFF.BVR.Guide.Warning>
+
+  <!-- EN: A search radar spots incoming missiles. The earlier it sees them, the more time there is to intercept. Without warning, no interceptor can be launched. -->
+  <!-- Contexte: Description / infobulle -->
+  <FFF.BVR.Guide.WarningDesc>Un radar de veille repère les missiles entrants. Plus il les voit tôt, plus il reste de temps pour les intercepter. Sans alerte, aucun intercepteur ne peut être lancé.</FFF.BVR.Guide.WarningDesc>
+
+  <!-- EN: Interceptors -->
+  <FFF.BVR.Guide.Interceptor>Intercepteurs</FFF.BVR.Guide.Interceptor>
+
+  <!-- EN: Every interception uses up a real missile, so keep some in stock. Missiles left in the open deteriorate; store them in a missile rack or launcher. -->
+  <!-- Contexte: Description / infobulle -->
+  <FFF.BVR.Guide.InterceptorDesc>Chaque interception consomme un vrai missile : gardez-en en stock. Les missiles laissés à découvert se détériorent ; rangez-les dans un râtelier à missiles ou un lanceur.</FFF.BVR.Guide.InterceptorDesc>
+
+  <!-- EN: Fire control -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <FFF.BVR.Guide.FireControl>Conduite de tir</FFF.BVR.Guide.FireControl>
+
+  <!-- EN: A search radar only sees targets; a fire-control radar locks them. Each lock takes one channel, so the number of channels limits how many missiles you can handle at once. -->
+  <!-- Contexte: Description / infobulle -->
+  <FFF.BVR.Guide.FireControlDesc>Un radar de veille ne fait que voir les cibles ; un radar de conduite de tir les verrouille. Chaque verrouillage occupe un canal : le nombre de canaux limite donc le nombre de missiles que vous pouvez traiter à la fois.</FFF.BVR.Guide.FireControlDesc>
+
+  <!-- EN: Launcher -->
+  <FFF.BVR.Guide.Launcher>Lanceur</FFF.BVR.Guide.Launcher>
+
+  <!-- EN: Once loaded with interceptors, it fires automatically on fire control's orders. A damaged launcher can cook off its missiles, so keep anything fragile away from it. -->
+  <!-- Contexte: Description / infobulle -->
+  <FFF.BVR.Guide.LauncherDesc>Une fois chargé d'intercepteurs, il tire automatiquement sur ordre de la conduite de tir. Un lanceur endommagé peut faire exploser ses missiles : n'en approchez rien de fragile.</FFF.BVR.Guide.LauncherDesc>
+
+  <!-- EN: Crew -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <FFF.BVR.Guide.Crew>Opérateurs</FFF.BVR.Guide.Crew>
+
+  <!-- EN: A device that needs an operator does nothing without one. Nobody has to stand guard all day, but send crews as soon as the incoming alert sounds. Man every post at the same time once to complete this step. -->
+  <!-- Contexte: Description / infobulle -->
+  <FFF.BVR.Guide.CrewDesc>Un équipement qui a besoin d'un opérateur ne fait rien sans lui. Personne n'a besoin de monter la garde toute la journée, mais envoyez les opérateurs dès que l'alerte de missiles entrants retentit. Occupez une fois tous les postes en même temps pour terminer cette étape.</FFF.BVR.Guide.CrewDesc>
+
+  <!-- EN: out of ammunition -->
+  <FFF.BVR.Guide.NoAmmo>à court de munitions</FFF.BVR.Guide.NoAmmo>
+
+  <!-- EN: no interceptor loaded -->
+  <FFF.BVR.Guide.NotLoaded>aucun intercepteur chargé</FFF.BVR.Guide.NotLoaded>
+
+  <!-- EN: broken down -->
+  <FFF.BVR.Guide.Broken>hors d'usage</FFF.BVR.Guide.Broken>
+
+  <!-- EN: switched off -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientminingindustry.mo) : à relire -->
+  <FFF.BVR.Guide.SwitchedOff>désactivé</FFF.BVR.Guide.SwitchedOff>
+
+  <!-- EN: no power -->
+  <FFF.BVR.Guide.NoPower>pas de courant</FFF.BVR.Guide.NoPower>
+
+  <!-- EN: nobody is operating it -->
+  <FFF.BVR.Guide.Unmanned>sans opérateur</FFF.BVR.Guide.Unmanned>
+
+  <!-- EN: {0}: {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <FFF.BVR.Guide.NotReady>{0} : {1}</FFF.BVR.Guide.NotReady>
+
+  <!-- EN: Not built yet. -->
+  <FFF.BVR.Guide.NotBuilt>Pas encore construit.</FFF.BVR.Guide.NotBuilt>
+
+  <!-- EN: You can build this now: {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.BVR.Guide.CanBuild>Vous pouvez construire ceci dès maintenant : {0}.</FFF.BVR.Guide.CanBuild>
+
+  <!-- EN: Suggested: {0}. Research still needed: {1} ({2} points). -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <FFF.BVR.Guide.NeedsResearch>Suggestion : {0}. Recherche encore nécessaire : {1} ({2} points).</FFF.BVR.Guide.NeedsResearch>
+
+  <!-- EN: The colony has no usable interceptors. -->
+  <FFF.BVR.Guide.NoInterceptor>La colonie n'a aucun intercepteur utilisable.</FFF.BVR.Guide.NoInterceptor>
+
+  <!-- EN: Make this: {0}. Workbench: {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FFF.BVR.Guide.MakeAt>À fabriquer : {0}. Établi : {1}.</FFF.BVR.Guide.MakeAt>
+
+  <!-- EN: None of your devices need an operator. -->
+  <FFF.BVR.Guide.CrewNone>Aucun de vos équipements n'a besoin d'un opérateur.</FFF.BVR.Guide.CrewNone>
+
+  <!-- EN: Finish the other steps first. -->
+  <FFF.BVR.Guide.CrewLater>Terminez d'abord les autres étapes.</FFF.BVR.Guide.CrewLater>
+
+  <!-- EN: All posts are manned ({0}). -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.BVR.Guide.CrewAll>Tous les postes sont occupés ({0}).</FFF.BVR.Guide.CrewAll>
+
+  <!-- EN: Posts: {0}. Vacant: {1}. Select a colonist and right-click the device to man it. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FFF.BVR.Guide.CrewVacant>Postes : {0}. Vacants : {1}. Sélectionnez un colon et faites un clic droit sur l'équipement pour le manipuler.</FFF.BVR.Guide.CrewVacant>
+
+  <!-- EN: Needs an operator: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.BVR.Guide.NeedsCrew>A besoin d'un opérateur : {0}</FFF.BVR.Guide.NeedsCrew>
+
+  <!-- EN: Show -->
+  <!-- Auto (mémoire de traduction, autre mod : kaamalauppias.infocardplus) : à relire -->
+  <FFF.BVR.Guide.Show>Afficher</FFF.BVR.Guide.Show>
+
+  <!-- EN: Go to research -->
+  <FFF.BVR.Guide.GoResearch>Aller à la recherche</FFF.BVR.Guide.GoResearch>
+
+  <!-- EN: Build: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.BVR.Guide.Build>Construire : {0}</FFF.BVR.Guide.Build>
+
+  <!-- EN: Suggested first setup (owned / suggested) -->
+  <FFF.BVR.Guide.Kit>Première installation suggérée (possédés / suggérés)</FFF.BVR.Guide.Kit>
+
+  <!-- EN: Materials for the whole setup: {0}.\nPower: {1} W. Operators: {2}. Ammunition and power generation not included. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <FFF.BVR.Guide.KitTotal>Matériaux pour toute l'installation : {0}.\nÉlectricité : {1} W. Opérateurs : {2}. Munitions et production d'électricité non comprises.</FFF.BVR.Guide.KitTotal>
+
+  <!-- EN: any {0} {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FFF.BVR.Guide.AnyStuff>{0} {1} au choix</FFF.BVR.Guide.AnyStuff>
+
+  <!-- EN: Air defense at {0} is fully equipped. When missiles come in, remember to man the devices that need an operator. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.BVR.Guide.LetterReady>La défense aérienne de {0} est complète. Quand des missiles arrivent, pensez à placer un opérateur sur les équipements qui en ont besoin.</FFF.BVR.Guide.LetterReady>
+
+  <!-- EN: Air defense at {0} is at {1}/{2}. Still missing: {3}. Click the air defense alert on the right, or select any air defense device, to open the guide. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <FFF.BVR.Guide.LetterMissing>La défense aérienne de {0} en est à {1}/{2}. Il manque encore : {3}. Cliquez sur l'alerte de défense aérienne, à droite, ou sélectionnez n'importe quel équipement de défense aérienne pour ouvrir le guide.</FFF.BVR.Guide.LetterMissing>
+
+  <!-- EN: Interception chain: working. -->
+  <FFF.BVR.Chain.Working>Chaîne d'interception : en état de marche.</FFF.BVR.Chain.Working>
+
+  <!-- EN: Interception chain broken: {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.BVR.Chain.Broken>Chaîne d'interception rompue : {0}.</FFF.BVR.Chain.Broken>
+
+  <!-- EN: no {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.BVR.Chain.Missing>pas de {0}</FFF.BVR.Chain.Missing>
+
+  <!-- EN: search radar -->
+  <FFF.BVR.Chain.Warning>radar de veille</FFF.BVR.Chain.Warning>
+
+  <!-- EN: fire-control radar -->
+  <FFF.BVR.Chain.FireControl>radar de conduite de tir</FFF.BVR.Chain.FireControl>
+
+  <!-- EN: interceptor launcher -->
+  <FFF.BVR.Chain.Launcher>lanceur d'intercepteurs</FFF.BVR.Chain.Launcher>
+
+  <!-- EN: no interceptor launcher -->
+  <FFF.BVR.Chain.NoLauncher>pas de lanceur d'intercepteurs</FFF.BVR.Chain.NoLauncher>
+
+  <!-- EN: launchers have no interceptors -->
+  <FFF.BVR.Chain.NoAmmo>les lanceurs n'ont pas d'intercepteurs</FFF.BVR.Chain.NoAmmo>
+
+  <!-- EN: No working terminal defense. -->
+  <FFF.BVR.Chain.NoTerminal>Aucune défense terminale en état de marche.</FFF.BVR.Chain.NoTerminal>
+
+  <!-- EN: Missile hit -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <FFF.BVR.HitReview.Label>Impact de missile</FFF.BVR.HitReview.Label>
+
+  <!-- EN: An enemy missile has hit {0}. Your air defense at the moment of impact:\n\n{1}\n\nSelect any air defense device, or click the air defense alert on the right, to see what is missing. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FFF.BVR.HitReview.Text>Un missile ennemi a touché {0}. Votre défense aérienne au moment de l'impact :\n\n{1}\n\nSélectionnez n'importe quel équipement de défense aérienne, ou cliquez sur l'alerte de défense aérienne, à droite, pour voir ce qui manque.</FFF.BVR.HitReview.Text>
+
+  <!-- EN: The interception chain was working but did not stop this one. The interceptors may have missed, there may have been more targets than channels, or the missile was too fast or too hard to detect. -->
+  <FFF.BVR.HitReview.Leaked>La chaîne d'interception fonctionnait mais n'a pas arrêté celui-ci. Les intercepteurs ont pu le manquer, il y avait peut-être plus de cibles que de canaux, ou le missile était trop rapide ou trop difficile à détecter.</FFF.BVR.HitReview.Leaked>
+
+  <!-- EN: Terminal defense was available but did not shoot it down. -->
+  <FFF.BVR.HitReview.TerminalMissed>La défense terminale était disponible mais ne l'a pas abattu.</FFF.BVR.HitReview.TerminalMissed>
+
+  <!-- EN: Interceptor launchers: -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <FFF.Alert.BVRStatus.Launchers>Lanceurs d'intercepteurs :</FFF.Alert.BVRStatus.Launchers>
+
+  <!-- EN: Terminal defense: -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <FFF.Alert.BVRStatus.CIWS>Défense terminale :</FFF.Alert.BVRStatus.CIWS>
+
+  <!-- EN: Air defense guide alert -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <FFF.BVR.Settings.Guide>Alerte du guide de défense aérienne</FFF.BVR.Settings.Guide>
+
+  <!-- EN: Shows progress toward your first air defense system on the right once early-warning research is complete. With this off, the guide can still be opened from any air defense device. -->
+  <!-- Contexte: Description / infobulle -->
+  <FFF.BVR.Settings.GuideDesc>Affiche à droite votre progression vers un premier système de défense aérienne, une fois la recherche d'alerte précoce terminée. Si l'option est désactivée, le guide reste accessible depuis n'importe quel équipement de défense aérienne.</FFF.BVR.Settings.GuideDesc>
 
 </LanguageData>

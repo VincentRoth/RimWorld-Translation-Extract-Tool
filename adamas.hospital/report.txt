@@ -1,8 +1,9 @@
 ﻿Mod : Hospital [adamas.hospital]  — version jeu 1.7
-Entrées defs : 20, Keyed : 63
+Entrées defs : 20, Keyed : 67
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : MedPod
 Note : Defs du mod : 20 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
-Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 20 clés defs + 27 Keyed. Couverture des textes extraits : 40/83 (48 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 43.
+Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 20 clés defs + 27 Keyed. Couverture des textes extraits : 40/87 (46 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 47.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -12,13 +13,13 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      2  ThingDef
 
 == Traduction déjà fournie par le mod ==
-  Le mod embarque déjà une traduction (French) : 20 clés defs + 27 Keyed. Couverture des textes extraits : 40/83 (48 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 43.
+  Le mod embarque déjà une traduction (French) : 20 clés defs + 27 Keyed. Couverture des textes extraits : 40/87 (46 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 47.
   Anciennes clés indexées dans la traduction du mod : 0 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
   Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 3
     ~ PatientLandingSpot_Blueprint.label
     ~ PatientLandingSpot_Frame.description
     ~ PatientLandingSpot_Frame.label
-  Entrées extraites sans traduction dans le mod : 3 defs, 40 Keyed
+  Entrées extraites sans traduction dans le mod : 3 defs, 44 Keyed
         3  IncidentDef  ex: MassCasualtyEvent.label
     Keyed : HospitalPatientLeaves
     Keyed : HospitalPatientLeavesNoFaction
@@ -34,12 +35,12 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     Keyed : BlacklistSurgeriesTitle
     Keyed : BlacklistDiseasesTitle
     Keyed : BlacklistFactionsTitle
+    Keyed : HospitalDrugPolicy
+    Keyed : HospitalDrugPolicyTooltip
+    Keyed : HospitalDrugPolicyNone
+    Keyed : HospitalDrugPolicyManage
     Keyed : DifficultySettings
     Keyed : GoodwillGainMultiplier
-    Keyed : GoodwillGainMultiplierTooltip
-    Keyed : DeathGoodwillPenalty
-    Keyed : DeathGoodwillPenaltyTooltip
-    Keyed : SurgeryFailGoodwillPenalty
 
 == Champs texte non marqués ignorés (top 40) ==
        2  MainButtonDef.iconPath

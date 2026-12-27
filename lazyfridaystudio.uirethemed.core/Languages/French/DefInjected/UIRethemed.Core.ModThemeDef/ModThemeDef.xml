@@ -6,9 +6,9 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <UIRethemedCore_Theme.label>traits</UIRethemedCore_Theme.label>
 
-  <!-- EN: How traits, factions and genders look in every UI Rethemed mod: green for what helps a colonist, red for what hurts, yellow for what cuts both ways, blue for who someone is and purple for the psychic; green for an allied faction, blue for a neutral one and red for an enemy; a colour for each gender's symbol; yellow for a checkbox where only some are on; the void mist's black turning to purple; and the colours of Core's particles, whatever palette is picked. -->
+  <!-- EN: How traits, factions and genders look in every UI Rethemed mod: green for what helps a colonist, red for what hurts, yellow for what cuts both ways, blue for who someone is and purple for the psychic; green for an allied faction, blue for a neutral one and red for an enemy; a colour for each gender's symbol; green for a checkbox that's on, yellow where only some are and black for none; the void mist's black turning to purple; and the colours of Core's particles, whatever palette is picked. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
-  <UIRethemedCore_Theme.description>L'apparence des traits, des factions et des genres dans tous les mods UI Rethemed : vert pour ce qui aide un colon, rouge pour ce qui lui nuit, jaune pour ce qui est à double tranchant, bleu pour ce qu'il est et violet pour le psychique ; vert pour une faction alliée, bleu pour une neutre et rouge pour une ennemie ; une couleur pour le symbole de chaque genre ; jaune pour une case à cocher où seuls certains éléments sont actifs ; le noir de la brume du néant qui vire au violet ; et les couleurs des particules de Core, quelle que soit la palette choisie.</UIRethemedCore_Theme.description>
+  <UIRethemedCore_Theme.description>L'apparence des traits, des factions et des genres dans tous les mods UI Rethemed : vert pour ce qui aide un colon, rouge pour ce qui lui nuit, jaune pour ce qui est à double tranchant, bleu pour ce qu'il est et violet pour le psychique ; vert pour une faction alliée, bleu pour une neutre et rouge pour une ennemie ; une couleur pour le symbole de chaque genre ; vert pour une case cochée, jaune quand seuls certains éléments le sont et noir quand aucun ne l'est ; le noir de la brume du néant qui vire au violet ; et les couleurs des particules de Core, quelle que soit la palette choisie.</UIRethemedCore_Theme.description>
 
   <!-- EN: helps -->
   <!-- Contexte: Libellé (interface) -->
@@ -100,88 +100,155 @@
   <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
   <UIRethemedCore_Theme.colors.9.description>Le symbole féminin, partout où un mod UI Rethemed en affiche un.</UIRethemedCore_Theme.colors.9.description>
 
+  <!-- EN: best -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <UIRethemedCore_Theme.colors.10.label>meilleur</UIRethemedCore_Theme.colors.10.label>
+
+  <!-- EN: A room's stat at the top of the game's stages, such as wondrously impressive. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedCore_Theme.colors.10.description>Une statistique de pièce au plus haut niveau du jeu, comme « merveilleusement impressionnante ».</UIRethemedCore_Theme.colors.10.description>
+
+  <!-- EN: good -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <UIRethemedCore_Theme.colors.11.label>bon</UIRethemedCore_Theme.colors.11.label>
+
+  <!-- EN: A room's stat well above normal. It turns green from normal, then blue towards the best. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedCore_Theme.colors.11.description>Une statistique de pièce bien au-dessus de la normale. Du vert à partir de la normale, elle passe au bleu en approchant du meilleur.</UIRethemedCore_Theme.colors.11.description>
+
+  <!-- EN: normal -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <UIRethemedCore_Theme.colors.12.label>normal</UIRethemedCore_Theme.colors.12.label>
+
+  <!-- EN: A room's stat at its normal stage, such as average-sized, neutral or clean. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedCore_Theme.colors.12.description>Une statistique de pièce à son niveau normal, comme « taille moyenne », « neutre » ou « propre ».</UIRethemedCore_Theme.colors.12.description>
+
+  <!-- EN: poor -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <UIRethemedCore_Theme.colors.13.label>faible</UIRethemedCore_Theme.colors.13.label>
+
+  <!-- EN: A room's stat just below normal, such as dull or slightly dirty. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedCore_Theme.colors.13.description>Une statistique de pièce juste sous la normale, comme « terne » ou « légèrement sale ».</UIRethemedCore_Theme.colors.13.description>
+
+  <!-- EN: bad -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <UIRethemedCore_Theme.colors.14.label>mauvais</UIRethemedCore_Theme.colors.14.label>
+
+  <!-- EN: A room's stat at the foot of the game's stages, such as awful or very dirty. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedCore_Theme.colors.14.description>Une statistique de pièce au plus bas niveau du jeu, comme « horrible » ou « très sale ».</UIRethemedCore_Theme.colors.14.description>
+
+  <!-- EN: ticked -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <UIRethemedCore_Theme.colors.15.label>coché</UIRethemedCore_Theme.colors.15.label>
+
+  <!-- EN: A checkbox that's on, or one for many where they all are. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedCore_Theme.colors.15.description>Une case cochée, ou une case pour plusieurs éléments qui le sont tous.</UIRethemedCore_Theme.colors.15.description>
+
+  <!-- EN: not ticked -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <UIRethemedCore_Theme.colors.16.label>non coché</UIRethemedCore_Theme.colors.16.label>
+
+  <!-- EN: A checkbox that's off, or one for many where none are on. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <UIRethemedCore_Theme.colors.16.description>Une case non cochée, ou une case pour plusieurs éléments dont aucun ne l'est.</UIRethemedCore_Theme.colors.16.description>
+
   <!-- EN: some ticked -->
   <!-- Contexte: Libellé (interface) -->
   <!-- Limite: ~17 car. (EN: 11) max=17 -->
-  <UIRethemedCore_Theme.colors.10.label>cochage partiel</UIRethemedCore_Theme.colors.10.label>
+  <UIRethemedCore_Theme.colors.17.label>cochage partiel</UIRethemedCore_Theme.colors.17.label>
 
   <!-- EN: A checkbox for many where only some are on: a list's select-all tick, a category of a filter, a batch row's tick. It shows a "~" in its middle, as the game's does. -->
   <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
-  <UIRethemedCore_Theme.colors.10.description>Une case à cocher pour plusieurs éléments dont seuls certains sont actifs : le « tout sélectionner » d'une liste, une catégorie de filtre, la case d'une ligne groupée. Elle affiche un « ~ » en son milieu, comme celle du jeu.</UIRethemedCore_Theme.colors.10.description>
+  <UIRethemedCore_Theme.colors.17.description>Une case à cocher pour plusieurs éléments dont seuls certains sont actifs : le « tout sélectionner » d'une liste, une catégorie de filtre, la case d'une ligne groupée. Elle affiche un « ~ » en son milieu, comme celle du jeu.</UIRethemedCore_Theme.colors.17.description>
 
   <!-- EN: mist -->
   <!-- Contexte: Libellé (interface) -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
-  <UIRethemedCore_Theme.colors.11.label>brume</UIRethemedCore_Theme.colors.11.label>
+  <UIRethemedCore_Theme.colors.18.label>brume</UIRethemedCore_Theme.colors.18.label>
 
   <!-- EN: The void mist rising up the sides of a place, such as Research's Anomaly tab, behind what's on it. -->
   <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
-  <UIRethemedCore_Theme.colors.11.description>La brume du néant qui monte sur les côtés, comme dans l'onglet Anomalie de Recherche, derrière ce qui s'y trouve.</UIRethemedCore_Theme.colors.11.description>
+  <UIRethemedCore_Theme.colors.18.description>La brume du néant qui monte sur les côtés, comme dans l'onglet Anomalie de Recherche, derrière ce qui s'y trouve.</UIRethemedCore_Theme.colors.18.description>
 
   <!-- EN: The void -->
   <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
-  <UIRethemedCore_Theme.colors.11.group>Le néant</UIRethemedCore_Theme.colors.11.group>
+  <!-- Auto (clé renommée par le mod, reprise de UIRethemedCore_Theme.colors.11.group) : à relire -->
+  <UIRethemedCore_Theme.colors.18.group>Le néant</UIRethemedCore_Theme.colors.18.group>
 
   <!-- EN: tentacles -->
   <!-- Contexte: Libellé (interface) -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
-  <UIRethemedCore_Theme.colors.12.label>tentacules</UIRethemedCore_Theme.colors.12.label>
+  <UIRethemedCore_Theme.colors.19.label>tentacules</UIRethemedCore_Theme.colors.19.label>
 
   <!-- EN: The tentacles reaching out of the void mist, from the root most of the way out. -->
   <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
-  <UIRethemedCore_Theme.colors.12.description>Les tentacules qui sortent de la brume du néant, de leur base jusque près de la pointe.</UIRethemedCore_Theme.colors.12.description>
+  <UIRethemedCore_Theme.colors.19.description>Les tentacules qui sortent de la brume du néant, de leur base jusque près de la pointe.</UIRethemedCore_Theme.colors.19.description>
 
   <!-- EN: The void -->
   <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
-  <UIRethemedCore_Theme.colors.12.group>Le néant</UIRethemedCore_Theme.colors.12.group>
+  <!-- Auto (clé renommée par le mod, reprise de UIRethemedCore_Theme.colors.11.group) : à relire -->
+  <UIRethemedCore_Theme.colors.19.group>Le néant</UIRethemedCore_Theme.colors.19.group>
 
   <!-- EN: tentacles' tips -->
   <!-- Contexte: Libellé (interface) -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
-  <UIRethemedCore_Theme.colors.13.label>pointes des tentacules</UIRethemedCore_Theme.colors.13.label>
+  <UIRethemedCore_Theme.colors.20.label>pointes des tentacules</UIRethemedCore_Theme.colors.20.label>
 
   <!-- EN: The colour the void's tentacles turn towards their tips, and their faint glow. -->
   <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
-  <UIRethemedCore_Theme.colors.13.description>La couleur que prennent les tentacules du néant vers la pointe, et leur faible lueur.</UIRethemedCore_Theme.colors.13.description>
+  <UIRethemedCore_Theme.colors.20.description>La couleur que prennent les tentacules du néant vers la pointe, et leur faible lueur.</UIRethemedCore_Theme.colors.20.description>
 
   <!-- EN: The void -->
   <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
-  <UIRethemedCore_Theme.colors.13.group>Le néant</UIRethemedCore_Theme.colors.13.group>
+  <!-- Auto (clé renommée par le mod, reprise de UIRethemedCore_Theme.colors.11.group) : à relire -->
+  <UIRethemedCore_Theme.colors.20.group>Le néant</UIRethemedCore_Theme.colors.20.group>
 
   <!-- EN: embers -->
   <!-- Contexte: Libellé (interface) -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <UIRethemedCore_Theme.colors.14.label>braises</UIRethemedCore_Theme.colors.14.label>
+  <UIRethemedCore_Theme.colors.21.label>braises</UIRethemedCore_Theme.colors.21.label>
 
   <!-- EN: Embers rising from the foot of a place, before they cool to red. -->
   <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
-  <UIRethemedCore_Theme.colors.14.description>Des braises qui s'élèvent du bas, avant de rougir en refroidissant.</UIRethemedCore_Theme.colors.14.description>
+  <UIRethemedCore_Theme.colors.21.description>Des braises qui s'élèvent du bas, avant de rougir en refroidissant.</UIRethemedCore_Theme.colors.21.description>
 
   <!-- EN: motes -->
   <!-- Contexte: Libellé (interface) -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <UIRethemedCore_Theme.colors.15.label>particules</UIRethemedCore_Theme.colors.15.label>
+  <UIRethemedCore_Theme.colors.22.label>particules</UIRethemedCore_Theme.colors.22.label>
 
   <!-- EN: Soft motes of light drifting up through a place. -->
   <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
-  <UIRethemedCore_Theme.colors.15.description>De douces particules de lumière qui montent.</UIRethemedCore_Theme.colors.15.description>
+  <UIRethemedCore_Theme.colors.22.description>De douces particules de lumière qui montent.</UIRethemedCore_Theme.colors.22.description>
 
   <!-- EN: stars -->
   <!-- Contexte: Libellé (interface) -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <UIRethemedCore_Theme.colors.16.label>étoiles</UIRethemedCore_Theme.colors.16.label>
+  <!-- Auto (mémoire de traduction, autre mod : lazyfridaystudio.uirethemed.psycasts) : à relire -->
+  <UIRethemedCore_Theme.colors.23.label>étoiles</UIRethemedCore_Theme.colors.23.label>
 
   <!-- EN: A field of stars twinkling behind what's on a place. -->
   <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
-  <UIRethemedCore_Theme.colors.16.description>Un champ d'étoiles qui scintille à l'arrière-plan.</UIRethemedCore_Theme.colors.16.description>
+  <UIRethemedCore_Theme.colors.23.description>Un champ d'étoiles qui scintille à l'arrière-plan.</UIRethemedCore_Theme.colors.23.description>
 
   <!-- EN: snow -->
   <!-- Contexte: Libellé (interface) -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
-  <UIRethemedCore_Theme.colors.17.label>neige</UIRethemedCore_Theme.colors.17.label>
+  <UIRethemedCore_Theme.colors.24.label>neige</UIRethemedCore_Theme.colors.24.label>
 
   <!-- EN: Snow falling and drifting through a place. -->
   <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
-  <UIRethemedCore_Theme.colors.17.description>De la neige qui tombe en flottant.</UIRethemedCore_Theme.colors.17.description>
+  <UIRethemedCore_Theme.colors.24.description>De la neige qui tombe en flottant.</UIRethemedCore_Theme.colors.24.description>
 
 </LanguageData>

@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: light missile launcher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <FFF_Apparel_StingerLauncher.label>lance-missiles léger</FFF_Apparel_StingerLauncher.label>
+
+  <!-- EN: A shoulder-fired launcher for light anti-air missiles with a simple friend-or-foe antenna. Holds two missiles.\n\nWhile a friendly search radar is running on this map, enemy drop pods are detected before they land and can be shot down. Without a radar it can only engage missiles in their final dive. It can also be fired at targets on the ground. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FFF_Apparel_StingerLauncher.description>Un lanceur d'épaule pour missiles antiaériens légers, avec une simple antenne d'identification ami-ennemi. Contient deux missiles.\n\nTant qu'un radar de veille allié fonctionne sur cette carte, les capsules de largage ennemies sont détectées avant leur atterrissage et peuvent être abattues. Sans radar, il ne peut engager les missiles que dans leur plongée finale. Il peut aussi tirer sur des cibles au sol.</FFF_Apparel_StingerLauncher.description>
+
+  <!-- EN: fire missile -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
+  <FFF_Apparel_StingerLauncher.verbs.fire_missile.label>tirer un missile</FFF_Apparel_StingerLauncher.verbs.fire_missile.label>
+
+  <!-- EN: light anti-air missile -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <FFF_Projectile_Stinger.label>missile antiaérien léger</FFF_Projectile_Stinger.label>
+
+  <!-- EN: light anti-air missile -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <FFF_Missile_Stinger.label>missile antiaérien léger</FFF_Missile_Stinger.label>
+
+  <!-- EN: A slim heat-seeking anti-air missile that one person can carry and fire. It has a short range and a small warhead, and struggles against fast targets. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FFF_Missile_Stinger.description>Un missile antiaérien mince à guidage thermique, qu'une seule personne peut porter et tirer. Il a une courte portée et une petite ogive, et peine contre les cibles rapides.</FFF_Missile_Stinger.description>
+
+  <!-- EN: light anti-air missile (incoming) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <FFF_Incoming_Stinger.label>missile antiaérien léger (en approche)</FFF_Incoming_Stinger.label>
+
+  <!-- EN: light anti-air missile (launching) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <FFF_Launch_Stinger.label>missile antiaérien léger (au lancement)</FFF_Launch_Stinger.label>
+
+</LanguageData>

@@ -1,15 +1,15 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- EN: Radar detection and air-defence radius -->
+  <!-- EN: NPC radar detection and air-defense ranges -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
-  <!-- Limite: ~52 car. (EN: 38) max=52 -->
-  <FFF_NPCAirDefenseCircles.label>Détection radar et rayon de défense aérienne</FFF_NPCAirDefenseCircles.label>
+  <!-- Limite: ~57 car. (EN: 42) max=57 -->
+  <FFF_NPCAirDefenseCircles.label>Détection radar et portées de défense aérienne des PNJ</FFF_NPCAirDefenseCircles.label>
 
   <!-- EN: Once the radar detection network is complete, hostile factions can detect long-range strikes, raise their alert level, and intercept missiles from sites with air defenses. Detection, interception, alert, and blockade circles are now shown on the world map. This research does not change air-defense behavior on local maps. -->
   <FFF_NPCAirDefenseCircles.helpText>Une fois le réseau de détection radar achevé, les factions hostiles peuvent détecter les frappes à longue portée, relever leur niveau d'alerte et intercepter les missiles depuis les sites dotés de défenses aériennes. Les cercles de détection, d'interception, d'alerte et de blocus sont désormais affichés sur la carte du monde. Cette recherche ne change pas le comportement de la défense aérienne sur les cartes locales.</FFF_NPCAirDefenseCircles.helpText>
 
-  <!-- EN: Air-defence chain -->
+  <!-- EN: Air-defense chain -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
   <FFF_BVRChain.label>Chaîne de défense aérienne</FFF_BVRChain.label>
@@ -46,8 +46,8 @@
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
   <FFF_StrikePlanning.label>Plan de frappe</FFF_StrikePlanning.label>
 
-  <!-- EN: Strike missiles are launched in waves, not one at a time. Wave size is limited by free fire-control channels; radio-command, semi-active fire-control and TV guidance reserve one, ballistic missiles reserve two, and TV adds one more. Auto-assign sends cheap missiles first to draw interceptors. -->
-  <FFF_StrikePlanning.helpText>Les missiles de frappe sont lancés par vagues, pas un par un. La taille d'une vague est limitée par les canaux de conduite de tir libres ; le téléguidage radio, la conduite de tir semi-active et le guidage TV en réservent un, les missiles balistiques deux, et le guidage TV un de plus. L'attribution automatique envoie d'abord les missiles bon marché pour attirer les intercepteurs.</FFF_StrikePlanning.helpText>
+  <!-- EN: Strike missiles are launched in waves, not one at a time. Radio-command, semi-active and TV-guided missiles need a fire-control channel to guide them (ballistic missiles two, TV guidance one extra); autonomous seekers do not. Auto-assign sends cheap missiles first to draw interceptors. -->
+  <FFF_StrikePlanning.helpText>Les missiles de frappe sont lancés par vagues, pas un par un. Les missiles à téléguidage radio, semi-actifs et à guidage TV ont besoin d'un canal de conduite de tir pour les guider (deux pour les missiles balistiques, un de plus pour le guidage TV) ; les autodirecteurs autonomes n'en ont pas besoin. L'attribution automatique envoie d'abord les missiles bon marché pour attirer les intercepteurs.</FFF_StrikePlanning.helpText>
 
   <!-- EN: Ballistic launch platforms -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
@@ -64,5 +64,29 @@
 
   <!-- EN: Some hostile sites are mobile missile bases. They fire at your colony, resupply by drop pod, and relocate. Destroy their launchers and radars to end the site; killing only the crew is not enough. -->
   <FFF_EnemyMissileBases.helpText>Certains sites hostiles sont des bases de missiles mobiles. Elles tirent sur votre colonie, se ravitaillent par capsule de largage et se déplacent. Détruisez leurs lanceurs et leurs radars pour en finir avec le site ; tuer l'équipage ne suffit pas.</FFF_EnemyMissileBases.helpText>
+
+  <!-- EN: First air defense system -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <FFF_FirstAirDefense.label>Premier système de défense aérienne</FFF_FirstAirDefense.label>
+
+  <!-- EN: Enemies may now strike you with missiles from far away. Air defense is a chain: search radar gives warning, fire control locks targets, launchers fire interceptors, and terminal defense handles whatever leaks through. Build a terminal defense gun first; it needs no radar. The Air defense alert on the right lists what is still missing. Click it to open the guide. -->
+  <FFF_FirstAirDefense.helpText>Des ennemis peuvent désormais vous frapper de loin avec des missiles. La défense aérienne est une chaîne : le radar de veille donne l'alerte, la conduite de tir verrouille les cibles, les lanceurs tirent des intercepteurs et la défense terminale s'occupe de ce qui passe à travers. Construisez d'abord un canon de défense terminale : il n'a pas besoin de radar. L'alerte Défense aérienne, à droite, indique ce qui manque encore. Cliquez dessus pour ouvrir le guide.</FFF_FirstAirDefense.helpText>
+
+  <!-- EN: Manning air defense -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FFF_AirDefenseCrew.label>Servir la défense aérienne</FFF_AirDefenseCrew.label>
+
+  <!-- EN: Some air defense devices need an operator and do nothing without one. Select a colonist, right-click the device and choose to man it. Nobody has to stand guard all day: send crews when the incoming alert sounds. Its description lists the vacant posts. -->
+  <FFF_AirDefenseCrew.helpText>Certains équipements de défense aérienne ont besoin d'un opérateur et ne font rien sans lui. Sélectionnez un colon, faites un clic droit sur l'équipement et choisissez de le manipuler. Personne n'a besoin de monter la garde toute la journée : envoyez les opérateurs quand l'alerte de missiles entrants retentit. Sa description indique les postes vacants.</FFF_AirDefenseCrew.helpText>
+
+  <!-- EN: Interceptor supply -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <FFF_InterceptorSupply.label>Stock d'intercepteurs</FFF_InterceptorSupply.label>
+
+  <!-- EN: A launcher is useless without interceptors. Make them at a workbench that can build missiles; haulers carry them to launchers and racks that allow them. Every interception uses one up, and missiles left in the open slowly deteriorate. -->
+  <FFF_InterceptorSupply.helpText>Un lanceur ne sert à rien sans intercepteurs. Fabriquez-les à un établi capable de produire des missiles ; les transporteurs les apportent aux lanceurs et aux râteliers qui les autorisent. Chaque interception en consomme un, et les missiles laissés à découvert se détériorent lentement.</FFF_InterceptorSupply.helpText>
 
 </LanguageData>

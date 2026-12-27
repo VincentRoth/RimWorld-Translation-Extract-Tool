@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: image-recognition seeker -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
+  <FFF_LightLoiter_Guidance_Imaging.label>autodirecteur à reconnaissance d'image</FFF_LightLoiter_Guidance_Imaging.label>
+
+  <!-- EN: A compact camera seeker with onboard target recognition. It picks the most dangerous enemy creature in the open, then the largest, and ignores anyone under a roof. Once locked, it follows the target as it moves. If it finds no target it reports none, leaving a loiter flight control to hold and keep looking. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
+  <FFF_LightLoiter_Guidance_Imaging.description>Un autodirecteur à caméra compact avec reconnaissance de cible embarquée. Il choisit la créature ennemie la plus dangereuse à découvert, puis la plus grande, et ignore quiconque est sous un toit. Une fois la cible verrouillée, il la suit dans ses déplacements. S'il ne trouve pas de cible, il le signale, et le contrôle de vol rôdeur maintient alors la munition en attente pour continuer à chercher.</FFF_LightLoiter_Guidance_Imaging.description>
+
+  <!-- EN: loiter flight control -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
+  <FFF_Payload_Loiter.label>contrôle de vol rôdeur</FFF_Payload_Loiter.label>
+
+  <!-- EN: Flight-control software and an extra fuel reserve for loitering munitions. If the seeker finds nothing on arrival, the drone loiters over the target for a while before falling back to inertial guidance, re-running its seeker every few seconds. Only when the loiter time runs out does it dive on an inertial impact point.\n\nA loitering drone stays in the interception wave: terminal defenses can shoot it down the whole time it waits. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Payload_Loiter.description>Un logiciel de contrôle de vol et une réserve de carburant supplémentaire pour munitions rôdeuses. Si l'autodirecteur ne trouve rien à l'arrivée, le drone rôde un moment au-dessus de la cible avant de se rabattre sur le guidage inertiel, en relançant son autodirecteur toutes les quelques secondes. Ce n'est qu'une fois ce temps écoulé qu'il plonge sur un point d'impact inertiel.\n\nUn drone qui rôde reste dans la vague d'interception : les défenses terminales peuvent l'abattre pendant toute son attente.</FFF_Payload_Loiter.description>
+
+</LanguageData>

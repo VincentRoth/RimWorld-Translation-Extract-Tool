@@ -1,6 +1,6 @@
 ﻿Mod : Tunnelers ARE deep drills [mrkociak.biotechtunnelersaredeepdrills]  — version jeu 1.7
-Entrées defs : 1, Keyed : 6
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : WVC - Work Modes, Smart Work Mode, Vanilla Chemfuel Expanded, Vanilla Helixien Gas Expanded, The Dead Man's Switch
+Entrées defs : 1, Keyed : 11
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : WVC - Work Modes, Smart Work Mode, Vanilla Chemfuel Expanded, Vanilla Helixien Gas Expanded
 Note : Defs du mod : 1 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
@@ -26,47 +26,4 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   WVC - Work Modes/WVC_WorkAndRecharge.xml: WVC_WorkModes.PatchOperation_Settings
   WVC - Work Modes/WVC_WorkAndWaitEnemy.xml: WVC_WorkModes.PatchOperation_Settings
   WVC - Work Modes/WVC_WorkRechargeEscort.xml: WVC_WorkModes.PatchOperation_Settings
-  The Dead Man's Switch/DeployableTurret_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  The Dead Man's Switch/Security_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  The Dead Man's Switch/BullHound_Mounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  The Dead Man's Switch/CiviGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  The Dead Man's Switch/MiliGunsGatling_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  The Dead Man's Switch/MiliGunsHeavy_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  The Dead Man's Switch/MiliGunsLight_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  The Dead Man's Switch/MiliGunsMounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  The Dead Man's Switch/MiliGunsOneUse_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  The Dead Man's Switch/MiliGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Tunnelers ARE deep drills/WorkModes_WorkModExtraJobs.xml: WVC_WorkModes.PatchOperation_Settings
-
-== Types de def introuvables (DLL absente ?) ==
-  Fortified.AirDefenseTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
-  Fortified.AirDefenseAlertTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
-  Fortified.InterceptDebrisProfileDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
-  Fortified.MissilePartCategoryDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
-  Fortified.MissileSizeClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
-  Fortified.HoldFireClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
-  Fortified.CombatDomainDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
-  Fortified.TransferFlightTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
-  CombatExtended.AmmoSetDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
-  CombatExtended.AmmoDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
-  VREAndroids.AndroidGeneDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
-  FactionLanguages.DialectDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
-  FactionTerritories2.BuildingDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
-  FactionTerritories2.FactionDispositionDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
-
-== Avertissements ==
-  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base60mmMortarShell_DF)
-  ParentName introuvable : HeavyAmmoBase (def ThingDef/9M311Base)
-  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_9M311_SAM)
-  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeAmmo_9M311_SAM)
-  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Napalm)
-  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Prometheum)
-  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Bioferrite)
-  ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMS_Bullet_GravekeeperStugna_CE)
-  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Gecko_FlameTurret)
-  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Iguana_SubMachineGun)
-  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_SubTurret_127Gatling)
-  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Tarbosaurus_SubMachineGun)
-  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Tarbosaurus_ShotgunGun)
-  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Dozer_KordMG)
-  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/DMS_SyntheticSkin)

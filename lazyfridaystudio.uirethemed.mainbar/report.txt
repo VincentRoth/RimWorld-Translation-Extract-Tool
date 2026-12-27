@@ -1,8 +1,8 @@
 ﻿Mod : [LFS] UI Rethemed - Main Bar [lazyfridaystudio.uirethemed.mainbar]  — version jeu 1.7
-Entrées defs : 41, Keyed : 275
+Entrées defs : 42, Keyed : 292
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Events Expanded, Show Mod Updates, Loading Progress, Modern Notifications, [LFS] UI Rethemed - Notifications, [LFS] UI Rethemed - Saves
-Note : Defs du mod : 41 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 10 entrées en plus du mod seul
+Note : Defs du mod : 42 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 11 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -11,13 +11,15 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      2  MainButtonDef
      2  UIRethemed.MainBar.CornerPanelDef
      1  KeyBindingDef
+     1  UIRethemed.Core.UIModOverrideDef
 
 == Types de def introuvables (DLL absente ?) ==
   TabulaRasa.UpdateDef (mod mlie.showmodupdates) : type introuvable, repli sur les champs usuels
 
 == Champs ignorés : utilisés comme identifiant par le code (comparés, clé de dictionnaire, clé Keyed...) ==
    Une traduction casserait la recherche (cas Facial Animation RightEyeLabel). Une traduction déjà saisie passe en OBSOLETE.
-       8  UIRethemed.MainBar.MenuEntryDef.textKey  [nom en *Key, valeur d'un mot (clé Keyed)]  ex. textKey = SaveAndQuitToMainMenu
+      10  UIRethemed.MainBar.MenuEntryDef.textKey  [nom en *Key, valeur d'un mot (clé Keyed)]  ex. textKey = SaveAndQuitToMainMenu
+       5  UIRethemed.Core.UIModOverrideDef.owner  [compare : UIRethemed.Core.UIModOverrides::Apply]  ex. owner = UI Rethemed - Main Bar
 
 == Champs texte non marqués ignorés (top 40) ==
       18  ModThemeColor.key
@@ -43,5 +45,8 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        1  MenuEntryDef.tipKey
        1  CornerPanelDef.icon
        1  CornerPanelDef.panelOn
+       1  UIModOverrideDef.harmonyId
+       1  UIModOverrideDef.methods
+       1  UIModOverrideDef.setting
        1  CalendarLinkDef.open
        1  CalendarLinkDef.canOpen

@@ -18,6 +18,23 @@
   <!-- Contexte: Message affiché en haut à gauche -->
   <UIRethemedMainBar_MessageBoxesPart>Les boîtes de message ouvertes par la barre</UIRethemedMainBar_MessageBoxesPart>
 
+  <!-- EN: Main Bar's beauty and room stats -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <UIRethemedMainBar_RoomStatsPart>La beauté et les statistiques de pièce de Main Bar</UIRethemedMainBar_RoomStatsPart>
+
+  <!-- EN: Main Bar's mouseover readout -->
+  <UIRethemedMainBar_MouseoverPart>L'indicateur de survol de Main Bar</UIRethemedMainBar_MouseoverPart>
+
+  <!-- EN: Main Bar's search windows -->
+  <UIRethemedMainBar_SearchPart>Les fenêtres de recherche de Main Bar</UIRethemedMainBar_SearchPart>
+
+  <!-- EN: Map search -->
+  <UIRethemedMainBar_MapSearch>Recherche sur la carte</UIRethemedMainBar_MapSearch>
+
+  <!-- EN: World search -->
+  <UIRethemedMainBar_WorldSearch>Recherche dans le monde</UIRethemedMainBar_WorldSearch>
+
   <!-- EN: Save this colony and quit to the main menu? -->
   <!-- Contexte: Dialogue de confirmation -->
   <UIRethemedMainBar_SaveAndQuitToMainMenuConfirm>Sauvegarder cette colonie et retourner au menu principal ?</UIRethemedMainBar_SaveAndQuitToMainMenuConfirm>
@@ -664,13 +681,21 @@
   <!-- Contexte: Infobulle -->
   <UIRethemedMainBar_Settings_PlaySettingsOnHoverTip>Ouvre les réglages de jeu quand la souris se pose sur leur bouton. Ils se ferment quand elle s'en va. Un clic les garde ouverts.</UIRethemedMainBar_Settings_PlaySettingsOnHoverTip>
 
+  <!-- EN: Item opacity -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedMainBar_Settings_DetachedOpacity>Opacité des éléments</UIRethemedMainBar_Settings_DetachedOpacity>
+
+  <!-- EN: How solid the backgrounds and outlines of the detached readouts and buttons are. Their text and icons stay solid. Card opacity sets the panel behind them. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedMainBar_Settings_DetachedOpacityTip>L'opacité du fond et du contour des indicateurs et des boutons détachés. Leur texte et leurs icônes restent opaques. Opacité de la carte règle le panneau derrière eux.</UIRethemedMainBar_Settings_DetachedOpacityTip>
+
   <!-- EN: Card opacity -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <UIRethemedMainBar_Settings_CardOpacity>Opacité de la carte</UIRethemedMainBar_Settings_CardOpacity>
 
-  <!-- EN: How solid the detached card's background and outline are. At 0% only its readouts and buttons show. -->
+  <!-- EN: How solid the detached card's background and outline are. At 0% only its readouts and buttons show, each with an outline of its own. -->
   <!-- Contexte: Infobulle -->
-  <UIRethemedMainBar_Settings_CardOpacityTip>L'opacité du fond et du contour de la carte détachée. À 0 %, seuls ses indicateurs et ses boutons s'affichent.</UIRethemedMainBar_Settings_CardOpacityTip>
+  <UIRethemedMainBar_Settings_CardOpacityTip>L'opacité du fond et du contour de la carte détachée. À 0 %, seuls ses indicateurs et ses boutons s'affichent, chacun avec son propre contour.</UIRethemedMainBar_Settings_CardOpacityTip>
 
   <!-- EN: Show on hover -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
@@ -804,13 +829,45 @@
   <!-- Auto (mémoire de traduction, autre mod : cerebrexnodeunleashed.sentinel) : à relire -->
   <UIRethemedMainBar_DatePart_Year>Année</UIRethemedMainBar_DatePart_Year>
 
-  <!-- EN: Settings card in the menu -->
+  <!-- EN: Beauty and room stats -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <UIRethemedMainBar_Settings_SettingsGear>Carte des paramètres au menu</UIRethemedMainBar_Settings_SettingsGear>
+  <UIRethemedMainBar_Settings_RoomStats>Beauté et statistiques de pièce</UIRethemedMainBar_Settings_RoomStats>
 
-  <!-- EN: Adds a card under the menu's links, with a gear, that opens these settings. -->
+  <!-- EN: Shows them on a themed card by the mouse. Untick for the game's own box. -->
   <!-- Contexte: Infobulle -->
-  <UIRethemedMainBar_Settings_SettingsGearTip>Ajoute sous les liens du menu une carte, avec un engrenage, qui ouvre ces paramètres.</UIRethemedMainBar_Settings_SettingsGearTip>
+  <UIRethemedMainBar_Settings_RoomStatsTip>Les affiche sur une carte au style du thème, près de la souris. Décochez pour retrouver le cadre du jeu.</UIRethemedMainBar_Settings_RoomStatsTip>
+
+  <!-- EN: Mouseover readout -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedMainBar_Settings_Mouseover>Indicateur de survol</UIRethemedMainBar_Settings_Mouseover>
+
+  <!-- EN: Shows what's under the mouse on a themed card in the corner. Untick for the game's plain text. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedMainBar_Settings_MouseoverTip>Affiche ce qui se trouve sous la souris sur une carte au style du thème, dans le coin. Décochez pour retrouver le texte simple du jeu.</UIRethemedMainBar_Settings_MouseoverTip>
+
+  <!-- EN: Readout opacity -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedMainBar_Settings_MouseoverOpacity>Opacité de l'indicateur</UIRethemedMainBar_Settings_MouseoverOpacity>
+
+  <!-- EN: How solid the mouseover readout's background and outline are. At 0% only its lines show. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedMainBar_Settings_MouseoverOpacityTip>L'opacité du fond et du contour de l'indicateur de survol. À 0 %, seules ses lignes s'affichent.</UIRethemedMainBar_Settings_MouseoverOpacityTip>
+
+  <!-- EN: Search windows -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedMainBar_Settings_SearchWindows>Fenêtres de recherche</UIRethemedMainBar_Settings_SearchWindows>
+
+  <!-- EN: Themes the map and world search. Untick for the game's own windows. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedMainBar_Settings_SearchWindowsTip>Applique le thème à la recherche sur la carte et dans le monde. Décochez pour retrouver les fenêtres du jeu.</UIRethemedMainBar_Settings_SearchWindowsTip>
+
+  <!-- EN: Menu settings cards -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedMainBar_Settings_SettingsGear>Cartes des paramètres au menu</UIRethemedMainBar_Settings_SettingsGear>
+
+  <!-- EN: Adds Bar settings and Core settings under the menu's links. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedMainBar_Settings_SettingsGearTip>Ajoute Paramètres de la barre et Paramètres de Core sous les liens du menu.</UIRethemedMainBar_Settings_SettingsGearTip>
 
   <!-- EN: Mod options button in the menu -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
@@ -865,6 +922,14 @@
   <!-- EN: Opens UI Rethemed - Main Bar's settings: the bar's edge, buttons, readouts and look. -->
   <!-- Contexte: Infobulle -->
   <UIRethemedMainBar_OpenSettingsTip>Ouvre les paramètres d'UI Rethemed - Main Bar : le bord, les boutons, les indicateurs et l'apparence de la barre.</UIRethemedMainBar_OpenSettingsTip>
+
+  <!-- EN: Core settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedMainBar_OpenCoreSettings>Paramètres de Core</UIRethemedMainBar_OpenCoreSettings>
+
+  <!-- EN: Opens UI Rethemed - Core's settings, where the theme's colours and look are picked. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedMainBar_OpenCoreSettingsTip>Ouvre les paramètres d'UI Rethemed - Core, où se choisissent les couleurs et l'apparence du thème.</UIRethemedMainBar_OpenCoreSettingsTip>
 
   <!-- EN: Mod updates -->
   <!-- Contexte: Entrée de menu contextuel -->
