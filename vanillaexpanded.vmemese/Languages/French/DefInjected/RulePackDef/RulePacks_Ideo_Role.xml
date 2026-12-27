@@ -41,25 +41,25 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [firstPart] [secondPart] -->
   <VME_RoleFireKeeper.rulePack.rulesStrings>
-    <li>r_roleName-&gt;[firstPart][secondPart]</li>
+    <li>r_roleName(p=7)-&gt;[secondPart] [firstPart]</li>
     <li>r_roleName-&gt;gardien du feu</li>
     <li>r_roleName-&gt;gardien de la flamme</li>
-    <li>firstPart-&gt;flamme</li>
-    <li>firstPart-&gt;cendre</li>
-    <li>firstPart-&gt;feu</li>
-    <li>firstPart-&gt;chaleur</li>
-    <li>firstPart-&gt;clarté</li>
-    <li>firstPart-&gt;lumière</li>
-    <li>firstPart-&gt;four</li>
-    <li>firstPart-&gt;forge</li>
-    <li>secondPart(p=4)-&gt;-touché</li>
-    <li>secondPart(p=4)-&gt;-veilleur</li>
-    <li>secondPart(p=4)-&gt;-héraut</li>
-    <li>secondPart(p=4)-&gt;-protecteur</li>
-    <li>secondPart(p=4)-&gt;-défenseur</li>
-    <li>secondPart(p=4)-&gt;-chercheur</li>
-    <li>secondPart(p=4)-&gt;-murmureur</li>
-    <li>secondPart(p=4)-&gt;-gardien</li>
+    <li>firstPart-&gt;de la flamme</li>
+    <li>firstPart-&gt;de la cendre</li>
+    <li>firstPart-&gt;du feu</li>
+    <li>firstPart-&gt;de la chaleur</li>
+    <li>firstPart-&gt;de la clarté</li>
+    <li>firstPart-&gt;de la lumière</li>
+    <li>firstPart-&gt;du four</li>
+    <li>firstPart-&gt;de la forge</li>
+    <li>secondPart(p=4)-&gt;élu</li>
+    <li>secondPart(p=4)-&gt;veilleur</li>
+    <li>secondPart(p=4)-&gt;héraut</li>
+    <li>secondPart(p=4)-&gt;protecteur</li>
+    <li>secondPart(p=4)-&gt;défenseur</li>
+    <li>secondPart(p=4)-&gt;chercheur</li>
+    <li>secondPart(p=4)-&gt;murmureur</li>
+    <li>secondPart(p=4)-&gt;gardien</li>
   </VME_RoleFireKeeper.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -85,7 +85,7 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [firstPart] [secondPart] -->
   <VME_Mechacker.rulePack.rulesStrings>
-    <li>r_roleName-&gt;[secondPart] [firstPart]</li>
+    <li>r_roleName(p=7)-&gt;[secondPart] [firstPart]</li>
     <li>r_roleName-&gt;Mécapirate</li>
     <li>firstPart-&gt;des moteurs</li>
     <li>firstPart-&gt;mécanoïde</li>
@@ -129,7 +129,7 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [firstPart] [secondPart] -->
   <VME_PartyHost.rulePack.rulesStrings>
-    <li>r_roleName-&gt;[secondPart] [firstPart]</li>
+    <li>r_roleName(p=7)-&gt;[secondPart] [firstPart]</li>
     <li>r_roleName-&gt;hôte des fêtes</li>
     <li>r_roleName-&gt;bête de fête</li>
     <li>firstPart-&gt;palpitant</li>
@@ -173,7 +173,7 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [firstPart] [secondPart] -->
   <VME_InsectoidHerder.rulePack.rulesStrings>
-    <li>r_roleName-&gt;[secondPart] [firstPart]</li>
+    <li>r_roleName(p=7)-&gt;[secondPart] [firstPart]</li>
     <li>r_roleName-&gt;Berger insectoïde</li>
     <li>firstPart-&gt;des araignées</li>
     <li>firstPart-&gt;des asticots</li>
@@ -216,7 +216,7 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [firstPart] [secondPart] -->
   <VME_Trader.rulePack.rulesStrings>
-    <li>r_roleName-&gt;[secondPart] [firstPart]</li>
+    <li>r_roleName(p=7)-&gt;[secondPart] [firstPart]</li>
     <li>r_roleName-&gt;Marchand</li>
     <li>firstPart-&gt;prodigue</li>
     <li>firstPart-&gt;itinérant</li>
@@ -256,7 +256,7 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [firstPart] [secondPart] -->
   <VME_Patissier.rulePack.rulesStrings>
-    <li>r_roleName-&gt;[secondPart] [firstPart]</li>
+    <li>r_roleName(p=7)-&gt;[secondPart] [firstPart]</li>
     <li>r_roleName-&gt;Pâtissier</li>
     <li>firstPart-&gt;aux doigts de fée</li>
     <li>firstPart-&gt;accompli</li>

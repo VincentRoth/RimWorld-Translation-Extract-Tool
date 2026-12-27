@@ -8,7 +8,7 @@
   <!-- EN: Every meal should include a dessert, it's important to indulge.\n\n<color=#E5E54C>Gameplay effect:</color>\n - Unlocks a "Desserts Need" that will make colonists happier if they consume desserts and chocolate regularly (needs expectation to be moderate or higher)\n - Unlocks sowing the cocoa bush, a cocoa producing plant that is more efficient than the tree and can be grown indoors and on hydroponics\n - Colony receives 15 Chocolate to start -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : <color=#E5E54C> </color> -->
-  <VME_SweetTeeth.description>Chaque repas doit comporter un dessert : il est important de se faire plaisir.\n\n&lt;color=#E5E54C&gt;Effets en jeu :&lt;/color&gt;\n - Débloque un besoin « Desserts » qui rend les colons plus heureux s'ils mangent régulièrement des desserts et du chocolat (exigences modérées ou plus élevées requises)\n - Débloque la culture du cacaoyer nain, une plante à cacao plus efficace que l'arbre, cultivable en intérieur et en hydroponie\n - La colonie reçoit 15 chocolats au départ</VME_SweetTeeth.description>
+  <VME_SweetTeeth.description>Chaque repas doit comporter un dessert : il est important de se faire plaisir.\n\n&lt;color=#E5E54C&gt;Effets en jeu :&lt;/color&gt;\n - Débloque un besoin « Desserts » qui rend les colons plus heureux s'ils mangent régulièrement des desserts et du chocolat (attentes modérées ou plus élevées requises)\n - Débloque la culture du cacaoyer nain, une plante à cacao plus efficace que l'arbre, cultivable en intérieur et en hydroponie\n - La colonie reçoit 15 chocolats au départ</VME_SweetTeeth.description>
 
   <!-- EN: 
     <li>memeAdjective->sweet</li>
@@ -61,7 +61,7 @@
     <li>episode(uses=1,tag=meme_SweetTeeth)-&gt;[deity0_name] dit à tous les [memberNamePlural] : « Regardez le monde comme un gigantesque gâteau d'anniversaire. Prenez-en une part, mais n'en prenez pas trop. »</li>
     <li>intro(tag=meme_SweetTeeth)-&gt;Les [memberNamePlural] bâtirent un grand monument, [altarName], sur [place_name], [place_summary], et l'emplirent de douceurs sucrées à offrir aux pèlerins de passage.</li>
     <li>conflict(tag=meme_SweetTeeth)-&gt;Un [foeLeader] austère, voulant nier la volonté de [deity0_name], ordonna à ses [foeSoldiers] de se débarrasser de tous les délicieux desserts, car il suivait un régime strict.</li>
-    <li>founderJoin(tag=meme_SweetTeeth)-&gt;[deity0_name] bénit [founderName], [place_job], de son appétit et de sa créativité sans fin, et [founder_pronoun] créa les plus grandes créations de confiserie qu'on ait jamais vues.</li>
+    <li>founderJoin(tag=meme_SweetTeeth)-&gt;[deity0_name] bénit [founderName], [place_job], de son appétit et de sa créativité sans fin, et [founder_pronoun] réalisa les plus grandes créations de confiserie qu'on ait jamais vues.</li>
     <li>victory(tag=meme_SweetTeeth)-&gt;[founderName] servit ses créations aux [foeSoldiers], qui en furent ravis. Même le [foeLeader] fut convaincu de leur qualité sublime, et proclama la sagesse de la volonté de [deity0_name].</li>
     <li>setup(tag=meme_SweetTeeth)-&gt;[founderName], à l'origine de notre mouvement, exerçait la pâtisserie et signa les plus grandes créations de confiserie qu'on ait jamais vues.</li>
     <li>story(uses=1,tag=meme_SweetTeeth)-&gt;[founderName] croyait que son art n'était pas seulement un moyen de nourrir les gens, mais quelque chose de plus profond, capable d'unir et de réconcilier même les pires ennemis.</li>

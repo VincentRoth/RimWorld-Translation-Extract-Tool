@@ -4,7 +4,7 @@
   <!-- EN: defeated in combat -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <VME_Defeat_Dishonorable.stages.defeated_in_combat.label>vaincu au combat</VME_Defeat_Dishonorable.stages.defeated_in_combat.label>
+  <VME_Defeat_Dishonorable.stages.defeated_in_combat.label>vaincu{PAWN_gender ? : e} au combat</VME_Defeat_Dishonorable.stages.defeated_in_combat.label>
 
   <!-- EN: I was defeated in combat, this brings me great dishonor. -->
   <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
@@ -13,7 +13,7 @@
   <!-- EN: defeated in combat twice -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
   <!-- Limite: ~34 car. (EN: 24) max=34 -->
-  <VME_SecondDefeat_Dishonorable.stages.defeated_in_combat_twice.label>vaincu deux fois au combat</VME_SecondDefeat_Dishonorable.stages.defeated_in_combat_twice.label>
+  <VME_SecondDefeat_Dishonorable.stages.defeated_in_combat_twice.label>vaincu{PAWN_gender ? : e} deux fois au combat</VME_SecondDefeat_Dishonorable.stages.defeated_in_combat_twice.label>
 
   <!-- EN: I was defeated in combat again, my dishonor is immeasurable. -->
   <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->

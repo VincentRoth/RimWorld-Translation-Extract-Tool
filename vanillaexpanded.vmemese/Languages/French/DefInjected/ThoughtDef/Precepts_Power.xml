@@ -17,15 +17,15 @@
 
   <!-- EN: I feel important and everyone looks up to me. -->
   <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
-  <VME_Power_Desired.stages.in_a_position_of_power.description>Je me sens important, et tout le monde m'admire.</VME_Power_Desired.stages.in_a_position_of_power.description>
+  <VME_Power_Desired.stages.in_a_position_of_power.description>Je me sens important{PAWN_gender ? : e}, et tout le monde m'admire.</VME_Power_Desired.stages.in_a_position_of_power.description>
 
   <!-- EN: i am important -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
-  <VME_Power_Preferred.stages.i_am_important.label>je suis important</VME_Power_Preferred.stages.i_am_important.label>
+  <VME_Power_Preferred.stages.i_am_important.label>je suis important{PAWN_gender ? : e}</VME_Power_Preferred.stages.i_am_important.label>
 
   <!-- EN: I feel reasonably important. -->
   <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
-  <VME_Power_Preferred.stages.i_am_important.description>Je me sens assez important.</VME_Power_Preferred.stages.i_am_important.description>
+  <VME_Power_Preferred.stages.i_am_important.description>Je me sens assez important{PAWN_gender ? : e}.</VME_Power_Preferred.stages.i_am_important.description>
 
 </LanguageData>

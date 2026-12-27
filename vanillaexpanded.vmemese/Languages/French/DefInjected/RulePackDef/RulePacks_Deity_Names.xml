@@ -135,7 +135,7 @@
     <li>r_deityType-&gt;Calamité de [concept]</li>
     <li>r_deityType-&gt;L'incompréhensible au cœur de [concept]</li>
     <li>r_deityType-&gt;Le bruit au centre de [concept]</li>
-    <li>r_deityType-&gt;[concept2] venu de [concept3]</li>
+    <li>r_deityType-&gt;[concept2] du fond de [concept3]</li>
     <li>concept-&gt;tout</li>
     <li>concept-&gt;toute chose</li>
     <li>concept-&gt;l'Univers</li>
@@ -153,7 +153,7 @@
     <li>concept2-&gt;La folie</li>
     <li>concept2-&gt;La démence</li>
     <li>concept3-&gt;l'espace</li>
-    <li>concept3-&gt;les profondeurs</li>
+    <li>concept3-&gt;les abysses</li>
     <li>concept3-&gt;l'abîme chthonien</li>
     <li>concept3-&gt;l'Hadès</li>
     <li>concept3-&gt;nos cauchemars</li>
@@ -302,18 +302,18 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [businessname] [businesstype] [NamePerson] [maybe_adjective] [Animal] [Letter] [PersonAlly] [AdjectiveFriendly] [AdjectiveBadass] [PersonFamily] [NaturalObject] [TreeType] [Vegetable] [Direction] [Color] -->
   <VME_DietyTypeMakerCorporate.rulePack.rulesStrings>
-    <li>r_deityType(p=4)-&gt;[businessname] [businesstype]</li>
-    <li>r_deityType-&gt;[NamePerson] [businesstype]</li>
-    <li>r_deityType-&gt;[maybe_adjective] [Animal] [businesstype]</li>
-    <li>r_deityType-&gt;[Letter][Letter] [businesstype]</li>
-    <li>r_deityType(p=0.5)-&gt;[PersonAlly] [businesstype]</li>
-    <li>r_deityType(p=0.5)-&gt;[AdjectiveFriendly] [businesstype]</li>
-    <li>r_deityType(p=0.5)-&gt;[AdjectiveBadass] [businesstype]</li>
-    <li>r_deityType(p=0.3)-&gt;[PersonFamily] [businesstype]</li>
-    <li>r_deityType(p=0.3)-&gt;[maybe_adjective] [NaturalObject] [businesstype]</li>
-    <li>r_deityType(p=0.2)-&gt;[maybe_adjective] [TreeType] [businesstype]</li>
-    <li>r_deityType(p=0.2)-&gt;[maybe_adjective] [Vegetable] [businesstype]</li>
-    <li>r_deityType(p=0.2)-&gt;[Direction] [businesstype]</li>
+    <li>r_deityType(p=4)-&gt;[BusinessTypeAny_def] [businessname]</li>
+    <li>r_deityType-&gt;[BusinessTypeAny_def] de [NamePerson]</li>
+    <li>r_deityType-&gt;[BusinessTypeAny_def] {replace: de le [Animal]; "de le a"-"de l'a"; "de le é"-"de l'é"; "de le e"-"de l'e"; "de le i"-"de l'i"; "de le o"-"de l'o"; "de le "-"du "} [maybe_adjective]</li>
+    <li>r_deityType-&gt;[BusinessTypeAny_def] [Letter][Letter]</li>
+    <li>r_deityType(p=0.5)-&gt;[BusinessTypeAny_def] {replace: de le [PersonAlly]; "de le a"-"de l'a"; "de le é"-"de l'é"; "de le e"-"de l'e"; "de le i"-"de l'i"; "de le o"-"de l'o"; "de le "-"du "}</li>
+    <li>r_deityType(p=0.5)-&gt;le [BusinessType_Cap] [AdjectiveFriendly]</li>
+    <li>r_deityType(p=0.5)-&gt;le [BusinessType_Cap] [AdjectiveBadass]</li>
+    <li>r_deityType(p=0.3)-&gt;[BusinessTypeAny_def] {replace: de le [PersonFamily]; "de le a"-"de l'a"; "de le é"-"de l'é"; "de le e"-"de l'e"; "de le i"-"de l'i"; "de le o"-"de l'o"; "de le "-"du "}</li>
+    <li>r_deityType(p=0.3)-&gt;[BusinessTypeAny_def] [NaturalObject] [maybe_adjective]</li>
+    <li>r_deityType(p=0.2)-&gt;[BusinessTypeAny_def] [TreeType] [maybe_adjective]</li>
+    <li>r_deityType(p=0.2)-&gt;[BusinessTypeAny_def] [Vegetable] [maybe_adjective]</li>
+    <li>r_deityType(p=0.2)-&gt;le [BusinessType_Cap] [Direction_Masculine]</li>
     <li>maybe_adjective-&gt;</li>
     <li>maybe_adjective-&gt;[Color]</li>
     <li>maybe_adjective-&gt;[AdjectiveFriendly]</li>
