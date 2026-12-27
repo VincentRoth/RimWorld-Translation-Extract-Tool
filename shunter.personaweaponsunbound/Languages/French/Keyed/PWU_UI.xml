@@ -193,7 +193,7 @@
   <PWU_NoTraitsMatchSearch>Aucun trait ne correspond à votre recherche.</PWU_NoTraitsMatchSearch>
 
   <!-- EN: No traits available yet.\n\nEncounter persona weapons via Empire traders, quests, relics, or hostiles\nto unlock their traits for customization. -->
-  <PWU_NoTraitsDiscovered>Aucun trait disponible pour le moment.\n\nRencontrez des armes intelligentes auprès des marchands de l'empire brisé, lors de quêtes, sous forme de reliques ou aux mains d'hostiles\npour débloquer leurs traits et pouvoir les appliquer.</PWU_NoTraitsDiscovered>
+  <PWU_NoTraitsDiscovered>Aucun trait disponible pour le moment.\n\nRencontrez des armes conscientes auprès des marchands de l'empire brisé, lors de quêtes, sous forme de reliques ou aux mains d'hostiles\npour débloquer leurs traits et pouvoir les appliquer.</PWU_NoTraitsDiscovered>
 
   <!-- EN: All available traits for this weapon are negative. Disable "Hide negative traits" below to view them. -->
   <PWU_NoTraitsAfterHideNegative>Tous les traits disponibles pour cette arme sont négatifs. Désactivez « Masquer les traits négatifs » ci-dessous pour les afficher.</PWU_NoTraitsAfterHideNegative>
@@ -366,7 +366,7 @@
 
   <!-- EN: Persona Weapons Unbound -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <PWU_SettingsCategory>Armes intelligentes libérées</PWU_SettingsCategory>
+  <PWU_SettingsCategory>Armes conscientes libérées</PWU_SettingsCategory>
 
   <!-- EN: Progression -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
@@ -474,7 +474,7 @@
 
   <!-- EN: Advanced components charged to wipe a persona weapon's bond, returning it to bond-on-next-equip. -->
   <!-- Contexte: Description / infobulle -->
-  <PWU_WipeBondingComponentCostDesc>Composants avancés facturés pour effacer le lien d'une arme intelligente, ce qui la fait se lier de nouveau au prochain porteur qui l'équipe.</PWU_WipeBondingComponentCostDesc>
+  <PWU_WipeBondingComponentCostDesc>Composants avancés facturés pour effacer le lien d'une arme consciente, ce qui la fait se lier de nouveau au prochain porteur qui l'équipe.</PWU_WipeBondingComponentCostDesc>
 
   <!-- EN: Kill tracker wipe component cost: {0} -->
   <!-- Conserver tels quels : {0} -->
@@ -482,7 +482,7 @@
 
   <!-- EN: Advanced components charged to wipe a persona weapon's kill memory. -->
   <!-- Contexte: Description / infobulle -->
-  <PWU_WipeKillTrackerComponentCostDesc>Composants avancés facturés pour effacer la mémoire des victimes d'une arme intelligente.</PWU_WipeKillTrackerComponentCostDesc>
+  <PWU_WipeKillTrackerComponentCostDesc>Composants avancés facturés pour effacer la mémoire des victimes d'une arme consciente.</PWU_WipeKillTrackerComponentCostDesc>
 
   <!-- EN: Minimum weapon quality: {0} -->
   <!-- Conserver tels quels : {0} -->
@@ -533,7 +533,7 @@
 
   <!-- EN: Any pawn can customize persona weapons. -->
   <!-- Contexte: Description / infobulle -->
-  <PWU_SkillCheckSubjectNoneDesc>N'importe quel personnage peut personnaliser des armes intelligentes.</PWU_SkillCheckSubjectNoneDesc>
+  <PWU_SkillCheckSubjectNoneDesc>N'importe quel personnage peut personnaliser des armes conscientes.</PWU_SkillCheckSubjectNoneDesc>
 
   <!-- EN: The pawn doing the customization -->
   <PWU_SkillCheckSubjectPawn>Le personnage qui effectue la personnalisation</PWU_SkillCheckSubjectPawn>
@@ -676,14 +676,14 @@
 
   <!-- EN: Allow weapons to convert between base and persona defs during customization. When disabled, only already-persona weapons can be customized, and removing all traits keeps the weapon as a zero-trait persona weapon instead of reverting to its base weapon. -->
   <!-- Contexte: Description / infobulle -->
-  <PWU_AllowDefConversionDesc>Autorise les armes à passer de leur def de base à leur def intelligente, et inversement, pendant la personnalisation. Désactivé, seules les armes déjà intelligentes peuvent être personnalisées, et retirer tous les traits conserve l'arme comme arme intelligente sans aucun trait au lieu de la ramener à son arme de base.</PWU_AllowDefConversionDesc>
+  <PWU_AllowDefConversionDesc>Autorise les armes à passer de leur def de base à leur def consciente, et inversement, pendant la personnalisation. Désactivé, seules les armes déjà conscientes peuvent être personnalisées, et retirer tous les traits conserve l'arme comme arme consciente sans aucun trait au lieu de la ramener à son arme de base.</PWU_AllowDefConversionDesc>
 
   <!-- EN: Enforce trait count limit -->
   <PWU_EnforceMaxTraitLimit>Appliquer la limite du nombre de traits</PWU_EnforceMaxTraitLimit>
 
   <!-- EN: Vanilla persona weapons generate with no more than two traits. Enable this to enforce the same limit during customization. Disable to allow any number of traits (other rules such as exclusion restrictions still apply). -->
   <!-- Contexte: Description / infobulle -->
-  <PWU_EnforceMaxTraitLimitDesc>Les armes intelligentes du jeu de base ne sont générées qu'avec deux traits au maximum. Activez ceci pour appliquer la même limite lors de la personnalisation. Désactivez pour autoriser n'importe quel nombre de traits (les autres règles, comme les restrictions d'exclusion, s'appliquent toujours).</PWU_EnforceMaxTraitLimitDesc>
+  <PWU_EnforceMaxTraitLimitDesc>Les armes conscientes du jeu de base ne sont générées qu'avec deux traits au maximum. Activez ceci pour appliquer la même limite lors de la personnalisation. Désactivez pour autoriser n'importe quel nombre de traits (les autres règles, comme les restrictions d'exclusion, s'appliquent toujours).</PWU_EnforceMaxTraitLimitDesc>
 
   <!-- EN: Enforce sole-trait restrictions -->
   <PWU_EnforceSoleTrait>Appliquer les restrictions de trait unique</PWU_EnforceSoleTrait>
@@ -697,7 +697,7 @@
 
   <!-- EN: A lightweight progression system: when enabled, the customization dialog only offers traits found on persona weapons the colony has seen: unfogged and unsealed on a loaded map, or carried in a player-faction caravan. Weapons carried by hostiles count too, but their traits stay disabled until the weapon is captured. No persistent state is added to saves; toggling this off restores the full trait list immediately. -->
   <!-- Contexte: Description / infobulle -->
-  <PWU_RestrictTraitsToDiscoveredDesc>Un système de progression léger : activé, la fenêtre de personnalisation ne propose que les traits trouvés sur des armes intelligentes que la colonie a vues, c'est-à-dire dévoilées et descellées sur une carte chargée, ou transportées dans une caravane de la faction du joueur. Les armes portées par des hostiles comptent aussi, mais leurs traits restent désactivés jusqu'à la capture de l'arme. Aucun état persistant n'est ajouté aux sauvegardes. Désactiver cette option rétablit immédiatement la liste complète des traits.</PWU_RestrictTraitsToDiscoveredDesc>
+  <PWU_RestrictTraitsToDiscoveredDesc>Un système de progression léger : activé, la fenêtre de personnalisation ne propose que les traits trouvés sur des armes conscientes que la colonie a vues, c'est-à-dire dévoilées et descellées sur une carte chargée, ou transportées dans une caravane de la faction du joueur. Les armes portées par des hostiles comptent aussi, mais leurs traits restent désactivés jusqu'à la capture de l'arme. Aucun état persistant n'est ajouté aux sauvegardes. Désactiver cette option rétablit immédiatement la liste complète des traits.</PWU_RestrictTraitsToDiscoveredDesc>
 
   <!-- EN: Enable ground weapon right-click menu -->
   <PWU_EnableGroundCustomization>Activer le menu contextuel des armes au sol</PWU_EnableGroundCustomization>
@@ -711,7 +711,7 @@
 
   <!-- EN: Add a Texture tab to PWU's customization dialog for editing the composed appearance (grip, blade, and similar parts) of any persona weapon built on Vanilla Expanded Framework's texture composition: the weapons from Vanilla Persona Weapons Expanded, the Archoblade from Vanilla Races Expanded - Archons, and anything else using the same system. Also hides VEF's own separate "Customize" ground float-menu option wherever PWU's own customize option is available, giving you one unified place to edit a persona weapon instead of two competing menu entries. Enabled by default; disable this to keep the separate VEF workflow untouched. -->
   <!-- Contexte: Description / infobulle -->
-  <PWU_IntegrateVpweCustomizationDesc>Ajoute un onglet Texture à la fenêtre de personnalisation de PWU pour modifier l'apparence composée (poignée, lame et pièces similaires) de toute arme intelligente construite sur la composition de textures du Vanilla Expanded Framework : les armes de Vanilla Persona Weapons Expanded, l'Archoblade de Vanilla Races Expanded - Archons, et tout autre contenu utilisant le même système. Masque également l'option « Personnaliser » distincte de VEF dans le menu contextuel au sol partout où l'option de personnalisation de PWU est disponible, ce qui vous donne un seul endroit unifié pour modifier une arme intelligente au lieu de deux entrées de menu concurrentes. Activé par défaut. Désactivez ceci pour laisser le flux VEF distinct intact.</PWU_IntegrateVpweCustomizationDesc>
+  <PWU_IntegrateVpweCustomizationDesc>Ajoute un onglet Texture à la fenêtre de personnalisation de PWU pour modifier l'apparence composée (poignée, lame et pièces similaires) de toute arme consciente construite sur la composition de textures du Vanilla Expanded Framework : les armes de Vanilla Persona Weapons Expanded, l'Archoblade de Vanilla Races Expanded - Archons, et tout autre contenu utilisant le même système. Masque également l'option « Personnaliser » distincte de VEF dans le menu contextuel au sol partout où l'option de personnalisation de PWU est disponible, ce qui vous donne un seul endroit unifié pour modifier une arme consciente au lieu de deux entrées de menu concurrentes. Activé par défaut. Désactivez ceci pour laisser le flux VEF distinct intact.</PWU_IntegrateVpweCustomizationDesc>
 
   <!-- EN: Sequential -->
   <PWU_HaulPlannerSequential>Séquentiel</PWU_HaulPlannerSequential>
