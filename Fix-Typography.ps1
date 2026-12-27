@@ -13,6 +13,7 @@
         first word is an acronym or a symbol;
       - in rule packs (<li>keyword->text</li>) only the part after "->" is changed.
     Left untouched: {symbols}, [symbols], times and ratios (10:30), URLs (://), "?!" runs keep a single space,
+    search prefixes ("c:<=3", "category:[name]", see $searchSyntax),
     mod names ending in "!" listed in $properNames (Aquariums!, Biomes!).
     Files are rewritten only when something changed, in UTF-8 with BOM.
 
@@ -44,9 +45,11 @@ $rq = [string][char]0x00BB   # closing French quote
 $mark = [string][char]0xE000
 $properNames = @('Aquariums!', 'Biomes!', 'Achtung!', 'Finish It!', 'Open The Windows!')
 $properNamesPattern = ($properNames | ForEach-Object { [regex]::Escape($_.TrimEnd('!')) + '[   ]?!' }) -join '|'
+# Search prefixes typed as is by the player (Gene Ledger: "c:<=3", "category:[name]"), a spelled-out "&amp;" and the "/!\" warning sign.
+$searchSyntax = '\b(?:category|mod|xeno|c|m|a):(?=[<>=\d\[])|&(?:amp|lt|gt);|/!\\'
 function Protect([string]$s, [System.Collections.Generic.List[string]]$tokens) {
     $s = [regex]::Replace($s, $properNamesPattern, { param($m) return ($m.Value -replace '[   ]!$', '!') })
-    return [regex]::Replace($s, ('\{[^{}]*\}|\[[^\[\]]*\]|https?://\S+|' + $properNamesPattern), {
+    return [regex]::Replace($s, ($searchSyntax + '|\{[^{}]*\}|\[[^\[\]]*\]|https?://\S+|' + $properNamesPattern), {
         param($m) $tokens.Add($m.Value); return $mark + ($tokens.Count - 1) + $mark
     })
 }
