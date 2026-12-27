@@ -116,8 +116,8 @@
   <AM_JewishDescription.rules.rulesStrings>
     <li>lesson(priority=-1)-&gt;stuff happens</li>
     <li>r_pattern-&gt;« [r_jewishlessonIntro] [r_lesson]. [r_lessonReinforcement] [r_jewlessonReinforcement] »\n\n  - [lessonAttribution]</li>
-    <li>lessonAttribution-&gt;[revision] {replace: de [book]; "de le "-"du "} par [founder_nameFull]</li>
-    <li>lessonAttribution-&gt;[revision] {replace: de [book]; "de le "-"du "} par [founder_nameFull], [edition]</li>
+    <li>lessonAttribution-&gt;[revision] {replace: de [book]; "de les "-"des "; "de le "-"du "} par [founder_nameFull]</li>
+    <li>lessonAttribution-&gt;[revision] {replace: de [book]; "de les "-"des "; "de le "-"du "} par [founder_nameFull], [edition]</li>
     <li>revision-&gt;Révision</li>
     <li>revision-&gt;Amendement</li>
     <li>revision-&gt;Édition</li>
@@ -281,7 +281,7 @@
     <li>revision-&gt;Méditation</li>
     <li>book-&gt;le Guru Granth Sahib</li>
     <li>book-&gt;le Sarbloh Granth</li>
-    <li>book-&gt;le Adi Sri Granth Sahib</li>
+    <li>book-&gt;l'Adi Sri Granth Sahib</li>
     <li>book-&gt;le Dasam Granth</li>
     <li>edition-&gt;2e édition</li>
     <li>edition-&gt;13e édition</li>
@@ -465,7 +465,7 @@
     <li>concept-&gt;le pillage</li>
     <li>concept-&gt;le vol des faibles</li>
     <li>concept-&gt;les raids</li>
-    <li>concept-&gt;la planche</li>
+    <li>concept-&gt;le supplice de la planche</li>
     <li>concept-&gt;le scorbut</li>
     <li>concept-&gt;les Chroniques de laiton</li>
     <li>corsairlessonIntro-&gt;« Piller, gueuler et trancher, v'là comment qu'on navigue ! Qu'elle soit toujours briquée et gréée. » Notre capitaine nous a appris que</li>
@@ -494,7 +494,7 @@
   <AM_NeolithicDescription.rules.rulesStrings>
     <li>lesson(priority=-1)-&gt;stuff happens</li>
     <li>r_pattern-&gt;« [r_neolithiclessonIntro] [r_lesson]. [r_lessonReinforcement] »</li>
-    <li>neolithiclessonIntro-&gt;Blottis en grelottant autour d'un maigre feu de camp, notre cher chaman nous a appris que</li>
+    <li>neolithiclessonIntro-&gt;Alors que nous grelottions, blottis autour d'un maigre feu de camp, notre cher chaman nous a appris que</li>
     <li>neolithiclessonIntro-&gt;Nous chassions le ver mammouth depuis des jours, la pointe de nos lances luisante du poison fraîchement appliqué. Le chef nous pressait, en nous rappelant que</li>
     <li>neolithiclessonIntro-&gt;Toute la paroi de la grotte racontait l'histoire de notre peuple. La discorde nous a appris une chose :</li>
     <li>neolithiclessonIntro-&gt;L'ambition insensée et l'insouciance de ceux qui nous ont précédés nous ont fait comprendre que</li>

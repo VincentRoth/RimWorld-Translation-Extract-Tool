@@ -35,12 +35,12 @@
   <!-- Conserver tels quels : [INITIATOR_nameDef] [spokeof] [speechtopic] [AdjectiveWater] [WaterSource] [WaterSymbol] [IDEO_name] -->
   <AM_Speech_Baptism.logRulesInitiator.rulesStrings>
     <li>r_logentry-&gt;[INITIATOR_nameDef] {replace: [spokeof] [speechtopic]; "de le "-"du "}.</li>
-    <li>speechtopic-&gt;le pouvoir [AdjectiveWater] d'une [WaterSource]</li>
-    <li>speechtopic-&gt;la façon dont une [WaterSource] représente un renouveau [AdjectiveWater]</li>
+    <li>speechtopic-&gt;la force [AdjectiveWater] d'une [WaterSource]</li>
+    <li>speechtopic-&gt;la façon dont une [WaterSource] représente une renaissance [AdjectiveWater]</li>
     <li>speechtopic-&gt;une [WaterSymbol] comme symbole de pureté et de vie</li>
     <li>speechtopic-&gt;la façon dont une [WaterSymbol] nous unit par des rituels partagés</li>
     <li>speechtopic-&gt;la façon dont une [WaterSource] [AdjectiveWater] apporte l'équilibre à tous</li>
-    <li>speechtopic-&gt;la paix qu'apporte le cours [AdjectiveWater] d'une [WaterSource]</li>
+    <li>speechtopic-&gt;la paix qu'apporte l'eau [AdjectiveWater] d'une [WaterSource]</li>
     <li>speechtopic-&gt;le pouvoir purificateur d'une [WaterSource] [AdjectiveWater]</li>
     <li>speechtopic-&gt;une [WaterSymbol], rappel du cycle éternel de la vie</li>
     <li>speechtopic(p=0.25)-&gt;l'engagement envers les idéaux de [IDEO_name]</li>
@@ -92,7 +92,7 @@
   <!-- Conserver tels quels : [INITIATOR_nameDef] [spokeof] [speechtopic] [AdjectivePain] [PainSymbol] [IDEO_name] -->
   <AM_Speech_Flagellation.logRulesInitiator.rulesStrings>
     <li>r_logentry-&gt;[INITIATOR_nameDef] {replace: [spokeof] [speechtopic]; "de le "-"du "}.</li>
-    <li>speechtopic-&gt;le pouvoir [AdjectivePain] de la souffrance</li>
+    <li>speechtopic-&gt;la force [AdjectivePain] de la souffrance</li>
     <li>speechtopic-&gt;la façon dont la douleur arrache la faiblesse de la chair</li>
     <li>speechtopic-&gt;la [PainSymbol], symbole de force et de dévotion</li>
     <li>speechtopic-&gt;la façon dont la souffrance révèle la vérité cachée sous le confort</li>
