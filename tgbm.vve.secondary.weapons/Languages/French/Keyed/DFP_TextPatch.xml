@@ -73,10 +73,6 @@
   <!-- Contexte: VehicleTurretDef Paladin_MainTurret (label, ex. Paladin_MainTurret.fireModes.2.label) : index variable selon les mods (élément ajouté par patch ou après un élément conditionnel) -->
   <DFP_TP_34b43e_b426356fff>Auto</DFP_TP_34b43e_b426356fff>
 
-  <!-- EN: Single -->
-  <!-- Contexte: VehicleTurretDef Prowler_MiniTurret (label, ex. Prowler_MiniTurret.fireModes.0.label) : index variable selon les mods (élément ajouté par patch ou après un élément conditionnel) -->
-  <DFP_TP_849f21_ed485079a8>Coup par coup</DFP_TP_849f21_ed485079a8>
-
   <!-- EN: Burst -->
   <!-- Contexte: VehicleTurretDef Prowler_MiniTurret (label, ex. Prowler_MiniTurret.fireModes.1.label) : index variable selon les mods (élément ajouté par patch ou après un élément conditionnel) -->
   <DFP_TP_849f21_e6d0097836>Rafale</DFP_TP_849f21_e6d0097836>
@@ -262,6 +258,14 @@
   <!-- Contexte: UpgradeTreeDef SEX_T3_LAV_UpgradeTree (description, ex. SEX_T3_LAV_UpgradeTree.nodes.13.description) : index variable selon les mods (élément ajouté par patch ou après un élément conditionnel) -->
   <DFP_TP_1f3590_05f742247e>Tire des grenades explosives au lieu des grenades fumigènes. Se recharge avec du chemfuel.</DFP_TP_1f3590_05f742247e>
 
+  <!-- EN: Burst -->
+  <!-- Contexte: VehicleTurretDef TGBM_BunsenLauncherCopy (label, ex. TGBM_BunsenLauncherCopy.fireModes.0.label) : index variable selon les mods (élément ajouté par patch ou après un élément conditionnel) -->
+  <DFP_TP_cb9175_e6d0097836>Rafale</DFP_TP_cb9175_e6d0097836>
+
+  <!-- EN: Auto -->
+  <!-- Contexte: VehicleTurretDef TGBM_BunsenLauncherCopy (label, ex. TGBM_BunsenLauncherCopy.fireModes.1.label) : index variable selon les mods (élément ajouté par patch ou après un élément conditionnel) -->
+  <DFP_TP_cb9175_b426356fff>Auto</DFP_TP_cb9175_b426356fff>
+
   <!-- EN: PKM machine gun -->
   <!-- Contexte: UpgradeTreeDef VVE_Mule_UpgradeTree (label, ex. VVE_Mule_UpgradeTree.nodes.15.label) : index variable selon les mods (élément ajouté par patch ou après un élément conditionnel) -->
   <DFP_TP_13817d_4770a9695e>Mitrailleuse PKM</DFP_TP_13817d_4770a9695e>
@@ -306,5 +310,7 @@
   <!-- Contexte: UpgradeTreeDef VVE_Mule_UpgradeTree (description, ex. VVE_Mule_UpgradeTree.nodes.19.description) : index variable selon les mods (élément ajouté par patch ou après un élément conditionnel) -->
   <!-- Conserver tels quels : <color=#bb8f04> </color> -->
   <DFP_TP_13817d_761aad2b22>Fixe un canon sans recul sur le plateau.\n\nIncompatible avec la bâche du plateau. Utilisé depuis la place du passager 2.\n\n&lt;color=#bb8f04&gt;Capacité de chargement :&lt;/color&gt; -60 kg\n&lt;color=#bb8f04&gt;Munitions :&lt;/color&gt; roquettes SPG-9</DFP_TP_13817d_761aad2b22>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DFP_TP_849f21_ed485079a8>Coup par coup</DFP_TP_849f21_ed485079a8> EN: Single -->
 
 </LanguageData>

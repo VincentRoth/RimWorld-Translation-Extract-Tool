@@ -3,7 +3,7 @@
   <!-- Généré par TranslationExtractTool (DottedDefs) : clés Keyed des menus XML Extensions dont le defName contient un point. -->
   <Operation Class="PatchOperationAdd">
     <success>Always</success>
-    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;mute_vpesensitivity&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;This often controls how many times something hits (e.g. Meteor Shower) or the duration\nOnly certain abilities scale based on power&quot;][not(tKeyTip)]</xpath>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;mute_vpesensitivity&quot;]/descendant-or-self::*[normalize-space(tooltip)=concat(&quot;This often controls how many times something hits (e.g. Meteor Shower) or the duration\&quot;, &quot;nOnly certain abilities scale based on power&quot;)][not(tKeyTip)]</xpath>
     <value><tKeyTip>DFP_XE_fe0ffc_1ce778b175</tKeyTip></value>
   </Operation>
   <Operation Class="PatchOperationAdd">
@@ -33,7 +33,7 @@
   </Operation>
   <Operation Class="PatchOperationAdd">
     <success>Always</success>
-    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;mute_vpesensitivity&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;Increases neural heat gain based on Psychic Sensitivity\nAdditive scaling does not apply to heat gain factor&quot;][not(tKeyTip)]</xpath>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;mute_vpesensitivity&quot;]/descendant-or-self::*[normalize-space(tooltip)=concat(&quot;Increases neural heat gain based on Psychic Sensitivity\&quot;, &quot;nAdditive scaling does not apply to heat gain factor&quot;)][not(tKeyTip)]</xpath>
     <value><tKeyTip>DFP_XE_fe0ffc_39b0f95e75</tKeyTip></value>
   </Operation>
   <Operation Class="PatchOperationAdd">
@@ -43,7 +43,7 @@
   </Operation>
   <Operation Class="PatchOperationAdd">
     <success>Always</success>
-    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;mute_vpesensitivity&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;The configured amount is added instead of multiplied, this allows more gradual scaling.\n\ne.g. 300% Psychic Sensitivity, psycast with range of 30, factor setting of 0.75\n\nOff: 30 * 3 * 0.75 = 67.5\nOn: 30 + (3 * 0.75) = 32.25&quot;][not(tKeyTip)]</xpath>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;mute_vpesensitivity&quot;]/descendant-or-self::*[normalize-space(tooltip)=concat(&quot;The configured amount is added instead of multiplied, this allows more gradual scaling.\&quot;, &quot;n\&quot;, &quot;ne.g. 300% Psychic Sensitivity, psycast with range of 30, factor setting of 0.75\&quot;, &quot;n\&quot;, &quot;nOff: 30 * 3 * 0.75 = 67.5\&quot;, &quot;nOn: 30 + (3 * 0.75) = 32.25&quot;)][not(tKeyTip)]</xpath>
     <value><tKeyTip>DFP_XE_fe0ffc_87df95e6af</tKeyTip></value>
   </Operation>
   <Operation Class="PatchOperationAdd">

@@ -13,7 +13,7 @@
   </Operation>
   <Operation Class="PatchOperationAdd">
     <success>Always</success>
-    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;Victor.WallsAreSolid.Settings&quot;]/descendant-or-self::*[normalize-space(text)=&quot;Damage values against buildings will be multiplied by these factors: \nSolid means impassable structures, typically walls.&quot;][not(tKey)]</xpath>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;Victor.WallsAreSolid.Settings&quot;]/descendant-or-self::*[normalize-space(text)=concat(&quot;Damage values against buildings will be multiplied by these factors: \&quot;, &quot;nSolid means impassable structures, typically walls.&quot;)][not(tKey)]</xpath>
     <value><tKey>DFP_XE_ca8723_cc3e21bd6f</tKey></value>
   </Operation>
   <Operation Class="PatchOperationAdd">
