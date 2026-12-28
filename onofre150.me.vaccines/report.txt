@@ -1,14 +1,19 @@
 ﻿Mod : Medical Expansion - Vaccines [onofre150.me.vaccines]  — version jeu 1.7
-Entrées defs : 2350, Keyed : 47
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Ushankas Biological Warfare, More Archotech Garbage (Continued), Adaptive Storage Framework
-Note : Defs du mod : 2350 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 1517 entrées en plus du mod seul
+Entrées defs : 2414, Keyed : 47
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Ushankas Biological Warfare, More Archotech Garbage (Continued), Cybranian - Diseases+, Adaptive Storage Framework
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 1
+Note :   touché : Vanilla Ranching Expanded [vanillaexpanded.ranching] (1 def(s), xpath : Caravan_Outlander_Exotic)
+Note : Defs du mod : 2414 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 1581 entrées en plus du mod seul
+Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 3
+Note : Variante « avec Ushankas Biological Warfare (ushanka.biologicalwarfare) » : 3 clés au texte différent, 0 propres à cette variante -> Variantes\ushanka.biologicalwarfare
+Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-   903  RecipeDef
-   694  ThingDef
-   650  HediffDef
+   939  RecipeDef
+   714  ThingDef
+   658  HediffDef
     38  ThoughtDef
     31  ResearchProjectDef
     10  PreceptDef
@@ -24,14 +29,18 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 == Types de def introuvables (DLL absente ?) ==
   SaveOurShip2.ArchoGiftDef (mod zal.morearchotechgarbage) : type introuvable, repli sur les champs usuels
   PipeSystem.ProcessDef (mod zal.morearchotechgarbage) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
+  AlphaMemes.RanchAnimalsDef (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
+  GeneticRim.ExtractableAnimalsList (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
-     126  HediffCompProperties_VaccineEffect.linkedDiseaseDefName
+     128  HediffCompProperties_VaccineEffect.linkedDiseaseDefName
       15  HediffCompProperties_ArchoTrojanWatcher.hostileHediffDefName
-       9  IngestionOutcomeDoer_MechaniteJailbreak.hostileHediffDefName
+      14  VaccineTarget.linkedDiseaseDefName
+      11  IngestionOutcomeDoer_MechaniteJailbreak.hostileHediffDefName
        7  HediffCompProperties_StabilizerTrigger.hostileHediffDefName
        7  HediffCompProperties_StabilizerProgression.hostileHediffDefName
-       6  VaccineTarget.linkedDiseaseDefName
        4  HediffCompProperties_ArchoTrojanWatcher.activationLetterLabelKey
        4  HediffCompProperties_ArchoTrojanWatcher.activationLetterDescKey
        2  MainButtonDef.iconPath

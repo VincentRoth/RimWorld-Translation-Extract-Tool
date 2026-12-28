@@ -1,22 +1,23 @@
 ﻿Mod : The Dead Man's Switch [aoba.deadmanswitch.core]  — version jeu 1.7
-Entrées defs : 4439, Keyed : 358
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Combat Extended, Vanilla Races Expanded - Android, Vanilla Factions Expanded - Pirates, Ancient urban ruins, The Dead Man's Switch - AncientCorps, The Dead Man's Switch - Expedition, Fortification - Ballistic, Hegemony - Faction Territories and Vassalage 2, Cinders of the Embergarden, The Dead Man's Switch - MobileDragoon, Vanilla Psycasts Expanded, Fortification Industrial - Citadel, Elite Bionics Framework, Fortification Industrial -Nuclear Dawn, Fortifications - Industrial, Vanilla Weapons Expanded - Heavy Weapons, Fortification Industrial - Frontier, Combat Extended Armory, Hospitality (Continued), Combat Extended Guns
+Entrées defs : 4446, Keyed : 358
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Combat Extended, Vanilla Races Expanded - Android, Vanilla Factions Expanded - Pirates, Ancient urban ruins, The Dead Man's Switch - AncientCorps, The Dead Man's Switch - Expedition, Fortification - Ballistic, Hegemony - Faction Territories and Vassalage 2, Cinders of the Embergarden, The Dead Man's Switch - MobileDragoon, Vanilla Psycasts Expanded, Muzzle Flash, Fortification Industrial - Citadel, Elite Bionics Framework, Wolfein Race, Fortification Industrial -Nuclear Dawn, Fortifications - Industrial, Vanilla Weapons Expanded - Heavy Weapons, Fortification Industrial - Frontier, [FSF] Complex Jobs, Combat Extended Armory, Hospitality (Continued), Combat Extended Guns
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 10
-Note :   touché : Vanilla Factions Expanded - Settlers [oskarpotocki.vanillafactionsexpanded.settlersmodule] (2 def(s), xpath : VFES_DD)
 Note :   touché : Vanilla Weapons Expanded [vanillaexpanded.vwe] (2 def(s), xpath : VWE_SmokeGrenade)
 Note :   touché : Vanilla Factions Expanded - Insectoids 2 [oskarpotocki.vfe.insectoid2] (2 def(s), xpath : VFEI_EmpressEvil)
+Note :   touché : Vanilla Factions Expanded - Settlers [oskarpotocki.vanillafactionsexpanded.settlersmodule] (2 def(s), xpath : VFES_DD)
+Note :   touché : Vanilla Factions Expanded - Empire [oskarpotocki.vfe.empire] (1 def(s), xpath : VFEE_AriadneArchduchess)
 Note :   touché : Vanilla Storytellers Expanded - Perry Persistent [vse.perrypersistent] (1 def(s), xpath : VSE_PerryPersistent)
 Note :   touché : Vanilla Weapons Expanded - Non-Lethal [vanillaexpanded.vwenl] (1 def(s), xpath : VWE_TearGasGrenade)
 Note :   touché : Vanilla Weapons Expanded - Tribal [vanillaexpanded.vwetb] (1 def(s), xpath : VWE_Weapon_FireBomb)
 Note :   touché : Vanilla Factions Expanded - Classical [oskarpotocki.vfe.classical] (1 def(s), xpath : VFEC_NeronNeolithic)
 Note :   touché : Vanilla Factions Expanded - Medieval 2 [oskarpotocki.vfe.medieval2] (1 def(s), xpath : VFEM_MaynardMedieval)
-Note :   touché : Vanilla Factions Expanded - Empire [oskarpotocki.vfe.empire] (1 def(s), xpath : VFEE_AriadneArchduchess)
 Note :   touché : Vanilla Factions Expanded - Deserters [oskarpotocki.vfe.deserters] (1 def(s), xpath : VFED_Damocles)
-Note : Defs du mod : 4166 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 49
+Note : Defs du mod : 4173 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 49
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 275 entrées en plus du mod seul
 Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 4
 Note : Clés présentes dans plusieurs variantes : 4 (ex. ThingDef/DMS_Mech_Pioneer.description : ceteam.combatextended, ceteam.combatextendedarmory, ceteam.combatextendedguns)
 Note : Variante « avec Combat Extended (ceteam.combatextended) » : 4 clés au texte différent, 0 propres à cette variante -> Variantes\ceteam.combatextended
+Note : Variante « avec [FSF] Complex Jobs (frozensnowfox.complexjobs) » : 2 clés au texte différent, 0 propres à cette variante -> Variantes\frozensnowfox.complexjobs
 Note : Variante « avec Combat Extended Armory (ceteam.combatextendedarmory) » : 4 clés au texte différent, 0 propres à cette variante -> Variantes\ceteam.combatextendedarmory
 Note : Variante « avec Combat Extended Guns (ceteam.combatextendedguns) » : 4 clés au texte différent, 0 propres à cette variante -> Variantes\ceteam.combatextendedguns
 Note :   aucune clé modifiée sur les defs des mods touchés
@@ -25,15 +26,15 @@ Note : Textes du XML remplacés par ceux de la traduction anglaise du mod (le je
 Note : Defs de la traduction anglaise du mod introuvables (retirées du mod, clés ignorées) : 4 : AmmoSetDef/AmmoSet_SurvivalRifle_UB, PawnKindDef/DMS_Machine_VerlingBird_LAWS, ThingDef/DMS_Fragment_Flame, ThingDef/DMS_Fragment_Prometheum
 Note : Clés de la traduction anglaise du mod sur un champ absent de la classe de la def (clés ignorées) : 1
 Note : Clés de la traduction anglaise du mod dont l'élément de liste n'existe plus dans la def (clés ignorées) : 4
-Note : Éléments de liste sans handle ajoutés par patch, textes plus profonds non convertis (index instable) : 4 (ex. DMS_HumanlikeMech.thinkRoot.subNodes.7.subNodes.0.subNodes.2.subNodes.5.subNodes.1.subNodes.0.reportStringOverride)
+Note : Éléments de liste sans handle ajoutés par patch, textes plus profonds non convertis (index instable) : 4 (ex. DMS_HumanlikeMech.thinkRoot.subNodes.7.subNodes.0.subNodes.2.subNodes.6.subNodes.1.subNodes.0.reportStringOverride)
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-  1518  ThingDef
+  1522  ThingDef
   1086  PawnKindDef
    390  BodyDef
    273  RecipeDef
-   203  HediffDef
+   206  HediffDef
    175  BackstoryDef
    103  ResearchProjectDef
     63  SitePartDef
@@ -93,18 +94,25 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
   Combat Extended/Turret_Renames.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/PawnKinds.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Weapons_Grenades.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Mech_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_RangedNeolithic.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Races_Animal_Temperate.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Races_Mechanoid.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/RangedIndustrial_Biotech.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/RangedMechanoid_Light.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/RangedMechanoid_Medium.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/RangedMechanoid_Turret.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Races_Mechanoids_Light.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Races_Mechanoids_Medium.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Races_Mechanoids_SuperHeavy.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Weapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_RangedHoraxian.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Buildings_Security.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Ranged_Spacer.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Races_Animals_Coastal.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Patch_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Patch_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Mech.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -112,11 +120,18 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/RangedWeapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Patch_Turret.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Advanced_Mechanoid_MiniRifle_Patch.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Advanced_Mechanoid_Patch.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/AlphaAnimals_CE_Patch_Race_Black_Hive.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/AlphaAnimals_CE_Patch_Race_Mammoth_Worm.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/AlphaAnimals_CE_Patch_Race_MegaLouse.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/WeaponsRanged_Forsaken.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/AlphaMechs_PawnKinds.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/AlphaMechs_RangedMechanoid.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/AC_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Patch_AncientArmory_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/CE_Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ThingDefs_AnimaCreatures.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Ant_PawnKindsRaider.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Buildings_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/WeaponsP.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -140,10 +155,14 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/CE_Patches.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/CE_Patch_Leather.xml: PatchOperationadd  xpath=Defs/ThingDef[defName="Leather_Aspero"]/statBases
   Combat Extended/BTP_Patch.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patch_PawnKinds_Beasts.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Races_Beerhybrids.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/BS_MO_Pawnkind.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/ThingDef_Weapon.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/BS_Modern.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/CE_Boomshroom.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/CE_Thrumbungushroom.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CE_Mole.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/CE_FungalStaff.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Patch_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Bori_Explosives.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -163,6 +182,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/Weapons_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/ThingDefs_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Mechanoid.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RangedSpacer.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/ThingDefs_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_CryptoWeapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -170,28 +190,39 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/CursedGuns.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/CyberneticWarfare_Ranged_Industrial.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/CyberneticWarfare_Ranged_Spacer.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/AnimalDefs.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/ThingDefs_RangedWeapon.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Darkest_Void_CE.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Patch_MicroTurret.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Guns_Defs.XML: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapon_Ranged_Venators.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Devilstrand_Animals.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Races_Animal_Dinosauria.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/RangedMechanoid.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/PawnKinds_Mechanoids.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Divine_Order_CE_Grenades.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Divine_Order_CE_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/DoomFactions_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/RangedDD.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Dusk_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Eccentric_Militor_Building.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Eccentric_Militor_Races.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Eccentric_Militor_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/EoD_WeaponsDefs.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/EdoTheme_Weapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/EW_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Spacer.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Auraeyl.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/EFF_Races_patch.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/ThingDefs_Races.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Exotic_Weapons_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Races_Animal_FFGermanShepherd.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Industrial_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Elvish_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Ferrex_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/FilthyOrcInvasion_Orc_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patch_PawnKinds_Lizardfolk.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Patch_PawnKinds_Mino.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/FrontlineAdditionalGunsForBunkers_GA_TRLMGII.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/FrontlineAdditionalGunsForBunkers_HA_TRMMGII.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/FrontlineAdditionalGunsForBunkers_IA_TRHMGII.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -228,11 +259,11 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/GlitterTech_CE_Patch_Weapons_MRG-5Group.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/GlitterTech_CE_Patch_Weapons_OCGroup.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/GlitterTech_CE_Patch_Weapons_OCTurrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  Combat Extended/RangedSpacer.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/DR_Weapon.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/UNSC_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/HighCaliber_CE_Patch_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Hunter_RangedMechanoid.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ImpactCatapult.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/ImpactRanged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/AntipodeWeapon.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Heavy.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -241,8 +272,11 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/Rifles.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Shotguns.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/ThingDefs_Tower.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/PawnKinds_Exile.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/CE_Patch.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Defs_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Dogs.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Skeleton_PawnKind.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/WeaponsRanged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/WeaponRanged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/BritishWeapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -267,30 +301,41 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/RD_LMG.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/RD_Pistols.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/RD_RifleS.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Lemonim_Pawnkind.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/LHaC_CE_Patch_Races_Animal_NEKO.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Wolv_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/BreachCharger.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/CricketCannon.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Demolisherweapon.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/StormCharger.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/DemolisherRaces.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Marty_Extended.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Nomad Scavenger CE Patch Weapon.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Bow.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Cleaver.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Thrown.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Firestorm_M77_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Geth_Weapons_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/PawnKinds_Geth_CE.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/MatterManipulator.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Ammo_&_Apparel_Defs.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_MBT.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_MB2.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_MB3.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/MechanoidMasterBlaster_CE_MPC_TE_Patch.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/PawnKinds_MechanoidsExtraordinaire.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Weapons_Grenades_MechanoidsExtraordinaire.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Guns_MechanoidsExtraordinaire.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/MO_Siege_Ballistas.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/MO_Siege_Scorpio.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/MO_Weapons_Grenades.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/MO_Weapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/MO_CE_Patch_Daer.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/MO_CE_Patch_Direboar.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/MO_CE_Patch_Direwolf.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/MO_CE_Patch_Hyena.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/MO_CE_Patch_Rox.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/MOAA_Patch_WeaponRanged_Arcane.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/ThrownWeapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Gekko50call.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -299,12 +344,14 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/Weapons_Ranged_Unique.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Race_MihoSummon.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/ShipTurrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Misc_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/ThingDefs_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Misstall_HeavyTurretpack.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Misstall_Turretpack.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/MVT_CE_Patch_Buildings_Security.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Hunter_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Mono.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Neclose_PawnKind.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Patch_Cannon_Turret.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Ranged_Dragon.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Outer_Rim_Chiss_Ascendancy_Ranged_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -320,10 +367,15 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/Outer_Rim_Seperatist_Ranged_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Patch_OuterRim_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Eastborn_WeaponsRanged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Oxcet_BodyPatch.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Redburn_WeaponsRanged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Vathun_WeaponsRanged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/PFR_Human_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapon_Plasma.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/PawnKinds_SecuirityForce.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Patch_PawnKinds_Prawn.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/PossessedWeapons_RangedPatch.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/MechKind_CE.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/PWW2_CE_Patch_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/PWW2_CE_Patch_Weapons_Grenades.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/PWW2_CE_Patch_Weapons_Ranged_FR.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -336,11 +388,13 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/ThingDefs_WeaponsRanged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Profaned_Weapons_Melee.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Profaned_Weapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/PawnKinds_PsiTech.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/ThingDefs_Sentry.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/PulsefireTurret_CombatExtendedPatch.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/RH2_DOOM_CE_Patch_LauncherDOOM_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/RH2_DOOM_CE_Patch_RangedDOOM_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/BountyHunters_Gun.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Mechs_Gruppa_Krovi.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Mech_Weapons_Gruppa_Krovi.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Gruppa_Krovi.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/TaskForce141_Apparel.xml: PatchOperationreplace  xpath=Defs/ThingDef[@Name="RHApparel_141HarnessBase"]/equippedStatOffsets
@@ -408,6 +462,10 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/RamboWeaponsPack_shotguns.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/RamboWeaponsPack_sniperrifles.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/RamboWeaponsPack_submachineguns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Extinct_Birdlike.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Extinct_Mammals.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Extinct_Rodentlikes.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/RM_PawnKinds_Mech.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/RM_ARCWeaponry.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/RM_Buildings_Mech.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/RM_Buildings_Security_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -423,16 +481,23 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/Flood_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Sentinel_Laser_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Gnoblins_Grenade.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Races_Animal_NordbergAggressive.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Buildings_Reapers.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Reaper_Pawns.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Weapons_Asari.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Reapers.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Alliance_Pawns.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Mech_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Turrets_and_Misc_ME.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_MEcore.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Drell.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_ME_ExtendedCut.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Pawns_N7.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Weapons_N7.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Elves.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patch_PawnKinds_Hivers.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Pawnkind_Patch.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Patch_PawnKinds_Skellingtons.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Patch_RFDoyle_ArcaneWeapon.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Patch_RFDoyle_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Patch_RF_Arcane_Bows.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -484,6 +549,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/Weapons_Harana_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/SatyrFaun_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/SatyrFaun_Weapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patches_ThingDefs.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Roren.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Roren_Consercrated.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Roren_Old.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -491,17 +557,30 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/Weapons_Roren_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/RoyalArsenal_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Patch_ThingsWeapons_Naga.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Creatures_SOS2.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/PawnKindsDefs_SOS2.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Lion_Weps_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Sergal_Weps.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/SW_RangedArcho.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/7S_Weapon.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Race_Mech.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/CE_Ogre_Race_Pawn.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Solark_PawnKind.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Weapons_Bugs.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CE_Patch_BastRace_All3.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Patches.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/T_Samurai_Spacer_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/T_Samurai_Weapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Giant_PawnKind.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/GiantWeapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Giant_Mammoth.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Joris_Extended.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Animal_Tuffalo.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Vanity_Project_Shiba_Inu_Patch.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Handbomb_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Lead_and_Powder_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Security_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patch_PawnKinds_Thrumkin.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Patch_Things_Thrumkin.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapon_Tox.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/TribalWarrior_Apparel.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -512,9 +591,11 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/ThingDefs_Manned.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Buildings_Security_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Contraband.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Pawnkinds_Mech.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Buildings_Mech.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/VFEM2_ThingDefs_Buldings_Security.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/VFEM2_Weapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/PawnKinds_Mercenaries.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/VFEVRangedWarcasket.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/VWEBFRangedWarcasket.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/VWECRangedWarcasket.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -527,6 +608,17 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/RangedIndustrialGrenades.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/RangedMedieval.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/ThingDefs_AntiAir.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Buildings_Artillery.xml: CombatExtended.Compatibility.VGECompat.PatchOperationMakeVGEBarrelsCompatible
+  Combat Extended/Buildings_Artillery.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Buildings_MechStructures.xml: CombatExtended.Compatibility.VGECompat.PatchOperationMakeVGEBarrelsCompatible
+  Combat Extended/Buildings_MechStructures.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Buildings_Combat_Artillery.xml: CombatExtended.Compatibility.VGECompat.PatchOperationMakeVGEBarrelsCompatible
+  Combat Extended/Buildings_Combat_Artillery.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Buildings_Combat_CompactTurret.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Buildings_Enemy_Artillery.xml: CombatExtended.Compatibility.VGECompat.PatchOperationMakeVGEBarrelsCompatible
+  Combat Extended/Buildings_Enemy_Artillery.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Buildings_Enemy_CompactTurret.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Buildings_Natural.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Turret_Gun.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/VQEC_Things_Sentry.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/VQEC_Things_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -568,6 +660,8 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/GF40K_StubberWeapons_Relic.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/GF40K_Tox_Relic.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Xenn_Weps.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Xenos_Pawns.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Xenoorca_PawnKind.xml: CombatExtended.PatchOperationSettingsConditional
   Ancient urban ruins/InventoryStockGroup.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
   Ancient urban ruins/PatchesReplace.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
   Ancient urban ruins/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -586,7 +680,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Cinders of the Embergarden/Apparel_Various.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/ThingDef[defName="Cinder_Apparel_WorkwearJacket"]
   Cinders of the Embergarden/Apparel_Various.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/ThingDef[defName="Cinder_Apparel_BulletproofEquipment"]
   Cinders of the Embergarden/Buildings_Security.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  Cinders of the Embergarden/TurretWalkerCE.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/ThingDef[defName="Cinder_Mech_WalkerAutoCannon" or defName="Cinder_Mech_WalkerRocket" or defName="Cinder_Mech_WalkerSniper"]
+  Cinders of the Embergarden/TurretWalkerCE.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/ThingDef[defName="Cinder_Mech_WalkerAutoCannon" or defName="Cinder_Mech_WalkerRocket" or defName="Cinder_Mech_WalkerSniper" or defName="Cinder_Mech_WalkerHellfireATGM"]
   Cinders of the Embergarden/TurretWalkerCE.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/ThingDef[@Name="Cinder_MiniTurretWalker"]
   Cinders of the Embergarden/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Cinders of the Embergarden/Weapons_Mech.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -600,17 +694,406 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   The Dead Man's Switch - Expedition/Weapons_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Exosuit Framework/PatchBackCompat.xml: Exosuit.XmlBackCompat
   The Dead Man's Switch - MobileDragoon/ModuleWeapon_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Muzzle Flash/13th.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="HRK_13thVendemiaire"]
+  Muzzle Flash/ACEG.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Ex_FN57_gun"]
+  Muzzle Flash/ACEG.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Ex_M250_gun"]
+  Muzzle Flash/ACEG.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Ex_FNP90_gun"]
+  Muzzle Flash/ACEG.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Ex_M5_gun"]
+  Muzzle Flash/ACEG.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Ex_MG338_gun"]
+  Muzzle Flash/ACEG.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Ex_SRS_gun"]
+  Muzzle Flash/Anomaly.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_HellcatRifle"]
+  Muzzle Flash/CEguns.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_FlintlockPistol"]
+  Muzzle Flash/CEguns.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_FlintlockMusket"]
+  Muzzle Flash/CEguns.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_SWGovernor"]
+  Muzzle Flash/CEguns.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_WinchesterNintyFour"]
+  Muzzle Flash/CEguns.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_USASTwelve"]
+  Muzzle Flash/CEguns.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_FNFAL"]
+  Muzzle Flash/CEguns.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_AKM"]
+  Muzzle Flash/CEguns.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_SVD"]
+  Muzzle Flash/CEguns.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_HecateTwo"]
+  Muzzle Flash/CEguns.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_PTRS"]
+  Muzzle Flash/CEguns.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_MTwoFourNine"]
+  Muzzle Flash/CEguns.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_MSixty"]
+  Muzzle Flash/CEguns.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_RPD"]
+  Muzzle Flash/CEguns.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_PKM"]
+  Muzzle Flash/CEguns.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_MilkorMGL"]
+  Muzzle Flash/CEguns.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_ChargePistol"]
+  Muzzle Flash/CEguns.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_ChargeShotgun"]
+  Muzzle Flash/CEguns.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_ChargeSMG"]
+  Muzzle Flash/CEguns.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_ChargeLMG"]
+  Muzzle Flash/CEguns.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_ChargeSniperRifle"]
+  Muzzle Flash/CEguns.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_ChargeAMR"]
+  Muzzle Flash/CEguns.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_Howitzer"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_M2HB"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_M1919Browning"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_MkNineteenGL"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_PKM"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_SPGNine"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_Vickers"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_TwelvePounder"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_OrganGun"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_FNFiveSeven"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_MTwoFifty"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_PNinety"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_MFive"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_MGThreeThreeEight"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_SRS"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_AKTwelve"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_AK74GL"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_AKSSeventyFourU"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_AmericanOneEighty"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_AVB"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_BAR"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_DPtwentySeven"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_FightLiteMCR"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_BigBoy"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_KSTwentyThree"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_Lewis"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_M1Garand"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_M1903Springfield"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_SigMCX"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_MiniFourteen"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_RPKSixteen"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_SawedOff"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_SKS"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_SRTweintyFive"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_TacFifty"]
+  Muzzle Flash/CE_armory.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_TaurusJudge"]
+  Muzzle Flash/CE_attachment.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_AKMGL"]
+  Muzzle Flash/CE_attachment.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_M16A4GL"]
+  Muzzle Flash/CE_attachment.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_DoubleBadger"]
+  Muzzle Flash/CE_attachment.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_KSG"]
+  Muzzle Flash/CE_attachment.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_LeMatRevolver"]
+  Muzzle Flash/CE_attachment.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_TP_EightyTwo"]
+  Muzzle Flash/CE_attachment.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_Gun_Savage_TwentyFourHundred"]
+  Muzzle Flash/Core.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_Revolver"]
+  Muzzle Flash/Core.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_Autopistol"]
+  Muzzle Flash/Core.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_MachinePistol"]
+  Muzzle Flash/Core.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_BoltActionRifle"]
+  Muzzle Flash/Core.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_PumpShotgun"]
+  Muzzle Flash/Core.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_ChainShotgun"]
+  Muzzle Flash/Core.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_HeavySMG"]
+  Muzzle Flash/Core.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_LMG"]
+  Muzzle Flash/Core.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_AssaultRifle"]
+  Muzzle Flash/Core.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_SniperRifle"]
+  Muzzle Flash/Core.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_Minigun"]
+  Muzzle Flash/Core.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_Needle"]
+  Muzzle Flash/Core.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_MechanoidMinigun"]
+  Muzzle Flash/Core.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_MiniTurret"]
+  Muzzle Flash/Core.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_AutocannonTurret"]
+  Muzzle Flash/Core.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_TurretSniper"]
+  Muzzle Flash/Core.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_RocketswarmLauncher"]
+  Muzzle Flash/Core.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_GrenadeLauncher"]
+  Muzzle Flash/Core.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CE_DisposableRocketLauncher"]
+  Muzzle Flash/Core.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_BlasterTurret"]
+  Muzzle Flash/Core.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_HeavyTurret"]
+  Muzzle Flash/Core.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_MediumTurret"]
+  Muzzle Flash/Core.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_KPV"]
+  Muzzle Flash/Core.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_M240B"]
+  Muzzle Flash/Core.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_AGSThirty"]
+  Muzzle Flash/Core.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_FlakTurret"]
+  Muzzle Flash/Core.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_ChargeBlasterHeavy"]
+  Muzzle Flash/Core.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_ChargeRifle"]
+  Muzzle Flash/Core.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_ChargeLance"]
+  Muzzle Flash/FortificationsCitadel.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="FTC_TwinMG_Gun"]
+  Muzzle Flash/FortificationsCitadel.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="FTC_Autocannon_Gun"]
+  Muzzle Flash/FortificationsCitadel.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="FTC_AntiTank_Gun"]
+  Muzzle Flash/FortificationsCitadel.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="FTC_Batterey_Gun"]
+  Muzzle Flash/FortificationsIndustrial.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="FT_Gun_TurretAA"]
+  Muzzle Flash/FortificationsIndustrial.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="FT_Gun_TurretAT"]
+  Muzzle Flash/FortificationsIndustrial.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="FT_Gun_Autocannon"]
+  Muzzle Flash/Helldivers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RNGun_AR23Liberator_Rifle"]
+  Muzzle Flash/Helldivers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RNGun_AR23ChaosLiberator_Rifle"]
+  Muzzle Flash/Helldivers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RNGun_AR23LiberatorPenetrator_Rifle"]
+  Muzzle Flash/Helldivers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RNGun_AR23ALiberatorCarbine_Rifle"]
+  Muzzle Flash/Helldivers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RNGun_LAS16Sickle_Rifle"]
+  Muzzle Flash/Helldivers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RNGun_M105_Stalwart"]
+  Muzzle Flash/Helldivers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RNGun_MG43_GPMG"]
+  Muzzle Flash/Helldivers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RNGun_MG206_HMG"]
+  Muzzle Flash/Helldivers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RNGun_P2Peacemaker_Pistol"]
+  Muzzle Flash/Helldivers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RNGun_P4Senator_Revolver"]
+  Muzzle Flash/Helldivers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RNGun_LAS58Talon_Revolver"]
+  Muzzle Flash/Helldivers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RNGun_SG225IEBreakerIncendiary_Shotgun"]
+  Muzzle Flash/Helldivers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RNGun_SG8Punisher_Shotgun"]
+  Muzzle Flash/Helldivers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RNGun_SG20Halt_Shotgun"]
+  Muzzle Flash/Helldivers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RNGun_SMG32Reprimand_SMG"]
+  Muzzle Flash/Helldivers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RNGun_SG22Bushwhacker_Shotgun"]
+  Muzzle Flash/Helldivers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RNGun_R63Diligence_DMR"]
+  Muzzle Flash/Helldivers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RNGun_R63CSDiligenceCounterSniper_DMR"]
+  Muzzle Flash/Helldivers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RNGun_APW1_AMR"]
+  Muzzle Flash/Helldivers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RNGun_PLAS1_Scorcher"]
+  Muzzle Flash/Helldivers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RNGun_R36_Eruptor"]
+  Muzzle Flash/Helldivers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RNGun_LAS99_QuasarCannon"]
+  Muzzle Flash/Helldivers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RNGun_RS422_Railgun"]
+  Muzzle Flash/Helldivers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RNGun_GR8_RecoillessRifle"]
+  Muzzle Flash/Helldivers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RNGun_AC8_Autocannon"]
+  Muzzle Flash/Helldivers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RNGun_SEAFG21_GrenadeLauncher"]
+  Muzzle Flash/Helldivers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RNGun_SEAFG31_Ultimatum"]
+  Muzzle Flash/I62Gauss.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="HRK_STALKER_Gauss"]
+  Muzzle Flash/I62Gauss.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="HRK_STALKER_Gauss_Sniper"]
+  Muzzle Flash/Reinforced_Mechanoids_2.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RM_Gun_PlasmaHellgator"]
+  Muzzle Flash/Reinforced_Mechanoids_2.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RM_Gun_PlasmaImmolator"]
+  Muzzle Flash/Reinforced_Mechanoids_2.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RM_Gun_InfernoRifle"]
+  Muzzle Flash/Reinforced_Mechanoids_2.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RM_Gun_InfernoLauncher"]
+  Muzzle Flash/Reinforced_Mechanoids_2.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RM_Gun_ChargeLancePistol"]
+  Muzzle Flash/Reinforced_Mechanoids_2.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RM_Gun_ChargeLanceRifle"]
+  Muzzle Flash/Reinforced_Mechanoids_2.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RM_Gun_ChargePistol"]
+  Muzzle Flash/Reinforced_Mechanoids_2.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RM_Gun_ChargeLanceHeavy"]
+  Muzzle Flash/Reinforced_Mechanoids_2.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RM_Gun_AncientImmolatorTurret"]
+  Muzzle Flash/Reinforced_Mechanoids_2.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="RM_Gun_AncientChargeRailgun"]
+  Muzzle Flash/Rimsenal.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="GD_MSST"]
+  Muzzle Flash/Rimsenal.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="GD_MSSS"]
+  Muzzle Flash/Rimsenal.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="GD_MSSF"]
+  Muzzle Flash/Rimsenal.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="GD_MSSH"]
+  Muzzle Flash/Rimsenal.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="GD_TacticalPistol"]
+  Muzzle Flash/Rimsenal.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="GD_ModularCarbine"]
+  Muzzle Flash/Rimsenal.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="GD_ModularRifle"]
+  Muzzle Flash/Rimsenal.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="GD_ModularDMR"]
+  Muzzle Flash/Rimsenal.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="GD_ModularLMG"]
+  Muzzle Flash/Rimsenal.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="GD_HybridRifle"]
+  Muzzle Flash/Rimsenal.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="GD_GrenadeLauncher"]
+  Muzzle Flash/Rimsenal.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="GD_INGrenadeLauncher"]
+  Muzzle Flash/Rimsenal.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="GD_SKGrenadeLauncher"]
+  Muzzle Flash/Rimsenal.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="GD_BSLauncher"]
+  Muzzle Flash/Rimsenal.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="YP_SeoLi"]
+  Muzzle Flash/Rimsenal.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="YP_SagPung"]
+  Muzzle Flash/Rimsenal.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="YP_SangAe"]
+  Muzzle Flash/Rimsenal.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="YP_SeolHwa"]
+  Muzzle Flash/RimsenalAugmentedVanilla.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_RSBattleRifle"]
+  Muzzle Flash/RimsenalAugmentedVanilla.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_RSCarbine"]
+  Muzzle Flash/RimsenalAugmentedVanilla.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_PistolHeavyRevolver"]
+  Muzzle Flash/RimsenalAugmentedVanilla.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_RSAMRifle"]
+  Muzzle Flash/RimsenalAugmentedVanilla.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_Repeater"]
+  Muzzle Flash/RimsenalAugmentedVanilla.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_AutomaticRifle"]
+  Muzzle Flash/RimsenalAugmentedVanilla.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_MarksmanRifle"]
+  Muzzle Flash/RimsenalAugmentedVanilla.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_MilitiaRifle"]
+  Muzzle Flash/RimsenalAugmentedVanilla.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_FR"]
+  Muzzle Flash/RimsenalAugmentedVanilla.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_RSThumper"]
+  Muzzle Flash/RimsenalAugmentedVanilla.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_ChargeSidearm"]
+  Muzzle Flash/RimsenalAugmentedVanilla.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_ScatterCharger"]
+  Muzzle Flash/RimsenalAugmentedVanilla.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_ChargeDriver"]
+  Muzzle Flash/RimsenalAugmentedVanilla.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_AssaultCharger"]
+  Muzzle Flash/RimsenalAugmentedVanilla.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_BurstCharger"]
+  Muzzle Flash/RimsenalAugmentedVanilla.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_CFR"]
+  Muzzle Flash/RimsenalAugmentedVanilla.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_SmartRifle"]
+  Muzzle Flash/RimsenalAugmentedVanilla.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_SmartPistol"]
+  Muzzle Flash/RimsenalAugmentedVanilla.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_SMG"]
+  Muzzle Flash/RimsenalAugmentedVanilla.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="SmartMG"]
+  Muzzle Flash/RimsenalAugmentedVanilla.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_SmartSniperRifle"]
+  Muzzle Flash/RimsenalFeral.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_Scraptooth"]
+  Muzzle Flash/RimsenalFeral.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_ScatterStick"]
+  Muzzle Flash/RimsenalFeral.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_Thrasher"]
+  Muzzle Flash/RimsenalFeral.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_Crucifier"]
+  Muzzle Flash/RimsenalFeral.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_Deathdealer"]
+  Muzzle Flash/RimsenalFeral.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_Gnasher"]
+  Muzzle Flash/RimsenalFeral.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_SkullBuster"]
+  Muzzle Flash/RimsenalFeral.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Feral_ScatterCannon"]
+  Muzzle Flash/RimsenalFeral.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Feral_RivetCannon"]
+  Muzzle Flash/RimsenalFeral.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Feral_DMG"]
+  Muzzle Flash/RimsenalSecurity.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_ShardSentry"]
+  Muzzle Flash/RimsenalSecurity.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_NestHMG"]
+  Muzzle Flash/RimsenalSecurity.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_AGS"]
+  Muzzle Flash/RimsenalSecurity.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_NestMMG"]
+  Muzzle Flash/RimsenalSecurity.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Artillery_RSCannon"]
+  Muzzle Flash/RimsenalSecurity.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_RocketTurret"]
+  Muzzle Flash/RimsenalSecurity.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_NestMissile"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_SR_AWM388tmc"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_SR_MRAD"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_SR_HacateII"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_SR_SR25tmc"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_SR_M700Precison"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_SR_M700tmc"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_SR_SRS"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_SR_MK17tmc"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_SR_MKOneEightThermal"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_SR_MFourteenThermal"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_SR_RFB"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_SR_SKSOldNVG"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_SG_M870tmc"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_SG_KS23tmc"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_SG_OnUShotgun"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_SG_Model1887tmc"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_SG_Sawnoff"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_SG_Spas"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_SG_MP155ULTIMA"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_SG_M2Shotgun"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_SMG_MP5SD"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_SMG_VectorCRB"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_SMG_MPX"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_SMG_MP7tmc"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_SMG_P90tmc"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_SMG_PP19tmc"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_SMG_UMP45tmc"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_SMG_Vector9mm"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_LMG_M240tmc"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_LMG_M249tmc"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_LMG_MG5tmc"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_LMG_Pulemyot"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_LMG_Rebel"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_HG_M9A3a"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_HG_M17a"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_HG_M29a"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_HG_Makarov"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_HG_MakarovDrummer"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_HG_MP443a"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_HG_1911Aeroknox"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_HG_P99tmc"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_AR_AK74N"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_AR_AK74M"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_AR_AK74MKalash"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_AR_AKMClassic"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_AR_AKIDEA"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_AR_BullKalash"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_AR_ACR"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_AR_G36tmc"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_AR_HK416tmc"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_AR_M16Combat"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_AR_AUG"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_AR_Continental"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_AR_DesertRifleV2tmc"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_AR_FNFAL"]
+  Muzzle Flash/TMC_Weapon_Pack.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="TMC_Gun_Krd"]
+  Muzzle Flash/VESecurity.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFES_TurretDoubleAutocannon_Top"]
+  Muzzle Flash/VESecurity.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFES_Gun_MilitaryTurret"]
+  Muzzle Flash/VESecurity.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFES_Gun_HMGComplex"]
+  Muzzle Flash/VESecurity.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFES_Gun_SentryTurret"]
+  Muzzle Flash/VESecurity.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFES_Artillery_Weapon"]
+  Muzzle Flash/VESecurity.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Raider_Artillery_Weapon"]
+  Muzzle Flash/VESecurity.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFES_Gun_ChargeComplex"]
+  Muzzle Flash/VESecurity.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFES_Gun_ChargeTurret"]
+  Muzzle Flash/VESecurity.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFES_Gun_RailgunTurret"]
+  Muzzle Flash/VEWCoilguns.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_GaussRifle"]
+  Muzzle Flash/VEWCoilguns.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_GaussMagnum"]
+  Muzzle Flash/VEWCoilguns.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_GaussLance"]
+  Muzzle Flash/VEWeapons.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_HandCannon"]
+  Muzzle Flash/VEWeapons.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_CombatHandgun"]
+  Muzzle Flash/VEWeapons.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_SawedOffShotgun"]
+  Muzzle Flash/VEWeapons.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_GrenadeLauncher"]
+  Muzzle Flash/VEWeapons.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_SemiAutomaticRifle"]
+  Muzzle Flash/VEWeapons.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_LeverActionRifle"]
+  Muzzle Flash/VEWeapons.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_LightSMG"]
+  Muzzle Flash/VEWeapons.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_SMG"]
+  Muzzle Flash/VEWeapons.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_HMG"]
+  Muzzle Flash/VEWeapons.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_ServiceRifle"]
+  Muzzle Flash/VEWeapons.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_BattleRifle"]
+  Muzzle Flash/VEWeapons.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_Carbine"]
+  Muzzle Flash/VEWeapons.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_MarksmanRifle"]
+  Muzzle Flash/VEWeapons.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_AntiMaterialRifle"]
+  Muzzle Flash/VEWeapons.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_ChargePistol"]
+  Muzzle Flash/VEWeapons.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_ChargeShotgun"]
+  Muzzle Flash/VEWeapons.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_ChargeSMG"]
+  Muzzle Flash/VEWeapons.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_ChargeLMG"]
+  Muzzle Flash/VEWeapons.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_ChargeSniperRifle"]
+  Muzzle Flash/VEWeapons.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_ChargeMinigun"]
+  Muzzle Flash/VEWeapons.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_Flintlock"]
+  Muzzle Flash/VEWeapons.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_Musket"]
+  Muzzle Flash/VEWHeavy.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_Autocannon"]
+  Muzzle Flash/VEWHeavy.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_SwarmMissileLauncher"]
+  Muzzle Flash/VEWHeavy.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_UraniumSlugRifle"]
+  Muzzle Flash/VEWQuickdraw.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFEP_WarcasketGun_FoldingGun"]
+  Muzzle Flash/VEWQuickdraw.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_AutomaticPistol"]
+  Muzzle Flash/VEWQuickdraw.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_BullpupRifle"]
+  Muzzle Flash/VEWQuickdraw.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_BullpupDMR"]
+  Muzzle Flash/VEWQuickdraw.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_PDW"]
+  Muzzle Flash/VFEAncients.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFEA_Gun_AncientPointDefenseTurret"]
+  Muzzle Flash/VFEAncients.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFEA_Gun_AncientSecurityTurret"]
+  Muzzle Flash/VFEDeserters.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFED_Gun_ChargeCycler"]
+  Muzzle Flash/VFEInsectoids.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFE_Gun_Plasmapiercer"]
+  Muzzle Flash/VFEInsectoids.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFE_Gun_PlasmabeamRifle"]
+  Muzzle Flash/VFEInsectoids.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFE_Gun_PlasmaScattergun"]
+  Muzzle Flash/VFEMechanoids.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFE_Gun_CombatMechanoidGun"]
+  Muzzle Flash/VFEMechanoids.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFE_Gun_RaiderMechanoidGun"]
+  Muzzle Flash/VFEMechanoids.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFE_Gun_ChargeBlasterLight"]
+  Muzzle Flash/VFEMechanoids.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFE_Gun_AdvancedChargeBlasterLight"]
+  Muzzle Flash/VFEMechanoids.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFE_Gun_AdvancedChargeBlasterHeavy"]
+  Muzzle Flash/VFEMechanoids.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFE_Gun_AdvancedChargeLance"]
+  Muzzle Flash/VFEMechanoids.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFE_Gun_AdvancedInfernoCannon"]
+  Muzzle Flash/VFEMechanoids.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFE_Gun_AdvancedThumpCannon"]
+  Muzzle Flash/VFEMechanoids.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFE_Gun_AutoChargeBlaster"]
+  Muzzle Flash/VFEMechanoids.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFE_Gun_AutoChargeLance"]
+  Muzzle Flash/VFEMechanoids.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFE_Gun_AutoInfernoCannon"]
+  Muzzle Flash/VFEMechanoids.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFE_Gun_ChargeBlasterCannon"]
+  Muzzle Flash/VFEMechanoids.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFE_Gun_ChargeLanceCannon"]
+  Muzzle Flash/VFEMechanoids.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFE_Gun_InfernoArtillery"]
+  Muzzle Flash/VFEMechanoids.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFE_Gun_ChargeRailgun"]
+  Muzzle Flash/VFEPirates.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFEP_Artillery_FieldGun"]
+  Muzzle Flash/VFEPirates.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFEP_Artillery_Cannon"]
+  Muzzle Flash/VFEPirates.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFEP_GauntletChargeCanon"]
+  Muzzle Flash/VFEPirates.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFEP_WarcasketGun_Autorifle"]
+  Muzzle Flash/VFEPirates.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFEP_WarcasketGun_UraniumSlugRifle"]
+  Muzzle Flash/VFEPirates.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFEP_WarcasketGun_Slugthrower"]
+  Muzzle Flash/VFEPirates.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFEP_WarcasketGun_Minigun"]
+  Muzzle Flash/VFEPirates.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFEP_WarcasketGun_ChargeLance"]
+  Muzzle Flash/VFEPirates.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFEP_WarcasketGun_HandheldCannon"]
+  Muzzle Flash/VFEPirates.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFEP_WarcasketGun_ChargeBlaster"]
+  Muzzle Flash/VFESettlers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFES_Gun_DoubleBarreledShotgun"]
+  Muzzle Flash/VFESettlers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFES_Gun_DoubleActionRevolver"]
+  Muzzle Flash/VFESettlers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VFES_Gun_HuntingRifle"]
+  Muzzle Flash/VFESettlers.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_GatlingGun"]
+  Muzzle Flash/VWEBioferrite.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWEB_Gun_FlarestrikeRifle"]
+  Muzzle Flash/VWEBioferrite.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWEB_Gun_FirestormShotgun"]
+  Muzzle Flash/VWEBioferrite.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWEB_Gun_CycloneMinigun"]
+  Muzzle Flash/VWEBioferrite.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWEB_Gun_PiercerRifle"]
+  Muzzle Flash/VWEFrontier.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWEFT_Gun_HeavyRevolver"]
+  Muzzle Flash/VWEFrontier.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWEFT_Gun_VolcanicPistol"]
+  Muzzle Flash/VWEFrontier.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWEFT_Gun_FrontierPistol"]
+  Muzzle Flash/VWEFrontier.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWEFT_Gun_RollingBlockRifle"]
+  Muzzle Flash/VWEFrontier.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWEFT_Gun_RepeatingShotgun"]
+  Muzzle Flash/VWEFrontier.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWEFT_Gun_GaussRevolver"]
+  Muzzle Flash/VWEFrontier.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWEFT_Gun_GaussRepeater"]
+  Muzzle Flash/VWEFrontier.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWEFT_Gun_Derringer"]
+  Muzzle Flash/VWEFrontier.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWEFT_Gun_LeverActionShotgun"]
+  Muzzle Flash/VWEFrontier.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWEFT_Gun_HandheldGatlingGun"]
+  Muzzle Flash/VWEMakeshift.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_MakeshiftPistol"]
+  Muzzle Flash/VWEMakeshift.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_MakeshiftSMG"]
+  Muzzle Flash/VWEMakeshift.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_MakeshiftRifle"]
+  Muzzle Flash/VWEMakeshift.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_MakeshiftShotgun"]
+  Muzzle Flash/VWEMakeshift.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="VWE_Gun_MakeshiftLMG"]
+  Muzzle Flash/XCOM.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="XCOM_Gun_CVRifle"]
+  Muzzle Flash/XCOM.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="XCOM_Gun_CVSniperRifle"]
+  Muzzle Flash/XCOM.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="XCOM_Gun_CVShotgun"]
+  Muzzle Flash/XCOM.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="XCOM_Gun_CVCannon"]
+  Muzzle Flash/XCOM.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="XCOM_Gun_CVPistol"]
+  Muzzle Flash/XCOM.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="XCOM_Gun_CVGrenadeLauncher"]
+  Muzzle Flash/XCOM.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="XCOM_Gun_TemplarPistol"]
+  Muzzle Flash/XCOM.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="XCOM_Gun_CVVektorRifle"]
+  Muzzle Flash/XCOM.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="XCOM_Gun_CVBullpup"]
+  Muzzle Flash/XCOM.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="XCOM_Gun_CVHeavyAutocannon"]
+  Muzzle Flash/XCOM.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="XCOM_Gun_BoltCaster"]
   Fortification Industrial -Nuclear Dawn/CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  [FSF] Complex Jobs/1135_FSFRearming_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Hauling"] ]
+  [FSF] Complex Jobs/1290_FSFSurgeon_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Doctor"] ]
+  [FSF] Complex Jobs/1295_FSFNurse_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Doctor"] ]
+  [FSF] Complex Jobs/295_FSFHauling_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Hauling"] ]
+  [FSF] Complex Jobs/320_FSFCremating_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Hauling"] ]
+  [FSF] Complex Jobs/325_FSFTransport_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Hauling"] ]
+  [FSF] Complex Jobs/405_FSFStoneCut_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Crafting"] ]
+  [FSF] Complex Jobs/410_FSFSmelt_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Crafting"] ]
+  [FSF] Complex Jobs/415_FSFProduction_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Hauling"] ]
+  [FSF] Complex Jobs/425_FSFRefining_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Crafting"] ]
+  [FSF] Complex Jobs/465_FSFFabrication_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Smithing"] ]
+  [FSF] Complex Jobs/470_FSFMachining_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Smithing"] ]
+  [FSF] Complex Jobs/500_FSFDrugs_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Crafting"] ]
+  [FSF] Complex Jobs/595_FSFDrilling_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Mining"] ]
+  [FSF] Complex Jobs/705_FSFHarvesting_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="PlantCutting"] ]
+  [FSF] Complex Jobs/905_FSFDeconstruct_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Construction"] ]
+  [FSF] Complex Jobs/910_FSFRepair_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Construction"] ]
+  [FSF] Complex Jobs/95_FSFScan_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Research"] ]
+  [FSF] Complex Jobs/995_FSFButcher_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Cooking"] ]
   Combat Extended Guns/Weapon_Renames.xml: CombatExtended.PatchOperationSettingsConditional
 
 == Types de def introuvables (DLL absente ?) ==
+  Fortified.AerocraftTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.AirDefenseTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.AirDefenseAlertTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.InterceptDebrisProfileDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissileBodyDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissilePartDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.MissilePartCategoryDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.MissileSizeClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.HoldFireClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.CombatDomainDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.LaunchFxProfileDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.TransferFlightTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   VanillaMemesExpanded.SupportedDrinksForPreceptDefs (mod oskarpotocki.vfe.pirates) : type introuvable, repli sur les champs usuels
   AbilityUser.ProjectileDef_Ability (mod ceteam.combatextended) : type introuvable, repli sur les champs usuels
@@ -632,20 +1115,12 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   FacialAnimation.LidTypeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
   FacialAnimation.MouthTypeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
   FacialAnimation.SkinTypeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
-  AlienRace.RaceSettings (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
-  AlienRace.ThingDef_AlienRace (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
   rjw.RaceGroupDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
   Fortified.MissileDoctrineDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
-  Fortified.LaunchFxProfileDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
-  Fortified.MissilePartDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
-  Fortified.MissileBodyDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
   Fortified.MissileNamerDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
   XmlExtensions.SettingsMenuDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
-  Fortified.LaunchFxProfileDef (mod aoba.fortification.ballistic) : type introuvable, repli sur les champs usuels
-  Fortified.MissilePartDef (mod aoba.fortification.ballistic) : type introuvable, repli sur les champs usuels
-  Fortified.MissileBodyDef (mod aoba.fortification.ballistic) : type introuvable, repli sur les champs usuels
+  AlienRace.AlienBackstoryDef (mod melondove.wolfeinrace) : type introuvable, repli sur les champs usuels
   Fortified.MissileNamerDef (mod aoba.fortification.ballistic) : type introuvable, repli sur les champs usuels
-  AlienRace.ThingDef_AlienRace (mod aoba.exosuit.framework) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementDef (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.Reward_EnemyRaid (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
@@ -700,7 +1175,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        4  CompProperties_SubstationPower.flickOffBuildingTag
 
 == Avertissements ==
-  Mods actifs touchés par les patchs : 18, seuls les 10 plus touchés sont chargés (xpath trop général ?)
+  Mods actifs touchés par les patchs : 19, seuls les 10 plus touchés sont chargés (xpath trop général ?)
   XPath invalide 'Defs/BodyDef[defName="AA_EyeBody]/corePart/parts/li[def="AA_JellyfishTentacle"]' (Combat Extended/Bodies_CE_Patch_Eye.xml): 'Defs/BodyDef[defName="AA_EyeBody]/corePart/parts/li[def="AA_JellyfishTentacle"]' has an invalid token.
   XPath invalide 'Defs/BodyDef[defName="AA_JellyfishBody]/corePart/parts/li[def="AA_JellyfishTentacle"]' (Combat Extended/Bodies_CE_Patch_Jellyfish.xml): 'Defs/BodyDef[defName="AA_JellyfishBody]/corePart/parts/li[def="AA_JellyfishTentacle"]' has an invalid token.
   XPath invalide 'Defs/ThingDef[defName="ROM_MiGo"]/' (Combat Extended/CH_KindsMiGo.xml): Expression must evaluate to a node-set.
@@ -720,12 +1195,8 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : JDSFrontierFaceMaskBase (def ThingDef/EFTHeadgearBeanie)
   ParentName introuvable : JDSFrontierChestRigBase (def ThingDef/EFTWebbingBase)
   ParentName introuvable : BiomesCore_FloatingGarden (def TerrainDef/FloatinggardenConcrete)
-  Dossier DefInjected corrigé : CombatExtended.AmmoDef -> ThingDef (76mm_9M311.xml, traductions reprises)
-  Fichier plus produit par l'extraction, supprimé (traductions reprises dans les fichiers où le mod a déplacé ses textes) : DefInjected\PawnKindDef\PlayerFaction.xml
   Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ScenarioDef\PlayerFaction.xml
-  Fichier plus produit par l'extraction, supprimé (traductions reprises dans les fichiers où le mod a déplacé ses textes) : DefInjected\ResearchTabDef\ResearchProject.xml
   Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\QuestScriptDef\DMS_DocProcessing.xml
-  Fichier plus produit par l'extraction, supprimé (traductions reprises dans les fichiers où le mod a déplacé ses textes) : DefInjected\DesignatorDropdownGroupDef\DMS_Misc.xml
   Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\BodyDef\BodyParts_Machines.xml
   Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\VEF.Planet.HireableFactionDef\HireableFaction.xml
   Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\StatDef\Stat.xml

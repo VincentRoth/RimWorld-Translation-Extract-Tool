@@ -75,6 +75,9 @@
   <!-- EN: Aerial long range launch -->
   <WG_EjectToTile>Lancement aérien longue portée</WG_EjectToTile>
 
+  <!-- EN: Launch to settlement or site -->
+  <WG_EjectToBase>Lancement vers une base ou un site</WG_EjectToBase>
+
   <!-- EN: Pilot: -->
   <WG_PilotInBuilding>Pilote :</WG_PilotInBuilding>
 
@@ -290,6 +293,10 @@
   <!-- EN: Fuel -->
   <WG_FuelCell_Fuel>Carburant</WG_FuelCell_Fuel>
 
+  <!-- EN: Fuel items this module accepts. -->
+  <!-- Contexte: Description / infobulle -->
+  <WG_FuelCell_Fuel_Desc>Carburants acceptés par ce module.</WG_FuelCell_Fuel_Desc>
+
   <!-- EN: Fuel cell provides extra energy for the exosuit, consumed while piloting.\nColonists will automatically haul chemfuel to refill it. -->
   <!-- Contexte: Infobulle -->
   <WG_FuelCell_Tip>La pile à combustible fournit de l'énergie supplémentaire à l'exosuit, consommée pendant le pilotage.\nLes colons apportent automatiquement du chemfuel pour la remplir.</WG_FuelCell_Tip>
@@ -332,6 +339,28 @@
   <!-- EN: Hediff applied when this module is enabled. -->
   <!-- Contexte: Description / infobulle -->
   <WG_FuelCell_Hediff_Desc>Affection appliquée quand ce module est activé.</WG_FuelCell_Hediff_Desc>
+
+  <!-- EN: Fuel actions -->
+  <WG_FuelCell_Actions>Actions du carburant</WG_FuelCell_Actions>
+
+  <!-- EN: Manage the fuel in this fuel cell. -->
+  <!-- Contexte: Description / infobulle -->
+  <WG_FuelCell_Actions_Desc>Gérer le carburant de cette pile à combustible.</WG_FuelCell_Actions_Desc>
+
+  <!-- EN: Unload fuel -->
+  <WG_FuelCell_UnloadFuel>Décharger le carburant</WG_FuelCell_UnloadFuel>
+
+  <!-- EN: Fuel unloaded. -->
+  <WG_FuelCell_UnloadFuel_Done>Carburant déchargé.</WG_FuelCell_UnloadFuel_Done>
+
+  <!-- EN: Cannot unload fuel: no fuel -->
+  <WG_FuelCell_UnloadFuel_NoFuel>Impossible de décharger le carburant : pas de carburant</WG_FuelCell_UnloadFuel_NoFuel>
+
+  <!-- EN: Cannot unload fuel: no fuel type set -->
+  <WG_FuelCell_UnloadFuel_NoFuelType>Impossible de décharger le carburant : aucun type de carburant défini</WG_FuelCell_UnloadFuel_NoFuelType>
+
+  <!-- EN: Cannot unload fuel: the fuel cell is not on a map. -->
+  <WG_FuelCell_UnloadFuel_NotSpawned>Impossible de décharger le carburant : la pile à combustible n'est pas sur une carte.</WG_FuelCell_UnloadFuel_NotSpawned>
 
   <!-- EN: Payload: {0} -->
   <!-- Conserver tels quels : {0} -->
@@ -493,13 +522,13 @@
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <MF_Settings_Tab_Damage>Épaves et capture</MF_Settings_Tab_Damage>
 
-  <!-- EN: Decides how an exosuit's structural integrity absorbs damage. The default Balanced mode makes suits actually lose integrity in combat and lets hits reach the pilot. Saves updated from older versions will feel noticeably more fragile; press "Back to framework original" to keep the old behaviour. -->
+  <!-- EN: Decides how an exosuit's structural integrity absorbs damage. The default Balanced mode makes suits actually lose integrity in combat and lets hits reach the pilot. Saves updated from older versions will feel noticeably more fragile; choose "Framework original" to keep the old behaviour. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <MF_Settings_Combat_Intro>Détermine comment l'intégrité structurelle d'un exosuit absorbe les dégâts. Le mode par défaut, Équilibré, fait réellement perdre de l'intégrité aux exosuits en combat et laisse les coups atteindre le pilote. Les sauvegardes venant d'anciennes versions sembleront nettement plus fragiles ; cliquez sur « Revenir à l'original du framework » pour garder l'ancien comportement.</MF_Settings_Combat_Intro>
+  <MF_Settings_Combat_Intro>Détermine comment l'intégrité structurelle d'un exosuit absorbe les dégâts. Le mode par défaut, Équilibré, fait réellement perdre de l'intégrité aux exosuits en combat et laisse les coups atteindre le pilote. Les sauvegardes venant d'anciennes versions sembleront nettement plus fragiles ; choisissez « Original du framework » pour garder l'ancien comportement.</MF_Settings_Combat_Intro>
 
-  <!-- EN: Combat Extended detected: CE handles armor, so the armor settings on this page have no effect. -->
+  <!-- EN: Combat Extended detected: CE handles armor, so the armor settings on this page are hidden. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <MF_Settings_Combat_CEActive>Combat Extended détecté : CE gère l'armure, les réglages d'armure de cette page sont donc sans effet.</MF_Settings_Combat_CEActive>
+  <MF_Settings_Combat_CEActive>Combat Extended détecté : CE gère l'armure, les réglages d'armure de cette page sont donc masqués.</MF_Settings_Combat_CEActive>
 
   <!-- EN: Balanced (default) -->
   <MF_ArmorMode_Balanced>Équilibré (par défaut)</MF_ArmorMode_Balanced>
@@ -569,13 +598,49 @@
   <!-- Contexte: Description / infobulle -->
   <MF_Settings_StructureMultiplier_Desc>Multiplie l'intégrité maximale de chaque module, dans les deux modes d'armure. Les exosuits déjà en jeu sont ajustés en proportion : le modifier ne les endommage ni ne les répare.</MF_Settings_StructureMultiplier_Desc>
 
-  <!-- EN: Back to framework original -->
+  <!-- EN: Docking at the gantry -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <MF_Settings_ResetOriginal>Revenir à l'original du framework</MF_Settings_ResetOriginal>
+  <MF_Settings_Section_Docking>Amarrage à la baie</MF_Settings_Section_Docking>
 
-  <!-- EN: Reset Balanced defaults -->
+  <!-- EN: Armor calculation -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <MF_Settings_ResetBalanced>Rétablir les valeurs Équilibré</MF_Settings_ResetBalanced>
+  <MF_Settings_Section_ArmorMode>Calcul de l'armure</MF_Settings_Section_ArmorMode>
+
+  <!-- EN: Balanced mode values -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MF_Settings_Section_BalancedValues>Valeurs du mode Équilibré</MF_Settings_Section_BalancedValues>
+
+  <!-- EN: Structural integrity -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <MF_Settings_Section_Structure>Intégrité structurelle</MF_Settings_Section_Structure>
+
+  <!-- EN: Wrecked modules -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MF_Settings_Section_Wreck>Modules hors d'usage</MF_Settings_Section_Wreck>
+
+  <!-- EN: Automatic return -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MF_Settings_Section_DroneReturn>Retour automatique</MF_Settings_Section_DroneReturn>
+
+  <!-- EN: Guarding and alerts -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MF_Settings_Section_DroneDuty>Garde et alertes</MF_Settings_Section_DroneDuty>
+
+  <!-- EN: Reset to default: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : tastytoes745.powerpriority) : à relire -->
+  <MF_Settings_ResetOne>Rétablir la valeur par défaut : {0}</MF_Settings_ResetOne>
+
+  <!-- EN: Reset this page -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MF_Settings_ResetTab>Réinitialiser cette page</MF_Settings_ResetTab>
+
+  <!-- EN: Reset every setting on the "{0}" page to its default? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <MF_Settings_ResetTab_Confirm>Rétablir la valeur par défaut de tous les paramètres de la page « {0} » ?</MF_Settings_ResetTab_Confirm>
 
   <!-- EN: Preview: odds for one hit (none / half / full) and expected integrity damage -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
@@ -594,8 +659,8 @@
   <!-- EN: Balanced -->
   <MF_Preview_Balanced>Équilibré</MF_Preview_Balanced>
 
-  <!-- EN: odds -->
-  <MF_Preview_Odds>prob.</MF_Preview_Odds>
+  <!-- EN: Odds -->
+  <MF_Preview_Odds>Prob.</MF_Preview_Odds>
 
   <!-- EN: Expected -->
   <MF_Preview_Expected>Attendu</MF_Preview_Expected>
@@ -1292,5 +1357,17 @@
   <!-- EN: How long a frame that deployed on alert stays out after the last threat is gone. -->
   <!-- Contexte: Description / infobulle -->
   <MF_Settings_DroneStandDown_Desc>Durée pendant laquelle un châssis déployé sur alerte reste dehors après la disparition de la dernière menace.</MF_Settings_DroneStandDown_Desc>
+
+  <!-- EN: burst -->
+  <WG_ModuleAmmo_Burst>rafale</WG_ModuleAmmo_Burst>
+
+  <!-- EN: One charge fires one burst. Each takes {0} {1} to reload. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <WG_ModuleAmmo_Tip>Une charge tire une rafale. Recharger chacune demande {0} {1}.</WG_ModuleAmmo_Tip>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <MF_Settings_ResetOriginal>Revenir à l'original du framework</MF_Settings_ResetOriginal> EN: Back to framework original -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <MF_Settings_ResetBalanced>Rétablir les valeurs Équilibré</MF_Settings_ResetBalanced> EN: Reset Balanced defaults -->
 
 </LanguageData>
