@@ -67,8 +67,8 @@ public static class TextPatches
             var en = Regex.Replace(e.Raw.Trim(), @"[ \t\r\n]+", " ");
             // object element: its text field; line of a text list: the <li> itself
             var tag = e.PatchList != null ? "li" : e.Leaf;
-            var xpath = e.PatchList != null ? $"{e.PatchSel}//{e.PatchList}/li[normalize-space(.)={Literal(en)}]"
-                                            : $"{e.PatchSel}//li[normalize-space({e.Leaf})={Literal(en)}]/{e.Leaf}";
+            var xpath = e.PatchList != null ? $"{e.PatchSel}//{e.PatchList}/li[normalize-space(.)={DottedDefs.Literal(en)}]"
+                                            : $"{e.PatchSel}//li[normalize-space({e.Leaf})={DottedDefs.Literal(en)}]/{e.Leaf}";
             if (!ops.Add(xpath)) continue;
             sb.Append("  <Operation Class=\"PatchOperationReplace\">\n    <success>Always</success>\n    <xpath>").Append(SecurityElement.Escape(xpath))
               .Append("</xpath>\n    <value><").Append(tag).Append(">{{").Append(key).Append("}}</").Append(tag).Append("></value>\n  </Operation>\n");
@@ -89,11 +89,4 @@ public static class TextPatches
     }
 
     static string Hash(string s, int n) => System.Convert.ToHexString(SHA1.HashData(Encoding.UTF8.GetBytes(s)))[..n].ToLowerInvariant();
-
-    static string Literal(string s)
-    {
-        if (!s.Contains('"')) return "\"" + s + "\"";
-        if (!s.Contains('\'')) return "'" + s + "'";
-        return "concat(" + string.Join(", '\"', ", s.Split('"').Select(p => "\"" + p + "\"")) + ")";
-    }
 }

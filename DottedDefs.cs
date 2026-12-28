@@ -108,11 +108,20 @@ public static class DottedDefs
 
     static string Hash(string s, int n) => System.Convert.ToHexString(SHA1.HashData(Encoding.UTF8.GetBytes(s)))[..n].ToLowerInvariant();
 
-    /// <summary>XPath 1.0 string literal (no escape exists: both quotes need concat).</summary>
-    static string Literal(string s)
+    /// <summary>XPath 1.0 string literal (no escape exists: both quotes need concat). The game reads an xpath with
+    /// ParseHelper.ParseString, which turns a backslash + n into a real line break, while the text of the def still holds the
+    /// two characters: the pair is split between two concat arguments (28/12/2026).</summary>
+    internal static string Literal(string s)
     {
-        if (!s.Contains('"')) return "\"" + s + "\"";
-        if (!s.Contains('\'')) return "'" + s + "'";
-        return "concat(" + string.Join(", '\"', ", s.Split('"').Select(p => "\"" + p + "\"")) + ")";
+        var parts = new List<string>();
+        foreach (var p in Regex.Split(s, @"(?<=\\)(?=n)"))
+        {
+            if (!p.Contains('"')) parts.Add("\"" + p + "\"");
+            else if (!p.Contains('\'')) parts.Add("'" + p + "'");
+            else
+                foreach (var q in Regex.Split(p, "(\")"))
+                    if (q != "") parts.Add(q == "\"" ? "'\"'" : "\"" + q + "\"");
+        }
+        return parts.Count == 1 ? parts[0] : "concat(" + string.Join(", ", parts) + ")";
     }
 }
