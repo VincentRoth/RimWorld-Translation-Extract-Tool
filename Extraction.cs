@@ -271,7 +271,7 @@ public sealed class Extraction
         var tkey = c.GetAttribute("TKey");
         // slate references in brackets ("[../joiner_nameDef]") are not file paths
         var probe = Regex.Replace(sv, @"\[[^\]]*\]", "X");
-        if (sv.StartsWith("$") || !(LooksLikeText(sv) || LooksLikeText(probe)) || (!sv.Contains(' ') && tkey == "")) return;
+        if (sv.StartsWith("$") || !(LooksLikeText(sv, tkey != "" ? "text" : "") || LooksLikeText(probe)) || (!sv.Contains(' ') && tkey == "")) return;
         // object values also carry expressions and def lists: a sentence (letters, at least two words) or a TKey
         if (objectValue && tkey == "" && (sv.Contains("$(") || !Regex.IsMatch(sv, @"\p{L}+\s+\p{L}+"))) return;
         // the game only knows the hardcoded TKeys (Core and DLC quests): elsewhere the real path is required
@@ -301,6 +301,9 @@ public sealed class Extraction
         if ((vp.Contains('/') || vp.Contains('\\')) && !(field != "" && TextyName.IsMatch(field) && v.Contains(' '))) return false;
         if (Regex.IsMatch(v, @"^[\w\-\.]+$"))                      // un seul mot
             return field != "" && TextyName.IsMatch(field) && !v.Contains('_') && !v.Contains('.');
+        // un seul mot suivi d'une ponctuation ("Factor: ", "Success!"), écarté faute d'espace intérieur jusqu'au 28/12/2026
+        if (Regex.IsMatch(v, @"^[\w\-']+\s*([:!?…]+|\.{3})$"))
+            return field != "" && TextyName.IsMatch(field) && !v.Contains('_');
         return v.Contains(' ') || v.Contains('{') || v.Contains('[');
     }
 
