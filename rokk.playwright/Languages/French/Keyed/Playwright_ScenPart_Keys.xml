@@ -1,0 +1,387 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Start with Honor -->
+  <Playwright.ScenParts.StartWithHonor>Commencer avec de l'honneur</Playwright.ScenParts.StartWithHonor>
+
+  <!-- EN: Faction -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <Playwright.ScenParts.StartWithHonor.Faction>Faction</Playwright.ScenParts.StartWithHonor.Faction>
+
+  <!-- EN: Starting Honor -->
+  <Playwright.ScenParts.StartWithHonor.Honor>Honneur de départ</Playwright.ScenParts.StartWithHonor.Honor>
+
+  <!-- EN: Apply Titles -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <Playwright.ScenParts.StartWithHonor.ApplyTitles>Attribuer les titres</Playwright.ScenParts.StartWithHonor.ApplyTitles>
+
+  <!-- EN: Chosen pawns will start with a specified amount of Honor with the chosen faction.\n \n"Apply Titles" will automatically consume Honor to bestow the proper titles. If disabled, the bestowing ceremonies still have to happen.\n \nRequired starting Honor for titles in vanilla:\nFreeholder: 1\nNovice: 7\nAcolyte: 13\nKnight/Dame: 21\nPraetor: 31\nBaron/Baroness: 45\nArchon: 65\n\nThis will not add Psylinks. For that, use the "Forced Psylink Level" part. -->
+  <Playwright.ScenParts.StartWithHonor.Help>Les personnages choisis commencent avec la quantité d'honneur indiquée auprès de la faction choisie.\n \n« Attribuer les titres » dépense automatiquement l'honneur pour accorder les titres correspondants. Sinon, les cérémonies de promotion doivent quand même avoir lieu.\n \nHonneur de départ requis pour les titres du jeu de base :\nPropriétaire foncier : 1\nNovice : 7\nÉcuyer : 13\nChevalier/Chevaleresse : 21\nPréteur : 31\nBaron/Baronne : 45\nArchonte : 65\n\nCela n'ajoute pas de lien psychique. Pour cela, utilisez l'élément « Niveau de lien psychique forcé ».</Playwright.ScenParts.StartWithHonor.Help>
+
+  <!-- EN: {0} have a {1} chance to start with {2} Honor with {3} -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <Playwright.ScenParts.StartWithHonor.Summary>{0} ont {1} de chances de commencer avec {2} d'honneur auprès de la faction {3}</Playwright.ScenParts.StartWithHonor.Summary>
+
+  <!-- EN: {0} have a {1} chance to start with {2} Honor with {3} (with bestowed titles) -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <!-- Limite: ~103 car. (EN: 77) max=103 -->
+  <Playwright.ScenParts.StartWithHonor.Summary.WithTitles>{0} ont {1} de chances de commencer avec {2} d'honneur auprès de la faction {3} (titres accordés)</Playwright.ScenParts.StartWithHonor.Summary.WithTitles>
+
+  <!-- EN: Faction -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <Playwright.ScenParts.FactionGoodwill.Faction>Faction</Playwright.ScenParts.FactionGoodwill.Faction>
+
+  <!-- EN: Goodwill -->
+  <!-- Auto (mémoire de traduction, autre mod : lazyfridaystudio.uirethemed.infocard) : à relire -->
+  <Playwright.ScenParts.FactionGoodwill.Goodwill>Relations</Playwright.ScenParts.FactionGoodwill.Goodwill>
+
+  <!-- EN: Set faction natural goodwill -->
+  <Playwright.ScenParts.FactionNaturalGoodwill>Relations naturelles avec une faction</Playwright.ScenParts.FactionNaturalGoodwill>
+
+  <!-- EN: Change a faction's natural goodwill to a specified amount.\n\nThis affects their starting goodwill, and what value they will trend towards if left alone.\n\nAlly: 75 or higher\nNeutral: Between -74 and 74 (inclusive)\nHostile: -75 or lower -->
+  <Playwright.ScenParts.FactionNaturalGoodwill.Help>Donne la valeur indiquée aux relations naturelles avec une faction.\n\nCela détermine les relations de départ et la valeur vers laquelle elles tendent si rien ne les modifie.\n\nAllié : 75 ou plus\nNeutre : entre -74 et 74 (inclus)\nHostile : -75 ou moins</Playwright.ScenParts.FactionNaturalGoodwill.Help>
+
+  <!-- EN: Natural goodwill of faction {0} is set to {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Playwright.ScenParts.FactionNaturalGoodwill.Summary>Les relations naturelles avec la faction {0} sont fixées à {1}.</Playwright.ScenParts.FactionNaturalGoodwill.Summary>
+
+  <!-- EN: Set faction forced goodwill -->
+  <Playwright.ScenParts.FactionForcedGoodwill>Relations verrouillées avec une faction</Playwright.ScenParts.FactionForcedGoodwill>
+
+  <!-- EN: Permanently forces a faction's goodwill to a specified amount.\n\nThis affects their starting goodwill and their current goodwill, forever. They cannot be swayed, no matter what happens.\n\nAlly: 75 or higher\nNeutral: Between -74 and 74 (inclusive)\nHostile: -75 or lower -->
+  <Playwright.ScenParts.FactionForcedGoodwill.Help>Impose définitivement la valeur indiquée aux relations avec une faction.\n\nCela détermine les relations de départ et les relations actuelles, pour toujours. Rien ne peut les faire évoluer, quoi qu'il arrive.\n\nAllié : 75 ou plus\nNeutre : entre -74 et 74 (inclus)\nHostile : -75 ou moins</Playwright.ScenParts.FactionForcedGoodwill.Help>
+
+  <!-- EN: Goodwill of faction {0} is permanently locked to {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Playwright.ScenParts.FactionForcedGoodwill.Summary>Les relations avec la faction {0} sont verrouillées définitivement à {1}.</Playwright.ScenParts.FactionForcedGoodwill.Summary>
+
+  <!-- EN: Set faction starting goodwill -->
+  <Playwright.ScenParts.FactionStartingGoodwill>Relations de départ avec une faction</Playwright.ScenParts.FactionStartingGoodwill>
+
+  <!-- EN: Start with a specified amount of goodwill with a faction.\n\nThis affects their starting goodwill only. Their goodwill will slowly trend back towards their natural goodwill over time.\n\nAlly: 75 or higher\nNeutral: Between -74 and 74 (inclusive)\nHostile: -75 or lower -->
+  <Playwright.ScenParts.FactionStartingGoodwill.Help>Commencez avec la valeur de relations indiquée avec une faction.\n\nCela ne détermine que les relations de départ. Elles reviennent ensuite lentement vers leur valeur naturelle.\n\nAllié : 75 ou plus\nNeutre : entre -74 et 74 (inclus)\nHostile : -75 ou moins</Playwright.ScenParts.FactionStartingGoodwill.Help>
+
+  <!-- EN: Goodwill of faction {0} starts at {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Playwright.ScenParts.FactionStartingGoodwill.Summary>Les relations avec la faction {0} commencent à {1}.</Playwright.ScenParts.FactionStartingGoodwill.Summary>
+
+  <!-- EN: Unwavering additional chance -->
+  <Playwright.ScenParts.AdditionalUnwaveringChance>Loyauté inébranlable supplémentaire</Playwright.ScenParts.AdditionalUnwaveringChance>
+
+  <!-- EN: Chance -->
+  <!-- Auto (mémoire de traduction, autre mod : zipender.shadowslavepsycasts) : à relire -->
+  <Playwright.ScenParts.AdditionalUnwaveringChance.Chance>Probabilité</Playwright.ScenParts.AdditionalUnwaveringChance.Chance>
+
+  <!-- EN: Adds an additional chance for pawns to be unwavering prisoners. When set to 100%, pawns can never be recruited. -->
+  <Playwright.ScenParts.AdditionalUnwaveringChance.Help>Ajoute une probabilité supplémentaire que les personnages soient des prisonniers inébranlables. À 100 %, les personnages ne peuvent jamais être recrutés.</Playwright.ScenParts.AdditionalUnwaveringChance.Help>
+
+  <!-- EN: +{0} chance for prisoners to be unwaveringly loyal. -->
+  <!-- Conserver tels quels : {0} -->
+  <Playwright.ScenParts.AdditionalUnwaveringChance.Summary>+{0} de chances que les prisonniers soient d'une loyauté inébranlable.</Playwright.ScenParts.AdditionalUnwaveringChance.Summary>
+
+  <!-- EN: Add... -->
+  <!-- Auto (mémoire de traduction, autre mod : wcb.landingzone) : à relire -->
+  <Playwright.ScenParts.NoFactionsExcept.Add>Ajouter...</Playwright.ScenParts.NoFactionsExcept.Add>
+
+  <!-- EN: Factions: -->
+  <Playwright.ScenParts.NoFactionsExcept.Factions>Factions :</Playwright.ScenParts.NoFactionsExcept.Factions>
+
+  <!-- EN: Deselects all neutral factions on the world generation screen, except the selected ones.\n\nThis is purely a convenience feature, as you can do the same thing manually on the faction select screen. You can still re-add them manually.\n\nHidden factions are unaffected. -->
+  <Playwright.ScenParts.NoNeutralFactionsExcept.Help>Désélectionne toutes les factions neutres dans l'écran de génération du monde, sauf celles choisies.\n\nIl s'agit d'une simple commodité : vous pouvez faire la même chose à la main dans l'écran de choix des factions. Vous pouvez aussi les rajouter à la main.\n\nLes factions cachées ne sont pas concernées.</Playwright.ScenParts.NoNeutralFactionsExcept.Help>
+
+  <!-- EN: All neutral factions are deselected by default. -->
+  <Playwright.ScenParts.NoNeutralFactionsExcept.Summary>Toutes les factions neutres sont désélectionnées par défaut.</Playwright.ScenParts.NoNeutralFactionsExcept.Summary>
+
+  <!-- EN: All neutral factions are deselected by default, except for -->
+  <Playwright.ScenParts.NoNeutralFactionsExcept.SummaryIntro>Toutes les factions neutres sont désélectionnées par défaut, sauf</Playwright.ScenParts.NoNeutralFactionsExcept.SummaryIntro>
+
+  <!-- EN: Deselects all enemy factions on the world generation screen, except the selected ones.\n\nThis is purely a convenience feature, as you can do the same thing manually on the faction select screen. You can still re-add them manually.\n\nHidden factions are unaffected. -->
+  <Playwright.ScenParts.NoHostileFactionsExcept.Help>Désélectionne toutes les factions ennemies dans l'écran de génération du monde, sauf celles choisies.\n\nIl s'agit d'une simple commodité : vous pouvez faire la même chose à la main dans l'écran de choix des factions. Vous pouvez aussi les rajouter à la main.\n\nLes factions cachées ne sont pas concernées.</Playwright.ScenParts.NoHostileFactionsExcept.Help>
+
+  <!-- EN: All hostile factions are deselected by default. -->
+  <Playwright.ScenParts.NoHostileFactionsExcept.Summary>Toutes les factions hostiles sont désélectionnées par défaut.</Playwright.ScenParts.NoHostileFactionsExcept.Summary>
+
+  <!-- EN: All hostile factions are deselected by default, except for -->
+  <Playwright.ScenParts.NoHostileFactionsExcept.SummaryIntro>Toutes les factions hostiles sont désélectionnées par défaut, sauf</Playwright.ScenParts.NoHostileFactionsExcept.SummaryIntro>
+
+  <!-- EN: Deselect Faction -->
+  <Playwright.ScenParts.RemoveFaction>Désélectionner une faction</Playwright.ScenParts.RemoveFaction>
+
+  <!-- EN: The following factions are deselected by default -->
+  <Playwright.ScenParts.RemoveFaction.SummaryIntro>Les factions suivantes sont désélectionnées par défaut</Playwright.ScenParts.RemoveFaction.SummaryIntro>
+
+  <!-- EN: Faction -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <Playwright.ScenParts.RemoveFaction.Faction>Faction</Playwright.ScenParts.RemoveFaction.Faction>
+
+  <!-- EN: Deselects a specific faction on the world generation screen.\n\nThis is purely a convenience feature, as you can do the same thing manually on the faction select screen. You can still re-add them manually.\n\nHidden factions are not selectable. -->
+  <Playwright.ScenParts.RemoveFaction.Help>Désélectionne une faction précise dans l'écran de génération du monde.\n\nIl s'agit d'une simple commodité : vous pouvez faire la même chose à la main dans l'écran de choix des factions. Vous pouvez aussi la rajouter à la main.\n\nLes factions cachées ne peuvent pas être choisies.</Playwright.ScenParts.RemoveFaction.Help>
+
+  <!-- EN: Disable ship startup -->
+  <Playwright.ScenParts.DisableShipStartup>Désactiver le démarrage du vaisseau</Playwright.ScenParts.DisableShipStartup>
+
+  <!-- EN: Ship startup sequence is disabled. -->
+  <Playwright.ScenParts.DisableShipStartup.Summary>La séquence de démarrage du vaisseau est désactivée.</Playwright.ScenParts.DisableShipStartup.Summary>
+
+  <!-- EN: Prevents you from starting a ship's startup sequence, both for your own starship and the Journey Offer.\n\nThe ship can still be researched and built, but it cannot be started, meaning you cannot use it to leave the planet. You may also want to add a Disable Incident part to disable the Journey Offer.\n\nGravships are unaffected, this is exclusively for ships to the stars (the ones that have the 15-day reactor startup sequence). -->
+  <Playwright.ScenParts.DisableShipStartup.Help>Vous empêche de lancer la séquence de démarrage d'un vaisseau, que ce soit le vôtre ou celui de l'offre de voyage.\n\nLe vaisseau peut toujours être recherché et construit, mais pas démarré : vous ne pouvez donc pas l'utiliser pour quitter la planète. Vous pouvez aussi ajouter un élément « désactiver des incidents » pour désactiver l'offre de voyage.\n\nLes vaisseaux gravitationnels ne sont pas concernés : cet élément ne vise que les vaisseaux vers les étoiles (ceux dont le réacteur met 15 jours à démarrer).</Playwright.ScenParts.DisableShipStartup.Help>
+
+  <!-- EN: Forced psylink level -->
+  <Playwright.ScenParts.ForcedPsylinkLevel>Niveau de lien psychique forcé</Playwright.ScenParts.ForcedPsylinkLevel>
+
+  <!-- EN: Force the selected pawns to have a psylink level. -->
+  <Playwright.ScenParts.ForcedPsylinkLevel.Help>Impose un niveau de lien psychique aux personnages choisis.</Playwright.ScenParts.ForcedPsylinkLevel.Help>
+
+  <!-- EN: {0} have a {1} chance to start with a Level {2} Psylink. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <Playwright.ScenParts.ForcedPsylinkLevel.Summary>{0} ont {1} de chances de commencer avec un lien psychique de niveau {2}.</Playwright.ScenParts.ForcedPsylinkLevel.Summary>
+
+  <!-- EN: Forced implant -->
+  <Playwright.ScenParts.ForcedImplant>Implant forcé</Playwright.ScenParts.ForcedImplant>
+
+  <!-- EN: Side -->
+  <!-- Auto (mémoire de traduction, autre mod : segaswolf.pawneditor.fork) : à relire -->
+  <Playwright.ScenParts.ForcedImplant.Side>Côté</Playwright.ScenParts.ForcedImplant.Side>
+
+  <!-- EN: Left -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <Playwright.ScenParts.ForcedImplant.Left>Gauche</Playwright.ScenParts.ForcedImplant.Left>
+
+  <!-- EN: Right -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <Playwright.ScenParts.ForcedImplant.Right>Droite</Playwright.ScenParts.ForcedImplant.Right>
+
+  <!-- EN: Random -->
+  <!-- Auto (mémoire de traduction, autre mod : kathanon.craftwithcolor) : à relire -->
+  <Playwright.ScenParts.ForcedImplant.Random>Aléatoire</Playwright.ScenParts.ForcedImplant.Random>
+
+  <!-- EN: Force the selected pawns to have an implant (such as a bionic limb). -->
+  <Playwright.ScenParts.ForcedImplant.Help>Impose un implant (comme un membre bionique) aux personnages choisis.</Playwright.ScenParts.ForcedImplant.Help>
+
+  <!-- EN: {0} have a {1} chance to have a {2} implant. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <Playwright.ScenParts.ForcedImplant.Summary>{0} ont {1} de chances d'avoir l'implant suivant : {2}.</Playwright.ScenParts.ForcedImplant.Summary>
+
+  <!-- EN: {0} have a {1} chance to have a {3} {2} implant. -->
+  <!-- Conserver tels quels : {0} {1} {3} {2} -->
+  <Playwright.ScenParts.ForcedImplant.SummarySided>{0} ont {1} de chances d'avoir l'implant suivant : {2} ({3}).</Playwright.ScenParts.ForcedImplant.SummarySided>
+
+  <!-- EN: Replace Xenotype -->
+  <Playwright.ScenParts.ReplaceXenotype>Remplacer un xénotype</Playwright.ScenParts.ReplaceXenotype>
+
+  <!-- EN: From xenotype: -->
+  <Playwright.ScenParts.ReplaceXenotype.FromXenotype>Xénotype d'origine :</Playwright.ScenParts.ReplaceXenotype.FromXenotype>
+
+  <!-- EN: To xenotype: -->
+  <Playwright.ScenParts.ReplaceXenotype.ToXenotype>Nouveau xénotype :</Playwright.ScenParts.ReplaceXenotype.ToXenotype>
+
+  <!-- EN: If a pawn's xenotype is the chosen "From xenotype" when they are generated, it will be replaced with the chosen "To Xenotype".\n\nExample: replace all Wasters with Dirtmoles.\n\nDoes not support custom player-made xenotypes. Instead, use the "Replace xenotype with custom" part, or you can use another mod to export your custom xenotype to a new mod, which will make it selectable here.\n\nYou may run into harmless one-time errors when trying to replace a xenotype with a non-violent one (such as Baseliner to Genie), because of various rules like faction leaders needing to be capable of violence. Those pawns may end up still being their original xenotype.\n\nIf you stack replacements (Baseliner to Genie and then Genie to Hussar), they will be run top to bottom.\n\nThis scenario part may be janky, I recommend something like Xenotype Spawn Control or Worldbuilder instead if you want to get more in-depth. -->
+  <Playwright.ScenParts.ReplaceXenotype.Help>Si le xénotype d'un personnage est le « Xénotype d'origine » choisi au moment où il est généré, il est remplacé par le « Nouveau xénotype » choisi.\n\nExemple : remplacer tous les pestilents par des hommes-taupes.\n\nLes xénotypes personnalisés créés par le joueur ne sont pas pris en charge. Utilisez plutôt l'élément « Remplacer par un xénotype personnalisé », ou un autre mod pour exporter votre xénotype personnalisé dans un nouveau mod, ce qui le rendra disponible ici.\n\nDes erreurs ponctuelles et sans conséquence peuvent se produire si vous remplacez un xénotype par un xénotype non violent (par exemple humain par savant), à cause de règles comme l'obligation pour un chef de faction d'être capable de violence. Ces personnages peuvent garder leur xénotype d'origine.\n\nSi vous cumulez des remplacements (humain par savant, puis savant par hussard), ils sont appliqués de haut en bas.\n\nCet élément de scénario peut être capricieux : pour aller plus loin, je recommande plutôt un mod comme Xenotype Spawn Control ou Worldbuilder.</Playwright.ScenParts.ReplaceXenotype.Help>
+
+  <!-- EN: {0} have a {1} chance to have {2} xenotype replaced with {3}. -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <Playwright.ScenParts.ReplaceXenotype.Summary>{0} ont {1} de chances que leur xénotype {2} soit remplacé par {3}.</Playwright.ScenParts.ReplaceXenotype.Summary>
+
+  <!-- EN: Replace Xenotype With Custom -->
+  <Playwright.ScenParts.ReplaceXenotypeWithCustom>Remplacer par un xénotype personnalisé</Playwright.ScenParts.ReplaceXenotypeWithCustom>
+
+  <!-- EN: From xenotype: -->
+  <Playwright.ScenParts.ReplaceXenotypeWithCustom.FromXenotype>Xénotype d'origine :</Playwright.ScenParts.ReplaceXenotypeWithCustom.FromXenotype>
+
+  <!-- EN: To custom xenotype: -->
+  <Playwright.ScenParts.ReplaceXenotypeWithCustom.ToCustomXenotype>Nouveau xénotype personnalisé :</Playwright.ScenParts.ReplaceXenotypeWithCustom.ToCustomXenotype>
+
+  <!-- EN: If a pawn's xenotype is the chosen "From Xenotype" when they are generated, it will be replaced with the chosen "To custom xenotype".\n\nExample: replace all Sanguophages with your own custom version of Sanguophages. (Or something else entirely!)\n\nYou may run into harmless one-time errors when trying to replace a xenotype with a non-violent one, because of various rules like faction leaders needing to be capable of violence. Those pawns may end up still being their original xenotype.\n\nTo prevent major issues when deleting the xenotype later, this part saves a copy of the selected custom xenotype. If you change and save the custom xenotype afterwards, this part will not automatically update. Re-select the custom "to" xenotype to update it. Use scenario amender if you want to do this in an existing savegame. -->
+  <Playwright.ScenParts.ReplaceXenotypeWithCustom.Help>Si le xénotype d'un personnage est le « Xénotype d'origine » choisi au moment où il est généré, il est remplacé par le « Nouveau xénotype personnalisé » choisi.\n\nExemple : remplacer tous les sanguophages par votre propre version des sanguophages. (Ou par tout autre chose !)\n\nDes erreurs ponctuelles et sans conséquence peuvent se produire si vous remplacez un xénotype par un xénotype non violent, à cause de règles comme l'obligation pour un chef de faction d'être capable de violence. Ces personnages peuvent garder leur xénotype d'origine.\n\nPour éviter de graves problèmes si vous supprimez plus tard le xénotype, cet élément enregistre une copie du xénotype personnalisé choisi. Si vous modifiez et enregistrez ensuite ce xénotype, l'élément n'est pas mis à jour automatiquement : choisissez de nouveau le nouveau xénotype personnalisé pour l'actualiser. Utilisez Scenario Amender pour le faire dans une partie existante.</Playwright.ScenParts.ReplaceXenotypeWithCustom.Help>
+
+  <!-- EN: {0} have a {1} chance for {2} xenotype to be replaced with custom xenotype {3}. -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <Playwright.ScenParts.ReplaceXenotypeWithCustom.Summary>{0} ont {1} de chances que leur xénotype {2} soit remplacé par le xénotype personnalisé {3}.</Playwright.ScenParts.ReplaceXenotypeWithCustom.Summary>
+
+  <!-- EN: No colonist rerolls -->
+  <Playwright.ScenParts.NoColonistRerolls>Colons impossibles à relancer</Playwright.ScenParts.NoColonistRerolls>
+
+  <!-- EN: Colonists can't be rerolled during preparation. -->
+  <Playwright.ScenParts.NoColonistRerolls.Summary>Les colons ne peuvent pas être relancés pendant la préparation.</Playwright.ScenParts.NoColonistRerolls.Summary>
+
+  <!-- EN: Prevents you from rerolling colonists in the preparation screen.\n\nDue to technical limitations, you also cannot change their xenotypes in the preparation screen. -->
+  <Playwright.ScenParts.NoColonistRerolls.Help>Vous empêche de relancer les colons dans l'écran de préparation.\n\nEn raison de limites techniques, vous ne pouvez pas non plus y changer leur xénotype.</Playwright.ScenParts.NoColonistRerolls.Help>
+
+  <!-- EN: Additional win conditions -->
+  <Playwright.ScenParts.WinCondition.SummaryIntro>Conditions de victoire supplémentaires</Playwright.ScenParts.WinCondition.SummaryIntro>
+
+  <!-- EN: ({0}/{1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Playwright.ScenParts.WinCondition.Progress>({0}/{1})</Playwright.ScenParts.WinCondition.Progress>
+
+  <!-- EN: (achieved) -->
+  <Playwright.ScenParts.WinCondition.Achieved>(atteint)</Playwright.ScenParts.WinCondition.Achieved>
+
+  <!-- EN: Win Condition: Colonists -->
+  <Playwright.ScenParts.WinCondition_Colony>Condition de victoire : colons</Playwright.ScenParts.WinCondition_Colony>
+
+  <!-- EN: Colonists -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <Playwright.ScenParts.WinCondition_Colony.Colonists>Colons</Playwright.ScenParts.WinCondition_Colony.Colonists>
+
+  <!-- EN: Have {0} colonists -->
+  <!-- Conserver tels quels : {0} -->
+  <Playwright.ScenParts.WinCondition_Colony.Summary>Avoir {0} colons</Playwright.ScenParts.WinCondition_Colony.Summary>
+
+  <!-- EN: You have successfully established a colony of impressive size! -->
+  <Playwright.ScenParts.WinCondition_Colony.WinIntro>Vous avez réussi à fonder une colonie d'une taille impressionnante !</Playwright.ScenParts.WinCondition_Colony.WinIntro>
+
+  <!-- EN: Having already made it this far, your colony is sure to thrive and survive for many generations. But only time will tell. -->
+  <Playwright.ScenParts.WinCondition_Colony.WinEnding>Arrivée jusque-là, votre colonie prospérera et survivra sûrement pendant de nombreuses générations. Mais seul l'avenir le dira.</Playwright.ScenParts.WinCondition_Colony.WinEnding>
+
+  <!-- EN: \n\nThese colonists stand proud:\n\n{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <Playwright.ScenParts.WinCondition_Colony.WinColonists>\n\nCes colons se tiennent fièrement debout :\n\n{0}</Playwright.ScenParts.WinCondition_Colony.WinColonists>
+
+  <!-- EN: Wins the game when you have the specified amount of alive colonists.\n\nDoes not count temporary colonists or guests. Does not count unloaded colonists, such as those in cryptosleep or living in outposts from Vanilla Outposts Expanded.\n\nMind the potential lag when setting this very high. Recommended maximum is 50 on a decent computer. Most vanilla storytellers will stop making it easier to get new colonists when you have around 20 colonists. -->
+  <Playwright.ScenParts.WinCondition_Colony.Help>Vous gagnez la partie quand vous avez le nombre indiqué de colons en vie.\n\nLes colons temporaires et les invités ne comptent pas, ni les colons non chargés, comme ceux en hypersommeil ou installés dans les avant-postes de Vanilla Outposts Expanded.\n\nAttention aux ralentissements possibles avec une valeur très élevée. Maximum recommandé : 50 sur un ordinateur correct. La plupart des narrateurs du jeu de base cessent de faciliter l'arrivée de nouveaux colons à partir de 20 colons environ.</Playwright.ScenParts.WinCondition_Colony.Help>
+
+  <!-- EN: Win Condition: Conquest -->
+  <Playwright.ScenParts.WinCondition_Conquest>Condition de victoire : conquête</Playwright.ScenParts.WinCondition_Conquest>
+
+  <!-- EN: Allow allying -->
+  <Playwright.ScenParts.WinCondition_Conquest.AllowAllies>Autoriser les alliances</Playwright.ScenParts.WinCondition_Conquest.AllowAllies>
+
+  <!-- EN: Ignore orbital settlements -->
+  <Playwright.ScenParts.WinCondition_Conquest.IgnoreOrbitalSettlements>Ignorer les colonies orbitales</Playwright.ScenParts.WinCondition_Conquest.IgnoreOrbitalSettlements>
+
+  <!-- EN: Ally with or destroy every other settlement on the planet -->
+  <Playwright.ScenParts.WinCondition_Conquest.Summary>Rallier ou détruire toutes les autres colonies de la planète</Playwright.ScenParts.WinCondition_Conquest.Summary>
+
+  <!-- EN: Destroy every other settlement on the planet -->
+  <Playwright.ScenParts.WinCondition_Conquest.SummaryNoAllies>Détruire toutes les autres colonies de la planète</Playwright.ScenParts.WinCondition_Conquest.SummaryNoAllies>
+
+  <!-- EN: ({0} settlements remaining) -->
+  <!-- Conserver tels quels : {0} -->
+  <Playwright.ScenParts.WinCondition_Conquest.Progress>(colonies restantes : {0})</Playwright.ScenParts.WinCondition_Conquest.Progress>
+
+  <!-- EN: You have successfully wiped out all your enemies! One by one, your enemies have fallen. You and your allies are now the sole rulers of this planet. -->
+  <Playwright.ScenParts.WinCondition_Conquest.WinIntro>Vous avez anéanti tous vos ennemis ! L'un après l'autre, ils sont tombés. Vos alliés et vous êtes désormais les seuls maîtres de cette planète.</Playwright.ScenParts.WinCondition_Conquest.WinIntro>
+
+  <!-- EN: You have successfully wiped out all other settlements on the planet! One by one, your enemies have fallen. You are now the sole ruler of this planet. -->
+  <Playwright.ScenParts.WinCondition_Conquest.WinIntroNoAllies>Vous avez anéanti toutes les autres colonies de la planète ! L'un après l'autre, vos ennemis sont tombés. Vous régnez désormais sans partage sur cette planète.</Playwright.ScenParts.WinCondition_Conquest.WinIntroNoAllies>
+
+  <!-- EN: No one is left to oppose you. -->
+  <Playwright.ScenParts.WinCondition_Conquest.WinEnding>Il ne reste personne pour s'opposer à vous.</Playwright.ScenParts.WinCondition_Conquest.WinEnding>
+
+  <!-- EN: \n\nThese soldiers have won the battle, and the war:\n\n{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <Playwright.ScenParts.WinCondition_Conquest.WinColonists>\n\nCes soldats ont gagné la bataille, et la guerre :\n\n{0}</Playwright.ScenParts.WinCondition_Conquest.WinColonists>
+
+  <!-- EN: Wins the game when you have wiped out all other settlements except your own.\n\nIf "Allow allying" is enabled, you can also ally factions. In this case, you win the game when only your own and allied settlements remain.\n\nIf "Ignore orbital settlements" is enabled, settlements in orbit (such as the orbital stations from Odyssey) don't count. -->
+  <Playwright.ScenParts.WinCondition_Conquest.Help>Vous gagnez la partie quand vous avez anéanti toutes les colonies autres que les vôtres.\n\nSi « Autoriser les alliances » est activé, vous pouvez aussi vous allier aux factions. Dans ce cas, vous gagnez quand il ne reste que vos colonies et celles de vos alliés.\n\nSi « Ignorer les colonies orbitales » est activé, les colonies en orbite (comme les stations orbitales d'Odyssey) ne comptent pas.</Playwright.ScenParts.WinCondition_Conquest.Help>
+
+  <!-- EN: Win Condition: Royal titles -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <Playwright.ScenParts.WinCondition_RoyalTitles>Condition de victoire : titres royaux</Playwright.ScenParts.WinCondition_RoyalTitles>
+
+  <!-- EN: Colonists with title -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <Playwright.ScenParts.WinCondition_RoyalTitles.Colonists>Colons titrés</Playwright.ScenParts.WinCondition_RoyalTitles.Colonists>
+
+  <!-- EN: Faction -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <Playwright.ScenParts.WinCondition_RoyalTitles.Faction>Faction</Playwright.ScenParts.WinCondition_RoyalTitles.Faction>
+
+  <!-- EN: Title -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : astryl.modernnotifications) : à relire -->
+  <Playwright.ScenParts.WinCondition_RoyalTitles.Title>Titre</Playwright.ScenParts.WinCondition_RoyalTitles.Title>
+
+  <!-- EN: Have {0} colonists with at least royal title {1} with {2} -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Limite: ~77 car. (EN: 57) max=77 -->
+  <Playwright.ScenParts.WinCondition_RoyalTitles.Summary>Avoir {0} colons possédant au moins le titre royal {1} auprès de la faction {2}</Playwright.ScenParts.WinCondition_RoyalTitles.Summary>
+
+  <!-- EN: You have joined the ranks of nobility and prestige! -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~69 car. (EN: 51) max=69 -->
+  <Playwright.ScenParts.WinCondition_RoyalTitles.WinIntro>Vous avez rejoint les rangs de la noblesse et du prestige !</Playwright.ScenParts.WinCondition_RoyalTitles.WinIntro>
+
+  <!-- EN: Will their legacy last? Only time will tell. -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~60 car. (EN: 44) max=60 -->
+  <Playwright.ScenParts.WinCondition_RoyalTitles.WinEnding>Leur héritage perdurera-t-il ? Seul l'avenir le dira.</Playwright.ScenParts.WinCondition_RoyalTitles.WinEnding>
+
+  <!-- EN: \n\nThese prestigious individuals will be known for generations to come:\n\n{0} -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~105 car. (EN: 79) max=105 -->
+  <Playwright.ScenParts.WinCondition_RoyalTitles.WinColonists>\n\nLes générations futures se souviendront de ces prestigieux personnages :\n\n{0}</Playwright.ScenParts.WinCondition_RoyalTitles.WinColonists>
+
+  <!-- EN: Wins the game when you have the specified amount of alive colonists with at least the chosen title with the selected faction (usually the Shattered Empire).\n\nDoes not count temporary colonists or guests. Does not count unloaded colonists, such as those in cryptosleep or living in outposts from Vanilla Outposts Expanded. -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~422 car. (EN: 323) max=422 -->
+  <Playwright.ScenParts.WinCondition_RoyalTitles.Help>Vous gagnez la partie quand vous avez le nombre indiqué de colons en vie possédant au moins le titre choisi auprès de la faction choisie (en général l'Empire brisé).\n\nLes colons temporaires et les invités ne comptent pas, ni les colons non chargés, comme ceux en hypersommeil ou installés dans les avant-postes de Vanilla Outposts Expanded.</Playwright.ScenParts.WinCondition_RoyalTitles.Help>
+
+  <!-- EN: Win Condition: Time -->
+  <Playwright.ScenParts.WinCondition_Time>Condition de victoire : durée</Playwright.ScenParts.WinCondition_Time>
+
+  <!-- EN: Days -->
+  <Playwright.ScenParts.WinCondition_Time.Days>Jours</Playwright.ScenParts.WinCondition_Time.Days>
+
+  <!-- EN: {0} years, {1} days -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Playwright.ScenParts.WinCondition_Time.YearsAndDays>{0} années, {1} jours</Playwright.ScenParts.WinCondition_Time.YearsAndDays>
+
+  <!-- EN: Survive for {0} days -->
+  <!-- Conserver tels quels : {0} -->
+  <Playwright.ScenParts.WinCondition_Time.Summary>Survivre pendant {0} jours</Playwright.ScenParts.WinCondition_Time.Summary>
+
+  <!-- EN: You have stood the test of time! -->
+  <Playwright.ScenParts.WinCondition_Time.WinIntro>Vous avez résisté à l'épreuve du temps !</Playwright.ScenParts.WinCondition_Time.WinIntro>
+
+  <!-- EN: Having already made it this far, your colony is sure to thrive and survive for many generations. But only time will tell. -->
+  <Playwright.ScenParts.WinCondition_Time.WinEnding>Arrivée jusque-là, votre colonie prospérera et survivra sûrement pendant de nombreuses générations. Mais seul l'avenir le dira.</Playwright.ScenParts.WinCondition_Time.WinEnding>
+
+  <!-- EN: \n\nThese colonists stand proud:\n\n{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <Playwright.ScenParts.WinCondition_Time.WinColonists>\n\nCes colons se tiennent fièrement debout :\n\n{0}</Playwright.ScenParts.WinCondition_Time.WinColonists>
+
+  <!-- EN: Wins the game when time passes the specified amount of days. Default is 600 days, meaning you win the game when you reach Year 10.\n\nYou must have at least 1 alive colonist by that point for it to count. Does not count temporary colonists or guests. Does not count unloaded colonists, such as those in cryptosleep or living in outposts from Vanilla Outposts Expanded. -->
+  <Playwright.ScenParts.WinCondition_Time.Help>Vous gagnez la partie quand le nombre de jours indiqué est écoulé. La valeur par défaut est de 600 jours : vous gagnez donc en atteignant l'année 10.\n\nAu moins 1 colon doit être en vie à ce moment-là pour que cela compte. Les colons temporaires et les invités ne comptent pas, ni les colons non chargés, comme ceux en hypersommeil ou installés dans les avant-postes de Vanilla Outposts Expanded.</Playwright.ScenParts.WinCondition_Time.Help>
+
+  <!-- EN: Win Condition: Sell Items -->
+  <Playwright.ScenParts.WinCondition_SellItems>Condition de victoire : vendre des objets</Playwright.ScenParts.WinCondition_SellItems>
+
+  <!-- EN: Sell {0}x {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Playwright.ScenParts.WinCondition_SellItems.Summary>Vendre {0}x {1}</Playwright.ScenParts.WinCondition_SellItems.Summary>
+
+  <!-- EN: You've hit your trading quota! -->
+  <Playwright.ScenParts.WinCondition_SellItems.WinIntro>Vous avez atteint votre quota de ventes !</Playwright.ScenParts.WinCondition_SellItems.WinIntro>
+
+  <!-- EN: Perhaps you will stay on this planet, and continue making it big. Or maybe you will venture for greener pastures, ivory towers, or something else entirely. Only time will tell. -->
+  <Playwright.ScenParts.WinCondition_SellItems.WinEnding>Peut-être resterez-vous sur cette planète pour continuer à faire fortune. Ou peut-être partirez-vous vers de plus verts pâturages, une tour d'ivoire ou tout autre chose. Seul l'avenir le dira.</Playwright.ScenParts.WinCondition_SellItems.WinEnding>
+
+  <!-- EN: \n\nThese merchants have made it big:\n\n{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <Playwright.ScenParts.WinCondition_SellItems.WinColonists>\n\nCes marchands ont fait fortune :\n\n{0}</Playwright.ScenParts.WinCondition_SellItems.WinColonists>
+
+  <!-- EN: Wins the game when you have sold the specified amount of the specified item to traders across your run. This can be any trader.\n \nExample: Sell 5000x Gold over your colony's lifetime. -->
+  <Playwright.ScenParts.WinCondition_SellItems.Help>Vous gagnez la partie quand vous avez vendu la quantité indiquée de l'objet choisi à des marchands au cours de la partie. N'importe quel marchand convient.\n \nExemple : vendre 5000x or pendant toute la vie de votre colonie.</Playwright.ScenParts.WinCondition_SellItems.Help>
+
+  <!-- EN: Win Condition: Sell Items To Faction -->
+  <Playwright.ScenParts.WinCondition_SellItemsToFaction>Condition de victoire : vendre des objets à une faction</Playwright.ScenParts.WinCondition_SellItemsToFaction>
+
+  <!-- EN: Sell {0}x {1} to faction {2} -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <Playwright.ScenParts.WinCondition_SellItemsToFaction.Summary>Vendre {0}x {1} à la faction {2}</Playwright.ScenParts.WinCondition_SellItemsToFaction.Summary>
+
+  <!-- EN: Wins the game when you have sold enough of the specified item, to the specified faction, across your run.\n \nExample: Sell 5000x Gold to the Shattered Empire over your colony's lifetime. -->
+  <Playwright.ScenParts.WinCondition_SellItemsToFaction.Help>Vous gagnez la partie quand vous avez vendu assez de l'objet choisi à la faction choisie au cours de la partie.\n \nExemple : vendre 5000x or à l'Empire brisé pendant toute la vie de votre colonie.</Playwright.ScenParts.WinCondition_SellItemsToFaction.Help>
+
+</LanguageData>

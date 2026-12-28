@@ -1,0 +1,54 @@
+﻿Mod : Playwright (Scenario Editor) [rokk.playwright]  — version jeu 1.7
+Entrées defs : 46, Keyed : 692
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : The Corporation - Mort's Factions, Vanilla Races Expanded - Android, Vanilla Factions Expanded - Empire, Vehicle Framework, Big and Small - Sapient Animals, Scenario Pawns and Corpses - Resumed, Progression: Agriculture, Vanilla Gravship Expanded - Chapter 1, Vanilla Gravship Expanded - Chapter 2, Vanilla Factions Expanded - Deserters, RimCities, Save Our Ship 2, Mechanoid Upgrades, Tabula Rasa
+Note : Defs du mod : 46 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 15 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    25  ScenPartDef
+    20  ScenarioDef
+     1  ThingDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Progression: Agriculture/regrowth medieval overhaul patch.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Mechanoid Upgrades/RangedMechanoid_Turret.xml: CombatExtended.PatchOperationMakeGunCECompatible
+
+== Types de def introuvables (DLL absente ?) ==
+  FacialAnimation.SkinTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.EyeballTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.HeadTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.MouthTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.LidTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.BrowTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.gravship) : type introuvable, repli sur les champs usuels
+  VanillaRacesExpandedInsector.GenelineGeneDef (mod vanillaexpanded.gravship2) : type introuvable, repli sur les champs usuels
+  VFEInsectoids.InsectWaveDef (mod vanillaexpanded.gravship2) : type introuvable, repli sur les champs usuels
+  VSEWW.RewardDef (mod gogatio.mechanoidupgrades) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod gogatio.mechanoidupgrades) : type introuvable, repli sur les champs usuels
+
+== Champs ignorés : utilisés comme identifiant par le code (comparés, clé de dictionnaire, clé Keyed...) ==
+   Une traduction casserait la recherche (cas Facial Animation RightEyeLabel). Une traduction déjà saisie passe en OBSOLETE.
+      13  RimWorld.ScenPart_GameStartDialog.textKey  [nom en *Key, valeur d'un mot (clé Keyed)]  ex. scenario.parts.GameStartDialog.textKey = GameStartDialog
+
+== Champs texte non marqués ignorés (top 40) ==
+      12  ScenPart_PlanetLayer.tag
+       5  StartingAnimalSapient.CountBuffer
+       1  ScenPart_GameStartDialog.textKey
+
+== Avertissements ==
+  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_SealedExoskeleton)
+  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_MicrogravityAdapted)
+  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_AstrofuelSacks)
+  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_FloatingOrgans)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/VFEI2_VGE_ArtificialExoHive)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/VFEI2_VGE_Subcreeper)
+  ParentName introuvable : VFEI2_TurretBase (def ThingDef/VFEI2_Siegeworm)
+  ParentName introuvable : VFEI2_ThumperBase (def ThingDef/VFEI2_Thumper_Nullipede)
+  ParentName introuvable : VFEI2_PherocoreBase (def ThingDef/VFEI2_PherocoreExo)
+  ParentName introuvable : GrenadeRecipeBase (def RecipeDef/MU_MakeFragGrenade)
+  ParentName introuvable : GrenadeRecipeBase (def RecipeDef/MU_MakeIncendiaryGrenade)
+  ParentName introuvable : GrenadeRecipeBase (def RecipeDef/MU_MakeEMPGrenade)
+  ParentName introuvable : BaseGrenadeEquipment (def ThingDef/MU_Weapon_Grenade_Frag)
+  ParentName introuvable : BaseGrenadeEquipment (def ThingDef/MU_Weapon_Grenade_EMP)
+  ParentName introuvable : BaseGrenadeEquipment (def ThingDef/MU_Weapon_Grenade_Incendiary)
