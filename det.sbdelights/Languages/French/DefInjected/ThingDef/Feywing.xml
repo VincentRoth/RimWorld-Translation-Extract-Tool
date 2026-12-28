@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: feywing -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <SD_Feywing.label>aile de fée</SD_Feywing.label>
+
+  <!-- EN: The torn off wings of a fey. Somehow, some intrepid stoneborn thought to roll and smoke these like a joint, and now it has become a sought after drug due to its uniquely potent high. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SD_Feywing.description>Les ailes arrachées d'une fée. On ne sait comment, un né-de-pierre intrépide a eu l'idée de les rouler et de les fumer comme un joint, et c'est désormais une drogue recherchée pour son effet d'une puissance unique.</SD_Feywing.description>
+
+  <!-- EN: Smoke {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <SD_FeywingJoint.ingestible.ingestCommandString>Fumer {0}</SD_FeywingJoint.ingestible.ingestCommandString>
+
+  <!-- EN: Smoking {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <SD_FeywingJoint.ingestible.ingestReportString>Fume {0}.</SD_FeywingJoint.ingestible.ingestReportString>
+
+  <!-- EN: Consuming {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <SD_FeywingJoint.ingestible.ingestReportStringEat>Consomme un {0}.</SD_FeywingJoint.ingestible.ingestReportStringEat>
+
+  <!-- EN: feywing joint -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <SD_FeywingJoint.label>joint d'ailes de fée</SD_FeywingJoint.label>
+
+  <!-- EN: Fey wings rolled up into a joint. Perhaps due to the unique properties of both the fey and the sweetwine it is so attracted to, this joint imparts a powerful high that seems to enhance the abilities of anyone who ingests it, while leaving the person with a feeling of deep serenity. Such joints are very rare to come across due to the nature of their production, so care must be taken that an addiction is not formed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SD_FeywingJoint.description>Des ailes de fée roulées en joint. Peut-être grâce aux propriétés uniques de la fée et du vin doux qui l'attire tant, ce joint procure un effet puissant qui semble améliorer les capacités de quiconque le consomme, tout en laissant un profond sentiment de sérénité. La façon dont ils sont produits rend ces joints très rares ; il faut donc prendre garde à ne pas en devenir dépendant.</SD_FeywingJoint.description>
+
+</LanguageData>

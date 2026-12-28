@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>lesson(priority=-1)->things happen</li>
+    <li>r_pattern->"[r_dwarfLessonIntro] [r_lesson]. [r_lessonReinforcement] [r_dwarfLessonReinforcement]"\n\n  - [lessonAttribution]</li>
+    <li>lessonAttribution->fragment of a [edited] [saga] found [museum]</li>
+    <li>edited->damaged</li>
+    <li>edited->misinterpreted</li>
+    <li>edited->ancient</li>
+    <li>edited->forgotten</li>
+    <li>edited->preserved</li>
+    <li>saga->runic tablet</li>
+    <li>saga->techscroll relic</li>
+    <li>saga->ancient rhyme</li>
+    <li>saga->drinking song</li>
+    <li>museum->in the mind of a wise grudgekeepers</li>
+    <li>museum->on an axe, intricately carved</li>
+    <li>museum->in the ruined forge of Gundabad Prime</li>
+    <li>museum->in the grand halls of Grugni</li>
+    <li>museum->in the scrollshelves of Amadar</li>
+    <li>museum->on a statue of Erebor Grandmount</li>
+    <li>dwarfLessonIntro->Upon the anvil of Grugni, these legends were forged:</li>
+    <li>dwarfLessonIntro->Carried through the ages by Olituv, these scrolls tell:</li>
+    <li>dwarfLessonIntro->May the hand and anvil of Forgram teach you this:</li>
+    <li>dwarfLessonIntro->For Belhjorn's words rings across the heavens and stars:</li>
+    <li>dwarfLessonIntro->With the strike of each pick, Mahal heeds:</li>
+    <li>dwarfLessonIntro->Tomkar's freezing embrace kills and maims, but it also heeds:</li>
+    <li>dwarfLessonIntro->Through Uhjit's vile sins, we spread the word:</li>
+    <li>dwarfLessonIntro->In the rock womb of Lugar's realm, she tells us all:</li>
+    <li>dwarfLessonReinforcement->For Grugni's beard blesses us.</li>
+    <li>dwarfLessonReinforcement->With your efforts, the forge burns bright.</li>
+    <li>dwarfLessonReinforcement->With your strength, the mine grows larger.</li>
+    <li>dwarfLessonReinforcement->With your cry, the hall grows joyful.</li>
+    <li>dwarfLessonReinforcement->Forgram carves into the worldblade your name.</li>
+    <li>dwarfLessonReinforcement->The strength of Belhjorn upholds those who do good.</li>
+    <li>dwarfLessonReinforcement->May Tomkar's frost bring us closer..</li>
+    <li>lessonReinforcement->And so the tale will live on.</li>
+   -->
+  <!-- Conserver tels quels : [r_dwarfLessonIntro] [r_lesson] [r_lessonReinforcement] [r_dwarfLessonReinforcement] [lessonAttribution] [edited] [saga] [museum] -->
+  <DV_Structure_Dwarven_Description.rules.rulesStrings>
+    <li>lesson(priority=-1)-&gt;il se passe des choses</li>
+    <li>r_pattern-&gt;« [r_dwarfLessonIntro] [r_lesson]. [r_lessonReinforcement] [r_dwarfLessonReinforcement] »\n\n  - [lessonAttribution]</li>
+    <li>lessonAttribution-&gt;fragment [saga] [museum]</li>
+    <li>saga-&gt;d'une tablette runique [editedF]</li>
+    <li>saga-&gt;d'une relique de technoparchemin [editedF]</li>
+    <li>saga-&gt;d'une comptine ancestrale [editedF]</li>
+    <li>saga-&gt;d'une chanson à boire [editedF]</li>
+    <li>editedF-&gt;endommagée</li>
+    <li>editedF-&gt;mal interprétée</li>
+    <li>editedF-&gt;ancienne</li>
+    <li>editedF-&gt;oubliée</li>
+    <li>editedF-&gt;préservée</li>
+    <li>museum-&gt;conservé dans l'esprit d'un sage garde-rancune</li>
+    <li>museum-&gt;finement gravé sur une hache</li>
+    <li>museum-&gt;trouvé dans la forge en ruine de Gundabad Prime</li>
+    <li>museum-&gt;trouvé dans les grandes salles de Grugni</li>
+    <li>museum-&gt;trouvé sur les étagères à parchemins d'Amadar</li>
+    <li>museum-&gt;trouvé sur une statue d'Erebor Grandmount</li>
+    <li>dwarfLessonIntro-&gt;Sur l'enclume de Grugni, ces légendes furent forgées :</li>
+    <li>dwarfLessonIntro-&gt;Portés à travers les âges par Olituv, ces parchemins racontent :</li>
+    <li>dwarfLessonIntro-&gt;Que la main et l'enclume de Forgram vous enseignent ceci :</li>
+    <li>dwarfLessonIntro-&gt;Car les paroles de Belhjorn résonnent à travers les cieux et les étoiles :</li>
+    <li>dwarfLessonIntro-&gt;À chaque coup de pioche, Mahal écoute :</li>
+    <li>dwarfLessonIntro-&gt;L'étreinte glaciale de Tomkar tue et mutile, mais elle écoute aussi :</li>
+    <li>dwarfLessonIntro-&gt;À travers les vils péchés d'Uhjit, nous répandons la parole :</li>
+    <li>dwarfLessonIntro-&gt;Dans la matrice rocheuse du royaume de Lugar, elle nous le dit à tous :</li>
+    <li>dwarfLessonReinforcement-&gt;Car la barbe de Grugni nous bénit.</li>
+    <li>dwarfLessonReinforcement-&gt;Par vos efforts, la forge brûle d'un vif éclat.</li>
+    <li>dwarfLessonReinforcement-&gt;Par votre force, la mine s'agrandit.</li>
+    <li>dwarfLessonReinforcement-&gt;Par votre cri, la salle s'emplit de joie.</li>
+    <li>dwarfLessonReinforcement-&gt;Forgram grave votre nom dans la lame-monde.</li>
+    <li>dwarfLessonReinforcement-&gt;La force de Belhjorn soutient ceux qui font le bien.</li>
+    <li>dwarfLessonReinforcement-&gt;Que le gel de Tomkar nous rapproche...</li>
+    <li>lessonReinforcement-&gt;Ainsi le récit perdurera.</li>
+  </DV_Structure_Dwarven_Description.rules.rulesStrings>
+
+</LanguageData>

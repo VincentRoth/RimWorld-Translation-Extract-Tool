@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: longrifle bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Bullet_Longrifle.label>balle de fusil long</Bullet_Longrifle.label>
+
+  <!-- EN: precision longrifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <DV_Gun_PrecisionLongrifle.label>fusil long de précision</DV_Gun_PrecisionLongrifle.label>
+
+  <!-- EN: An advanced long-range sniper rifle. High caliber, high velocity bullets fly blindingly fast towards targets. The long range scope is only compatible with the eyes of people with the farsighted gene, and it allows the wielder to fire at extremely long ranges.n\n\Due to the weapon's sheer size and weight, it is slow to aim and hard to move with when equipped.n\n\The longrifle is employed by venator bounty hunters and assassins alike. In their hands, every shot hits. If you hear it, you weren't the target. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_PrecisionLongrifle.description>Un fusil de précision perfectionné à longue portée. Ses balles de gros calibre à haute vélocité filent vers leurs cibles à une vitesse fulgurante. Sa lunette à longue portée n'est compatible qu'avec les yeux des porteurs du gène « hypermétrope » et permet de tirer à des distances extrêmes.\n\nEn raison de la taille et du poids de l'arme, il est lent à pointer et gêne les déplacements de celui qui en est équipé.\n\nLe fusil long est employé par les chasseurs de primes comme par les assassins venators. Entre leurs mains, chaque tir fait mouche. Si vous l'entendez, c'est que vous n'étiez pas la cible.</DV_Gun_PrecisionLongrifle.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <DV_Gun_PrecisionLongrifle.tools.stock.label>crosse</DV_Gun_PrecisionLongrifle.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DV_Gun_PrecisionLongrifle.tools.barrel.label>canon</DV_Gun_PrecisionLongrifle.tools.barrel.label>
+
+  <!-- EN: precision longrifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <DV_Gun_PrecisionLongrifle.verbs.Verb_Shoot.label>fusil long de précision</DV_Gun_PrecisionLongrifle.verbs.Verb_Shoot.label>
+
+</LanguageData>

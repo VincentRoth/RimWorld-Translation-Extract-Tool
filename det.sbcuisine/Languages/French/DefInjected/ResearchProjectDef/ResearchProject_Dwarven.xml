@@ -1,0 +1,276 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: fungus crops -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 12) max=26 -->
+  <SC_DwarvenCrops.label>cultures fongiques</SC_DwarvenCrops.label>
+
+  <!-- EN: Plant various plants engineered by the stoneborn for cooking. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <SC_DwarvenCrops.description>Vous permet de cultiver diverses plantes conçues par les nés-de-pierre pour la cuisine.</SC_DwarvenCrops.description>
+
+  <!-- EN: sweet mushrooms -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 15) max=26 -->
+  <SC_DwarvenCrops_Sweet.label>champignons sucrés</SC_DwarvenCrops_Sweet.label>
+
+  <!-- EN: Plant fungus engineered to produce sweet and luxurious things, like gemberries and chocobark. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <SC_DwarvenCrops_Sweet.description>Vous permet de cultiver des champignons conçus pour produire des denrées sucrées et luxueuses, comme les gemmebaies et la chocorce.</SC_DwarvenCrops_Sweet.description>
+
+  <!-- EN: jelly farming -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 13) max=26 -->
+  <SC_InsectFarming.label>culture de gelée</SC_InsectFarming.label>
+
+  <!-- EN: Place juvenile queens into artificial hives for farming insect jelly. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <SC_InsectFarming.description>Vous permet de placer de jeunes reines dans des ruches artificielles pour produire de la gelée d'insecte.</SC_InsectFarming.description>
+
+  <!-- EN: 
+    <li>subject->jelly farming</li>
+    <li>subject_story->discovered the ability to farm miniscule insectoids</li>
+    <li>subject_story->stole insect jelly from an insectoid hive for years</li>
+    <li>subject_story->had a pet insectiary</li>
+    <li>subject_gerund->farming jelly</li>
+   -->
+  <SC_InsectFarming.generalRules.rulesStrings>
+    <li>subject-&gt;la production de gelée</li>
+    <li>subject_story-&gt;a découvert comment élever de minuscules insectoïdes</li>
+    <li>subject_story-&gt;a volé pendant des années la gelée d'une ruche d'insectoïdes</li>
+    <li>subject_story-&gt;avait une insectière de compagnie</li>
+    <li>subject_gerund-&gt;en produisant de la gelée</li>
+  </SC_InsectFarming.generalRules.rulesStrings>
+
+  <!-- EN: butter churning -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 15) max=26 -->
+  <SC_ButterChurning.label>barattage du beurre</SC_ButterChurning.label>
+
+  <!-- EN: Produce butter with milk and fungus, for various cooking applications. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <SC_ButterChurning.description>Vous permet de produire du beurre avec du lait et des champignons, pour divers usages en cuisine.</SC_ButterChurning.description>
+
+  <!-- EN: 
+    <li>subject->butter churning</li>
+    <li>subject_story->discovered that cream goes through various stages when churned</li>
+    <li>subject_story->accidentally made butter in a cart</li>
+    <li>subject_story->used butter to bake cookies</li>
+    <li>subject_gerund->churning butter</li>
+   -->
+  <SC_ButterChurning.generalRules.rulesStrings>
+    <li>subject-&gt;le barattage du beurre</li>
+    <li>subject_story-&gt;a découvert que la crème passe par plusieurs états quand on la baratte</li>
+    <li>subject_story-&gt;a fait du beurre par accident dans une charrette</li>
+    <li>subject_story-&gt;a fait des biscuits avec du beurre</li>
+    <li>subject_gerund-&gt;en barattant du beurre</li>
+  </SC_ButterChurning.generalRules.rulesStrings>
+
+  <!-- EN: bitter production -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 17) max=26 -->
+  <SC_BitterProduction.label>production d'amer</SC_BitterProduction.label>
+
+  <!-- EN: Grow bitterpot plants, harvest nectar and brew it into bitterstrug. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <SC_BitterProduction.description>Vous permet de cultiver des amerpots, d'en récolter le nectar et de le brasser en amerstrug.</SC_BitterProduction.description>
+
+  <!-- EN: 
+    <li>subject->bitterbarrel growth</li>
+    <li>subject_story->lived on bitter nectar for weeks</li>
+    <li>subject_story->used bitterstrug to wake up every morning</li>
+    <li>subject_story->created the best spongecake in the sector</li>
+    <li>subject_gerund->brewing bitterstrug</li>
+   -->
+  <SC_BitterProduction.generalRules.rulesStrings>
+    <li>subject-&gt;la culture des amerpots</li>
+    <li>subject_story-&gt;s'est nourri{ANYPAWN_gender ? : e} de nectar amer pendant des semaines</li>
+    <li>subject_story-&gt;buvait de l'amerstrug chaque matin pour se réveiller</li>
+    <li>subject_story-&gt;a créé la meilleure génoise du secteur</li>
+    <li>subject_gerund-&gt;en brassant de l'amerstrug</li>
+  </SC_BitterProduction.generalRules.rulesStrings>
+
+  <!-- EN: kitchen furnishing -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <SC_KitchenFurnishing.label>mobilier de cuisine</SC_KitchenFurnishing.label>
+
+  <!-- EN: Build furniture for kitchens and feast halls. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <SC_KitchenFurnishing.description>Vous permet de construire des meubles pour les cuisines et les salles de festin.</SC_KitchenFurnishing.description>
+
+  <!-- EN: kitchen appliances -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <SC_KitchenAppliances.label>équipement de cuisine</SC_KitchenAppliances.label>
+
+  <!-- EN: Build functional appliances for kitchens and feast halls. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <SC_KitchenAppliances.description>Vous permet de construire des appareils fonctionnels pour les cuisines et les salles de festin.</SC_KitchenAppliances.description>
+
+  <!-- EN: prime cuisine -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 13) max=26 -->
+  <SC_PrimeCuisine.label>cuisine de choix</SC_PrimeCuisine.label>
+
+  <!-- EN: Build the carving table and harvest prime cuts from specific animals. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <SC_PrimeCuisine.description>Vous permet de construire la table de découpe et de prélever des pièces de choix sur certains animaux.</SC_PrimeCuisine.description>
+
+  <!-- EN: basic baking -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 12) max=26 -->
+  <SC_BasicBaking.label>boulangerie de base</SC_BasicBaking.label>
+
+  <!-- EN: Build the dwarven kiln to begin baking goods from flour. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <SC_BasicBaking.description>Vous permet de construire le four nain pour commencer à cuire des produits à base de farine.</SC_BasicBaking.description>
+
+  <!-- EN: About: Baking -->
+  <SC_BasicBaking.discoveredLetterTitle>À propos : la boulangerie</SC_BasicBaking.discoveredLetterTitle>
+
+  <!-- EN: Your colony has discovered the wondrous world of stoneborn baking! By planting moldwheat, your colonists can harvest moldflour and bake it into rockbread, or use the oven to prepare simple stews! -->
+  <SC_BasicBaking.discoveredLetterText>Votre colonie a découvert le monde merveilleux de la boulangerie née-de-pierre ! En cultivant du moisiblé, vos colons peuvent récolter de la farine fongique et la cuire en pain de roche, ou utiliser le four pour préparer de simples ragoûts !</SC_BasicBaking.discoveredLetterText>
+
+  <!-- EN: 
+    <li>subject->baking</li>
+    <li>subject_story->was invited to a stoneborn feast and became intrepidly curious</li>
+    <li>subject_story->constructed a simple clay oven to bake bread</li>
+    <li>subject_story->was part of a cooking entourage for a stoneborn underlord</li>
+    <li>subject_gerund->utilizing flour</li>
+   -->
+  <SC_BasicBaking.generalRules.rulesStrings>
+    <li>subject-&gt;la boulangerie</li>
+    <li>subject_story-&gt;a été invité{ANYPAWN_gender ? : e} à un festin né-de-pierre et s'est pris{ANYPAWN_gender ? : e} d'une curiosité intrépide</li>
+    <li>subject_story-&gt;a construit un simple four en argile pour cuire du pain</li>
+    <li>subject_story-&gt;a fait partie de la brigade de cuisine d'un seigneur des profondeurs né-de-pierre</li>
+    <li>subject_gerund-&gt;en utilisant de la farine</li>
+  </SC_BasicBaking.generalRules.rulesStrings>
+
+  <!-- EN: dough preparation -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 17) max=26 -->
+  <SC_BasicDough.label>préparation de la pâte</SC_BasicDough.label>
+
+  <!-- EN: Construct the preparation table to make dough out of milk and flour. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <SC_BasicDough.description>Vous permet de construire le plan de préparation pour faire de la pâte avec du lait et de la farine.</SC_BasicDough.description>
+
+  <!-- EN: 
+    <li>subject->dough</li>
+    <li>subject_story->discovered the incredibly properties of moldflour</li>
+    <li>subject_story->created the first rockpie, accidentally</li>
+    <li>subject_story->smacked the lights out of a bandit with a rockpie shell</li>
+    <li>subject_gerund->kneading dough</li>
+   -->
+  <SC_BasicDough.generalRules.rulesStrings>
+    <li>subject-&gt;la pâte</li>
+    <li>subject_story-&gt;a découvert les propriétés incroyables de la farine fongique</li>
+    <li>subject_story-&gt;a créé par accident la première tourte de roche</li>
+    <li>subject_story-&gt;a assommé un bandit avec une croûte de tourte de roche</li>
+    <li>subject_gerund-&gt;en pétrissant de la pâte</li>
+  </SC_BasicDough.generalRules.rulesStrings>
+
+  <!-- EN: aging and drying -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 16) max=26 -->
+  <SC_SalamiAndCheese.label>affinage et séchage</SC_SalamiAndCheese.label>
+
+  <!-- EN: Prepare fresh cheese to let it age into proper dwarven cheese, or cure raw meat for storing or traveling. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <SC_SalamiAndCheese.description>Vous permet de préparer du fromage frais et de l'affiner en véritable fromage nain, ou de sécher de la viande crue pour la conserver ou l'emporter en voyage.</SC_SalamiAndCheese.description>
+
+  <!-- EN: 
+    <li>subject->curing</li>
+    <li>subject_story->made enough cheese to feed a starving platewyrm</li>
+    <li>subject_story->accidentally let some cheese age for too long</li>
+    <li>subject_story->supplied an entire expedition with cured meat</li>
+    <li>subject_story->lived purely off of salted fish for years</li>
+    <li>subject_gerund->curing meat and cheese</li>
+   -->
+  <SC_SalamiAndCheese.generalRules.rulesStrings>
+    <li>subject-&gt;la salaison</li>
+    <li>subject_story-&gt;a fait assez de fromage pour nourrir un ver-cuirasse affamé</li>
+    <li>subject_story-&gt;a laissé par accident du fromage s'affiner trop longtemps</li>
+    <li>subject_story-&gt;a approvisionné une expédition entière en viande séchée</li>
+    <li>subject_story-&gt;n'a vécu que de poisson salé pendant des années</li>
+    <li>subject_gerund-&gt;en séchant de la viande et en affinant du fromage</li>
+  </SC_SalamiAndCheese.generalRules.rulesStrings>
+
+  <!-- EN: pastry arts -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 11) max=26 -->
+  <SC_PastryArts.label>art de la pâtisserie</SC_PastryArts.label>
+
+  <!-- EN: Prepare pastry dough with milk, flour and insect jelly/eggs, then bake it into pastries and pies. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <SC_PastryArts.description>Vous permet de préparer de la pâte à pâtisserie avec du lait, de la farine et de la gelée d'insecte ou des œufs, puis de la cuire en pâtisseries et en tartes.</SC_PastryArts.description>
+
+  <!-- EN: 
+    <li>subject->pastries</li>
+    <li>subject_story->satisfied the palate of the pickiest minefather of the sector</li>
+    <li>subject_story->baked one of the best cakes known to stonebornkind</li>
+    <li>subject_story->cooked berry and chocolate pies for [ANYPAWN_possessive] entire fleet</li>
+    <li>subject_gerund->baking sweets and pastries</li>
+   -->
+  <!-- Conserver tels quels : [ANYPAWN_possessive] -->
+  <SC_PastryArts.generalRules.rulesStrings>
+    <li>subject-&gt;la pâtisserie</li>
+    <li>subject_story-&gt;a satisfait le palais du père de mine le plus difficile du secteur</li>
+    <li>subject_story-&gt;a cuit l'un des meilleurs gâteaux que les nés-de-pierre aient connus</li>
+    <li>subject_story-&gt;a cuisiné des tartes aux baies et au chocolat pour toute sa flotte</li>
+    <li>subject_gerund-&gt;en cuisant des friandises et des pâtisseries</li>
+  </SC_PastryArts.generalRules.rulesStrings>
+
+  <!-- EN: feasts galore -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 13) max=26 -->
+  <SC_FeastGalore.label>festins à foison</SC_FeastGalore.label>
+
+  <!-- EN: Bake, roast and boil large feasts: meals that increase mood by a lot when warm, but get worse when frozen. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <SC_FeastGalore.description>Vous permet de cuire, de rôtir et de faire bouillir de grands festins : des plats qui améliorent beaucoup l'humeur lorsqu'ils sont chauds, mais se dégradent une fois congelés.</SC_FeastGalore.description>
+
+  <!-- EN: 
+    <li>subject->feasts</li>
+    <li>subject_story->prepared a massive feast for an important stoneborn ceremony</li>
+    <li>subject_story->participated at a feast in the massive hall of Grugni</li>
+    <li>subject_story->invented roasted megascarab by leaving an oven on for too long</li>
+    <li>subject_gerund->cooking large feasts</li>
+   -->
+  <SC_FeastGalore.generalRules.rulesStrings>
+    <li>subject-&gt;les festins</li>
+    <li>subject_story-&gt;a préparé un immense festin pour une importante cérémonie née-de-pierre</li>
+    <li>subject_story-&gt;a participé à un festin dans l'immense salle de Grugni</li>
+    <li>subject_story-&gt;a inventé le mégascarabée rôti en laissant un four allumé trop longtemps</li>
+    <li>subject_gerund-&gt;en cuisinant de grands festins</li>
+  </SC_FeastGalore.generalRules.rulesStrings>
+
+  <!-- EN: grilling -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 8) max=26 -->
+  <SC_Grilling.label>grillades</SC_Grilling.label>
+
+  <!-- EN: Grill various raw foods into skewers or burgers on the hot grill. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <SC_Grilling.description>Vous permet de griller divers aliments crus en brochettes ou en burgers sur le gril brûlant.</SC_Grilling.description>
+
+  <!-- EN: 
+    <li>subject->grilling</li>
+    <li>subject_story->worked as a cook at a cave banquet</li>
+    <li>subject_story->tried hundreds of different food combinations for skewers</li>
+    <li>subject_story->was inspired by ancient texts to reinvent the burger</li>
+    <li>subject_story->was sued by Burger Baron for trying to copy the idea of the burger</li>
+    <li>subject_gerund->grilling burgers and skewers</li>
+   -->
+  <SC_Grilling.generalRules.rulesStrings>
+    <li>subject-&gt;la grillade</li>
+    <li>subject_story-&gt;a travaillé comme {ANYPAWN_gender ? cuisinier : cuisinière} à un banquet dans une caverne</li>
+    <li>subject_story-&gt;a essayé des centaines de combinaisons d'aliments pour ses brochettes</li>
+    <li>subject_story-&gt;s'est inspiré{ANYPAWN_gender ? : e} de textes anciens pour réinventer le burger</li>
+    <li>subject_story-&gt;a été poursuivi{ANYPAWN_gender ? : e} en justice par Burger Baron pour avoir tenté de copier l'idée du burger</li>
+    <li>subject_gerund-&gt;en grillant des burgers et des brochettes</li>
+  </SC_Grilling.generalRules.rulesStrings>
+
+</LanguageData>

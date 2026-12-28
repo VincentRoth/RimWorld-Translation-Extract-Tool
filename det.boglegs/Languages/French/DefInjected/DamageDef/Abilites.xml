@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: muckspit -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <DV_Damage_MuckSpit.label>crachat de fange</DV_Damage_MuckSpit.label>
+
+  <!-- EN: {0} has been killed. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <DV_Damage_MuckSpit.deathMessage>{0} a été {PAWN_gender ? tué : tuée : tué(e)}.</DV_Damage_MuckSpit.deathMessage>
+
+</LanguageData>

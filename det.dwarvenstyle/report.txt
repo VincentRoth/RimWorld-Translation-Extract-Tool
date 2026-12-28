@@ -1,0 +1,37 @@
+﻿Mod : Stoneborn - Dwarven Style Pack [det.dwarvenstyle]  — version jeu 1.7
+Entrées defs : 51, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Altered Carbon 2: ReSleeved, Vanilla Furniture Expanded, Epochs - Incense, Stoneborn - Cuisine, Epochs - Pottery
+Note : Defs du mod : 51 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 2 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    16  MemeDef
+    12  TerrainDef
+     9  ColorDef
+     8  ThingDef
+     2  CultureDef
+     1  IdeoStoryPatternDef
+     1  RulePackDef
+     1  StyleCategoryDef
+     1  DesignatorDropdownGroupDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_General
+  Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_SleeveGrowing
+  Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_EditStack
+
+== Types de def introuvables (DLL absente ?) ==
+  VREAndroids.AndroidGeneDef (mod hlx.ultratechalteredcarbon) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+      18  DeityNameType.name
+       4  ThingDef.replaceTags
+       2  CultureDef.iconPath
+       2  MemeDef.iconPath
+       2  IdeoStoryPatternDef.noCapitalizeFirstSentence
+       2  SubSoundDef.name
+
+== Avertissements ==
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AC_NeuralModule)

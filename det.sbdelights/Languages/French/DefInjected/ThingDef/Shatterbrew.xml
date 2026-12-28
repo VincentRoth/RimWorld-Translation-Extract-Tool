@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: raw shatterbrew -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <SD_RawShatterbrew.label>brassefracas crue</SD_RawShatterbrew.label>
+
+  <!-- EN: An oversized alcoholic stew chock-full of meat, plant matter and stoutcap. It needs to be fermented for over a quadrum to be enjoyable, but when drank it functions as an entire buffet in a pot, which leaves you nicely fed, and quite tipsy. Stoneborn typically find pride in smashing the vessel after downing it's contents, hence the name, and shatterbrew drinking competitions are a common pastime in their fortresses. This specific urn isn't ready yet, and must be fermented more before being ingested. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SD_RawShatterbrew.description>Un énorme ragoût alcoolisé, bourré de viande, de végétaux et de chapestout. Il doit fermenter plus d'une saison pour être agréable, mais une fois bu, c'est un buffet entier dans une marmite, qui laisse bien nourri et passablement éméché. Les nés-de-pierre mettent un point d'honneur à fracasser le récipient après l'avoir vidé, d'où son nom, et les concours de brassefracas sont un passe-temps courant dans leurs forteresses. Cette urne n'est pas encore prête et doit encore fermenter avant d'être consommée.</SD_RawShatterbrew.description>
+
+  <!-- EN: Gulp {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <SD_FermentedShatterbrew.ingestible.ingestCommandString>Engloutir {0}</SD_FermentedShatterbrew.ingestible.ingestCommandString>
+
+  <!-- EN: Gulping {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <SD_FermentedShatterbrew.ingestible.ingestReportString>Engloutit {0}.</SD_FermentedShatterbrew.ingestible.ingestReportString>
+
+  <!-- EN: fermented shatterbrew -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <SD_FermentedShatterbrew.label>brassefracas fermentée</SD_FermentedShatterbrew.label>
+
+  <!-- EN: An oversized alcoholic stew chock-full of meat, plant matter and stoutcap. Fully fermented, and can be drank. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SD_FermentedShatterbrew.description>Un énorme ragoût alcoolisé, bourré de viande, de végétaux et de chapestout. Entièrement fermenté, il peut être bu.</SD_FermentedShatterbrew.description>
+
+</LanguageData>

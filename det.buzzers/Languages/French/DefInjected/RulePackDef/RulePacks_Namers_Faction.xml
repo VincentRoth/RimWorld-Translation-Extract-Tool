@@ -1,0 +1,144 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_name(p=2)->[nameCore]</li>
+    <li>r_name->[nameCore] [buzzer_conglomerate]</li>
+    <li>r_name->[buzzer_conglomerate] of [nameCore]</li>
+    <li>maybeApostrophe->''</li>
+    <li>maybeApostrophe(p=3)->'</li>
+    <li>nameCore->[SylI][maybeApostrophe][SylI]</li>
+    <li>nameCore->[SylI][maybeApostrophe][SylI][maybeApostrophe][SylI]</li>
+    <li>nameCore->[SylI][maybeApostrophe][end]</li>
+    <li>nameCore->[SylI][maybeApostrophe][SylI][maybeApostrophe][end]</li>
+    <li>end->kik</li>
+    <li>end->klik</li>
+    <li>end->clik</li>
+    <li>end->klak</li>
+    <li>end->chit</li>
+    <li>end->crik</li>
+    <li>end->crak</li>
+    <li>end->clak</li>
+    <li>end->chit</li>
+    <li>end->skit</li>
+    <li>end->skrit</li>
+    <li>buzzer_conglomerate->swarm</li>
+    <li>buzzer_conglomerate->cluster</li>
+    <li>buzzer_conglomerate->cloud</li>
+    <li>buzzer_conglomerate->intrusion</li>
+    <li>buzzer_conglomerate->hive</li>
+    <li>buzzer_conglomerate->infestation</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [nameCore] [buzzer_conglomerate] [SylI] [maybeApostrophe] [end] -->
+  <DV_NamerFactionOutlanderBuzzer.rulePack.rulesStrings>
+    <li>r_name(p=2)->[nameCore]</li>
+    <li>r_name(p=2)->[buzzer_conglomerate] de [nameCore]</li>
+    <li>maybeApostrophe->''</li>
+    <li>maybeApostrophe(p=3)->'</li>
+    <li>end->kik</li>
+    <li>end->klik</li>
+    <li>end->clik</li>
+    <li>end->klak</li>
+    <li>end->chit</li>
+    <li>end->crik</li>
+    <li>end->crak</li>
+    <li>end->clak</li>
+    <li>end->chit</li>
+    <li>end->skit</li>
+    <li>end->skrit</li>
+    <li>nameCore->[SylI_Cap][maybeApostrophe][SylI]</li>
+    <li>nameCore->[SylI_Cap][maybeApostrophe][SylI][maybeApostrophe][SylI]</li>
+    <li>nameCore->[SylI_Cap][maybeApostrophe][end]</li>
+    <li>nameCore->[SylI_Cap][maybeApostrophe][SylI][maybeApostrophe][end]</li>
+    <li>buzzer_conglomerate->essaim</li>
+    <li>buzzer_conglomerate->grappe</li>
+    <li>buzzer_conglomerate->nuée</li>
+    <li>buzzer_conglomerate->intrusion</li>
+    <li>buzzer_conglomerate->ruche</li>
+    <li>buzzer_conglomerate->infestation</li>
+  </DV_NamerFactionOutlanderBuzzer.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>SylI->WordParts/Syllables_Impid</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <DV_NamerFactionOutlanderBuzzer.rulePack.rulesFiles>
+    <li>SylI->WordParts/Syllables_Impid</li>
+    <li>SylI_Cap->WordParts/Syllables_Impid_Cap</li>
+  </DV_NamerFactionOutlanderBuzzer.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>r_name->[townname_wordgen]</li>
+    <li>maybeApostrophe->''</li>
+    <li>maybeApostrophe(p=3)->'</li>
+    <li>townname_wordgen->[SylI][maybeApostrophe][SylI]</li>
+    <li>townname_wordgen->[SylI][maybeApostrophe][SylI][maybeApostrophe][SylI]</li>
+    <li>townname_wordgen->[SylI][maybeApostrophe][townend]</li>
+    <li>townname_wordgen->[SylI][maybeApostrophe][SylI][maybeApostrophe][townend]</li>
+    <li>townend->sik</li>
+    <li>townend->kilk</li>
+    <li>townend->brug</li>
+    <li>townend->drub</li>
+    <li>townend->clak</li>
+    <li>townend->chitt</li>
+    <li>townend->skrat</li>
+    <li>townend->skrit</li>
+    <li>townend->ik</li>
+    <li>townend->ak</li>
+    <li>townend->klakk</li>
+    <li>townend->kick</li>
+    <li>townend->clic</li>
+    <li>townend->fick</li>
+    <li>townend->tick</li>
+    <li>townend->drr</li>
+    <li>townend->frr</li>
+    <li>townend->mrr</li>
+    <li>townend->burm</li>
+    <li>townend->trug</li>
+    <li>townend->ergg</li>
+    <li>townend->bug</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [townname_wordgen] [SylI] [maybeApostrophe] [townend] -->
+  <DV_NamerSettlementOutlanderBuzzer.rulePack.rulesStrings>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+  </DV_NamerSettlementOutlanderBuzzer.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>SylI->WordParts/Syllables_Impid</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <DV_NamerSettlementOutlanderBuzzer.rulePack.rulesFiles>
+    <li>SylI->WordParts/Syllables_Impid</li>
+  </DV_NamerSettlementOutlanderBuzzer.rulePack.rulesFiles>
+
+</LanguageData>

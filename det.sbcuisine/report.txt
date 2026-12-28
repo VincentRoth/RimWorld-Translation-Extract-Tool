@@ -1,0 +1,59 @@
+﻿Mod : Stoneborn - Cuisine [det.sbcuisine]  — version jeu 1.7
+Entrées defs : 724, Keyed : 9
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Dark Ages : Beasts and Monsters, Epochs - Pyrinth, Stoneborn - Delights, Det's Xenotypes - Stoneborn
+Note : Defs du mod : 724 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   293  ThingDef
+   144  PawnKindDef
+   108  RecipeDef
+    90  PipeSystem.ProcessDef
+    39  ResearchProjectDef
+    14  ThoughtDef
+    12  WorkGiverDef
+     8  ThingCategoryDef
+     4  ProcessorFramework.ProcessDef
+     3  LifeStageDef
+     3  ResearchTabDef
+     3  HediffDef
+     2  TerrainDef
+     1  TraderKindDef
+
+== Types de def introuvables (DLL absente ?) ==
+  VCE_Fishing.BiomeTempDef (mod van.beasts) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishDef (mod van.beasts) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+      60  ProcessDef.noProperTempDestroyed
+      60  ProcessDef.noPowerDestroysMessage
+      60  ProcessDef.noPowerDestroysInitialWarning
+      60  ProcessDef.messageIfOutsideLightRangesWarning
+      60  ProcessDef.messageIfOutsideLightRanges
+      60  ProcessDef.messageIfRainingWarning
+      60  ProcessDef.messageIfRaining
+      16  ThingDef.replaceTags
+      14  SubSoundDef.name
+      14  CompProperties_TempTransforms.thingToTransformInto
+      12  CompProperties_RandomBuildingGraphic.randomGraphics
+       8  ProcessDef.filledGraphicSuffix
+       6  CompProperties_AdvancedResourceProcessor.notWorkingKey
+       6  CompProperties_AdvancedResourceProcessor.inProgressTexture
+       6  CompProperties_AdvancedResourceProcessor.finishedTexture
+       6  StockGenerator_BuyTradeTag.tag
+       4  CompProperties_BuildPeriodically.defOfBuilding
+       2  BuildingProperties.storageGroupTag
+       2  CompProperties_MaturingAlcohol.maturingString
+       2  CompProperties_MaturingAlcohol.maturingProperly
+       2  CompProperties_MaturingAlcohol.maturingSlowly
+       2  CompProperties_MaturingAlcohol.maturingStopped
+       2  CompProperties_MaturingAlcohol.thingToTransformTo
+       2  CompProperties_AnimalProduct.customResourceString
+       2  CompProperties_DigPeriodically.customThingToDig
+
+== Avertissements ==
+  ParentName introuvable : DankPyon_CheeseBase (def ThingDef/DA_MealMufftonCheese)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/DA_PressMufftonCheeseProcess)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/DA_PressGoldfortProcess)
+  ParentName introuvable : VCEF_RawFishBase (def ThingDef/DA_RawTadpole)
