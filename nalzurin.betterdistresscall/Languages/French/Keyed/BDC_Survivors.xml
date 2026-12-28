@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Maximum enemies at a distress site -->
+  <BDC_MaxEnemies>Nombre maximal d'ennemis sur un site de détresse</BDC_MaxEnemies>
+
+  <!-- EN: Hostile survivors call a truce at the site -->
+  <BDC_EnableTruce>Les survivants hostiles observent une trêve sur le site</BDC_EnableTruce>
+
+  <!-- EN: Saved survivors send a gift later -->
+  <BDC_EnableGift>Les survivants sauvés envoient un cadeau plus tard</BDC_EnableGift>
+
+  <!-- EN: Survivors from permanent enemies may offer to join -->
+  <BDC_EnableJoinOffers>Les survivants issus d'ennemis permanents peuvent proposer de vous rejoindre</BDC_EnableJoinOffers>
+
+  <!-- EN: Some metalhorror survivors are secretly infected -->
+  <BDC_MetalhorrorsInfectedSurvivors>Certains survivants d'une attaque d'horreurs métalliques sont secrètement infectés</BDC_MetalhorrorsInfectedSurvivors>
+
+  <!-- EN: Survivors saved -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BDC_SurvivorsSavedLabel>Survivants sauvés</BDC_SurvivorsSavedLabel>
+
+  <!-- EN: You treated these survivors from {0}, and they made it out alive:\n\n{1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <BDC_SurvivorsSavedText>Vous avez soigné ces survivants de {0}, et ils s'en sont sortis vivants :\n\n{1}</BDC_SurvivorsSavedText>
+
+  <!-- EN: {0} will remember this. Goodwill gained: {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <BDC_SurvivorsSavedGoodwill>{0} s'en souviendra. Relations améliorées de : {1}</BDC_SurvivorsSavedGoodwill>
+
+  <!-- EN: {PAWN_nameDef} wants to join -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <BDC_JoinOfferLabel>{PAWN_nameDef} veut se joindre à vous</BDC_JoinOfferLabel>
+
+  <!-- EN: {PAWN_nameDef}, whom you treated at a distress site, has found you.\n\nThere is nothing left for {PAWN_objective} among {PAWN_possessive} old people, and {PAWN_pronoun} asks to join your colony. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_objective} {PAWN_possessive} {PAWN_pronoun} -->
+  <BDC_JoinOfferText>{PAWN_nameDef}, que vous avez {PAWN_gender ? soigné : soignée} sur un site de détresse, a retrouvé votre trace.\n\nPlus rien ne {PAWN_gender ? le : la} retient parmi les siens, et {PAWN_pronoun} demande à rejoindre votre colonie.</BDC_JoinOfferText>
+
+  <!-- EN: Implanted during the attack on their camp -->
+  <BDC_ImplantSource>Implanté pendant l'attaque de leur camp</BDC_ImplantSource>
+
+  <!-- EN: Something had been growing inside {INFECTED_nameDef} since the attack. -->
+  <!-- Conserver tels quels : {INFECTED_nameDef} -->
+  <BDC_EmergeReason>Quelque chose grandissait en {INFECTED_nameDef} depuis l'attaque.</BDC_EmergeReason>
+
+</LanguageData>

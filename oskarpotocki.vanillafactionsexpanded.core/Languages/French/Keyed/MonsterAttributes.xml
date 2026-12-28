@@ -6,12 +6,28 @@
   <!-- Limite: ~38 car. (EN: 27) max=38 -->
   <VQEMH_StatsReport_Attributes>Attributs du monstre concernés</VQEMH_StatsReport_Attributes>
 
+  <!-- EN: Relevant apparel attributes -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <VQEMH_StatsReport_Apparel>Attributs du vêtement concernés</VQEMH_StatsReport_Apparel>
+
+  <!-- EN: Stat offset: -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <VQEMH_StatOffset>Décalage</VQEMH_StatOffset>
+
+  <!-- EN: Stat factor: -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <VQEMH_StatFactor>Facteur</VQEMH_StatFactor>
+
   <!-- EN: Attribute category -->
   <VQEMH_AttributeCategory>Catégorie d'attribut</VQEMH_AttributeCategory>
 
-  <!-- EN: The category of attributes this particular attribute belongs to -->
+  <!-- EN: The category of attributes this particular attribute belongs to.\n\n{0} -->
   <!-- Contexte: Description / infobulle -->
-  <VQEMH_AttributeCategoryDesc>La catégorie à laquelle appartient cet attribut</VQEMH_AttributeCategoryDesc>
+  <!-- Conserver tels quels : {0} -->
+  <VQEMH_AttributeCategoryDesc>La catégorie à laquelle appartient cet attribut.\n\n{0}</VQEMH_AttributeCategoryDesc>
 
   <!-- EN: Power level -->
   <VQEMH_PowerLevel>Niveau de puissance</VQEMH_PowerLevel>
@@ -47,9 +63,15 @@
   <!-- EN: Additional butchery products -->
   <VQEMH_AdditionalButcherProducts>Produits de dépeçage supplémentaires</VQEMH_AdditionalButcherProducts>
 
-  <!-- EN: Additional butchery products (besides leather and meat) that will be produced when the animal is butchered -->
+  <!-- EN: Additional butchery products (besides leather and meat) that will be produced when the animal is butchered. Chance to get these is {0} -->
   <!-- Contexte: Description / infobulle -->
-  <VQEMH_AdditionalButcherProducts_Desc>Les produits de dépeçage supplémentaires (en plus du cuir et de la viande) obtenus en dépeçant l'animal</VQEMH_AdditionalButcherProducts_Desc>
+  <!-- Conserver tels quels : {0} -->
+  <VQEMH_AdditionalButcherProducts_Desc>Les produits de dépeçage supplémentaires (en plus du cuir et de la viande) obtenus en dépeçant l'animal. Probabilité de les obtenir : {0}</VQEMH_AdditionalButcherProducts_Desc>
+
+  <!-- EN: Chance: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : zipender.shadowslavepsycasts) : à relire -->
+  <VQEMH_AdditionalButcherProductsChance>Probabilité : {0}</VQEMH_AdditionalButcherProductsChance>
 
   <!-- EN: The monster refuses to be tamed! -->
   <VQEMH_MonsterNotTameable>Le monstre refuse d'être apprivoisé !</VQEMH_MonsterNotTameable>
@@ -74,5 +96,19 @@
   <!-- EN: Can freely interbreed with these animals -->
   <!-- Contexte: Description / infobulle -->
   <VQEMH_CrossbreedsWith_Desc>Peut se reproduire librement avec ces animaux</VQEMH_CrossbreedsWith_Desc>
+
+  <!-- EN: Maximum attributes -->
+  <VQEMH_MaximumAttributes>Attributs maximum</VQEMH_MaximumAttributes>
+
+  <!-- EN: The maximum possible amount of attributes for this monster or item. -->
+  <!-- Contexte: Description / infobulle -->
+  <VQEMH_MaximumAttributesDesc>Le nombre maximal d'attributs que peut avoir ce monstre ou cet objet.</VQEMH_MaximumAttributesDesc>
+
+  <!-- EN: Worn effects -->
+  <VQEMH_WornEffects>Effets une fois porté</VQEMH_WornEffects>
+
+  <!-- EN: Affected by attribute: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <VQEMH_AffectedByAttribute>Modifié par l'attribut : {0}</VQEMH_AffectedByAttribute>
 
 </LanguageData>

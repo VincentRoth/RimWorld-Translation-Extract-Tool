@@ -1,18 +1,19 @@
 ﻿Mod : [LFS] UI Rethemed - Info Card [lazyfridaystudio.uirethemed.infocard]  — version jeu 1.7
-Entrées defs : 59, Keyed : 342
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : [LFS] UI Rethemed - Inspector Tabs, Vehicle Framework, Vanilla Expanded Framework, Sourcing Only in Dev Mode
-Note : Defs du mod : 59 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 2 entrées en plus du mod seul
+Entrées defs : 60, Keyed : 346
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : [LFS] UI Rethemed - Inspector Tabs, Vehicle Framework, Vanilla Expanded Framework, Sourcing Only in Dev Mode, Rimdex
+Note : Defs du mod : 60 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 3 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
     45  UIRethemed.Core.ModThemeDef
     12  UIRethemed.InfoCard.RecordGroupDef
      2  UIRethemed.InfoCard.StatListDef
+     1  UIRethemed.InfoCard.CardButtonDef
 
 == Champs ignorés : utilisés comme identifiant par le code (comparés, clé de dictionnaire, clé Keyed...) ==
    Une traduction casserait la recherche (cas Facial Animation RightEyeLabel). Une traduction déjà saisie passe en OBSOLETE.
-      21  UIRethemed.InfoCard.StatBarDef+StatBar.labelKey  [nom en *Key, valeur d'un mot (clé Keyed)]  ex. bars.22.labelKey = Damage
+      28  UIRethemed.InfoCard.StatBarDef+StatBar.labelKey  [nom en *Key, valeur d'un mot (clé Keyed)]  ex. bars.22.labelKey = Damage
 
 == Champs texte non marqués ignorés (top 40) ==
      261  StatRowIconDef.labelKeys

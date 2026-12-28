@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->A debt repaid</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <BDC_SurvivorGift.questNameRules.rulesStrings>
+    <li>questName-&gt;Une dette remboursée</li>
+  </BDC_SurvivorGift.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->A gift from the people you saved.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <BDC_SurvivorGift.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Un cadeau des gens que vous avez sauvés.</li>
+  </BDC_SurvivorGift.questDescriptionRules.rulesStrings>
+
+  <!-- EN: 
+    <li>rewardLetterLabel->A debt repaid</li>
+    <li>rewardLetterText->[rewardGiver_nameDef] has contacted you. [rewardDelayTicks_duration] ago, you answered a distress call and treated [rewardGiver_objective] and others.\n\nNow that [rewardGiver_pronoun] is back on [rewardGiver_possessive] feet, [rewardGiver_pronoun] wants to repay you, and is sending the following by drop pod:\n\n[listOfRewards]</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [rewardGiver_nameDef] [rewardDelayTicks_duration] [rewardGiver_objective] [rewardGiver_pronoun] [rewardGiver_possessive] [listOfRewards] -->
+  <BDC_SurvivorGift.questContentRules.rulesStrings>
+    <li>rewardLetterLabel-&gt;Une dette remboursée</li>
+    <li>rewardLetterText-&gt;[rewardGiver_nameDef] a pris contact avec vous. Il y a [rewardDelayTicks_duration], vous avez répondu à un appel de détresse et soigné plusieurs survivants, dont [rewardGiver_nameDef].\n\nMaintenant que [rewardGiver_pronoun] est de nouveau sur pied, [rewardGiver_pronoun] veut vous remercier et vous envoie ceci par capsule de largage :\n\n[listOfRewards]</li>
+  </BDC_SurvivorGift.questContentRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questName->A survivor's offer</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <BDC_SurvivorJoins.questNameRules.rulesStrings>
+    <li>questName-&gt;L'offre d'un survivant</li>
+  </BDC_SurvivorJoins.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->Someone you saved is thinking about joining you.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <BDC_SurvivorJoins.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Quelqu'un que vous avez sauvé envisage de vous rejoindre.</li>
+  </BDC_SurvivorJoins.questDescriptionRules.rulesStrings>
+
+</LanguageData>

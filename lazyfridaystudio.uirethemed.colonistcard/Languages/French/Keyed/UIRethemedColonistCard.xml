@@ -383,9 +383,17 @@
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <UIRethemedColonistCard_Settings_VisitorActivity>Activité des visiteurs et des marchands</UIRethemedColonistCard_Settings_VisitorActivity>
 
-  <!-- EN: The card of someone from a faction that isn't hostile (a visitor, a trader, an ally come to help) shows what they're doing, as yours do. Raiders keep theirs hidden. Untick to leave their activity row empty, as the game has it. -->
+  <!-- EN: The card of anyone who isn't an enemy (a visitor, a trader, an ally, a wild person) shows what they're doing, as yours do. Untick to leave their activity row empty, as the game has it. -->
   <!-- Contexte: Infobulle -->
-  <UIRethemedColonistCard_Settings_VisitorActivityTip>La fiche d'un membre d'une faction non hostile (un visiteur, un marchand, un allié venu aider) montre ce qu'il fait, comme celle des vôtres. Celle des pillards reste cachée. Décochez pour laisser cette ligne vide, comme dans le jeu.</UIRethemedColonistCard_Settings_VisitorActivityTip>
+  <UIRethemedColonistCard_Settings_VisitorActivityTip>La fiche de quiconque n'est pas un ennemi (un visiteur, un marchand, un allié, un sauvageon) montre ce qu'il fait, comme celle des vôtres. Décochez pour laisser cette ligne vide, comme dans le jeu.</UIRethemedColonistCard_Settings_VisitorActivityTip>
+
+  <!-- EN: What enemies are doing -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UIRethemedColonistCard_Settings_EnemyActivity>Activité des ennemis</UIRethemedColonistCard_Settings_EnemyActivity>
+
+  <!-- EN: An enemy's card shows what they're doing, as yours do. The game keeps that to itself, as it can give away what a raid is about to do. -->
+  <!-- Contexte: Infobulle -->
+  <UIRethemedColonistCard_Settings_EnemyActivityTip>La fiche d'un ennemi montre ce qu'il fait, comme celle des vôtres. Le jeu ne le dit pas, car cela peut trahir ce que s'apprête à faire un raid.</UIRethemedColonistCard_Settings_EnemyActivityTip>
 
   <!-- EN: Skills -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
@@ -781,6 +789,9 @@
 
   <!-- EN: Not growing -->
   <UIRethemedColonistCard_Blk_NotGrowing>Ne pousse pas</UIRethemedColonistCard_Blk_NotGrowing>
+
+  <!-- EN: Cold kills it first -->
+  <UIRethemedColonistCard_Blk_ColdFirst>Le froid la tuera avant</UIRethemedColonistCard_Blk_ColdFirst>
 
   <!-- EN: Blighted -->
   <UIRethemedColonistCard_Blk_Blighted>Contaminée</UIRethemedColonistCard_Blk_Blighted>

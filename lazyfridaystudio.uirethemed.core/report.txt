@@ -1,7 +1,7 @@
 ﻿Mod : [LFS] UI Rethemed - Core [lazyfridaystudio.uirethemed.core]  — version jeu 1.7
-Entrées defs : 150, Keyed : 411
+Entrées defs : 154, Keyed : 412
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Animal Traits System, Vanilla Skills Expanded, Quality Colors (Continued), Trait and Backstory Icons, Vehicle Framework, Dubs Bad Hygiene, Export and Import Mod Settings, Vanilla Ranching Expanded
-Note : Defs du mod : 150 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Defs du mod : 154 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 5 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
@@ -9,10 +9,10 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     55  UIRethemed.Core.ModThemeDef
     30  UIRethemed.Core.PatternDef
     22  UIRethemed.Core.ThemePaletteDef
+    12  UIRethemed.Core.BarLookDef
     10  UIRethemed.Core.ActivityLookDef
     10  UIRethemed.Core.EffectDef
     10  UIRethemed.Core.RelationKindDef
-     8  UIRethemed.Core.BarLookDef
      4  UIRethemed.Core.PawnCardDef
      1  UIRethemed.Core.BuildableIconDef
 
@@ -36,6 +36,8 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
       50  ModThemeColor.color
       44  ModThemeColor.group
       28  PatternDef.texPath
+      28  SettingsReloadDef.mod
+      28  SettingsReloadDef.refresh
       22  ThemePaletteDef.icon
       20  ActivityLookDef.iconPath
       20  RelationKindDef.color
@@ -64,5 +66,3 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        1  PassionLookDef.icon
        1  PassionLookDef.color
        1  SkillCapDef.mod
-       1  SkillCapDef.maxLevel
-       1  QualityColorDef.colorsFrom
