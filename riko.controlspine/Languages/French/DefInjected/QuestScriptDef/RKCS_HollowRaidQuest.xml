@@ -2,29 +2,29 @@
 <LanguageData>
 
   <!-- EN: 
-    <li>questName->Night Choir at the [facility]</li>
-    <li>questName->[asker_nameDef]'s [facility] problem</li>
-    <li>facility->DMS facility</li>
-    <li>facility->DMS outpost</li>
-    <li>facility->DMS base</li>
+    <li>questName->Clear the Night Choir from [facility]</li>
+    <li>questName->Take back [facility] from the Night Choir</li>
+    <li>facility->the overrun facility</li>
+    <li>facility->the overrun outpost</li>
+    <li>facility->the overrun base</li>
    -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <!-- Conserver tels quels : [facility] [asker_nameDef] -->
+  <!-- Conserver tels quels : [facility] -->
   <RKCS_OpportunitySite_HollowCamp.questNameRules.rulesStrings>
-    <li>questName-&gt;Le Chœur de la Nuit dans [facility]</li>
-    <li>questName-&gt;[asker_nameDef] et le problème de [facility]</li>
-    <li>facility-&gt;l'installation DMS</li>
-    <li>facility-&gt;l'avant-poste DMS</li>
-    <li>facility-&gt;la base DMS</li>
+    <li>questName-&gt;Chasser le Chœur de la Nuit de [facility]</li>
+    <li>questName-&gt;Reprendre [facility] au Chœur de la Nuit</li>
+    <li>facility-&gt;l'installation envahie</li>
+    <li>facility-&gt;l'avant-poste envahi</li>
+    <li>facility-&gt;la base envahie</li>
   </RKCS_OpportunitySite_HollowCamp.questNameRules.rulesStrings>
 
   <!-- EN: 
-    <li>questDescription->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], reports that one of their facilities has been overrun by the Night Choir. [asker_pronoun] wants us to clear it out and drive the Night Choir off. [sitePart0_description]\n\nDestroy all Night Choir defenders and their turrets. [asker_faction_name] will pay for the recovery.</li>
+    <li>questDescription->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], has asked for our help. The Night Choir has overrun one of their facilities, and [asker_faction_name] wants it back.\n\n[sitePart0_description]\n\nDestroy all Night Choir defenders and their turrets. [asker_faction_name] will pay for the recovery.</li>
    -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <!-- Conserver tels quels : [asker_nameFull] [asker_faction_leaderTitle] [asker_faction_name] [asker_pronoun] [sitePart0_description] -->
+  <!-- Conserver tels quels : [asker_nameFull] [asker_faction_leaderTitle] [asker_faction_name] [sitePart0_description] -->
   <RKCS_OpportunitySite_HollowCamp.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] de [asker_faction_name], signale qu'une de ses installations a été envahie par le Chœur de la Nuit. [asker_pronoun] veut que nous la nettoyions et que nous chassions le Chœur de la Nuit. [sitePart0_description]\n\nDétruisez tous les défenseurs du Chœur de la Nuit et leurs tourelles. [asker_faction_name] paiera pour la reconquête.</li>
+    <li>questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] de [asker_faction_name], demande notre aide. Le Chœur de la Nuit a envahi une de ses installations, et [asker_faction_name] veut la récupérer.\n\n[sitePart0_description]\n\nDétruisez tous les défenseurs du Chœur de la Nuit et leurs tourelles. [asker_faction_name] paiera pour la reconquête.</li>
   </RKCS_OpportunitySite_HollowCamp.questDescriptionRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->
@@ -33,11 +33,11 @@
   <!-- Auto (mémoire de traduction, autre mod : arquebus.morepersonatraits) : à relire -->
   <RKCS_OpportunitySite_HollowCamp.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</RKCS_OpportunitySite_HollowCamp.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
 
-  <!-- EN: The bandit camp has packed up and moved on. The quest [resolvedQuestName] has expired. -->
+  <!-- EN: [asker_faction_name] has withdrawn its request. The quest [resolvedQuestName] has expired. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Conserver tels quels : [asker_faction_name] [resolvedQuestName] -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.generator) : à relire -->
-  <RKCS_OpportunitySite_HollowCamp.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Le camp de bandits a plié bagage et s'en est allé. La quête [resolvedQuestName] a expiré.</RKCS_OpportunitySite_HollowCamp.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+  <RKCS_OpportunitySite_HollowCamp.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>[asker_faction_name] a retiré sa demande. La quête [resolvedQuestName] a expiré.</RKCS_OpportunitySite_HollowCamp.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
 
   <!-- EN: Quest failed: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
@@ -45,11 +45,11 @@
   <!-- Auto (mémoire de traduction, autre mod : shunter.bettertradersguild) : à relire -->
   <RKCS_OpportunitySite_HollowCamp.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</RKCS_OpportunitySite_HollowCamp.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>
 
-  <!-- EN: After being discovered, the bandit camp has dispersed. The quest [resolvedQuestName] has ended. -->
+  <!-- EN: We can no longer continue the operation to retake the facility from the Night Choir. The quest [resolvedQuestName] has ended. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.generator) : à relire -->
-  <RKCS_OpportunitySite_HollowCamp.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>Après avoir été découvert, le camp de bandits s'est dispersé. La quête [resolvedQuestName] est terminée.</RKCS_OpportunitySite_HollowCamp.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
+  <RKCS_OpportunitySite_HollowCamp.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>Nous ne pouvons plus poursuivre l'opération visant à reprendre l'installation au Chœur de la Nuit. La quête [resolvedQuestName] est terminée.</RKCS_OpportunitySite_HollowCamp.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
 
   <!-- EN: Payment arrived -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
@@ -61,15 +61,11 @@
   <!-- Conserver tels quels : [asker_faction_name] -->
   <RKCS_OpportunitySite_HollowCamp.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>Vous avez détruit le camp du Chœur de la Nuit ! [asker_faction_name] a envoyé le paiement convenu.</RKCS_OpportunitySite_HollowCamp.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>
 
-  <!-- EN: [asker_faction_royalFavorLabel] -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <!-- Conserver tels quels : [asker_faction_royalFavorLabel] -->
-  <!-- Auto (mémoire de traduction, autre mod : shunter.bettertradersguild) : à relire -->
-  <RKCS_OpportunitySite_HollowCamp.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.label.slateRef>[asker_faction_royalFavorLabel]</RKCS_OpportunitySite_HollowCamp.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.label.slateRef>
-
-  <!-- EN: These colonists participated in the victory for the quest [resolvedQuestName]. [asker_definite] wants to know who should receive the [royalFavorReward_amount] [asker_faction_royalFavorLabel] for this service. -->
+  <!-- EN: These colonists helped win the quest [resolvedQuestName]. [asker_definite] wants to know who should receive the [royalFavorReward_amount] [asker_faction_royalFavorLabel] for this service. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] [asker_definite] [royalFavorReward_amount] [asker_faction_royalFavorLabel] -->
-  <RKCS_OpportunitySite_HollowCamp.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>Ces colons ont participé à la victoire pour la quête [resolvedQuestName]. [asker_definite] veut savoir qui doit recevoir les [royalFavorReward_amount] [asker_faction_royalFavorLabel] pour ce service.</RKCS_OpportunitySite_HollowCamp.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>
+  <RKCS_OpportunitySite_HollowCamp.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>Ces colons ont contribué à la réussite de la quête [resolvedQuestName]. [asker_definite] veut savoir qui doit recevoir les [royalFavorReward_amount] [asker_faction_royalFavorLabel] pour ce service.</RKCS_OpportunitySite_HollowCamp.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <RKCS_OpportunitySite_HollowCamp.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.label.slateRef>[asker_faction_royalFavorLabel]</RKCS_OpportunitySite_HollowCamp.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.label.slateRef> EN: [asker_faction_royalFavorLabel] -->
 
 </LanguageData>

@@ -10,6 +10,20 @@
   <!-- EN: Exclude gravdata -->
   <PP_ExcludeGravdata>Exclure les données gravitationnelles</PP_ExcludeGravdata>
 
+  <!-- EN: Exclude ultracomputer mainframe research -->
+  <PP_ExcludeMainframeOnly>Exclure les recherches de l'ultraordinateur central</PP_ExcludeMainframeOnly>
+
+  <!-- EN: Leave research that only an ultracomputer mainframe can do at its original cost, and leave it out of the totals. This includes infinite research. -->
+  <!-- Contexte: Infobulle -->
+  <PP_ExcludeMainframeOnlyTip>Laisser à leur coût d'origine les recherches que seul un ultraordinateur central peut mener, et ne pas les compter dans les totaux. Cela comprend les recherches infinies.</PP_ExcludeMainframeOnlyTip>
+
+  <!-- EN: Exclude infinite research -->
+  <PP_ExcludeInfinite>Exclure les recherches infinies</PP_ExcludeInfinite>
+
+  <!-- EN: Leave repeatable infinite research at its original cost, and leave it out of the totals. -->
+  <!-- Contexte: Infobulle -->
+  <PP_ExcludeInfiniteTip>Laisser à leur coût d'origine les recherches infinies, que l'on peut répéter, et ne pas les compter dans les totaux.</PP_ExcludeInfiniteTip>
+
   <!-- EN: Global power output multiplier -->
   <PP_PowerOutputMultiplier>Multiplicateur global de production d'énergie</PP_PowerOutputMultiplier>
 
@@ -76,9 +90,9 @@
   <!-- Contexte: Infobulle -->
   <PP_ResearchSectionTip>Modifier le coût de la recherche pour chaque ère technologique.</PP_ResearchSectionTip>
 
-  <!-- EN: Restore research multipliers, add-ons, rounding, and gravdata exclusion to defaults. -->
+  <!-- EN: Restore research multipliers, add-ons, rounding, and exclusions to defaults. -->
   <!-- Contexte: Infobulle -->
-  <PP_ResearchResetTip>Rétablir les valeurs par défaut des multiplicateurs, ajouts, arrondis et de l'exclusion des données gravitationnelles.</PP_ResearchResetTip>
+  <PP_ResearchResetTip>Rétablir les valeurs par défaut des multiplicateurs, ajouts, arrondis et exclusions.</PP_ResearchResetTip>
 
   <!-- EN: Settings on this block apply to {0} research projects. -->
   <!-- Contexte: Infobulle -->
@@ -93,9 +107,9 @@
   <!-- Conserver tels quels : {0} {1} -->
   <PP_ResearchAllTotals>Total : {0} projets    {1} points</PP_ResearchAllTotals>
 
-  <!-- EN: Live count of every research project and their combined cost with your current multipliers, add-ons, rounding, and gravdata exclusion. -->
+  <!-- EN: Live count of every research project and their combined cost with your current multipliers, add-ons, rounding, and exclusions. -->
   <!-- Contexte: Infobulle -->
-  <PP_ResearchAllTotalsTip>Nombre de tous les projets de recherche et leur coût cumulé, en direct, avec vos multiplicateurs, ajouts, arrondis et exclusion des données gravitationnelles actuels.</PP_ResearchAllTotalsTip>
+  <PP_ResearchAllTotalsTip>Nombre de tous les projets de recherche et leur coût cumulé, en direct, avec vos multiplicateurs, ajouts, arrondis et exclusions actuels.</PP_ResearchAllTotalsTip>
 
   <!-- EN: Multiplies the original cost of every research in this era. 100% is vanilla. -->
   <!-- Contexte: Infobulle -->

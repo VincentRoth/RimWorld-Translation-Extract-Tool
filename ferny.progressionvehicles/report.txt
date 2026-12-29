@@ -1,17 +1,17 @@
 ﻿Mod : Progression: Vehicles [ferny.progressionvehicles]  — version jeu 1.7
-Entrées defs : 325, Keyed : 81
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Snow Crawler (Continued), Vanilla Vehicles Expanded, Vanilla Vehicles Expanded - Tier 3, Titan Vehicles (Continued), Engine Industries, Odyssey Transport Shuttle, Orca Shuttle, Progression: Furniture, Medieval Overhaul, Trauma Team Missions, Vanilla Factions Expanded - Tribals, ReplaceLib, Vanilla Vehicles Expanded - Upgrades
+Entrées defs : 327, Keyed : 81
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Snow Crawler (Continued), Vanilla Vehicles Expanded, Vanilla Vehicles Expanded - Tier 3, Titan Vehicles (Continued), Engine Industries, Odyssey Transport Shuttle, Orca Shuttle, Odyssey Additions, Progression: Furniture, Medieval Overhaul, Trauma Team Missions, Vanilla Factions Expanded - Tribals, ReplaceLib, Vanilla Vehicles Expanded - Upgrades
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 1
 Note :   touché : ProgressionLESS: Vehicles [cruesoe.progressionlessvehicles] (3 def(s), xpath : Ferny_HeavyPlatformTruck)
-Note : Defs du mod : 72 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 251
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 179 entrées en plus du mod seul
+Note : Defs du mod : 74 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 251
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 181 entrées en plus du mod seul
 Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 2
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
    200  ThingDef
-   110  ResearchProjectDef
+   112  ResearchProjectDef
     14  Vehicles.VehicleTurretDef
      1  ResearchTabDef
 

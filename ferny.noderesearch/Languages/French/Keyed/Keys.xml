@@ -224,6 +224,9 @@
   <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <BRM_TabFoundations>Fondations</BRM_TabFoundations>
 
+  <!-- EN: Triumphs -->
+  <BRM_TabTriumphs>Triomphes</BRM_TabTriumphs>
+
   <!-- EN: Left-click: Research -->
   <BRM_CursorHintResearch>Clic gauche : rechercher</BRM_CursorHintResearch>
 
@@ -432,6 +435,10 @@
   <!-- Conserver tels quels : {0} {1} -->
   <BRM_FoundationsComplete>{0}/{1} fondations terminées</BRM_FoundationsComplete>
 
+  <!-- EN: {0}/{1} required triumphs complete -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <BRM_TriumphsComplete>{0}/{1} triomphes requis terminés</BRM_TriumphsComplete>
+
   <!-- EN: {0} ready, {1} snoozed, {2} locked -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Conserver tels quels : {0} {1} {2} -->
@@ -583,6 +590,10 @@
   <!-- EN: Requires all foundations to be completed. -->
   <BRM_RequiresAllFoundations>Nécessite d'avoir terminé toutes les fondations.</BRM_RequiresAllFoundations>
 
+  <!-- EN: Requires {1} triumphs of this era to be completed ({0} so far). -->
+  <!-- Conserver tels quels : {1} {0} -->
+  <BRM_RequiresTriumphs>Nécessite d'avoir terminé {1} triomphes de cette ère ({0} pour l'instant).</BRM_RequiresTriumphs>
+
   <!-- EN: Requires {0} of era projects to be completed. -->
   <!-- Conserver tels quels : {0} -->
   <BRM_RequiresEraCompletion>Nécessite d'avoir terminé {0} des projets de l'ère.</BRM_RequiresEraCompletion>
@@ -599,6 +610,9 @@
 
   <!-- EN: Foundation discovered. -->
   <BRM_HintFoundationDiscovered>Fondation découverte.</BRM_HintFoundationDiscovered>
+
+  <!-- EN: Triumph discovered. -->
+  <BRM_HintTriumphDiscovered>Triomphe découvert.</BRM_HintTriumphDiscovered>
 
   <!-- EN: Ready to emerge. -->
   <BRM_HintReadyToEmerge>Prêt pour l'émergence.</BRM_HintReadyToEmerge>
@@ -625,5 +639,123 @@
   <!-- EN: Every so often, nodes on the way to an unfinished foundation give a small nudge away from their parent, as a hint that there is something worth opening behind them. Foundations themselves only nudge while collapsed or snoozed. -->
   <!-- Contexte: Description / infobulle -->
   <BRM_HintWigglingDesc>De temps en temps, les nœuds qui mènent à une fondation inachevée s'écartent légèrement de leur parent, pour indiquer que quelque chose derrière eux vaut la peine d'être ouvert. Les fondations elles-mêmes ne bougent que lorsqu'elles sont repliées ou en attente.</BRM_HintWigglingDesc>
+
+  <!-- EN: Enable triumphs -->
+  <BRM_EnableTriumphs>Activer les triomphes</BRM_EnableTriumphs>
+
+  <!-- EN: Triumphs are optional diamond-shaped milestones from the medieval era onward. You only need a set number of them per era to advance, rather than all of them. Foundations stay required either way. -->
+  <!-- Contexte: Description / infobulle -->
+  <BRM_EnableTriumphsDesc>Les triomphes sont des jalons facultatifs, en losange, présents à partir de l'ère médiévale. Pour progresser, il suffit d'en terminer un certain nombre par ère, et non la totalité. Les fondations restent obligatoires dans tous les cas.</BRM_EnableTriumphsDesc>
+
+  <!-- EN: Triumphs needed to leave each era -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <BRM_TriumphsQuotaHeader>Triomphes requis pour quitter chaque ère</BRM_TriumphsQuotaHeader>
+
+  <!-- EN: {0} available -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_TriumphsQuotaAvailable>{0} disponibles</BRM_TriumphsQuotaAvailable>
+
+  <!-- EN: only {0} available, so that is the real requirement -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_TriumphsQuotaCapped>seulement {0} disponibles : c'est donc le nombre réellement requis</BRM_TriumphsQuotaCapped>
+
+  <!-- EN: Search -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <BRM_TriumphsSearch>Chercher</BRM_TriumphsSearch>
+
+  <!-- EN: Show every eligible project -->
+  <BRM_TriumphsShowAll>Lister tous les projets possibles</BRM_TriumphsShowAll>
+
+  <!-- EN: List every medieval-or-later project, not just the ones that are triumphs now. -->
+  <!-- Contexte: Description / infobulle -->
+  <BRM_TriumphsShowAllDesc>Liste tous les projets à partir de l'ère médiévale, et pas seulement ceux qui sont actuellement des triomphes.</BRM_TriumphsShowAllDesc>
+
+  <!-- EN: {0} triumphs: {1} added, {2} removed -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <BRM_TriumphsSummary>{0} triomphes : {1} ajoutés, {2} retirés</BRM_TriumphsSummary>
+
+  <!-- EN: Clear my changes -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <BRM_TriumphsClearChanges>Annuler mes modifications</BRM_TriumphsClearChanges>
+
+  <!-- EN: {0} saved change(s) point at projects that are not loaded. -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_TriumphsMissingEntries>{0} de vos modifications enregistrées portent sur des projets qui ne sont pas chargés.</BRM_TriumphsMissingEntries>
+
+  <!-- EN: No projects match. -->
+  <BRM_TriumphsNoMatches>Aucun projet ne correspond.</BRM_TriumphsNoMatches>
+
+  <!-- EN: {0} more not shown. Narrow the search. -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_TriumphsTruncated>Encore {0} résultats. Affinez la recherche pour les voir.</BRM_TriumphsTruncated>
+
+  <!-- EN: added -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <BRM_TriumphsMarkAdded>ajouté</BRM_TriumphsMarkAdded>
+
+  <!-- EN: removed -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <BRM_TriumphsMarkRemoved>retiré</BRM_TriumphsMarkRemoved>
+
+  <!-- EN: foundation -->
+  <BRM_TriumphsMarkFoundation>fondation</BRM_TriumphsMarkFoundation>
+
+  <!-- EN: By default this project is {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_TriumphsTipDefault>Par défaut pour ce projet : {0}.</BRM_TriumphsTipDefault>
+
+  <!-- EN: a triumph -->
+  <BRM_TriumphsTipIsTriumph>un triomphe</BRM_TriumphsTipIsTriumph>
+
+  <!-- EN: not a triumph -->
+  <BRM_TriumphsTipNotTriumph>pas un triomphe</BRM_TriumphsTipNotTriumph>
+
+  <!-- EN: You have changed it. -->
+  <BRM_TriumphsTipOverridden>Vous l'avez modifié.</BRM_TriumphsTipOverridden>
+
+  <!-- EN: Click to toggle. -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <BRM_TriumphsTipToggle>Cliquez pour basculer.</BRM_TriumphsTipToggle>
+
+  <!-- EN: This project is a foundation, so it is always required and cannot also be a triumph. -->
+  <BRM_TriumphsTipFoundationWins>Ce projet est une fondation : il est toujours obligatoire et ne peut pas être aussi un triomphe.</BRM_TriumphsTipFoundationWins>
+
+  <!-- EN: Triumphs -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BRM_TriumphIntroTitle>Triomphes</BRM_TriumphIntroTitle>
+
+  <!-- EN: Starting with Medieval, in order to advance you must also research a certain amount of Triumphs. These are non-foundational nodes that are hidden among the tech tree. -->
+  <BRM_TriumphIntroBody>À partir de l'ère médiévale, vous devez aussi rechercher un certain nombre de triomphes pour progresser. Ce sont des nœuds qui ne sont pas des fondations et qui sont cachés dans l'arbre technologique.</BRM_TriumphIntroBody>
+
+  <!-- EN: In order to advance you must also research a certain amount of Triumphs. These are non-foundational nodes that are hidden among the tech tree. -->
+  <BRM_TriumphIntroBodyStarted>Pour progresser, vous devez aussi rechercher un certain nombre de triomphes. Ce sont des nœuds qui ne sont pas des fondations et qui sont cachés dans l'arbre technologique.</BRM_TriumphIntroBodyStarted>
+
+  <!-- EN: Got it -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.discoveries) : à relire -->
+  <BRM_TriumphIntroAccept>Compris</BRM_TriumphIntroAccept>
+
+  <!-- EN: Triumphs only -->
+  <BRM_BrowseTriumphs>Triomphes seulement</BRM_BrowseTriumphs>
+
+  <!-- EN: Only list triumphs: the optional diamond nodes that count toward advancing the era. -->
+  <!-- Contexte: Description / infobulle -->
+  <BRM_BrowseTriumphsDesc>Liste seulement les triomphes : les nœuds facultatifs en losange qui comptent pour passer à l'ère suivante.</BRM_BrowseTriumphsDesc>
+
+  <!-- EN: For instance, there are {0} triumphs in {1}, but you only have to research {2} of them to advance. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <BRM_TriumphIntroCount>Par exemple, l'ère « {1} » compte {0} triomphes, mais il suffit d'en rechercher {2} pour progresser.</BRM_TriumphIntroCount>
+
+  <!-- EN: Half of available -->
+  <BRM_TriumphsQuotaHalf>La moitié des disponibles</BRM_TriumphsQuotaHalf>
+
+  <!-- EN: Each era requires half of its triumphs, rounded down, with at least one. Turn this off to set a number per era yourself. -->
+  <!-- Contexte: Description / infobulle -->
+  <BRM_TriumphsQuotaHalfDesc>Chaque ère demande la moitié de ses triomphes, arrondie à l'inférieur, avec un minimum d'un. Désactivez cette option pour fixer vous-même un nombre par ère.</BRM_TriumphsQuotaHalfDesc>
+
+  <!-- EN: {0}: {1} of {2} -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <BRM_TriumphsQuotaHalfRow>{0} : {1} sur {2}</BRM_TriumphsQuotaHalfRow>
 
 </LanguageData>

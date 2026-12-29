@@ -1,14 +1,17 @@
 ﻿Mod : Node Research [ferny.noderesearch]  — version jeu 1.7
-Entrées defs : 22, Keyed : 178
+Entrées defs : 22, Keyed : 214
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Tribals, Vanilla Factions Expanded - Classical, Progression: Production, Medieval Overhaul, Altered Carbon 2: ReSleeved, Progression: Kitchen, Progression: Furniture, Progression: Arsenal, Progression: Storage, Progression: Vehicles, Progression: Attire, Progression: Education, Dubs Bad Hygiene, Progression: Water, Progression: Warrants, As above, So below II, [LFS] UI Rethemed - Core, Roo's Satyr and Faun Xenotypes Expanded
-Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 7
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 10
 Note :   touché : ProgressionLESS: Production [cruesoe.progressionlessproduction] (4 def(s), xpath : Ferny_ResearchBench)
 Note :   touché : ProgressionLESS: Attire [cruesoe.progressionlessattire] (2 def(s), xpath : LemonSkin_RusticClothing)
 Note :   touché : ProgressionLESS: Water [cruesoe.progressionlesswater] (2 def(s), xpath : Ferny_Latrine)
+Note :   touché : ProgressionLESS: Furniture [cruesoe.progressionlessfurniture] (2 def(s), xpath : Ferny_Tables)
 Note :   touché : ProgressionLESS: Storage [cruesoe.progressionlessstorage] (2 def(s), xpath : Ferny_Shelves)
+Note :   touché : ProgressionLESS: Vehicles [cruesoe.progressionlessvehicles] (2 def(s), xpath : Ferny_LandCarrierPlatform)
 Note :   touché : ProgressionLESS: Kitchen [cruesoe.progressionlesskitchen] (2 def(s), xpath : Ferny_FueledStove)
-Note :   touché : ProgressionLESS: Education [cruesoe.progressionlesseducation] (1 def(s), xpath : Ferny_NeolithicEducation)
-Note :   touché : ProgressionLESS: Furniture [cruesoe.progressionlessfurniture] (1 def(s), xpath : Ferny_Tables)
+Note :   touché : Vanilla Races Expanded - Android [vanillaracesexpanded.android] (1 def(s), xpath : VREA_AndroidTech)
+Note :   touché : Vanilla Factions Expanded - Insectoids 2 [oskarpotocki.vfe.insectoid2] (1 def(s), xpath : VFEI2_StandardHivetech)
+Note :   touché : Vanilla Factions Expanded - Pirates [oskarpotocki.vfe.pirates] (1 def(s), xpath : VFEP_Warcaskets)
 Note : Defs du mod : 22 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 8 entrées en plus du mod seul
 Note :   aucune clé modifiée sur les defs des mods touchés
@@ -45,6 +48,9 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 == Types de def introuvables (DLL absente ?) ==
   VFEProps.PropDef (mod ferny.progressionstorage) : type introuvable, repli sur les champs usuels
   VREAndroids.AndroidGeneDef (mod hlx.ultratechalteredcarbon) : type introuvable, repli sur les champs usuels
+  VanillaMemesExpanded.SupportedDrinksForPreceptDefs (mod oskarpotocki.vfe.pirates) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
       26  ResearchClusterDef.seeds
@@ -55,9 +61,18 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        1  ModThemeDef.icon
 
 == Avertissements ==
+  Mods actifs touchés par les patchs : 19, seuls les 10 plus touchés sont chargés (xpath trop général ?)
   ParentName introuvable : VFEArch_WoodenParquetBase (def TerrainDef/DankPyon_VFEArch_WoodenParquetDarkWood)
   ParentName introuvable : CobblestoneBase (def TerrainDef/VFEArch_CobblestoneFloorMarble)
   ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/DankPyon_VFEArch_PolishedStoneFloorClay)
   ParentName introuvable : StoneSlabsBase (def TerrainDef/DankPyon_VFEArch_SlabsClay)
   ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AC_NeuralModule)
+  ParentName introuvable : VFEU_ResearchBase (def ResearchProjectDef/Ferny_UltimaResearchBench)
+  ParentName introuvable : VFEU_ResearchMainframeBase (def ResearchProjectDef/Ferny_DataNexus)
+  ParentName introuvable : VFEU_ResearchMainframeBase (def ResearchProjectDef/Ferny_Debloater)
+  ParentName introuvable : VFEU_ResearchMainframeBase (def ResearchProjectDef/Ferny_LiquidCooler)
+  ParentName introuvable : VFEU_ResearchMainframeBase (def ResearchProjectDef/Ferny_MemoryBank)
+  ParentName introuvable : VFEU_ResearchMainframeBase (def ResearchProjectDef/Ferny_Ultraprocessor)
   ParentName introuvable : FineMetalTileBase (def TerrainDef/DankPyon_VFEArch_FineIronTile)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEL_Bullet_LaserRifle)

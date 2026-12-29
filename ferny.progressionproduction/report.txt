@@ -1,17 +1,17 @@
 ﻿Mod : Progression: Production [ferny.progressionproduction]  — version jeu 1.7
-Entrées defs : 124, Keyed : 0
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Medieval Overhaul, Vanilla Factions Expanded - Tribals, Save Our Ship 2, Vanilla Furniture Expanded - Production, Alpha Crafts, Alpha Biomes, Vanilla Factions Expanded - Medieval 2, Industrial Hardleather, Concrete and Cheese, Mythic Ages: Megafauna Bestiary, Vanilla Chemfuel Expanded, Vanilla Helixien Gas Expanded, Helixien Gas Production, Manipulator Beam Emitter, Progression: Storage, Alpha Genes, Victorian decorations, Vanilla Factions Expanded - Classical, Progression: Furniture, Generally More Research, Progression: Kitchen, Vanilla Expanded Framework
+Entrées defs : 136, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Medieval Overhaul, Vanilla Factions Expanded - Tribals, Save Our Ship 2, Vanilla Furniture Expanded - Production, Alpha Crafts, Alpha Biomes, Vanilla Factions Expanded - Medieval 2, Industrial Hardleather, Concrete and Cheese, Mythic Ages: Megafauna Bestiary, Vanilla Chemfuel Expanded, Vanilla Helixien Gas Expanded, Helixien Gas Production, Manipulator Beam Emitter, Progression: Storage, Alpha Genes, Victorian decorations, Vanilla Factions Expanded - Classical, Progression: Furniture, Generally More Research, Progression: Kitchen, Progression: Power, Vanilla Expanded Framework
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 2
 Note :   touché : Chemfuel Appliances Expanded (Continued) [huxsby.chemfuelappliances] (4 def(s), xpath : CA_ChemfuelCrematorium)
 Note :   touché : ProgressionLESS: Production [cruesoe.progressionlessproduction] (3 def(s), xpath : Ferny_ResearchBench)
-Note : Defs du mod : 108 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 16
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 113 entrées en plus du mod seul
+Note : Defs du mod : 120 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 16
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 125 entrées en plus du mod seul
 Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-   120  ResearchProjectDef
+   132  ResearchProjectDef
      4  ThingDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
@@ -55,6 +55,17 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : CobblestoneBase (def TerrainDef/VFEArch_CobblestoneFloorMarble)
   ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/DankPyon_VFEArch_PolishedStoneFloorClay)
   ParentName introuvable : StoneSlabsBase (def TerrainDef/DankPyon_VFEArch_SlabsClay)
+  ParentName introuvable : VFEU_ResearchBenchBase (def ResearchProjectDef/Ferny_SolarCollector)
+  ParentName introuvable : VFEU_ResearchBenchBase (def ResearchProjectDef/Ferny_WindUltraturbine)
+  ParentName introuvable : VFEU_ResearchBenchBase (def ResearchProjectDef/Ferny_BiofuelHyperburner)
+  ParentName introuvable : VFEU_ResearchBenchBase (def ResearchProjectDef/Ferny_UltraWattConverter)
+  ParentName introuvable : VFEU_ResearchBenchBase (def ResearchProjectDef/Ferny_UltraWattSwitch)
+  ParentName introuvable : VFEU_ResearchBase (def ResearchProjectDef/Ferny_UltimaResearchBench)
+  ParentName introuvable : VFEU_ResearchMainframeBase (def ResearchProjectDef/Ferny_DataNexus)
+  ParentName introuvable : VFEU_ResearchMainframeBase (def ResearchProjectDef/Ferny_Debloater)
+  ParentName introuvable : VFEU_ResearchMainframeBase (def ResearchProjectDef/Ferny_LiquidCooler)
+  ParentName introuvable : VFEU_ResearchMainframeBase (def ResearchProjectDef/Ferny_MemoryBank)
+  ParentName introuvable : VFEU_ResearchMainframeBase (def ResearchProjectDef/Ferny_Ultraprocessor)
   ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_WorkerDroidHead)
   ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_ServantDroidHead)
   ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_KillerDroidHead)
@@ -81,4 +92,4 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_WaspWings)
   ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_DrainerWings)
   ParentName introuvable : FineMetalTileBase (def TerrainDef/DankPyon_VFEArch_FineIronTile)
-  Passes « toutes conditions sauf » limitées à 12 : Victorian decorations (mos.victoriandecorations) et les suivants non essayés
+  Passes « toutes conditions sauf » limitées à 12 : Alpha Genes (sarg.alphagenes) et les suivants non essayés
