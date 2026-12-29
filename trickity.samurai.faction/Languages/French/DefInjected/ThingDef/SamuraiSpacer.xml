@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: oni cannon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <TSF_OniCannon.label>canon oni</TSF_OniCannon.label>
+
+  <!-- EN: A charged-shot cannon. It fires a powerful charged shot that can travel great distances and hit with good armor penetration and stopping power. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <TSF_OniCannon.description>Un canon à charge. Il tire un puissant projectile chargé qui parcourt de grandes distances, avec une bonne pénétration d'armure et une bonne puissance d'arrêt.</TSF_OniCannon.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <TSF_OniCannon.tools.stock.label>crosse</TSF_OniCannon.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <TSF_OniCannon.tools.barrel.label>canon</TSF_OniCannon.tools.barrel.label>
+
+  <!-- EN: oni cannon -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <TSF_OniCannon.verbs.Verb_Shoot.label>canon oni</TSF_OniCannon.verbs.Verb_Shoot.label>
+
+  <!-- EN: oni cannon shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <Bullet_OniCannon.label>tir de canon oni</Bullet_OniCannon.label>
+
+  <!-- EN: oni kanabo -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <TSF_OniKanabo.label>kanabo oni</TSF_OniKanabo.label>
+
+  <!-- EN: A heavy high-tech club designed to smash opponents with blunt damage and break through armor. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <TSF_OniKanabo.description>Une lourde massue de haute technologie, conçue pour écraser l'adversaire par des dégâts contondants et briser les armures.</TSF_OniKanabo.description>
+
+  <!-- EN: handle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <TSF_OniKanabo.tools.handle.label>manche</TSF_OniKanabo.tools.handle.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <TSF_OniKanabo.tools.head.label>tête</TSF_OniKanabo.tools.head.label>
+
+</LanguageData>

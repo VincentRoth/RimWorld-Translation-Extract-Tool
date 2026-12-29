@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: tub boat -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <TSF_Tub_Blueprint.label>barque-baquet</TSF_Tub_Blueprint.label>
+
+  <!-- EN: A simple tub shaped boat, it is slow moving and powered by a single frontal paddle. Used mainly to cross short distances and slow bodies of water. \n\n<color=#bb8f04>Crew:</color> Helmsman x1, Passenger x1 -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Conserver tels quels : <color=#bb8f04> </color> -->
+  <TSF_Tub_Blueprint.description>Un bateau simple en forme de baquet, lent et propulsé par une unique pagaie à l'avant. Il sert surtout à parcourir de courtes distances et à traverser des eaux calmes. \n\n&lt;color=#bb8f04&gt;Équipage :&lt;/color&gt; barreur x1, passager x1</TSF_Tub_Blueprint.description>
+
+  <!-- EN: Paddler -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <TSF_Tubboat.properties.roles.0.label>pagayeur</TSF_Tubboat.properties.roles.0.label>
+
+  <!-- EN: Passenger -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphavehiclesageofsail) : à relire -->
+  <TSF_Tubboat.properties.roles.1.label>passager</TSF_Tubboat.properties.roles.1.label>
+
+  <!-- EN: tub boat -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <TSF_Tubboat.label>barque-baquet</TSF_Tubboat.label>
+
+  <!-- EN: A simple tub shaped boat, it is slow moving and powered by a single frontal paddle. Used mainly to cross short distances and slow bodies of water. \n\n<color=#bb8f04>Crew:</color> Paddler x1, Passenger x1 -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Conserver tels quels : <color=#bb8f04> </color> -->
+  <TSF_Tubboat.description>Un bateau simple en forme de baquet, lent et propulsé par une unique pagaie à l'avant. Il sert surtout à parcourir de courtes distances et à traverser des eaux calmes. \n\n&lt;color=#bb8f04&gt;Équipage :&lt;/color&gt; pagayeur x1, passager x1</TSF_Tubboat.description>
+
+  <!-- EN: Wooden hull -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <TSF_Tubboat.components.0.label>coque en bois</TSF_Tubboat.components.0.label>
+
+  <!-- EN: Paddle -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <TSF_Tubboat.components.1.label>pagaie</TSF_Tubboat.components.1.label>
+
+</LanguageData>

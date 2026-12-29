@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: sashimono banner -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <TSFApparel_SashimonoBanner.label>bannière sashimono</TSFApparel_SashimonoBanner.label>
+
+  <!-- EN: A traditional banner for identification during battle. Gives the wearer fighting spirit. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <TSFApparel_SashimonoBanner.description>Une bannière traditionnelle qui sert à s'identifier pendant la bataille. Elle insuffle l'esprit combatif à son porteur.</TSFApparel_SashimonoBanner.description>
+
+  <!-- EN: smokepop -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <TSFApparel_SmokeBomb.comps.CompApparelReloadable.chargeNoun>fumigène</TSFApparel_SmokeBomb.comps.CompApparelReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <TSFApparel_SmokeBomb.comps.CompApparelReloadable.cooldownGerund>en recharge</TSFApparel_SmokeBomb.comps.CompApparelReloadable.cooldownGerund>
+
+  <!-- EN: smoke bomb -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : fuu.uncompromisingtribalfaction) : à relire -->
+  <TSFApparel_SmokeBomb.label>bombe fumigène</TSFApparel_SmokeBomb.label>
+
+  <!-- EN: A single use defensive item. When activated, it will release a cloud of smoke, obscuring incoming shots and preventing turrets from locking on. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <TSFApparel_SmokeBomb.description>Un objet défensif à usage unique. Une fois activé, il libère un nuage de fumée qui gêne les tirs ennemis et empêche les tourelles de verrouiller leur cible.</TSFApparel_SmokeBomb.description>
+
+  <!-- EN: detonate smoke bomb -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <TSFApparel_SmokeBomb.verbs.detonate_smoke_bomb.label>déclencher la bombe fumigène</TSFApparel_SmokeBomb.verbs.detonate_smoke_bomb.label>
+
+</LanguageData>

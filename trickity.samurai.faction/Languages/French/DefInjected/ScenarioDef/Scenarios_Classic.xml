@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Wandering Ronin -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <WanderingRonin.label>Ronins errants</WanderingRonin.label>
+
+  <!-- EN: Your clan was destroyed, your master dead. A battle? A revolt? It doesn't matter. The few remaining warriors take what they can to start something new. To become their own master. \n\nNote: This is a normal difficulty scenario. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <WanderingRonin.description>Votre clan a été détruit, votre maître est mort. Une bataille ? Une révolte ? Peu importe. Les quelques guerriers restants emportent ce qu'ils peuvent pour repartir de zéro. Pour devenir leur propre maître. \n\nRemarque : ce scénario est de difficulté normale.</WanderingRonin.description>
+
+  <!-- EN: Four members of a dead clan leave their destroyed land and attempt to build something new. Normal. -->
+  <WanderingRonin.scenario.summary>Quatre membres d'un clan disparu quittent leurs terres dévastées et tentent de bâtir quelque chose de nouveau. Normal.</WanderingRonin.scenario.summary>
+
+  <!-- EN: After many years of wandering, you and your fellow ronin decide to sell what little you have in order to start anew. Will you be the new lords of these lands? Or will fire and destruction follow you here as well? Only time will tell. -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <WanderingRonin.scenario.parts.GameStartDialog.text>Après bien des années d'errance, vous et vos compagnons ronins décidez de vendre le peu que vous possédez pour prendre un nouveau départ. Serez-vous les nouveaux seigneurs de ces terres ? Ou le feu et la destruction vous suivront-ils ici aussi ? Seul le temps le dira.</WanderingRonin.scenario.parts.GameStartDialog.text>
+
+  <!-- EN: Wandering Ronin -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label si scenario.name est vide, avant l'injection) -->
+  <WanderingRonin.scenario.name>Ronins errants</WanderingRonin.scenario.name>
+
+  <!-- EN: Your clan was destroyed, your master dead. A battle? A revolt? It doesn't matter. The few remaining warriors take what they can to start something new. To become their own master. \n\nNote: This is a normal difficulty scenario. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) | Texte absent du XML : description affichée dans la liste des scénarios (ScenarioDef.PostLoad copie description si scenario.description est vide, avant l'injection) -->
+  <WanderingRonin.scenario.description>Votre clan a été détruit, votre maître est mort. Une bataille ? Une révolte ? Peu importe. Les quelques guerriers restants emportent ce qu'ils peuvent pour repartir de zéro. Pour devenir leur propre maître. \n\nRemarque : ce scénario est de difficulté normale.</WanderingRonin.scenario.description>
+
+</LanguageData>

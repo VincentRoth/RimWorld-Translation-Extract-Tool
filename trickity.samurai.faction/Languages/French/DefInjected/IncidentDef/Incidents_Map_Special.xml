@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: friendly raid -->
+  <!-- Contexte: IncidentDef : texte d'événement -->
+  <!-- Auto (officiel) : à relire -->
+  <Mifune_RaidFriendly.label>raid amical</Mifune_RaidFriendly.label>
+
+  <!-- EN: ronin in black -->
+  <!-- Contexte: IncidentDef : texte d'événement -->
+  <TSF_StrangerInBlackJoin.label>ronin en noir</TSF_StrangerInBlackJoin.label>
+
+  <!-- EN: Ronin in black -->
+  <!-- Contexte: IncidentDef : titre de la lettre (icône d'alerte à droite de l'écran) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TSF_StrangerInBlackJoin.letterLabel>Ronin en noir</TSF_StrangerInBlackJoin.letterLabel>
+
+  <!-- EN: Sensing trouble, a mysterious [PAWN_kind] has arrived.\n\nWill [PAWN_pronoun] be able to set things right in these parts? -->
+  <!-- Contexte: IncidentDef : corps de la lettre (conserver {0}, [PAWN_label] etc.) -->
+  <!-- Conserver tels quels : [PAWN_kind] [PAWN_pronoun] -->
+  <TSF_StrangerInBlackJoin.letterText>Sentant venir les ennuis, {PAWN_gender ? un mystérieux : une mystérieuse} [PAWN_kind] est arrivé{PAWN_gender ? : e}.\n\n[PAWN_pronoun] parviendra-t-{PAWN_gender ? il : elle} à remettre de l'ordre dans la région ?</TSF_StrangerInBlackJoin.letterText>
+
+</LanguageData>

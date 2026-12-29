@@ -1,0 +1,1076 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Daoist origin -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.label>origine taoïste</Structure_OriginDaoist.label>
+
+  <!-- EN: This is a variant of the embodied theist structure. This ideoligion is a descendant of ancient Chinese folk religion. It may have very different precepts than those of thousands of years ago, but its symbols are similar. -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.description>Ceci est une variante de la structure théiste incarnée. Cette idéoligion est une descendante de l'ancienne religion populaire chinoise. Elle peut avoir des préceptes très différents de ceux d'il y a des milliers d'années, mais ses symboles sont similaires.</Structure_OriginDaoist.description>
+
+  <!-- EN: temple -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <Structure_OriginDaoist.worshipRoomLabel>temple</Structure_OriginDaoist.worshipRoomLabel>
+
+  <!-- EN: 
+    <li>r_ideoName(p=99)->[globalAdjective] [packIdeoName]</li>
+    <li>r_ideoName(p=99)->[memeAdjective] [packIdeoName]</li>
+    <li>r_ideoName(p=99)->[packAdjective] [packIdeoName]</li>
+    <li>r_ideoName(p=99)->[packIdeoName]</li>
+    <li>memeLeaderNoun->xian</li>
+    <li>memeLeaderNoun->literati</li>
+    <li>memeLeaderNoun->shenshi</li>
+    <li>memeLeaderNoun->grandmaster</li>
+    <li>memeLeaderAdjective->celestial</li>
+    <li>memeMoralist->daoshi</li>
+    <li>memeMoralist->fashi</li>
+    <li>memeMoralist->duangong</li>
+    <li>memeMoralist->zhangtanshi</li>
+    <li>memeMoralist->libationer</li>
+   -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Conserver tels quels : [globalAdjective] [packIdeoName] [memeAdjective] [packAdjective] -->
+  <Structure_OriginDaoist.generalRules.rulesStrings>
+    <li>r_ideoName(p=99)->[packIdeoName] [globalAdjective]</li>
+    <li>r_ideoName(p=99)->[packIdeoName] [memeAdjective]</li>
+    <li>r_ideoName(p=99)->[packIdeoName] [packAdjective]</li>
+    <li>r_ideoName(p=99)->[packIdeoName]</li>
+    <li>memeLeaderNoun->xian</li>
+    <li>memeLeaderNoun->lettré</li>
+    <li>memeLeaderNoun->shenshi</li>
+    <li>memeLeaderNoun->grand maître</li>
+    <li>memeLeaderAdjective->céleste</li>
+    <li>memeMoralist->daoshi</li>
+    <li>memeMoralist->fashi</li>
+    <li>memeMoralist->duangong</li>
+    <li>memeMoralist->zhangtanshi</li>
+    <li>memeMoralist->libateur</li>
+  </Structure_OriginDaoist.generalRules.rulesStrings>
+
+  <!-- EN: Daoism -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.symbolPacks.0.ideoName>Taoïsme</Structure_OriginDaoist.symbolPacks.0.ideoName>
+
+  <!-- EN: Daoist -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.symbolPacks.0.adjective>Taoïste</Structure_OriginDaoist.symbolPacks.0.adjective>
+
+  <!-- EN: Daoist -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.symbolPacks.0.member>Taoïste</Structure_OriginDaoist.symbolPacks.0.member>
+
+  <!-- EN: Vault of the Heavens -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.0.type>Voûte céleste</Structure_OriginDaoist.fixedDeityNameTypes.0.type>
+
+  <!-- EN: Supreme God -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.1.type>Dieu suprême</Structure_OriginDaoist.fixedDeityNameTypes.1.type>
+
+  <!-- EN: Jade Emperor -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.2.type>Empereur de jade</Structure_OriginDaoist.fixedDeityNameTypes.2.type>
+
+  <!-- EN: Queen of Heaven -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.3.type>Reine du Ciel</Structure_OriginDaoist.fixedDeityNameTypes.3.type>
+
+  <!-- EN: Yanluo Wang -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.4.name>Yanluo Wang</Structure_OriginDaoist.fixedDeityNameTypes.4.name>
+
+  <!-- EN: God of the Underworld -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.4.type>Dieu du monde souterrain</Structure_OriginDaoist.fixedDeityNameTypes.4.type>
+
+  <!-- EN: Yinyang Gong -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.5.name>Yinyang Gong</Structure_OriginDaoist.fixedDeityNameTypes.5.name>
+
+  <!-- EN: God of the Yin and Yang -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.5.type>Dieu du yin et du yang</Structure_OriginDaoist.fixedDeityNameTypes.5.type>
+
+  <!-- EN: Queen Mother of the West -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.6.type>Reine mère de l'Occident</Structure_OriginDaoist.fixedDeityNameTypes.6.type>
+
+  <!-- EN: Dongwang Gong -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.7.name>Dongwang Gong</Structure_OriginDaoist.fixedDeityNameTypes.7.name>
+
+  <!-- EN: King Father of the East -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.7.type>Roi père de l'Orient</Structure_OriginDaoist.fixedDeityNameTypes.7.type>
+
+  <!-- EN: Patron of Heaven -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.8.type>Protecteur du Ciel</Structure_OriginDaoist.fixedDeityNameTypes.8.type>
+
+  <!-- EN: Patron of Earth -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.9.type>Protecteur de la Terre</Structure_OriginDaoist.fixedDeityNameTypes.9.type>
+
+  <!-- EN: Patron of Man -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.10.type>Protecteur de l'Homme</Structure_OriginDaoist.fixedDeityNameTypes.10.type>
+
+  <!-- EN: God of Fire -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.11.type>Dieu du feu</Structure_OriginDaoist.fixedDeityNameTypes.11.type>
+
+  <!-- EN: God of Wind -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.12.type>Dieu du vent</Structure_OriginDaoist.fixedDeityNameTypes.12.type>
+
+  <!-- EN: God of Thunder -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.13.type>Dieu du tonnerre</Structure_OriginDaoist.fixedDeityNameTypes.13.type>
+
+  <!-- EN: Erlang Shen -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.14.name>Erlang Shen</Structure_OriginDaoist.fixedDeityNameTypes.14.name>
+
+  <!-- EN: God of Justice -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.14.type>Dieu de la justice</Structure_OriginDaoist.fixedDeityNameTypes.14.type>
+
+  <!-- EN: God of Archery -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.15.type>Dieu du tir à l'arc</Structure_OriginDaoist.fixedDeityNameTypes.15.type>
+
+  <!-- EN: Goddess of the Moon -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.16.type>Déesse de la lune</Structure_OriginDaoist.fixedDeityNameTypes.16.type>
+
+  <!-- EN: Goddess of Mercy -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.17.type>Déesse de la miséricorde</Structure_OriginDaoist.fixedDeityNameTypes.17.type>
+
+  <!-- EN: God of War -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.18.type>Dieu de la guerre</Structure_OriginDaoist.fixedDeityNameTypes.18.type>
+
+  <!-- EN: Ao Guang -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.19.name>Ao Guang</Structure_OriginDaoist.fixedDeityNameTypes.19.name>
+
+  <!-- EN: King of the East Sea -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.19.type>Roi de la mer de l'Est</Structure_OriginDaoist.fixedDeityNameTypes.19.type>
+
+  <!-- EN: God of Piety -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.20.type>Dieu de la piété</Structure_OriginDaoist.fixedDeityNameTypes.20.type>
+
+  <!-- EN: God of Matchmaking -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.21.type>Dieu des mariages</Structure_OriginDaoist.fixedDeityNameTypes.21.type>
+
+  <!-- EN: Goddess of Seafarers -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.22.type>Déesse des marins</Structure_OriginDaoist.fixedDeityNameTypes.22.type>
+
+  <!-- EN: God of Hearths -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.23.type>Dieu des foyers</Structure_OriginDaoist.fixedDeityNameTypes.23.type>
+
+  <!-- EN: Goddess of Foxes -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDaoist.fixedDeityNameTypes.24.type>Déesse des renards</Structure_OriginDaoist.fixedDeityNameTypes.24.type>
+
+  <!-- EN: Shinto origin -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginShinto.label>origine shinto</Structure_OriginShinto.label>
+
+  <!-- EN: This is a variant of the embodied theist structure. This ideoligion is a descendant of ancient Japanese folk religion. It may have very different precepts than those of thousands of years ago, but its symbols are similar. -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginShinto.description>Ceci est une variante de la structure théiste incarnée. Cette idéoligion est une descendante de l'ancienne religion populaire japonaise. Elle peut avoir des préceptes très différents de ceux d'il y a des milliers d'années, mais ses symboles sont similaires.</Structure_OriginShinto.description>
+
+  <!-- EN: shrine -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginShinto.worshipRoomLabel>sanctuaire</Structure_OriginShinto.worshipRoomLabel>
+
+  <!-- EN: 
+    <li>r_ideoName(p=99)->[globalAdjective] [packIdeoName]</li>
+    <li>r_ideoName(p=99)->[memeAdjective] [packIdeoName]</li>
+    <li>r_ideoName(p=99)->[packAdjective] [packIdeoName]</li>
+    <li>r_ideoName(p=99)->[packIdeoName]</li>
+    <li>memeLeaderNoun->daiguji</li>
+    <li>memeLeaderNoun->guuji</li>
+    <li>memeMoralist->miko</li>
+    <li>memeMoralist->kannushi</li>
+    <li>memeMoralist->jinshu</li>
+    <li>memeMoralist->shinshoku</li>
+    <li>memeMoralist->shinkan</li>
+    <li>memeMoralist->kannagi</li>
+    <li>memeMoralist->fugeki</li>
+   -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Conserver tels quels : [globalAdjective] [packIdeoName] [memeAdjective] [packAdjective] -->
+  <Structure_OriginShinto.generalRules.rulesStrings>
+    <li>r_ideoName(p=99)->[packIdeoName] [globalAdjective]</li>
+    <li>r_ideoName(p=99)->[packIdeoName] [memeAdjective]</li>
+    <li>r_ideoName(p=99)->[packIdeoName] [packAdjective]</li>
+    <li>r_ideoName(p=99)->[packIdeoName]</li>
+    <li>memeLeaderNoun->daiguji</li>
+    <li>memeLeaderNoun->guuji</li>
+    <li>memeMoralist->miko</li>
+    <li>memeMoralist->kannushi</li>
+    <li>memeMoralist->jinshu</li>
+    <li>memeMoralist->shinshoku</li>
+    <li>memeMoralist->shinkan</li>
+    <li>memeMoralist->kannagi</li>
+    <li>memeMoralist->fugeki</li>
+  </Structure_OriginShinto.generalRules.rulesStrings>
+
+  <!-- EN: Shinto -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginShinto.symbolPacks.0.ideoName>Shinto</Structure_OriginShinto.symbolPacks.0.ideoName>
+
+  <!-- EN: Shinto -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginShinto.symbolPacks.0.adjective>Shinto</Structure_OriginShinto.symbolPacks.0.adjective>
+
+  <!-- EN: Shintoist -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginShinto.symbolPacks.0.member>Shintoïste</Structure_OriginShinto.symbolPacks.0.member>
+
+  <!-- EN: God of Creation -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <Structure_OriginShinto.fixedDeityNameTypes.0.type>Dieu de la création</Structure_OriginShinto.fixedDeityNameTypes.0.type>
+
+  <!-- EN: Goddess of Creation -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginShinto.fixedDeityNameTypes.1.type>Déesse de la création</Structure_OriginShinto.fixedDeityNameTypes.1.type>
+
+  <!-- EN: Goddess of the Sun -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginShinto.fixedDeityNameTypes.2.type>Déesse du soleil</Structure_OriginShinto.fixedDeityNameTypes.2.type>
+
+  <!-- EN: God of the Moon -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <Structure_OriginShinto.fixedDeityNameTypes.3.type>Dieu de la lune</Structure_OriginShinto.fixedDeityNameTypes.3.type>
+
+  <!-- EN: God of Storms -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <Structure_OriginShinto.fixedDeityNameTypes.4.type>Dieu des tempêtes</Structure_OriginShinto.fixedDeityNameTypes.4.type>
+
+  <!-- EN: Goddess of Dawn -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginShinto.fixedDeityNameTypes.5.type>Déesse de l'aube</Structure_OriginShinto.fixedDeityNameTypes.5.type>
+
+  <!-- EN: Goddess of Rice -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginShinto.fixedDeityNameTypes.6.type>Déesse du riz</Structure_OriginShinto.fixedDeityNameTypes.6.type>
+
+  <!-- EN: God of Thunder -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginShinto.fixedDeityNameTypes.7.type>Dieu du tonnerre</Structure_OriginShinto.fixedDeityNameTypes.7.type>
+
+  <!-- EN: God of Wind -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <Structure_OriginShinto.fixedDeityNameTypes.8.type>Dieu du vent</Structure_OriginShinto.fixedDeityNameTypes.8.type>
+
+  <!-- EN: God of Water -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginShinto.fixedDeityNameTypes.9.type>Dieu de l'eau</Structure_OriginShinto.fixedDeityNameTypes.9.type>
+
+  <!-- EN: God of the Sea -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginShinto.fixedDeityNameTypes.10.type>Dieu de la mer</Structure_OriginShinto.fixedDeityNameTypes.10.type>
+
+  <!-- EN: God of Fire -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <Structure_OriginShinto.fixedDeityNameTypes.11.type>Dieu du feu</Structure_OriginShinto.fixedDeityNameTypes.11.type>
+
+  <!-- EN: God of War -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <Structure_OriginShinto.fixedDeityNameTypes.12.type>Dieu de la guerre</Structure_OriginShinto.fixedDeityNameTypes.12.type>
+
+  <!-- EN: God of Wisdom -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <Structure_OriginShinto.fixedDeityNameTypes.13.type>Dieu de la sagesse</Structure_OriginShinto.fixedDeityNameTypes.13.type>
+
+  <!-- EN: God of Swords -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginShinto.fixedDeityNameTypes.14.type>Dieu des épées</Structure_OriginShinto.fixedDeityNameTypes.14.type>
+
+  <!-- EN: God of Abundance -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginShinto.fixedDeityNameTypes.15.type>Dieu de l'abondance</Structure_OriginShinto.fixedDeityNameTypes.15.type>
+
+  <!-- EN: God of Commerce -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginShinto.fixedDeityNameTypes.16.type>Dieu du commerce</Structure_OriginShinto.fixedDeityNameTypes.16.type>
+
+  <!-- EN: God of Warriors -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginShinto.fixedDeityNameTypes.17.type>Dieu des guerriers</Structure_OriginShinto.fixedDeityNameTypes.17.type>
+
+  <!-- EN: God of Artists -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginShinto.fixedDeityNameTypes.18.type>Dieu des artistes</Structure_OriginShinto.fixedDeityNameTypes.18.type>
+
+  <!-- EN: God of Longevity -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginShinto.fixedDeityNameTypes.19.type>Dieu de la longévité</Structure_OriginShinto.fixedDeityNameTypes.19.type>
+
+  <!-- EN: God of Fortune -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginShinto.fixedDeityNameTypes.20.type>Dieu de la fortune</Structure_OriginShinto.fixedDeityNameTypes.20.type>
+
+  <!-- EN: Norse origin -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginNorse.label>origine nordique</Structure_OriginNorse.label>
+
+  <!-- EN: This is a variant of the embodied theist structure. This ideoligion is a descendant of ancient Germanic religion. It may have very different precepts than those of thousands of years ago, but its symbols are similar. -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginNorse.description>Ceci est une variante de la structure théiste incarnée. Cette idéoligion est une descendante de l'ancienne religion germanique. Elle peut avoir des préceptes très différents de ceux d'il y a des milliers d'années, mais ses symboles sont similaires.</Structure_OriginNorse.description>
+
+  <!-- EN: horgr -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginNorse.worshipRoomLabel>horgr</Structure_OriginNorse.worshipRoomLabel>
+
+  <!-- EN: 
+    <li>r_ideoName(p=99)->[globalAdjective] [packIdeoName]</li>
+    <li>r_ideoName(p=99)->[memeAdjective] [packIdeoName]</li>
+    <li>r_ideoName(p=99)->[packAdjective] [packIdeoName]</li>
+    <li>r_ideoName(p=99)->[packIdeoName]</li>
+    <li>memeLeaderNoun->jarl</li>
+    <li>memeLeaderNoun->chief</li>
+    <li>memeMoralistAdjective->seithr</li>
+    <li>memeMoralist->gothi</li>
+    <li>memeMoralist->volva</li>
+    <li>memeMoralist->seer</li>
+   -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Conserver tels quels : [globalAdjective] [packIdeoName] [memeAdjective] [packAdjective] -->
+  <Structure_OriginNorse.generalRules.rulesStrings>
+    <li>r_ideoName(p=99)->[packIdeoName] [globalAdjective]</li>
+    <li>r_ideoName(p=99)->[packIdeoName] [memeAdjective]</li>
+    <li>r_ideoName(p=99)->[packIdeoName] [packAdjective]</li>
+    <li>r_ideoName(p=99)->[packIdeoName]</li>
+    <li>memeLeaderNoun->jarl</li>
+    <li>memeLeaderNoun->chef</li>
+    <li>memeMoralistAdjective->seithr</li>
+    <li>memeMoralist->gothi</li>
+    <li>memeMoralist->volva</li>
+    <li>memeMoralist->voyant</li>
+  </Structure_OriginNorse.generalRules.rulesStrings>
+
+  <!-- EN: Asatru -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginNorse.symbolPacks.0.ideoName>Asatru</Structure_OriginNorse.symbolPacks.0.ideoName>
+
+  <!-- EN: Asatru -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginNorse.symbolPacks.0.adjective>Asatru</Structure_OriginNorse.symbolPacks.0.adjective>
+
+  <!-- EN: Asatruar -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginNorse.symbolPacks.0.member>Asatruar</Structure_OriginNorse.symbolPacks.0.member>
+
+  <!-- EN: Vanatru -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginNorse.symbolPacks.1.ideoName>Vanatru</Structure_OriginNorse.symbolPacks.1.ideoName>
+
+  <!-- EN: Vanatru -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginNorse.symbolPacks.1.adjective>Vanatru</Structure_OriginNorse.symbolPacks.1.adjective>
+
+  <!-- EN: Vanatruar -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginNorse.symbolPacks.1.member>Vanatruar</Structure_OriginNorse.symbolPacks.1.member>
+
+  <!-- EN: God of Wisdom -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <Structure_OriginNorse.fixedDeityNameTypes.0.type>Dieu de la sagesse</Structure_OriginNorse.fixedDeityNameTypes.0.type>
+
+  <!-- EN: God of Thunder -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginNorse.fixedDeityNameTypes.1.type>Dieu du tonnerre</Structure_OriginNorse.fixedDeityNameTypes.1.type>
+
+  <!-- EN: Trickster God -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginNorse.fixedDeityNameTypes.2.type>Dieu farceur</Structure_OriginNorse.fixedDeityNameTypes.2.type>
+
+  <!-- EN: God of Purity -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginNorse.fixedDeityNameTypes.3.type>Dieu de la pureté</Structure_OriginNorse.fixedDeityNameTypes.3.type>
+
+  <!-- EN: God of Peace -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginNorse.fixedDeityNameTypes.4.type>Dieu de la paix</Structure_OriginNorse.fixedDeityNameTypes.4.type>
+
+  <!-- EN: God of Valor -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginNorse.fixedDeityNameTypes.5.type>Dieu de la bravoure</Structure_OriginNorse.fixedDeityNameTypes.5.type>
+
+  <!-- EN: Guardian God -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginNorse.fixedDeityNameTypes.6.type>Dieu gardien</Structure_OriginNorse.fixedDeityNameTypes.6.type>
+
+  <!-- EN: God of Knowledge -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <Structure_OriginNorse.fixedDeityNameTypes.7.type>Dieu du savoir</Structure_OriginNorse.fixedDeityNameTypes.7.type>
+
+  <!-- EN: God of the Moon -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <Structure_OriginNorse.fixedDeityNameTypes.8.type>Dieu de la lune</Structure_OriginNorse.fixedDeityNameTypes.8.type>
+
+  <!-- EN: God of Archery -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginNorse.fixedDeityNameTypes.9.type>Dieu du tir à l'arc</Structure_OriginNorse.fixedDeityNameTypes.9.type>
+
+  <!-- EN: God of Poetry -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginNorse.fixedDeityNameTypes.10.type>Dieu de la poésie</Structure_OriginNorse.fixedDeityNameTypes.10.type>
+
+  <!-- EN: God of the Sea -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginNorse.fixedDeityNameTypes.11.type>Dieu de la mer</Structure_OriginNorse.fixedDeityNameTypes.11.type>
+
+  <!-- EN: Goddess of Motherhood -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <Structure_OriginNorse.fixedDeityNameTypes.12.type>Déesse de la maternité</Structure_OriginNorse.fixedDeityNameTypes.12.type>
+
+  <!-- EN: Goddess of Love -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginNorse.fixedDeityNameTypes.13.type>Déesse de l'amour</Structure_OriginNorse.fixedDeityNameTypes.13.type>
+
+  <!-- EN: Goddess of Winter -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginNorse.fixedDeityNameTypes.14.type>Déesse de l'hiver</Structure_OriginNorse.fixedDeityNameTypes.14.type>
+
+  <!-- EN: Goddess of Spring -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginNorse.fixedDeityNameTypes.15.type>Déesse du printemps</Structure_OriginNorse.fixedDeityNameTypes.15.type>
+
+  <!-- EN: Goddess of the Underworld -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.medieval2) : à relire -->
+  <Structure_OriginNorse.fixedDeityNameTypes.16.type>Déesse des enfers</Structure_OriginNorse.fixedDeityNameTypes.16.type>
+
+  <!-- EN: Goddess of the Sun -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginNorse.fixedDeityNameTypes.17.type>Déesse du soleil</Structure_OriginNorse.fixedDeityNameTypes.17.type>
+
+  <!-- EN: Goddess of Healing -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginNorse.fixedDeityNameTypes.18.type>Déesse de la guérison</Structure_OriginNorse.fixedDeityNameTypes.18.type>
+
+  <!-- EN: Fate of the Past -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginNorse.fixedDeityNameTypes.19.type>Norne du passé</Structure_OriginNorse.fixedDeityNameTypes.19.type>
+
+  <!-- EN: Fate of the Present -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginNorse.fixedDeityNameTypes.20.type>Norne du présent</Structure_OriginNorse.fixedDeityNameTypes.20.type>
+
+  <!-- EN: Fate of the Future -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginNorse.fixedDeityNameTypes.21.type>Norne du futur</Structure_OriginNorse.fixedDeityNameTypes.21.type>
+
+  <!-- EN: Hellenic origin -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginHellenic.label>origine hellénique</Structure_OriginHellenic.label>
+
+  <!-- EN: This is a variant of the embodied theist structure. This ideoligion is a descendant of ancient Greco-Roman religion. It may have very different precepts than those of thousands of years ago, but its symbols are similar. -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginHellenic.description>Ceci est une variante de la structure théiste incarnée. Cette idéoligion est une descendante de l'ancienne religion gréco-romaine. Elle peut avoir des préceptes très différents de ceux d'il y a des milliers d'années, mais ses symboles sont similaires.</Structure_OriginHellenic.description>
+
+  <!-- EN: temple -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <Structure_OriginHellenic.worshipRoomLabel>temple</Structure_OriginHellenic.worshipRoomLabel>
+
+  <!-- EN: 
+    <li>r_ideoName(p=99)->[globalAdjective] [packIdeoName]</li>
+    <li>r_ideoName(p=99)->[memeAdjective] [packIdeoName]</li>
+    <li>r_ideoName(p=99)->[packAdjective] [packIdeoName]</li>
+    <li>r_ideoName(p=99)->[packIdeoName]</li>
+    <li>memeLeaderNoun->archon</li>
+    <li>memeLeaderNoun->basileus</li>
+    <li>memeLeaderNoun->hierophant</li>
+    <li>memeLeaderNoun->exarch</li>
+    <li>memeMoralist->initiate</li>
+    <li>memeMoralist->iatromantis</li>
+    <li>memeMoralist->oracle</li>
+   -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Conserver tels quels : [globalAdjective] [packIdeoName] [memeAdjective] [packAdjective] -->
+  <Structure_OriginHellenic.generalRules.rulesStrings>
+    <li>r_ideoName(p=99)->[packIdeoName] [globalAdjective]</li>
+    <li>r_ideoName(p=99)->[packIdeoName] [memeAdjective]</li>
+    <li>r_ideoName(p=99)->[packIdeoName] [packAdjective]</li>
+    <li>r_ideoName(p=99)->[packIdeoName]</li>
+    <li>memeLeaderNoun->archonte</li>
+    <li>memeLeaderNoun->basileus</li>
+    <li>memeLeaderNoun->hiérophante</li>
+    <li>memeLeaderNoun->exarque</li>
+    <li>memeMoralist->initié</li>
+    <li>memeMoralist->iatromantis</li>
+    <li>memeMoralist->oracle</li>
+  </Structure_OriginHellenic.generalRules.rulesStrings>
+
+  <!-- EN: Hellenism -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginHellenic.symbolPacks.0.ideoName>Hellénisme</Structure_OriginHellenic.symbolPacks.0.ideoName>
+
+  <!-- EN: Hellenic -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginHellenic.symbolPacks.0.adjective>Hellénique</Structure_OriginHellenic.symbolPacks.0.adjective>
+
+  <!-- EN: Hellenist -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginHellenic.symbolPacks.0.member>Helléniste</Structure_OriginHellenic.symbolPacks.0.member>
+
+  <!-- EN: God of Heavens -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginHellenic.fixedDeityNameTypes.0.type>Dieu des cieux</Structure_OriginHellenic.fixedDeityNameTypes.0.type>
+
+  <!-- EN: Goddess of Family -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginHellenic.fixedDeityNameTypes.1.type>Déesse de la famille</Structure_OriginHellenic.fixedDeityNameTypes.1.type>
+
+  <!-- EN: God of Seas -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginHellenic.fixedDeityNameTypes.2.type>Dieu des mers</Structure_OriginHellenic.fixedDeityNameTypes.2.type>
+
+  <!-- EN: Goddess of Harvest -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginHellenic.fixedDeityNameTypes.3.type>Déesse de la moisson</Structure_OriginHellenic.fixedDeityNameTypes.3.type>
+
+  <!-- EN: Goddess of Wisdom -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginHellenic.fixedDeityNameTypes.4.type>Déesse de la sagesse</Structure_OriginHellenic.fixedDeityNameTypes.4.type>
+
+  <!-- EN: God of Oracles -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginHellenic.fixedDeityNameTypes.5.type>Dieu des oracles</Structure_OriginHellenic.fixedDeityNameTypes.5.type>
+
+  <!-- EN: Goddess of Hunters -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginHellenic.fixedDeityNameTypes.6.type>Déesse des chasseurs</Structure_OriginHellenic.fixedDeityNameTypes.6.type>
+
+  <!-- EN: God of War -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <Structure_OriginHellenic.fixedDeityNameTypes.7.type>Dieu de la guerre</Structure_OriginHellenic.fixedDeityNameTypes.7.type>
+
+  <!-- EN: Goddess of Love -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginHellenic.fixedDeityNameTypes.8.type>Déesse de l'amour</Structure_OriginHellenic.fixedDeityNameTypes.8.type>
+
+  <!-- EN: God of the Forge -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : det.dwarvenstyle) : à relire -->
+  <Structure_OriginHellenic.fixedDeityNameTypes.9.type>Dieu de la forge</Structure_OriginHellenic.fixedDeityNameTypes.9.type>
+
+  <!-- EN: Messenger of the Gods -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginHellenic.fixedDeityNameTypes.10.type>Messager des dieux</Structure_OriginHellenic.fixedDeityNameTypes.10.type>
+
+  <!-- EN: Goddess of the Hearth -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginHellenic.fixedDeityNameTypes.11.type>Déesse du foyer</Structure_OriginHellenic.fixedDeityNameTypes.11.type>
+
+  <!-- EN: God of Wine -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginHellenic.fixedDeityNameTypes.12.type>Dieu du vin</Structure_OriginHellenic.fixedDeityNameTypes.12.type>
+
+  <!-- EN: God of the Dead -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginHellenic.fixedDeityNameTypes.13.type>Dieu des morts</Structure_OriginHellenic.fixedDeityNameTypes.13.type>
+
+  <!-- EN: Goddess of Harvests -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginHellenic.fixedDeityNameTypes.14.type>Déesse des moissons</Structure_OriginHellenic.fixedDeityNameTypes.14.type>
+
+  <!-- EN: Goddess of Fertility -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginHellenic.fixedDeityNameTypes.15.type>Déesse de la fertilité</Structure_OriginHellenic.fixedDeityNameTypes.15.type>
+
+  <!-- EN: Goddess of Freshwater -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginHellenic.fixedDeityNameTypes.16.type>Déesse de l'eau douce</Structure_OriginHellenic.fixedDeityNameTypes.16.type>
+
+  <!-- EN: God of Light -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginHellenic.fixedDeityNameTypes.17.type>Dieu de la lumière</Structure_OriginHellenic.fixedDeityNameTypes.17.type>
+
+  <!-- EN: God of Forethought -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginHellenic.fixedDeityNameTypes.18.type>Dieu de la prévoyance</Structure_OriginHellenic.fixedDeityNameTypes.18.type>
+
+  <!-- EN: God of the Sun -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <Structure_OriginHellenic.fixedDeityNameTypes.19.type>Dieu du soleil</Structure_OriginHellenic.fixedDeityNameTypes.19.type>
+
+  <!-- EN: Goddess of the Moon -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginHellenic.fixedDeityNameTypes.20.type>Déesse de la lune</Structure_OriginHellenic.fixedDeityNameTypes.20.type>
+
+  <!-- EN: Goddess of the Dawn -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginHellenic.fixedDeityNameTypes.21.type>Déesse de l'aurore</Structure_OriginHellenic.fixedDeityNameTypes.21.type>
+
+  <!-- EN: God of Medicine -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginHellenic.fixedDeityNameTypes.22.type>Dieu de la médecine</Structure_OriginHellenic.fixedDeityNameTypes.22.type>
+
+  <!-- EN: Goddess of Souls -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginHellenic.fixedDeityNameTypes.23.type>Déesse des âmes</Structure_OriginHellenic.fixedDeityNameTypes.23.type>
+
+  <!-- EN: God of Sleep -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <Structure_OriginHellenic.fixedDeityNameTypes.24.type>Dieu du sommeil</Structure_OriginHellenic.fixedDeityNameTypes.24.type>
+
+  <!-- EN: Druidic origin -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDruidic.label>origine druidique</Structure_OriginDruidic.label>
+
+  <!-- EN: This is a variant of the embodied theist structure. This ideoligion is a descendant of ancient Celtic religion. It may have very different precepts than those of thousands of years ago, but its symbols are similar. -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDruidic.description>Ceci est une variante de la structure théiste incarnée. Cette idéoligion est une descendante de l'ancienne religion celtique. Elle peut avoir des préceptes très différents de ceux d'il y a des milliers d'années, mais ses symboles sont similaires.</Structure_OriginDruidic.description>
+
+  <!-- EN: sanctuary -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <Structure_OriginDruidic.worshipRoomLabel>sanctuaire</Structure_OriginDruidic.worshipRoomLabel>
+
+  <!-- EN: 
+    <li>r_ideoName(p=99)->[globalAdjective] [packIdeoName]</li>
+    <li>r_ideoName(p=99)->[memeAdjective] [packIdeoName]</li>
+    <li>r_ideoName(p=99)->[packAdjective] [packIdeoName]</li>
+    <li>r_ideoName(p=99)->[packIdeoName]</li>
+    <li>memeLeaderNoun->archdruid</li>
+    <li>memeMoralist->druid</li>
+    <li>memeMoralist->bard</li>
+    <li>memeMoralist->ovate</li>
+    <li>memeMoralist->fili</li>
+   -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Conserver tels quels : [globalAdjective] [packIdeoName] [memeAdjective] [packAdjective] -->
+  <Structure_OriginDruidic.generalRules.rulesStrings>
+    <li>r_ideoName(p=99)->[packIdeoName] [globalAdjective]</li>
+    <li>r_ideoName(p=99)->[packIdeoName] [memeAdjective]</li>
+    <li>r_ideoName(p=99)->[packIdeoName] [packAdjective]</li>
+    <li>r_ideoName(p=99)->[packIdeoName]</li>
+    <li>memeLeaderNoun->archidruide</li>
+    <li>memeMoralist->druide</li>
+    <li>memeMoralist->barde</li>
+    <li>memeMoralist->ovate</li>
+    <li>memeMoralist->fili</li>
+  </Structure_OriginDruidic.generalRules.rulesStrings>
+
+  <!-- EN: Druidism -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDruidic.symbolPacks.0.ideoName>Druidisme</Structure_OriginDruidic.symbolPacks.0.ideoName>
+
+  <!-- EN: Druidic -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDruidic.symbolPacks.0.adjective>Druidique</Structure_OriginDruidic.symbolPacks.0.adjective>
+
+  <!-- EN: Druidist -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDruidic.symbolPacks.0.member>Druidiste</Structure_OriginDruidic.symbolPacks.0.member>
+
+  <!-- EN: Mother Goddess -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDruidic.fixedDeityNameTypes.0.type>Déesse mère</Structure_OriginDruidic.fixedDeityNameTypes.0.type>
+
+  <!-- EN: The Great God -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDruidic.fixedDeityNameTypes.1.type>Le Grand Dieu</Structure_OriginDruidic.fixedDeityNameTypes.1.type>
+
+  <!-- EN: The Horned God -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDruidic.fixedDeityNameTypes.2.type>Le Dieu cornu</Structure_OriginDruidic.fixedDeityNameTypes.2.type>
+
+  <!-- EN: God of the Hunt -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDruidic.fixedDeityNameTypes.3.type>Dieu de la chasse</Structure_OriginDruidic.fixedDeityNameTypes.3.type>
+
+  <!-- EN: God of Light -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDruidic.fixedDeityNameTypes.4.type>Dieu de la lumière</Structure_OriginDruidic.fixedDeityNameTypes.4.type>
+
+  <!-- EN: God of the Sea -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDruidic.fixedDeityNameTypes.5.type>Dieu de la mer</Structure_OriginDruidic.fixedDeityNameTypes.5.type>
+
+  <!-- EN: God of Poetry -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDruidic.fixedDeityNameTypes.6.type>Dieu de la poésie</Structure_OriginDruidic.fixedDeityNameTypes.6.type>
+
+  <!-- EN: God of the Sun -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <Structure_OriginDruidic.fixedDeityNameTypes.7.type>Dieu du soleil</Structure_OriginDruidic.fixedDeityNameTypes.7.type>
+
+  <!-- EN: God of Thunder -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDruidic.fixedDeityNameTypes.8.type>Dieu du tonnerre</Structure_OriginDruidic.fixedDeityNameTypes.8.type>
+
+  <!-- EN: God of Protection -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <Structure_OriginDruidic.fixedDeityNameTypes.9.type>Dieu de la protection</Structure_OriginDruidic.fixedDeityNameTypes.9.type>
+
+  <!-- EN: God of the Dead -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDruidic.fixedDeityNameTypes.10.type>Dieu des morts</Structure_OriginDruidic.fixedDeityNameTypes.10.type>
+
+  <!-- EN: Goddess of Winter -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDruidic.fixedDeityNameTypes.11.type>Déesse de l'hiver</Structure_OriginDruidic.fixedDeityNameTypes.11.type>
+
+  <!-- EN: Goddess of Spring -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDruidic.fixedDeityNameTypes.12.type>Déesse du printemps</Structure_OriginDruidic.fixedDeityNameTypes.12.type>
+
+  <!-- EN: Goddess of War -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDruidic.fixedDeityNameTypes.13.type>Déesse de la guerre</Structure_OriginDruidic.fixedDeityNameTypes.13.type>
+
+  <!-- EN: Goddess of Horses -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDruidic.fixedDeityNameTypes.14.type>Déesse des chevaux</Structure_OriginDruidic.fixedDeityNameTypes.14.type>
+
+  <!-- EN: Goddess of Cattle -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDruidic.fixedDeityNameTypes.15.type>Déesse du bétail</Structure_OriginDruidic.fixedDeityNameTypes.15.type>
+
+  <!-- EN: Goddess of Summer -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginDruidic.fixedDeityNameTypes.16.type>Déesse de l'été</Structure_OriginDruidic.fixedDeityNameTypes.16.type>
+
+  <!-- EN: God of Destruction -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <Structure_OriginDruidic.fixedDeityNameTypes.17.type>Dieu de la destruction</Structure_OriginDruidic.fixedDeityNameTypes.17.type>
+
+  <!-- EN: Kemetic origin -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <Structure_OriginKemet.label>origine kémétique</Structure_OriginKemet.label>
+
+  <!-- EN: This is a variant of the embodied theist structure. This ideoligion is a descendant of ancient Egyptian religion. It may have very different precepts than those of thousands of years ago, but its symbols are similar. -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginKemet.description>Ceci est une variante de la structure théiste incarnée. Cette idéoligion est une descendante de l'ancienne religion égyptienne. Elle peut avoir des préceptes très différents de ceux d'il y a des milliers d'années, mais ses symboles sont similaires.</Structure_OriginKemet.description>
+
+  <!-- EN: temple -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <Structure_OriginKemet.worshipRoomLabel>temple</Structure_OriginKemet.worshipRoomLabel>
+
+  <!-- EN: 
+    <li>r_ideoName(p=99)->[globalAdjective] [packIdeoName]</li>
+    <li>r_ideoName(p=99)->[memeAdjective] [packIdeoName]</li>
+    <li>r_ideoName(p=99)->[packAdjective] [packIdeoName]</li>
+    <li>r_ideoName(p=99)->[packIdeoName]</li>
+    <li>memeLeaderNoun->prophet</li>
+    <li>memeLeaderNoun->nomarch</li>
+    <li>memeLeaderNoun->hem-neter tepi</li>
+    <li>memeMoralist->lector</li>
+    <li>memeMoralist->adoratrice</li>
+    <li>memeMoralist->oracle</li>
+    <li>memeMoralist->hemet</li>
+    <li>memeMoralist->hem-neter</li>
+   -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Conserver tels quels : [globalAdjective] [packIdeoName] [memeAdjective] [packAdjective] -->
+  <Structure_OriginKemet.generalRules.rulesStrings>
+    <li>r_ideoName(p=99)->[packIdeoName] [globalAdjective]</li>
+    <li>r_ideoName(p=99)->[packIdeoName] [memeAdjective]</li>
+    <li>r_ideoName(p=99)->[packIdeoName] [packAdjective]</li>
+    <li>r_ideoName(p=99)->[packIdeoName]</li>
+    <li>memeLeaderNoun->prophète</li>
+    <li>memeLeaderNoun->nomarque</li>
+    <li>memeLeaderNoun->hem-neter tepi</li>
+    <li>memeMoralist->prêtre lecteur</li>
+    <li>memeMoralist->adoratrice</li>
+    <li>memeMoralist->oracle</li>
+    <li>memeMoralist->hemet</li>
+    <li>memeMoralist->hem-neter</li>
+  </Structure_OriginKemet.generalRules.rulesStrings>
+
+  <!-- EN: Kemetism -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginKemet.symbolPacks.0.ideoName>Kémétisme</Structure_OriginKemet.symbolPacks.0.ideoName>
+
+  <!-- EN: Kemetist -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginKemet.symbolPacks.0.adjective>Kémétiste</Structure_OriginKemet.symbolPacks.0.adjective>
+
+  <!-- EN: Kemetist -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginKemet.symbolPacks.0.member>Kémétiste</Structure_OriginKemet.symbolPacks.0.member>
+
+  <!-- EN: Neterism -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginKemet.symbolPacks.1.ideoName>Nétérisme</Structure_OriginKemet.symbolPacks.1.ideoName>
+
+  <!-- EN: Neterist -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginKemet.symbolPacks.1.adjective>Nétériste</Structure_OriginKemet.symbolPacks.1.adjective>
+
+  <!-- EN: Neterist -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginKemet.symbolPacks.1.member>Nétériste</Structure_OriginKemet.symbolPacks.1.member>
+
+  <!-- EN: God of the Sun -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <Structure_OriginKemet.fixedDeityNameTypes.0.type>Dieu du soleil</Structure_OriginKemet.fixedDeityNameTypes.0.type>
+
+  <!-- EN: God of Storms -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <Structure_OriginKemet.fixedDeityNameTypes.1.type>Dieu des tempêtes</Structure_OriginKemet.fixedDeityNameTypes.1.type>
+
+  <!-- EN: God of the Sky -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <Structure_OriginKemet.fixedDeityNameTypes.2.type>Dieu du ciel</Structure_OriginKemet.fixedDeityNameTypes.2.type>
+
+  <!-- EN: God of Fertility -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <Structure_OriginKemet.fixedDeityNameTypes.3.type>Dieu de la fertilité</Structure_OriginKemet.fixedDeityNameTypes.3.type>
+
+  <!-- EN: God of the Sunrise -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginKemet.fixedDeityNameTypes.4.type>Dieu du soleil levant</Structure_OriginKemet.fixedDeityNameTypes.4.type>
+
+  <!-- EN: God of Rebirth -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginKemet.fixedDeityNameTypes.5.type>Dieu de la renaissance</Structure_OriginKemet.fixedDeityNameTypes.5.type>
+
+  <!-- EN: God of Death -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <Structure_OriginKemet.fixedDeityNameTypes.6.type>Dieu de la mort</Structure_OriginKemet.fixedDeityNameTypes.6.type>
+
+  <!-- EN: God of Magic -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <Structure_OriginKemet.fixedDeityNameTypes.7.type>Dieu de la magie</Structure_OriginKemet.fixedDeityNameTypes.7.type>
+
+  <!-- EN: God of the Moon -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <Structure_OriginKemet.fixedDeityNameTypes.8.type>Dieu de la lune</Structure_OriginKemet.fixedDeityNameTypes.8.type>
+
+  <!-- EN: God of Craft -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginKemet.fixedDeityNameTypes.9.type>Dieu de l'artisanat</Structure_OriginKemet.fixedDeityNameTypes.9.type>
+
+  <!-- EN: God of Retribution -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginKemet.fixedDeityNameTypes.10.type>Dieu du châtiment</Structure_OriginKemet.fixedDeityNameTypes.10.type>
+
+  <!-- EN: Goddess of the Sky -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginKemet.fixedDeityNameTypes.11.type>Déesse du ciel</Structure_OriginKemet.fixedDeityNameTypes.11.type>
+
+  <!-- EN: Goddess of Magic -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginKemet.fixedDeityNameTypes.12.type>Déesse de la magie</Structure_OriginKemet.fixedDeityNameTypes.12.type>
+
+  <!-- EN: Goddess of Truth -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginKemet.fixedDeityNameTypes.13.type>Déesse de la vérité</Structure_OriginKemet.fixedDeityNameTypes.13.type>
+
+  <!-- EN: Goddess of Cats -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginKemet.fixedDeityNameTypes.14.type>Déesse des chats</Structure_OriginKemet.fixedDeityNameTypes.14.type>
+
+  <!-- EN: Warrior Goddess -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <Structure_OriginKemet.fixedDeityNameTypes.15.type>Déesse guerrière</Structure_OriginKemet.fixedDeityNameTypes.15.type>
+
+  <!-- EN: Mother Goddess -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginKemet.fixedDeityNameTypes.16.type>Déesse mère</Structure_OriginKemet.fixedDeityNameTypes.16.type>
+
+  <!-- EN: Aztec origin -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginAztec.label>origine aztèque</Structure_OriginAztec.label>
+
+  <!-- EN: This is a variant of the embodied theist structure. This ideoligion is a descendant of ancient Mesoamerican religion. It may have very different precepts than those of thousands of years ago, but its symbols are similar. -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginAztec.description>Ceci est une variante de la structure théiste incarnée. Cette idéoligion est une descendante de l'ancienne religion mésoaméricaine. Elle peut avoir des préceptes très différents de ceux d'il y a des milliers d'années, mais ses symboles sont similaires.</Structure_OriginAztec.description>
+
+  <!-- EN: calli -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginAztec.worshipRoomLabel>calli</Structure_OriginAztec.worshipRoomLabel>
+
+  <!-- EN: 
+    <li>r_ideoName(p=99)->[globalAdjective] [packIdeoName]</li>
+    <li>r_ideoName(p=99)->[memeAdjective] [packIdeoName]</li>
+    <li>r_ideoName(p=99)->[packAdjective] [packIdeoName]</li>
+    <li>r_ideoName(p=99)->[packIdeoName]</li>
+    <li>memeLeaderNoun->tlatoani</li>
+    <li>memeMoralist->tlamacazqui</li>
+    <li>memeMoralist->teopixqui</li>
+    <li>memeMoralist->nagual</li>
+   -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Conserver tels quels : [globalAdjective] [packIdeoName] [memeAdjective] [packAdjective] -->
+  <Structure_OriginAztec.generalRules.rulesStrings>
+    <li>r_ideoName(p=99)->[packIdeoName] [globalAdjective]</li>
+    <li>r_ideoName(p=99)->[packIdeoName] [memeAdjective]</li>
+    <li>r_ideoName(p=99)->[packIdeoName] [packAdjective]</li>
+    <li>r_ideoName(p=99)->[packIdeoName]</li>
+    <li>memeLeaderNoun->tlatoani</li>
+    <li>memeMoralist->tlamacazqui</li>
+    <li>memeMoralist->teopixqui</li>
+    <li>memeMoralist->nagual</li>
+  </Structure_OriginAztec.generalRules.rulesStrings>
+
+  <!-- EN: Mexicayotl -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginAztec.symbolPacks.0.ideoName>Mexicayotl</Structure_OriginAztec.symbolPacks.0.ideoName>
+
+  <!-- EN: Mexicayotl -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginAztec.symbolPacks.0.adjective>Mexicayotl</Structure_OriginAztec.symbolPacks.0.adjective>
+
+  <!-- EN: Mexicatl -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginAztec.symbolPacks.0.member>Mexicatl</Structure_OriginAztec.symbolPacks.0.member>
+
+  <!-- EN: Teotlism -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginAztec.symbolPacks.1.ideoName>Teotlisme</Structure_OriginAztec.symbolPacks.1.ideoName>
+
+  <!-- EN: Teotlist -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginAztec.symbolPacks.1.adjective>Teotliste</Structure_OriginAztec.symbolPacks.1.adjective>
+
+  <!-- EN: Teotlist -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginAztec.symbolPacks.1.member>Teotliste</Structure_OriginAztec.symbolPacks.1.member>
+
+  <!-- EN: Nagualism -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginAztec.symbolPacks.2.ideoName>Nagualisme</Structure_OriginAztec.symbolPacks.2.ideoName>
+
+  <!-- EN: Nagualist -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginAztec.symbolPacks.2.adjective>Nagualiste</Structure_OriginAztec.symbolPacks.2.adjective>
+
+  <!-- EN: Nagualist -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginAztec.symbolPacks.2.member>Nagualiste</Structure_OriginAztec.symbolPacks.2.member>
+
+  <!-- EN: Lord of Darkness -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginAztec.fixedDeityNameTypes.0.type>Seigneur des ténèbres</Structure_OriginAztec.fixedDeityNameTypes.0.type>
+
+  <!-- EN: Lord of Light -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginAztec.fixedDeityNameTypes.1.type>Seigneur de la lumière</Structure_OriginAztec.fixedDeityNameTypes.1.type>
+
+  <!-- EN: Lord of Agriculture -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginAztec.fixedDeityNameTypes.2.type>Seigneur de l'agriculture</Structure_OriginAztec.fixedDeityNameTypes.2.type>
+
+  <!-- EN: Lord of the Sun -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginAztec.fixedDeityNameTypes.3.type>Seigneur du soleil</Structure_OriginAztec.fixedDeityNameTypes.3.type>
+
+  <!-- EN: Mother of the Gods -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginAztec.fixedDeityNameTypes.4.type>Mère des dieux</Structure_OriginAztec.fixedDeityNameTypes.4.type>
+
+  <!-- EN: Goddess of the Moon -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginAztec.fixedDeityNameTypes.5.type>Déesse de la lune</Structure_OriginAztec.fixedDeityNameTypes.5.type>
+
+  <!-- EN: God of Storms -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <Structure_OriginAztec.fixedDeityNameTypes.6.type>Dieu des tempêtes</Structure_OriginAztec.fixedDeityNameTypes.6.type>
+
+  <!-- EN: God of Earth -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <Structure_OriginAztec.fixedDeityNameTypes.7.type>Dieu de la terre</Structure_OriginAztec.fixedDeityNameTypes.7.type>
+
+  <!-- EN: God of Wind -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <Structure_OriginAztec.fixedDeityNameTypes.8.type>Dieu du vent</Structure_OriginAztec.fixedDeityNameTypes.8.type>
+
+  <!-- EN: God of Fire -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <Structure_OriginAztec.fixedDeityNameTypes.9.type>Dieu du feu</Structure_OriginAztec.fixedDeityNameTypes.9.type>
+
+  <!-- EN: God of Maize -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginAztec.fixedDeityNameTypes.10.type>Dieu du maïs</Structure_OriginAztec.fixedDeityNameTypes.10.type>
+
+  <!-- EN: God of Healing -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginAztec.fixedDeityNameTypes.11.type>Dieu de la guérison</Structure_OriginAztec.fixedDeityNameTypes.11.type>
+
+  <!-- EN: God of Medicine -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginAztec.fixedDeityNameTypes.12.type>Dieu de la médecine</Structure_OriginAztec.fixedDeityNameTypes.12.type>
+
+  <!-- EN: Goddess of Lust -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginAztec.fixedDeityNameTypes.13.type>Déesse de la luxure</Structure_OriginAztec.fixedDeityNameTypes.13.type>
+
+  <!-- EN: God of Pulque -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginAztec.fixedDeityNameTypes.14.type>Dieu du pulque</Structure_OriginAztec.fixedDeityNameTypes.14.type>
+
+  <!-- EN: Goddess of Fertility -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginAztec.fixedDeityNameTypes.15.type>Déesse de la fertilité</Structure_OriginAztec.fixedDeityNameTypes.15.type>
+
+  <!-- EN: God of Drunkeness -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginAztec.fixedDeityNameTypes.16.type>Dieu de l'ivresse</Structure_OriginAztec.fixedDeityNameTypes.16.type>
+
+  <!-- EN: God of the Dead -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginAztec.fixedDeityNameTypes.17.type>Dieu des morts</Structure_OriginAztec.fixedDeityNameTypes.17.type>
+
+  <!-- EN: God of Commerce -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginAztec.fixedDeityNameTypes.18.type>Dieu du commerce</Structure_OriginAztec.fixedDeityNameTypes.18.type>
+
+  <!-- EN: Goddess of Astrology -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <Structure_OriginAztec.fixedDeityNameTypes.19.type>Déesse de l'astrologie</Structure_OriginAztec.fixedDeityNameTypes.19.type>
+
+</LanguageData>

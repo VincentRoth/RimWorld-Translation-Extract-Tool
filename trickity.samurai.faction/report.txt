@@ -1,0 +1,57 @@
+﻿Mod : T's Samurai Faction [trickity.samurai.faction]  — version jeu 1.7
+Entrées defs : 437, Keyed : 7
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Simple FX: Smoke, Vanilla Persona Weapons Expanded, Vehicle Framework
+Note : Defs du mod : 436 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 1
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 10 entrées en plus du mod seul
+Note : Fichiers de mots (Strings) : 9 fichiers, 8498 lignes, 0 traductions reprises
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   152  ThingDef
+   146  PawnKindDef
+    32  ResearchProjectDef
+    28  FactionDef
+    14  ThoughtDef
+     9  RulePackDef
+     9  RecipeDef
+     8  HediffDef
+     6  ScenarioDef
+     6  TraderKindDef
+     4  IncidentDef
+     3  ResearchTabDef
+     3  WorkGiverDef
+     2  CultureDef
+     2  PipeSystem.ProcessDef
+     2  StorytellerDef
+     2  StyleCategoryDef
+     2  TaleDef
+     2  ThingCategoryDef
+     1  WeaponClassDef
+     1  JobDef
+     1  JoyKindDef
+     1  HairDef
+     1  ThingStyleDef
+
+== Champs texte non marqués ignorés (top 40) ==
+      54  SymbolDef.thing
+      36  StockGenerator_BuyTradeTag.tag
+      28  StorytellerCompProperties.enableIfAnyModActive
+      12  StructureLayoutDef.roofGrid
+      12  StructureLayoutDef.terrainGrid
+      12  SymbolDef.stuff
+      10  SubSoundDef.name
+       8  BackstoryCategoryFilter.categories
+       2  CultureDef.iconPath
+       2  SymbolDef.pawnKindDef
+       2  ProcessDef.noProperTempDestroyed
+       2  ProcessDef.noPowerDestroysMessage
+       2  ProcessDef.noPowerDestroysInitialWarning
+       2  ProcessDef.messageIfOutsideLightRangesWarning
+       2  ProcessDef.messageIfOutsideLightRanges
+       2  ProcessDef.messageIfRainingWarning
+       2  ProcessDef.messageIfRaining
+       2  ScenPart_PlanetLayer.tag
+       2  StorytellerCompProperties.disableIfAnyModActive
+       2  CompProperties_AdvancedResourceProcessor.notWorkingKey
+       2  TraderKindDef.category
+       2  VehicleRole.key

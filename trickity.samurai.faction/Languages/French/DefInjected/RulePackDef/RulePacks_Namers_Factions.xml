@@ -1,0 +1,178 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_name->[SamuraiNamesLast] Shogunate</li>
+    <li>r_name->[SamuraiNames] Shogunate</li>
+    <li>r_name->The [AnimalSamurai] Shogunate</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SamuraiNamesLast] [SamuraiNames] [AnimalSamurai] -->
+  <NamerFactionSamurai.rulePack.rulesStrings>
+    <li>r_name->Shogunat [SamuraiNamesLast]</li>
+    <li>r_name->Shogunat [SamuraiNames]</li>
+    <li>r_name->Shogunat [AnimalSamurai]</li>
+  </NamerFactionSamurai.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>AnimalSamurai->Words/Nouns/AnimalsSamurai</li>
+    <li>SamuraiNames->Words/Names/SamuraiNames</li>
+    <li>SamuraiNamesLast->Words/Names/SamuraiNamesLast</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerFactionSamurai.rulePack.rulesFiles>
+    <li>AnimalSamurai->Words/Nouns/AnimalsSamurai</li>
+    <li>SamuraiNames->Words/Names/SamuraiNames</li>
+    <li>SamuraiNamesLast->Words/Names/SamuraiNamesLast</li>
+  </NamerFactionSamurai.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>r_name(p=4)->[townname_wordgen]</li>
+    <li>r_name(p=2)->[townname_combo]</li>
+    <li>townname_combo(p=2)->[SamuraiNames]'s [TerrainFeature]</li>
+    <li>townname_combo(p=2)->[SamuraiNames]'s [Community]</li>
+    <li>townname_combo(p=2)->[SamuraiNames][townendsamurai]</li>
+    <li>townname_wordgen(p=2)->[SylE][townendsamurai]</li>
+    <li>townname_wordgen(p=2)->[SylE][SylE][townendsamurai]</li>
+    <li>townname_wordgen(p=2)->[SylE][SylE][SylE][townendsamurai]</li>
+    <li>townname_wordgen(p=2)->[SylE][townendsamurai] [TerrainFeature]</li>
+    <li>townendsamurai->machi</li>
+    <li>townendsamurai->mura</li>
+    <li>townendsamurai->ku</li>
+    <li>townendsamurai->shi</li>
+    <li>townendsamurai->hama</li>
+    <li>townendsamurai->poro</li>
+    <li>townendsamurai->gawa</li>
+    <li>townendsamurai->do</li>
+    <li>townendsamurai->naka</li>
+    <li>townendsamurai->izumi</li>
+    <li>townendsamurai->kami</li>
+    <li>townendsamurai->shima</li>
+    <li>townendsamurai->shimo</li>
+    <li>townendsamurai->shita</li>
+    <li>townendsamurai->oka</li>
+    <li>townendsamurai->saki</li>
+    <li>townendsamurai-> Prefecture</li>
+    <li>townendsamurai->gami</li>
+    <li>townendsamurai-> Province</li>
+    <li>townendsamurai->pon</li>
+    <li>townendsamurai->pan</li>
+    <li>townendsamurai->ichi</li>
+    <li>townendsamurai->shuku</li>
+    <li>townendsamurai->juku</li>
+    <li>townendsamurai->ken</li>
+    <li>townendsamurai->to</li>
+    <li>townendsamurai->fu</li>
+    <li>townendsamurai->kaido</li>
+    <li>townendsamurai->kyo</li>
+    <li>townendsamurai->saka</li>
+    <li>townendsamurai->goya</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [townname_wordgen] [townname_combo] [SamuraiNames] [TerrainFeature] [Community] [townendsamurai] [SylE] -->
+  <NamerSettlementSamurai.rulePack.rulesStrings>
+    <li>r_name(p=4)->[townname_wordgen]</li>
+    <li>r_name(p=2)->[townname_combo]</li>
+    <li>townname_combo(p=2)->[TerrainFeatureAny] de [SamuraiNames]</li>
+    <li>townname_combo(p=2)->[CommunityAny] de [SamuraiNames]</li>
+    <li>townname_combo(p=2)->[SamuraiNames][townendsamurai]</li>
+    <li>townname_combo(p=0.3)->Préfecture de [SamuraiNames]</li>
+    <li>townname_combo(p=0.3)->Province de [SamuraiNames]</li>
+    <li>townname_wordgen(p=2)->[SylE][townendsamurai]</li>
+    <li>townname_wordgen(p=2)->[SylE][SylE][townendsamurai]</li>
+    <li>townname_wordgen(p=2)->[SylE][SylE][SylE][townendsamurai]</li>
+    <li>townname_wordgen(p=2)->[TerrainFeatureAny] de [SamuraiNames][townendsamurai]</li>
+    <li>townendsamurai->machi</li>
+    <li>townendsamurai->mura</li>
+    <li>townendsamurai->ku</li>
+    <li>townendsamurai->shi</li>
+    <li>townendsamurai->hama</li>
+    <li>townendsamurai->poro</li>
+    <li>townendsamurai->gawa</li>
+    <li>townendsamurai->do</li>
+    <li>townendsamurai->naka</li>
+    <li>townendsamurai->izumi</li>
+    <li>townendsamurai->kami</li>
+    <li>townendsamurai->shima</li>
+    <li>townendsamurai->shimo</li>
+    <li>townendsamurai->shita</li>
+    <li>townendsamurai->oka</li>
+    <li>townendsamurai->saki</li>
+    <li>townendsamurai->gami</li>
+    <li>townendsamurai->pon</li>
+    <li>townendsamurai->pan</li>
+    <li>townendsamurai->ichi</li>
+    <li>townendsamurai->shuku</li>
+    <li>townendsamurai->juku</li>
+    <li>townendsamurai->ken</li>
+    <li>townendsamurai->to</li>
+    <li>townendsamurai->fu</li>
+    <li>townendsamurai->kaido</li>
+    <li>townendsamurai->kyo</li>
+    <li>townendsamurai->saka</li>
+    <li>townendsamurai->goya</li>
+  </NamerSettlementSamurai.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>SamuraiNames->Words/Names/SamuraiNames</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerSettlementSamurai.rulePack.rulesFiles>
+    <li>SamuraiNames->Words/Names/SamuraiNames</li>
+  </NamerSettlementSamurai.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>SamuraiNames->Words/Names/SamuraiNames</li>
+    <li>SamuraiNamesMale->Words/Names/SamuraiNamesMale</li>
+    <li>SamuraiNamesFemale->Words/Names/SamuraiNamesFemale</li>
+    <li>SamuraiNamesLast->Words/Names/SamuraiNamesLast</li>
+    <li>AnimalSamurai->Words/Nouns/AnimalsSamurai</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerPersonSamuraiUtility.rulePack.rulesFiles>
+    <li>SamuraiNames->Words/Names/SamuraiNames</li>
+    <li>SamuraiNamesMale->Words/Names/SamuraiNamesMale</li>
+    <li>SamuraiNamesFemale->Words/Names/SamuraiNamesFemale</li>
+    <li>SamuraiNamesLast->Words/Names/SamuraiNamesLast</li>
+    <li>AnimalSamurai->Words/Nouns/AnimalsSamurai</li>
+  </NamerPersonSamuraiUtility.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>r_name(p=8)->[SamuraiNamesMale] [SamuraiNamesLast]</li>
+    <li>r_name(p=4)->[SamuraiNamesMale] [SamuraiNamesLast]</li>
+    <li>r_name->[SamuraiNamesMale] '[AnimalSamurai]' [SamuraiNamesLast]</li>
+    <li>r_name->[SamuraiNamesMale] '[AnimalSamurai]-san' [SamuraiNamesLast]</li>
+    <li>r_name->[SamuraiNamesMale] '[AnimalSamurai]-sama' [SamuraiNamesLast]</li>
+    <li>r_name->[SamuraiNamesMale] '[AnimalSamurai]-kun' [SamuraiNamesLast]</li>
+    <li>r_name->[SamuraiNamesMale] '[Color] [AnimalSamurai]' [SamuraiNamesLast]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SamuraiNamesMale] [SamuraiNamesLast] [AnimalSamurai] [Color] -->
+  <NamerPersonSamurai.rulePack.rulesStrings>
+    <li>r_name(p=12)->[SamuraiNamesMale] [SamuraiNamesLast]</li>
+    <li>r_name(p=2)->[SamuraiNamesMale] '[AnimalSamurai]' [SamuraiNamesLast]</li>
+    <li>r_name->[SamuraiNamesMale] '[AnimalSamurai]-san' [SamuraiNamesLast]</li>
+    <li>r_name->[SamuraiNamesMale] '[AnimalSamurai]-sama' [SamuraiNamesLast]</li>
+    <li>r_name->[SamuraiNamesMale] '[AnimalSamurai]-kun' [SamuraiNamesLast]</li>
+  </NamerPersonSamurai.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_name(p=8)->[SamuraiNamesFemale] [SamuraiNamesLast]</li>
+    <li>r_name(p=4)->[SamuraiNamesFemale] [SamuraiNamesLast]</li>
+    <li>r_name->[SamuraiNamesFemale] '[AnimalSamurai]' [SamuraiNamesLast]</li>
+    <li>r_name->[SamuraiNamesFemale] '[AnimalSamurai]-san' [SamuraiNamesLast]</li>
+    <li>r_name->[SamuraiNamesFemale] '[AnimalSamurai]-sama' [SamuraiNamesLast]</li>
+    <li>r_name->[SamuraiNamesFemale] '[AnimalSamurai]-chan' [SamuraiNamesLast]</li>
+    <li>r_name->[SamuraiNamesFemale] '[Color] [AnimalSamurai]' [SamuraiNamesLast]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SamuraiNamesFemale] [SamuraiNamesLast] [AnimalSamurai] [Color] -->
+  <NamerPersonSamuraiFemale.rulePack.rulesStrings>
+    <li>r_name(p=12)->[SamuraiNamesFemale] [SamuraiNamesLast]</li>
+    <li>r_name(p=2)->[SamuraiNamesFemale] '[AnimalSamurai]' [SamuraiNamesLast]</li>
+    <li>r_name->[SamuraiNamesFemale] '[AnimalSamurai]-san' [SamuraiNamesLast]</li>
+    <li>r_name->[SamuraiNamesFemale] '[AnimalSamurai]-sama' [SamuraiNamesLast]</li>
+    <li>r_name->[SamuraiNamesFemale] '[AnimalSamurai]-chan' [SamuraiNamesLast]</li>
+  </NamerPersonSamuraiFemale.rulePack.rulesStrings>
+
+</LanguageData>

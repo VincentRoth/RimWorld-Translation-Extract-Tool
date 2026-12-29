@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: practiced calligraphy -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <PracticedCalligraphy.label>a pratiqué la calligraphie</PracticedCalligraphy.label>
+
+  <!-- EN: 
+    <li>tale_noun->[PAWN_nameDef] practicing at a [OBJECT_label]</li>
+    <li>tale_noun->[PAWN_nameDef] making calligraphy</li>
+    <li>image->[PAWN_nameFull] forming letters [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] practicing kanji [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] sitting next to the [OBJECT_label], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] thinking about what to write [circumstance_group]</li>
+    <li>circumstance_phrase->[angstyverb]</li>
+    <li>circumstance_phrase->lost in thought</li>
+    <li>circumstance_phrase->tense with energy</li>
+    <li>circumstance_phrase->[PAWN_possessive] body loose and relaxed</li>
+    <li>desc_sentence->A [Color] aurora shines in the background.</li>
+    <li>desc_sentence->In the distance, a [Community] is visible.</li>
+    <li>desc_sentence->[PAWN_nameDef] is glowing with a [Color] aura.</li>
+    <li>desc_sentence->[PAWN_nameDef]'s features are exaggerated.</li>
+    <li>desc_sentence->[PAWN_nameDef] towers above the scene.</li>
+    <li>desc_sentence->In the distance, a [TerrainFeature] is visible.</li>
+    <li>desc_sentence->A field of [Vegetable]s is nearby.</li>
+    <li>desc_sentence->A [TerrainFeature] can be seen far away.</li>
+   -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [OBJECT_label] [PAWN_nameFull] [circumstance_group] [angstyverb] [PAWN_possessive] [Color] [Community] [TerrainFeature] [Vegetable] -->
+  <PracticedCalligraphy.rulePack.rulesStrings>
+    <li>tale_noun->[PAWN_nameDef] s'exerçant à un [OBJECT_label]</li>
+    <li>tale_noun->[PAWN_nameDef] faisant de la calligraphie</li>
+    <li>image->[PAWN_nameFull] traçant des lettres, [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] s'exerçant aux kanjis, [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] s'asseyant près de le [OBJECT_label], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] réfléchissant à ce qui sera écrit, [circumstance_group]</li>
+    <li>circumstance_phrase->[angstyverb]</li>
+    <li>circumstance_phrase->perdu(e) dans ses pensées</li>
+    <li>circumstance_phrase->débordant d'énergie</li>
+    <li>circumstance_phrase->son corps relâché et détendu</li>
+    <li>desc_sentence->Une aurore [Color_Feminine] brille en arrière-plan.</li>
+    <li>desc_sentence->[CommunityAny_indef] est visible au loin.</li>
+    <li>desc_sentence->[PAWN_nameDef] brille d'une aura [Color_Feminine].</li>
+    <li>desc_sentence->Les traits de [PAWN_nameDef] sont exagérés.</li>
+    <li>desc_sentence->[PAWN_nameDef] s'élève au-dessus de la scène.</li>
+    <li>desc_sentence->[TerrainFeatureAny_indef] est visible au loin.</li>
+    <li>desc_sentence->Un champ de [Vegetable_AnyPlural] se trouve à proximité.</li>
+    <li>desc_sentence->On aperçoit [TerrainFeatureAny_indef] dans le lointain.</li>
+  </PracticedCalligraphy.rulePack.rulesStrings>
+
+</LanguageData>

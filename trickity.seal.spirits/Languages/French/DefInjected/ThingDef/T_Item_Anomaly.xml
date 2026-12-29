@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <T_Apparel_DisruptorTorch.comps.CompApparelReloadable.cooldownGerund>en recharge</T_Apparel_DisruptorTorch.comps.CompApparelReloadable.cooldownGerund>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (officiel) : à relire -->
+  <T_Apparel_DisruptorTorch.comps.CompApparelReloadable.chargeNoun>charge</T_Apparel_DisruptorTorch.comps.CompApparelReloadable.chargeNoun>
+
+  <!-- EN: disruptor torch -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <T_Apparel_DisruptorTorch.label>torche disruptive</T_Apparel_DisruptorTorch.label>
+
+  <!-- EN: A disruptor torch that when thrown burns a weave of bioferrite. This creates a bright flash and a local psychic disruption. This stuns psychically sensitive creatures, revealing those that are invisible, and reducing their consciousness and movement speed for a short while. Afterwards, the flare continues to burn, lighting up a wide area for some time. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <T_Apparel_DisruptorTorch.description>Une torche disruptive qui, une fois lancée, brûle un tissage de bioferrite. Elle produit un éclair aveuglant et une perturbation psychique locale, qui étourdit les créatures à sensibilité psychique, révèle celles qui sont invisibles, et réduit leur conscience et leur vitesse de déplacement pendant un court moment. La torche continue ensuite de brûler et illumine une vaste zone pendant un certain temps.</T_Apparel_DisruptorTorch.description>
+
+  <!-- EN: deploy torch -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <T_Apparel_DisruptorTorch.verbs.deploy_torch.label>déployer la torche</T_Apparel_DisruptorTorch.verbs.deploy_torch.label>
+
+  <!-- EN: disruptor torch -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <T_TossDisruptorTorch.label>torche disruptive</T_TossDisruptorTorch.label>
+
+  <!-- EN: disruptor torch -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <T_TossDisruptorTorchSpawn.label>torche disruptive</T_TossDisruptorTorchSpawn.label>
+
+</LanguageData>
