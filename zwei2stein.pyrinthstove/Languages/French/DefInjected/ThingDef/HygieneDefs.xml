@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: pyrinth boiler -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <PyrinthStove_PyrinthBoiler.label>chaudière à pyrinthe</PyrinthStove_PyrinthBoiler.label>
+
+  <!-- EN: Produces 2000 heating units for piped radiators and hot water tanks. Heats the room and adjacent baths. Uses pyrinth crystals for fuel. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <PyrinthStove_PyrinthBoiler.description>Produit 2000 unités de chaleur pour les radiateurs raccordés et les ballons d'eau chaude. Chauffe la pièce et les baignoires adjacentes. Utilise des cristaux de pyrinthe comme combustible.</PyrinthStove_PyrinthBoiler.description>
+
+  <!-- EN: Power Mode -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <PyrinthStove_PyrinthBoiler.comps.CompBoiler.GizmoLabel>Mode puissance</PyrinthStove_PyrinthBoiler.comps.CompBoiler.GizmoLabel>
+
+  <!-- EN: Pyrinth Sauna Heater -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <PyrinthStove_PyrinthSaunaHeater.label>poêle de sauna à pyrinthe</PyrinthStove_PyrinthSaunaHeater.label>
+
+  <!-- EN: A pyrinth heater designed specifically for creating a sauna room, using a sauna regularly reduces the risk of heart attacks, heats a room to 60c. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <PyrinthStove_PyrinthSaunaHeater.description>Un poêle à pyrinthe conçu spécialement pour créer un sauna. L'usage régulier d'un sauna réduit le risque de crise cardiaque. Chauffe une pièce à 60 °C.</PyrinthStove_PyrinthSaunaHeater.description>
+
+</LanguageData>

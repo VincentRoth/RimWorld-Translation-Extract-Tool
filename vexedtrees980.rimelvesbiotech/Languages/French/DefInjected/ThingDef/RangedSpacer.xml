@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: charge bow -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <Bow_ElvenCharge.label>arc à impulsion</Bow_ElvenCharge.label>
+
+  <!-- EN: A composite pulse-charged weapon. It releases a single bolt at high velocity, charging it with unstable energy as the user draws the bow. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Bow_ElvenCharge.description>Une arme composite à impulsion. Elle décoche un seul trait à grande vitesse, qui se charge d'énergie instable quand l'archer bande l'arc.</Bow_ElvenCharge.description>
+
+  <!-- EN: limb -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <Bow_ElvenCharge.tools.limb.label>branche</Bow_ElvenCharge.tools.limb.label>
+
+  <!-- EN: charge bow -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Bow_ElvenCharge.verbs.Verb_Shoot.label>arc à impulsion</Bow_ElvenCharge.verbs.Verb_Shoot.label>
+
+  <!-- EN: chargebow arrow -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <Arrow_ElvenChargeBow.label>flèche d'arc à impulsion</Arrow_ElvenChargeBow.label>
+
+</LanguageData>

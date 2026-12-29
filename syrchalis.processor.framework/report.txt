@@ -1,0 +1,34 @@
+﻿Mod : [SYR] Processor Framework - Legacy Edition [syrchalis.processor.framework]  — version jeu 1.7
+Entrées defs : 10, Keyed : 89
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Alpha Bees, Vanilla Factions Expanded - Medieval 2, Vanilla Factions Expanded - Settlers, Fertile Fields 1.6, Vanilla Textures Expanded, VGP Vegetable Garden, Vanilla Factions Expanded - Medieval
+Note : Defs du mod : 10 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+     6  WorkGiverDef
+     2  JobDef
+     2  ThingDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Vanilla Textures Expanded/Special-Patches.xml: VanillaTexturesExpanded.VanillaTexturesExpandedSettings
+
+== Types de def introuvables (DLL absente ?) ==
+  AchievementsExpanded.AchievementTabDef (mod sarg.rimbees) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod sarg.rimbees) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_MapIncident (mod sarg.rimbees) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod sarg.rimbees) : type introuvable, repli sur les champs usuels
+  ItemProcessor.CombinationDef (mod oskarpotocki.vanillafactionsexpanded.medievalmodule) : type introuvable, repli sur les champs usuels
+  ItemProcessor.ItemAcceptedDef (mod oskarpotocki.vanillafactionsexpanded.medievalmodule) : type introuvable, repli sur les champs usuels
+  VFEMedieval.TerrainListDef (mod oskarpotocki.vanillafactionsexpanded.medievalmodule) : type introuvable, repli sur les champs usuels
+  REB_Code.BackstoryDef (mod oskarpotocki.vanillafactionsexpanded.medievalmodule) : type introuvable, repli sur les champs usuels
+  VFECore.SiegeParameterSetDef (mod oskarpotocki.vanillafactionsexpanded.medievalmodule) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+       2  SubSoundDef.name
+       2  ProcessDef.filledGraphicSuffix
+
+== Avertissements ==
+  ParentName introuvable : LWM_DeepStorage (def ThingDef/LWM_RB_BeeRack)
+  ParentName introuvable : SeedBase (def ThingDef/Seed_VG_Plant_TreeBamboo)
+  ParentName introuvable : VCEF_RawFishBase (def ThingDef/VFEM_SmokedFish)

@@ -1,0 +1,355 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Processor Framework -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <PF_SettingsCategory>Processor Framework</PF_SettingsCategory>
+
+  <!-- EN: Show process icon -->
+  <PF_ShowProcessIcon>Afficher l'icône du processus</PF_ShowProcessIcon>
+
+  <!-- EN: If enabled allows showing of process icon on buildings that have it enabled, otherwise will never show icons on buildings (default: true) -->
+  <!-- Contexte: Infobulle -->
+  <PF_ShowProcessIconTooltip>Activé, affiche l'icône du processus sur les bâtiments concernés ; sinon, aucune icône n'est affichée sur les bâtiments (par défaut : activé).</PF_ShowProcessIconTooltip>
+
+  <!-- EN: Process icon size -->
+  <PF_ProcessIconSize>Taille de l'icône du processus</PF_ProcessIconSize>
+
+  <!-- EN: Sets the size for the process icon that is shown on some processing buildings (default: 60%) -->
+  <!-- Contexte: Infobulle -->
+  <PF_ProcessIconSizeTooltip>Règle la taille de l'icône du processus affichée sur certains bâtiments de transformation (par défaut : 60 %).</PF_ProcessIconSizeTooltip>
+
+  <!-- EN: Show current quality icon -->
+  <PF_ShowCurrentQualityIcon>Afficher l'icône de qualité actuelle</PF_ShowCurrentQualityIcon>
+
+  <!-- EN: Shows an icon next to the progress bar that indicates the current quality of the product (default: true) -->
+  <!-- Contexte: Infobulle -->
+  <PF_ShowCurrentQualityIconTooltip>Affiche à côté de la barre de progression une icône indiquant la qualité actuelle du produit (par défaut : activé).</PF_ShowCurrentQualityIconTooltip>
+
+  <!-- EN: Show target quality icon -->
+  <PF_ShowTargetQualityIcon>Afficher l'icône de qualité visée</PF_ShowTargetQualityIcon>
+
+  <!-- EN: Shows an icon next to the process icon that indicates the target quality set, only works if 'show process icon' is true (default: false) -->
+  <!-- Contexte: Infobulle -->
+  <PF_ShowTargetQualityIconTooltip>Affiche à côté de l'icône du processus une icône indiquant la qualité visée ; ne fonctionne que si « Afficher l'icône du processus » est activé (par défaut : désactivé).</PF_ShowTargetQualityIconTooltip>
+
+  <!-- EN: Single item icons -->
+  <PF_SingleItemIcon>Icônes d'un seul objet</PF_SingleItemIcon>
+
+  <!-- EN: If enabled will use icons that resemble a single item, otherwise will use icons that resemble a full stack (default: true) -->
+  <!-- Contexte: Infobulle -->
+  <PF_SingleItemIconTooltip>Activé, les icônes représentent un seul objet ; sinon, elles représentent une pile entière (par défaut : activé).</PF_SingleItemIconTooltip>
+
+  <!-- EN: Show product icon -->
+  <PF_ProductIcon>Afficher l'icône du produit</PF_ProductIcon>
+
+  <!-- EN: Displays icons next to products in the process selection inspector tab -->
+  <!-- Contexte: Infobulle -->
+  <PF_ProductIconTooltip>Affiche des icônes à côté des produits dans l'onglet de sélection des processus.</PF_ProductIconTooltip>
+
+  <!-- EN: Show ingredient icon -->
+  <PF_IngredientIcon>Afficher l'icône des ingrédients</PF_IngredientIcon>
+
+  <!-- EN: Displays icons next to ingredients in the process selection inspector tab -->
+  <!-- Contexte: Infobulle -->
+  <PF_IngredientIconTooltip>Affiche des icônes à côté des ingrédients dans l'onglet de sélection des processus.</PF_IngredientIconTooltip>
+
+  <!-- EN: Default configuration of processes -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <PF_initialProcessState>Configuration par défaut des processus</PF_initialProcessState>
+
+  <!-- EN: This setting controls how newly built processors have their processes toggled -->
+  <!-- Contexte: Infobulle -->
+  <PF_initialProcessStateTooltip>Ce réglage détermine quels processus sont activés sur les transformateurs qui viennent d'être construits.</PF_initialProcessStateTooltip>
+
+  <!-- EN: First only -->
+  <PF_firstOnly>Le premier seulement</PF_firstOnly>
+
+  <!-- EN: Only the first process on newly built processors is enabled -->
+  <!-- Contexte: Infobulle -->
+  <PF_firstOnlyTooltip>Seul le premier processus est activé sur les transformateurs qui viennent d'être construits.</PF_firstOnlyTooltip>
+
+  <!-- EN: Enabled -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <PF_allEnabled>Activé</PF_allEnabled>
+
+  <!-- EN: All processes on newly built processors are enabled -->
+  <!-- Contexte: Infobulle -->
+  <PF_allEnabledTooltip>Tous les processus sont activés sur les transformateurs qui viennent d'être construits.</PF_allEnabledTooltip>
+
+  <!-- EN: Disabled -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <PF_allDisabled>Désactivé</PF_allDisabled>
+
+  <!-- EN: All processes on newly built processors are disabled -->
+  <!-- Contexte: Infobulle -->
+  <PF_allDisabledTooltip>Tous les processus sont désactivés sur les transformateurs qui viennent d'être construits.</PF_allDisabledTooltip>
+
+  <!-- EN: Default target quality -->
+  <PF_defaultQuality>Qualité visée par défaut</PF_defaultQuality>
+
+  <!-- EN: Which target quality is set by default for processes that use quality -->
+  <!-- Contexte: Infobulle -->
+  <PF_defaultQualityTooltip>La qualité visée par défaut pour les processus qui utilisent la qualité.</PF_defaultQualityTooltip>
+
+  <!-- EN: Replace destroyed processors -->
+  <PF_replaceDestroyedProcessors>Remplacer les transformateurs détruits</PF_replaceDestroyedProcessors>
+
+  <!-- EN: Some processes destroy the processor, enabling this option will place a blueprint if that happens -->
+  <!-- Contexte: Infobulle -->
+  <PF_replaceDestroyedProcessorsTooltip>Certains processus détruisent le transformateur ; activé, un plan est placé lorsque cela arrive.</PF_replaceDestroyedProcessorsTooltip>
+
+  <!-- EN: Replace vanilla barrels -->
+  <PF_ReplaceVanillaBarrels>Remplacer les barils du jeu de base</PF_ReplaceVanillaBarrels>
+
+  <!-- EN: Replaces all vanilla fermenting barrels for the PF ones, intended to be used after adding PF to an existing game, not multiplayer safe -->
+  <!-- Contexte: Infobulle -->
+  <PF_ReplaceVanillaBarrelsTooltip>Remplace tous les barils de fermentation du jeu de base par ceux de PF. À utiliser après avoir ajouté PF à une partie existante ; non compatible avec le multijoueur.</PF_ReplaceVanillaBarrelsTooltip>
+
+  <!-- EN: Reset to default -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : telardo.romanceontherim) : à relire -->
+  <PF_DefaultSettings>Réinitialiser</PF_DefaultSettings>
+
+  <!-- EN: Reset settings to default values -->
+  <!-- Contexte: Infobulle -->
+  <!-- Auto (mémoire de traduction, autre mod : mlie.syrindividuality) : à relire -->
+  <PF_DefaultSettingsTooltip>Rétablit les valeurs par défaut des paramètres</PF_DefaultSettingsTooltip>
+
+  <!-- EN: Show progress bar -->
+  <PF_ShowProcessBar>Afficher la barre de progression</PF_ShowProcessBar>
+
+  <!-- EN: Displays progress bar of the active process -->
+  <!-- Contexte: Infobulle -->
+  <PF_ShowProcessBarTooltip>Affiche la barre de progression du processus en cours.</PF_ShowProcessBarTooltip>
+
+  <!-- EN: Designates this processor to be emptied -->
+  <PF_emptyNow>Désigne ce transformateur pour être vidé.</PF_emptyNow>
+
+  <!-- EN: Designates this processor to be emptied by colonists, no matter what quality has been reached -->
+  <!-- Contexte: Description / infobulle -->
+  <PF_emptyNowDescription>Désigne ce transformateur pour que les colons le vident, quelle que soit la qualité atteinte.</PF_emptyNowDescription>
+
+  <!-- EN: Cancel empty designation -->
+  <PF_dontEmpty>Annuler le vidage</PF_dontEmpty>
+
+  <!-- EN: Cancels the designation for this processor to be emptied -->
+  <!-- Contexte: Description / infobulle -->
+  <PF_dontEmptyDescription>Annule la désignation de vidage de ce transformateur.</PF_dontEmptyDescription>
+
+  <!-- EN: Capacity: {0} / {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <PF_ContainsIngredientsGeneric>Capacité : {0} / {1}</PF_ContainsIngredientsGeneric>
+
+  <!-- EN: Capacity: {0} / {1} {INGREDIENTS} -->
+  <!-- Conserver tels quels : {0} {1} {INGREDIENTS} -->
+  <PF_ContainsIngredient>Capacité : {0} / {1} {INGREDIENTS}</PF_ContainsIngredient>
+
+  <!-- EN: Capacity: {0} / {1} {PRODUCT_label} ({QUALITY}) -->
+  <!-- Conserver tels quels : {0} {1} {PRODUCT_label} {QUALITY} -->
+  <PF_ContainsProduct>Capacité : {0} / {1} {PRODUCT_label} ({QUALITY})</PF_ContainsProduct>
+
+  <!-- EN: No ingredients -->
+  <PF_NoIngredient>Aucun ingrédient</PF_NoIngredient>
+
+  <!-- EN: Progress: {0} ({1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <PF_Progress>Progression : {0} ({1})</PF_Progress>
+
+  <!-- EN: {0} {STACKS} processing -->
+  <!-- Conserver tels quels : {0} {STACKS} -->
+  <PF_NumProcessing>{0} {STACKS} en cours</PF_NumProcessing>
+
+  <!-- EN: stack -->
+  <PF_RunningStacksNoun>pile(s)</PF_RunningStacksNoun>
+
+  <!-- EN: ({0} slow) -->
+  <!-- Conserver tels quels : {0} -->
+  <PF_RunningCountSlow>({0} lent)</PF_RunningCountSlow>
+
+  <!-- EN: ({0} finished) -->
+  <!-- Conserver tels quels : {0} -->
+  <PF_RunningCountFinished>({0} terminé)</PF_RunningCountFinished>
+
+  <!-- EN: ({0} ruined) -->
+  <!-- Conserver tels quels : {0} -->
+  <PF_RunningCountRuined>({0} gâché)</PF_RunningCountRuined>
+
+  <!-- EN: Running ({0} complete) -->
+  <!-- Conserver tels quels : {0} -->
+  <PF_RunningInfo>En cours ({0} terminé)</PF_RunningInfo>
+
+  <!-- EN: Running slowly: {SPEED} speed ({COMPLETE} complete) -->
+  <!-- Conserver tels quels : {SPEED} {COMPLETE} -->
+  <PF_RunningSlow>Ralenti : vitesse {SPEED} ({COMPLETE} terminé)</PF_RunningSlow>
+
+  <!-- EN: Non-ideal {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PF_NonIdealInfluences>Non idéal : {0}</PF_NonIdealInfluences>
+
+  <!-- EN: Speed: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PF_NonIdealSpeedFactor>Vitesse : {0}</PF_NonIdealSpeedFactor>
+
+  <!-- EN: Ideal (safe) production temp -->
+  <PF_IdealSafeProductionTemperature>Température de production idéale (sûre)</PF_IdealSafeProductionTemperature>
+
+  <!-- EN: Finished -->
+  <!-- Auto (mémoire de traduction, autre mod : petetimessix.researchreinvented) : à relire -->
+  <PF_Finished>Terminé</PF_Finished>
+
+  <!-- EN: Ideal -->
+  <PF_Ideal>Idéale</PF_Ideal>
+
+  <!-- EN: Safe -->
+  <!-- Auto (mémoire de traduction, autre mod : wcb.landingzone) : à relire -->
+  <PF_Safe>Sûr</PF_Safe>
+
+  <!-- EN: Ruined -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <PF_Ruined>Détruit</PF_Ruined>
+
+  <!-- EN: - -->
+  <!-- Auto (mémoire de traduction, autre mod : uranv.betterfilter) : à relire -->
+  <PF_NA>-</PF_NA>
+
+  <!-- EN: None -->
+  <PF_None>Aucun</PF_None>
+
+  <!-- EN: temperature -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.aquariums) : à relire -->
+  <PF_WeatherTemperature>température</PF_WeatherTemperature>
+
+  <!-- EN: sunshine -->
+  <PF_WeatherSunshine>soleil</PF_WeatherSunshine>
+
+  <!-- EN: rain -->
+  <PF_WeatherRain>pluie</PF_WeatherRain>
+
+  <!-- EN: snow -->
+  <PF_WeatherSnow>neige</PF_WeatherSnow>
+
+  <!-- EN: wind -->
+  <PF_WeatherWind>vent</PF_WeatherWind>
+
+  <!-- EN: Produce {0} from {1}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <PF_NextDesc>Produire {0} à partir de {1}.</PF_NextDesc>
+
+  <!-- EN: Set the target quality for the process. -->
+  <!-- Contexte: Description / infobulle -->
+  <PF_SetQualityDesc>Définit la qualité visée pour le processus.</PF_SetQualityDesc>
+
+  <!-- EN: Old vanilla barrel, install it anywhere to replace it for universal fermenter -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <PF_OldBarrelInspectString>Ancien baril du jeu de base : installez-le n'importe où pour le remplacer par le fermenteur universel.</PF_OldBarrelInspectString>
+
+  <!-- EN: Processes -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillafactionsexpanded.core) : à relire -->
+  <PF_ITab_ItemSelection>Processus</PF_ITab_ItemSelection>
+
+  <!-- EN: Apply settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <PF_ApplySettings>Appliquer les réglages</PF_ApplySettings>
+
+  <!-- EN: Chance processor will be destroyed when this product is retrieved -->
+  <!-- Contexte: Infobulle -->
+  <PF_DestroyChanceTooltip>La probabilité que le transformateur soit détruit quand ce produit est récupéré.</PF_DestroyChanceTooltip>
+
+  <!-- EN: Amount of ingredient needed for one product -->
+  <!-- Contexte: Infobulle -->
+  <PF_EfficiencyTooltip>La quantité d'ingrédient nécessaire pour un produit.</PF_EfficiencyTooltip>
+
+  <!-- EN: Product -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <PF_TabProductFilter>Produit</PF_TabProductFilter>
+
+  <!-- EN: Filter -->
+  <!-- Auto (mémoire de traduction, autre mod : lemore.loadoutcabinet) : à relire -->
+  <PF_TabIngredientFilter>Filtre</PF_TabIngredientFilter>
+
+  <!-- EN: Contents -->
+  <!-- Auto (mémoire de traduction, autre mod : akaired.rimworldcourier) : à relire -->
+  <PF_TabContents>Contenu</PF_TabContents>
+
+  <!-- EN: Ingredients -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <PF_FermentingItems>Ingrédients</PF_FermentingItems>
+
+  <!-- EN: Product -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <PF_Product>Produit</PF_Product>
+
+  <!-- EN: Target -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <PF_TargetQuality>Cible</PF_TargetQuality>
+
+  <!-- EN: Creating {PRODUCT}{QUALITY} from {INGREDIENT}.\n -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {PRODUCT} {QUALITY} {INGREDIENT} -->
+  <PF_CreatingTooltip1>Production : {PRODUCT}{QUALITY} à partir de {INGREDIENT}.\n</PF_CreatingTooltip1>
+
+  <!-- EN: \nProcessing time to Awful quality: {TOAWFUL}.\n -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {TOAWFUL} -->
+  <PF_CreatingTooltip2_Quality>\nDurée jusqu'à la qualité horrible : {TOAWFUL}.\n</PF_CreatingTooltip2_Quality>
+
+  <!-- EN: \nProcessing time: {TIME}.\n -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {TIME} -->
+  <PF_CreatingTooltip2_NoQuality>\nDurée : {TIME}.\n</PF_CreatingTooltip2_NoQuality>
+
+  <!-- EN: \nIdeal running temperature: {MIN}~{MAX}.\n -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {MIN} {MAX} -->
+  <PF_CreatingTooltip3>\nTempérature de fonctionnement idéale : {MIN}~{MAX}.\n</PF_CreatingTooltip3>
+
+  <!-- EN: Safe temperature: {MIN}~{MAX}.\nSpoilage rate: {PERHOUR} / degree / hr\n -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {MIN} {MAX} {PERHOUR} -->
+  <PF_CreatingTooltip4>Température sûre : {MIN}~{MAX}.\nVitesse de dégradation : {PERHOUR} / degré / h\n</PF_CreatingTooltip4>
+
+  <!-- EN: \nProduct is {0} spoiled.\n -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <PF_CreatingTooltip5>\nProduit gâché à {0}.\n</PF_CreatingTooltip5>
+
+  <!-- EN: Spoiling now! Temperature is {0}! -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <PF_CreatingTooltip6>Se gâche ! La température est de {0} !</PF_CreatingTooltip6>
+
+  <!-- EN: {COMPLETEPERCENT} complete\nSpeed: {SPEED}\n\n -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {COMPLETEPERCENT} {SPEED} -->
+  <PF_SpeedTooltip1>{COMPLETEPERCENT} terminé\nVitesse : {SPEED}\n\n</PF_SpeedTooltip1>
+
+  <!-- EN: Speed factors:\nTemperature: {TEMPERATURE}\nWind: {WIND}\nSun: {SUN}\nRain: {RAIN}\nSnow: {SNOW}\n\n -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {TEMPERATURE} {WIND} {SUN} {RAIN} {SNOW} -->
+  <PF_SpeedTooltip2>Facteurs de vitesse :\nTempérature : {TEMPERATURE}\nVent : {WIND}\nSoleil : {SUN}\nPluie : {RAIN}\nNeige : {SNOW}\n\n</PF_SpeedTooltip2>
+
+  <!-- EN: Estimated completion in: {ESTIMATED} -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {ESTIMATED} -->
+  <PF_SpeedTooltip3>Fin estimée dans : {ESTIMATED}</PF_SpeedTooltip3>
+
+  <!-- EN: Target quality: {TARGET}\nCurrent quality: {CURRENT}\n\n -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {TARGET} {CURRENT} -->
+  <PF_QualityTooltip1>Qualité visée : {TARGET}\nQualité actuelle : {CURRENT}\n\n</PF_QualityTooltip1>
+
+  <!-- EN: Processing time left for\nAwful: {AWFUL}\nPoor: {POOR}\nNormal: {NORMAL}\nGood: {GOOD}\nExcellent: {EXCELLENT}\nMasterwork: {MASTERWORK}\nLegendary: {LEGENDARY} -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {AWFUL} {POOR} {NORMAL} {GOOD} {EXCELLENT} {MASTERWORK} {LEGENDARY} -->
+  <PF_QualityTooltip2>Durée restante jusqu'à la qualité\nHorrible : {AWFUL}\nMédiocre : {POOR}\nNormale : {NORMAL}\nBonne : {GOOD}\nExcellente : {EXCELLENT}\nMerveille : {MASTERWORK}\nLégendaire : {LEGENDARY}</PF_QualityTooltip2>
+
+  <!-- EN: {PRODUCT_label} is always the same quality. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {PRODUCT_label} -->
+  <PF_QualityTooltipNA>{PRODUCT_label} : la qualité est toujours la même.</PF_QualityTooltipNA>
+
+</LanguageData>

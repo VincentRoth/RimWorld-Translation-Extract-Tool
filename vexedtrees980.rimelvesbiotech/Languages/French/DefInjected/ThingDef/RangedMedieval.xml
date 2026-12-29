@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: longbow -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vwe) : à relire -->
+  <Bow_ElvenLong.label>arc long</Bow_ElvenLong.label>
+
+  <!-- EN: A powerful longbow. Fires a heavy arrow at long range. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Bow_ElvenLong.description>Un puissant arc long. Tire une lourde flèche à longue portée.</Bow_ElvenLong.description>
+
+  <!-- EN: limb -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <Bow_ElvenLong.tools.limb.label>branche</Bow_ElvenLong.tools.limb.label>
+
+  <!-- EN: longbow -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vwe) : à relire -->
+  <Bow_ElvenLong.verbs.Verb_Shoot.label>arc long</Bow_ElvenLong.verbs.Verb_Shoot.label>
+
+  <!-- EN: longbow arrow -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vwe) : à relire -->
+  <Arrow_Elvenlong.label>flèche d'arc long</Arrow_Elvenlong.label>
+
+</LanguageData>

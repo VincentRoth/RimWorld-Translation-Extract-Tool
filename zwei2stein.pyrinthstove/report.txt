@@ -1,0 +1,18 @@
+﻿Mod : Pyrinth Stove & Smithy [zwei2stein.pyrinthstove]  — version jeu 1.7
+Entrées defs : 22, Keyed : 21
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : More Linkables, Dubs Bad Hygiene
+Note : Defs du mod : 22 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 5 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    13  ThingDef
+     4  ResearchProjectDef
+     3  ResearchTabDef
+     2  TerrainDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
+
+== Champs texte non marqués ignorés (top 40) ==
+      10  CompProperties_Refuelable_Configurable.settingsKey

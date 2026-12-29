@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (TextPatches) : éléments de liste sans handle ajoutés par patch, retrouvés par leur texte anglais. {{clé}} = traduction de Keyed\DFP_TextPatch.xml, remplacée par Sync-Translations.ps1. -->
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName=&quot;VQEA_Enormous&quot;]//customEffectDescriptions/li[normalize-space(.)=&quot;Can be stacked with other body size genes.&quot;]</xpath>
+    <value><li>{{DFP_TP_8aae33_5bf3d73aa9}}</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/VanillaRacesExpandedInsector.GenelineGeneDef[defName=&quot;VRE_MineralRichInsectskin&quot;]//customEffectDescriptions/li[normalize-space(.)=&quot;+20% blunt and sharp natural armor&quot;]</xpath>
+    <value><li>{{DFP_TP_429e96_405df2338b}}</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/VanillaRacesExpandedInsector.GenelineGeneDef[defName=&quot;VRE_MineralRichInsectskin&quot;]//customEffectDescriptions/li[normalize-space(.)=&quot;+30% additional blunt and sharp natural armor if the health is above 80%&quot;]</xpath>
+    <value><li>{{DFP_TP_429e96_6b9de92d43}}</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName=&quot;AG_FungalSkin&quot;]//customEffectDescriptions/li[normalize-space(.)=&quot;+40% blunt and sharp natural armor. +25% injury healing factor.&quot;]</xpath>
+    <value><li>{{DFP_TP_7f6873_dee0eabfac}}</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName=&quot;AG_ArmourMinor&quot;]//customEffectDescriptions/li[normalize-space(.)=&quot;+10% blunt and sharp natural armor.&quot;]</xpath>
+    <value><li>{{DFP_TP_c83f72_4f02fcde82}}</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName=&quot;AG_ArmourMedium&quot;]//customEffectDescriptions/li[normalize-space(.)=&quot;+20% blunt and sharp natural armor.&quot;]</xpath>
+    <value><li>{{DFP_TP_725014_2a8410ba29}}</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName=&quot;AG_ArmourMajor&quot;]//customEffectDescriptions/li[normalize-space(.)=&quot;+30% blunt and sharp natural armor.&quot;]</xpath>
+    <value><li>{{DFP_TP_7885f4_b113b49db7}}</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName=&quot;AG_IncreasedCommandRange&quot;]//customEffectDescriptions/li[normalize-space(.)=&quot;Mech command range +15&quot;]</xpath>
+    <value><li>{{DFP_TP_f109c7_edeecc69e6}}</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName=&quot;AG_IncreasedCommandRange&quot;]//customEffectDescriptions/li[normalize-space(.)=&quot;This gene is only active if the carrier is a mechanitor.&quot;]</xpath>
+    <value><li>{{DFP_TP_f109c7_12e675390a}}</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName=&quot;BS_NaturalArmor_Great&quot;]//customEffectDescriptions/li[normalize-space(.)=&quot;+40% blunt and sharp natural armor.&quot;]</xpath>
+    <value><li>{{DFP_TP_62e3f6_576e769349}}</li></value>
+  </Operation>
+</Patch>

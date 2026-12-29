@@ -1,0 +1,53 @@
+﻿Mod : As above, So below II [astryl.asabovesobelow2]  — version jeu 1.7
+Entrées defs : 75, Keyed : 169
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vehicle Framework, Biomes! Caverns, Vanilla Factions Expanded - Tribals, Dubs Bad Hygiene
+Note : Defs du mod : 75 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    38  ThingDef
+    15  ResearchProjectDef
+    14  TerrainDef
+     4  BiomeDef
+     2  KeyBindingCategoryDef
+     2  KeyBindingDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Biomes! Caverns/MOPatchesForCompat.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
+
+== Types de def introuvables (DLL absente ?) ==
+  VanillaPlantsExpandedMorePlants.AquaticGrowZoneTerrainsDef (mod biomesteam.biomescore) : type introuvable, repli sur les champs usuels
+  BiomeVariantDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
+  BiomesCore.Defs.AvoidTerrainOnGameStartDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
+  BiomesCore.PlantSproutIncidentDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
+  VBE.BackgroundImageDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
+  ItemProcessor.CombinationDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
+  MusicExpanded.ThemeDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
+  MusicExpanded.TrackDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
+  SeedsPlease.SeedDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+      20  ThingDef.replaceTags
+      18  ABBandStairsExt.counterpartDef
+      14  ShaderProgramDefinition.fragmentShaderFileName
+      14  ShaderProgramDefinition.vertexShaderFileName
+
+== Avertissements ==
+  ParentName introuvable : DankPyon_MakeTimberBase (def RecipeDef/BMT_MushroomLog_Make_Planks)
+  ParentName introuvable : DankPyon_MakeTimberBase (def RecipeDef/BMT_MushroomLog_Make_PlanksBulk)
+  ParentName introuvable : DankPyon_MakeTimberBase (def RecipeDef/BMT_MushroomLog_Make_PlanksBulkExtra)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_BrightbellsSeed)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_GleamcapSeed)
+  ParentName introuvable : ExtractSeed (def RecipeDef/BMT_ExtractSeed_Gleamcap)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_ShimmershroomSeed)
+  ParentName introuvable : ExtractSeed (def RecipeDef/BMT_ExtractSeed_Shimmershroom)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_GlowbulbSeed)
+  ParentName introuvable : ExtractSeed (def RecipeDef/BMT_ExtractSeed_Glowbulb)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_GreyfieldsSeed)
+  ParentName introuvable : ExtractSeed (def RecipeDef/BMT_ExtractSeed_Greyfields)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_RoyalBracketSeed)
+  ParentName introuvable : ExtractSeed (def RecipeDef/BMT_ExtractSeed_RoyalBracket)
+  ParentName introuvable : VBE_MixJuiceBase (def RecipeDef/BMT_BlendShimmersmoothie)
+  ParentName introuvable : SweetSodaBase (def RecipeDef/BMT_BlendShimmersmoothie)

@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <PlayerGnoblins.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</PlayerGnoblins.messageDefendersAttacking>
+
+  <!-- EN: New Horde -->
+  <!-- Contexte: FactionDef : nom du type de faction (liste des factions) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <PlayerGnoblins.label>Nouvelle horde</PlayerGnoblins.label>
+
+  <!-- EN: A small legion. -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <PlayerGnoblins.description>Une petite légion.</PlayerGnoblins.description>
+
+  <!-- EN: greenskin -->
+  <!-- Contexte: FactionDef : membre (singulier) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <PlayerGnoblins.pawnSingular>peau-verte</PlayerGnoblins.pawnSingular>
+
+  <!-- EN: members -->
+  <!-- Contexte: FactionDef : membres (pluriel) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <PlayerGnoblins.pawnsPlural>membres</PlayerGnoblins.pawnsPlural>
+
+  <!-- EN: leader -->
+  <!-- Contexte: FactionDef : texte de faction | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <PlayerGnoblins.leaderTitle>chef</PlayerGnoblins.leaderTitle>
+
+  <!-- EN: leader -->
+  <!-- Contexte: FactionDef : texte de faction | Texte absent du XML : forme absente du XML (repris de leaderTitle) -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <PlayerGnoblins.leaderTitleFemale>chef</PlayerGnoblins.leaderTitleFemale>
+
+</LanguageData>

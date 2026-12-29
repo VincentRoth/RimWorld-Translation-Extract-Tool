@@ -1,0 +1,124 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: stairs -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 6) max=26 -->
+  <AB2_Stairs.label>escaliers</AB2_Stairs.label>
+
+  <!-- EN: Construct stairwells allowing different floors to connect. Multiple colonists can use staircases at the same time, permitting healthy vertical traffic. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <AB2_Stairs.description>Vous permet de construire des cages d'escalier qui relient les étages. Plusieurs colons peuvent emprunter un escalier en même temps, ce qui facilite les allées et venues verticales.</AB2_Stairs.description>
+
+  <!-- EN: 
+    <li>subject->stairwells</li>
+    <li>subject->shoring a stairwell</li>
+    <li>subject_story->spent a season timbering a mineshaft and learned which steps hold</li>
+    <li>subject_story->grew up in a cliff village where every home was reached by a cut stair</li>
+    <li>subject_gerund->building stairwells</li>
+   -->
+  <AB2_Stairs.generalRules.rulesStrings>
+    <li>subject->les cages d'escalier</li>
+    <li>subject->l'étaiement d'une cage d'escalier</li>
+    <li>subject_story->a passé une saison à boiser un puits de mine et y a appris quelles marches tiennent</li>
+    <li>subject_story->a grandi dans un village à flanc de falaise où l'on accédait à chaque maison par un escalier taillé dans la roche</li>
+    <li>subject_gerund->construire des cages d'escalier</li>
+  </AB2_Stairs.generalRules.rulesStrings>
+
+  <!-- EN: ladders -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 7) max=26 -->
+  <AB2_Ladders.label>échelles</AB2_Ladders.label>
+
+  <!-- EN: Lash a fixed ladder into a shaft connecting two vertical levels. Cheap and cramped, only one colonist can use it at a time. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <AB2_Ladders.description>Vous permet de fixer une échelle dans un puits reliant deux niveaux. Peu coûteuse mais étroite, elle ne peut être empruntée que par un seul colon à la fois.</AB2_Ladders.description>
+
+  <!-- EN: 
+    <li>subject->ladders</li>
+    <li>subject->fixed ladders</li>
+    <li>subject_story->rigged rope ladders down sea cliffs to gather eggs</li>
+    <li>subject_story->learned lashing from a scaffolder and never trusted a nail since</li>
+    <li>subject_gerund->building ladders</li>
+   -->
+  <AB2_Ladders.generalRules.rulesStrings>
+    <li>subject->les échelles</li>
+    <li>subject->les échelles fixes</li>
+    <li>subject_story->a tendu des échelles de corde le long de falaises marines pour ramasser des œufs</li>
+    <li>subject_story->a appris les nœuds auprès d'un échafaudeur et ne s'est plus jamais fié à un clou depuis</li>
+    <li>subject_gerund->construire des échelles</li>
+  </AB2_Ladders.generalRules.rulesStrings>
+
+  <!-- EN: pipe columns -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 12) max=26 -->
+  <AB2_PipeColumns.label>colonnes de tuyauterie</AB2_PipeColumns.label>
+
+  <!-- EN: Run piping through a sealed service column so pipes can connect across floors. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <AB2_PipeColumns.description>Vous permet de faire passer la tuyauterie dans une colonne technique étanche, afin de relier les conduites d'un étage à l'autre.</AB2_PipeColumns.description>
+
+  <!-- EN: 
+    <li>subject->pipe columns</li>
+    <li>subject->vertical utility transfer</li>
+    <li>subject_story->maintained the riser shafts of an arcology and knew every trunk by its hum</li>
+    <li>subject_story->rebuilt a habitat's service spine after a coolant burst took out three floors</li>
+    <li>subject_gerund->building pipe columns</li>
+   -->
+  <AB2_PipeColumns.generalRules.rulesStrings>
+    <li>subject->les colonnes de tuyauterie</li>
+    <li>subject->la distribution verticale des réseaux</li>
+    <li>subject_story->a entretenu les gaines d'une arcologie et reconnaissait chaque conduite à son bourdonnement</li>
+    <li>subject_story->a rebâti la colonne technique d'un habitat après qu'une fuite de liquide de refroidissement eut ravagé trois étages</li>
+    <li>subject_gerund->construire des colonnes de tuyauterie</li>
+  </AB2_PipeColumns.generalRules.rulesStrings>
+
+  <!-- EN: transfer columns -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 16) max=26 -->
+  <AB2_TransferColumns.label>colonnes de liaison</AB2_TransferColumns.label>
+
+  <!-- EN: Run ducting and signal lines through a sealed service column so climate and data networks on different floors pool into one. Power columns and risers need only electricity. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <AB2_TransferColumns.description>Vous permet de faire passer gaines d'air et lignes de signaux dans une colonne technique étanche, afin de réunir les réseaux de climatisation et de données de différents étages. Les colonnes et gaines électriques ne demandent que l'électricité.</AB2_TransferColumns.description>
+
+  <!-- EN: 
+    <li>subject->service columns</li>
+    <li>subject->vertical utility transfer</li>
+    <li>subject_story->maintained the riser shafts of an arcology and knew every trunk by its hum</li>
+    <li>subject_story->rebuilt a habitat's service spine after a coolant burst took out three floors</li>
+    <li>subject_gerund->building transfer columns</li>
+   -->
+  <AB2_TransferColumns.generalRules.rulesStrings>
+    <li>subject->les colonnes techniques</li>
+    <li>subject->la distribution verticale des réseaux</li>
+    <li>subject_story->a entretenu les gaines d'une arcologie et reconnaissait chaque conduite à son bourdonnement</li>
+    <li>subject_story->a rebâti la colonne technique d'un habitat après qu'une fuite de liquide de refroidissement eut ravagé trois étages</li>
+    <li>subject_gerund->construire des colonnes de liaison</li>
+  </AB2_TransferColumns.generalRules.rulesStrings>
+
+  <!-- EN: elevator -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 8) max=26 -->
+  <AB2_ElevatorTech.label>ascenseur</AB2_ElevatorTech.label>
+
+  <!-- EN: Sink a counterweighted elevator shaft that serves every level of the colony from a single footprint, linking each level directly to every other. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <AB2_ElevatorTech.description>Vous permet de creuser une cage d'ascenseur à contrepoids qui dessert tous les niveaux de la colonie sur une seule emprise au sol et relie directement chaque niveau à tous les autres.</AB2_ElevatorTech.description>
+
+  <!-- EN: 
+    <li>subject->elevators</li>
+    <li>subject->counterweighted lifts</li>
+    <li>subject_story->serviced the freight lifts of a deep mine and rode the counterweight for fun</li>
+    <li>subject_story->studied hoist mechanics from a salvaged maintenance manual</li>
+    <li>subject_gerund->building elevators</li>
+   -->
+  <AB2_ElevatorTech.generalRules.rulesStrings>
+    <li>subject->les ascenseurs</li>
+    <li>subject->les monte-charges à contrepoids</li>
+    <li>subject_story->a entretenu les monte-charges d'une mine profonde et montait sur le contrepoids pour s'amuser</li>
+    <li>subject_story->a étudié la mécanique des treuils dans un manuel d'entretien récupéré</li>
+    <li>subject_gerund->construire des ascenseurs</li>
+  </AB2_ElevatorTech.generalRules.rulesStrings>
+
+</LanguageData>

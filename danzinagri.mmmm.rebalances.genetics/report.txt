@@ -1,0 +1,111 @@
+﻿Mod : Many Many Many Mods Modularized - Rebalances - Genetics [danzinagri.mmmm.rebalances.genetics]  — version jeu 1.7
+Entrées defs : 15, Keyed : 10
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Rimsenal Xenotype Pack - Zohar, Vanilla Quests Expanded - Ancients, Alpha Genes, Big and Small - Genes & More, Altered Carbon 2: ReSleeved, Det's Xenotypes - Buzzers, Vanilla Races Expanded - Starjack, Big and Small - Yokai, Det's Xenotypes - Venators, Vanilla Races Expanded - Phytokin, HarbingerKin - Phytokin, Vanilla Races Expanded - Hussar, Vanilla Races Expanded - Waster, Vanilla Races Expanded - Lycanthrope, Vanilla Races Expanded - Highmate, Biotech Expansion - Mammalia, Big and Small - Slimes, Big and Small - Simple Size Genes, Vanilla Races Expanded - Fungoid, Rimsenal Xenotype Pack - Harana, Big and Small - Races, Big and Small - Heaven and Hell, Rim-Elves, Vanilla Races Expanded - Pigskin, Goji's Fantasy Race: Merren, Vanilla Races Expanded - Insector, Vanilla Factions Expanded - Insectoids 2, Vanilla Races Expanded - Saurid, Vanilla Races Expanded - Sanguophage, Vanilla Races Expanded - Archon, Det's Xenotypes - Brawnum, Roo's Minotaur Xenotype, Roo's Satyr Xenotype, Roo's Faun Xenotype, Rimsenal Xenotype Pack - Askbarn, Det's Xenotypes - Keshig, Highborn Xenotype, Big and Small - Vampires and the Undead, Big and Small - Simply Robots, Psilocap Genes, Vanilla Races Expanded - Genie, Vanilla Brewing Expanded, Big and Small - Lamias and other Snake-People, ReSplice: Charmweavers, Integrated Implants, Big and Small - Enable All Optional Content, Big and Small - Xeno Insectoid Hive, Big and Small - More Xenotypes, Big and Small - Weapons, Big and Small - Sapient Animals, Vanilla Genetics Expanded, Faction - Orbiters, Vanilla Expanded Framework, Vanilla Psycasts Expanded, Biotech Expansion - Core
+Note : Defs du mod : 6 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 19
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 25 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Éléments de liste sans handle ajoutés par patch (index variable selon les mods) : 10 textes en 10 clés Keyed (DFP_TextPatch.xml), 10 opérations de patch par texte anglais (Patches\DFP_TextPatch.xml)
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+     8  GeneDef
+     6  HediffDef
+     1  ThingDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_General
+  Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_SleeveGrowing
+  Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_EditStack
+  EBSG Framework/EBSG_BiotechPatch.xml: EBSGFramework.PatchOperationSetting
+
+== Types de def introuvables (DLL absente ?) ==
+  AchievementsExpanded.AchievementDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
+  VREAndroids.AndroidConvertableGenesDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
+  VREAndroids.AndroidGeneDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
+  FacialAnimation.SkinTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.EyeballTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.HeadTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.MouthTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.LidTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.BrowTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.EyeballColorDef (mod rimsenal.askbarn) : type introuvable, repli sur les champs usuels
+  RimBees.BeeCombinationDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  RimBees.BeeListDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  VREAndroids.AndroidGeneDef (mod redmattis.bigsmall.core) : type introuvable, repli sur les champs usuels
+  VREAndroids.AndroidConvertableGenesDef (mod redmattis.bigsmall.core) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod tug.minotaur) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vbrewe) : type introuvable, repli sur les champs usuels
+
+== Mods manquants ==
+  Big and Small - Xeno Insectoid Hive dépend de vera.bug (introuvable)
+
+== Avertissements ==
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_WorkerDroidHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_ServantDroidHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_KillerDroidHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_HalfSyntheticHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_RoboticBodyPlastic)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_RoboticBodySkeletal)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_LEDBase)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_MechAntenna)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/BS_AndroidHardware)
+  ParentName introuvable : VREA_SubroutineBase (def VREAndroids.AndroidGeneDef/BS_UnarmedOnly_Android)
+  ParentName introuvable : VREA_SubroutineBase (def VREAndroids.AndroidGeneDef/BS_Unarmed_Strong_Android)
+  ParentName introuvable : VREA_SubroutineBase (def VREAndroids.AndroidGeneDef/BS_Unarmed_VeryStrong_Android)
+  ParentName introuvable : VREA_SubroutineBase (def VREAndroids.AndroidGeneDef/BS_Pilotable_Android)
+  ParentName introuvable : VREA_SubroutineBase (def VREAndroids.AndroidGeneDef/BS_PilotAssistible_Android)
+  ParentName introuvable : ATR_AddedBodyPartFrameworkBase (def HediffDef/BATR_Jotun)
+  ParentName introuvable : ATR_BodyPartFrameworkBase (def ThingDef/BATR_Jotun)
+  ParentName introuvable : ATR_SurgeryFramework (def RecipeDef/BATR_Install_Jotun_Frame)
+  ParentName introuvable : ATR_AddedBodyPartFrameworkBase (def HediffDef/BATR_Ogre)
+  ParentName introuvable : ATR_BodyPartFrameworkBase (def ThingDef/BATR_Ogre)
+  ParentName introuvable : ATR_SurgeryFramework (def RecipeDef/BATR_Install_Ogre_Frame)
+  ParentName introuvable : ATR_AddedBodyPartFrameworkBase (def HediffDef/BATR_Mechanic)
+  ParentName introuvable : ATR_BodyPartFrameworkBase (def ThingDef/BATR_Mechanic)
+  ParentName introuvable : ATR_SurgeryFramework (def RecipeDef/BATR_Install_MechanicFrame)
+  ParentName introuvable : ATR_AddedBodyPartFrameworkBase (def HediffDef/BATR_Vacuum_sealed)
+  ParentName introuvable : ATR_BodyPartFrameworkBase (def ThingDef/BATR_Vacuum_sealed)
+  ParentName introuvable : ATR_SurgeryFramework (def RecipeDef/BATR_Install_VacuumSealing)
+  ParentName introuvable : ATR_AddedBodyPartCoreAssistantBase (def HediffDef/BATR_Piloted)
+  ParentName introuvable : ATR_BodyPartCoreAssistantBase (def ThingDef/BATR_PilotingEquipment)
+  ParentName introuvable : ATR_SurgeryCoreAssistant (def RecipeDef/BATR_Install_PilotingEquipment)
+  ParentName introuvable : ATR_AddedBodyPartCoreAssistantBase (def HediffDef/BATR_OperatorAssisted)
+  ParentName introuvable : ATR_BodyPartCoreAssistantBase (def ThingDef/BATR_OperatingEquipment)
+  ParentName introuvable : ATR_SurgeryCoreAssistant (def RecipeDef/BATR_Install_OperatingEquipment)
+  ParentName introuvable : ATR_BodyPartFrameworkBase (def ThingDef/BATR_Simple_BodyPartFrameworkBase)
+  ParentName introuvable : ATR_AddedBodyPartFrameworkBase (def HediffDef/BATR_Roomba)
+  ParentName introuvable : ATR_SurgeryFramework (def RecipeDef/BATR_Install_Roomba_Frame)
+  ParentName introuvable : ATR_AddedBodyPartFrameworkBase (def HediffDef/BATR_Bouncer)
+  ParentName introuvable : ATR_SurgeryFramework (def RecipeDef/BATR_Install_Bouncer_Frame)
+  ParentName introuvable : ATR_BodyPartFrameworkBase (def ThingDef/BATR_Urbtech_BodyPartFrameworkBase)
+  ParentName introuvable : ATR_AddedBodyPartFrameworkBase (def HediffDef/BATR_Titan)
+  ParentName introuvable : ATR_SurgeryFramework (def RecipeDef/BATR_Install_Titan_Frame)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AC_NeuralModule)
+  ParentName introuvable : RB_ResearchPapersBase (def ThingDef/RB_ResearchPapersBaseGenetic)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_OrganicBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CattleBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CluckingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ExplodingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HornedBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HoundBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HybernatingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MegaspideryBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MousyBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_PurringBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ScalyBeeBase)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Organic_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Cattle_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Clucking_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Exploding_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Horned_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hound_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hybernating_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Megaspidery_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Mousy_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Purring_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Scaly_Honeycomb)
+  ParentName introuvable : RB_HoneyBase (def ThingDef/RB_GeneticHoney)
+  ParentName introuvable : RB_BeesWaxBase (def ThingDef/RB_Genewax)
+  ParentName introuvable : BS_GiantRobotRanged (def PawnKindDef/BS_MechaJotunRanged)
+  ParentName introuvable : BS_GiantRobotMelee (def PawnKindDef/BS_MechaJotunMelee)

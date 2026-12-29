@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (TextPatches) : éléments de liste sans handle ajoutés par patch, retrouvés par leur texte anglais. {{clé}} = traduction de Keyed\DFP_TextPatch.xml, remplacée par Sync-Translations.ps1. -->
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/VFED.VisibilityLevelDef[defName=&quot;VFED_Hidden&quot;]//li[normalize-space(label)=&quot;Imperial patrol caravan event becomes active&quot;]/label</xpath>
+    <value><label>{{DFP_TP_c07097_a029a06452}}</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/VFED.VisibilityLevelDef[defName=&quot;VFED_Whispers&quot;]//li[normalize-space(label)=&quot;Absolver raid can now occur.&quot;]/label</xpath>
+    <value><label>{{DFP_TP_9d1b93_43a6070d7b}}</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/VFED.VisibilityLevelDef[defName=&quot;VFED_Rumors&quot;]//li[normalize-space(label)=&quot;All imperial armies on all quest locations where Empire would spawn are 20% bigger&quot;]/label</xpath>
+    <value><label>{{DFP_TP_f54e1a_d1693e455e}}</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/VFED.VisibilityLevelDef[defName=&quot;VFED_Rumors&quot;]//li[normalize-space(label)=&quot;Imperial propaganda can now drop&quot;]/label</xpath>
+    <value><label>{{DFP_TP_f54e1a_aefa6ffca9}}</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/VFED.VisibilityLevelDef[defName=&quot;VFED_News&quot;]//li[normalize-space(label)=&quot;Chased deserter quest no longer occurs&quot;]/label</xpath>
+    <value><label>{{DFP_TP_1f6113_7ece23f090}}</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/VFED.VisibilityLevelDef[defName=&quot;VFED_News&quot;]//li[normalize-space(label)=&quot;Aerodrone bombardment event becomes available.&quot;]/label</xpath>
+    <value><label>{{DFP_TP_1f6113_0a0dbdeacf}}</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/VFED.VisibilityLevelDef[defName=&quot;VFED_PublicEnemy&quot;]//li[normalize-space(label)=&quot;Relations with a random faction drop by -10 once a day.&quot;]/label</xpath>
+    <value><label>{{DFP_TP_8a829c_b8c53b537b}}</label></value>
+  </Operation>
+</Patch>

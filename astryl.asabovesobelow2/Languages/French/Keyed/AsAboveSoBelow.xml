@@ -1,0 +1,562 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Basement band -->
+  <AB_BasementHeading>Bande du sous-sol</AB_BasementHeading>
+
+  <!-- EN: Basement biome: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AB_BasementBiome>Biome du sous-sol : {0}</AB_BasementBiome>
+
+  <!-- EN: Default (vanilla caves, rarely a cavern biome) -->
+  <AB_BasementBiomeRandom>Par défaut (grottes du jeu de base, rarement un biome de caverne)</AB_BasementBiomeRandom>
+
+  <!-- EN: Solid rock (no caves) -->
+  <AB_BasementBiomeNone>Roche massive (sans grottes)</AB_BasementBiomeNone>
+
+  <!-- EN: Vanilla caves -->
+  <AB_BasementBiomeVanilla>Grottes du jeu de base</AB_BasementBiomeVanilla>
+
+  <!-- EN: Summit vegetation: {0}x -->
+  <!-- Conserver tels quels : {0} -->
+  <AB_SkyVegetationDensity>Végétation des sommets : {0}x</AB_SkyVegetationDensity>
+
+  <!-- EN: Natural features on every level -->
+  <AB_BandFeatures>Éléments naturels à chaque niveau</AB_BandFeatures>
+
+  <!-- EN: Runs the map's own feature generators once per level, so upper and lower levels get the steam geysers, gas vents, rock chunks and boulders the ground level gets - including ones added by other mods. Ancient wreckage and anima trees stay on the ground level. -->
+  <!-- Contexte: Description / infobulle -->
+  <AB_BandFeaturesDesc>Exécute les générateurs d'éléments de la carte une fois par niveau : les niveaux supérieurs et inférieurs reçoivent les mêmes geysers, évents de gaz, morceaux de roche et rochers que le rez-de-chaussée, y compris ceux ajoutés par d'autres mods. Les épaves anciennes et les arbres anima restent au rez-de-chaussée.</AB_BandFeaturesDesc>
+
+  <!-- EN: Landmark features on every level -->
+  <AB_BandLandmarks>Points de repère à chaque niveau</AB_BandLandmarks>
+
+  <!-- EN: Re-runs the safe parts of the tile's landmark on every level - hot springs, marshy/sandy/fertile/muddy ground patches, obsidian deposits - so a landmark tile reads as one from top to bottom. Lakes, coasts, rivers, cave shaping and ruins are never copied upward: they need the ground level's geography to make sense. -->
+  <!-- Contexte: Description / infobulle -->
+  <AB_BandLandmarksDesc>Applique de nouveau à chaque niveau les parties sans risque du point de repère de la case (sources chaudes, zones de sol marécageux, sableux, fertile ou boueux, dépôts d'obsidienne), pour que le point de repère soit reconnaissable de haut en bas. Les lacs, côtes, rivières, formes de grottes et ruines ne sont jamais recopiés vers le haut : ils n'ont de sens qu'avec la géographie du rez-de-chaussée.</AB_BandLandmarksDesc>
+
+  <!-- EN: {0} (level {1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Auto (mémoire de traduction, autre mod : segaswolf.pawneditor.fork) : à relire -->
+  <AB_GoToLevel>{0} (niveau {1})</AB_GoToLevel>
+
+  <!-- EN: Level {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <AB_LinkLineLevel>Niveau {0}</AB_LinkLineLevel>
+
+  <!-- EN: Must have at least one open cell directly beside it (not diagonal) for pawns to step in from. -->
+  <AB_LinkNeedsApproach>Il faut au moins une case libre juste à côté (pas en diagonale) pour que les colons puissent y accéder.</AB_LinkNeedsApproach>
+
+  <!-- EN: The landing on level {0} is blocked by {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <AB_LandingBlocked>Le palier du niveau {0} est bloqué par {1}.</AB_LandingBlocked>
+
+  <!-- EN: Nothing to land on at level {0}. Build a roof on level {1} below the landing first. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <AB_LandingNoGround>Rien où se poser au niveau {0}. Construisez d'abord un toit au niveau {1}, sous le palier.</AB_LandingNoGround>
+
+  <!-- EN: A link already lands here on level {0}. Place it one cell over. -->
+  <!-- Conserver tels quels : {0} -->
+  <AB_LandingPairedLink>Une liaison arrive déjà ici au niveau {0}. Placez celle-ci une case plus loin.</AB_LandingPairedLink>
+
+  <!-- EN: Its far end could land facing the wrong way, because another mod changed how things are spawned. The log has the patch error. -->
+  <AB_LinkRotationUnpinned>Son autre extrémité pourrait arriver dans le mauvais sens, car un autre mod a modifié l'apparition des objets. L'erreur de patch est dans le journal.</AB_LinkRotationUnpinned>
+
+  <!-- EN: {0} is not connected: {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <AB_LinkNotConnectedPatch>{0} n'est pas relié : {1}</AB_LinkNotConnectedPatch>
+
+  <!-- EN: this link can't be crossed. -->
+  <AB_LinkNotCrossable>cette liaison est infranchissable.</AB_LinkNotCrossable>
+
+  <!-- EN: The opening would face off the level. -->
+  <AB_LinkMouthOffLevel>L'ouverture donnerait hors du niveau.</AB_LinkMouthOffLevel>
+
+  <!-- EN: Cancelled the {0} where the {1} was placed. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <AB_LinkCancelledPlan>Annulation à l'emplacement où a été placé {1} : {0}.</AB_LinkCancelledPlan>
+
+  <!-- EN: The landing on level {0} would cover a {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <AB_LandingGeyser>Le palier du niveau {0} recouvrirait : {1}.</AB_LandingGeyser>
+
+  <!-- EN: The landing on level {0} would not fit on that level. Move it away from the level's edge. -->
+  <!-- Conserver tels quels : {0} -->
+  <AB_LandingOutOfBand>Le palier du niveau {0} ne tiendrait pas sur ce niveau. Éloignez-le du bord du niveau.</AB_LandingOutOfBand>
+
+  <!-- EN: Planned landing for the {0} from level {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <AB_PlannedLandingFor>Palier prévu pour {0} depuis le niveau {1}.</AB_PlannedLandingFor>
+
+  <!-- EN: No room to drop {0} {1} from the dug landing. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <AB_NoRoomForYield>Pas de place pour déposer {0} {1} sorti du palier creusé.</AB_NoRoomForYield>
+
+  <!-- EN: Something is already planned here: {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <AB_LinkOverPlan>Quelque chose est déjà prévu ici : {0}.</AB_LinkOverPlan>
+
+  <!-- EN: Can't build a link over a steam geyser. -->
+  <AB_LinkOverGeyser>Impossible de construire une liaison au-dessus d'un geyser.</AB_LinkOverGeyser>
+
+  <!-- EN: Leads into unexplored ground. Rock and ruins there will be cleared. -->
+  <AB_LandingUnexplored>Mène à une zone inexplorée. La roche et les ruines qui s'y trouvent seront dégagées.</AB_LandingUnexplored>
+
+  <!-- EN: The {0} reached level {1}, but {2} is in the way. Construction is paused; the materials stay in the frame. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <AB_LandingRevealed>{0} a atteint le niveau {1}, mais {2} bloque le passage. La construction est suspendue ; les matériaux restent dans le chantier.</AB_LandingRevealed>
+
+  <!-- EN: {0} is not connected: {1} Clear it, then use Retry connection. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <AB_LinkNotConnected>{0} n'est pas relié : {1} Dégagez l'obstacle, puis utilisez « Réessayer la liaison ».</AB_LinkNotConnected>
+
+  <!-- EN: {0} is connected. -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <AB_LinkConnected>Raccordement de {0} effectué.</AB_LinkConnected>
+
+  <!-- EN: Retry connection -->
+  <AB_RetryConnection>Réessayer la liaison</AB_RetryConnection>
+
+  <!-- EN: Try again to connect this link to the other level. Its landing must be clear of buildings, protected structures, other links and steam geysers. -->
+  <!-- Contexte: Description / infobulle -->
+  <AB_RetryConnectionDesc>Essaie de nouveau de relier cette liaison à l'autre niveau. Son palier doit être libre de bâtiments, de structures protégées, d'autres liaisons et de geysers.</AB_RetryConnectionDesc>
+
+  <!-- EN: Go down the stairs -->
+  <AB_GoDown>Descendre l'escalier</AB_GoDown>
+
+  <!-- EN: Go up the stairs -->
+  <AB_GoUp>Monter l'escalier</AB_GoUp>
+
+  <!-- EN: Climb down the ladder -->
+  <AB_GoDownLadder>Descendre par l'échelle</AB_GoDownLadder>
+
+  <!-- EN: Climb up the ladder -->
+  <AB_GoUpLadder>Monter par l'échelle</AB_GoUpLadder>
+
+  <!-- EN: Ride the elevator down -->
+  <AB_GoDownElevator>Descendre par l'ascenseur</AB_GoDownElevator>
+
+  <!-- EN: Ride the elevator up -->
+  <AB_GoUpElevator>Monter par l'ascenseur</AB_GoUpElevator>
+
+  <!-- EN: Nothing has dug into that level yet. Build stairs down to reach it. -->
+  <AB_LevelNotDug>Rien n'a encore creusé jusqu'à ce niveau. Construisez un escalier descendant pour l'atteindre.</AB_LevelNotDug>
+
+  <!-- EN: Performance -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <AB_TabPerformance>Performances</AB_TabPerformance>
+
+  <!-- EN: Sky levels -->
+  <AB_TabSky>Niveaux aériens</AB_TabSky>
+
+  <!-- EN: Basement -->
+  <AB_TabBasement>Sous-sol</AB_TabBasement>
+
+  <!-- EN: Diagnostics -->
+  <!-- Auto (mémoire de traduction, autre mod : keyz182.keyzallowutilities) : à relire -->
+  <AB_TabDiagnostics>Diagnostic</AB_TabDiagnostics>
+
+  <!-- EN: Pathfinding shortcutting -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <AB_PathHeadingLabel>Raccourcis de recherche de chemin</AB_PathHeadingLabel>
+
+  <!-- EN: Search greed: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AB_PathHeuristicAmount>Avidité de la recherche : {0}</AB_PathHeuristicAmount>
+
+  <!-- EN: Off (normal accuracy) -->
+  <AB_PathHeuristicOff>Désactivé (précision normale)</AB_PathHeuristicOff>
+
+  <!-- EN: Raising this makes pawns on a stacked map search fewer cells when working out a route. They find their way just as reliably, but may occasionally take a slightly longer walk instead of the perfect one. Leave it off unless a large colony is stuttering when many pawns pick new jobs at once. Ordinary maps are never affected. -->
+  <!-- Contexte: Infobulle -->
+  <AB_PathHeuristicTip>Plus la valeur est élevée, moins les colons d'une carte à étages examinent de cases pour calculer un trajet. Ils trouvent leur chemin tout aussi sûrement, mais font parfois un trajet un peu plus long que le trajet idéal. Laissez désactivé, sauf si une grande colonie saccade quand beaucoup de colons choisissent une nouvelle tâche en même temps. Les cartes ordinaires ne sont jamais concernées.</AB_PathHeuristicTip>
+
+  <!-- EN: Floors -->
+  <!-- Auto (mémoire de traduction, autre mod : lazyfridaystudio.uirethemed.history) : à relire -->
+  <AB_FloorsHeading>Sols</AB_FloorsHeading>
+
+  <!-- EN: The gravship engine must be on level 0 to launch. -->
+  <AB_GravshipEngineLevel>Le moteur à graviton doit être au niveau 0 pour décoller.</AB_GravshipEngineLevel>
+
+  <!-- EN: Overhead obstructions will leave part of this ship behind. Blocked or disconnected cells and their contents will stay here. Affected cells: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AB_GravshipObstructed>Des obstacles en hauteur feront abandonner une partie de ce vaisseau. Les cases bloquées ou déconnectées, et leur contenu, resteront ici. Cases concernées : {0}</AB_GravshipObstructed>
+
+  <!-- EN: Level +{0} at ({1}, {2}) -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <AB_GravshipObstacleLocation>Niveau +{0} en ({1}, {2})</AB_GravshipObstacleLocation>
+
+  <!-- EN: Launch conditions changed. Start the launch again. -->
+  <AB_GravshipChanged>Les conditions de lancement ont changé. Recommencez le lancement.</AB_GravshipChanged>
+
+  <!-- EN: This gravship needs level +{0} at the destination. -->
+  <!-- Conserver tels quels : {0} -->
+  <AB_GravshipMissingLevel>Ce vaisseau gravitationnel a besoin du niveau +{0} à destination.</AB_GravshipMissingLevel>
+
+  <!-- EN: Level +{0} at {1}: {2} -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <AB_GravshipObstruction>Niveau +{0} en {1} : {2}</AB_GravshipObstruction>
+
+  <!-- EN: Total floors (includes surface) -->
+  <AB_FloorsTotal>Nombre total d'étages (surface comprise)</AB_FloorsTotal>
+
+  <!-- EN: Total floors (surface only) -->
+  <AB_FloorsSurfaceOnly>Nombre total d'étages (surface seule)</AB_FloorsSurfaceOnly>
+
+  <!-- EN: Allow more than {0} floors -->
+  <!-- Conserver tels quels : {0} -->
+  <AB_FloorsAllowMore>Autoriser plus de {0} étages</AB_FloorsAllowMore>
+
+  <!-- EN: Extra floors can slow the game and use more memory. -->
+  <AB_FloorsPerformanceWarning>Les étages supplémentaires peuvent ralentir le jeu et utiliser plus de mémoire.</AB_FloorsPerformanceWarning>
+
+  <!-- EN: Ask how many floors when entering a new map -->
+  <AB_AskFloors>Demander le nombre d'étages à l'entrée sur une nouvelle carte</AB_AskFloors>
+
+  <!-- EN: Shows the floor controls each time you settle with a caravan or land a gravship on a new map. When off, new maps use this save's default floors. A gravship always gets enough floors above the surface to fit. -->
+  <!-- Contexte: Infobulle -->
+  <AB_AskFloorsTip>Affiche les réglages d'étages chaque fois que vous vous installez avec une caravane ou posez un vaisseau gravitationnel sur une nouvelle carte. Désactivé, les nouvelles cartes utilisent les étages par défaut de cette sauvegarde. Un vaisseau gravitationnel reçoit toujours assez d'étages au-dessus de la surface pour tenir.</AB_AskFloorsTip>
+
+  <!-- EN: Default floors for new maps in this save. Existing maps don't change. -->
+  <AB_GameFloorsNote>Étages par défaut des nouvelles cartes de cette sauvegarde. Les cartes existantes ne changent pas.</AB_GameFloorsNote>
+
+  <!-- EN: Above surface -->
+  <AB_LevelsAbove>Au-dessus de la surface</AB_LevelsAbove>
+
+  <!-- EN: Below surface -->
+  <AB_LevelsBelow>Sous la surface</AB_LevelsBelow>
+
+  <!-- EN: In orbit, only asteroids can have floors below the surface. -->
+  <AB_LevelsBelowOrbit>En orbite, seuls les astéroïdes peuvent avoir des étages sous la surface.</AB_LevelsBelowOrbit>
+
+  <!-- EN: Naturalistic mountain peaks on new sky levels -->
+  <AB_NaturalPeaks>Sommets naturels sur les nouveaux niveaux aériens</AB_NaturalPeaks>
+
+  <!-- EN: Mountain tops on newly generated sky levels come out as walkable highland plateaus: natural terrain with patches of soil and vegetation, rocky outcrops, and a cliff rim of solid rock whose depth wanders naturally. Off restores the classic fully solid peak. Existing sky levels are unchanged either way. -->
+  <!-- Contexte: Infobulle -->
+  <AB_NaturalPeaksTip>Les sommets des nouveaux niveaux aériens deviennent de hauts plateaux praticables : un terrain naturel avec des zones de terre et de végétation, des affleurements rocheux et un rebord de falaise en roche massive dont l'épaisseur varie naturellement. Désactivé, on retrouve le sommet classique entièrement plein. Les niveaux aériens existants ne changent dans aucun cas.</AB_NaturalPeaksTip>
+
+  <!-- EN: Meadow threshold: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AB_PeakMeadowCutoff>Seuil des prairies : {0}</AB_PeakMeadowCutoff>
+
+  <!-- EN: Meadow feature scale: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AB_PeakMeadowScale>Échelle des prairies : {0}</AB_PeakMeadowScale>
+
+  <!-- EN: Peak soil fraction: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AB_PeakSoilFraction>Part de terre au sommet : {0}</AB_PeakSoilFraction>
+
+  <!-- EN: Maximum terrace depth: {0} cells -->
+  <!-- Conserver tels quels : {0} -->
+  <AB_PeakTerraceMax>Profondeur maximale des terrasses : {0} cases</AB_PeakTerraceMax>
+
+  <!-- EN: Generation settings apply to NEW colonies only. Existing colonies keep the layout they were generated with. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <AB_SettingsGenerationNote>Les réglages de génération ne s'appliquent qu'aux NOUVELLES colonies. Les colonies existantes gardent la disposition avec laquelle elles ont été générées.</AB_SettingsGenerationNote>
+
+  <!-- EN: Sky level inherits surface biome -->
+  <AB_SkyBiomeInherit>Le niveau aérien reprend le biome de la surface</AB_SkyBiomeInherit>
+
+  <!-- EN: Newly created sky levels use the same biome as the surface map below, so plateau soil, greenery, tree regrowth, wild plant mix, and weather match the world around the mountain - including modded biomes, whose own fertile terrain and plants carry up to the peak. Applies when a sky level is first generated; existing sky levels keep the biome they were created with. Off restores the stark high-altitude look. -->
+  <!-- Contexte: Infobulle -->
+  <AB_SkyBiomeInheritTip>Les nouveaux niveaux aériens utilisent le même biome que la surface en dessous : la terre des plateaux, la verdure, la repousse des arbres, les plantes sauvages et la météo s'accordent au monde qui entoure la montagne, y compris avec les biomes de mods, dont les terrains fertiles et les plantes montent jusqu'au sommet. S'applique à la génération du niveau aérien ; les niveaux aériens existants gardent leur biome d'origine. Désactivé, on retrouve l'aspect dépouillé de haute altitude.</AB_SkyBiomeInheritTip>
+
+  <!-- EN: Sky band -->
+  <AB_SkyHeading>Bande aérienne</AB_SkyHeading>
+
+  <!-- EN: As above, so below: the '{0}' subsystem hit an error and shut itself down to protect your game. Other features keep running. You can re-arm it from the mod settings; details are in the log. -->
+  <!-- Conserver tels quels : {0} -->
+  <AB_SubsystemDown>As above, so below : le sous-système « {0} » a rencontré une erreur et s'est arrêté pour protéger votre partie. Les autres fonctions continuent. Vous pouvez le réarmer dans les options du mod ; les détails sont dans le journal.</AB_SubsystemDown>
+
+  <!-- EN: As above, so below: the '{0}' subsystem hit an error (likely cause: {1}) and shut itself down to protect your game. Other features keep running. You can re-arm it from the mod settings; details are in the log. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <AB_SubsystemDownBecause>As above, so below : le sous-système « {0} » a rencontré une erreur (cause probable : {1}) et s'est arrêté pour protéger votre partie. Les autres fonctions continuent. Vous pouvez le réarmer dans les options du mod ; les détails sont dans le journal.</AB_SubsystemDownBecause>
+
+  <!-- EN: Visuals -->
+  <AB_TabVisuals>Visuels</AB_TabVisuals>
+
+  <!-- EN: How looking down through a level at the ones beneath it is drawn. Purely visual and can be changed at any time; it does not affect generation, pathing or what your colonists can reach. -->
+  <AB_VisualsNote>La façon dont les niveaux inférieurs sont dessinés quand on les voit à travers un niveau. Purement visuel et modifiable à tout moment ; sans effet sur la génération, les déplacements ou ce que vos colons peuvent atteindre.</AB_VisualsNote>
+
+  <!-- EN: As Above, So Below cannot draw the floors below on this game build.\n\nRimWorld {0} ({1}) reported {2} renderer setup problem(s), including:\n{3}\n\nOpen-air cells will show nothing below them. If installed, Progress Renderer will use ordinary exports. Check the mod installation and game version. The full list is in the log. -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <AB_StackedCheckFailed>As Above, So Below ne peut pas dessiner les étages inférieurs avec cette version du jeu.\n\nRimWorld {0} ({1}) a signalé {2} problème(s) de préparation du rendu, dont :\n{3}\n\nLes cases à l'air libre n'afficheront rien en dessous. S'il est installé, Progress Renderer utilisera des exports ordinaires. Vérifiez l'installation du mod et la version du jeu. La liste complète est dans le journal.</AB_StackedCheckFailed>
+
+  <!-- EN: Darken lower levels -->
+  <AB_DepthDim>Assombrir les niveaux inférieurs</AB_DepthDim>
+
+  <!-- EN: A level below the one you are viewing is drawn slightly darker, and darker again for each further level down, so a deep column reads as depth instead of as flat levels stacked in a list. -->
+  <!-- Contexte: Infobulle -->
+  <AB_DepthDimTip>Un niveau situé sous celui que vous regardez est dessiné un peu plus sombre, et plus sombre encore à chaque niveau de plus vers le bas : une colonne profonde donne ainsi une impression de profondeur plutôt que de niveaux plats empilés.</AB_DepthDimTip>
+
+  <!-- EN: Brightness per level down: {0}   (three levels down: {1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <AB_DepthDimAmount>Luminosité par niveau vers le bas : {0}   (trois niveaux plus bas : {1})</AB_DepthDimAmount>
+
+  <!-- EN: Haze density {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AB_HazeBelow>Densité de la brume {0}</AB_HazeBelow>
+
+  <!-- EN: Pale blue atmospheric haze generator. Creates a pale sky blue visual effect that compounds and intensifies with each level below the current view, ranging from 0% to 60%. Purely aesthetic, adjustable at any time. -->
+  <!-- Contexte: Infobulle -->
+  <AB_HazeBelowTip>Générateur de brume atmosphérique bleu pâle. Crée un voile bleu ciel qui s'accumule et s'intensifie à chaque niveau sous la vue actuelle, de 0 % à 60 %. Purement esthétique, réglable à tout moment.</AB_HazeBelowTip>
+
+  <!-- EN: Colour drain {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AB_DrainBelow>Perte de couleur {0}</AB_DrainBelow>
+
+  <!-- EN: Highlight: Makes the viewed level stand out by desaturating levels below. At full strength, the level directly underneath turns grey. The further down, the more colour is drained. -->
+  <!-- Contexte: Infobulle -->
+  <AB_DrainBelowTip>Mise en valeur : fait ressortir le niveau affiché en désaturant les niveaux inférieurs. Au maximum, le niveau juste en dessous devient gris. Plus on descend, plus les couleurs s'effacent.</AB_DrainBelowTip>
+
+  <!-- EN: Outer walls visible -->
+  <AB_RoofEdges>Murs extérieurs visibles</AB_RoofEdges>
+
+  <!-- EN: Rooftop Wall Visibility Setting. Determines how outer walls of roofed buildings appear on their rooftops when viewed from above. Offers three options: 'Half wall' (default), 'Whole wall', and 'Off'. Half wall displays a strip of wall along each open side, deepest on the south, integrating with the floor above. Whole wall shows the full top of outer walls. Off presents a plain rooftop. A door in an outer wall creates a gap in the outline. Compatible with any wall type, including smoothed stone and modded walls. Visual only, impacting appearance not functionality. -->
+  <!-- Contexte: Infobulle -->
+  <AB_RoofEdgesTip>Visibilité des murs sur les toits-terrasses. Détermine comment les murs extérieurs des bâtiments couverts apparaissent sur leur toit vu d'en haut. Trois choix : « Demi-mur » (par défaut), « Mur entier » et « Désactivé ». Demi-mur affiche une bande de mur le long de chaque côté ouvert, plus épaisse au sud, qui s'intègre à l'étage supérieur. Mur entier montre tout le dessus des murs extérieurs. Désactivé affiche un toit nu. Une porte dans un mur extérieur laisse un vide dans le contour. Compatible avec tous les types de murs, y compris la pierre polie et les murs de mods. Visuel seulement : modifie l'apparence, pas le fonctionnement.</AB_RoofEdgesTip>
+
+  <!-- EN: Whole wall -->
+  <AB_RoofEdges_Full>Mur entier</AB_RoofEdges_Full>
+
+  <!-- EN: Half wall -->
+  <AB_RoofEdges_Half>Demi-mur</AB_RoofEdges_Half>
+
+  <!-- EN: Off -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <AB_RoofEdges_Off>Désactivé</AB_RoofEdges_Off>
+
+  <!-- EN: Rooftops match walls -->
+  <AB_RooftopTint>Toits assortis aux murs</AB_RooftopTint>
+
+  <!-- EN: Rooftop tinting adapts to underlying walls' colour. It visually aligns rooftops with their corresponding building facades for aesthetic consistency across a settlement's architecture. Painted roofs retain applied colours. Unwalled rooftops default to dark grey. This feature is purely cosmetic and has no impact on gameplay functions or structures. -->
+  <!-- Contexte: Infobulle -->
+  <AB_RooftopTintTip>La teinte des toits-terrasses s'adapte à la couleur des murs en dessous et les accorde aux façades de leur bâtiment, pour un ensemble harmonieux dans toute la colonie. Les toits peints gardent leur couleur. Les toits sans murs sont gris foncé par défaut. Purement cosmétique : aucun effet sur le fonctionnement du jeu ou des structures.</AB_RooftopTintTip>
+
+  <!-- EN: Edge line -->
+  <AB_EdgeOutline>Ligne de bord</AB_EdgeOutline>
+
+  <!-- EN: Edge line. A thin dark line drawn along unprotected upper level edges over open air. It clearly defines where each floor ends and helps orient users, particularly on rooftops extending beyond walls. Purely aesthetic, serving as a visual boundary marker in open areas lacking natural barriers like rock lips or high walls. -->
+  <!-- Contexte: Infobulle -->
+  <AB_EdgeOutlineTip>Ligne de bord. Une fine ligne sombre tracée le long des bords non protégés des niveaux supérieurs, au-dessus du vide. Elle montre clairement où finit chaque étage et aide à se repérer, surtout sur les toits qui dépassent des murs. Purement esthétique, elle sert de repère dans les zones ouvertes sans limite naturelle, comme un rebord de roche ou un haut mur.</AB_EdgeOutlineTip>
+
+  <!-- EN: Trees and buildings overhang edges above -->
+  <AB_CrownsOverEdges>Arbres et bâtiments débordent sur les étages</AB_CrownsOverEdges>
+
+  <!-- EN: Trees and buildings standing under an opening are drawn in full over the edge of each higher floor they reach. When off, they are cut off where the floor above begins. Visual only. -->
+  <!-- Contexte: Infobulle -->
+  <AB_CrownsOverEdgesTip>Les arbres et bâtiments situés sous une ouverture sont dessinés en entier par-dessus le bord de chaque étage supérieur qu'ils atteignent. Désactivé, ils sont coupés là où commence l'étage du dessus. Visuel seulement.</AB_CrownsOverEdgesTip>
+
+  <!-- EN: Cache lower floors -->
+  <AB_CacheLowerFloors>Mettre en cache les étages inférieurs</AB_CacheLowerFloors>
+
+  <!-- EN: Lower floors seen through an opening keep their prepared drawing from frame to frame instead of preparing it again every frame, which is faster. Turn this off if a lower floor ever shows something out of date. -->
+  <!-- Contexte: Infobulle -->
+  <AB_CacheLowerFloorsTip>Les étages inférieurs vus par une ouverture gardent leur dessin préparé d'une image à l'autre au lieu de le refaire à chaque image, ce qui est plus rapide. Désactivez si un étage inférieur affiche quelque chose de périmé.</AB_CacheLowerFloorsTip>
+
+  <!-- EN: Refresh cached lower floors every {0} s -->
+  <!-- Conserver tels quels : {0} -->
+  <AB_LowerFloorRefresh>Actualiser les étages inférieurs en cache toutes les {0} s</AB_LowerFloorRefresh>
+
+  <!-- EN: Refresh cached lower floors: never -->
+  <AB_LowerFloorRefreshNever>Actualiser les étages inférieurs en cache : jamais</AB_LowerFloorRefreshNever>
+
+  <!-- EN: No part of a cached lower floor is shown from a preparation older than this: parts in view are prepared again from scratch in turn, spread over this time, and a part that comes back into view after longer is prepared again as it appears. So a change the cache misses shows within this time (after changing this setting, within the new time). Shorter is more up to date and costs a little more each frame. Slide to the left end for never. -->
+  <!-- Contexte: Infobulle -->
+  <AB_LowerFloorRefreshTip>Aucune partie d'un étage inférieur en cache n'est affichée à partir d'une préparation plus ancienne que cette durée : les parties visibles sont refaites entièrement à tour de rôle, réparties sur cette durée, et une partie qui revient à l'écran après plus longtemps est refaite dès qu'elle apparaît. Un changement qui échappe au cache se voit donc dans ce délai (après une modification de ce réglage, dans le nouveau délai). Plus court : plus à jour, mais un peu plus coûteux à chaque image. Glissez tout à gauche pour jamais.</AB_LowerFloorRefreshTip>
+
+  <!-- EN: Stop zooming out at the edge of the level -->
+  <AB_ClampZoom>Arrêter le dézoom au bord du niveau</AB_ClampZoom>
+
+  <!-- EN: A level is a band of the map, not the whole of it, so once the view is as tall as the level there is nothing further out to see. Leave this on and the camera simply stops there. Turn it off if you use a camera mod that widens the zoom range and you would rather keep zooming out and see empty backdrop above and below the level. Either way the level next door never shows through. -->
+  <!-- Contexte: Infobulle -->
+  <AB_ClampZoomTip>Un niveau est une bande de la carte, pas la carte entière : une fois la vue aussi haute que le niveau, il n'y a plus rien à voir au-delà. Activé, la caméra s'arrête simplement là. Désactivez si vous utilisez un mod de caméra qui élargit le zoom et préférez continuer à dézoomer, avec un fond vide au-dessus et en dessous du niveau. Dans tous les cas, le niveau voisin ne transparaît jamais.</AB_ClampZoomTip>
+
+  <!-- EN: Hold the character still while looking at another level -->
+  <AB_PSFreezePeek>Immobiliser le personnage pendant que l'on regarde un autre niveau</AB_PSFreezePeek>
+
+  <!-- EN: Perspective Shift only. While you are playing as a character and you look at a level they are not standing on, the camera stays where you put it instead of being pulled back to them. Leave this on and your character holds position, and cannot move or shoot, until you come back to their level. Turn it off to keep walking around off-screen while you watch somewhere else. -->
+  <!-- Contexte: Infobulle -->
+  <AB_PSFreezePeekTip>Perspective Shift seulement. Quand vous incarnez un personnage et regardez un niveau où il ne se trouve pas, la caméra reste où vous l'avez mise au lieu de revenir vers lui. Activé, votre personnage reste sur place et ne peut ni se déplacer ni tirer jusqu'à votre retour à son niveau. Désactivez pour continuer à marcher hors de l'écran pendant que vous regardez ailleurs.</AB_PSFreezePeekTip>
+
+  <!-- EN: Show the whole stack in the opening cinematic -->
+  <AB_IOStackTour>Montrer tous les niveaux dans la cinématique d'ouverture</AB_IOStackTour>
+
+  <!-- EN: Immersive Opening only. Off, the opening plays out on your colony's level, exactly as that mod intends. On, it works its way down the column instead - a sentence or two on each level you can actually see, starting at the top and finishing on the colony. Levels below ground are skipped either way: they are solid rock until something digs into them, so there is nothing there to film yet. -->
+  <!-- Contexte: Infobulle -->
+  <AB_IOStackTourTip>Immersive Opening seulement. Désactivé, l'ouverture se joue au niveau de votre colonie, exactement comme ce mod le prévoit. Activé, elle descend la colonne : une phrase ou deux sur chaque niveau que vous pouvez réellement voir, du plus haut jusqu'à la colonie. Les niveaux souterrains sont toujours ignorés : ce n'est que de la roche massive tant que rien n'y a creusé, il n'y a donc encore rien à filmer.</AB_IOStackTourTip>
+
+  <!-- EN: Level Progress Renderer photographs -->
+  <AB_PRLevel>Niveau photographié par Progress Renderer</AB_PRLevel>
+
+  <!-- EN: A stacked colony has no single picture to take, so pick the level it points at. Every level at once would be too tall for the game to draw. -->
+  <AB_PRLevelNote>Une colonie à étages n'a pas une image unique à prendre : choisissez le niveau visé. Tous les niveaux à la fois seraient trop hauts pour que le jeu puisse les dessiner.</AB_PRLevelNote>
+
+  <!-- EN: On this colony that is level {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <AB_PRLevelNow>Pour cette colonie, c'est le niveau {0}.</AB_PRLevelNow>
+
+  <!-- EN: On this colony that is the surface. -->
+  <AB_PRLevelNowSurface>Pour cette colonie, c'est la surface.</AB_PRLevelNowSurface>
+
+  <!-- EN: The top level -->
+  <AB_PRLevelTopmost>Le niveau le plus haut</AB_PRLevelTopmost>
+
+  <!-- EN: The highest level this colony has. Open sky up there shows the surface below it, so this is usually an aerial view of the whole colony with any rooftops sitting on top of it. It is drawn through the depth shading, so it comes out slightly darker than looking at the surface directly. -->
+  <!-- Contexte: Infobulle -->
+  <AB_PRLevelTopmostTip>Le niveau le plus haut de cette colonie. À ciel ouvert, on y voit la surface en dessous : c'est donc en général une vue aérienne de toute la colonie, avec les toits-terrasses par-dessus. L'image passe par l'effet de profondeur et sort un peu plus sombre qu'en regardant directement la surface.</AB_PRLevelTopmostTip>
+
+  <!-- EN: The surface -->
+  <AB_PRLevelSurface>La surface</AB_PRLevelSurface>
+
+  <!-- EN: Ground level, whatever you have built above it. Anything on a higher level hides what is under it, the same as it does when you are looking at the surface yourself. -->
+  <!-- Contexte: Infobulle -->
+  <AB_PRLevelSurfaceTip>Le rez-de-chaussée, quoi que vous ayez construit au-dessus. Ce qui se trouve à un niveau supérieur cache ce qu'il y a dessous, comme lorsque vous regardez vous-même la surface.</AB_PRLevelSurfaceTip>
+
+  <!-- EN: Whichever level you are looking at -->
+  <AB_PRLevelViewed>Le niveau que vous regardez</AB_PRLevelViewed>
+
+  <!-- EN: Photographs the level on screen at the moment the picture is taken. Good for the manual screenshot key, poor for a timelapse: the hourly pictures will jump between levels depending on where you happened to be looking. -->
+  <!-- Contexte: Infobulle -->
+  <AB_PRLevelViewedTip>Photographie le niveau affiché au moment de la prise de vue. Pratique pour la touche de capture manuelle, mauvais pour un accéléré : les images horaires sauteront d'un niveau à l'autre selon l'endroit que vous regardiez.</AB_PRLevelViewedTip>
+
+  <!-- EN: Verbose logging -->
+  <!-- Auto (mémoire de traduction, autre mod : nuanki.adaptivestorageglobalsettings) : à relire -->
+  <AB_VerboseLogging>Journal détaillé</AB_VerboseLogging>
+
+  <!-- EN: Write detailed diagnostic messages to the log. Only useful when hunting a bug. -->
+  <!-- Contexte: Infobulle -->
+  <AB_VerboseLoggingTip>Écrit des messages de diagnostic détaillés dans le journal. Utile seulement pour traquer un bug.</AB_VerboseLoggingTip>
+
+  <!-- EN: Map edges -->
+  <AB_TabArrivals>Bords de carte</AB_TabArrivals>
+
+  <!-- EN: Where groups arrive and leave -->
+  <AB_EdgeModeHeading>Où les groupes arrivent et repartent</AB_EdgeModeHeading>
+
+  <!-- EN: All floors (default) -->
+  <AB_EdgeModeAll>Tous les étages (par défaut)</AB_EdgeModeAll>
+
+  <!-- EN: Every floor's outer edge is a map edge, including the rows where a floor meets the gap to the next one. Raiders, visitors, traders and animals can walk in on any floor's edge that has open, unroofed ground connected to your colony, and leaving pawns head for the nearest edge they can reach, taking stairs if they must. Underground floors behave like a mountain: rock roof keeps arrivals out unless you dig an open mouth to the edge. -->
+  <!-- Contexte: Infobulle -->
+  <AB_EdgeModeAllTip>Le bord extérieur de chaque étage est un bord de carte, y compris les rangées où un étage touche l'intervalle qui le sépare du suivant. Pillards, visiteurs, marchands et animaux peuvent entrer par le bord de n'importe quel étage qui a un sol dégagé, sans toit et relié à votre colonie ; ceux qui repartent vont vers le bord le plus proche, en prenant les escaliers s'il le faut. Les étages souterrains se comportent comme une montagne : le toit de roche empêche toute arrivée, sauf si vous creusez une ouverture jusqu'au bord.</AB_EdgeModeAllTip>
+
+  <!-- EN: Ground floor only -->
+  <AB_EdgeModeGround>Rez-de-chaussée seulement</AB_EdgeModeGround>
+
+  <!-- EN: Only the ground floor's edges are used for arriving and leaving. Pawns on other floors take the stairs to the ground floor to leave. A pawn on another floor with no stairs down or up to the ground floor has no way out. -->
+  <!-- Contexte: Infobulle -->
+  <AB_EdgeModeGroundTip>Seuls les bords du rez-de-chaussée servent aux arrivées et aux départs. Ceux qui se trouvent à un autre étage prennent les escaliers jusqu'au rez-de-chaussée pour partir. Sans escalier vers le rez-de-chaussée, ils n'ont aucune issue.</AB_EdgeModeGroundTip>
+
+  <!-- EN: Takes effect immediately, in the current game too. Arrivals still need open ground at the edge and a route to your colony, so a sealed or disconnected floor never hosts one. -->
+  <AB_EdgeModeNote>Prend effet immédiatement, y compris dans la partie en cours. Les arrivées exigent toujours un sol dégagé au bord et un trajet jusqu'à votre colonie : un étage fermé ou isolé n'en accueille jamais.</AB_EdgeModeNote>
+
+  <!-- EN: Random events and sky arrivals -->
+  <AB_RandomModeHeading>Événements aléatoires et arrivées du ciel</AB_RandomModeHeading>
+
+  <!-- EN: All floors (default) -->
+  <AB_RandomModeAll>Tous les étages (par défaut)</AB_RandomModeAll>
+
+  <!-- EN: Events that pick a random spot on the map pick a random floor first, then a spot on it. Visitors may gather, Gauranlen pods, ambrosia and boomshrooms sprout and wild animals fly in on any floor, including the one your colony lives on. Anima, polux and harbinger trees stay on the ground floor. Each event still checks its own needs (open sky, soil, light, a route), so a rock-roofed basement gets no trees and open air gets nothing. -->
+  <!-- Contexte: Infobulle -->
+  <AB_RandomModeAllTip>Les événements qui choisissent un endroit au hasard sur la carte tirent d'abord un étage, puis un endroit de cet étage. Les visiteurs peuvent se rassembler, les cosses de Gauranlen, l'ambroisie et les champlosions pousser et les animaux sauvages arriver en volant à n'importe quel étage, y compris celui où vit votre colonie. Les arbres anima, polux et hérauts restent au rez-de-chaussée. Chaque événement garde ses propres exigences (ciel ouvert, terre, lumière, trajet) : un sous-sol sous la roche ne reçoit pas d'arbres et le vide ne reçoit rien.</AB_RandomModeAllTip>
+
+  <!-- EN: Ground floor only -->
+  <AB_RandomModeGround>Rez-de-chaussée seulement</AB_RandomModeGround>
+
+  <!-- EN: Random spots are always on the ground floor, as in earlier versions. -->
+  <!-- Contexte: Infobulle -->
+  <AB_RandomModeGroundTip>Les endroits tirés au hasard sont toujours au rez-de-chaussée, comme dans les versions précédentes.</AB_RandomModeGroundTip>
+
+  <!-- EN: Takes effect immediately, in the current game too. Map generation always uses the ground floor. Deep scanner finds are never above the ground floor. -->
+  <AB_RandomModeNote>Prend effet immédiatement, y compris dans la partie en cours. La génération de carte utilise toujours le rez-de-chaussée. Les découvertes du scanner géologique ne sont jamais au-dessus du rez-de-chaussée.</AB_RandomModeNote>
+
+  <!-- EN: a floor above is in the way -->
+  <AB_ShuttleBlockedAbove>un étage supérieur gêne</AB_ShuttleBlockedAbove>
+
+  <!-- EN: nothing falling from the sky can land here -->
+  <AB_ShuttleNoLanding>rien de ce qui tombe du ciel ne peut atterrir ici</AB_ShuttleNoLanding>
+
+  <!-- EN: Subsystem health -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AB_GuardHealthTitle>État des sous-systèmes</AB_GuardHealthTitle>
+
+  <!-- EN: Each subsystem shuts itself down if it hits an error, so one fault cannot break the rest of the mod or your game. Tripped switches reset when a game is loaded or started. Re-arming gives the subsystem another chance; if the fault is still there it will trip again with a fresh report. -->
+  <AB_GuardHealthNote>Chaque sous-système s'arrête de lui-même s'il rencontre une erreur, afin qu'une panne ne puisse pas casser le reste du mod ni votre partie. Les disjoncteurs déclenchés se réinitialisent au chargement ou au début d'une partie. Réarmer donne une nouvelle chance au sous-système ; si la panne persiste, il se déclenchera de nouveau avec un nouveau rapport.</AB_GuardHealthNote>
+
+  <!-- EN: running -->
+  <AB_GuardRunning>en marche</AB_GuardRunning>
+
+  <!-- EN: shut down after an error -->
+  <AB_GuardTrippedUnknown>arrêté après une erreur</AB_GuardTrippedUnknown>
+
+  <!-- EN: likely cause: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AB_GuardCulprit>cause probable : {0}</AB_GuardCulprit>
+
+  <!-- EN: Re-arm -->
+  <AB_GuardReArm>Réarmer</AB_GuardReArm>
+
+  <!-- EN: On a different level. Switch to that level to give orders there. -->
+  <AB_WrongLevel>À un autre niveau. Passez à ce niveau pour y donner des ordres.</AB_WrongLevel>
+
+  <!-- EN: This colony has no levels -->
+  <AB_NotBandedHere>Cette colonie n'a pas de niveaux</AB_NotBandedHere>
+
+  <!-- EN: No level above this one -->
+  <AB_NoLevelAbove>Aucun niveau au-dessus de celui-ci</AB_NoLevelAbove>
+
+  <!-- EN: No level below this one -->
+  <AB_NoLevelBelow>Aucun niveau en dessous de celui-ci</AB_NoLevelBelow>
+
+  <!-- EN: This map has no levels; vertical links have nothing to connect. -->
+  <AB_StairsNoBands>Cette carte n'a pas de niveaux ; les liaisons verticales n'ont rien à relier.</AB_StairsNoBands>
+
+  <!-- EN: View level {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AB_ViewLevel>Voir le niveau {0}</AB_ViewLevel>
+
+  <!-- EN: Jump the camera to this link's other end on level {0} and select it. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <AB_ViewLevelDesc>Déplace la caméra à l'autre extrémité de cette liaison, au niveau {0}, et la sélectionne.</AB_ViewLevelDesc>
+
+  <!-- EN: No level in that direction; this link connects nothing. -->
+  <AB_StairsNoLevel>Aucun niveau dans cette direction ; cette liaison ne relie rien.</AB_StairsNoLevel>
+
+  <!-- EN: Transit animations -->
+  <AB_TransitAnim>Animations de passage</AB_TransitAnim>
+
+  <!-- EN: Pawns take a moment to cross between levels instead of blinking across. They walk into the stairwell and sink out of sight, then climb out of the matching stairwell on the far level, facing the way they are travelling. Stairs take about 1.3 seconds, a grand staircase 1.5, a ladder 1.9, and an elevator longer the further it rides. Off: the instant hop, with no clip and no delay. -->
+  <!-- Contexte: Infobulle -->
+  <AB_TransitAnimTip>Les colons mettent un instant à passer d'un niveau à l'autre au lieu de s'y téléporter. Ils entrent dans la cage d'escalier et disparaissent en descendant, puis ressortent de la cage correspondante à l'autre niveau, tournés dans le sens de leur trajet. Un escalier prend environ 1,3 seconde, un grand escalier 1,5, une échelle 1,9 et un ascenseur d'autant plus que le trajet est long. Désactivé : passage instantané, sans animation ni délai.</AB_TransitAnimTip>
+
+  <!-- EN: {0} mountain top -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AB_MountainTopRockLabel>sommet de montagne ({0})</AB_MountainTopRockLabel>
+
+  <!-- EN: The unbroken {0} top of the mountain mass below. Nothing grows up here, but floors can be laid over it. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <AB_MountainTopRockDesc>Le sommet intact ({0}) de la montagne située en dessous. Rien ne pousse ici, mais on peut y poser des sols.</AB_MountainTopRockDesc>
+
+  <!-- EN: thin {0} rooftop -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AB_ThinRockRooftopRockLabel>toit-terrasse fin ({0})</AB_ThinRockRooftopRockLabel>
+
+  <!-- EN: The bare {0} top of a thin rock roof on the level below. Sturdy enough to walk on and build on. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <AB_ThinRockRooftopRockDesc>Le dessus nu ({0}) d'un toit de roche fine du niveau inférieur. Assez solide pour y marcher et y construire.</AB_ThinRockRooftopRockDesc>
+
+</LanguageData>
