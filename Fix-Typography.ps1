@@ -76,6 +76,7 @@ function Fix-Text([string]$text) {
     $s = [regex]::Replace($s, '(?<=[^\s!?;:])[   ]*(?=[;!?])', $nb)          # word; word! word? (first of a run)
     $s = [regex]::Replace($s, '(?<=[^\s\d!?;:])[   ]*:(?!//)(?!:)(?!\d\d)', ($nb + ':'))  # word: -> word :  (10:30 and {0}:00 untouched)
     $s = [regex]::Replace($s, '(?<=\d)[  ]+:', ($nb + ':'))                      # "3 :" keeps its space, as nbsp
+    $s = [regex]::Replace($s, ('(?<=' + $mark + ')[ ' + $nb + [char]0x202F + ']+:(?=\d\d(?!\d))'), ':')   # "{0} :00" -> "{0}:00" (hours)
     # 4. Non-breaking space before % after a number or a symbol ("25%", "{0}%" -> "25 %", "{0} %"); not "%%", "%s".
     $s = [regex]::Replace($s, ('(?<=[\d' + $mark + '])[ ' + [char]0x202F + ']*%(?![\w%])'), ($nb + '%'))
     return (Restore $s $tokens)
