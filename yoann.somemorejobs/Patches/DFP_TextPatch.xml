@@ -8,6 +8,11 @@
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;Yoann.SomeMoreJobs&quot;]//li[normalize-space(label)=&quot;priorityInType:&quot;]/label</xpath>
+    <value><label>{{DFP_TP_3a6a4c_12bb7337e9}}</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
     <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;Yoann.SomeMoreJobs&quot;]//li[normalize-space(label)=&quot;Default&quot;]/label</xpath>
     <value><label>{{DFP_TP_3a6a4c_f98587f790}}</label></value>
   </Operation>

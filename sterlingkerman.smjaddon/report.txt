@@ -1,6 +1,6 @@
 ﻿Mod : Some more jobs Compatibility Add-On [sterlingkerman.smjaddon]  — version jeu 1.7
 Entrées defs : 0, Keyed : 0
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Keyz' Allow Utilities, Vanilla Genetics Expanded, Vanilla Books Expanded, Achtung!
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Keyz' Allow Utilities, Quarry, Vanilla Genetics Expanded, Misc. Training, Vanilla Books Expanded, [FSF] Complex Jobs, Achtung!
 Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
 Note : Defs du mod : 0 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
@@ -8,6 +8,27 @@ Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  [FSF] Complex Jobs/1135_FSFRearming_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Hauling"] ]
+  [FSF] Complex Jobs/1290_FSFSurgeon_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Doctor"] ]
+  [FSF] Complex Jobs/1295_FSFNurse_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Doctor"] ]
+  [FSF] Complex Jobs/295_FSFHauling_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Hauling"] ]
+  [FSF] Complex Jobs/320_FSFCremating_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Hauling"] ]
+  [FSF] Complex Jobs/325_FSFTransport_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Hauling"] ]
+  [FSF] Complex Jobs/405_FSFStoneCut_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Crafting"] ]
+  [FSF] Complex Jobs/410_FSFSmelt_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Crafting"] ]
+  [FSF] Complex Jobs/415_FSFProduction_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Hauling"] ]
+  [FSF] Complex Jobs/425_FSFRefining_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Crafting"] ]
+  [FSF] Complex Jobs/465_FSFFabrication_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Smithing"] ]
+  [FSF] Complex Jobs/470_FSFMachining_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Smithing"] ]
+  [FSF] Complex Jobs/500_FSFDrugs_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Crafting"] ]
+  [FSF] Complex Jobs/595_FSFDrilling_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Mining"] ]
+  [FSF] Complex Jobs/705_FSFHarvesting_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="PlantCutting"] ]
+  [FSF] Complex Jobs/905_FSFDeconstruct_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Construction"] ]
+  [FSF] Complex Jobs/910_FSFRepair_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Construction"] ]
+  [FSF] Complex Jobs/95_FSFScan_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Research"] ]
+  [FSF] Complex Jobs/995_FSFButcher_FSF.xml: XmlExtensions.PatchOperationSafeAddOrReplace  xpath=/Defs/ThingDef/race [mechEnabledWorkTypes/li [text()="Cooking"] ]
 
 == Types de def introuvables (DLL absente ?) ==
   XmlExtensions.SettingsMenuDef (mod yoann.somemorejobs) : type introuvable, repli sur les champs usuels

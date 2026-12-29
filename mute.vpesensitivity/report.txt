@@ -1,5 +1,5 @@
 ﻿Mod : Psychic Sensitivity Affects More (VPE) [mute.vpesensitivity]  — version jeu 1.7
-Entrées defs : 0, Keyed : 22
+Entrées defs : 0, Keyed : 29
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Psycasts Expanded
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 10
 Note :   touché : Alpha Animals [sarg.alphaanimals] (35 def(s), xpath : AAVPE_VenomSpit)
@@ -13,12 +13,12 @@ Note :   touché : VPE - Fleshshaper [vpe.fleshshaper.sentinel] (15 def(s), xpat
 Note :   touché : VPE - Voidweaver [vpe.voidweaver.sentinel] (15 def(s), xpath : VPE_VoidmassSTNL)
 Note :   touché : VPE - Deadlife [vpe.deadlife.sentinel] (14 def(s), xpath : VPE_DeadlifesacksSTNL)
 Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
-Note : Defs du mod : 22 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Defs du mod : 29 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
 Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
 Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Aucun dossier Languages/English/Keyed dans le mod.
-Note : Menus XML Extensions (clés Keyed, sans index de liste) : 22 textes en 22 clés Keyed (DFP_XmlExtensionsMenu.xml), dont 12 sous la clé tKey déjà posée par le mod, et 10 opérations de patch (Patches\DFP_XmlExtensionsMenu_tKeys.xml)
+Note : Menus XML Extensions (clés Keyed, sans index de liste) : 29 textes en 29 clés Keyed (DFP_XmlExtensionsMenu.xml), dont 19 sous la clé tKey déjà posée par le mod, et 10 opérations de patch (Patches\DFP_XmlExtensionsMenu_tKeys.xml)
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -36,7 +36,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
       54  SettingContainer.tKey
       51  SettingContainer.key
       51  KeyedSettingContainer.defaultValue
-      21  SettingContainer.label
        3  SettingsMenuDef.modId
        3  SettingsMenuDef.tKey
 

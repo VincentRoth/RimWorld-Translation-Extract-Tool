@@ -28,6 +28,11 @@
   </Operation>
   <Operation Class="PatchOperationAdd">
     <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;Yoann.SomeMoreJobs&quot;]/descendant-or-self::*[normalize-space(label)=&quot;naturalPriority:&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_c6cef7_d9c1f9c32b</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
     <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;Yoann.SomeMoreJobs&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Patient&quot;][not(tKey)]</xpath>
     <value><tKey>DFP_XE_c6cef7_de5c57ff72</tKey></value>
   </Operation>
@@ -58,6 +63,11 @@
   </Operation>
   <Operation Class="PatchOperationAdd">
     <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;Yoann.SomeMoreJobs&quot;]/descendant-or-self::*[normalize-space(text)=&quot;description:&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_c6cef7_4e767418be</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
     <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;Yoann.SomeMoreJobs&quot;]/descendant-or-self::*[normalize-space(text)=&quot;Doctor1&quot;][not(tKey)]</xpath>
     <value><tKey>DFP_XE_c6cef7_8243197ed0</tKey></value>
   </Operation>
@@ -70,6 +80,26 @@
     <success>Always</success>
     <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;Yoann.SomeMoreJobs&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;If false, don&apos;t assign any WorkGiver to this workType.&quot;][not(tKeyTip)]</xpath>
     <value><tKeyTip>DFP_XE_c6cef7_e97dd3c1ba</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;Yoann.SomeMoreJobs&quot;]/descendant-or-self::*[normalize-space(label)=&quot;labelShort:&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_c6cef7_b1c3bea6e9</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;Yoann.SomeMoreJobs&quot;]/descendant-or-self::*[normalize-space(label)=&quot;pawnLabel:&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_c6cef7_404f8e8479</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;Yoann.SomeMoreJobs&quot;]/descendant-or-self::*[normalize-space(label)=&quot;gerundLabel:&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_c6cef7_df5f0d8d06</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;Yoann.SomeMoreJobs&quot;]/descendant-or-self::*[normalize-space(label)=&quot;verb:&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_c6cef7_f2300a6c0f</tKey></value>
   </Operation>
   <Operation Class="PatchOperationAdd">
     <success>Always</success>
@@ -95,6 +125,11 @@
     <success>Always</success>
     <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;Yoann.SomeMoreJobs&quot;]/descendant-or-self::*[normalize-space(text)=&quot;DoctorTendEmergency&quot;][not(tKey)]</xpath>
     <value><tKey>DFP_XE_c6cef7_487b073d28</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;Yoann.SomeMoreJobs&quot;]/descendant-or-self::*[normalize-space(label)=&quot;priorityInType:&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_c6cef7_549106cfdb</tKey></value>
   </Operation>
   <Operation Class="PatchOperationAdd">
     <success>Always</success>
@@ -1380,6 +1415,11 @@
     <success>Always</success>
     <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;Yoann.SomeMoreJobs&quot;]/descendant-or-self::*[normalize-space(text)=&quot;TreesChop&quot;][not(tKey)]</xpath>
     <value><tKey>DFP_XE_c6cef7_037f6d3adb</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;Yoann.SomeMoreJobs&quot;]/descendant-or-self::*[normalize-space(text)=&quot;Shoo!&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_c6cef7_ec89eeacca</tKey></value>
   </Operation>
   <Operation Class="PatchOperationAdd">
     <success>Always</success>

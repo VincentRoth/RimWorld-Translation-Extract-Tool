@@ -63,63 +63,63 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [subject_primary] [writingQualityAdjective] [bookType] [exploresAncientTechOn] [writingQualitySentence] [maybe_date] [greater_than] [excellentDesc] [excellentExtra] [less_than] [decentDesc] [decentExtra] [awfulDesc] [awfulExtra] [date_form] -->
   <DankPyon_AncientLore_Description.rulePack.rulesStrings>
-    <li>subject->[subject_primary]</li>
-    <li>desc->[bookType] [writingQualityAdjective] qui [exploresAncientTechOn] [subject_primary]. [writingQualitySentence]. [maybe_date]</li>
-    <li>exploresAncientTechOn->explore les technologies anciennes concernant</li>
-    <li>exploresAncientTechOn->dévoile les secrets des technologies anciennes sur</li>
-    <li>exploresAncientTechOn->plonge dans les mystères de la technologie ancienne concernant</li>
-    <li>exploresAncientTechOn->révèle les avancées des technologies anciennes concernant</li>
-    <li>exploresAncientTechOn->éclaire l'usage des technologies anciennes concernant</li>
-    <li>exploresAncientTechOn->donne un aperçu des technologies anciennes concernant</li>
-    <li>writingQualityAdjective(quality==6)->remarquablement documenté</li>
-    <li>writingQualityAdjective(quality==5)->perspicace et complet</li>
-    <li>writingQualityAdjective(quality==4)->stimulant et bien formulé</li>
-    <li>writingQualityAdjective(quality==3)->soigné</li>
-    <li>writingQualityAdjective(quality==2)->ordinaire</li>
-    <li>writingQualityAdjective(quality==1)->mal structuré</li>
-    <li>writingQualityAdjective(quality==0)->incohérent</li>
-    <li>writingQualitySentence(quality[greater_than]4)->C'est [excellentDesc][excellentExtra]</li>
-    <li>writingQualitySentence(quality[less_than]5,quality[greater_than]1)->C'est [decentDesc][decentExtra]</li>
-    <li>writingQualitySentence(quality[less_than]2)->C'est [awfulDesc][awfulExtra]</li>
-    <li>excellentDesc->une exploration profonde des technologies anciennes</li>
-    <li>excellentDesc->un voyage captivant à travers le savoir ancien</li>
-    <li>excellentDesc->une étude très pénétrante des mystères des inventions anciennes</li>
-    <li>excellentDesc->une mine de savoir sur les avancées technologiques des civilisations anciennes</li>
-    <li>excellentDesc->une œuvre intrigante et énigmatique, qui porte un regard neuf sur les machines anciennes</li>
-    <li>excellentDesc->un aperçu fascinant des avancées technologiques du passé</li>
-    <li>excellentDesc->un trésor de secrets anciens qui révèle des merveilles technologiques oubliées</li>
-    <li>excellentExtra->, dont chaque passage résonne d'un savoir intemporel</li>
-    <li>excellentExtra->, qui captive par la profondeur et la complexité de ses analyses</li>
-    <li>excellentExtra->, dont les idées bousculent la vision habituelle des technologies anciennes</li>
-    <li>excellentExtra->, qui transporte ses lecteurs dans les temps anciens par ses descriptions saisissantes</li>
-    <li>decentDesc->un recueil correct de textes anciens sur la technologie</li>
-    <li>decentDesc->un ouvrage intéressant et instructif sur l'ingénierie ancienne</li>
-    <li>decentDesc->un ouvrage centré sur un aspect précis de l'innovation technologique ancienne</li>
-    <li>decentDesc->un regard intrigant sur les avancées technologiques anciennes</li>
-    <li>decentDesc->un aperçu des croyances des peuples anciens sur la technologie</li>
-    <li>decentDesc->une ressource précieuse pour comprendre les traditions technologiques anciennes</li>
-    <li>decentExtra->, même si la présentation manque de cohérence</li>
-    <li>decentExtra->, desservi par une structure fragmentée</li>
-    <li>decentExtra->, même si une analyse plus détaillée serait bienvenue</li>
-    <li>decentExtra->, au style un peu sec, mais aux informations tout de même précieuses</li>
-    <li>awfulDesc->un texte très mal écrit, qui ne rend pas justice aux technologies anciennes</li>
-    <li>awfulDesc->un texte sans profondeur ni clarté, où les concepts anciens sont difficiles à déchiffrer</li>
-    <li>awfulDesc->un texte difficile à suivre, plein d'erreurs et de conjectures sur les technologies anciennes</li>
-    <li>awfulDesc->un récit sans cohérence, embourbé dans des détails sans intérêt sur les machines anciennes</li>
-    <li>awfulDesc->un texte où la spéculation l'emporte sur les faits</li>
-    <li>awfulDesc->un texte bizarre et pourtant sans originalité</li>
-    <li>awfulExtra->, et l'écriture frise l'incohérence</li>
-    <li>awfulExtra->, et le raisonnement est extrêmement difficile à suivre</li>
-    <li>awfulExtra->, et l'ensemble n'a ni thème ni sens</li>
-    <li>awfulExtra->, et on n'y trouve aucune idée intéressante</li>
-    <li>awfulExtra->, et chaque chapitre est sec et ennuyeux</li>
-    <li>awfulExtra->, et aucun thème ne s'en dégage</li>
-    <li>maybe_date->Ce tome ancien remonte à [date_form]</li>
-    <li>date_form->une époque oubliée.</li>
-    <li>bookType->Texte ancien</li>
-    <li>bookType->Manuscrit</li>
-    <li>bookType->Écrit gravé</li>
-    <li>bookType->Codex</li>
+    <li>subject-&gt;[subject_primary]</li>
+    <li>desc-&gt;[bookType] [writingQualityAdjective] qui [exploresAncientTechOn] [subject_primary]. [writingQualitySentence]. [maybe_date]</li>
+    <li>exploresAncientTechOn-&gt;explore les technologies anciennes concernant</li>
+    <li>exploresAncientTechOn-&gt;dévoile les secrets des technologies anciennes sur</li>
+    <li>exploresAncientTechOn-&gt;plonge dans les mystères de la technologie ancienne concernant</li>
+    <li>exploresAncientTechOn-&gt;révèle les avancées des technologies anciennes concernant</li>
+    <li>exploresAncientTechOn-&gt;éclaire l'usage des technologies anciennes concernant</li>
+    <li>exploresAncientTechOn-&gt;donne un aperçu des technologies anciennes concernant</li>
+    <li>writingQualityAdjective(quality==6)-&gt;remarquablement documenté</li>
+    <li>writingQualityAdjective(quality==5)-&gt;perspicace et complet</li>
+    <li>writingQualityAdjective(quality==4)-&gt;stimulant et bien formulé</li>
+    <li>writingQualityAdjective(quality==3)-&gt;soigné</li>
+    <li>writingQualityAdjective(quality==2)-&gt;ordinaire</li>
+    <li>writingQualityAdjective(quality==1)-&gt;mal structuré</li>
+    <li>writingQualityAdjective(quality==0)-&gt;incohérent</li>
+    <li>writingQualitySentence(quality[greater_than]4)-&gt;C'est [excellentDesc][excellentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]5,quality[greater_than]1)-&gt;C'est [decentDesc][decentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]2)-&gt;C'est [awfulDesc][awfulExtra]</li>
+    <li>excellentDesc-&gt;une exploration profonde des technologies anciennes</li>
+    <li>excellentDesc-&gt;un voyage captivant à travers le savoir ancien</li>
+    <li>excellentDesc-&gt;une étude très pénétrante des mystères des inventions anciennes</li>
+    <li>excellentDesc-&gt;une mine de savoir sur les avancées technologiques des civilisations anciennes</li>
+    <li>excellentDesc-&gt;une œuvre intrigante et énigmatique, qui porte un regard neuf sur les machines anciennes</li>
+    <li>excellentDesc-&gt;un aperçu fascinant des avancées technologiques du passé</li>
+    <li>excellentDesc-&gt;un trésor de secrets anciens qui révèle des merveilles technologiques oubliées</li>
+    <li>excellentExtra-&gt;, dont chaque passage résonne d'un savoir intemporel</li>
+    <li>excellentExtra-&gt;, qui captive par la profondeur et la complexité de ses analyses</li>
+    <li>excellentExtra-&gt;, dont les idées bousculent la vision habituelle des technologies anciennes</li>
+    <li>excellentExtra-&gt;, qui transporte ses lecteurs dans les temps anciens par ses descriptions saisissantes</li>
+    <li>decentDesc-&gt;un recueil correct de textes anciens sur la technologie</li>
+    <li>decentDesc-&gt;un ouvrage intéressant et instructif sur l'ingénierie ancienne</li>
+    <li>decentDesc-&gt;un ouvrage centré sur un aspect précis de l'innovation technologique ancienne</li>
+    <li>decentDesc-&gt;un regard intrigant sur les avancées technologiques anciennes</li>
+    <li>decentDesc-&gt;un aperçu des croyances des peuples anciens sur la technologie</li>
+    <li>decentDesc-&gt;une ressource précieuse pour comprendre les traditions technologiques anciennes</li>
+    <li>decentExtra-&gt;, même si la présentation manque de cohérence</li>
+    <li>decentExtra-&gt;, desservi par une structure fragmentée</li>
+    <li>decentExtra-&gt;, même si une analyse plus détaillée serait bienvenue</li>
+    <li>decentExtra-&gt;, au style un peu sec, mais aux informations tout de même précieuses</li>
+    <li>awfulDesc-&gt;un texte très mal écrit, qui ne rend pas justice aux technologies anciennes</li>
+    <li>awfulDesc-&gt;un texte sans profondeur ni clarté, où les concepts anciens sont difficiles à déchiffrer</li>
+    <li>awfulDesc-&gt;un texte difficile à suivre, plein d'erreurs et de conjectures sur les technologies anciennes</li>
+    <li>awfulDesc-&gt;un récit sans cohérence, embourbé dans des détails sans intérêt sur les machines anciennes</li>
+    <li>awfulDesc-&gt;un texte où la spéculation l'emporte sur les faits</li>
+    <li>awfulDesc-&gt;un texte bizarre et pourtant sans originalité</li>
+    <li>awfulExtra-&gt;, et l'écriture frise l'incohérence</li>
+    <li>awfulExtra-&gt;, et le raisonnement est extrêmement difficile à suivre</li>
+    <li>awfulExtra-&gt;, et l'ensemble n'a ni thème ni sens</li>
+    <li>awfulExtra-&gt;, et on n'y trouve aucune idée intéressante</li>
+    <li>awfulExtra-&gt;, et chaque chapitre est sec et ennuyeux</li>
+    <li>awfulExtra-&gt;, et aucun thème ne s'en dégage</li>
+    <li>maybe_date-&gt;Ce tome ancien remonte à [date_form]</li>
+    <li>date_form-&gt;une époque oubliée.</li>
+    <li>bookType-&gt;Texte ancien</li>
+    <li>bookType-&gt;Manuscrit</li>
+    <li>bookType-&gt;Écrit gravé</li>
+    <li>bookType-&gt;Codex</li>
   </DankPyon_AncientLore_Description.rulePack.rulesStrings>
 
 </LanguageData>

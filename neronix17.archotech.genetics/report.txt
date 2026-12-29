@@ -1,12 +1,12 @@
 ﻿Mod : Archotech Genetics [neronix17.archotech.genetics]  — version jeu 1.7
-Entrées defs : 63, Keyed : 5
-Note : Defs du mod : 63 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Entrées defs : 65, Keyed : 5
+Note : Defs du mod : 65 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-    49  GeneDef
-     6  HediffDef
+    50  GeneDef
+     7  HediffDef
      4  ThingDef
      3  XenotypeDef
      1  IncidentDef
@@ -16,6 +16,4 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 
 == Champs texte non marqués ignorés (top 40) ==
       24  GeneDef.exclusionTags
-       2  DefModExt_GeneRegeneration.growthText
        2  GeneExtension.customBloodIcon
-       2  DefModExt_AutoHealProps.growthText

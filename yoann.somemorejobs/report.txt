@@ -1,5 +1,5 @@
 ﻿Mod : Some more jobs [yoann.somemorejobs]  — version jeu 1.7
-Entrées defs : 60, Keyed : 231
+Entrées defs : 60, Keyed : 240
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : XML Extensions, Categorized Cleaning - Combo, Mark For Destruction
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 7
 Note :   touché : Vanilla Recycling Expanded [vanillaexpanded.recycling] (2 def(s), xpath : VRecyclingE_HaulToCompactor)
@@ -10,25 +10,25 @@ Note :   touché : Mechanitor Encounters [makinglovetomy.warqueenmechwife.allnig
 Note :   touché : [DR] Mechanitor: Resonance [mjcg.mechresonance] (1 def(s), xpath : MR_HaulApocritonCorpse)
 Note :   touché : Mechanitor Resonance: Universal Mech Analysis [lzzd.mechresonance.universalanalysis] (1 def(s), xpath : MRP_HaulAnalyzerIngredients)
 Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
-Note : Defs du mod : 1110 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 2
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 1056 entrées en plus du mod seul
+Note : Defs du mod : 1496 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 2
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 1442 entrées en plus du mod seul
 Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 1
 Note : Variante « avec XML Extensions (imranfish.xmlextensions) » : 1 clés au texte différent, 0 propres à cette variante -> Variantes\imranfish.xmlextensions
 Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
 Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Aucun dossier Languages/English/Keyed dans le mod.
-Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 58 clés defs + 0 Keyed. Couverture des textes extraits : 49/1115 (4 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 1066.
-Note : Éléments de liste sans handle ajoutés par patch, textes plus profonds non convertis (index instable) : 100 (ex. Yoann.SomeMoreJobs.settings.3.tabs.4.settings.2.leftCol.0.text)
-Note : Éléments de liste sans handle ajoutés par patch (index variable selon les mods) : 2 textes en 2 clés Keyed (DFP_TextPatch.xml), 2 opérations de patch par texte anglais (Patches\DFP_TextPatch.xml)
+Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 58 clés defs + 0 Keyed. Couverture des textes extraits : 49/1501 (3 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 1452.
+Note : Éléments de liste sans handle ajoutés par patch, textes plus profonds non convertis (index instable) : 119 (ex. Yoann.SomeMoreJobs.settings.3.tabs.4.settings.2.leftCol.0.text)
+Note : Éléments de liste sans handle ajoutés par patch (index variable selon les mods) : 3 textes en 3 clés Keyed (DFP_TextPatch.xml), 3 opérations de patch par texte anglais (Patches\DFP_TextPatch.xml)
 Note : defName contenant un point, texte impossible à traduire par DefInjected, non extrait : 67 XmlExtensions.SettingsMenuDef (ex. Yoann.SomeMoreJobs.settings.3.tabs.2.settings.0.rightCol.1.defaultValue)
-Note : Menus XML Extensions (clés Keyed, sans index de liste) : 986 textes en 229 clés Keyed (DFP_XmlExtensionsMenu.xml), dont 0 sous la clé tKey déjà posée par le mod, et 279 opérations de patch (Patches\DFP_XmlExtensionsMenu_tKeys.xml)
+Note : Menus XML Extensions (clés Keyed, sans index de liste) : 1371 textes en 237 clés Keyed (DFP_XmlExtensionsMenu.xml), dont 0 sous la clé tKey déjà posée par le mod, et 287 opérations de patch (Patches\DFP_XmlExtensionsMenu_tKeys.xml)
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
     60  WorkTypeDef
 
 == Traduction déjà fournie par le mod ==
-  Le mod embarque déjà une traduction (French) : 58 clés defs + 0 Keyed. Couverture des textes extraits : 49/1115 (4 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 1066.
+  Le mod embarque déjà une traduction (French) : 58 clés defs + 0 Keyed. Couverture des textes extraits : 49/1501 (3 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 1452.
   Anciennes clés indexées dans la traduction du mod : 0 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
   Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 9
     ~ SMJ_ClearSnow.label
@@ -40,8 +40,8 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     ~ SMJ_Refueling.label
     ~ SMJ_Surgeon.label
     ~ SMJ_Tame.label
-  Entrées extraites sans traduction dans le mod : 1066 defs, 0 Keyed
-     1055  XmlExtensions.SettingsMenuDef  ex: Yoann.SomeMoreJobs.label
+  Entrées extraites sans traduction dans le mod : 1452 defs, 0 Keyed
+     1441  XmlExtensions.SettingsMenuDef  ex: Yoann.SomeMoreJobs.label
        11  WorkTypeDef  ex: SMJ_Pruning.labelShort
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
@@ -61,13 +61,11 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     1208  SettingContainer.key
     1178  RadioButton.value
     1058  KeyedSettingContainer.defaultValue
-     666  SettingContainer.label
      238  SetSetting.key
      236  SetSetting.value
-     114  Text.text
+       8  Text.text
        2  SettingsMenuDef.modId
 
 == Avertissements ==
   ParentName introuvable : Base12x64mmChargedBullet (def ThingDef/APM_CE_Bullet_MaulBlaster)
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/SEX_MakeshiftHeavyHumanChargedTurret)
-  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\XmlExtensions.SettingsMenuDef\Settings.xml

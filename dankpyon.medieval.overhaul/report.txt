@@ -1,6 +1,6 @@
 ﻿Mod : Medieval Overhaul [dankpyon.medieval.overhaul]  — version jeu 1.7
-Entrées defs : 5692, Keyed : 267
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : [SYR] Processor Framework - Legacy Edition, Vanilla Plants Expanded, Vanilla Fishing Expanded, Vanilla Cooking Expanded, Vanilla Ideology Expanded - Memes and Structures, Dubs Bad Hygiene, ReGrowth 2, Ambient Rim, ReBuild: Doors and Corners, Vanilla Outposts Expanded, Vanilla Furniture Expanded - Architect, Better Pyromania, Simple FX: Smoke, Hospitality (Continued), Vanilla Factions Expanded - Medieval 2, Alpha Animals, El's Tribal Water, Tribal Crib, LWM's Fuel Filter (Continued), Combat Extended, Vanilla Books Expanded, XML Extensions
+Entrées defs : 5695, Keyed : 267
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : [SYR] Processor Framework - Legacy Edition, Vanilla Plants Expanded, Vanilla Fishing Expanded, Vanilla Cooking Expanded, Vanilla Ideology Expanded - Memes and Structures, Dubs Bad Hygiene, ReGrowth 2, Ambient Rim, ReBuild: Doors and Corners, Vanilla Outposts Expanded, Vanilla Furniture Expanded - Architect, Better Pyromania, Simple FX: Smoke, Hospitality (Continued), Vanilla Factions Expanded - Medieval 2, World Map Beautification Project (Continued), Alpha Animals, Medieval Overhaul: House Roxmont, El's Tribal Water, Tribal Crib, LWM's Fuel Filter (Continued), Combat Extended, Vanilla Books Expanded, XML Extensions
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 10
 Note :   touché : Vanilla Animals Expanded [vanillaexpanded.vanillaanimalsexpanded] (8 def(s), xpath : AEXP_Leather_Wildebeest)
 Note :   touché : Vanilla Landmarks Expanded [vanillaexpanded.vexploratione] (7 def(s), xpath : VEE_LoneIsland)
@@ -9,19 +9,19 @@ Note :   touché : Alpha Memes [sarg.alphamemes] (6 def(s), xpath : AM_StoneBedr
 Note :   touché : Erin's Auraeyl [erin.auraeyl] (5 def(s), xpath : ERN_RoundBed)
 Note :   touché : The Dead Man's Switch - Expedition [aoba.deadmanswitch.expedition] (4 def(s), xpath : DMSE_BallisticLaunchSite_MapGen)
 Note :   touché : Vanilla Factions Expanded - Insectoids 2 [oskarpotocki.vfe.insectoid2] (3 def(s), xpath : VFEI_EmpressEvil)
-Note :   touché : Vanilla Ranching Expanded [vanillaexpanded.ranching] (3 def(s), xpath : VRE_WoolCow)
 Note :   touché : More Altar Sizes [ezfi.altarsizes] (3 def(s), xpath : Ezfi_Altar_TwoByOne)
 Note :   touché : More Milkable and Shearable Animals [koberiddle.milkandwoolpatches] (3 def(s), xpath : WoolYak)
+Note :   touché : Vanilla Ranching Expanded [vanillaexpanded.ranching] (2 def(s), xpath : VRE_WoolCow)
 Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.7\Mods\Royalty\Patches\MOSetting_NoFuelForTorches.xml
 Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.7\Mods\Ideology\Patches\Add_StuffCategories.xml
 Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.7\Mods\Ideology\Patches\Add_Style.xml
 Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.7\Mods\Biotech\Patches\Add_HarvestYieldGrass.xml
-Note : Defs du mod : 5500 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 37
+Note : Defs du mod : 5503 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 37
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 146 entrées en plus du mod seul
 Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 4
 Note : Variante « avec Vanilla Factions Expanded - Medieval 2 (oskarpotocki.vfe.medieval2) » : 1 clés au texte différent, 0 propres à cette variante -> Variantes\oskarpotocki.vfe.medieval2
 Note :   aucune clé modifiée sur les defs des mods touchés
-Note : Fichiers de mots (Strings) : 4 fichiers, 145 lignes, 0 traductions reprises
+Note : Fichiers de mots (Strings) : 4 fichiers, 145 lignes, 145 traductions reprises
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -35,7 +35,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
    138  ThoughtDef
    106  FactionDef
     78  WorkGiverDef
-    42  QuestScriptDef
+    45  QuestScriptDef
     29  ThingCategoryDef
     23  DesignatorDropdownGroupDef
     20  DamageDef
@@ -107,18 +107,25 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ReBuild: Doors and Corners/Anomaly-Toggleable-Patches.xml: ModSettingsFramework.PatchOperationModOption
   Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
   Combat Extended/Turret_Renames.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/PawnKinds.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Weapons_Grenades.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Mech_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_RangedNeolithic.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Races_Animal_Temperate.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Races_Mechanoid.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/RangedIndustrial_Biotech.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/RangedMechanoid_Light.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/RangedMechanoid_Medium.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/RangedMechanoid_Turret.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Races_Mechanoids_Light.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Races_Mechanoids_Medium.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Races_Mechanoids_SuperHeavy.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Weapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_RangedHoraxian.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Buildings_Security.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Ranged_Spacer.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Races_Animals_Coastal.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Patch_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Patch_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Mech.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -126,11 +133,19 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/RangedWeapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Patch_Turret.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Advanced_Mechanoid_MiniRifle_Patch.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Advanced_Mechanoid_Patch.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Races_BlackHive_Psycasts.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/AlphaAnimals_CE_Patch_Race_Black_Hive.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/AlphaAnimals_CE_Patch_Race_Mammoth_Worm.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/AlphaAnimals_CE_Patch_Race_MegaLouse.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/WeaponsRanged_Forsaken.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/AlphaMechs_PawnKinds.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/AlphaMechs_RangedMechanoid.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/AC_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Patch_AncientArmory_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/CE_Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ThingDefs_AnimaCreatures.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Ant_PawnKindsRaider.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Buildings_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/WeaponsP.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -154,10 +169,14 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/CE_Patches.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/CE_Patch_Leather.xml: PatchOperationadd  xpath=Defs/ThingDef[defName="Leather_Aspero"]/statBases
   Combat Extended/BTP_Patch.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patch_PawnKinds_Beasts.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Races_Beerhybrids.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/BS_MO_Pawnkind.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/ThingDef_Weapon.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/BS_Modern.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/CE_Boomshroom.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/CE_Thrumbungushroom.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CE_Mole.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/CE_FungalStaff.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Patch_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Bori_Explosives.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -177,34 +196,46 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/Weapons_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/ThingDefs_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Mechanoid.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/RangedSpacer.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/ThingDefs_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_CryptoWeapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/CursedGuns.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/CyberneticWarfare_Ranged_Industrial.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/CyberneticWarfare_Ranged_Spacer.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/AnimalDefs.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/ThingDefs_RangedWeapon.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Darkest_Void_CE.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Patch_MicroTurret.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Guns_Defs.XML: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapon_Ranged_Venators.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Devilstrand_Animals.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Races_Animal_Dinosauria.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/RangedMechanoid.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/PawnKinds_Mechanoids.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Divine_Order_CE_Grenades.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Divine_Order_CE_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/DoomFactions_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/RangedDD.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Dusk_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Eccentric_Militor_Building.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Eccentric_Militor_Races.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Eccentric_Militor_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/EoD_WeaponsDefs.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/EdoTheme_Weapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/EW_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Spacer.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Auraeyl.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/EFF_Races_patch.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/ThingDefs_Races.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Exotic_Weapons_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Races_Animal_FFGermanShepherd.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Industrial_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Elvish_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Ferrex_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/FilthyOrcInvasion_Orc_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patch_PawnKinds_Lizardfolk.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Patch_PawnKinds_Mino.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/FrontlineAdditionalGunsForBunkers_GA_TRLMGII.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/FrontlineAdditionalGunsForBunkers_HA_TRMMGII.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/FrontlineAdditionalGunsForBunkers_IA_TRHMGII.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -241,11 +272,11 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/GlitterTech_CE_Patch_Weapons_MRG-5Group.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/GlitterTech_CE_Patch_Weapons_OCGroup.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/GlitterTech_CE_Patch_Weapons_OCTurrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  Combat Extended/RangedSpacer.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/DR_Weapon.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/UNSC_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/HighCaliber_CE_Patch_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Hunter_RangedMechanoid.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/ImpactCatapult.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/ImpactRanged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/AntipodeWeapon.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Heavy.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -254,8 +285,11 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/Rifles.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Shotguns.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/ThingDefs_Tower.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/PawnKinds_Exile.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/CE_Patch.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Defs_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Dogs.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Skeleton_PawnKind.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/WeaponsRanged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/WeaponRanged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/BritishWeapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -280,30 +314,41 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/RD_LMG.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/RD_Pistols.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/RD_RifleS.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Lemonim_Pawnkind.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/LHaC_CE_Patch_Races_Animal_NEKO.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Wolv_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/BreachCharger.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/CricketCannon.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Demolisherweapon.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/StormCharger.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/DemolisherRaces.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Marty_Extended.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Nomad Scavenger CE Patch Weapon.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Bow.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Cleaver.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Thrown.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Firestorm_M77_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Geth_Weapons_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/PawnKinds_Geth_CE.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/MatterManipulator.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Ammo_&_Apparel_Defs.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_MBT.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_MB2.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_MB3.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/MechanoidMasterBlaster_CE_MPC_TE_Patch.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/PawnKinds_MechanoidsExtraordinaire.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Weapons_Grenades_MechanoidsExtraordinaire.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Guns_MechanoidsExtraordinaire.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/MO_Siege_Ballistas.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/MO_Siege_Scorpio.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/MO_Weapons_Grenades.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/MO_Weapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/MO_CE_Patch_Daer.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/MO_CE_Patch_Direboar.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/MO_CE_Patch_Direwolf.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/MO_CE_Patch_Hyena.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/MO_CE_Patch_Rox.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/MOAA_Patch_WeaponRanged_Arcane.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/ThrownWeapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Gekko50call.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -312,12 +357,14 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/Weapons_Ranged_Unique.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Race_MihoSummon.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/ShipTurrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Misc_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/ThingDefs_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Misstall_HeavyTurretpack.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Misstall_Turretpack.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/MVT_CE_Patch_Buildings_Security.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Hunter_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Mono.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Neclose_PawnKind.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Patch_Cannon_Turret.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Ranged_Dragon.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Outer_Rim_Chiss_Ascendancy_Ranged_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -333,10 +380,15 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/Outer_Rim_Seperatist_Ranged_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Patch_OuterRim_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Eastborn_WeaponsRanged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Oxcet_BodyPatch.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Redburn_WeaponsRanged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Vathun_WeaponsRanged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/PFR_Human_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapon_Plasma.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/PawnKinds_SecuirityForce.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Patch_PawnKinds_Prawn.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/PossessedWeapons_RangedPatch.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/MechKind_CE.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/PWW2_CE_Patch_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/PWW2_CE_Patch_Weapons_Grenades.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/PWW2_CE_Patch_Weapons_Ranged_FR.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -349,11 +401,13 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/ThingDefs_WeaponsRanged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Profaned_Weapons_Melee.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Profaned_Weapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/PawnKinds_PsiTech.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/ThingDefs_Sentry.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/PulsefireTurret_CombatExtendedPatch.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/RH2_DOOM_CE_Patch_LauncherDOOM_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/RH2_DOOM_CE_Patch_RangedDOOM_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/BountyHunters_Gun.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Mechs_Gruppa_Krovi.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Mech_Weapons_Gruppa_Krovi.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Gruppa_Krovi.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/TaskForce141_Apparel.xml: PatchOperationreplace  xpath=Defs/ThingDef[@Name="RHApparel_141HarnessBase"]/equippedStatOffsets
@@ -421,6 +475,10 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/RamboWeaponsPack_shotguns.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/RamboWeaponsPack_sniperrifles.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/RamboWeaponsPack_submachineguns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Extinct_Birdlike.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Extinct_Mammals.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Extinct_Rodentlikes.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/RM_PawnKinds_Mech.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/RM_ARCWeaponry.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/RM_Buildings_Mech.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/RM_Buildings_Security_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -436,16 +494,23 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/Flood_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Sentinel_Laser_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Gnoblins_Grenade.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Races_Animal_NordbergAggressive.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Buildings_Reapers.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Reaper_Pawns.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Weapons_Asari.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Reapers.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Alliance_Pawns.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Mech_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Turrets_and_Misc_ME.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_MEcore.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Drell.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_ME_ExtendedCut.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Pawns_N7.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Weapons_N7.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Elves.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patch_PawnKinds_Hivers.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Pawnkind_Patch.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Patch_PawnKinds_Skellingtons.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Patch_RFDoyle_ArcaneWeapon.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Patch_RFDoyle_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Patch_RF_Arcane_Bows.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -497,6 +562,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/Weapons_Harana_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/SatyrFaun_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/SatyrFaun_Weapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patches_ThingDefs.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Roren.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Roren_Consercrated.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapons_Roren_Old.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -504,17 +570,30 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/Weapons_Roren_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/RoyalArsenal_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Patch_ThingsWeapons_Naga.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Creatures_SOS2.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/PawnKindsDefs_SOS2.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Lion_Weps_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Sergal_Weps.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/SW_RangedArcho.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/7S_Weapon.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Race_Mech.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/CE_Ogre_Race_Pawn.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Solark_PawnKind.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Weapons_Bugs.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/CE_Patch_BastRace_All3.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Patches.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/T_Samurai_Spacer_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/T_Samurai_Weapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Giant_PawnKind.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/GiantWeapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Giant_Mammoth.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Joris_Extended.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Animal_Tuffalo.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Vanity_Project_Shiba_Inu_Patch.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Handbomb_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Lead_and_Powder_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Security_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Patch_PawnKinds_Thrumkin.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Patch_Things_Thrumkin.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Weapon_Tox.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/TribalWarrior_Apparel.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -525,15 +604,28 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/ThingDefs_Manned.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Buildings_Security_Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Contraband.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Pawnkinds_Mech.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Buildings_Mech.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/VFEM2_ThingDefs_Buldings_Security.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/VFEM2_Weapons_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/PawnKinds_Mercenaries.xml: CombatExtended.PatchOperationSettingsConditional
   Combat Extended/Ranged_Warcaskets.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/ThingDefs_Artillery.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/TurretGatlingGun.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/RangedIndustrialGrenades.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/RangedMedieval.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/ThingDefs_AntiAir.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Buildings_Artillery.xml: CombatExtended.Compatibility.VGECompat.PatchOperationMakeVGEBarrelsCompatible
+  Combat Extended/Buildings_Artillery.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Buildings_MechStructures.xml: CombatExtended.Compatibility.VGECompat.PatchOperationMakeVGEBarrelsCompatible
+  Combat Extended/Buildings_MechStructures.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Buildings_Combat_Artillery.xml: CombatExtended.Compatibility.VGECompat.PatchOperationMakeVGEBarrelsCompatible
+  Combat Extended/Buildings_Combat_Artillery.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Buildings_Combat_CompactTurret.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Buildings_Enemy_Artillery.xml: CombatExtended.Compatibility.VGECompat.PatchOperationMakeVGEBarrelsCompatible
+  Combat Extended/Buildings_Enemy_Artillery.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Buildings_Enemy_CompactTurret.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Buildings_Natural.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Turret_Gun.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/VQEC_Things_Sentry.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/VQEC_Things_Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -575,6 +667,8 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Combat Extended/GF40K_StubberWeapons_Relic.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/GF40K_Tox_Relic.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Combat Extended/Xenn_Weps.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Combat Extended/Xenos_Pawns.xml: CombatExtended.PatchOperationSettingsConditional
+  Combat Extended/Xenoorca_PawnKind.xml: CombatExtended.PatchOperationSettingsConditional
   The Dead Man's Switch/DeployableTurret_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/Security_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/BullHound_Mounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -614,18 +708,18 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Fortified.AirDefenseTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.AirDefenseAlertTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.InterceptDebrisProfileDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissileBodyDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissilePartDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.MissilePartCategoryDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.MissileSizeClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.HoldFireClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.CombatDomainDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.LaunchFxProfileDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   Fortified.TransferFlightTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   FactionLanguages.DialectDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   FactionTerritories2.BuildingDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   FactionTerritories2.FactionDispositionDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   Fortified.MissileDoctrineDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
-  Fortified.LaunchFxProfileDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
-  Fortified.MissilePartDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
-  Fortified.MissileBodyDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
   Fortified.MissileNamerDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
   GeneticRim.ExtractableAnimalsList (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
 
