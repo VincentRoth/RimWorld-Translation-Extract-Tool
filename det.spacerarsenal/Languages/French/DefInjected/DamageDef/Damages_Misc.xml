@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: stun -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_SonicStun.label>étourdissement</DV_SonicStun.label>
+
+  <!-- EN: {0} has been stunned to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_SonicStun.deathMessage>{0} a été étourd{PAWN_gender ? i : ie : i(e)} à mort.</DV_SonicStun.deathMessage>
+
+  <!-- EN: plasma shot -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Auto (mémoire de traduction, autre mod : ghastly.protocolanomaly) : à relire -->
+  <DV_PlasmaDamage.label>tir de plasma</DV_PlasmaDamage.label>
+
+  <!-- EN: {0} has been killed by plasma. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : ghastly.protocolanomaly) : à relire -->
+  <DV_PlasmaDamage.deathMessage>{0} a été {PAWN_gender ? tué : tuée : tué(e)} par du plasma.</DV_PlasmaDamage.deathMessage>
+
+  <!-- EN: photon blast -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <DV_PhotonDamage.label>tir de photons</DV_PhotonDamage.label>
+
+  <!-- EN: {0} has been killed by photon blasts. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <DV_PhotonDamage.deathMessage>{0} a été {PAWN_gender ? tué : tuée : tué(e)} par des tirs de photons.</DV_PhotonDamage.deathMessage>
+
+  <!-- EN: neutron particle -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <DV_NeutronDamage.label>particule neutronique</DV_NeutronDamage.label>
+
+  <!-- EN: {0} has been killed by neutron particles. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <DV_NeutronDamage.deathMessage>{0} a été {PAWN_gender ? tué : tuée : tué(e)} par des particules neutroniques.</DV_NeutronDamage.deathMessage>
+
+  <!-- EN: vaporize -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <DV_PlasmaVaporize.label>vaporisation</DV_PlasmaVaporize.label>
+
+  <!-- EN: {0} has been vaporized by plasma ignition. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <DV_PlasmaVaporize.deathMessage>{0} a été {PAWN_gender ? vaporisé : vaporisée : vaporisé(e)} par une ignition de plasma.</DV_PlasmaVaporize.deathMessage>
+
+</LanguageData>

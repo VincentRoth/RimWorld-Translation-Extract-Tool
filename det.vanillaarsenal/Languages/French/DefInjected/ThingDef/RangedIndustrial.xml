@@ -1,0 +1,336 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: tommy gun bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <DV_Bullet_TommyGun.label>balle de Tommy gun</DV_Bullet_TommyGun.label>
+
+  <!-- EN: stun grenade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <DV_Proj_LauncherGrenadeStun.label>grenade étourdissante</DV_Proj_LauncherGrenadeStun.label>
+
+  <!-- EN: frag grenade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Proj_LauncherFrag.label>grenade à fragmentation</DV_Proj_LauncherFrag.label>
+
+  <!-- EN: thermobaric bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <DV_Bullet_Thermorifle.label>balle thermobarique</DV_Bullet_Thermorifle.label>
+
+  <!-- EN: stun grenade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <DV_Proj_GrenadeStun.label>grenade étourdissante</DV_Proj_GrenadeStun.label>
+
+  <!-- EN: light carbine bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <DV_Bullet_LightCarbine.label>balle de carabine légère</DV_Bullet_LightCarbine.label>
+
+  <!-- EN: burst pistol bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <DV_Bullet_BurstPistol.label>balle de pistolet à rafales</DV_Bullet_BurstPistol.label>
+
+  <!-- EN: DMR bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <DV_Bullet_DMR.label>balle de DMR</DV_Bullet_DMR.label>
+
+  <!-- EN: chaingun bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <DV_Bullet_Chaingun.label>balle de mitrailleuse rotative</DV_Bullet_Chaingun.label>
+
+  <!-- EN: burst pistol -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <DV_Gun_BurstPistol.label>pistolet à rafales</DV_Gun_BurstPistol.label>
+
+  <!-- EN: A compact automatic pistol. Short range and light, it can fire short bursts with good accuracy and little recoil. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_BurstPistol.description>Un pistolet automatique compact. Léger et à courte portée, il tire de courtes rafales avec une bonne précision et peu de recul.</DV_Gun_BurstPistol.description>
+
+  <!-- EN: grip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_BurstPistol.tools.grip.label>poignée</DV_Gun_BurstPistol.tools.grip.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_BurstPistol.tools.barrel.label>canon</DV_Gun_BurstPistol.tools.barrel.label>
+
+  <!-- EN: burst pistol -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <DV_Gun_BurstPistol.verbs.Verb_Shoot.label>pistolet à rafales</DV_Gun_BurstPistol.verbs.Verb_Shoot.label>
+
+  <!-- EN: DMR -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~6 car. (EN: 3) max=6 soft -->
+  <DV_Gun_DMR.label>DMR</DV_Gun_DMR.label>
+
+  <!-- EN: A semi-automatic marksman rifle commonly used for hunting or protecting fields. It has a scope which enables a longer range and good precision, but it must be fired slower to not lose accuracy. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_DMR.description>Un fusil de tireur d'élite semi-automatique, couramment utilisé pour chasser ou protéger les champs. Sa lunette lui donne une plus longue portée et une bonne précision, mais il faut tirer plus lentement pour ne pas la perdre.</DV_Gun_DMR.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Gun_DMR.tools.stock.label>crosse</DV_Gun_DMR.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_DMR.tools.barrel.label>canon</DV_Gun_DMR.tools.barrel.label>
+
+  <!-- EN: DMR -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <DV_Gun_DMR.verbs.Verb_Shoot.label>DMR</DV_Gun_DMR.verbs.Verb_Shoot.label>
+
+  <!-- EN: combat shotgun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <DV_Gun_CombatShotgun.label>fusil de combat à pompe</DV_Gun_CombatShotgun.label>
+
+  <!-- EN: An automatic gas regulated shotgun, which can be quickly fired thanks to a series of revolving magazines. Good range and a higher fire rate makes it very deadly. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_CombatShotgun.description>Un fusil à pompe automatique à emprunt de gaz, qui tire vite grâce à une série de chargeurs rotatifs. Sa bonne portée et sa cadence de tir plus élevée le rendent très meurtrier.</DV_Gun_CombatShotgun.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Gun_CombatShotgun.tools.stock.label>crosse</DV_Gun_CombatShotgun.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_CombatShotgun.tools.barrel.label>canon</DV_Gun_CombatShotgun.tools.barrel.label>
+
+  <!-- EN: combat shotgun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DV_Gun_CombatShotgun.verbs.Verb_Shoot.label>fusil de combat à pompe</DV_Gun_CombatShotgun.verbs.Verb_Shoot.label>
+
+  <!-- EN: light carbine -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <DV_Gun_LightCarbine.label>carabine légère</DV_Gun_LightCarbine.label>
+
+  <!-- EN: A stockless gas-operated carbine. It has bad range but it's light and quick to use, and it's high fire rate more than makes up for it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_LightCarbine.description>Une carabine sans crosse à emprunt de gaz. Sa portée est mauvaise, mais elle est légère et rapide à utiliser, et sa cadence de tir élevée compense largement ce défaut.</DV_Gun_LightCarbine.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Gun_LightCarbine.tools.stock.label>crosse</DV_Gun_LightCarbine.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_LightCarbine.tools.barrel.label>canon</DV_Gun_LightCarbine.tools.barrel.label>
+
+  <!-- EN: light carbine -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <DV_Gun_LightCarbine.verbs.Verb_Shoot.label>carabine légère</DV_Gun_LightCarbine.verbs.Verb_Shoot.label>
+
+  <!-- EN: lever-action shotgun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vweft) : à relire -->
+  <DV_Gun_LeverShotgun.label>fusil de chasse à levier</DV_Gun_LeverShotgun.label>
+
+  <!-- EN: An even older design of shotgun that can rapidly fire two sprays of pellets. Longer range but takes longer to reload. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_LeverShotgun.description>Un modèle encore plus ancien de fusil de chasse, qui peut tirer rapidement deux gerbes de plombs. Sa portée est plus longue, mais il est plus long à recharger.</DV_Gun_LeverShotgun.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Gun_LeverShotgun.tools.stock.label>crosse</DV_Gun_LeverShotgun.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_LeverShotgun.tools.barrel.label>canon</DV_Gun_LeverShotgun.tools.barrel.label>
+
+  <!-- EN: lever-action shotgun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vweft) : à relire -->
+  <DV_Gun_LeverShotgun.verbs.Verb_Shoot.label>fusil de chasse à levier</DV_Gun_LeverShotgun.verbs.Verb_Shoot.label>
+
+  <!-- EN: chaingun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <DV_Gun_Chaingun.label>mitrailleuse rotative</DV_Gun_Chaingun.label>
+
+  <!-- EN: A heavy duty tri-barreled machine gun. It can throw down a torrent of inaccurate bullets which whittle down armor and defenses. The longer air-cooled barrels and large magazine allow it to fire for longer. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_Chaingun.description>Une mitrailleuse lourde à trois canons. Elle crache un torrent de balles imprécises qui rongent armures et défenses. Ses canons plus longs refroidis par air et son grand chargeur lui permettent de tirer plus longtemps.</DV_Gun_Chaingun.description>
+
+  <!-- EN: barrels -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vwebf) : à relire -->
+  <DV_Gun_Chaingun.tools.barrels.label>canons</DV_Gun_Chaingun.tools.barrels.label>
+
+  <!-- EN: chaingun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <DV_Gun_Chaingun.verbs.Verb_Shoot.label>mitrailleuse rotative</DV_Gun_Chaingun.verbs.Verb_Shoot.label>
+
+  <!-- EN: stun grenades -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vwe) : à relire -->
+  <DV_Weapon_StunGrenades.label>grenades assourdissantes</DV_Weapon_StunGrenades.label>
+
+  <!-- EN: Non-lethal explosive devices for stunning. After being thrown, they detonate, producing a loud deafening noise and an extremely bright blinding light which disorients targets. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Weapon_StunGrenades.description>Des engins explosifs non mortels pour étourdir. Une fois lancés, ils détonent avec un bruit assourdissant et une lumière aveuglante extrêmement vive, qui désorientent les cibles.</DV_Weapon_StunGrenades.description>
+
+  <!-- EN: throw stun grenade -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <DV_Weapon_StunGrenades.verbs.throw_stun_grenade.label>jeter une grenade assourdissante</DV_Weapon_StunGrenades.verbs.throw_stun_grenade.label>
+
+  <!-- EN: thermorifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <DV_Gun_ThermoRifle.label>thermofusil</DV_Gun_ThermoRifle.label>
+
+  <!-- EN: A heavy duty sniper rifle loaded with thermobaric ammunition. A large powered scope hones in on possible targets allowing for better precision. The high-caliber cartridges disperse flammable aerosolized gas upon impact which explodes causing intense pressure waves and subsequently rarefaction. Thermobaric weapons are considered the best option against mechanoids, and were widely employed during the mechanoid wars. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_ThermoRifle.description>Un fusil de précision lourd chargé de munitions thermobariques. Une grande lunette motorisée se verrouille sur les cibles possibles, pour une meilleure précision. À l'impact, les cartouches de gros calibre dispersent un gaz inflammable en aérosol, qui explose et provoque d'intenses ondes de pression suivies d'une raréfaction de l'air. Les armes thermobariques passent pour la meilleure solution contre les mécanoïdes et furent largement employées pendant les guerres mécanoïdes.</DV_Gun_ThermoRifle.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Gun_ThermoRifle.tools.stock.label>crosse</DV_Gun_ThermoRifle.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_ThermoRifle.tools.barrel.label>canon</DV_Gun_ThermoRifle.tools.barrel.label>
+
+  <!-- EN: thermorifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DV_Gun_ThermoRifle.verbs.Verb_Shoot.label>thermofusil</DV_Gun_ThermoRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: grenade launcher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vwe) : à relire -->
+  <DV_Gun_GrenadeLauncher.label>lance-grenades</DV_Gun_GrenadeLauncher.label>
+
+  <!-- EN: An ancient pattern,  single-shot break-action grenade launcher. It fires small grenades that explode on impact. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_GrenadeLauncher.description>Un lance-grenades de conception ancienne, à un coup et à canon basculant. Il tire de petites grenades qui explosent à l'impact.</DV_Gun_GrenadeLauncher.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Gun_GrenadeLauncher.tools.stock.label>crosse</DV_Gun_GrenadeLauncher.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_GrenadeLauncher.tools.barrel.label>canon</DV_Gun_GrenadeLauncher.tools.barrel.label>
+
+  <!-- EN: grenade launcher -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vwe) : à relire -->
+  <DV_Gun_GrenadeLauncher.verbs.Verb_Shoot.label>lance-grenades</DV_Gun_GrenadeLauncher.verbs.Verb_Shoot.label>
+
+  <!-- EN: stun charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DV_Gun_PeacekeeperShotgun.comps.CompEquippableAbilityReloadable.chargeNoun>charge étourdissante</DV_Gun_PeacekeeperShotgun.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <DV_Gun_PeacekeeperShotgun.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</DV_Gun_PeacekeeperShotgun.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: peacekeeper shotgun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <DV_Gun_PeacekeeperShotgun.label>fusil à pompe de maintien de l'ordre</DV_Gun_PeacekeeperShotgun.label>
+
+  <!-- EN: A modern suppression weapon, equipped with a barrel-mounted stun grenade launcher. Commonly used by urbworld security. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_PeacekeeperShotgun.description>Une arme moderne de répression, équipée d'un lance-grenades étourdissantes monté sur le canon. Couramment utilisée par la sécurité des mondes urbains.</DV_Gun_PeacekeeperShotgun.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Gun_PeacekeeperShotgun.tools.stock.label>crosse</DV_Gun_PeacekeeperShotgun.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_PeacekeeperShotgun.tools.barrel.label>canon</DV_Gun_PeacekeeperShotgun.tools.barrel.label>
+
+  <!-- EN: peacekeeper shotgun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <DV_Gun_PeacekeeperShotgun.verbs.Verb_Shoot.label>fusil à pompe de maintien de l'ordre</DV_Gun_PeacekeeperShotgun.verbs.Verb_Shoot.label>
+
+  <!-- EN: tommy gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <DV_Gun_TommyGun.label>Tommy gun</DV_Gun_TommyGun.label>
+
+  <!-- EN: A blowback-operated submachine gun with a drum magazine. It has good range, but its lacking accuracy makes it inferior to more precise rifle. A staple of the old Earth gangster archetype. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_TommyGun.description>Un pistolet-mitrailleur à culasse non calée doté d'un chargeur tambour. Il a une bonne portée, mais son manque de précision le rend inférieur à un fusil plus précis. L'arme emblématique du gangster de la vieille Terre.</DV_Gun_TommyGun.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Gun_TommyGun.tools.stock.label>crosse</DV_Gun_TommyGun.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_TommyGun.tools.barrel.label>canon</DV_Gun_TommyGun.tools.barrel.label>
+
+  <!-- EN: tommy gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <DV_Gun_TommyGun.verbs.Verb_Shoot.label>Tommy gun</DV_Gun_TommyGun.verbs.Verb_Shoot.label>
+
+</LanguageData>

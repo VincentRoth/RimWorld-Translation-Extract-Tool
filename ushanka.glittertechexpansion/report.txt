@@ -1,0 +1,65 @@
+﻿Mod : Ushankas Glittertech Expansion [ushanka.glittertechexpansion]  — version jeu 1.7
+Entrées defs : 459, Keyed : 127
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 2
+Note :   touché : Exosuit Framework [aoba.exosuit.framework] (1 def(s), xpath : Dummy)
+Note :   touché : CeleTech Arsenal - Shuttle Extension [longrange.celetech.shuttleextension] (1 def(s), xpath : Human)
+Note : Defs du mod : 459 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   168  RecipeDef
+   117  ThingDef
+    49  HediffDef
+    36  ResearchProjectDef
+    18  ThoughtDef
+    12  WorkGiverDef
+    10  MentalStateDef
+     8  StatDef
+     7  WeaponTraitDef
+     6  PawnKindDef
+     6  QuestScriptDef
+     6  SitePartDef
+     5  JobDef
+     3  IncidentDef
+     3  ResearchTabDef
+     2  DamageDef
+     2  SpecialThingFilterDef
+     1  HistoryEventDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Exosuit Framework/PatchBackCompat.xml: Exosuit.XmlBackCompat
+
+== Types de def introuvables (DLL absente ?) ==
+  AlienRace.ThingDef_AlienRace (mod aoba.exosuit.framework) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod longrange.celetech.shuttleextension) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoSetDef (mod longrange.celetech.shuttleextension) : type introuvable, repli sur les champs usuels
+
+== Champs ignorés : utilisés comme identifiant par le code (comparés, clé de dictionnaire, clé Keyed...) ==
+   Une traduction casserait la recherche (cas Facial Animation RightEyeLabel). Une traduction déjà saisie passe en OBSOLETE.
+       9  USH_GE.ModExtension_UseModifyCellBill.label  [dictkey : USH_GE.MemoryCell::Notify_ModInstalled]  ex. modExtensions.0.label = amplified mood offset
+
+== Champs texte non marqués ignorés (top 40) ==
+      36  StructureLayoutDef.modRequirements
+      34  StructureLayoutDef.terrainGrid
+      22  SubSoundDef.name
+      16  HediffDef.tags
+      16  RecipeDef.incompatibleWithHediffTags
+      16  StructureLayoutDef.roofGrid
+      16  SymbolDef.thing
+       4  SkyfallerProperties.shadow
+       2  CompProperties_GlittertechRepairer.activeOverlayPath
+       2  CompProperties_MemoryPylon.activeOverlayPositivePath
+       2  CompProperties_MemoryPylon.activeOverlayNegativePath
+       2  CompProperties_SolarFlareBank.activeOverlayPath
+       2  SpecialThingFilterDef.saveKey
+       2  SymbolDef.stuff
+       2  SymbolDef.pawnKindDef
+       2  WeaponTraitDef.exclusionTags
+
+== Avertissements ==
+  ParentName introuvable : SpacerSmallAmmoBase (def ThingDef/CT_ShuttleAmmo_6mmAP)
+  ParentName introuvable : SpacerMediumAmmoBase (def ThingDef/CT_ShuttleAmmo_40mmAPHE)
+  ParentName introuvable : BaseBulletCE (def ThingDef/CT_Shuttle_CE_Projectile_6mmAP)
+  ParentName introuvable : BaseBulletCE (def ThingDef/CT_Shuttle_CE_Projectile_40mmAPHE)

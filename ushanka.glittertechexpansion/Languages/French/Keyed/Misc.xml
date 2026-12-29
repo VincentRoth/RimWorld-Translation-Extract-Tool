@@ -1,0 +1,504 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Reconstructing ends in: {0} s -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_GE_Reconstructing>Fin de la reconstruction dans : {0} s</USH_GE_Reconstructing>
+
+  <!-- EN: Research performed: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_GE_ResPerformed>Recherche effectuée : {0}</USH_GE_ResPerformed>
+
+  <!-- EN: {0} needed per use: {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <USH_GE_FuelCost>{0} nécessaire par utilisation : {1}</USH_GE_FuelCost>
+
+  <!-- EN: Current forming cycle -->
+  <USH_GE_CurrentFormingCycle>Cycle de façonnage en cours</USH_GE_CurrentFormingCycle>
+
+  <!-- EN: Forming cycles remaining -->
+  <USH_GE_RemainingFormingCycles>Cycles de façonnage restants</USH_GE_RemainingFormingCycles>
+
+  <!-- EN: Forming cycles -->
+  <USH_GE_FormingCycles>Cycles de façonnage</USH_GE_FormingCycles>
+
+  <!-- EN: Will draw {0} W stored power to start forming {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <USH_GE_WillDraw>Prélèvera {0} W d'énergie stockée pour commencer à façonner : {1}</USH_GE_WillDraw>
+
+  <!-- EN: Needs {0} W (has {2} W) stored power for {1} -->
+  <!-- Conserver tels quels : {0} {2} {1} -->
+  <USH_GE_NoPowerStored>Énergie stockée nécessaire : {0} W (disponible : {2} W) pour {1}</USH_GE_NoPowerStored>
+
+  <!-- EN: Needs {0} W (has {1} W) stored power -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <USH_GE_NoPowerStoredShort>Énergie stockée nécessaire : {0} W (disponible : {1} W)</USH_GE_NoPowerStoredShort>
+
+  <!-- EN: Missing active {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_GE_NoFacility>Installation active manquante : {0}</USH_GE_NoFacility>
+
+  <!-- EN: Total forming time left: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_GE_FormTimeTotal>Temps de façonnage total restant : {0}</USH_GE_FormTimeTotal>
+
+  <!-- EN: Needs power stored:  -->
+  <!-- Espaces à conserver : une espace à la fin (texte assemblé par le code) -->
+  <USH_GE_PowerNeed>Énergie stockée nécessaire : </USH_GE_PowerNeed>
+
+  <!-- EN: Total forming duration -->
+  <USH_GE_FormingDuration>Durée totale de façonnage</USH_GE_FormingDuration>
+
+  <!-- EN: Toggle automatic usage -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillafactionsexpanded.core) : à relire -->
+  <USH_GE_CommandAutoUsage>Activer ou désactiver l'utilisation automatique</USH_GE_CommandAutoUsage>
+
+  <!-- EN: If enabled the doctor will automatically activate the machine after completing medical bills on a patient. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~140 car. (EN: 106) max=140 -->
+  <USH_GE_CommandAutoUsageDesc>Si cette option est activée, le médecin activera automatiquement la machine après les opérations médicales d'un patient.</USH_GE_CommandAutoUsageDesc>
+
+  <!-- EN: Not placed in a room. -->
+  <USH_GE_NoRoom>Ne se trouve pas dans une pièce.</USH_GE_NoRoom>
+
+  <!-- EN: The room area is bigger then {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_GE_RoomTooBig>La surface de la pièce dépasse {0}.</USH_GE_RoomTooBig>
+
+  <!-- EN: The room is not fully roofed. -->
+  <USH_GE_RoomUnroofed>La pièce n'est pas entièrement couverte.</USH_GE_RoomUnroofed>
+
+  <!-- EN: No nearby pawns under anesthesia. -->
+  <USH_GE_NoAnesthesia>Personne n'est sous anesthésie à proximité.</USH_GE_NoAnesthesia>
+
+  <!-- EN: Waiting for manual maintenance -->
+  <USH_GE_WaitingForMaintenance>En attente d'un entretien manuel</USH_GE_WaitingForMaintenance>
+
+  <!-- EN: Waiting for manual completion -->
+  <USH_GE_WaitingForCompletion>En attente d'une finalisation manuelle</USH_GE_WaitingForCompletion>
+
+  <!-- EN: Forming -->
+  <USH_GE_Forming>Façonnage</USH_GE_Forming>
+
+  <!-- EN: Gathered ingredients -->
+  <USH_GE_GatheredIngredients>Ingrédients rassemblés</USH_GE_GatheredIngredients>
+
+  <!-- EN: Power stored: {0} / {1} (will draw on start) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <USH_GE_StoredPower>Énergie stockée : {0} / {1} (prélevée au lancement)</USH_GE_StoredPower>
+
+  <!-- EN: Use bombardment attack -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <USH_GE_CommandSetForBombardmentLabel>Attaque par bombardement</USH_GE_CommandSetForBombardmentLabel>
+
+  <!-- EN: Use power beam attack -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <USH_GE_CommandSetForPowerBeamLabel>Attaque par faisceau d'énergie</USH_GE_CommandSetForPowerBeamLabel>
+
+  <!-- EN: Whether the targeter should use bombardment or power beam attack. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~87 car. (EN: 65) max=87 -->
+  <USH_GE_CommandSetForTargeterTypeDesc>Choisit l'attaque du désignateur : bombardement ou faisceau d'énergie.</USH_GE_CommandSetForTargeterTypeDesc>
+
+  <!-- EN: Missing living bioprint source -->
+  <USH_GE_EmptyBiocoder>Source vivante de bio-empreinte manquante</USH_GE_EmptyBiocoder>
+
+  <!-- EN: Won't intercept: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_GE_CantIntercept>N'interceptera pas : {0}</USH_GE_CantIntercept>
+
+  <!-- EN: Discharge time left: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_GE_DischargeTimeLeft>Temps de décharge restant : {0}</USH_GE_DischargeTimeLeft>
+
+  <!-- EN: Solar flare intercepted -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <USH_GE_SolarFlareInterceptedLabel>Éruption solaire interceptée</USH_GE_SolarFlareInterceptedLabel>
+
+  <!-- EN: Installed banks (x{0}) have intercepted the solar flare and will slowly discharge the accumulated power into the grid -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_GE_SolarFlareInterceptedText>Les capteurs installés (x{0}) ont intercepté l'éruption solaire et libéreront lentement l'énergie accumulée dans le réseau</USH_GE_SolarFlareInterceptedText>
+
+  <!-- EN: Enter biocoder chamber -->
+  <USH_GE_EnterBiocoder>Entrer dans la chambre du biocodeur</USH_GE_EnterBiocoder>
+
+  <!-- EN: Carry {0} to biocoder chamber -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_GE_CarryToBiocoder>Transporter {0} dans la chambre du biocodeur</USH_GE_CarryToBiocoder>
+
+  <!-- EN: Cannot carry to biocoder chamber -->
+  <USH_GE_CannotCarryToBiocoder>Transport impossible dans la chambre du biocodeur</USH_GE_CannotCarryToBiocoder>
+
+  <!-- EN: No available biocoder chambers. -->
+  <USH_GE_NoBiocoder>Aucune chambre de biocodeur disponible.</USH_GE_NoBiocoder>
+
+  <!-- EN: Eject chamber content -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <USH_GE_CommandBiocoderEject>Éjecter le contenu</USH_GE_CommandBiocoderEject>
+
+  <!-- EN: Wake up the contained bioprint host and eject them. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~69 car. (EN: 51) max=69 -->
+  <USH_GE_CommandBiocoderEjectDesc>Réveille l'hôte de la bio-empreinte et l'éjecte de la chambre.</USH_GE_CommandBiocoderEjectDesc>
+
+  <!-- EN: Contains nobody. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <USH_GE_CommandBiocoderEjectFailEmpty>Aucun occupant.</USH_GE_CommandBiocoderEjectFailEmpty>
+
+  <!-- EN: Use {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <USH_GE_UseMemoryCellEmpty>Utiliser {0}</USH_GE_UseMemoryCellEmpty>
+
+  <!-- EN: Cannot extract -->
+  <USH_GE_CannotExtract>Extraction impossible</USH_GE_CannotExtract>
+
+  <!-- EN: No emotions -->
+  <USH_GE_NoEmotion>Aucune émotion</USH_GE_NoEmotion>
+
+  <!-- EN: No memories -->
+  <USH_GE_NoMemories>Aucun souvenir</USH_GE_NoMemories>
+
+  <!-- EN: Too weak from recent extraction -->
+  <USH_GE_RecentExtraction>Trop faible après une extraction récente</USH_GE_RecentExtraction>
+
+  <!-- EN: Will extract -->
+  <USH_GE_WillExtract>Extraira</USH_GE_WillExtract>
+
+  <!-- EN: Choose extraction target -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <USH_GE_CommandChoosePawnToExtract>Choisir la cible de l'extraction</USH_GE_CommandChoosePawnToExtract>
+
+  <!-- EN: Teleport target -->
+  <USH_GE_OrderTeleportHere>Téléporter une cible</USH_GE_OrderTeleportHere>
+
+  <!-- EN: Choose a target to teleport here -->
+  <!-- Contexte: Description / infobulle -->
+  <USH_GE_OrderTeleportHereDesc>Choisissez une cible à téléporter ici</USH_GE_OrderTeleportHereDesc>
+
+  <!-- EN: Teleport everyone here -->
+  <USH_GE_OrderTeleportAll>Téléporter tout le monde ici</USH_GE_OrderTeleportAll>
+
+  <!-- EN: Teleport to this location everyone under your control with a telepad integrator implant installed.\n\nTo teleport:\n{0} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_GE_OrderTeleportAllDesc>Téléporte ici toutes les personnes sous votre contrôle qui ont un implant intégrateur de télépad.\n\nÀ téléporter :\n{0}</USH_GE_OrderTeleportAllDesc>
+
+  <!-- EN: Teleport distant target -->
+  <USH_GE_OrderTeleportPlanet>Téléporter une cible lointaine</USH_GE_OrderTeleportPlanet>
+
+  <!-- EN: Teleport to this location a selected target from a different map with a telepad integrator implant installed.\n\nLong-range teleportation will put non-mechanical beings into a telepad coma with duration based on distance. -->
+  <!-- Contexte: Description / infobulle -->
+  <USH_GE_OrderTeleportPlanetDesc>Téléporte ici une cible choisie sur une autre carte et dotée d'un implant intégrateur de télépad.\n\nLa téléportation à longue distance plonge les êtres non mécaniques dans un coma de télépad, dont la durée dépend de la distance.</USH_GE_OrderTeleportPlanetDesc>
+
+  <!-- EN: Cannot teleport -->
+  <USH_GE_CannotTeleport>Téléportation impossible</USH_GE_CannotTeleport>
+
+  <!-- EN: Too close to the telepad -->
+  <USH_GE_TooClose>Trop près du télépad</USH_GE_TooClose>
+
+  <!-- EN: Missing telepad integrator implant -->
+  <USH_GE_MissingIntegrator>Implant intégrateur de télépad manquant</USH_GE_MissingIntegrator>
+
+  <!-- EN: No teleport candidates -->
+  <USH_GE_NoTeleportablePawns>Personne à téléporter</USH_GE_NoTeleportablePawns>
+
+  <!-- EN: Choose teleportation target -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <USH_GE_CommandChoosePawnToTeleport>Choisir la cible à téléporter</USH_GE_CommandChoosePawnToTeleport>
+
+  <!-- EN: Caused by sudden position change. -->
+  <USH_GE_TeleportReason>Causé par un changement soudain de position.</USH_GE_TeleportReason>
+
+  <!-- EN: The sudden position change gave {PAWN} telepad nausea -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {PAWN} -->
+  <USH_GE_NauseaMsg>Le changement soudain de position a donné une nausée de télépad à {PAWN}</USH_GE_NauseaMsg>
+
+  <!-- EN: Coma duration: {0} -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_GE_ComaMsg>Durée du coma : {0}</USH_GE_ComaMsg>
+
+  <!-- EN: Insert {0} to cell container -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_GE_InsertMemoryCell>Insérer dans le conteneur de cellules : {0}</USH_GE_InsertMemoryCell>
+
+  <!-- EN: Cannot insert -->
+  <USH_GE_CannotInsert>Insertion impossible</USH_GE_CannotInsert>
+
+  <!-- EN: Container full -->
+  <USH_GE_ContainerFull>Conteneur plein</USH_GE_ContainerFull>
+
+  <!-- EN: Choose container -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <USH_GE_CommandChooseContainer>Choisir un conteneur</USH_GE_CommandChooseContainer>
+
+  <!-- EN: Expiration rate -->
+  <USH_GE_ExpireRate>Vitesse d'expiration</USH_GE_ExpireRate>
+
+  <!-- EN: Expires in -->
+  <!-- Auto (mémoire de traduction, autre mod : lazyfridaystudio.uirethemed.inspectortabs) : à relire -->
+  <USH_GE_ExpiresIn>Expire dans</USH_GE_ExpiresIn>
+
+  <!-- EN: {0} expired. -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_GE_Expired>{0} : expiration atteinte.</USH_GE_Expired>
+
+  <!-- EN: Installed modifiers -->
+  <USH_GE_InstalledMods>Modificateurs installés</USH_GE_InstalledMods>
+
+  <!-- EN: Maximum modifiers of this type reached -->
+  <USH_GE_MaxInstalledMods>Nombre maximal de modificateurs de ce type atteint</USH_GE_MaxInstalledMods>
+
+  <!-- EN: Erase memory -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <USH_GE_CommandEraseMemory>Effacer le souvenir</USH_GE_CommandEraseMemory>
+
+  <!-- EN: Destroy currently stored memory with all it's modifiers and allow for extracting another one. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~123 car. (EN: 93) max=123 -->
+  <USH_GE_CommandEraseMemoryDesc>Détruit le souvenir stocké et tous ses modificateurs, et permet d'en extraire un autre.</USH_GE_CommandEraseMemoryDesc>
+
+  <!-- EN: Eject contained cell -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <USH_GE_CommandMemoryContainerEject>Éjecter la cellule</USH_GE_CommandMemoryContainerEject>
+
+  <!-- EN: Removes the memory cell from inner container and places it nearby. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~88 car. (EN: 66) max=88 -->
+  <USH_GE_CommandMemoryContainerEjectDesc>Retire la cellule de souvenirs du conteneur interne et la place à proximité.</USH_GE_CommandMemoryContainerEjectDesc>
+
+  <!-- EN: Contains nothing. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <USH_GE_CommandMemoryContainerEjectFailEmpty>Ne contient rien.</USH_GE_CommandMemoryContainerEjectFailEmpty>
+
+  <!-- EN: Eject upgrade lens -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <USH_GE_CommandUpgradeEject>Éjecter la lentille</USH_GE_CommandUpgradeEject>
+
+  <!-- EN: Removes the lens instructions from mechanites coating and places them in a socket on the ground. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~127 car. (EN: 96) max=127 -->
+  <USH_GE_CommandUpgradeEjectDesc>Retire du revêtement de mécanites les instructions de la lentille et les replace dans un support au sol.</USH_GE_CommandUpgradeEjectDesc>
+
+  <!-- EN: No upgrade lens. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <USH_GE_CommandUpgradeEjectFailEmpty>Aucune lentille.</USH_GE_CommandUpgradeEjectFailEmpty>
+
+  <!-- EN: Zzzapp... -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <USH_GE_LetterLabelADPShortCircuit>Zzzapp...</USH_GE_LetterLabelADPShortCircuit>
+
+  <!-- EN: An overloading simulation in {0} has caused an energy discharge with ADP effects. -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_GE_ADPShortCircuit>Une simulation en surcharge dans cet appareil : {0} a provoqué une décharge d'énergie aux effets IIZ.</USH_GE_ADPShortCircuit>
+
+  <!-- EN: An overloading simulation in {0} has caused an energy discharge with ADP effects which started a fire. -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_GE_ADPShortCircuitStartedFire>Une simulation en surcharge dans cet appareil : {0} a provoqué une décharge d'énergie aux effets IIZ, qui a déclenché un incendie.</USH_GE_ADPShortCircuitStartedFire>
+
+  <!-- EN: All {0} Wd of energy in the connected batteries has been discharged in an electrical explosion. -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_GE_ADPShortCircuitDischargedEnergy>Les {0} Wj d'énergie des batteries reliées ont été libérés dans une explosion électrique.</USH_GE_ADPShortCircuitDischargedEnergy>
+
+  <!-- EN: This large amount of power has created an ADP explosion of considerable size. -->
+  <USH_GE_ADPShortCircuitWasLarge>Cette grande quantité d'énergie a créé une explosion IIZ d'une ampleur considérable.</USH_GE_ADPShortCircuitWasLarge>
+
+  <!-- EN: Hssss... -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <USH_GE_LetterLabelOverclockIncident>Hssss...</USH_GE_LetterLabelOverclockIncident>
+
+  <!-- EN: An aggressive mechanites movement in {0} has caused the weapon to overheat and release flammable chemicals. -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_GE_OverclockIncident>Un mouvement agressif des mécanites a provoqué la surchauffe d'une arme et la libération de substances inflammables : {0}.</USH_GE_OverclockIncident>
+
+  <!-- EN: {0} has destabilized and exploded -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_GE_OverclockIncidentShort>Arme déstabilisée et explosée : {0}</USH_GE_OverclockIncidentShort>
+
+  <!-- EN: Overclocked -->
+  <USH_GE_Overclocked>Surcadencé</USH_GE_Overclocked>
+
+  <!-- EN: Overclock -->
+  <!-- Auto (mémoire de traduction, autre mod : torann.arimworldofmagic) : à relire -->
+  <USH_GE_Overclock>Surcadençage</USH_GE_Overclock>
+
+  <!-- EN: Overclocked by advanced mechanites coating designed to make the inner weapon components more efficient.\n\nWeapons with this powerful yet unstable mechanism are known to sporadically combust unless they're stabilized by upgrades or their user is non-flammable.\n\nOverclocking provides the following stats: -->
+  <!-- Contexte: Description / infobulle -->
+  <USH_GE_OverclockDesc>Surcadencée par un revêtement avancé de mécanites conçu pour rendre plus efficaces les composants internes de l'arme.\n\nLes armes dotées de ce mécanisme puissant mais instable sont connues pour s'enflammer de temps à autre, sauf si des améliorations les stabilisent ou si leur utilisateur est ininflammable.\n\nLe surcadençage apporte les statistiques suivantes :</USH_GE_OverclockDesc>
+
+  <!-- EN: Gamma serum failed to persuade {PAWN}. The process continues -->
+  <!-- Conserver tels quels : {PAWN} -->
+  <USH_GE_GammaSerumFail>Le sérum gamma n'a pas réussi à persuader {PAWN}. Le processus continue</USH_GE_GammaSerumFail>
+
+  <!-- EN: Gamma serum failed to persuade {PAWN} and caused minor brain damage. The process continues -->
+  <!-- Conserver tels quels : {PAWN} -->
+  <USH_GE_GammaSerumFailHarm>Le sérum gamma n'a pas réussi à persuader {PAWN} et a causé de légères lésions cérébrales. Le processus continue</USH_GE_GammaSerumFailHarm>
+
+  <!-- EN: Gamma serum injected to {PAWN} stopped working without success -->
+  <!-- Conserver tels quels : {PAWN} -->
+  <USH_GE_GammaSerumFailFinal>Le sérum gamma injecté à {PAWN} a cessé d'agir sans succès</USH_GE_GammaSerumFailFinal>
+
+  <!-- EN: Gamma serum outcome -->
+  <USH_GE_GammaSerumSuccess>Résultat du sérum gamma</USH_GE_GammaSerumSuccess>
+
+  <!-- EN: Gamma serum has successfully cracked {PAWN} who will now accept anything he's told. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {PAWN} -->
+  <USH_GE_GammaSerumSuccessDesc>Le sérum gamma a fait céder {PAWN}, qui acceptera désormais tout ce qu'on lui dira.</USH_GE_GammaSerumSuccessDesc>
+
+  <!-- EN: Choose overclocked firearm -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <USH_GE_CommandChooseFirearm>Choisir une arme surcadencée</USH_GE_CommandChooseFirearm>
+
+  <!-- EN: Not overclockable -->
+  <USH_GE_NotOverclockable>Surcadençage impossible</USH_GE_NotOverclockable>
+
+  <!-- EN: Cannot install -->
+  <!-- Auto (mémoire de traduction, autre mod : ushanka.hackingexpansion) : à relire -->
+  <USH_GE_CannotInstall>Installation impossible</USH_GE_CannotInstall>
+
+  <!-- EN: Install {0} on firearm -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_GE_InstallUpgrade>Installer sur l'arme à feu : {0}</USH_GE_InstallUpgrade>
+
+  <!-- EN: Upgrade slot occupied -->
+  <USH_GE_SlotTaken>Emplacement d'amélioration occupé</USH_GE_SlotTaken>
+
+  <!-- EN: Not overclocked -->
+  <USH_GE_NotOverclocked>Non surcadencée</USH_GE_NotOverclocked>
+
+  <!-- EN: Upgrade slot -->
+  <USH_GE_UpgradeSlot>Emplacement d'amélioration</USH_GE_UpgradeSlot>
+
+  <!-- EN: Empty -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <USH_GE_Empty>Vide</USH_GE_Empty>
+
+  <!-- EN: An empty upgrade socket for providing the mechanites coating with additional instructions. -->
+  <!-- Contexte: Description / infobulle -->
+  <USH_GE_SocketEmptyDesc>Un support d'amélioration vide, qui fournit des instructions supplémentaires au revêtement de mécanites.</USH_GE_SocketEmptyDesc>
+
+  <!-- EN: Extracting neutroamine from {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_GE_NeutroamineJobString>Extrait la neutroamine de : {0}</USH_GE_NeutroamineJobString>
+
+  <!-- EN: Extract neutroamine x{1} from {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {1} {0} -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <USH_GE_NeutroamineRecipeLabel>Extraire neutroamine x{1} de : {0}</USH_GE_NeutroamineRecipeLabel>
+
+  <!-- EN: Extract (neutroamine x{0}) from ({2} x{1}) -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {2} {1} -->
+  <USH_GE_NeutroamineRecipeDesc>Extraire (neutroamine x{0}) de ({2} x{1})</USH_GE_NeutroamineRecipeDesc>
+
+  <!-- EN: Fire rate multiplier -->
+  <USH_GE__BurstShotSpeedMultiplier>Multiplicateur de cadence de tir</USH_GE__BurstShotSpeedMultiplier>
+
+  <!-- EN: A multiplier applied to this weapon's time between shots. -->
+  <!-- Contexte: Description / infobulle -->
+  <USH_GE__BurstShotSpeedMultiplierDesc>Un multiplicateur appliqué au temps entre les tirs de cette arme.</USH_GE__BurstShotSpeedMultiplierDesc>
+
+  <!-- EN: Modify -->
+  <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
+  <USH_GE_ModsTab>Modifier</USH_GE_ModsTab>
+
+  <!-- EN: Mood multipliers -->
+  <USH_GE_MoodMultipliers>Multiplicateurs d'humeur</USH_GE_MoodMultipliers>
+
+  <!-- EN: Positive memory -->
+  <USH_GE_PositiveMem>Souvenir positif</USH_GE_PositiveMem>
+
+  <!-- EN: Negative memory enjoyer -->
+  <USH_GE_NegativeEnjoyer>Amateur de souvenirs négatifs</USH_GE_NegativeEnjoyer>
+
+  <!-- EN: Memory pylon -->
+  <USH_GE_MemPylon>Pylône à souvenirs</USH_GE_MemPylon>
+
+  <!-- EN: Forming duration multiplier -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <USH_GE_FormingMultiplierSetting>Multiplicateur de durée de façonnage</USH_GE_FormingMultiplierSetting>
+
+  <!-- EN: Total forming duration in glittertech fabricator will be multiplied by {0}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_GE_FormingMultiplierSettingDesc>La durée totale de façonnage au fabricateur avancé sera multipliée par {0}.</USH_GE_FormingMultiplierSettingDesc>
+
+  <!-- EN: Positive cell mood multiplier -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <USH_GE_PositiveMultiplierSetting>Multiplicateur d'humeur des cellules positives</USH_GE_PositiveMultiplierSetting>
+
+  <!-- EN: Base mood offset from cloned positive memory will be multiplied by {0}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_GE_PositiveMultiplierSettingDesc>L'effet de base sur l'humeur d'un souvenir positif cloné sera multiplié par {0}.</USH_GE_PositiveMultiplierSettingDesc>
+
+  <!-- EN: Negative cell mood multiplier -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <USH_GE_NegativeMultiplierSetting>Multiplicateur d'humeur des cellules négatives</USH_GE_NegativeMultiplierSetting>
+
+  <!-- EN: Base mood offset from cloned negative memory will be multiplied by {0}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_GE_NegativeMultiplierSettingDesc>L'effet de base sur l'humeur d'un souvenir négatif cloné sera multiplié par {0}.</USH_GE_NegativeMultiplierSettingDesc>
+
+  <!-- EN: Memory pylon mood multiplier -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <USH_GE_PylonMultiplierSetting>Multiplicateur d'humeur des pylônes à souvenirs</USH_GE_PylonMultiplierSetting>
+
+  <!-- EN: Mood offset from memory pylon thoughts will be multiplied by {0}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_GE_PylonMultiplierSettingDesc>L'effet sur l'humeur des pensées dues aux pylônes à souvenirs sera multiplié par {0}.</USH_GE_PylonMultiplierSettingDesc>
+
+  <!-- EN: Disable changing skin color -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <USH_GE_SkinSetting>Ne pas changer la couleur de peau</USH_GE_SkinSetting>
+
+  <!-- EN: If this setting is disabled, the skin replacements will change pawn's skin color according to the replacement resource color.\nNote that if you enable it, it won't affect already installed implants. You would need to operate on the pawn again to have the default skin color. -->
+  <!-- Contexte: Description / infobulle -->
+  <USH_GE_SkinSettingDesc>Si cette option est désactivée, les peaux de remplacement changent la couleur de peau du personnage selon leur matériau.\nSi vous l'activez, les implants déjà installés ne sont pas modifiés : il faut opérer de nouveau le personnage pour lui rendre sa couleur de peau par défaut.</USH_GE_SkinSettingDesc>
+
+  <!-- EN: Doubled neutroamine extraction ingredients -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <USH_GE_NeutroamineSetting>Doubler les ingrédients d'extraction de neutroamine</USH_GE_NeutroamineSetting>
+
+  <!-- EN: If this setting is enabled the extraction recipes will require doubled ingredients. If you find the extractor building OP for your playthrough, that's the place to make it right. Requires game restart. -->
+  <!-- Contexte: Description / infobulle -->
+  <USH_GE_NeutroamineSettingDesc>Si cette option est activée, les recettes d'extraction demandent deux fois plus d'ingrédients. Si vous trouvez l'extracteur trop puissant pour votre partie, c'est ici que cela se règle. Nécessite un redémarrage du jeu.</USH_GE_NeutroamineSettingDesc>
+
+  <!-- EN: Reset options to default -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <USH_GE_ResetSettings>Rétablir les options par défaut</USH_GE_ResetSettings>
+
+  <!-- EN: Glitterworld debris -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <USH_GE_LetterLabelGlittershipChunk>Débris d'un monde avancé</USH_GE_LetterLabelGlittershipChunk>
+
+  <!-- EN: A mysterious piece of glitterworld debris has crashed nearby.\n\nIts significant disturbance of the nearby energy field will cause frequent lightning strikes.\n\nDestroy it to extract valuable resources. But beware - it will probably defend itself. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <USH_GE_LetterGlittershipChunk>Un mystérieux débris d'un monde avancé s'est écrasé à proximité.\n\nLa forte perturbation qu'il cause dans le champ d'énergie environnant provoquera de fréquents éclairs.\n\nDétruisez-le pour en extraire des ressources précieuses. Mais attention : il se défendra probablement.</USH_GE_LetterGlittershipChunk>
+
+</LanguageData>

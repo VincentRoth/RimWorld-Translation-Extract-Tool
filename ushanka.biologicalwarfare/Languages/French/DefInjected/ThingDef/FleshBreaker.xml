@@ -1,0 +1,168 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: flesh-breaker chemical gas -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <USH_FleshBreakerGas.label>gaz chimique brise-chair</USH_FleshBreakerGas.label>
+
+  <!-- EN: A flesh-breaker pathogen gas -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <USH_FleshBreakerGas.description>Un gaz de pathogènes brise-chair</USH_FleshBreakerGas.description>
+
+  <!-- EN: flesh-breaker gas shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <USH_FleshBreakerShell.label>obus à gaz brise-chair</USH_FleshBreakerShell.label>
+
+  <!-- EN: A shell filled with flesh-breaker gas. Can be fired from mortars. Explodes when damaged infecting everyone nearby. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <USH_FleshBreakerShell.description>Un obus rempli de gaz brise-chair. Peut être tiré par un mortier. Explose quand il est endommagé et infecte tout le monde aux alentours.</USH_FleshBreakerShell.description>
+
+  <!-- EN: flesh-breaker gas shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <USH_FleshBreakerShellBullet.label>obus à gaz brise-chair</USH_FleshBreakerShellBullet.label>
+
+  <!-- EN: A flesh-breaker gas shell -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <USH_FleshBreakerShellBullet.description>Un obus à gaz brise-chair</USH_FleshBreakerShellBullet.description>
+
+  <!-- EN: flesh-breaker gas barrel -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <USH_FleshBreakerBarrel.label>baril de gaz brise-chair</USH_FleshBreakerBarrel.label>
+
+  <!-- EN: A barrel full of flesh-breaker gas. Ignites upon getting shot, which results in a massive gas explosion infecting everyone around it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <USH_FleshBreakerBarrel.description>Un baril plein de gaz brise-chair. S'enflamme quand on lui tire dessus, ce qui provoque une énorme explosion de gaz et infecte tout le monde aux alentours.</USH_FleshBreakerBarrel.description>
+
+  <!-- EN: activate -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <USH_FleshBreakerVent.comps.CompGasVent.jobString>activer</USH_FleshBreakerVent.comps.CompGasVent.jobString>
+
+  <!-- EN: cooling off -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <USH_FleshBreakerVent.comps.CompGasVent.onCooldownString>refroidit</USH_FleshBreakerVent.comps.CompGasVent.onCooldownString>
+
+  <!-- EN: flesh-breaker gas vent -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <USH_FleshBreakerVent.label>bouche à gaz brise-chair</USH_FleshBreakerVent.label>
+
+  <!-- EN: A wall-mounted vent capable of releasing toxic compounds of flesh-breaker gas into the targeted area. Consumes pathogens per every gas release and requires activation by a colonist. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <USH_FleshBreakerVent.description>Une bouche murale capable de libérer les composés toxiques du gaz brise-chair dans la zone ciblée. Consomme des pathogènes à chaque libération de gaz et doit être activée par un colon.</USH_FleshBreakerVent.description>
+
+  <!-- EN: Missiles -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <USH_FleshBreakerMissileLauncher.comps.CompRefuelable.fuelLabel>Missiles</USH_FleshBreakerMissileLauncher.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Missiles -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <USH_FleshBreakerMissileLauncher.comps.CompRefuelable.fuelGizmoLabel>Missiles</USH_FleshBreakerMissileLauncher.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Missing missiles -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <USH_FleshBreakerMissileLauncher.comps.CompRefuelable.outOfFuelMessage>Missiles manquants</USH_FleshBreakerMissileLauncher.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: activate -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <USH_FleshBreakerMissileLauncher.comps.CompInteractableRocketswarmLauncher.jobString>activer</USH_FleshBreakerMissileLauncher.comps.CompInteractableRocketswarmLauncher.jobString>
+
+  <!-- EN: cooling off -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <USH_FleshBreakerMissileLauncher.comps.CompInteractableRocketswarmLauncher.onCooldownString>refroidit</USH_FleshBreakerMissileLauncher.comps.CompInteractableRocketswarmLauncher.onCooldownString>
+
+  <!-- EN: flesh-breaker gas missile launcher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <USH_FleshBreakerMissileLauncher.label>lance-missiles à gaz brise-chair</USH_FleshBreakerMissileLauncher.label>
+
+  <!-- EN: A military-grade flesh-breaker gas missile launcher that fires a single barrage of rockets covering a large area with flesh-breaker gas. The turret does not fire until someone activates it. It is very effective against sieges, but less effective against moving targets. A single burst of missiles can severely weaken any siege, potentially killing raiders.\nAn integrated targeting system makes it effective over long distances.\n\nOnce fired, it must cool off for hours and be reloaded to fire again. It's refueled with large quantities of flesh-breaker chemical pathogens. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <USH_FleshBreakerMissileLauncher.description>Un lance-missiles à gaz brise-chair de qualité militaire, qui tire un unique barrage de roquettes et couvre une grande zone de gaz brise-chair. La tourelle ne tire que si quelqu'un l'active. Elle est très efficace contre les sièges, mais moins contre les cibles mobiles. Une seule salve de missiles peut gravement affaiblir n'importe quel siège, voire tuer des pillards.\nUn système de visée intégré la rend efficace à longue distance.\n\nAprès un tir, elle doit refroidir pendant des heures et être rechargée avant de tirer à nouveau. Elle se recharge avec de grandes quantités de pathogènes chimiques brise-chair.</USH_FleshBreakerMissileLauncher.description>
+
+  <!-- EN: missile tube -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <USH_FleshBreakerMissileLauncherTurret.label>tube lance-missiles</USH_FleshBreakerMissileLauncherTurret.label>
+
+  <!-- EN: A missile tube of the type usually mounted on a {0} gas missile launcher turret. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_FleshBreakerMissileLauncherTurret.description>Un tube lance-missiles, du type généralement monté sur une tourelle lance-missiles à gaz ({0}).</USH_FleshBreakerMissileLauncherTurret.description>
+
+  <!-- EN: missile tube -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <USH_FleshBreakerMissileLauncherTurret.verbs.Verb_Shoot.label>tube lance-missiles</USH_FleshBreakerMissileLauncherTurret.verbs.Verb_Shoot.label>
+
+  <!-- EN: gas missile -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <USH_FleshBreakerMissileBullet.label>missile à gaz</USH_FleshBreakerMissileBullet.label>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <USH_FleshBreakerGrenadeLauncher.tools.stock.label>crosse</USH_FleshBreakerGrenadeLauncher.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <USH_FleshBreakerGrenadeLauncher.tools.barrel.label>canon</USH_FleshBreakerGrenadeLauncher.tools.barrel.label>
+
+  <!-- EN: flesh-breaker gas grenade launcher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <USH_FleshBreakerGrenadeLauncher.label>lance-grenades à gaz brise-chair</USH_FleshBreakerGrenadeLauncher.label>
+
+  <!-- EN: A military-grade flesh-breaker gas grenade launcher intended for anti-infantry use. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <USH_FleshBreakerGrenadeLauncher.description>Un lance-grenades à gaz brise-chair de qualité militaire, destiné à l'usage anti-infanterie.</USH_FleshBreakerGrenadeLauncher.description>
+
+  <!-- EN: flesh-breaker gas grenade launcher -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <USH_FleshBreakerGrenadeLauncher.verbs.Verb_Shoot.label>lance-grenades à gaz brise-chair</USH_FleshBreakerGrenadeLauncher.verbs.Verb_Shoot.label>
+
+  <!-- EN: gas grenade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <USH_FleshBreakerGrenadeBullet.label>grenade à gaz</USH_FleshBreakerGrenadeBullet.label>
+
+  <!-- EN: A gas grenade -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <USH_FleshBreakerGrenadeBullet.description>Une grenade à gaz</USH_FleshBreakerGrenadeBullet.description>
+
+  <!-- EN: Inject {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (officiel) : à relire -->
+  <USH_FleshBreaker.ingestible.ingestCommandString>S'injecter du {0}</USH_FleshBreaker.ingestible.ingestCommandString>
+
+  <!-- EN: Injecting {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (officiel) : à relire -->
+  <USH_FleshBreaker.ingestible.ingestReportString>S'injecte du {0}.</USH_FleshBreaker.ingestible.ingestReportString>
+
+  <!-- EN: flesh-breaker -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <USH_FleshBreaker.label>brise-chair</USH_FleshBreaker.label>
+
+  <!-- EN: A drug that exhausts the body, attacking the brain, lungs, stomach, and eyes. It induces unbearable hallucinations and general weakness in the organism. It is utilized in urbworlds as an illegal interrogation technique. Its properties make it a perfect candidate for a non-lethal chemical weapon. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <USH_FleshBreaker.description>Une drogue qui épuise le corps en s'attaquant au cerveau, aux poumons, à l'estomac et aux yeux. Elle provoque des hallucinations insupportables et une faiblesse générale de l'organisme. Sur les mondes urbains, elle sert de technique d'interrogatoire illégale. Ses propriétés en font une candidate parfaite pour une arme chimique non mortelle.</USH_FleshBreaker.description>
+
+</LanguageData>

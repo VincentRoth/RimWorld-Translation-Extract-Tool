@@ -1,0 +1,221 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: volt beam -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <DV_VoltProj_Pistol.label>rayon volt</DV_VoltProj_Pistol.label>
+
+  <!-- EN: volt beam -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <DV_VoltProj_Carbine.label>rayon volt</DV_VoltProj_Carbine.label>
+
+  <!-- EN: volt beam -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <DV_VoltProj_Trenchgun.label>rayon volt</DV_VoltProj_Trenchgun.label>
+
+  <!-- EN: volt beam -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <DV_VoltProj_Rifle.label>rayon volt</DV_VoltProj_Rifle.label>
+
+  <!-- EN: volt beam -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <DV_VoltProj_Gattler.label>rayon volt</DV_VoltProj_Gattler.label>
+
+  <!-- EN: volt beam -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <DV_VoltProj_DMR.label>rayon volt</DV_VoltProj_DMR.label>
+
+  <!-- EN: volt beam -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <DV_VoltProj_Sniper.label>rayon volt</DV_VoltProj_Sniper.label>
+
+  <!-- EN: volt rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <DV_Gun_VoltRifle.label>fusil volt</DV_Gun_VoltRifle.label>
+
+  <!-- EN: A simple, single-fire lens array rifle. It fires beams of compressed photons that sear flesh. Needs time to cool down between each shot, but it can make tighter beams, giving it a better range. Ineffective against any armor. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_VoltRifle.description>Un simple fusil à réseau de lentilles, à un coup. Il tire des rayons de photons comprimés qui brûlent la chair. Il doit refroidir entre deux tirs, mais produit des rayons plus serrés, ce qui lui donne une meilleure portée. Inefficace contre toute armure.</DV_Gun_VoltRifle.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Gun_VoltRifle.tools.stock.label>crosse</DV_Gun_VoltRifle.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_VoltRifle.tools.barrel.label>canon</DV_Gun_VoltRifle.tools.barrel.label>
+
+  <!-- EN: volt rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <DV_Gun_VoltRifle.verbs.Verb_Shoot.label>fusil volt</DV_Gun_VoltRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: volt pistol -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <DV_Gun_VoltPistol.label>pistolet volt</DV_Gun_VoltPistol.label>
+
+  <!-- EN: A stubby lens array pistol. It fires beams of compressed photons that sear flesh. It has a short cooldown thanks to the large cooling cylinder, it has low range but good accuracy in close quarters. Ineffective against any armor. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_VoltPistol.description>Un pistolet trapu à réseau de lentilles. Il tire des rayons de photons comprimés qui brûlent la chair. Il refroidit vite grâce à son grand cylindre de refroidissement ; sa portée est faible, mais sa précision est bonne en combat rapproché. Inefficace contre toute armure.</DV_Gun_VoltPistol.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Gun_VoltPistol.tools.stock.label>crosse</DV_Gun_VoltPistol.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_VoltPistol.tools.barrel.label>canon</DV_Gun_VoltPistol.tools.barrel.label>
+
+  <!-- EN: volt pistol -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DV_Gun_VoltPistol.verbs.Verb_Shoot.label>pistolet volt</DV_Gun_VoltPistol.verbs.Verb_Shoot.label>
+
+  <!-- EN: volt carbine -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <DV_Gun_VoltCarbine.label>carabine volt</DV_Gun_VoltCarbine.label>
+
+  <!-- EN: A light, automatic lens array carbine. It fires beams of compressed photons that sear flesh. It has decent range, good power, good accuracy.  Ineffective against any armor. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_VoltCarbine.description>Une carabine automatique légère à réseau de lentilles. Elle tire des rayons de photons comprimés qui brûlent la chair. Sa portée est correcte, sa puissance et sa précision sont bonnes. Inefficace contre toute armure.</DV_Gun_VoltCarbine.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Gun_VoltCarbine.tools.stock.label>crosse</DV_Gun_VoltCarbine.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_VoltCarbine.tools.barrel.label>canon</DV_Gun_VoltCarbine.tools.barrel.label>
+
+  <!-- EN: volt carbine -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <DV_Gun_VoltCarbine.verbs.Verb_Shoot.label>carabine volt</DV_Gun_VoltCarbine.verbs.Verb_Shoot.label>
+
+  <!-- EN: volt trenchgun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <DV_Gun_VoltTrenchgun.label>fusil de tranchée volt</DV_Gun_VoltTrenchgun.label>
+
+  <!-- EN: A stocky lens array scatterer. It fires beams of compressed photons that sear flesh. It has low range but high power. The scattering lens makes the beams split upon firing.  Ineffective against any armor. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_VoltTrenchgun.description>Un disperseur trapu à réseau de lentilles. Il tire des rayons de photons comprimés qui brûlent la chair. Sa portée est faible, mais sa puissance est élevée. La lentille de dispersion divise les rayons au moment du tir. Inefficace contre toute armure.</DV_Gun_VoltTrenchgun.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Gun_VoltTrenchgun.tools.stock.label>crosse</DV_Gun_VoltTrenchgun.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_VoltTrenchgun.tools.barrel.label>canon</DV_Gun_VoltTrenchgun.tools.barrel.label>
+
+  <!-- EN: volt trenchgun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DV_Gun_VoltTrenchgun.verbs.Verb_Shoot.label>fusil de tranchée volt</DV_Gun_VoltTrenchgun.verbs.Verb_Shoot.label>
+
+  <!-- EN: volt DMR -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <DV_Gun_VoltDMR.label>DMR volt</DV_Gun_VoltDMR.label>
+
+  <!-- EN: An ergonomic lens array marksman rifle. It fires beams of compressed photons that sear flesh. It has good range and good accuracy thanks to the elongated cylinder. Ineffective against any armor. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_VoltDMR.description>Un fusil de tireur d'élite ergonomique à réseau de lentilles. Il tire des rayons de photons comprimés qui brûlent la chair. Il a une bonne portée et une bonne précision grâce à son cylindre allongé. Inefficace contre toute armure.</DV_Gun_VoltDMR.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Gun_VoltDMR.tools.stock.label>crosse</DV_Gun_VoltDMR.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_VoltDMR.tools.barrel.label>canon</DV_Gun_VoltDMR.tools.barrel.label>
+
+  <!-- EN: volt DMR -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <DV_Gun_VoltDMR.verbs.Verb_Shoot.label>DMR volt</DV_Gun_VoltDMR.verbs.Verb_Shoot.label>
+
+  <!-- EN: volt sniper rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <DV_Gun_VoltSniper.label>fusil de précision volt</DV_Gun_VoltSniper.label>
+
+  <!-- EN: A heavy, long-range lens array sniper rifle. It fires tight beams of compressed photons that sear flesh. It compresses beams far better than other volt weapons, allowing them to travel for longer. The tight beams are also more capable at punching through armor, but are still quite ineffective at it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_VoltSniper.description>Un lourd fusil de précision à longue portée à réseau de lentilles. Il tire des rayons serrés de photons comprimés qui brûlent la chair. Il comprime bien mieux les rayons que les autres armes volt, ce qui leur permet d'aller plus loin. Ces rayons serrés percent aussi mieux les armures, mais restent assez inefficaces contre elles.</DV_Gun_VoltSniper.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Gun_VoltSniper.tools.stock.label>crosse</DV_Gun_VoltSniper.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_VoltSniper.tools.barrel.label>canon</DV_Gun_VoltSniper.tools.barrel.label>
+
+  <!-- EN: volt sniper rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DV_Gun_VoltSniper.verbs.Verb_Shoot.label>fusil de précision volt</DV_Gun_VoltSniper.verbs.Verb_Shoot.label>
+
+  <!-- EN: volt chaingun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <DV_Gun_VoltChaingun.label>mitrailleuse rotative volt</DV_Gun_VoltChaingun.label>
+
+  <!-- EN: A cumbersome, automatic lens array chaingun. It fires volleys of beams composed of compressed photons that sear flesh. It has decent range, but is inaccurate. The wider cooling cylinder allows it to fire far more beams than other volt weapons. Ineffective against any armor. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_VoltChaingun.description>Une encombrante mitrailleuse rotative automatique à réseau de lentilles. Elle tire des volées de rayons de photons comprimés qui brûlent la chair. Sa portée est correcte, mais elle est imprécise. Son cylindre de refroidissement plus large lui permet de tirer bien plus de rayons que les autres armes volt. Inefficace contre toute armure.</DV_Gun_VoltChaingun.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Gun_VoltChaingun.tools.stock.label>crosse</DV_Gun_VoltChaingun.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_VoltChaingun.tools.barrel.label>canon</DV_Gun_VoltChaingun.tools.barrel.label>
+
+  <!-- EN: volt chaingun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <DV_Gun_VoltChaingun.verbs.Verb_Shoot.label>mitrailleuse rotative volt</DV_Gun_VoltChaingun.verbs.Verb_Shoot.label>
+
+</LanguageData>

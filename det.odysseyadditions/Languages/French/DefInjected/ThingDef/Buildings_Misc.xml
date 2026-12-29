@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: freight shuttle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <DV_CargoShuttle.label>navette de fret</DV_CargoShuttle.label>
+
+  <!-- EN: A large, chemfuel-powered cargo transport shuttle designed for hauling resources. It is capable of reaching orbital locations. Less fuel efficient than a passenger shuttle, but can carry far more.\n\n<color=#02b2e9ff>Gameplay use:</color> The increased fuel use makes the freight shuttle a bad choice for light transport, but for large resource hauls it's the far better choice. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Conserver tels quels : <color=#02b2e9ff> </color> -->
+  <DV_CargoShuttle.description>Une grande navette de transport de marchandises au chemfuel, conçue pour acheminer des ressources. Elle peut atteindre les sites orbitaux. Elle consomme plus qu'une navette passagers, mais peut transporter bien davantage.\n\n&lt;color=#02b2e9ff&gt;En jeu :&lt;/color&gt; sa consommation accrue en fait un mauvais choix pour les transports légers, mais c'est de loin le meilleur pour les gros chargements de ressources.</DV_CargoShuttle.description>
+
+  <!-- EN: {0} is ready to launch again. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_CargoShuttle.comps.CompLaunchable.cooldownEndedMessage>{0} peut de nouveau décoller.</DV_CargoShuttle.comps.CompLaunchable.cooldownEndedMessage>
+
+  <!-- EN: Chemfuel -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_CargoShuttle.comps.CompRefuelable.fuelLabel>Chemfuel</DV_CargoShuttle.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Chemfuel -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_CargoShuttle.comps.CompRefuelable.fuelGizmoLabel>Chemfuel</DV_CargoShuttle.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: freight shuttle (incoming) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <DV_CargoShuttleIncoming.label>navette de fret (en approche)</DV_CargoShuttleIncoming.label>
+
+  <!-- EN: freight shuttle (leaving) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <DV_CargoShuttleLeaving.label>navette de fret (en partance)</DV_CargoShuttleLeaving.label>
+
+  <!-- EN: grav podcar -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <DV_GravPodCar.label>voiture nacelle à graviton</DV_GravPodCar.label>
+
+  <!-- EN: A luxurious, two-seater passenger vehicle powered by a gravcore. The gravlift system allows the vehicle to be incredibly fuel-efficient, negating the effects of gravity and allowing for a smooth, calm ride. It still utilizes chemfuel for forward thrust, but much less than normal shuttles do. Podcars like these are commonplace on particularly inhabited glitterworlds.\n\nNotably, some models are shipped with low-level AI cores for self-driving capabilities and companionship on long trips.\n\n<color=#02b2e9ff>Gameplay use:</color> While vastly lacking in trunk space and seating, the grav podcar is the most efficient method of reusable transport, traveling at 1 tile per fuel, it also has the shortest cooldown. A good choice for quests. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Conserver tels quels : <color=#02b2e9ff> </color> -->
+  <DV_GravPodCar.description>Un luxueux véhicule de tourisme à deux places, alimenté par un noyau gravitationnel. Son système de portance gravitationnelle annule les effets de la gravité : le véhicule consomme incroyablement peu et le trajet est doux et calme. Il utilise encore du chemfuel pour la poussée avant, mais bien moins que les navettes ordinaires. Ce genre de voiture nacelle est courant sur les mondes avancés les plus peuplés.\n\nCertains modèles sont livrés avec un noyau IA de bas niveau, pour la conduite autonome et la compagnie lors des longs trajets.\n\n&lt;color=#02b2e9ff&gt;En jeu :&lt;/color&gt; malgré un coffre et un nombre de places très limités, la voiture nacelle à graviton est le moyen de transport réutilisable le plus économe, avec 1 case par unité de carburant ; elle a aussi le temps de recharge le plus court. Un bon choix pour les quêtes.</DV_GravPodCar.description>
+
+  <!-- EN: {0} is ready to launch again. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_GravPodCar.comps.CompLaunchable.cooldownEndedMessage>{0} peut de nouveau décoller.</DV_GravPodCar.comps.CompLaunchable.cooldownEndedMessage>
+
+  <!-- EN: Chemfuel -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_GravPodCar.comps.CompRefuelable.fuelLabel>Chemfuel</DV_GravPodCar.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Chemfuel -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_GravPodCar.comps.CompRefuelable.fuelGizmoLabel>Chemfuel</DV_GravPodCar.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: grav podcar (incoming) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <DV_GravCarIncoming.label>voiture nacelle à graviton (en approche)</DV_GravCarIncoming.label>
+
+  <!-- EN: grav podcar (leaving) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <DV_GravCarLeaving.label>voiture nacelle à graviton (en partance)</DV_GravCarLeaving.label>
+
+</LanguageData>

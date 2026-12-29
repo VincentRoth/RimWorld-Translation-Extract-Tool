@@ -1,0 +1,153 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {PAWN} doesn't carry any disease that can be sampled. -->
+  <!-- Conserver tels quels : {PAWN} -->
+  <USH_NoDisease>{PAWN} n'a aucune maladie qui puisse être prélevée.</USH_NoDisease>
+
+  <!-- EN: Insert {ITEM} to sample container -->
+  <!-- Conserver tels quels : {ITEM} -->
+  <USH_InsertSample>Insérer dans le conteneur d'échantillons : {ITEM}</USH_InsertSample>
+
+  <!-- EN: Extract sample -->
+  <USH_ExtractSample>Extraire l'échantillon</USH_ExtractSample>
+
+  <!-- EN: Contained sample: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_ContainedSample>Échantillon contenu : {0}</USH_ContainedSample>
+
+  <!-- EN: Missing {TYPE} sample. -->
+  <!-- Conserver tels quels : {TYPE} -->
+  <USH_NoSample>Échantillon manquant : {TYPE}.</USH_NoSample>
+
+  <!-- EN: {BUILDING} already contains disease sample. -->
+  <!-- Conserver tels quels : {BUILDING} -->
+  <USH_SampleContainerFull>{BUILDING} : contient déjà un échantillon de maladie.</USH_SampleContainerFull>
+
+  <!-- EN: already empty -->
+  <USH_SampleContainerEmpty>déjà vide</USH_SampleContainerEmpty>
+
+  <!-- EN: {BUILDING} only accept {TYPE} samples. -->
+  <!-- Conserver tels quels : {BUILDING} {TYPE} -->
+  <USH_SampleContainerTypeMismatch>{BUILDING} : n'accepte que les échantillons de ce type : {TYPE}.</USH_SampleContainerTypeMismatch>
+
+  <!-- EN: Not placed in a room. -->
+  <USH_ReplicatorNoRoom>Ne se trouve pas dans une pièce.</USH_ReplicatorNoRoom>
+
+  <!-- EN: The room area is bigger then {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_ReplicatorRoomTooBig>La surface de la pièce dépasse {0}.</USH_ReplicatorRoomTooBig>
+
+  <!-- EN: The room is not fully roofed. -->
+  <USH_ReplicatorRoomUnroofed>La pièce n'est pas entièrement couverte.</USH_ReplicatorRoomUnroofed>
+
+  <!-- EN: Incubation ends in: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_IncubatorTimeLeft>Fin de l'incubation dans : {0}</USH_IncubatorTimeLeft>
+
+  <!-- EN: Will produce: {0} {1} patogens -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <USH_IncubatorWillProduce>Produira : {0} pathogènes ({1})</USH_IncubatorWillProduce>
+
+  <!-- EN: can't during incubation -->
+  <USH_IncubationInProgress>impossible pendant l'incubation</USH_IncubationInProgress>
+
+  <!-- EN: Insert disease sample to begin researching. -->
+  <USH_InsertSampleToResearch>Insérez un échantillon de maladie pour lancer la recherche.</USH_InsertSampleToResearch>
+
+  <!-- EN: No vaccine can be developed from this sample. -->
+  <USH_WrongSampleToResearch>Aucun vaccin ne peut être mis au point à partir de cet échantillon.</USH_WrongSampleToResearch>
+
+  <!-- EN: {THING} succesfully healed {HEDIFF} carried by {PAWN}. -->
+  <!-- Conserver tels quels : {THING} {HEDIFF} {PAWN} -->
+  <USH_ThingHealed>{PAWN} : guérison réussie ({HEDIFF}) grâce à cet objet : {THING}.</USH_ThingHealed>
+
+  <!-- EN: Consumes {0} fuel per gas spread. -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_GasVentConsumtion>Consomme {0} unités de carburant par diffusion de gaz.</USH_GasVentConsumtion>
+
+  <!-- EN: Choose a vent to activate in the same power network. -->
+  <USH_GasVentChoose>Choisissez une bouche à activer dans le même réseau électrique.</USH_GasVentChoose>
+
+  <!-- EN: Can't activate {0}: {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <USH_GasVentCantActivate>Impossible d'activer {0} : {1}.</USH_GasVentCantActivate>
+
+  <!-- EN: Activate all -->
+  <USH_GasVentActivateAll>Tout activer</USH_GasVentActivateAll>
+
+  <!-- EN: Related condition: {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_VirusReplicationRelated>Affection liée : {0}.</USH_VirusReplicationRelated>
+
+  <!-- EN: Will yield: {0} pathogens. -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_VirusReplicationCount>Donnera : {0} pathogènes.</USH_VirusReplicationCount>
+
+  <!-- EN: User -->
+  <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
+  <USH_User>Utilisateur</USH_User>
+
+  <!-- EN: Users -->
+  <USH_Users>Utilisateurs</USH_Users>
+
+  <!-- EN: Set users -->
+  <USH_SetUsers>Définir les utilisateurs</USH_SetUsers>
+
+  <!-- EN: Can't gather: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_CantGather>Collecte impossible : {0}</USH_CantGather>
+
+  <!-- EN: {DISEASE} can't be gathered on {BIOME} -->
+  <!-- Conserver tels quels : {DISEASE} {BIOME} -->
+  <USH_WrongBiome>{DISEASE} : collecte impossible dans ce biome ({BIOME})</USH_WrongBiome>
+
+  <!-- EN: prepared to infect -->
+  <USH_AlreadyGathered>prêt à infecter</USH_AlreadyGathered>
+
+  <!-- EN: Gathering progress: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_GatheringProgress>Progression de la collecte : {0}</USH_GatheringProgress>
+
+  <!-- EN: Speed multiplier from biome: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_GatheringMultiplier>Multiplicateur de vitesse du biome : {0}</USH_GatheringMultiplier>
+
+  <!-- EN: Ready to infect. -->
+  <USH_MechanitesReady>Prêt à infecter.</USH_MechanitesReady>
+
+  <!-- EN: Already infected with: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_AlreadyInfected>Déjà infecté par : {0}</USH_AlreadyInfected>
+
+  <!-- EN: Pathogen gas severity multiplier -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <USH_GasMultplierSetting>Multiplicateur de gravité des gaz pathogènes</USH_GasMultplierSetting>
+
+  <!-- EN: Pathogen gas severity per second will be multiplied by: {0}.\nIf you only want to infect pawns without killing them, I advise setting this to 1%. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_GasMultplierSettingDesc>La gravité par seconde des gaz pathogènes sera multipliée par : {0}.\nSi vous voulez seulement infecter les personnages sans les tuer, je conseille de régler cette valeur à 1 %.</USH_GasMultplierSettingDesc>
+
+  <!-- EN: Max gas infections before disappearing -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <USH_GasInfectionCountSetting>Infections par le gaz avant disparition (max.)</USH_GasInfectionCountSetting>
+
+  <!-- EN: Pathogen gas will infect pawns {0} times before disappearing.\nIf set to -1 the setting will be ignored. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_GasInfectionCountSettingDesc>Le gaz pathogène infectera les personnages {0} fois avant de disparaître.\nAvec la valeur -1, ce réglage est ignoré.</USH_GasInfectionCountSettingDesc>
+
+  <!-- EN: Shamblers spread necroa archovirus -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <USH_ShamblerInfectionSetting>Les zombies propagent l'archovirus necroa</USH_ShamblerInfectionSetting>
+
+  <!-- EN: When enabled shamblers will infect damaged pawns with necroa virus. -->
+  <!-- Contexte: Description / infobulle -->
+  <USH_ShamblerInfectionSettingDesc>Si cette option est activée, les zombies infectent avec le virus necroa les personnages qu'ils blessent.</USH_ShamblerInfectionSettingDesc>
+
+  <!-- EN: Reset options to default -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <USH_ResetSettings>Rétablir les options par défaut</USH_ResetSettings>
+
+</LanguageData>

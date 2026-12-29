@@ -1,0 +1,104 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: phase shank -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <DV_Gun_PhasePistol.label>surin de phase</DV_Gun_PhasePistol.label>
+
+  <!-- EN: A sidearm that boasts great cutting power. Built for tight spaces, its phase-cycle wheel condenses bursts of energy into sharp blades that can break intermolecular bonds. This combination of portability and penetrative power make it perfect for salvage operations, demolition, and carpentry. It also lends itself well to sieges and terror attacks, however, making it the preferred weapon of frontier crazies resourceful enough to get it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_PhasePistol.description>Une arme de poing dotée d'un grand pouvoir tranchant. Conçue pour les espaces exigus, sa roue à cycle de phase condense des salves d'énergie en lames affûtées capables de rompre les liaisons intermoléculaires. Cette alliance de portabilité et de pénétration la rend idéale pour la récupération, la démolition et la charpenterie. Mais elle se prête aussi très bien aux sièges et aux attentats, ce qui en fait l'arme préférée des fous de la frontière assez débrouillards pour s'en procurer une.</DV_Gun_PhasePistol.description>
+
+  <!-- EN: phase-cycler -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <DV_Gun_PhasePistol.tools.phasecycler.label>cycleur de phase</DV_Gun_PhasePistol.tools.phasecycler.label>
+
+  <!-- EN: handle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Gun_PhasePistol.tools.handle.label>poignée</DV_Gun_PhasePistol.tools.handle.label>
+
+  <!-- EN: housing -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <DV_Gun_PhasePistol.tools.housing.label>boîtier</DV_Gun_PhasePistol.tools.housing.label>
+
+  <!-- EN: phase shank -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DV_Gun_PhasePistol.verbs.Verb_Shoot.label>surin de phase</DV_Gun_PhasePistol.verbs.Verb_Shoot.label>
+
+  <!-- EN: energy blade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <DV_Bullet_PhaseBlade.label>lame d'énergie</DV_Bullet_PhaseBlade.label>
+
+  <!-- EN: energy blade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <DV_Bullet_PhaseBladeLong.label>lame d'énergie</DV_Bullet_PhaseBladeLong.label>
+
+  <!-- EN: phase saw -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <DV_Gun_PhaseRifle.label>scie de phase</DV_Gun_PhaseRifle.label>
+
+  <!-- EN: A rifle boasting immense cutting power that can penetrate solid material. Adapted from an industrial design, which uses a bulky capacitor to power its rapid bursts, the weapon’s phase-cycle wheel compresses energy into blades that can sever intermolecular bonds. Its original purpose was to cleanly quarry mineral-dense asteroids; now, in the hands of bloodthirsty psychos on the rim, it cleaves through armor, flesh, and bone with ease. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_PhaseRifle.description>Un fusil à l'immense pouvoir tranchant, capable de traverser la matière solide. Adaptée d'un modèle industriel, qui alimente ses salves rapides avec un condensateur encombrant, l'arme comprime l'énergie, par sa roue à cycle de phase, en lames qui sectionnent les liaisons intermoléculaires. À l'origine, elle servait à exploiter proprement les astéroïdes riches en minerais ; désormais, entre les mains de psychopathes assoiffés de sang de la Bordure, elle fend armures, chair et os avec aisance.</DV_Gun_PhaseRifle.description>
+
+  <!-- EN: phase-cycler -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <DV_Gun_PhaseRifle.tools.phasecycler.label>cycleur de phase</DV_Gun_PhaseRifle.tools.phasecycler.label>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Gun_PhaseRifle.tools.stock.label>crosse</DV_Gun_PhaseRifle.tools.stock.label>
+
+  <!-- EN: housing -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <DV_Gun_PhaseRifle.tools.housing.label>boîtier</DV_Gun_PhaseRifle.tools.housing.label>
+
+  <!-- EN: phase saw -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <DV_Gun_PhaseRifle.verbs.Verb_Shoot.label>scie de phase</DV_Gun_PhaseRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: phase scalpel -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <DV_Gun_PhasePrecisionRifle.label>scalpel de phase</DV_Gun_PhasePrecisionRifle.label>
+
+  <!-- EN: A precision rifle that projects immense cutting power. Its phase-cycle wheel focuses energy into a singular micro-blade, making it perfect for its original role in precision manufacturing. Such accuracy and power has been exploited by mercenaries and assassins to wreak havoc across the galaxy, from spacer societies to rimworld colonies. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_PhasePrecisionRifle.description>Un fusil de précision qui projette un immense pouvoir tranchant. Sa roue à cycle de phase concentre l'énergie en une unique microlame, ce qui le rend parfait pour son rôle d'origine dans la fabrication de précision. Mercenaires et assassins ont exploité cette précision et cette puissance pour semer le chaos à travers la galaxie, des sociétés spatiales aux colonies des mondes périphériques.</DV_Gun_PhasePrecisionRifle.description>
+
+  <!-- EN: phase-cycler -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <DV_Gun_PhasePrecisionRifle.tools.phasecycler.label>cycleur de phase</DV_Gun_PhasePrecisionRifle.tools.phasecycler.label>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Gun_PhasePrecisionRifle.tools.stock.label>crosse</DV_Gun_PhasePrecisionRifle.tools.stock.label>
+
+  <!-- EN: housing -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <DV_Gun_PhasePrecisionRifle.tools.housing.label>boîtier</DV_Gun_PhasePrecisionRifle.tools.housing.label>
+
+  <!-- EN: phase scalpel -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <DV_Gun_PhasePrecisionRifle.verbs.Verb_Shoot.label>scalpel de phase</DV_Gun_PhasePrecisionRifle.verbs.Verb_Shoot.label>
+
+</LanguageData>

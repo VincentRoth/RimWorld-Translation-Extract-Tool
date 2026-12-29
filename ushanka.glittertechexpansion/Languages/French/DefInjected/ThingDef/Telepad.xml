@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: telepad -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <USH_Telepad.label>télépad</USH_Telepad.label>
+
+  <!-- EN: An emergency escape system utilizing translocation technology. It can teleport living beings to itself from anywhere within the visible area or even across the planet. A successful translocation requires the target to have an integrator implant installed, which prepares its brain for the sudden shock. This does not apply to mechanical beings.\n\nIt needs a steady flow of neutroamine to stabilize the process. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <USH_Telepad.description>Un système d'évacuation d'urgence qui utilise la technologie de translocation. Il peut téléporter vers lui des êtres vivants depuis n'importe où dans la zone visible, voire à travers la planète. Pour une translocation réussie, la cible doit avoir un implant intégrateur, qui prépare son cerveau au choc soudain. Cela ne s'applique pas aux êtres mécaniques.\n\nIl lui faut un apport constant de neutroamine pour stabiliser le processus.</USH_Telepad.description>
+
+  <!-- EN: teleport here -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <USH_Telepad.comps.CompTelepad.jobString>se téléporter ici</USH_Telepad.comps.CompTelepad.jobString>
+
+  <!-- EN: Teleport target -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <USH_Telepad.comps.CompTelepad.activateLabelString>Téléporter une cible</USH_Telepad.comps.CompTelepad.activateLabelString>
+
+</LanguageData>

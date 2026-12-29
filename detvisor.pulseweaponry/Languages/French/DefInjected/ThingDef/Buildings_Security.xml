@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: pulse autogun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <DV_Turret_PulseAutogun.label>mitrailleuse à pulsation</DV_Turret_PulseAutogun.label>
+
+  <!-- EN: A mounted pulse-energy machine gun. Self-powered and portable, but requires frequent reloading. Doesn't explode when damaged. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Turret_PulseAutogun.description>Une mitrailleuse à énergie pulsée sur affût. Autonome en énergie et portable, mais à recharger souvent. N'explose pas quand elle est endommagée.</DV_Turret_PulseAutogun.description>
+
+  <!-- EN: Shots until rearm -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Turret_PulseAutogun.comps.CompRefuelable.fuelLabel>nombre de tirs avant un réarmement</DV_Turret_PulseAutogun.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Uranium plugs -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <DV_Turret_PulseAutogun.comps.CompRefuelable.fuelGizmoLabel>Plombs d'uranium</DV_Turret_PulseAutogun.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: No plugs -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DV_Turret_PulseAutogun.comps.CompRefuelable.outOfFuelMessage>Aucun plomb</DV_Turret_PulseAutogun.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: pulse autogun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Gun_PulseTurret.label>mitrailleuse à pulsation</Gun_PulseTurret.label>
+
+  <!-- EN: An automatic turret-mounted slug-thrower. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_PulseTurret.description>Un lance-projectiles automatique monté sur tourelle.</Gun_PulseTurret.description>
+
+  <!-- EN: pulse autogun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <Gun_PulseTurret.verbs.Verb_Shoot.label>mitrailleuse à pulsation</Gun_PulseTurret.verbs.Verb_Shoot.label>
+
+</LanguageData>

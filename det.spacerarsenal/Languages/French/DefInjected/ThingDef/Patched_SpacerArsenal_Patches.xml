@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: laserpulse longrifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <DV_Gun_LaserpulseLongrifle.label>fusil long à laser pulsé</DV_Gun_LaserpulseLongrifle.label>
+
+  <!-- EN: A high tech long-range laser rifle. Photons are channeled through various gain mediums, forming a cascade of light particles that are focused into a single bolt. The long range scope is only compatible with the eyes of people with the farsighted gene, and it allows the wielder to fire at extremely long ranges.n\n\Due to the weapon's sheer size and weight, it is slow to aim and hard to move with when equipped.n\n\Far less common than the cartridge based precision longrifle, the laserpulse longrifle is often utilized by spaceborn venators hunting in zero-g environments. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_LaserpulseLongrifle.description>Un fusil laser de haute technologie à longue portée. Des photons sont canalisés à travers divers milieux amplificateurs et forment une cascade de particules lumineuses, concentrées en un seul tir. La lunette à longue portée n'est compatible qu'avec les yeux des porteurs du gène de presbytie, et permet de tirer à des distances extrêmes.\n\nEn raison de sa taille et de son poids, l'arme est lente à pointer et gêne les déplacements de qui la porte.\n\nBien moins courant que le fusil long de précision à cartouches, le fusil long à laser pulsé sert souvent aux venators spatiaux qui chassent en apesanteur.</DV_Gun_LaserpulseLongrifle.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Gun_LaserpulseLongrifle.tools.stock-0.label>crosse</DV_Gun_LaserpulseLongrifle.tools.stock-0.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_LaserpulseLongrifle.tools.barrel-0.label>canon</DV_Gun_LaserpulseLongrifle.tools.barrel-0.label>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Gun_LaserpulseLongrifle.tools.stock-1.label>crosse</DV_Gun_LaserpulseLongrifle.tools.stock-1.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_LaserpulseLongrifle.tools.barrel-1.label>canon</DV_Gun_LaserpulseLongrifle.tools.barrel-1.label>
+
+  <!-- EN: laserpulse longrifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <DV_Gun_LaserpulseLongrifle.verbs.Verb_Shoot.label>fusil long à laser pulsé</DV_Gun_LaserpulseLongrifle.verbs.Verb_Shoot.label>
+
+</LanguageData>

@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: virus replicator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <USH_VirusReplicator.label>réplicateur de virus</USH_VirusReplicator.label>
+
+  <!-- EN: A specialized lab-grade machine is designed to modify virus DNA from provided disease samples. Upon activation, it infects all living creatures in an enclosed, fully roofed room with mutated viruses and provides a way to extract their pathogens. The number of pathogens that can be yielded from an organism depends on its size and infection severity. The bigger the species, the more pathogens drop from it.\n\nAll creatures in the same room will get infected unless they remain in a small safe zone around the replicator or possess environmental toxic resistance exceeding 80%.\n\nNote that large, tamed creatures in their pens are optimal targets for virus replication. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <USH_VirusReplicator.description>Une machine de laboratoire spécialisée, conçue pour modifier l'ADN viral des échantillons de maladies fournis. Une fois activée, elle infecte avec des virus mutés toutes les créatures vivantes d'une pièce fermée et entièrement couverte, et permet d'en extraire les pathogènes. Le nombre de pathogènes fournis par un organisme dépend de sa taille et de la gravité de l'infection. Plus l'espèce est grande, plus elle en donne.\n\nToutes les créatures de la pièce sont infectées, sauf si elles restent dans une petite zone sûre autour du réplicateur ou si leur résistance aux environnements toxiques dépasse 80 %.\n\nLes grandes créatures apprivoisées, dans leur enclos, sont les cibles idéales de la réplication de virus.</USH_VirusReplicator.description>
+
+  <!-- EN: activate -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <USH_VirusReplicator.comps.CompVirusReplicator.jobString>activer</USH_VirusReplicator.comps.CompVirusReplicator.jobString>
+
+  <!-- EN: cooling off -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <USH_VirusReplicator.comps.CompVirusReplicator.onCooldownString>refroidit</USH_VirusReplicator.comps.CompVirusReplicator.onCooldownString>
+
+</LanguageData>

@@ -1,0 +1,204 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: impact bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <DV_Bullet_ImpactRifle.label>balle à impact</DV_Bullet_ImpactRifle.label>
+
+  <!-- EN: impact flak -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <DV_Bullet_ImpactFlak.label>plombs à impact</DV_Bullet_ImpactFlak.label>
+
+  <!-- EN: impact shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <DV_Bullet_ImpactCannon.label>obus à impact</DV_Bullet_ImpactCannon.label>
+
+  <!-- EN: heavy impact shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <DV_Bullet_ImpactSlinger.label>obus à impact lourd</DV_Bullet_ImpactSlinger.label>
+
+  <!-- EN: impact slugger -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <DV_Gun_ImpactSlugger.label>fusil à pompe à impact</DV_Gun_ImpactSlugger.label>
+
+  <!-- EN: A solid semi-automatic shotgun specially loaded with impact-tip flak ammo. Each flak pellet violently explodes once it reaches its target, turning unarmored foes and enemy structures alike into mist.\n\nThe built-in chainsword bayonet and tight pellet spread make it deadly in close quarters. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_ImpactSlugger.description>Un solide fusil à pompe semi-automatique spécialement chargé de plombs à pointe d'impact. Chaque plomb explose violemment en atteignant sa cible et réduit en brume ennemis sans armure et structures adverses.\n\nLa baïonnette tronçonneuse intégrée et la faible dispersion des plombs le rendent mortel en combat rapproché.</DV_Gun_ImpactSlugger.description>
+
+  <!-- EN: handle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Gun_ImpactSlugger.tools.handle.label>poignée</DV_Gun_ImpactSlugger.tools.handle.label>
+
+  <!-- EN: bayonet -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.medieval2) : à relire -->
+  <DV_Gun_ImpactSlugger.tools.bayonet.label>baïonnette</DV_Gun_ImpactSlugger.tools.bayonet.label>
+
+  <!-- EN: impact slugger -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DV_Gun_ImpactSlugger.verbs.Verb_Shoot.label>fusil à pompe à impact</DV_Gun_ImpactSlugger.verbs.Verb_Shoot.label>
+
+  <!-- EN: impact SMG -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <DV_Gun_ImpactSMG.label>pistolet-mitrailleur à impact</DV_Gun_ImpactSMG.label>
+
+  <!-- EN: A robust burst-fire SMG specially loaded with impact-tip ammo. Each bullet violently explodes once it reaches its target, turning unarmored foes and enemy structures alike into mist.\n\nThe weapon of choice for aspiring imperial marines, and spaceborn zealots. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_ImpactSMG.description>Un robuste pistolet-mitrailleur à tir en rafales, spécialement chargé de munitions à pointe d'impact. Chaque balle explose violemment en atteignant sa cible et réduit en brume ennemis sans armure et structures adverses.\n\nL'arme de prédilection des aspirants marines impériaux et des fanatiques de l'espace.</DV_Gun_ImpactSMG.description>
+
+  <!-- EN: handle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Gun_ImpactSMG.tools.handle.label>poignée</DV_Gun_ImpactSMG.tools.handle.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_ImpactSMG.tools.barrel.label>canon</DV_Gun_ImpactSMG.tools.barrel.label>
+
+  <!-- EN: impact SMG -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <DV_Gun_ImpactSMG.verbs.Verb_Shoot.label>pistolet-mitrailleur à impact</DV_Gun_ImpactSMG.verbs.Verb_Shoot.label>
+
+  <!-- EN: impact rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <DV_Gun_ImpactRifle.label>fusil à impact</DV_Gun_ImpactRifle.label>
+
+  <!-- EN: A heavy automatic rifle specially loaded with impact-tip ammo. Each bullet violently explodes once it reaches its target, turning unarmored foes and enemy structures alike into mist.\n\nThe scope and extendable stock make the weapon more accurate. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_ImpactRifle.description>Un lourd fusil automatique spécialement chargé de munitions à pointe d'impact. Chaque balle explose violemment en atteignant sa cible et réduit en brume ennemis sans armure et structures adverses.\n\nLa lunette et la crosse extensible rendent l'arme plus précise.</DV_Gun_ImpactRifle.description>
+
+  <!-- EN: handle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Gun_ImpactRifle.tools.handle.label>poignée</DV_Gun_ImpactRifle.tools.handle.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_ImpactRifle.tools.barrel.label>canon</DV_Gun_ImpactRifle.tools.barrel.label>
+
+  <!-- EN: impact rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <DV_Gun_ImpactRifle.verbs.Verb_Shoot.label>fusil à impact</DV_Gun_ImpactRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: impact stubber -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <DV_Gun_ImpactStubber.label>pistolet à impact</DV_Gun_ImpactStubber.label>
+
+  <!-- EN: A compact pistol specially loaded with impact-tip ammo. Each bullet violently explodes once it reaches its target, turning unarmored foes and enemy structures alike into mist.\n\nSmall and portable, it's ideal as a sidearm. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_ImpactStubber.description>Un pistolet compact spécialement chargé de munitions à pointe d'impact. Chaque balle explose violemment en atteignant sa cible et réduit en brume ennemis sans armure et structures adverses.\n\nPetit et portable, il est idéal comme arme de poing.</DV_Gun_ImpactStubber.description>
+
+  <!-- EN: handle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Gun_ImpactStubber.tools.handle.label>poignée</DV_Gun_ImpactStubber.tools.handle.label>
+
+  <!-- EN: front -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <DV_Gun_ImpactStubber.tools.front.label>avant</DV_Gun_ImpactStubber.tools.front.label>
+
+  <!-- EN: impact stubber -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DV_Gun_ImpactStubber.verbs.Verb_Shoot.label>pistolet à impact</DV_Gun_ImpactStubber.verbs.Verb_Shoot.label>
+
+  <!-- EN: impact cannon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <DV_Gun_ImpactCannon.label>canon à impact</DV_Gun_ImpactCannon.label>
+
+  <!-- EN: A terrifying handheld cannon specially loaded with impact-tip shells. Each shell creates a large explosion on hit, pulverizing people and fortifications.\n\nThe cannon has a long range, making it perfect for demolishing defenses from far away. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_ImpactCannon.description>Un terrifiant canon portatif spécialement chargé d'obus à pointe d'impact. Chaque obus provoque une grande explosion à l'impact et pulvérise personnes et fortifications.\n\nSa longue portée en fait l'arme parfaite pour démolir les défenses de loin.</DV_Gun_ImpactCannon.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_ImpactCannon.tools.barrel.label>canon</DV_Gun_ImpactCannon.tools.barrel.label>
+
+  <!-- EN: bar -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <DV_Gun_ImpactCannon.tools.bar.label>barre</DV_Gun_ImpactCannon.tools.bar.label>
+
+  <!-- EN: impact cannon -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <DV_Gun_ImpactCannon.verbs.Verb_Shoot.label>canon à impact</DV_Gun_ImpactCannon.verbs.Verb_Shoot.label>
+
+  <!-- EN: chainsword -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <DV_Chainsword.label>épée tronçonneuse</DV_Chainsword.label>
+
+  <!-- EN: An ancient sword design, fitted with an engine and tempered cutting teeth in place of a regular blade. One single swing can shred through armor, flesh and bone.\n\nUsed long before monoswords and zeushammers, the chainsword is still a staple of many pirate groups and imperial squads. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Chainsword.description>Une épée de conception ancienne, munie d'un moteur et de dents de coupe trempées à la place d'une lame ordinaire. Un seul coup peut déchirer armure, chair et os.\n\nUtilisée bien avant les épées mono-moléculaires et les marteaux de Zeus, l'épée tronçonneuse reste un classique de nombreux groupes pirates et escouades impériales.</DV_Chainsword.description>
+
+  <!-- EN: handle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Chainsword.tools.handle.label>manche</DV_Chainsword.tools.handle.label>
+
+  <!-- EN: teeth -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Chainsword.tools.teeth.label>dents</DV_Chainsword.tools.teeth.label>
+
+  <!-- EN: chain -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <DV_Chainsword.tools.chain.label>chaîne</DV_Chainsword.tools.chain.label>
+
+  <!-- EN: impact slinger -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <DV_Gun_ImpactSlinger.label>mortier portatif à impact</DV_Gun_ImpactSlinger.label>
+
+  <!-- EN: A cumbersome handheld mortar specially loaded with impact-tip shells. Each shell creates a large explosion on hit, pulverizing people and fortifications.\n\nThe slinger can be angled and fired above walls and structures, but is inaccurate and can't be fired under roofs. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_ImpactSlinger.description>Un encombrant mortier portatif spécialement chargé d'obus à pointe d'impact. Chaque obus provoque une grande explosion à l'impact et pulvérise personnes et fortifications.\n\nIl peut être incliné pour tirer par-dessus les murs et les structures, mais il est imprécis et ne peut pas tirer sous un toit.</DV_Gun_ImpactSlinger.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_ImpactSlinger.tools.barrel.label>canon</DV_Gun_ImpactSlinger.tools.barrel.label>
+
+  <!-- EN: bar -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <DV_Gun_ImpactSlinger.tools.bar.label>barre</DV_Gun_ImpactSlinger.tools.bar.label>
+
+  <!-- EN: impact slinger -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DV_Gun_ImpactSlinger.verbs.Verb_Shoot.label>mortier portatif à impact</DV_Gun_ImpactSlinger.verbs.Verb_Shoot.label>
+
+</LanguageData>

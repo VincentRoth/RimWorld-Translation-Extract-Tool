@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Extract 1 scarlet mechanite -->
+  <USH_LE_ExtractScarletMechanites>Extraire 1 mécanite écarlate</USH_LE_ExtractScarletMechanites>
+
+  <!-- EN: Extract 1 scarlet mechanite from the synthesizer internal tank. A pawn will come to extract it. -->
+  <!-- Contexte: Description / infobulle -->
+  <USH_LE_ExtractScarletMechanitesDesc>Extrait 1 mécanite écarlate du réservoir interne du synthétiseur. Un colon viendra l'extraire.</USH_LE_ExtractScarletMechanitesDesc>
+
+  <!-- EN: Can’t produce: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_LE_CantProduce>Production impossible : {0}</USH_LE_CantProduce>
+
+  <!-- EN: Efficiency: {0}% -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_LE_Efficiency>Efficacité : {0} %</USH_LE_Efficiency>
+
+  <!-- EN: Collecting: {0} l/d ({1} luciferium/year) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <USH_LE_Producing>Collecte : {0} l/j ({1} luciferium/an)</USH_LE_Producing>
+
+  <!-- EN: Scarlet sludge left in the air: {0} l ({1} luciferium) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <USH_LE_ScarletSludgeLeft>Boue écarlate restant dans l'air : {0} l ({1} luciferium)</USH_LE_ScarletSludgeLeft>
+
+  <!-- EN: Will attract: {0} scarlet sludge ({1} luciferium) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <USH_LE_WillAttract>Attirera : {0} boue écarlate ({1} luciferium)</USH_LE_WillAttract>
+
+  <!-- EN: No {0} left in the air -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_LE_NoScarletSludge>Ressource épuisée dans l'air : {0}</USH_LE_NoScarletSludge>
+
+  <!-- EN: No storage space -->
+  <USH_LE_NoStorage>Aucun espace de stockage</USH_LE_NoStorage>
+
+  <!-- EN: Can’t refine: no platforms in the system -->
+  <USH_LE_CantRefine>Raffinage impossible : aucune plateforme dans le système</USH_LE_CantRefine>
+
+  <!-- EN: Usages before self-deconstruction: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_LE_UsagesLeft>Utilisations avant autodémontage : {0}</USH_LE_UsagesLeft>
+
+  <!-- EN: Corspe selected: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_LE_CorspeSelected>Cadavre sélectionné : {0}</USH_LE_CorspeSelected>
+
+  <!-- EN: Selected corpse is not valid. -->
+  <USH_LE_CorspeNotValid>Le cadavre sélectionné n'est pas valide.</USH_LE_CorspeNotValid>
+
+  <!-- EN: none -->
+  <USH_LE_CorpseNone>aucun</USH_LE_CorpseNone>
+
+  <!-- EN: Select corpse -->
+  <USH_LE_OrderCorspeSelection>Sélectionner un cadavre</USH_LE_OrderCorspeSelection>
+
+  <!-- EN: Select a corpse for resurrection. -->
+  <!-- Contexte: Description / infobulle -->
+  <USH_LE_OrderCorspeSelectionDesc>Sélectionnez un cadavre à ressusciter.</USH_LE_OrderCorspeSelectionDesc>
+
+  <!-- EN: {0} needed to produce -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_LE_LuciNeeded>{0} nécessaires à la production</USH_LE_LuciNeeded>
+
+  <!-- EN: {0} stored in synthesizer -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_LE_LuciStored>{0} stockés dans le synthétiseur</USH_LE_LuciStored>
+
+  <!-- EN: mecha suppression doesn't seem to work on {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_LE_MechaNotWorking>la suppression de mécanites ne semble pas agir sur {0}</USH_LE_MechaNotWorking>
+
+  <!-- EN: Warning: Scarlet sludge deficit -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <USH_LE_ScarletWarningLetterLabel>Attention : déficit de boue écarlate</USH_LE_ScarletWarningLetterLabel>
+
+  <!-- EN: Your intensive harvest of scarlet sludge from the air has led to a substantial deficit of mechanites on this planet. If you continue at the current pace, you will deplete all scarlet resources, and all luciferium addicts will die.\n\nConsider researching reinforced cores and building scarlet attractors before it's too late. -->
+  <!-- Contexte: Description / infobulle -->
+  <USH_LE_ScarletWarningLetterDesc>Votre collecte intensive de boue écarlate dans l'air a entraîné un important déficit de mécanites sur cette planète. Si vous continuez à ce rythme, vous épuiserez toutes les ressources écarlates, et toutes les personnes dépendantes au luciferium mourront.\n\nPensez à rechercher les noyaux renforcés et à construire des attracteurs écarlates avant qu'il ne soit trop tard.</USH_LE_ScarletWarningLetterDesc>
+
+  <!-- EN: Scarlet collectors speed multiplier -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~48 car. (EN: 35) max=48 -->
+  <USH_LE_CollectionSpeedLabel>Multiplicateur de vitesse des collecteurs</USH_LE_CollectionSpeedLabel>
+
+  <!-- EN: The scarlet collectors speed will be mulitplied by {0}. This will have a major balance impact. I suggest playing with the default 100%. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <USH_LE_CollectionSpeedDesc>La vitesse des collecteurs écarlates sera multipliée par {0}. Cela a un fort impact sur l'équilibre du jeu. Je conseille de jouer avec les 100 % par défaut.</USH_LE_CollectionSpeedDesc>
+
+</LanguageData>

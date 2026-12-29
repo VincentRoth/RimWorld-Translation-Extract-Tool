@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: gas vents controller -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <USH_GasVentsController.label>contrôleur de bouches à gaz</USH_GasVentsController.label>
+
+  <!-- EN: An interactive panel used for remote pathogen gas vents activation. To trigger it, the targeted vent must be connected to the same power network as the controller. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <USH_GasVentsController.description>Un panneau interactif qui sert à activer à distance les bouches à gaz pathogène. Pour qu'il la déclenche, la bouche ciblée doit être reliée au même réseau électrique que lui.</USH_GasVentsController.description>
+
+  <!-- EN: activate -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <USH_GasVentsController.comps.CompGasVentsController.jobString>activer</USH_GasVentsController.comps.CompGasVentsController.jobString>
+
+  <!-- EN: cooling off -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <USH_GasVentsController.comps.CompGasVentsController.onCooldownString>refroidit</USH_GasVentsController.comps.CompGasVentsController.onCooldownString>
+
+</LanguageData>

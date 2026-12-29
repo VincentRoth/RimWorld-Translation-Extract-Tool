@@ -1,0 +1,160 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Status: {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <BC_InspectStatus>État : {0}</BC_InspectStatus>
+
+  <!-- EN: Idle -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <BC_StatusIdle>Inactif</BC_StatusIdle>
+
+  <!-- EN: Working -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <BC_StatusWorking>En cours</BC_StatusWorking>
+
+  <!-- EN: Carrying packaged buildings: {0} -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : {0} -->
+  <BC_InspectInTransit>Transporte des bâtiments emballés : {0}</BC_InspectInTransit>
+
+  <!-- EN: operating beam constructor emitter -->
+  <BC_ReportOperateConstructor>utilise l'émetteur à rayons bâtisseurs</BC_ReportOperateConstructor>
+
+  <!-- EN: Remote construction -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BC_SettingConstructionLabel>Construction à distance</BC_SettingConstructionLabel>
+
+  <!-- EN: Allow constructor beams to finish building frames whose materials have already been delivered. -->
+  <!-- Contexte: Description / infobulle -->
+  <BC_SettingConstructionDesc>Permet aux rayons bâtisseurs de terminer les charpentes de bâtiments dont les matériaux ont déjà été livrés.</BC_SettingConstructionDesc>
+
+  <!-- EN: Remote repair -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <BC_SettingRepairLabel>Réparation à distance</BC_SettingRepairLabel>
+
+  <!-- EN: Allow constructor beams to repair damaged player buildings from afar. -->
+  <!-- Contexte: Description / infobulle -->
+  <BC_SettingRepairDesc>Permet aux rayons bâtisseurs de réparer à distance les bâtiments endommagés du joueur.</BC_SettingRepairDesc>
+
+  <!-- EN: Remote install -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <BC_SettingInstallLabel>Installation à distance</BC_SettingInstallLabel>
+
+  <!-- EN: Allow constructor beams to carry packaged (minified) buildings to their install blueprints and install them. -->
+  <!-- Contexte: Description / infobulle -->
+  <BC_SettingInstallDesc>Permet aux rayons bâtisseurs de porter les bâtiments emballés (miniaturisés) jusqu'à leurs plans d'installation et de les installer.</BC_SettingInstallDesc>
+
+  <!-- EN: Remote deconstruct -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <BC_SettingDeconstructLabel>Démolition à distance</BC_SettingDeconstructLabel>
+
+  <!-- EN: Allow constructor beams to deconstruct designated buildings from afar (refunds part of the materials, as vanilla). -->
+  <!-- Contexte: Description / infobulle -->
+  <BC_SettingDeconstructDesc>Permet aux rayons bâtisseurs de démolir à distance les bâtiments désignés (rend une partie des matériaux, comme dans le jeu de base).</BC_SettingDeconstructDesc>
+
+  <!-- EN: Remote uninstall -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BC_SettingUninstallLabel>Désinstallation à distance</BC_SettingUninstallLabel>
+
+  <!-- EN: Allow constructor beams to uninstall designated minifiable buildings from afar (packs them into minified items on the spot). -->
+  <!-- Contexte: Description / infobulle -->
+  <BC_SettingUninstallDesc>Permet aux rayons bâtisseurs de désinstaller à distance les bâtiments miniaturisables désignés (les emballe sur place en objets miniaturisés).</BC_SettingUninstallDesc>
+
+  <!-- EN: Remote roof work -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BC_SettingRoofLabel>Toiture à distance</BC_SettingRoofLabel>
+
+  <!-- EN: Allow constructor beams to build and remove roofs from afar, following the vanilla build-roof / no-roof areas (building roofs costs no materials; removing roofs yields nothing, as vanilla). -->
+  <!-- Contexte: Description / infobulle -->
+  <BC_SettingRoofDesc>Permet aux rayons bâtisseurs de construire et de retirer des toits à distance, selon les zones de couverture et à ciel ouvert du jeu de base (la construction ne coûte aucun matériau ; le retrait ne rapporte rien, comme dans le jeu de base).</BC_SettingRoofDesc>
+
+  <!-- EN: Remote floor removal -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BC_SettingFloorLabel>Retrait des sols à distance</BC_SettingFloorLabel>
+
+  <!-- EN: Allow constructor beams to remove floors and artificial terrain from afar, following the vanilla remove-floor designations (yields nothing, as vanilla; snow/sand on the cell is cleared first). -->
+  <!-- Contexte: Description / infobulle -->
+  <BC_SettingFloorDesc>Permet aux rayons bâtisseurs de retirer à distance les sols et les terrains artificiels, selon les désignations de retrait de sol du jeu de base (ne rapporte rien, comme dans le jeu de base ; la neige ou le sable de la case sont d'abord déblayés).</BC_SettingFloorDesc>
+
+  <!-- EN: Remote foundation removal -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <BC_SettingFoundationLabel>Retrait des fondations à distance</BC_SettingFoundationLabel>
+
+  <!-- EN: Allow constructor beams to remove foundations such as bridges and ship foundations from afar, following the vanilla remove-foundation / remove-bridge designations (yields leftovers, as vanilla; snow/sand on the cell is cleared first). -->
+  <!-- Contexte: Description / infobulle -->
+  <BC_SettingFoundationDesc>Permet aux rayons bâtisseurs de retirer à distance les fondations comme les ponts et les fondations de vaisseau, selon les désignations de retrait de fondation ou de pont du jeu de base (rend des restes, comme dans le jeu de base ; la neige ou le sable de la case sont d'abord déblayés).</BC_SettingFoundationDesc>
+
+  <!-- EN: Remote blocking-plant clearing -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <BC_SettingPlantLabel>Retrait des plantes gênantes à distance</BC_SettingPlantLabel>
+
+  <!-- EN: Allow constructor beams to fly to plants that block construction blueprints, work on them briefly like harvesting, then clear them (yields nothing), instead of making them vanish instantly. -->
+  <!-- Contexte: Description / infobulle -->
+  <BC_SettingPlantDesc>Permet aux rayons bâtisseurs de voler jusqu'aux plantes qui bloquent les plans de construction, de les travailler brièvement comme pour une récolte, puis de les retirer (ne rapporte rien), au lieu de les faire disparaître instantanément.</BC_SettingPlantDesc>
+
+  <!-- EN: Remote broken-down facility repair -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <BC_SettingFixBrokenDownLabel>Réparation des pannes à distance</BC_SettingFixBrokenDownLabel>
+
+  <!-- EN: Allow constructor beams to fly to your broken-down electrical facilities and work on them, consuming one component from the map to repair the facility on completion (mirrors the vanilla "fix broken down building" work; beam repair always succeeds). -->
+  <!-- Contexte: Description / infobulle -->
+  <BC_SettingFixBrokenDownDesc>Permet aux rayons bâtisseurs de voler jusqu'à vos installations électriques en panne et de les réparer, en consommant un composant de la carte une fois le travail terminé (reproduit le travail « réparer un bâtiment en panne » du jeu de base ; la réparation par rayon réussit toujours).</BC_SettingFixBrokenDownDesc>
+
+  <!-- EN: Remote rough-floor smoothing -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <BC_SettingSmoothFloorLabel>Aplanissement des sols à distance</BC_SettingSmoothFloorLabel>
+
+  <!-- EN: Allow constructor beams to smooth rough stone floors into smooth stone floors from afar, following the vanilla smooth-floor designations (mirrors the vanilla "smooth surface" work; work is counted at smoothing speed; yields nothing). -->
+  <!-- Contexte: Description / infobulle -->
+  <BC_SettingSmoothFloorDesc>Permet aux rayons bâtisseurs d'aplanir à distance les sols de pierre brute en sols de pierre lisse, selon les désignations d'aplanissement de sol du jeu de base (reproduit le travail « aplanir une surface » du jeu de base ; le travail est compté à la vitesse d'aplanissement ; ne rapporte rien).</BC_SettingSmoothFloorDesc>
+
+  <!-- EN: Remote rough-wall smoothing -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <BC_SettingSmoothWallLabel>Aplanissement des murs à distance</BC_SettingSmoothWallLabel>
+
+  <!-- EN: Allow constructor beams to smooth rough stone walls into smooth stone walls from afar, following the vanilla smooth-wall designations (mirrors the vanilla "smooth surface" work; on completion the wall is replaced and adjacent surrounded rough walls are smoothed in cascade). -->
+  <!-- Contexte: Description / infobulle -->
+  <BC_SettingSmoothWallDesc>Permet aux rayons bâtisseurs d'aplanir à distance les murs de pierre brute en murs de pierre lisse, selon les désignations d'aplanissement de mur du jeu de base (reproduit le travail « aplanir une surface » du jeu de base ; à la fin, le mur est remplacé et les murs bruts adjacents enclavés sont aplanis en cascade).</BC_SettingSmoothWallDesc>
+
+  <!-- EN: Beam travel speed: {0} cells/tick -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <BC_SettingBeamSpeedLabel>Vitesse de déplacement des rayons : {0} cases/tick</BC_SettingBeamSpeedLabel>
+
+  <!-- EN: Beam work speed multipier: {0}  -->
+  <!-- Espaces à conserver : une espace à la fin (texte assemblé par le code) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <BC_SettingBeamWorkSpeedLabel>Multiplicateur de vitesse de travail : {0} </BC_SettingBeamWorkSpeedLabel>
+
+  <!-- EN:  (beam working) -->
+  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <BC_FloatMenuClaimedSuffix> (rayon au travail)</BC_FloatMenuClaimedSuffix>
+
+  <!-- EN: Machine Operator -->
+  <BC_OperatorName>Opérateur de machine</BC_OperatorName>
+
+</LanguageData>

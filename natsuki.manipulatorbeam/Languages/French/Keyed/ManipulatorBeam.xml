@@ -1,0 +1,219 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Ignore pickups -->
+  <MB_IgnorePickupArea>Ignorer les ramassages</MB_IgnorePickupArea>
+
+  <!-- EN: Current selection: {0}\n\nSkip pickups, container unloading, pawn transfers and stripping in this area. Deliveries into the area are still allowed. Select Unrestricted to clear. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <MB_IgnorePickupAreaDesc>Sélection actuelle : {0}\n\nIgnore les ramassages, le vidage des conteneurs, le transport de personnes et le déshabillage dans cette zone. Les livraisons vers la zone restent autorisées. Sélectionnez « Non restreint » pour annuler.</MB_IgnorePickupAreaDesc>
+
+  <!-- EN: Ignored pickup area: {0} -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : {0} -->
+  <MB_IgnorePickupAreaInspect>Zone de ramassage ignorée : {0}</MB_IgnorePickupAreaInspect>
+
+  <!-- EN: Status: {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <MB_InspectStatus>État : {0}</MB_InspectStatus>
+
+  <!-- EN: Idle -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <MB_StatusIdle>Inactif</MB_StatusIdle>
+
+  <!-- EN: Transporting -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MB_StatusWorking>Transport en cours</MB_StatusWorking>
+
+  <!-- EN: Manipulator Beam Emitter -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MB_SettingsCategory>Émetteur à rayons manipulateurs</MB_SettingsCategory>
+
+  <!-- EN: Manipulator beam emitter -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MB_SettingsTabManipulator>Émetteur à rayons manipulateurs</MB_SettingsTabManipulator>
+
+  <!-- EN: Beam constructor -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MB_SettingsTabConstructor>Émetteur à rayons bâtisseurs</MB_SettingsTabConstructor>
+
+  <!-- EN: Load transport pods/shuttles -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <MB_SettingTransportersLabel>Charger capsules de transport et navettes</MB_SettingTransportersLabel>
+
+  <!-- EN: Allow manipulator beams to load items into transport pods, shuttles, and similar transport containers. -->
+  <!-- Contexte: Description / infobulle -->
+  <MB_SettingTransportersDesc>Permet aux rayons manipulateurs de charger des objets dans les capsules de transport, les navettes et les conteneurs de transport similaires.</MB_SettingTransportersDesc>
+
+  <!-- EN: Deliver to construction blueprints -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <MB_SettingConstructionLabel>Livrer aux plans de construction</MB_SettingConstructionLabel>
+
+  <!-- EN: Allow manipulator beams to deliver building materials to blueprints and frames. -->
+  <!-- Contexte: Description / infobulle -->
+  <MB_SettingConstructionDesc>Permet aux rayons manipulateurs de livrer des matériaux de construction aux plans et aux charpentes.</MB_SettingConstructionDesc>
+
+  <!-- EN: Strip apparel from targets -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <MB_SettingStripLabel>Déshabiller les cibles</MB_SettingStripLabel>
+
+  <!-- EN: Allow manipulator beams to perform strip tasks on corpses or downed pawns. -->
+  <!-- Contexte: Description / infobulle -->
+  <MB_SettingStripDesc>Permet aux rayons manipulateurs de déshabiller les cadavres et les personnages à terre.</MB_SettingStripDesc>
+
+  <!-- EN: Manage fermenting barrels -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <MB_SettingFermentingBarrelLabel>Gérer les barils de fermentation</MB_SettingFermentingBarrelLabel>
+
+  <!-- EN: Allow manipulator beams to load wort into fermenting barrels and haul beer out once fermentation finishes. -->
+  <!-- Contexte: Description / infobulle -->
+  <MB_SettingFermentingBarrelDesc>Permet aux rayons manipulateurs de charger du moût dans les barils de fermentation et d'en sortir la bière une fois la fermentation terminée.</MB_SettingFermentingBarrelDesc>
+
+  <!-- EN: Refuel buildings -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MB_SettingRefuelingLabel>Ravitailler les bâtiments</MB_SettingRefuelingLabel>
+
+  <!-- EN: Allow manipulator beams to deliver fuel to refuelable buildings while respecting target fuel level and auto-refuel settings. -->
+  <!-- Contexte: Description / infobulle -->
+  <MB_SettingRefuelingDesc>Permet aux rayons manipulateurs de livrer du carburant aux bâtiments ravitaillables, en respectant le niveau de carburant visé et les réglages de ravitaillement automatique.</MB_SettingRefuelingDesc>
+
+  <!-- EN: Rearm vanilla turrets -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MB_SettingTurretRearmLabel>Réarmer les tourelles du jeu</MB_SettingTurretRearmLabel>
+
+  <!-- EN: Allow manipulator beams to load shells into vanilla shell-fed buildings such as mortars. -->
+  <!-- Contexte: Description / infobulle -->
+  <MB_SettingTurretRearmDesc>Permet aux rayons manipulateurs de charger des obus dans les bâtiments à obus du jeu de base, comme les mortiers.</MB_SettingTurretRearmDesc>
+
+  <!-- EN: Beam travel speed: {0} cells/tick -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <MB_SettingBeamSpeedLabel>Vitesse de déplacement des rayons : {0} cases/tick</MB_SettingBeamSpeedLabel>
+
+  <!-- EN: (Combat Extended) Reload turrets -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <MB_SettingCETurretAmmoLabel>(Combat Extended) Recharger les tourelles</MB_SettingCETurretAmmoLabel>
+
+  <!-- EN: Allow manipulator beams to load Combat Extended turrets with their currently selected ammo type. -->
+  <!-- Contexte: Description / infobulle -->
+  <MB_SettingCETurretAmmoDesc>Permet aux rayons manipulateurs de charger les tourelles de Combat Extended avec le type de munitions sélectionné.</MB_SettingCETurretAmmoDesc>
+
+  <!-- EN: (Anomaly DLC) Unload bioferrite harvesters -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~57 car. (EN: 42) max=57 -->
+  <MB_SettingBioferriteLabel>(DLC Anomaly) Vider les extracteurs de bioferrite</MB_SettingBioferriteLabel>
+
+  <!-- EN: Allow automatic manipulators to take bioferrite out of Anomaly bioferrite harvesters and haul it to storage. -->
+  <!-- Contexte: Description / infobulle -->
+  <MB_SettingBioferriteDesc>Permet aux manipulateurs automatiques de sortir la bioferrite des extracteurs de bioferrite d'Anomaly et de la transporter au stockage.</MB_SettingBioferriteDesc>
+
+  <!-- EN: (Biotech DLC) Load subcore scanner ingredients -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~62 car. (EN: 46) max=62 -->
+  <MB_SettingSubcoreIngredientsLabel>(DLC Biotech) Charger les scanners de sous-noyaux</MB_SettingSubcoreIngredientsLabel>
+
+  <!-- EN: Allow manipulator beams to deliver steel, components, and similar materials to the Biotech subcore scanner. -->
+  <!-- Contexte: Description / infobulle -->
+  <MB_SettingSubcoreIngredientsDesc>Permet aux rayons manipulateurs de livrer de l'acier, des composants et d'autres matériaux au scanner de sous-noyaux de Biotech.</MB_SettingSubcoreIngredientsDesc>
+
+  <!-- EN: (Biotech DLC) Carry pawns to subcore scanners -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~61 car. (EN: 45) max=61 -->
+  <MB_SettingSubcorePawnsLabel>(DLC Biotech) Porter des personnes aux scanners de sous-noyaux</MB_SettingSubcorePawnsLabel>
+
+  <!-- EN: Allow manipulator beams to move living pawns into subcore scanners. -->
+  <!-- Contexte: Description / infobulle -->
+  <MB_SettingSubcorePawnsDesc>Permet aux rayons manipulateurs de déplacer des personnes vivantes dans les scanners de sous-noyaux.</MB_SettingSubcorePawnsDesc>
+
+  <!-- EN: (Biotech DLC) Fill growth vat nutrition -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~53 car. (EN: 39) max=53 -->
+  <MB_SettingGrowthVatLabel>(DLC Biotech) Remplir les cuves d'incubation</MB_SettingGrowthVatLabel>
+
+  <!-- EN: Allow manipulator beams to deliver nutrition to Biotech growth vats. -->
+  <!-- Contexte: Description / infobulle -->
+  <MB_SettingGrowthVatDesc>Permet aux rayons manipulateurs de livrer des nutriments aux cuves d'incubation de Biotech.</MB_SettingGrowthVatDesc>
+
+  <!-- EN: (Ideology DLC) Fill biosculpter nutrition -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~56 car. (EN: 41) max=56 -->
+  <MB_SettingBiosculpterLabel>(DLC Ideology) Remplir les capsules de biosculptage</MB_SettingBiosculpterLabel>
+
+  <!-- EN: Allow manipulator beams to deliver nutrition to Ideology biosculpter pods. -->
+  <!-- Contexte: Description / infobulle -->
+  <MB_SettingBiosculpterDesc>Permet aux rayons manipulateurs de livrer des nutriments aux capsules de biosculptage d'Ideology.</MB_SettingBiosculpterDesc>
+
+  <!-- EN: (Biotech DLC) Store genepacks in gene banks -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~58 car. (EN: 43) max=58 -->
+  <MB_SettingGeneBankLabel>(DLC Biotech) Ranger les packs de gènes</MB_SettingGeneBankLabel>
+
+  <!-- EN: Allow manipulator beams to move genepacks into Biotech gene banks. -->
+  <!-- Contexte: Description / infobulle -->
+  <MB_SettingGeneBankDesc>Permet aux rayons manipulateurs de ranger les packs de gènes dans les banques de gènes de Biotech.</MB_SettingGeneBankDesc>
+
+  <!-- EN: Store books in bookcases -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MB_SettingBookcaseLabel>Ranger les livres</MB_SettingBookcaseLabel>
+
+  <!-- EN: Allow manipulator beams to move books into bookcases. -->
+  <!-- Contexte: Description / infobulle -->
+  <MB_SettingBookcaseDesc>Permet aux rayons manipulateurs de ranger les livres dans les bibliothèques.</MB_SettingBookcaseDesc>
+
+  <!-- EN: Carry downed colonists to beds -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <MB_SettingBedTransferLabel>Porter les colons à terre aux lits</MB_SettingBedTransferLabel>
+
+  <!-- EN: Allow manipulator beams to move downed colonists to suitable beds. -->
+  <!-- Contexte: Description / infobulle -->
+  <MB_SettingBedTransferDesc>Permet aux rayons manipulateurs de porter les colons à terre jusqu'à des lits adaptés.</MB_SettingBedTransferDesc>
+
+  <!-- EN: Dazzling spectrum lights -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MB_SettingDazzlingSpectrumLabel>Lumières à spectre éblouissant</MB_SettingDazzlingSpectrumLabel>
+
+  <!-- EN: When enabled, all emitter lights and beam visuals cycle through RGB colors continuously. While active, changing light colors only updates the saved configuration and does not interrupt the effect. -->
+  <!-- Contexte: Description / infobulle -->
+  <MB_SettingDazzlingSpectrumDesc>Si cette option est activée, toutes les lumières des émetteurs et l'aspect des rayons parcourent sans arrêt les couleurs RVB. Tant qu'elle est active, changer la couleur des lumières met seulement à jour la configuration enregistrée et n'interrompt pas l'effet.</MB_SettingDazzlingSpectrumDesc>
+
+  <!-- EN: Archotech building effects -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <MB_SettingArchotechEffectsLabel>Effets des bâtiments archotech</MB_SettingArchotechEffectsLabel>
+
+  <!-- EN: Applies to the archotech matter relay and the archotech matter reconstructor. Full: effects at the work site, plus a closing ring and sound at the building. Reduced: no ring or sound. Off: only the core animation of the building itself. -->
+  <!-- Contexte: Description / infobulle -->
+  <MB_SettingArchotechEffectsDesc>S'applique au relais de matière archotech et au reconstructeur de matière archotech. Complets : effets sur le lieu de travail, plus un anneau de fermeture et un son au bâtiment. Réduits : ni anneau ni son. Désactivés : seulement l'animation du noyau du bâtiment lui-même.</MB_SettingArchotechEffectsDesc>
+
+  <!-- EN: Full -->
+  <MB_ArchotechEffects_Full>Complets</MB_ArchotechEffects_Full>
+
+  <!-- EN: Reduced -->
+  <MB_ArchotechEffects_LineOnly>Réduits</MB_ArchotechEffects_LineOnly>
+
+  <!-- EN: Off -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <MB_ArchotechEffects_Off>Désactivés</MB_ArchotechEffects_Off>
+
+  <!-- EN: nothing for the beams to move right now -->
+  <MB_NoBeamWork>rien à déplacer pour les rayons en ce moment</MB_NoBeamWork>
+
+</LanguageData>

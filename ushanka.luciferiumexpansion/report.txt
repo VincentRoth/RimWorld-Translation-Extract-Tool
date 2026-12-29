@@ -1,0 +1,35 @@
+﻿Mod : Ushankas Luciferium Expansion [ushanka.luciferiumexpansion]  — version jeu 1.7
+Entrées defs : 195, Keyed : 23
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 5
+Note :   touché : Vanilla Races Expanded - Android [vanillaracesexpanded.android] (1 def(s), xpath : VCHE_PipeNetworks)
+Note :   touché : Vanilla Nutrient Paste Expanded [vanillaexpanded.vnutriente] (1 def(s), xpath : VCHE_PipeNetworks)
+Note :   touché : Vanilla Helixien Gas Expanded [vanillaexpanded.helixiengas] (1 def(s), xpath : VCHE_PipeNetworks)
+Note :   touché : Vanilla Chemfuel Expanded [vanillaexpanded.vchemfuele] (1 def(s), xpath : VCHE_PipeNetworks)
+Note :   touché : Better Architect Menu [ferny.betterarchitect] (1 def(s), xpath : VCHE_PipeNetworks)
+Note : Defs du mod : 195 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    67  ThingDef
+    43  HediffDef
+    42  RecipeDef
+    22  ResearchProjectDef
+    10  ThoughtDef
+     4  StatDef
+     3  PipeSystem.PipeNetDef
+     3  ResearchTabDef
+     1  DesignationCategoryDef
+
+== Champs texte non marqués ignorés (top 40) ==
+       6  Resource.unit
+       6  Resource.offTexPath
+       6  DeconstructOption.deconstructIconPath
+       6  OverlayOption.transmitterAtlas
+       6  PipeNetDef.resourceAmountFormat
+       6  SubSoundDef.name
+       2  ExtractOptions.texPath
+       2  ExtractOptions.labelKey
+       2  ExtractOptions.descKey
+       2  CompProperties_ResourceProcessor.notWorkingKey

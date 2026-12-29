@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: bacteria incubator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <USH_BacteriaIncubator.label>incubateur de bactéries</USH_BacteriaIncubator.label>
+
+  <!-- EN: A lab machine designed to breed bacteria colonies. It's fueled by neutroamine and requires a sample of bacteria disease to operate. It will produce 3 bacteria pathogens for every unit of neutroamine. The entire process takes no more than 8 hours. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <USH_BacteriaIncubator.description>Une machine de laboratoire conçue pour cultiver des colonies de bactéries. Elle est alimentée en neutroamine et nécessite un échantillon de maladie bactérienne pour fonctionner. Elle produit 3 pathogènes bactériens par unité de neutroamine. Tout le processus ne dépasse pas 8 heures.</USH_BacteriaIncubator.description>
+
+  <!-- EN: activate -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <USH_BacteriaIncubator.comps.CompBacteriaIncubator.jobString>activer</USH_BacteriaIncubator.comps.CompBacteriaIncubator.jobString>
+
+  <!-- EN: cooling off -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <USH_BacteriaIncubator.comps.CompBacteriaIncubator.onCooldownString>refroidit</USH_BacteriaIncubator.comps.CompBacteriaIncubator.onCooldownString>
+
+</LanguageData>

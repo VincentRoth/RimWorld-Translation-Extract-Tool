@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: luciferium medical pump -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <USH_LuciferiumMedicalPump.label>pompe médicale à luciferium</USH_LuciferiumMedicalPump.label>
+
+  <!-- EN: A machine that can pump out a massive dose of scarlet mechanites. People without any mechanite tolerance will fall into a five-day-long coma due to the sudden shock and will develop a Luciferium addiction need, whereas those with tolerance will only suffer for one day without further consequences. A successful operation evokes full body resurrection. The machine deconstructs itself after three uses and requires twelve Luciferium per operation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <USH_LuciferiumMedicalPump.description>Une machine capable d'injecter une dose massive de mécanites écarlates. Sans accoutumance aux mécanites, les patients tombent dans un coma de cinq jours à cause du choc soudain et deviennent dépendants au luciferium ; ceux qui ont une accoutumance ne souffrent qu'un seul jour, sans autre conséquence. Une opération réussie ressuscite entièrement le corps. La machine se démonte d'elle-même après trois utilisations et nécessite douze luciferium par opération.</USH_LuciferiumMedicalPump.description>
+
+  <!-- EN: activate -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <USH_LuciferiumMedicalPump.comps.CompLuciferiumPump.jobString>activer</USH_LuciferiumMedicalPump.comps.CompLuciferiumPump.jobString>
+
+  <!-- EN: cooling off -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <USH_LuciferiumMedicalPump.comps.CompLuciferiumPump.onCooldownString>refroidit</USH_LuciferiumMedicalPump.comps.CompLuciferiumPump.onCooldownString>
+
+</LanguageData>

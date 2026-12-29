@@ -1,0 +1,294 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: laser bolt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <DV_Bullet_Laserpulse.label>tir laser</DV_Bullet_Laserpulse.label>
+
+  <!-- EN: plasma grenade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <DV_Proj_GrenadePlasma.label>grenade à plasma</DV_Proj_GrenadePlasma.label>
+
+  <!-- EN: contact grenade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <DV_Proj_GrenadeShatter.label>grenade à contact</DV_Proj_GrenadeShatter.label>
+
+  <!-- EN: thump grenade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <DV_Proj_GrenadeThump.label>grenade de choc</DV_Proj_GrenadeThump.label>
+
+  <!-- EN: ultrasonic wave -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <DV_Bullet_SonicStunner.label>onde ultrasonique</DV_Bullet_SonicStunner.label>
+
+  <!-- EN: clash hmg bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <DV_Bullet_ClashHMG.label>balle de mitrailleuse lourde clash</DV_Bullet_ClashHMG.label>
+
+  <!-- EN: coil sabot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <DV_CoilgunProjectile.label>sabot électromagnétique</DV_CoilgunProjectile.label>
+
+  <!-- EN: photon blast -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <DV_Bullet_PhotonBlast.label>tir de photons</DV_Bullet_PhotonBlast.label>
+
+  <!-- EN: neutron shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <DV_Bullet_NeutronParticle.label>tir de neutrons</DV_Bullet_NeutronParticle.label>
+
+  <!-- EN: plasma shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ghastly.protocolanomaly) : à relire -->
+  <DV_Bullet_PlasmaBolt.label>tir de plasma</DV_Bullet_PlasmaBolt.label>
+
+  <!-- EN: brute slug -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <DV_BruteProjectile.label>balle de fusil brute</DV_BruteProjectile.label>
+
+  <!-- EN: thump grenades -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <DV_Weapon_GrenadeThump.label>grenades de choc</DV_Weapon_GrenadeThump.label>
+
+  <!-- EN: Breaching explosive grenades. Powerful concussion bombs that are extremely effective against walls and structures, but do much less damage to small targets. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Weapon_GrenadeThump.description>Des grenades explosives de brèche. Ces puissantes bombes à onde de choc sont redoutables contre les murs et les structures, mais infligent bien moins de dégâts aux petites cibles.</DV_Weapon_GrenadeThump.description>
+
+  <!-- EN: throw thump grenade -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <DV_Weapon_GrenadeThump.verbs.throw_thump_grenade.label>jeter une grenade de choc</DV_Weapon_GrenadeThump.verbs.throw_thump_grenade.label>
+
+  <!-- EN: plasma grenades -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <DV_Weapon_GrenadePlasma.label>grenades à plasma</DV_Weapon_GrenadePlasma.label>
+
+  <!-- EN: Plasma-fusion ignition grenades. Long fragile bombs that trigger an internal fusion reaction upon the pin being pulled, once thrown the vessel implodes and a scalding plasma ball sears and vaporizes organic material. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Weapon_GrenadePlasma.description>Des grenades à ignition par fusion de plasma. Ces longues bombes fragiles déclenchent une réaction de fusion interne quand on tire la goupille ; une fois lancées, leur enveloppe implose et une boule de plasma brûlante calcine et vaporise la matière organique.</DV_Weapon_GrenadePlasma.description>
+
+  <!-- EN: throw contact grenade -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <DV_Weapon_GrenadePlasma.verbs.throw_contact_grenade.label>jeter une grenade à contact</DV_Weapon_GrenadePlasma.verbs.throw_contact_grenade.label>
+
+  <!-- EN: contact grenades -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <DV_Weapon_GrenadeContact.label>grenades à contact</DV_Weapon_GrenadeContact.label>
+
+  <!-- EN: Impact-exploding fragmentation grenades. Small rounded bombs covered in triggers which make the payload ignite as soon as collision happens, if the pin is pulled. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Weapon_GrenadeContact.description>Des grenades à fragmentation qui explosent à l'impact. Ces petites bombes rondes sont couvertes de détonateurs qui font exploser la charge dès la moindre collision, une fois la goupille tirée.</DV_Weapon_GrenadeContact.description>
+
+  <!-- EN: throw contact grenade -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <DV_Weapon_GrenadeContact.verbs.throw_contact_grenade.label>jeter une grenade à contact</DV_Weapon_GrenadeContact.verbs.throw_contact_grenade.label>
+
+  <!-- EN: neutron streamer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <DV_Gun_NeutronStreamer.label>projecteur de neutrons</DV_Gun_NeutronStreamer.label>
+
+  <!-- EN: A guided neutron particle generating engine. A scrapped prototype for an experimental neutron ship thruster turned into a deadly handheld weapon, it generates high-velocity neutron particles, directing them towards a general direction thanks to the barrel. These particles irradiate flesh they come in contact with causing cells to stop functioning and die. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_NeutronStreamer.description>Un moteur directionnel à particules neutroniques. Ce prototype abandonné de propulseur de vaisseau expérimental à neutrons, transformé en arme portative mortelle, génère des particules neutroniques à grande vitesse, que le canon dirige vers une zone. Ces particules irradient la chair qu'elles touchent : les cellules cessent de fonctionner et meurent.</DV_Gun_NeutronStreamer.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_NeutronStreamer.tools.barrel.label>canon</DV_Gun_NeutronStreamer.tools.barrel.label>
+
+  <!-- EN: neutron streamer -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <DV_Gun_NeutronStreamer.verbs.Verb_Shoot.label>projecteur de neutrons</DV_Gun_NeutronStreamer.verbs.Verb_Shoot.label>
+
+  <!-- EN: clash HMG -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <DV_Gun_ClashHMG.label>mitrailleuse lourde clash</DV_Gun_ClashHMG.label>
+
+  <!-- EN: A portable heavy machine gun loaded with high-velocity ammunition. A deadly mix of accuracy and penetration, it fires fast bullets capable of piercing and shredding armor, but that do little damage by themselves. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_ClashHMG.description>Une mitrailleuse lourde portable chargée de munitions à grande vitesse. Mélange mortel de précision et de pénétration, elle tire des balles rapides qui percent et déchiquettent les armures, mais infligent peu de dégâts par elles-mêmes.</DV_Gun_ClashHMG.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_ClashHMG.tools.barrel.label>canon</DV_Gun_ClashHMG.tools.barrel.label>
+
+  <!-- EN: clash HMG -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <DV_Gun_ClashHMG.verbs.Verb_Shoot.label>mitrailleuse lourde clash</DV_Gun_ClashHMG.verbs.Verb_Shoot.label>
+
+  <!-- EN: clash rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <DV_Gun_ClashRifle.label>fusil clash</DV_Gun_ClashRifle.label>
+
+  <!-- EN: A bullpup assault rifle loaded with high-velocity ammunition. High range and short bursts make it an incredibly capable weapon, the bullets can pierce tough armor with blinding speed, but do little damage by themselves. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_ClashRifle.description>Un fusil d'assaut bullpup chargé de munitions à grande vitesse. Sa longue portée et ses rafales courtes en font une arme extrêmement efficace ; ses balles percent les armures solides à une vitesse fulgurante, mais infligent peu de dégâts par elles-mêmes.</DV_Gun_ClashRifle.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_ClashRifle.tools.barrel.label>canon</DV_Gun_ClashRifle.tools.barrel.label>
+
+  <!-- EN: clash rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DV_Gun_ClashRifle.verbs.Verb_Shoot.label>fusil clash</DV_Gun_ClashRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: sonic stunner -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <DV_Gun_SonicStunner.label>étourdisseur sonique</DV_Gun_SonicStunner.label>
+
+  <!-- EN: An ultra-sonic wave personal defense device. Utilizing an advanced high-power projector dish it creates an intense pulse of sound that disorients and stuns targets, rendering them unable to move for a short while. The sound pulses are ineffective against anything except humans, animals and mechanoids. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_SonicStunner.description>Une arme de défense personnelle à ondes ultrasoniques. À l'aide d'une parabole de projection avancée de forte puissance, elle crée une intense impulsion sonore qui désoriente et étourdit les cibles, incapables de bouger pendant un court moment. Les impulsions sonores n'ont d'effet que sur les humains, les animaux et les mécanoïdes.</DV_Gun_SonicStunner.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Gun_SonicStunner.tools.stock.label>crosse</DV_Gun_SonicStunner.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_SonicStunner.tools.barrel.label>canon</DV_Gun_SonicStunner.tools.barrel.label>
+
+  <!-- EN: sonic stunner -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <DV_Gun_SonicStunner.verbs.Verb_Shoot.label>étourdisseur sonique</DV_Gun_SonicStunner.verbs.Verb_Shoot.label>
+
+  <!-- EN: brute rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <DV_Gun_BruteRifle.label>fusil brute</DV_Gun_BruteRifle.label>
+
+  <!-- EN: A super-heavy assault weapon loaded with high-caliber ammunition. It exchanges speed with power, firing powerful tungsten carbide slugs that penetrate targets and destroy organs with ease.  Its weight slows down the wielder. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_BruteRifle.description>Une arme d'assaut ultra-lourde chargée de munitions de gros calibre. Elle sacrifie la vitesse à la puissance et tire de puissantes balles en carbure de tungstène, qui pénètrent les cibles et détruisent les organes avec aisance. Son poids ralentit le porteur.</DV_Gun_BruteRifle.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Gun_BruteRifle.tools.stock.label>crosse</DV_Gun_BruteRifle.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_BruteRifle.tools.barrel.label>canon</DV_Gun_BruteRifle.tools.barrel.label>
+
+  <!-- EN: brute rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DV_Gun_BruteRifle.verbs.Verb_Shoot.label>fusil brute</DV_Gun_BruteRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: photon SMG -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <DV_Gun_PhotonSMG.label>pistolet-mitrailleur à photons</DV_Gun_PhotonSMG.label>
+
+  <!-- EN: A compact photon-slingshot submachine gun. Using complex sets of micro-lenses, mirrors and magnets, it compresses photon particles into blindingly fast projectiles which sear and melt flesh, but that have a hard time getting through any kind of armor. The photon blasts dissipate quickly, lowering the range of the weapon. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_PhotonSMG.description>Un pistolet-mitrailleur compact à fronde photonique. À l'aide d'ensembles complexes de microlentilles, de miroirs et d'aimants, il comprime des photons en projectiles d'une vitesse fulgurante, qui brûlent et font fondre la chair, mais peinent à traverser la moindre armure. Les tirs de photons se dissipent vite, ce qui réduit la portée de l'arme.</DV_Gun_PhotonSMG.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Gun_PhotonSMG.tools.stock.label>crosse</DV_Gun_PhotonSMG.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_PhotonSMG.tools.barrel.label>canon</DV_Gun_PhotonSMG.tools.barrel.label>
+
+  <!-- EN: photon SMG -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <DV_Gun_PhotonSMG.verbs.Verb_Shoot.label>pistolet-mitrailleur à photons</DV_Gun_PhotonSMG.verbs.Verb_Shoot.label>
+
+  <!-- EN: plasma blaster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <DV_Gun_PlasmaBlaster.label>blaster à plasma</DV_Gun_PlasmaBlaster.label>
+
+  <!-- EN: A high-energy power pulse projector assault weapon. Its magnetized rails contain and accelerate plasma bolts, which can set targets aflame and deal high damage. However, each blazing shot slightly warps the rifle's barrel, reducing the blaster's precision. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_PlasmaBlaster.description>Une arme d'assaut à projection d'impulsions de haute énergie. Ses rails magnétisés contiennent et accélèrent des tirs de plasma, qui peuvent enflammer les cibles et infligent de lourds dégâts. Mais chaque tir brûlant déforme légèrement le canon, ce qui réduit la précision du blaster.</DV_Gun_PlasmaBlaster.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Gun_PlasmaBlaster.tools.stock.label>crosse</DV_Gun_PlasmaBlaster.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_PlasmaBlaster.tools.barrel.label>canon</DV_Gun_PlasmaBlaster.tools.barrel.label>
+
+  <!-- EN: plasma blaster -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DV_Gun_PlasmaBlaster.verbs.Verb_Shoot.label>blaster à plasma</DV_Gun_PlasmaBlaster.verbs.Verb_Shoot.label>
+
+  <!-- EN: coil lance -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamechs) : à relire -->
+  <DV_Gun_CoilgunLance.label>lance électromagnétique</DV_Gun_CoilgunLance.label>
+
+  <!-- EN: A powerful single-shot coilgun. Magnetically charged coils accelerate a metallic sabot to high speeds, turning it into a deadly and accurate long-range projectile that pierces through armor and flesh. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DV_Gun_CoilgunLance.description>Un puissant canon électromagnétique à un coup. Des bobines magnétisées accélèrent un sabot métallique à grande vitesse et en font un projectile à longue portée, mortel et précis, qui traverse armure et chair.</DV_Gun_CoilgunLance.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_Gun_CoilgunLance.tools.stock.label>crosse</DV_Gun_CoilgunLance.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_Gun_CoilgunLance.tools.barrel.label>canon</DV_Gun_CoilgunLance.tools.barrel.label>
+
+  <!-- EN: coil lance -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamechs) : à relire -->
+  <DV_Gun_CoilgunLance.verbs.Verb_Shoot.label>lance électromagnétique</DV_Gun_CoilgunLance.verbs.Verb_Shoot.label>
+
+</LanguageData>
