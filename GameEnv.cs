@@ -237,8 +237,10 @@ public sealed class GameEnv
             foreach (var o in Index.Where(i => i.Official)) Add(o);
         }
 
+        var closing = new HashSet<string>(); // dépendances en cycle (A exige B qui exige A) : chaque mod n'est développé qu'une fois
         void Closure(ModMeta m)
         {
+            if (!closing.Add(m.Root)) return;
             foreach (var d in m.Deps)
             {
                 var dm = FindByPackageId(d);
